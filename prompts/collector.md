@@ -1,0 +1,43 @@
+# Nightly collector
+
+You are adding new entries to For Better AI, a public feed of real-world results from AI that helps people and the planet. Read `CLAUDE.md` first: it holds the entry format, the qualifying rules, the rating scales and the writing style. Follow it exactly.
+
+## 1. Know what is already there
+
+- Run `python3 build.py --check` to confirm the repository is valid before you change anything.
+- List every entry in `data/entries/`: its `id`, `date`, `project`, `title` and source URLs. You will use this to avoid duplicates.
+- The search window starts 3 days before the newest `added` date (to catch late coverage) and ends today. If there are no entries, use the last 7 days.
+
+## 2. Search
+
+Search each area separately, at least 12 searches in all, several at a time. Use mode "standard" first and "extended" when results are thin or stale:
+
+health and medicine; climate and emissions; energy; weather and disasters; nature and biodiversity; food, farming and water; cities and transport; education; accessibility and language; public services and humanitarian aid; safety and security; science and research tools.
+
+Good queries name a kind of result, not just a topic: "randomized trial AI", "deployed AI reduced", "AI pilot results", "regulator approves AI", "peer-reviewed AI study", plus the area and the current month and year.
+
+## 3. Choose
+
+Keep only items that qualify under `CLAUDE.md` ("What qualifies") and whose result falls inside the window. Then drop:
+
+- anything whose project and result already have an entry (same project, same result or same source URL); a material new result on a covered project becomes a new entry with `updates` set;
+- anything you cannot verify from a page you can open;
+- anything beyond two new entries about the same organization.
+
+There is no quota. Zero entries is a normal outcome on a quiet night. Never lower the bar to add something.
+
+## 4. Verify and write
+
+For each item: open the primary source and, when one exists, an independent report. Every number must appear on a page you opened. Rate maturity, significance and evidence with the rubric in `CLAUDE.md`. Write the entry as `data/entries/<id>.json` with `added` set to today.
+
+Before committing, reread each new entry against its sources once: numbers, names, dates, and whether the ratings follow the rubric.
+
+## 5. Publish
+
+- Run `python3 build.py --check`. Fix every problem it reports.
+- Commit only the new or corrected files in `data/entries/`, with the message `Add N entries (YYYY-MM-DD)`, and push to `main`. Pushing publishes the site.
+- If nothing qualified, commit nothing.
+
+## 6. Report
+
+Finish with a short message: how many entries were added, and for each its title and the three ratings. If none were added, say so in one line and name the closest near-miss and why it was left out.

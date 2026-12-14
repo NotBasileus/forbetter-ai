@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-11-deepmind-canos-grid",
+  "date": "2026-12-11",
+  "added": "2026-12-14",
+  "title": "Easing power-grid congestion: Google DeepMind CANOS",
+  "project": "deepmind-canos",
+  "category": "energy",
+  "regions": ["United States"],
+  "org_types": ["company"],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Same quality as standard tools, far faster; simulation only",
+  "evidence": "self-reported",
+  "who": "Google DeepMind's Energy Grids team.",
+  "in_short": "When power lines overload, the usual fix is costly changes to which power plants run. Two AI models found ways to reroute power with equipment already on the grid in milliseconds, so far only in simulation.",
+  "impact": "Line overloads fell 31% with CANOS-PST and 21% with CANOS-Switch, matching conventional optimizers while running 100–1,000 times faster. US grid congestion cost over $17 billion in 2025.",
+  "caveats": "Tested only on synthetic networks. DeepMind says grid operators must test the models offline against live operations before using them in a control room.",
+  "in_detail": "CANOS-PST picks settings for phase-shifting transformers, which steer power between lines. CANOS-Switch decides which substation switches to open or close, changing how the grid is connected. Both are physics-constrained models, tested on synthetic networks modeled on real US transmission systems (one with over 1,000 substations and 29 transformers) and on data from the ARPA-E Grid Optimization Competition. CANOS-Switch also beat a fast approximate solver, which cut overloads by 10%.",
+  "sources": [
+    {"title": "Google DeepMind blog", "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/", "kind": "primary"}
+  ]
+}

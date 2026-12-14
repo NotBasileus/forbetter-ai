@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-09-radar-rare-disease-diagnosis",
+  "date": "2026-12-09",
+  "added": "2026-12-14",
+  "title": "Rare-disease diagnosis: RaDaR",
+  "project": "radar",
+  "category": "health",
+  "regions": ["China"],
+  "org_types": ["university", "hospital"],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Big gain, but shown only on past cases",
+  "evidence": "peer-reviewed",
+  "who": "Tsinghua University and Peking Union Medical College Hospital, Beijing.",
+  "in_short": "Rare diseases are hard to spot because most doctors seldom see them. In a trial, doctors using a free AI assistant found the right diagnosis far more often than doctors using web search.",
+  "impact": "49.4% of diagnoses correct with RaDaR, against 28.0% with web search alone, a gain of 21.4 points. Unaided, both groups scored 11–13%.",
+  "caveats": "The cases were past records, not live patients, so effects on care are unknown. 65.9% of wrong answers with RaDaR came with high confidence, against 27.1% with search.",
+  "in_detail": "RaDaR is an open-source reasoning language model built for rare-disease diagnosis. Doctors in pediatrics, internal medicine and neurology from 28 hospitals were split at random into two groups. Each worked five real cases from Peking Union Medical College Hospital, cut off just before the diagnosis. One group could use RaDaR and the web; the other could use the web but no AI chatbots.",
+  "sources": [
+    {"title": "Nature Medicine paper", "url": "https://doi.org/10.1038/s41591-026-04765-0", "kind": "primary"},
+    {"title": "ScienceBlog summary", "url": "https://scienceblog.com/in-a-randomized-trial-in-nature-medicine-physicians-using-a-new-reasoning-language-model-for-rare-disease-diagnosis-were-markedly-more-accurate-than-physicians-using-internet-search-alone/", "kind": "independent"}
+  ]
+}

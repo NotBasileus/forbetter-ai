@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-08-google-wmo-flood-pilot",
+  "date": "2026-12-08",
+  "added": "2026-12-14",
+  "title": "River-flood forecasts with national agencies: Google Flood Hub and the WMO",
+  "project": "google-flood-hub",
+  "category": "weather",
+  "regions": ["Czechia", "Nigeria", "Uruguay", "Viet Nam"],
+  "org_types": ["company", "intergovernmental", "public agency"],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Real gain; local models still lead at short range",
+  "evidence": "self-reported",
+  "who": "Google Research and the World Meteorological Organization, with flood agencies in Czechia (CHMI), Nigeria (NIHSA), Uruguay (DINAGUA) and Viet Nam (VMHA).",
+  "in_short": "Google's AI flood forecasts became more accurate when national flood agencies added their own river records. Uruguay's water agency now uses the forecasts in its own forecasting system.",
+  "impact": "Across 279 river gauges, median forecast skill (Kling-Gupta efficiency, where 1 is perfect) rose from 0.57 to 0.73. WMO's follow-on study now spans 7 modeling centers and 14 national agencies.",
+  "caveats": "Czechia's national model, which takes in live river data, still did better 0–1 days ahead. The results are reported by Google.",
+  "in_detail": "Over about three years, the four agencies ran Google's global machine-learning river model, trained on roughly 15,000 public watersheds, beside their national systems. Adding records from 279 national gauges closed 72–89% of the skill gap between gauged and ungauged rivers. Other outcomes: Google open-sourced its hydrology framework, and Deltares added direct import of Flood Hub forecasts to its Delft-FEWS forecasting platform.",
+  "sources": [
+    {"title": "Google Research blog", "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/", "kind": "primary"}
+  ]
+}

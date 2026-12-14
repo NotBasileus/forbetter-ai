@@ -1,0 +1,33 @@
+{
+  "categories": [
+    {"id": "health", "name": "Health & medicine", "covers": "Diagnosis, treatment, drug development, public and mental health; includes lab-stage drugs"},
+    {"id": "science", "name": "Science & discovery", "covers": "General research tools; biology, materials, physics, math, archaeology; only when not aimed at one other category"},
+    {"id": "climate", "name": "Climate & emissions", "covers": "Measuring and cutting greenhouse gases and pollution; cuts from power systems go to Energy"},
+    {"id": "energy", "name": "Energy", "covers": "Grids, renewables, storage, fusion, efficiency"},
+    {"id": "weather", "name": "Weather & disasters", "covers": "Forecasting, floods, fires, quakes, storms, disaster response"},
+    {"id": "nature", "name": "Nature & biodiversity", "covers": "Wildlife, forests, oceans, anti-poaching"},
+    {"id": "food-water", "name": "Food & water", "covers": "Farming, fisheries, food security, water supply and quality; floods go to Weather & disasters"},
+    {"id": "cities", "name": "Cities & transport", "covers": "Traffic, transit, buildings, roads"},
+    {"id": "education", "name": "Education", "covers": "Teaching, tutoring, skills"},
+    {"id": "accessibility", "name": "Accessibility & language", "covers": "Disability access, translation, low-literacy access"},
+    {"id": "public-services", "name": "Public services & aid", "covers": "Government services, legal help, humanitarian and development aid"},
+    {"id": "safety", "name": "Safety & security", "covers": "Scam and fraud prevention, child safety, cyber defense, road safety"}
+  ],
+  "maturity": [
+    {"id": "early", "name": "Early", "meaning": "Lab, simulation or benchmark only"},
+    {"id": "tested", "name": "Tested", "meaning": "A trial or pilot with real people or places"},
+    {"id": "in-use", "name": "In use", "meaning": "Routine use by at least one real operator"},
+    {"id": "at-scale", "name": "At scale", "meaning": "Many sites, a national program, or millions of people"}
+  ],
+  "significance": [
+    {"id": "major", "name": "Major", "meaning": "A step change over the best existing approach, or something newly possible"},
+    {"id": "moderate", "name": "Moderate", "meaning": "A clear, measured improvement in a specific setting"},
+    {"id": "minor", "name": "Minor", "meaning": "A small or local gain, or confirmation of an earlier result"}
+  ],
+  "evidence": [
+    {"id": "peer-reviewed", "name": "Peer-reviewed", "meaning": "Published in a peer-reviewed journal"},
+    {"id": "independent", "name": "Independent", "meaning": "Measured or checked by someone other than the builder or operator"},
+    {"id": "self-reported", "name": "Self-reported", "meaning": "Reported only by the organization that built or runs it"}
+  ],
+  "org_types": ["company", "university", "hospital", "public agency", "intergovernmental", "nonprofit", "research institute"]
+}

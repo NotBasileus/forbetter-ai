@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-10-alphafold-kinome",
+  "date": "2026-12-10",
+  "added": "2026-12-14",
+  "title": "Mapping how cells pass signals: AlphaFold Kinome",
+  "project": "alphafold",
+  "category": "science",
+  "regions": ["Global"],
+  "org_types": ["company", "research institute"],
+  "maturity": "early",
+  "significance": "major",
+  "significance_reason": "A free, multi-species map that beats lab screens",
+  "evidence": "self-reported",
+  "who": "Google DeepMind with EMBL's European Bioinformatics Institute; lab checks with Sir Paul Nurse's lab at the Francis Crick Institute.",
+  "in_short": "Cells pass signals by switching proteins on and off, and faults in this wiring are involved in diseases such as cancer. A free AI map now predicts which enzyme flips which switch, for humans and five lab species.",
+  "impact": "For tested sites, the right enzyme typically ranks in the model's top 12 candidates, against the top 33 for lab peptide screens: a shortlist nearly two-thirds shorter. More than 150 million predictions are free for non-commercial research.",
+  "caveats": "The benchmarks are DeepMind's own, and the lab check covered the targets of one yeast enzyme (Ark1), not the full set of predictions.",
+  "in_detail": "Built on AlphaFold 3, AlphaFold Kinome ranks every candidate kinase for each phosphorylation site and gives two confidence scores, abstaining where trust is very low. On human sites in its highest trust tier, the true kinase's median rank is 5. In fission yeast, which it never trained on, the median rank is 4 of 109 active kinases; switching off Ark1 there made predicted targets lose their phosphate tags within minutes. The predictions sit in the AlphaFold Database.",
+  "sources": [
+    {"title": "Google DeepMind blog", "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/", "kind": "primary"}
+  ]
+}

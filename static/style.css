@@ -49,7 +49,7 @@ button,input,select{font:inherit;color:inherit}
 .stop.zero .n{color:var(--mute)}
 .note{color:var(--mute);font-size:15px;margin:28px 0 0;max-width:46em}
 @media (max-width:1000px){.line[data-f=cat] .stop .mn{display:none}}
-@media (max-width:620px){.line{grid-template-columns:repeat(var(--cols-narrow),minmax(0,1fr))}.stop .mn{display:none}.stop .nm{font-size:15px;line-height:1.3;hyphens:auto}.dot{width:30px;height:30px;border-width:7px}.line::before,.bend,.stop::after{top:9px}}
+@media (max-width:620px){.line{grid-template-columns:repeat(var(--cols-narrow),minmax(0,1fr))}.stop .mn{display:none}.stop .nm{font-size:15px;line-height:1.3}.dot{width:30px;height:30px;border-width:7px}.line::before,.bend,.stop::after{top:9px}}
 
 /* filters and timeline */
 .tools{background:var(--tint);padding-block:24px 20px}

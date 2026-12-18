@@ -277,7 +277,9 @@
         + `<span class="nm">${esc(v.name)}</span><span class="mn">${esc(v.meaning || v.covers || '')}</span></button>`).join('');
       const n = vals.length;
       line.style.setProperty('--cols', String(Math.ceil(n / Math.ceil(n / 6))));
-      line.style.setProperty('--cols-narrow', String(Math.ceil(n / Math.ceil(n / 4))));
+      // phones: categories have long names, so 3 a row keeps them whole
+      const narrow = lineF === 'cat' ? 3 : 4;
+      line.style.setProperty('--cols-narrow', String(Math.ceil(n / Math.ceil(n / narrow))));
       line.dataset.f = lineF;
       lineShown = lineF;
     }
@@ -421,16 +423,19 @@
     // One scale for both sides; the line sits where the tallest stack above and setback bar below meet.
     const maxUp = Math.max(0, ...months.map((m) => (up[m] || 0) + (mid[m] || 0)));
     const maxDown = Math.max(0, ...months.map((m) => down[m] || 0));
-    const k = (H - padTop - bottom - 4) / Math.max(1, maxUp + maxDown);
-    const base = padTop + maxUp * k;
+    // MIN: the least height a mixed band gets, so one result still shows; SEP: the gap between mixed and advances.
+    const MIN = 3, SEP = 2;
+    const k = (H - padTop - bottom - 4 - MIN - SEP) / Math.max(1, maxUp + maxDown);
+    const base = padTop + MIN + SEP + maxUp * k;
     const bw = W / months.length, gap = bw > 6 ? 1.5 : 0.4;
     let s = '';
     months.forEach((mo, i) => {
       const x = i * bw, u = up[mo] || 0, mx = mid[mo] || 0, d = down[mo] || 0;
       const bx = x + gap / 2, w = Math.max(1, bw - gap);
       s += `<g class="mo${inRange(mo) ? '' : ' dim'}" data-mo="${mo}"><rect class="hit" x="${x}" y="0" width="${bw}" height="${H - 18}"/>`;
-      if (mx) s += `<rect class="mid" x="${bx}" y="${base - mx * k}" width="${w}" height="${mx * k}"/>`;
-      if (u) s += `<rect class="up" x="${bx}" y="${base - (mx + u) * k}" width="${w}" height="${u * k}"/>`;
+      const mh = mx ? Math.max(MIN, mx * k) : 0, upBase = base - mh - (mx ? SEP : 0);
+      if (mx) s += `<rect class="mid" x="${bx}" y="${base - mh}" width="${w}" height="${mh}"/>`;
+      if (u) s += `<rect class="up" x="${bx}" y="${upBase - u * k}" width="${w}" height="${u * k}"/>`;
       if (d) s += `<rect class="down" x="${bx}" y="${base + 2}" width="${w}" height="${d * k}"/>`;
       s += `<title>${monthLabel(mo)}: ${u} advance${u !== 1 ? 's' : ''}, ${mx} mixed, ${d} setback${d !== 1 ? 's' : ''}</title></g>`;
       const mn = Number(mo.slice(5));

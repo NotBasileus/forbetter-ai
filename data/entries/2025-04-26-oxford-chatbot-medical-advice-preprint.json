@@ -1,0 +1,32 @@
+{
+  "id": "2025-04-26-oxford-chatbot-medical-advice-preprint",
+  "date": "2025-04-26",
+  "added": "2026-12-18",
+  "title": "Chatbots did not help people make better health decisions in trial: Oxford study",
+  "project": "oxford-chatbot-medical-advice-trial",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "No gain over usual sources for a widely urged use of chatbots",
+  "evidence": "independent",
+  "method": "randomized",
+  "outcome": "setback",
+  "who": "Researchers led by the Oxford Internet Institute at the University of Oxford, testing GPT-4o, Llama 3 and Command R+.",
+  "in_short": "Chatbots that answer medical questions well on their own did not help ordinary people work out what was wrong or what to do. In a trial, people using them did no better than people using web search or their own judgment.",
+  "impact": "Tested alone, the models identified the condition in 94.9% of scenarios and the right next step in 56.3% on average. Participants using them identified relevant conditions in under 34.5% of cases and the right next step in under 44.2%, no better than the control group (arXiv preprint, 1,298 participants).",
+  "caveats": "Ten doctor-written scenarios, not participants' own symptoms. Three models tested; newer ones may differ. A preprint at this date. The control group chose its own sources.",
+  "in_detail": "Participants were randomly assigned to use one of three language models or a source of their choice to assess a scenario and choose a course of action. The gap between model-alone and human-with-model results points to problems in how people describe symptoms and read answers.",
+  "sources": [
+    {
+      "title": "Clinical knowledge in LLMs does not translate to human interactions (arXiv 2504.18919)",
+      "url": "https://arxiv.org/abs/2504.18919v1",
+      "kind": "primary"
+    }
+  ]
+}

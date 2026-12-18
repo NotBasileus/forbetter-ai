@@ -1,0 +1,38 @@
+{
+  "id": "2026-02-06-san-jose-ai-bus-priority-citywide",
+  "date": "2026-02-06",
+  "added": "2026-12-18",
+  "title": "AI signal priority made buses 20% faster citywide, city says: San José",
+  "project": "san-jose-ai-transit-signal-priority",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Bus speeds up 20%; no baseline or period given",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The City of San José with traffic software company Lyt and the Valley Transportation Authority.",
+  "in_short": "San José now gives its buses priority at traffic lights across the city, using AI that predicts when buses will arrive. The city says buses are running a fifth faster.",
+  "impact": "The city says bus speeds rose 20% after the citywide rollout. A 2023 pilot on two routes cut the time buses waited at red lights by 50% (City of San José release).",
+  "caveats": "The city gives no baseline, period or method for the 20% figure, and sources differ on whether it covers 24 routes or all routes. Effects on riders, other traffic or ridership were not reported. Reported by the city.",
+  "in_detail": "An AI-enabled transit signal priority system using real-time traffic data and transponders on buses to hold or bring forward green lights. It grew from a two-route pilot in 2023 to a citywide deployment. No independent evaluation of the speed gain is cited.",
+  "sources": [
+    {
+      "title": "City of San José announces 20% faster bus trips citywide using AI (Office of Mayor Matt Mahan)",
+      "url": "https://www.sjmayormatt.com/news-room/sj26-sponsors-3gzt8-7gw2z-9xlyk",
+      "kind": "primary"
+    },
+    {
+      "title": "San José uses AI for transit bus signal priority (Smart Cities Dive)",
+      "url": "https://www.smartcitiesdive.com/news/san-jose-california-ai-transit-bus-priority/811479/",
+      "kind": "independent"
+    }
+  ]
+}

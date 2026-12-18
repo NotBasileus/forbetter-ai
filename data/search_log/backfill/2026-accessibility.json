@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-03-01 to 2026-10-27, in eight windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, then March); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-accessibility-1",
@@ -117,6 +117,16 @@
    "id": "bf-2026-accessibility-23",
    "query": "AI accessibility blind deaf disability app results March 2026 users tested",
    "results": 15
+  },
+  {
+   "id": "bf-2026-accessibility-24",
+   "query": "Say It My Way: blind users and conversational VQA (lead recheck)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-accessibility-25",
+   "query": "VisionPal diary study arXiv 2602.13469 (lead recheck)",
+   "results": 1
   }
  ],
  "items": [
@@ -268,6 +278,28 @@
    ],
    "outcome": "entry",
    "entry_id": "2026-03-23-afb-ai-quagmire-survey",
+   "category": "accessibility"
+  },
+  {
+   "title": "Say It My Way (arXiv 2602.16930)",
+   "url": "https://arxiv.org/abs/2602.16930",
+   "date": "2026-02-18",
+   "found_by": [
+    "bf-2026-accessibility-24"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-02-18-say-it-my-way-blind-vqa-study",
+   "category": "accessibility"
+  },
+  {
+   "title": "How Multimodal Large Language Models Support Access to Visual Information (arXiv 2602.13469)",
+   "url": "https://arxiv.org/abs/2602.13469",
+   "date": "2026-02-13",
+   "found_by": [
+    "bf-2026-accessibility-25"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-02-13-visionpal-blind-users-diary-study",
    "category": "accessibility"
   }
  ]

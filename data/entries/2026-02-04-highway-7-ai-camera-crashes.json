@@ -1,0 +1,37 @@
+{
+  "id": "2026-02-04-highway-7-ai-camera-crashes",
+  "date": "2026-02-04",
+  "added": "2026-12-18",
+  "title": "No deaths on Highway 7 in a year of AI-camera enforcement: South Lake Minnetonka police",
+  "project": "highway-7-ai-camera",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Serious-injury crashes halved, from six a year to three",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "South Lake Minnetonka Police Department and the Highway 7 Safety Coalition in Minnesota.",
+  "in_short": "Police on a dangerous Minnesota highway used an AI camera that spots drivers on phones or without seatbelts and alerts officers nearby. In 2025 no one died on that stretch, and serious-injury crashes fell by half.",
+  "impact": "Highway 7 had five deaths in 2024 and none in 2025, against a usual one or two deadly crashes a year. Serious-injury crashes fell from an average of six a year to three. Officers made over 1,500 stops for these violations in the past year, a 300% rise (FOX 9, citing police).",
+  "caveats": "Very small counts over one year, so chance alone could explain the drop. The camera came with more police stops and other safety work, and its own share is not separated. Figures come from the police and coalition running it.",
+  "in_detail": "A before-and-after comparison of crash counts on one highway corridor after a grant-funded AI camera trailer was added, which photographs violations and sends them to officers within seconds. CBS reported about 1,200 camera-driven stops against about 300 before. The initial $451,000 grant ran out in June.",
+  "sources": [
+    {
+      "title": "AI crackdown on Highway 7 helps cut deadly crashes to zero: police (FOX 9)",
+      "url": "https://www.fox9.com/news/ai-crackdown-highway-7-helps-cut-deadly-crashes-zero-police",
+      "kind": "independent"
+    },
+    {
+      "title": "No deaths, injuries down since AI camera added on Highway 7 in Minnesota (CBS Minnesota)",
+      "url": "https://www.cbsnews.com/minnesota/news/no-deaths-injuries-down-ai-camera-highway-7",
+      "kind": "independent"
+    }
+  ]
+}

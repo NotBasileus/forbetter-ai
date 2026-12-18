@@ -1,0 +1,31 @@
+{
+  "id": "2026-11-24-gpt-6-protein-design",
+  "date": "2026-11-24",
+  "added": "2026-12-17",
+  "title": "General AI model designs protein binders that work in the lab: OpenAI GPT-6",
+  "project": "openai-gpt6-protein-design",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Hit rates near, not above, specialized design tools",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "OpenAI, with lab partner Onava.",
+  "in_short": "OpenAI reports that its general-purpose GPT-6.2 model designed small proteins that stuck to medically relevant targets in lab tests. Specialized protein tools still helped pick and finish the designs.",
+  "impact": "Company preprint: 35 of 322 minibinders built on GPT-6.2-designed shapes bound their targets (10.9%), with at least one hit for each of five targets, including PD-L1 and VEGF-A. New sequences it wrote for three unpublished shapes bound in 14 of 107 cases. Redesigned antibody fragments bound PD-1 or PD-L1 in 179 of 272 cases.",
+  "caveats": "OpenAI's own numbers in a preprint, not peer reviewed. Specialized tools such as SolubleMPNN supplied sequences and filtered candidates. The original RFdiffusion study reported higher hit rates, though filtering differs. Binding does not show a protein works as a drug.",
+  "in_detail": "A pre-release GPT-6.2 was given target structures and wrote code to generate minibinder backbones without calling specialized generative models. Onava ran the binding assays. OpenAI says full protein structure prediction remains a weakness of the model.",
+  "sources": [
+    {
+      "title": "OpenAI reports GPT-6 models can design proteins with lab evidence of binding (Let's Data Science)",
+      "url": "https://letsdatascience.com/news/openai-reports-gpt-6-models-can-design-proteins-with-lab-evi-b0ee33c8",
+      "kind": "independent"
+    }
+  ]
+}

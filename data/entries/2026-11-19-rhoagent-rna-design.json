@@ -1,0 +1,37 @@
+{
+  "id": "2026-11-19-rhoagent-rna-design",
+  "date": "2026-11-19",
+  "added": "2026-12-17",
+  "title": "AI agent designs RNA enzymes that cut up to six times better: RhoAgent",
+  "project": "rhoagent",
+  "category": "science",
+  "regions": [
+    "Hong Kong",
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Up to sixfold over an expert-designed version in lab tests",
+  "evidence": "peer-reviewed",
+  "outcome": "advance",
+  "who": "Researchers at City University of Hong Kong and collaborators including James Collins.",
+  "in_short": "An AI agent that plans experiments and learns from lab results designed working RNA enzymes and a brighter glowing RNA tag, in lab tests. One enzyme cut its target several times better than a version trimmed by human experts.",
+  "impact": "In Nature Biotechnology, the agent produced active ribozymes sharing only 40–70% of their sequence with natural ones. It raised the cleavage efficiency of the hovlinc ribozyme by up to sixfold over the expert-truncated construct. A fluorogenic aptamer scaffold it designed gave 230% more fluorescence than the natural aptamer.",
+  "caveats": "Lab results on a handful of RNA systems. Comparisons are with natural or expert-trimmed versions, not with other design software. No use in cells or patients was tested.",
+  "in_detail": "RhoAgent pairs a planner and executor with RDiff, a diffusion model conditioned on base pairing and 3D or sequence motifs. It iterates designs using experimental feedback. It also built scaffolds that hold two aptamers in position while keeping both binding activities.",
+  "sources": [
+    {
+      "title": "Programmable functional RNA design with a virtual scientist (City University of Hong Kong)",
+      "url": "https://www.cityu.edu.hk/en/chem/research/selected-publications/2026/publication-19-nov-2026",
+      "kind": "primary"
+    },
+    {
+      "title": "Programmable functional RNA design with a virtual scientist (Nature Biotechnology)",
+      "url": "https://doi.org/10.1038/s41587-026-03362-3",
+      "kind": "primary"
+    }
+  ]
+}

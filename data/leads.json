@@ -1,45 +1,10 @@
 [
   {
-    "title": "AI finds all 13 confirmed kidney cancers on non-contrast CT in the Yorkshire Kidney Screening Trial (Cambridge RADAR, Nature Health)",
-    "date": "2026-12-02",
-    "url": "https://www.eurekalert.org/news-releases/1153831",
-    "category": "health",
-    "why": "Peer-reviewed result on real screening-trial scans. Published Dec 2, just before the Dec 3-17 trial window. Check for an earlier preprint."
-  },
-  {
     "title": "PEINT simulates protein evolution; 6 of 20 designed enzymes rescued bacterial growth (Nature)",
     "date": "2026-12-02",
     "url": "https://biofrontierdaily.com/story/peint-ai-protein-evolution-nature-proteins-simulates-whole-evolve-20.html",
     "category": "science",
-    "why": "Peer-reviewed, lab-validated. Published Dec 2, just before the trial window. Check for an earlier preprint."
-  },
-  {
-    "title": "UCL brain-tumour MRI: radiologists and AI each more accurate when they support each other (Nature Communications)",
-    "date": "2026-12-02",
-    "url": "https://www.eurekalert.org/news-releases/1153977",
-    "category": "health",
-    "why": "Peer-reviewed reader study with 11 consultants on 564 scans. Published Dec 2, just before the trial window."
-  },
-  {
-    "title": "Profluent Design Studio: AI-redesigned proteins beat prior records (preprint and launch)",
-    "date": "2026-12-01",
-    "url": "https://biofrontierdaily.com/story/profluent-design-studio-protein-ai-profluents-redesigned-proteins-single.html",
-    "category": "science",
-    "why": "Lab-tested preprint with a named baseline (adenylate kinase melting point 79.1 C vs prior record 73.0 C). Dated Dec 1, just before the trial window."
-  },
-  {
-    "title": "Google DeepMind CellGemma open model predicts cell responses; picked drugs that let CAR T cells kill resistant thyroid cancer cells in the lab",
-    "date": "2026-12-01",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-    "category": "health",
-    "why": "Open model release with preprint and lab validation; beat statistical-average baseline on all 32 held-out evaluations."
-  },
-  {
-    "title": "NICE recommends CaRi-Heart AI coronary-inflammation analysis for routine NHS use (HTG788)",
-    "date": "2026-12-02",
-    "url": "https://letsdatascience.com/news/nice-recommends-cari-heart-ai-test-for-nhs-chest-pain-patien-8ac5c5e7",
-    "category": "health",
-    "why": "National recommendation for routine use; first AI tool quantifying coronary inflammation in routine NHS use. Also FDA De Novo on 2026-07-29 (first of its kind). Open the NICE guidance for evidence figures."
+    "why": "Peer-reviewed (Nature, 2026-12-02; paper https://www.nature.com/articles/s41586-026-11370-1). Nature page would not load and only a summary site was opened; no preprint found. Needs an opened primary or real coverage before writing."
   },
   {
     "title": "UBC AI predicts PARP inhibitor response in ovarian cancer from routine slides (Nature Communications)",
@@ -56,20 +21,6 @@
     "why": "Peer-reviewed mouse result against insulin. Preprint on bioRxiv 2026-05-04 (10.64898/2026.05.04.722722): enter both."
   },
   {
-    "title": "Stanford RABIT estimates blood proteins from health records and improves risk prediction (Science Translational Medicine)",
-    "date": "2026-11-25",
-    "url": "https://www.eurekalert.org/news-releases/1152998",
-    "category": "health",
-    "why": "Peer-reviewed; beat established-risk-factor models for kidney disease progression, cardiovascular events and lung-cancer immunotherapy response. Get figures."
-  },
-  {
-    "title": "RadNet/DeepHealth prostate MRI AI raises radiologists' cancer detection 15.7% in reader study (RSNA 2026)",
-    "date": "2026-11-30",
-    "url": "https://www.auntminnie.com/resources/conference/rsna/2026/article/16579382/rsna-prostate-mri-ai-boosts-cancer-detection",
-    "category": "health",
-    "why": "Blinded 12-reader, 247-case study at RSNA; AUC-LROC 0.626 to 0.724; all readers improved."
-  },
-  {
     "title": "ProDiT protein design model conditioned on Gene Ontology terms (Nature Machine Intelligence)",
     "date": "2026-11-30",
     "url": "https://biofrontierdaily.com/ai-bio/",
@@ -82,5 +33,19 @@
     "url": "https://biofrontierdaily.com/ai-bio/",
     "category": "science",
     "why": "Preprint with lab validation; belongs to the Nov 19-25 lookback week. Check baseline and first-public date."
+  },
+  {
+    "title": "CaRi-Heart FDA De Novo authorization, first US tool to quantify coronary inflammation from routine coronary CT",
+    "date": "2026-07-29",
+    "url": "https://www.medicaldevice-network.com/news/nice-greenlights-caristos-ai-coronary-inflammation-software/",
+    "category": "health",
+    "why": "First-of-its-kind approval on a project now on the site (cari-heart). Confirm the date and number (reported as DEN250042) on an opened page."
+  },
+  {
+    "title": "UCL AI predicts brain tumour contrast enhancement from non-contrast MRI (preprint 2025-08-19, published 2026)",
+    "date": "2025-08-19",
+    "url": "https://arxiv.org/abs/2508.16650v1",
+    "category": "health",
+    "why": "Base model for the UCL entries; arXiv abstract gives 83% balanced accuracy, 91.5% sensitivity, 74.4% specificity. Find the 2026 journal publication to enter the pair."
   }
 ]

@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-02-radar-kidney-screening",
+  "date": "2026-12-02",
+  "added": "2026-12-17",
+  "title": "AI finds every confirmed kidney cancer on dye-free screening scans: Cambridge RADAR",
+  "project": "cambridge-radar-kidney",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Caught all 13 cancers; beat most radiologists in a reader test",
+  "evidence": "peer-reviewed",
+  "outcome": "advance",
+  "who": "The Early Cancer Institute at the University of Cambridge, using scans from the Yorkshire Kidney Screening Trial.",
+  "in_short": "On past records from a UK screening trial, an AI tool spotted every confirmed kidney cancer on CT scans taken without contrast dye. The trial was testing whether lung-screening scans can also check the kidneys.",
+  "impact": "Across 3,999 screening participants, the model flagged all 13 confirmed kidney cancers at 93.4% specificity (AUC 0.983), plus all 5 benign tumours. It also flagged a 2.3 cm mass the original trial had missed. In an internal reader test on 59 tumours, it outperformed most of five radiologists.",
+  "caveats": "Only 13 confirmed cancers, so the detection rate rests on a small number. It missed some lesions needing follow-up, all 18 mm or smaller. The 44% cost and 29% radiation savings come from simulations. The lead researcher says more validation is needed before routine use.",
+  "in_detail": "RADAR pretrains on 1,300 paired contrast and non-contrast CT scans so the model learns tumour features that dye normally reveals. It gives each kidney region a probability of a tumour. Internal testing on simulated low-dose scans gave an AUC of 0.939; the reader comparison used two consultants and three trainees.",
+  "sources": [
+    {
+      "title": "AI tool detects all confirmed kidney cancers in real-world UK cancer screening trial (University of Cambridge, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1153831",
+      "kind": "primary"
+    },
+    {
+      "title": "Deep learning promising for kidney cancer screening (AuntMinnie)",
+      "url": "https://www.auntminnie.com/clinical-news/ct/article/16580505/deep-learning-promising-for-kidney-cancer-screening",
+      "kind": "independent"
+    }
+  ]
+}

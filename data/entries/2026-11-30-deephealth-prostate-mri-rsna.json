@@ -1,0 +1,31 @@
+{
+  "id": "2026-11-30-deephealth-prostate-mri-rsna",
+  "date": "2026-11-30",
+  "added": "2026-12-17",
+  "title": "AI help raises radiologists' prostate cancer detection on MRI: DeepHealth",
+  "project": "deephealth-prostate-mri",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "All 12 radiologists detected cancer better with AI",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "RadNet and its AI subsidiary DeepHealth.",
+  "in_short": "In a blinded test on past cases, radiologists reading prostate MRI scans found cancer more reliably with AI help. Every one of the 12 readers improved.",
+  "impact": "Presented at RSNA 2026: 12 board-certified radiologists read 247 prostate MRI exams with and without AI. Mean detection accuracy (AUC-LROC) rose from 0.626 to 0.724, a 15.7% relative gain, with individual gains of 4.6% to 33.6%. Agreement between readers' lesion outlines rose from a median Dice score of 0.465 to 1.000.",
+  "caveats": "A retrospective reader study by the company that makes the AI, presented at a conference rather than peer reviewed. No false-positive or reading-time figures were given, and the lead author noted the AI over-calls lesions. Needs real-world validation.",
+  "in_detail": "The study used a fully crossed multi-reader, multi-case design with a washout period. Of 247 exams, 138 had cancer of Gleason score 6 or higher and 109 were cancer-free; about 90% came from US sites. The gain for clinically significant cancer was 10.4%.",
+  "sources": [
+    {
+      "title": "RSNA: Prostate MRI AI boosts cancer detection (AuntMinnie)",
+      "url": "https://www.auntminnie.com/resources/conference/rsna/2026/article/16579382/rsna-prostate-mri-ai-boosts-cancer-detection",
+      "kind": "independent"
+    }
+  ]
+}

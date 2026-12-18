@@ -1,0 +1,37 @@
+{
+  "id": "2026-11-25-stanford-rabit",
+  "date": "2026-11-25",
+  "added": "2026-12-17",
+  "title": "AI infers blood proteins from health records to sharpen risk scores: Stanford RABIT",
+  "project": "rabit",
+  "category": "health",
+  "regions": [
+    "United Kingdom",
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Doubled to tripled risk separation over risk-factor models",
+  "evidence": "peer-reviewed",
+  "outcome": "advance",
+  "who": "Stanford University School of Medicine.",
+  "in_short": "On past records, Stanford's AI estimated thousands of blood proteins from ordinary health records. Adding these estimates separated high- and low-risk patients better than risk factors alone for kidney disease, heart events and lung cancer treatment.",
+  "impact": "In US health-system test sets, top- versus bottom-quarter risk was about 10-fold for kidney disease progression, versus about 5-fold with risk factors. It was about 12-fold for major cardiovascular events, versus nearly 8-fold (the TIMI score reached about 3-fold). For lung cancer immunotherapy failure it was over 4-fold, versus under 1.5-fold.",
+  "caveats": "Retrospective. Estimated protein levels matched measured ones poorly, worse in an outside health system. Training data were mostly from white UK Biobank participants. The comparison was a machine-learning model of risk factors, not standard risk equations.",
+  "in_detail": "RABIT was developed on 18,555 UK Biobank participants with both chart and protein data and estimates 2,923 proteins. It was tested on 34,462 more of them, then 449,223 UK Biobank participants and 1,038,419 patients at a US health system. Across 14 conditions, protein estimates modestly improved five-year prediction over chart data alone.",
+  "sources": [
+    {
+      "title": "RABIT in a hat: AI platform augments electronic health record data (AAAS, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1152998",
+      "kind": "primary"
+    },
+    {
+      "title": "AI predicts blood proteins based on EHR (Epocrates)",
+      "url": "https://www.epocrates.com/online/article/ai-predicts-blood-proteins-based-on-ehr",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-02-nice-cari-heart",
+  "date": "2026-12-02",
+  "added": "2026-12-17",
+  "title": "NICE backs routine NHS use of AI heart-inflammation analysis: CaRi-Heart",
+  "project": "cari-heart",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Measures artery inflammation that standard heart CT reports miss",
+  "evidence": "independent",
+  "outcome": "advance",
+  "who": "Caristo Diagnostics, an Oxford University spin-out, and NICE, England's health technology adviser.",
+  "in_short": "England's health technology adviser recommended routine NHS use of AI that measures inflammation around the heart's arteries on routine CT scans. It is for chest-pain patients whose scans show no blocked arteries but who may still be at risk.",
+  "impact": "NICE recommends routine NHS-funded use for adults whose CT coronary angiogram shows no obstructive disease. In an Oxford-led analysis of 19,110 patients with no visible plaque, very high inflammation carried over 10 times the cardiovascular death risk of low inflammation. In an NHS pilot of over 2,000 patients at five trusts, doctors changed treatment recommendations for over half.",
+  "caveats": "The pilot figures are company-reported and measure changed recommendations, not avoided heart attacks. For people with blocked arteries, NICE allows use only during three years of evidence gathering. It is not yet shown that acting on the score prevents events.",
+  "in_detail": "CaRi-Heart measures the fat attenuation index around the main coronary arteries on scans patients already have, with no extra scan or radiation. NICE judged it likely cost-effective for the routine-use group. Caristo says it is the only FDA-authorized technology that quantifies coronary inflammation.",
+  "sources": [
+    {
+      "title": "CaRi-Heart guidance HTG788 (NICE)",
+      "url": "https://www.nice.org.uk/guidance/htg788",
+      "kind": "primary"
+    },
+    {
+      "title": "Caristo earns NICE backing to uncover hidden heart risk (DAIC)",
+      "url": "https://www.dicardiology.com/node/85625",
+      "kind": "primary"
+    },
+    {
+      "title": "NICE recommends CaRi-Heart AI test for NHS chest pain patients (Let's Data Science)",
+      "url": "https://letsdatascience.com/news/nice-recommends-cari-heart-ai-test-for-nhs-chest-pain-patien-8ac5c5e7",
+      "kind": "independent"
+    }
+  ]
+}

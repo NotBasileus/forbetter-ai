@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-01-profluent-design-studio",
+  "date": "2026-12-01",
+  "added": "2026-12-17",
+  "title": "AI improves six protein families after one lab round: Profluent Design Studio",
+  "project": "profluent-design-studio",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Matched or beat engineered benchmarks in all six families",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "Profluent Bio.",
+  "in_short": "Profluent released a service that retrains its protein AI on one round of lab measurements, then designs better versions. In lab tests across six protein types, its designs matched or beat proteins that others had improved over years.",
+  "impact": "Company preprint: an adenylate kinase enzyme reached a 79.1 °C melting point, versus a 73.0 °C published record, with 1.7-fold expression. A TEV protease was 2.5 times as active as uTEV3. A prime-editor reverse transcriptase was over 4.5 times as active as PEmax. Antibody designs beat dupilumab and secukinumab on binding and developability together.",
+  "caveats": "Company-reported lab results in a preprint not yet peer reviewed. The model is an unreleased ProGen version, so results cannot be reproduced from public tools. Some comparisons, such as the recombinase, only matched their baselines. Access is a research preview by request.",
+  "in_detail": "Scientists supply a protein and an assay. Profluent's models are post-trained on the first round of measurements before designing a second round. Campaigns used roughly 500 to 900 designs each. Teams can request access with free credits.",
+  "sources": [
+    {
+      "title": "Profluent Launches Design Studio, an Autopilot for Protein Engineering (Business Wire)",
+      "url": "https://www.businesswire.com/news/home/20261201924737/en/Profluent-Launches-Design-Studio-an-Autopilot-for-Protein-Engineering",
+      "kind": "primary"
+    }
+  ]
+}

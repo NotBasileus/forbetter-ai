@@ -1,0 +1,32 @@
+{
+  "id": "2025-12-13-ucl-brain-tumour-human-ai",
+  "date": "2025-12-13",
+  "added": "2026-12-17",
+  "title": "Radiologists and AI read brain tumour scans better together: UCL brain tumour AI",
+  "project": "ucl-brain-tumour-enhancement",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "More accurate and a third faster than radiologists alone",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "University College London and the National Hospital for Neurology and Neurosurgery.",
+  "in_short": "On past cases, radiologists judged from ordinary brain MRI scans whether a tumour would show up with contrast dye, with and without AI help. Most became more accurate and faster with AI, and the AI also improved when given their answers.",
+  "impact": "Preprint: 11 radiologists made 1,100 case reads drawn from 564 scans. Their balanced accuracy rose from 0.698 alone to 0.743 with AI, and 8 of 11 improved. Time per case fell from 45.6 to 30.6 seconds. The AI's balanced accuracy rose from 0.824 to 0.841 with radiologists' input.",
+  "caveats": "Past cases, not live clinical use, and only eleven readers. The task predicts contrast enhancement rather than making a diagnosis; whether patients can safely skip dye was not tested. Not yet peer reviewed.",
+  "in_detail": "Scans came from 10 datasets across the UK, US, the Netherlands and Nigeria. Readers saw scans alone or with an AI overlay; the AI judged scans alone or after receiving a reader's yes-or-no answer and confidence. With support, 9 of 12 human and AI agents were well calibrated in confidence, versus 2 of 12 without.",
+  "sources": [
+    {
+      "title": "Bidirectional human-AI collaboration in brain tumour assessments (arXiv)",
+      "url": "https://arxiv.org/abs/2512.19707v1",
+      "kind": "primary"
+    }
+  ]
+}

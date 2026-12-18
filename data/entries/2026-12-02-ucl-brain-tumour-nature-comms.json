@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-02-ucl-brain-tumour-nature-comms",
+  "date": "2026-12-02",
+  "added": "2026-12-17",
+  "title": "Radiologist-AI brain tumour study passes peer review: UCL brain tumour AI",
+  "project": "ucl-brain-tumour-enhancement",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a preprint result",
+  "evidence": "peer-reviewed",
+  "outcome": "advance",
+  "updates": "2025-12-13-ucl-brain-tumour-human-ai",
+  "who": "University College London and the National Hospital for Neurology and Neurosurgery.",
+  "in_short": "The UCL study of radiologists and AI helping each other read brain tumour scans passed peer review. The published findings match the preprint: most radiologists became more accurate, and reading took about a third less time.",
+  "impact": "In Nature Communications, 8 of 11 consultant radiologists were more accurate with AI support, and time per case fell by about a third. Well-calibrated confidence rose from 2 to 8 of the 11 radiologists. The AI's accuracy also rose with radiologist input.",
+  "caveats": "Past cases and a small reader group. The press materials give no overall accuracy figures. Clinical decisions stay with the radiologists.",
+  "in_detail": "The radiologists came from six London hospitals and read 564 scans from 10 datasets. UCL says a separate paper earlier in 2026 validated the AI model itself, which aims to let some patients skip contrast injections.",
+  "sources": [
+    {
+      "title": "Radiologists and AI do best when each helps the other (UCL News)",
+      "url": "https://www.ucl.ac.uk/news/2026/dec/ai-and-radiologists-do-best-when-each-helps-other",
+      "kind": "primary"
+    },
+    {
+      "title": "UCL press release (EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1153977",
+      "kind": "primary"
+    }
+  ]
+}

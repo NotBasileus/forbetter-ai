@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-01-cellgemma",
+  "date": "2026-12-01",
+  "added": "2026-12-17",
+  "title": "Open model predicts cell responses; its picks help CAR T kill cancer cells: CellGemma",
+  "project": "cellgemma",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Only model in its study to beat the baseline on all 32 tests",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "Google DeepMind, with academic partners.",
+  "in_short": "Google DeepMind released an open model that predicts how human cells react to drugs, gene changes and immune signals. In lab tests, drugs it picked made resistant thyroid cancer cells vulnerable to CAR T immune cells.",
+  "impact": "Google reports CellGemma captures nearly 50% more true biological signal than a simple statistical average. It is the only model in its study to beat that average on all 32 held-out evaluations. In lab tests, GPNMB CAR T cells killed thyroid cancer cells within 48 hours after pretreatment with drugs it prioritized. CAR T cells alone did not.",
+  "caveats": "Benchmarks are Google's own and are stated mainly against a statistical average. The lab work is a proof of concept in cell lines, not animals or patients. The announcement does not name the drugs or partners.",
+  "in_detail": "CellGemma is built on Gemma 4 E4B, trained on more than 564 million cell states, and runs on a single workstation GPU. The team ran over a million virtual simulations, screening nearly 20,000 genes and 15,000 drugs for ways to raise GPNMB on tumour cells. Weights are on Hugging Face under Apache 2.0.",
+  "sources": [
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research (Google)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "kind": "primary"
+    }
+  ]
+}

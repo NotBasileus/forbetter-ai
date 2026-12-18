@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-10-hiv-lift-ai-referral-targeting",
+  "date": "2026-12-10",
+  "added": "2026-12-17",
+  "title": "AI picks who gets referral rewards for an HIV chatbot: HIV-LIFT",
+  "project": "hiv-lift",
+  "category": "health",
+  "regions": [
+    "South Africa"
+  ],
+  "org_types": [
+    "university",
+    "intergovernmental"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Short pilot; measures chatbot sign-ups, not HIV testing",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "Harvard's Teamcore group, Wits University and World Health Organization collaborators, in the Gates Foundation-funded HIV-LIFT program.",
+  "in_short": "An AI system chose which users of a South African HIV support chatbot should get a small reward for inviting others. Its picks brought in half again as many new users as random picks.",
+  "impact": "In a monthlong pilot, 200 incentivized referral nudges a day went to AI-selected users of the Coach Mpilo WhatsApp chatbot and 200 to randomly selected users. The AI-selected group brought in 50% more new chatbot users.",
+  "caveats": "Preliminary results reported by the research team only. The pilot measured new chatbot users and referrals, not HIV testing or treatment. The number of participants and the size of the reward are not given. One month in one province.",
+  "in_detail": "The targeting model was added to an existing peer-referral program in KwaZulu-Natal and compared with the program's standard random allocation of small cash rewards. It also identified users who referred others without any reward. Extra nudges to already active users showed diminishing returns.",
+  "sources": [
+    {
+      "title": "Study: Artificial intelligence can connect people to much-needed HIV healthcare (Harvard SEAS)",
+      "url": "https://seas.harvard.edu/news/study-artificial-intelligence-can-connect-people-much-needed-hiv-healthcare",
+      "kind": "primary"
+    }
+  ]
+}

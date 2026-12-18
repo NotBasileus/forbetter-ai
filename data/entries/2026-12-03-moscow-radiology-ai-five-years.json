@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-03-moscow-radiology-ai-five-years",
+  "date": "2026-12-03",
+  "added": "2026-12-17",
+  "title": "Five-year audit of radiology AI in public clinics: Moscow radiology AI experiment",
+  "project": "moscow-radiology-ai",
+  "category": "health",
+  "regions": [
+    "Russia"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "moderate",
+  "significance_reason": "Rare long-term real-world audit; few tasks proved reliable",
+  "evidence": "peer-reviewed",
+  "outcome": "mixed",
+  "who": "The Moscow Health Care Department's Center for Diagnostics and Telemedicine, which tested tools from 39 AI developers.",
+  "in_short": "Moscow spent five years testing AI tools that read scans across its public clinics. Only about one in seven diagnostic tasks proved reliable enough for routine use.",
+  "impact": "From 2020 to 2024, 204 models were evaluated and 116 reached full deployment, reading 14,340,418 images in 153 public centers. Only 11 of 72 diagnostic tasks (15.3%) kept stable, high accuracy. In breast screening, AI alone had 0.57 sensitivity and 0.69 specificity; with radiologist review, 0.83 and 0.89.",
+  "caveats": "The city's own diagnostics center ran and evaluated the program. Doctors' use of the tools was not tracked, so effects on workflow and patients were not measured. Weak models were suspended, so they are missing from the pooled accuracy figures. The mammography false-positive rate was 34.4%.",
+  "in_detail": "Each deployed model was monitored continuously, with clinician feedback on diagnostic and technical errors. A random-effects bivariate model pooled sensitivity and specificity by task: sensitivity ranged from 0.46 for intracranial hemorrhage to 0.98 for pericardial fat. After a 2022 change in method, the median technical error rate fell to 5.6%. Radiologists who completed training were far more likely to use AI routinely.",
+  "sources": [
+    {
+      "title": "Real-world evaluation of radiologic AI: 5-year outcomes (PLOS Digital Health)",
+      "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001810",
+      "kind": "primary"
+    },
+    {
+      "title": "Moscow publishes six-year study on AI adoption in Russian healthcare (Healthcare MEA)",
+      "url": "https://www.healthcaremea.com/2026/12/17/moscow-publishes-six-year-study-on-ai-adoption-in-russian-healthcare/",
+      "kind": "independent"
+    }
+  ]
+}

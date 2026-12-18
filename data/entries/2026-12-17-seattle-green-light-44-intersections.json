@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-17-seattle-green-light-44-intersections",
+  "date": "2026-12-17",
+  "added": "2026-12-17",
+  "title": "Seattle retimes 44 traffic signals with AI suggestions: Google Project Green Light",
+  "project": "google-green-light",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Local expansion; savings are estimates without independent check",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "The Seattle Department of Transportation and Google Research.",
+  "in_short": "Seattle now uses Google's AI suggestions to retime traffic lights at dozens of intersections. The city and Google estimate drivers stop less and burn less fuel as a result.",
+  "impact": "Signals at 44 Seattle intersections have been retimed. The city and Google estimate stops fell 10%, saving drivers about 86,000 hours, 43,000 gallons of fuel and 474 metric tons of carbon a year.",
+  "caveats": "All figures are estimates from the city and Google; the method is not published and no independent check is reported. Google says its climate figures assume a single vehicle type rather than the local mix.",
+  "in_detail": "Green Light uses anonymized, aggregated Google Maps driving data to flag signals whose timing could improve, such as shorter reds when traffic is light or coordinated runs of green lights. City engineers review the suggestions on a dashboard and choose which to adopt. Seattle started in late 2022 with two intersections in Ballard; Google says the service is now available in more than 100 cities.",
+  "sources": [
+    {
+      "title": "Project Green Light (Google Research)",
+      "url": "https://sites.research.google/gr/greenlight/",
+      "kind": "primary"
+    },
+    {
+      "title": "Google's AI traffic light project now covers 44 Seattle intersections (GeekWire)",
+      "url": "https://www.geekwire.com/2026/googles-ai-traffic-light-project-now-covers-44-seattle-intersections-saving-drivers-86k-hours-a-year/",
+      "kind": "independent"
+    }
+  ]
+}

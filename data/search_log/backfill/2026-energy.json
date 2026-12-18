@@ -193,9 +193,9 @@
     "bf-2026-energy-2",
     "bf-2026-energy-8"
    ],
-   "outcome": "on-site",
-   "entry_id": "2026-11-11-opower-1gw-peak-demand",
-   "category": "energy"
+   "outcome": "skipped",
+   "category": "energy",
+   "reason": "Withdrawn 2026-12-18: the demand cuts come from messaging programs that predate the AI, whose part is not described, under the revised program-credit rule."
   },
   {
    "title": "CPower, Bentaus and Supermicro flex AI compute load for demand response",
@@ -271,9 +271,9 @@
    "found_by": [
     "bf-2026-energy-15"
    ],
-   "outcome": "on-site",
-   "entry_id": "2026-11-11-opower-1gw-peak-demand",
-   "category": "energy"
+   "outcome": "skipped",
+   "category": "energy",
+   "reason": "Withdrawn 2026-12-18: the demand cuts come from messaging programs that predate the AI, whose part is not described, under the revised program-credit rule."
   },
   {
    "title": "Avista, PG&E, Ameren AI demonstrations (Utility Dive via Yahoo)",

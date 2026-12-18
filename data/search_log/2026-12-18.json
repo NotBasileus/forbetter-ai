@@ -261,8 +261,8 @@
       "found_by": [
         "interactive"
       ],
-      "outcome": "entry",
-      "entry_id": "2026-11-17-midland-fleet-collisions"
+      "outcome": "skipped",
+      "reason": "Withdrawn 2026-12-18: the AI was one part of a tracking, camera and coaching program, so the result is not credited to the AI under the revised rule."
     },
     {
       "title": "Bogotá Línea 195 AI voice agent cuts missed calls 81%",
@@ -283,8 +283,8 @@
       "found_by": [
         "interactive"
       ],
-      "outcome": "entry",
-      "entry_id": "2026-11-11-irc-signpostchat-pilot"
+      "outcome": "skipped",
+      "reason": "Withdrawn 2026-12-18: the pilot figure was a hedged claim (\"suggests ... can\"), not a measured result, under the revised bar."
     },
     {
       "title": "Nebraska DMV AI assistant cuts call volume up to 20%",

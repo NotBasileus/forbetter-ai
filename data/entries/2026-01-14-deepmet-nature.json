@@ -1,0 +1,33 @@
+{
+  "id": "2026-01-14-deepmet-nature",
+  "date": "2026-01-14",
+  "added": "2026-12-18",
+  "title": "Peer review confirms AI-guided discovery of new mammalian metabolites: DeepMet in Nature",
+  "project": "deepmet",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a preprint result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at the University of Alberta, the University of British Columbia, Princeton University and other institutions.",
+  "in_short": "The study in which an AI model helped researchers find previously unknown molecules in mice and people has been published in Nature. The published version reports 36 new metabolites, fewer than the preprint's count.",
+  "impact": "The Nature paper reports 36 previously unrecognised mammalian metabolites across mouse tissues and human biofluids. With known metabolites held out, the model's most frequent predictions matched them about 29% of the time (Amii, on the Nature paper). The preprint had reported 47 discoveries.",
+  "caveats": "Lab research; no comparison with other discovery methods. The change from 47 to 36 may reflect a different counting or stricter confirmation; the summary does not say. Health uses are not shown.",
+  "in_detail": "Published as \"Language model-guided anticipation and discovery of mammalian metabolites\". The chemical language model was trained on about 2,000 known metabolites and used to generate candidate structures and millions of predicted molecule-spectrum pairs for matching.",
+  "sources": [
+    {
+      "title": "Exploring the 'dark matter' of human chemistry: new Nature paper shows how AI can reveal new metabolites (Amii)",
+      "url": "https://www.amii.ca/updates-insights/exploring-the-dark-matter-of-human-chemistry-new-nature-paper-shows-how-ai-can-reveal-new-metabolites",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2024-11-13-deepmet-metabolites-preprint"
+}

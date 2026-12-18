@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-03-01 to 2026-10-27, in eight windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, then March); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-energy-1",
@@ -122,6 +122,21 @@
    "id": "bf-2026-energy-24",
    "query": "UK-first trial of AI grid technology, National Grid and Emerald AI (lead recheck)",
    "results": 1
+  },
+  {
+   "id": "bf-2026-energy-25",
+   "query": "AI in Charge NBER w34709 (lead recheck)",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-energy-26",
+   "query": "State of AI for Decarbonisation 2025, Energy Systems Catapult (lead recheck)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-energy-27",
+   "query": "AI energy grid or buildings results January 2026 announced savings measured",
+   "results": 15
   }
  ],
  "items": [
@@ -335,6 +350,28 @@
    ],
    "outcome": "entry",
    "entry_id": "2026-03-02-emerald-ai-london-grid-trial",
+   "category": "energy"
+  },
+  {
+   "title": "AI in Charge: Large-Scale Experimental Evidence on Electric Vehicle Charging Demand (NBER w34709)",
+   "url": "https://www.nber.org/papers/w34709",
+   "date": "2025-11-13",
+   "found_by": [
+    "bf-2026-energy-25"
+   ],
+   "outcome": "lead",
+   "reason": "Abstract with the 42% peak cut was public at a Becker Friedman Institute talk on 2025-11-13, before the January 2026 NBER paper. For the 2025 energy backfill; check the authors' ties to the tariff provider for the evidence rating.",
+   "category": "energy"
+  },
+  {
+   "title": "New report tracks AI's role in delivering decarbonisation (Energy Systems Catapult)",
+   "url": "https://es.catapult.org.uk/news/new-report-tracks-ais-role-in-delivering-decarbonisation/",
+   "date": "2026-01-13",
+   "found_by": [
+    "bf-2026-energy-26"
+   ],
+   "outcome": "skipped",
+   "reason": "A review that re-reports others' results; its EV charging trial is the AI in Charge lead.",
    "category": "energy"
   }
  ]

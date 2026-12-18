@@ -1,0 +1,32 @@
+{
+  "id": "2024-11-13-deepmet-metabolites-preprint",
+  "date": "2024-11-13",
+  "added": "2026-12-18",
+  "title": "Language model helped identify dozens of unknown metabolites in mice and people: DeepMet",
+  "project": "deepmet",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "New metabolites found; no comparison with standard methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at the University of Alberta, the University of British Columbia, Princeton University and other institutions.",
+  "in_short": "Many molecules in the body have never been identified. In lab work, an AI model that predicts likely molecule structures helped researchers confirm dozens of new ones in mouse tissue and human samples.",
+  "impact": "The model generated 252 of the 313 metabolites later added to a major human metabolite database (81%). Using its predictions, the authors report 47 metabolites discovered across human and mouse samples, including 16 novel ones in mouse tissue confirmed with standards (bioRxiv preprint).",
+  "caveats": "A preprint by the model's builders, not yet peer-reviewed. Discovery rates were not compared with other ways of identifying unknown molecules. Health uses of the new metabolites are not shown.",
+  "in_detail": "Trained on 2,046 known human metabolites, the model proposed candidate structures that were matched against mass spectra, including 17,272 clinical urine samples and a meta-analysis of 29.1 million spectra from blood. Candidates were confirmed against reference standards.",
+  "sources": [
+    {
+      "title": "Language model-guided anticipation and discovery of unknown metabolites (bioRxiv 2024.11.13.623458)",
+      "url": "https://www.biorxiv.org/content/10.1101/2024.11.13.623458v1",
+      "kind": "primary"
+    }
+  ]
+}

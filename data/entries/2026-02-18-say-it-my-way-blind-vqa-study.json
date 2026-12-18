@@ -1,0 +1,32 @@
+{
+  "id": "2026-02-18-say-it-my-way-blind-vqa-study",
+  "date": "2026-02-18",
+  "added": "2026-12-18",
+  "title": "Blind users found an AI describer app hard to control and weak on distance: UMD study",
+  "project": "umd-blind-vqa-control-study",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Users' account of limits; no measured comparison",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Researchers including Hal Daumé III and Hernisa Kacorri, studying blind users of a real-world AI visual question answering app.",
+  "in_short": "Eleven blind people used an AI app that answers questions about photos in their daily lives. They found they could not easily control how long answers were, and the app struggled with distance, timing and helping them frame photos.",
+  "impact": "Across 418 interactions, participants averaged 3 turns per conversation and up to 21, typing questions about a tenth the length of the answers they heard. Users reported missing length controls, weak distance and time estimates, and little camera guidance (arXiv preprint).",
+  "caveats": "Eleven participants and one app, which the preprint does not name. Findings are users' accounts and interaction logs, not accuracy rates. No comparison with other tools or human help.",
+  "in_detail": "Participants customised the assistant with their own instructions and logged real interactions, followed by reflections and interviews. The authors suggest prompt instructions can work around some limits, and released a public dataset of the interactions.",
+  "sources": [
+    {
+      "title": "Say It My Way: Exploring Control in Conversational Visual Question Answering with Blind Users (arXiv 2602.16930)",
+      "url": "https://arxiv.org/abs/2602.16930",
+      "kind": "primary"
+    }
+  ]
+}

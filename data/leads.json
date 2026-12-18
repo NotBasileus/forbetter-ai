@@ -21,13 +21,6 @@
     "why": "Seen in a search snippet on 2026-12-18: preprint dated November 2026 reports a four-month online experiment on Ant International's payment platform, loss rate down 37.88% versus XGB-Online. Open the paper for design (randomized or not) and exact date, and check for real press coverage (notability)."
   },
   {
-    "title": "San José AI transit signal priority raises bus speeds 20% on 24 routes (LYT)",
-    "date": "2026-02-05",
-    "url": "https://www.smartcitiesdive.com/news/san-jose-california-ai-transit-bus-priority/811479/",
-    "category": "cities",
-    "why": "Outside the sweep window; for backfill. City reports 20% faster buses citywide and a 2023 pilot that halved red-light waits. Check the city's own release date and whether the 2023 pilot result was public earlier (enter both if so)."
-  },
-  {
     "title": "Duke Energy interconnection data prep cut from two weeks to hours (AWS)",
     "date": "2026-09-01",
     "url": "https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid",
@@ -75,5 +68,47 @@
     "url": "https://www.kqed.org/mindshift/66818/ai-for-differentiation-districts-that-purchased-chatbots-for-teachers-show-increase-in-test-scores-according-to-study",
     "category": "education",
     "why": "Found by the backfill run; recent and not on the site. Staggered difference-in-differences across 4,243 schools in 36 states: adoption of six teacher-facing AI platforms raised math and reading about 0.066 SD two years on (0.136 SD in middle school), per the NBER abstract. Confirm the NBER release date and open the paper before writing."
+  },
+  {
+    "title": "Opmed and Mayo Clinic AI halves cardiovascular case-length error vs human schedulers (ACC.26)",
+    "date": "2026-03",
+    "url": "https://hitconsultant.net/2026/06/18/opmed-mayo-clinic-cardiovascular-ai-scheduling/",
+    "category": "health",
+    "why": "Found 2026-12-18 in the 2026 backfill. Presented at ACC.26 in late March 2026 with no confirmed day; first dated report 2026-06-18. MAE 1.13 to 0.564 hours on 643 held-out cases, self-reported. Enter once a day is confirmed, or under a standing rule for month-only dates."
+  },
+  {
+    "title": "French IGF and IGAS inspectorates report on AI in the public administration",
+    "date": "2026-04",
+    "url": "https://www.igas.gouv.fr/sites/igas/files/2026-09/AI%20and%20the%20public%20administration_Report%20IGAS%20IGF%20IGA_June%2026%20%28Summary%20and%20proposals%29.pdf",
+    "category": "public-services",
+    "why": "Found 2026-12-18. Dated April 2026 with no day. Reports Services publics+ response time 19 to 3 days and Plaisir chatbots cutting missed calls 55% to 8%, without a named measurer. Each needs its own primary source."
+  },
+  {
+    "title": "Boston AI and GPS signal priority for school buses cuts travel time 8% (Boston 25 News)",
+    "date": "2026-03",
+    "url": "https://www.boston25news.com/news/local/boston-testing-ai-manage-traffic-lights-get-buses-school-time/WFJIUM6IZFENPHPXCSNTXHO62A/",
+    "category": "cities",
+    "why": "Found 2026-12-18. Pilot figure (8% travel time cut) but no confirmed publication date. Find the city release and date it."
+  },
+  {
+    "title": "ODI finds chatbots give unreliable answers about UK public services",
+    "date": "2026-02-12",
+    "url": "https://www.computerweekly.com/news/366638829/Large-language-models-provide-unreliable-answers-about-public-services-Open-Data-Institute-finds",
+    "category": "public-services",
+    "why": "Found 2026-12-18. Independent test on more than 22,000 prompts; coverage gives no error rates. Open the ODI report for measured figures; likely a setback."
+  },
+  {
+    "title": "Environment and Climate Change Canada makes GEML AI weather model operational",
+    "date": "2026-05-27",
+    "url": "https://www.canada.ca/en/environment-climate-change/news/2026/05/environment-and-climate-change-canada-launches-ai-weather-model-to-strengthen-forecasting-for-severe-weather.html",
+    "category": "weather",
+    "why": "Found 2026-12-18. Operational, but the release gives no skill figures. Find an ECCC technical note or evaluation with measured results."
+  },
+  {
+    "title": "HMRC randomized Microsoft Copilot trial: staff report saving about an hour a week",
+    "date": "2026-07-09",
+    "url": "https://www.gov.uk/government/publications/evaluation-report-phase-3-trial-of-microsoft-copilot/evaluating-the-impact-of-microsoft-copilot-in-hmrc",
+    "category": "public-services",
+    "why": "Found 2026-12-18; missed by the July backfill window. Randomized licence allocation to 3,000 staff; time savings self-reported. Check whether the source describes a benefit to the public, as required for general business tools."
   }
 ]

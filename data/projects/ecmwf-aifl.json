@@ -1,0 +1,6 @@
+{
+  "id": "ecmwf-aifl",
+  "name": "ECMWF AIFL streamflow model",
+  "description": "ECMWF's machine learning model for daily river flow forecasts worldwide, built for its real-time forecasting systems.",
+  "status": "active"
+}

@@ -47,4 +47,4 @@ Records and process:
 - **First runs on the new rules:** read tonight's collector report (it now names its model and should work through all 8 leads), and check the December 28 roundup, the first with the checks-only second pass.
 
 Questions for automating (raised 2026-12-18 while clearing the items above):
-- **Changing an id.** `CLAUDE.md` says never change an id, but `build.py` requires the id to start with the date, so a wrong date cannot be fixed without one. The owner decided (2026-12-18) that the id follows the corrected date, as it would in an automated run; Mollie Chopper's id was changed this way. `CLAUDE.md` still says never change an id; a wording that allows this is proposed, not adopted.
+- **Changing an id.** `CLAUDE.md` says never change an id, but `build.py` requires the id to start with the date, so a wrong date cannot be fixed without one. The owner decided (2026-12-18) that the id follows the corrected date, as it would in an automated run; Mollie Chopper's id was changed this way. `CLAUDE.md` now says so: when a correction changes `date`, the `id` changes with it and the correction names the old id.

@@ -39,7 +39,7 @@ File name: `data/entries/<id>.json`, where `id` is `YYYY-MM-DD-short-slug` using
 
 | Field | Rule |
 | --- | --- |
-| `id` | Same as the file name without `.json`. Lowercase letters, digits and hyphens. Never change it once published. |
+| `id` | Same as the file name without `.json`. Lowercase letters, digits and hyphens. Never change it once published, except that when a correction changes `date`, the `id` changes with it; note the old id in the correction. |
 | `date` | When the result first became public (`YYYY-MM-DD`): the earliest of preprint, report, announcement or paper. Not when you found it, and not when a later version appeared. |
 | `added` | The day the entry was added to the site. |
 | `title` | `<Short plain description>: <Project or organization name>`. Under 90 characters. |
@@ -218,6 +218,6 @@ The RSS feed only carries entries whose `date` is within 60 days of their `added
 ## Don'ts
 
 - Never invent or round a number away from its source. Never fill a gap from memory.
-- Never change an entry's `id`, or delete a published entry; add a correction instead.
+- Never change an entry's `id` (except with a corrected `date`, as above), or delete a published entry; add a correction instead.
 - Never pad: a night with no qualifying results adds nothing.
 - Never cap a run. Add every result that qualifies, however many or few, and carry over in `data/leads.json` any you cannot finish.

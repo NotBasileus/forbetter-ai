@@ -26,6 +26,7 @@ For interactive sessions working on the site with its owner. The scheduled runs 
 - **Outcomes:** an outcome that was not measured is a caveat; one that was measured and did not improve makes the result mixed or a setback.
 - **Method is required on every entry** and shown small on cards and in full on entry pages.
 - **Projects:** the feed can show one card per project ("One per project" view); filtering to a project shows its history.
+- **Model switches in runs.** On 2026-12-18 a long interactive session was switched from Opus 5.5 to Opus 5 by a safety filter, most likely from the volume of biology design material it read. Adopted 2026-12-18: every run names its model in its final report and in the search log's `model` field; for biology and chemistry design results, figures come from the abstract, results summary or press release, never the methods, and entries never record sequences, structures, synthesis steps or protocols (`CLAUDE.md`, "Verification and sourcing").
 
 ## Open items
 
@@ -34,6 +35,3 @@ For interactive sessions working on the site with its owner. The scheduled runs 
 - **Claude Conjectures** (Anthropic, 2026-12-17): the owner asked to hold off judging it; revisit.
 - **Cards:** an idea, not adopted: put evidence right beside significance so a "Major" from a company preprint reads as such at a glance.
 - **Leads:** `data/leads.json` holds results found but not yet written; the nightly run works through them first.
-- **Model switches in runs (proposed, not adopted).** On 2026-12-18 a long interactive session tripped a safety filter for biology content and was switched from Opus 5.5 to Opus 5 mid-task, most likely from the volume of biology and medical design material read in one conversation (protein, antibody and RNA design, AI-generated antibiotics, mRNA delivery, gene-editing enzymes). Scheduled runs start fresh and read far less, so the risk per run is lower, but nothing in a run's report would show a switch. Two proposals to discuss:
-  1. Each run names the model it ran on in its final report, so a switch shows up.
-  2. For biology and chemistry design results, check figures against the abstract, results summary or press release rather than the full methods, and record only what was achieved and measured, never sequences, structures, synthesis steps or protocols. Entries already stay at that level; this makes it explicit and cuts what runs need to read. It does not change what qualifies.

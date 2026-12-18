@@ -9,6 +9,7 @@ logs (used before committing). Standard library only.
 Each nightly log looks like:
 {
   "date": "YYYY-MM-DD",
+  "model": "the model the run ran on",
   "searches": [{"id": "cities-words", "query": "...", "results": 10}],
   "items": [{"title": "...", "url": "...", "found_by": ["cities-words"], "outcome": "entry", "entry_id": "..."}]
 }
@@ -64,6 +65,8 @@ def load_logs(days):
             continue
         if p.stem != log["date"]:
             errors.append(f"{p.name}: file name must match its date")
+        if not log.get("model"):
+            errors.append(f"{p.name}: needs model (the model the run ran on)")
         for i, s in enumerate(log.get("searches", [])):
             if not s.get("id"):
                 errors.append(f"{p.name}: search {i + 1} needs an id")

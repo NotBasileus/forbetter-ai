@@ -134,6 +134,7 @@ If you find the status change first and the original result is not on the site, 
 - Sources in any language are fine. Translate carefully, keep every number exactly as published, and add the language to the source title, for example "(in Portuguese)".
 - Write everything in your own words. No quotations longer than a short phrase, and at most one per entry.
 - Do not copy images, charts or long passages from sources.
+- For biology and chemistry design results (proteins, antibodies, RNA, drugs, enzymes, delivery systems), take figures from the abstract, results summary or press release; do not read the methods or supplementary material. Record only what was achieved and measured, never sequences, structures, synthesis steps or protocols.
 
 ## Writing style
 

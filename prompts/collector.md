@@ -34,7 +34,7 @@ Before committing, reread each new entry against its sources once: numbers, name
 
 ## 5. Log the night
 
-Write `data/search_log/YYYY-MM-DD.json` in the format at the top of `tools/search_stats.py`. It is the only record of what you considered, so it carries both:
+Write `data/search_log/YYYY-MM-DD.json` in the format at the top of `tools/search_stats.py`. It is the only record of what you considered. Set `model` to the model you ran on, and record both:
 
 - each search run: its `id`, the `query` as sent, and the number of `results`;
 - each candidate item (anything you opened, or whose search result described an AI result in one of the categories): its `title`, `url`, `date` (when the news first became public), `category`, `found_by` (the ids of every search that surfaced it tonight, or `lead` or `followed`) and its `outcome`: `entry`, `lead` (qualifies, carried over), `skipped` (left out) or `on-site` (already an entry). Add `entry_id` for `entry` and `on-site`, and for `skipped` a one-line `reason` naming the rule it failed, for example "usage counts only", "launch with nothing measured" or "could not verify the figures".
@@ -49,4 +49,4 @@ Search results that are plainly off-topic need no record. Then run `python3 tool
 
 ## 7. Report
 
-Finish with a short message: how many searches ran, how many entries were added, and for each its title, outcome and three ratings. Name any entry rated differently from similar entries already on the site, and why. Then list every result left out tonight, one line each: its title and the reason you logged. If none were added, say so in one line before that list.
+Finish with a short message: the model you ran on, how many searches ran, how many entries were added, and for each its title, outcome and three ratings. Name any entry rated differently from similar entries already on the site, and why. Then list every result left out tonight, one line each: its title and the reason you logged. If none were added, say so in one line before that list.

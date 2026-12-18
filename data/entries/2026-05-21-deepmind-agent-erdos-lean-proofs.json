@@ -1,0 +1,38 @@
+{
+  "id": "2026-05-21-deepmind-agent-erdos-lean-proofs",
+  "date": "2026-05-21",
+  "added": "2026-12-18",
+  "title": "AI agent proved 9 open Erdős problems with machine-checked proofs: Google DeepMind",
+  "project": "deepmind-formal-proof-search",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "major",
+  "significance_reason": "Resolved 9 open problems, each checked in Lean",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "A Google DeepMind team with academic co-authors.",
+  "in_short": "A Google DeepMind AI agent settled 9 of 353 open problems posed by Paul Erdős, and proved 44 open number-sequence conjectures, each with a proof checked by computer.",
+  "impact": "The strongest agent autonomously resolved 9 of 353 open Erdős problems at a few hundred dollars per problem and proved 44 of 492 conjectures from the OEIS sequence database, with every proof formally checked in Lean (arXiv preprint).",
+  "caveats": "A preprint by the builders; not peer-reviewed. Lean checks that each proof is valid, not that the formal statement matches the problem as intended or that the problem is important. Most Erdős problems tried stayed open.",
+  "in_detail": "The paper compares agents that alternate language-model proof generation with Lean verification; a basic agent matched the Erdős results but cost more on the hardest problems. Quanta Magazine described the team as 21 Google DeepMind researchers and collaborators.",
+  "sources": [
+    {
+      "title": "Advancing mathematics research with AI-driven formal proof search (arXiv 2605.22763)",
+      "url": "https://arxiv.org/abs/2605.22763",
+      "kind": "primary"
+    },
+    {
+      "title": "Why the legendary Erdős problems are falling to AI (Quanta Magazine)",
+      "url": "https://quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803",
+      "kind": "independent"
+    }
+  ]
+}

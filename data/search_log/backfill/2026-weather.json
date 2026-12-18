@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-06-01 to 2026-10-27, in five windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, then June); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-05-01 to 2026-10-27, in six windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, then May); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-weather-1",
@@ -91,6 +91,21 @@
   {
    "id": "bf-2026-weather-18",
    "query": "AI weather forecast OR flood OR wildfire model results June 2026 study outperforms",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-19",
+   "query": "Science Advances 2026 AI weather models extreme events physics-based outperform record-breaking",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-20",
+   "query": "AI flood wildfire early warning results May 2026 forecast accuracy deployed",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-21",
+   "query": "AI weather model operational launch May 2026 forecast skill national meteorological service",
    "results": 10
   }
  ],
@@ -282,6 +297,39 @@
    ],
    "outcome": "skipped",
    "reason": "No figures, comparison systems or measurer named; reported claim only.",
+   "category": "weather"
+  },
+  {
+   "title": "Numerical models outperform AI weather forecasts of record-breaking extremes (arXiv 2508.15724)",
+   "url": "https://arxiv.org/abs/2508.15724",
+   "date": "2025-08-21",
+   "found_by": [
+    "bf-2026-weather-19"
+   ],
+   "outcome": "lead",
+   "reason": "Preprint first public 2025-08-21; Science Advances version covered by Carbon Brief on 2026-04-29, before this window. Add the 2025 preprint (backfill 2025) and the April 2026 peer review as an update, both setbacks for AI weather models.",
+   "category": "weather"
+  },
+  {
+   "title": "Protecting cities with AI-driven flash flood forecasting (Google Research)",
+   "url": "https://research.google/blog/protecting-cities-with-ai-driven-flash-flood-forecasting/",
+   "date": "2026-03-12",
+   "found_by": [
+    "bf-2026-weather-20"
+   ],
+   "outcome": "on-site",
+   "reason": "Already entered as 2026-03-09-flood-hub-urban-flash-floods.",
+   "category": "weather"
+  },
+  {
+   "title": "ECCC launches AI weather model to strengthen forecasting for severe weather",
+   "url": "https://www.canada.ca/en/environment-climate-change/news/2026/05/environment-and-climate-change-canada-launches-ai-weather-model-to-strengthen-forecasting-for-severe-weather.html",
+   "date": "2026-05-27",
+   "found_by": [
+    "bf-2026-weather-21"
+   ],
+   "outcome": "lead",
+   "reason": "GEML hybrid made operational 2026-05-27, but the release gives no skill figures. Find an ECCC technical note or evaluation with measured results before entering.",
    "category": "weather"
   }
  ]

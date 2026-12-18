@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-06-01 to 2026-10-27, in five windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, then June); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-05-01 to 2026-10-27, in six windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, then May); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-science-1",
@@ -127,6 +127,16 @@
    "id": "bf-2026-science-25",
    "query": "\"June 2026\" AI mathematicians OR astronomers OR physicists used AI to solve OR discover",
    "results": 14
+  },
+  {
+   "id": "bf-2026-science-26",
+   "query": "May 2026 lead recheck: AI math results, Erdos problems, formal proofs (query text not kept)",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-27",
+   "query": "AI discovered new materials or proteins published May 2026 Nature results experimentally validated",
+   "results": 10
   }
  ],
  "items": [
@@ -446,6 +456,28 @@
    ],
    "outcome": "lead",
    "reason": "Re-reports OpenAI's unit distance counterexample (announced 2026-05-20); already a lead for the May window.",
+   "category": "science"
+  },
+  {
+   "title": "Model disproves discrete geometry conjecture (OpenAI)",
+   "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+   "date": "2026-05-20",
+   "found_by": [
+    "bf-2026-science-26"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-05-20-openai-erdos-unit-distance-disproof",
+   "category": "science"
+  },
+  {
+   "title": "DeepMind agent proves Erdos problems in Lean (arXiv 2605.22763)",
+   "url": "https://arxiv.org/abs/2605.22763",
+   "date": "2026-05-21",
+   "found_by": [
+    "bf-2026-science-26"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-05-21-deepmind-agent-erdos-lean-proofs",
    "category": "science"
   }
  ]

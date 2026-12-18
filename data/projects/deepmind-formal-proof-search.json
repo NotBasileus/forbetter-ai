@@ -1,0 +1,6 @@
+{
+  "id": "deepmind-formal-proof-search",
+  "name": "DeepMind formal proof search agents",
+  "description": "Google DeepMind AI agents that search for proofs of open math problems and check them in the Lean proof checker.",
+  "status": "active"
+}

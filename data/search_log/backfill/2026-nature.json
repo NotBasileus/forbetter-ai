@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-06-01 to 2026-10-27, in five windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, then June); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-05-01 to 2026-10-27, in six windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, then May); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-nature-1",
@@ -122,6 +122,16 @@
    "id": "bf-2026-nature-24",
    "query": "Mongabay artificial intelligence topic page, June 2026 articles",
    "results": 3
+  },
+  {
+   "id": "bf-2026-nature-25",
+   "query": "\"May 2026\" AI wildlife conservation results detected species",
+   "results": 19
+  },
+  {
+   "id": "bf-2026-nature-26",
+   "query": "AI deforestation illegal fishing poaching detection results 2026 May arrests hectares",
+   "results": 10
   }
  ],
  "items": [
@@ -399,6 +409,17 @@
    ],
    "outcome": "skipped",
    "reason": "No figures on the page; open the Ecological Informatics paper.",
+   "category": "nature"
+  },
+  {
+   "title": "Artificial intelligence for environmental crime enforcement (GI-TOC)",
+   "url": "https://globalinitiative.net/analysis/artificial-intelligence-for-environmental-crime-enforcement/",
+   "date": "2026-05-28",
+   "found_by": [
+    "bf-2026-nature-26"
+   ],
+   "outcome": "skipped",
+   "reason": "A review of AI tools for enforcement that re-reports others' results; no new result of its own.",
    "category": "nature"
   }
  ]

@@ -1,0 +1,33 @@
+{
+  "id": "2026-05-19-wfp-deduplication-mali",
+  "date": "2026-05-19",
+  "added": "2026-12-18",
+  "title": "AI duplicate checks stopped repeat aid payments in Mali pilot: WFP",
+  "project": "wfp-enterprise-deduplication",
+  "category": "public-services",
+  "regions": [
+    "Mali",
+    "Global"
+  ],
+  "org_types": [
+    "intergovernmental"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Savings figure with no baseline or comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The UN World Food Programme (WFP).",
+  "in_short": "The World Food Programme uses AI to spot people registered twice for aid, so the money goes further. In a 2025 pilot in Mali, it says this saved several hundred thousand dollars in six months.",
+  "impact": "WFP says the service saved more than US$431,000 in six months in Mali in 2025 by cutting duplicated assistance, and that checks which took weeks of comparing spreadsheets now take hours. Its expected 2026 savings of at least US$4.7 million are a projection (WFP story).",
+  "caveats": "Reported by WFP alone, with no baseline for how much duplication there was before or how the savings were counted. The staff-time claim has no figures. Whether the savings reached more people was not measured. Duplicate checks can also wrongly exclude eligible people; the story gives no error rates.",
+  "in_detail": "The service applies open-source AI models to registration records, including photos, to flag likely duplicates for review, replacing manual matching of fingerprint and biographic records. WFP says it costs up to half as much as other biometric options, without naming them. The Mali figure comes from a 2025 pilot.",
+  "sources": [
+    {
+      "title": "Every meal counts: how WFP is using AI to reach more people faster (WFP)",
+      "url": "https://www.wfp.org/stories/every-meal-counts-how-wfp-using-ai-reach-more-people-faster",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2026-05-20-aleks-chatgpt-less-learning",
+  "date": "2026-05-20",
+  "added": "2026-12-18",
+  "title": "After ChatGPT, students sped through word problems but learned less: ALEKS study",
+  "project": "chatgpt-student-homework",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "moderate",
+  "significance_reason": "Proctored odds of a correct answer down 25% on affected problems",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "Researchers at UC Irvine and McGraw Hill, using data from McGraw Hill's ALEKS math platform.",
+  "in_short": "Since ChatGPT arrived, students on a major math practice platform spend much less time on word problems that are easy to paste into a chatbot, and do worse on them in supervised tests. Problems that are hard to paste showed no such drop.",
+  "impact": "Time on AI-susceptible problems fell 26.9% for college students over eleven quarters and 31.3% for high schoolers, with no change in grade 5. On proctored retention items the odds of a correct answer fell 25%; under supervision the time gap vanished (arXiv preprint).",
+  "caveats": "Observational: researchers cannot see whether students used AI, and the comparison relies on problem types. A working paper, not yet peer-reviewed. One platform. McGraw Hill, which runs ALEKS, co-authored it.",
+  "in_detail": "Millions of ALEKS interactions were compared before and after ChatGPT's release, contrasting word problems that are easy to outsource with graphing problems that are not, a difference-in-differences design. Unproctored scores rose while proctored scores fell, consistent with outsourcing.",
+  "sources": [
+    {
+      "title": "Faster completion, less learning (arXiv 2605.21629)",
+      "url": "https://arxiv.org/abs/2605.21629",
+      "kind": "primary"
+    },
+    {
+      "title": "Proof Points: AI eroding math skills (The Hechinger Report)",
+      "url": "https://hechingerreport.org/proof-points-ai-eroding-math-skills/",
+      "kind": "independent"
+    }
+  ]
+}

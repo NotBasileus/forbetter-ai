@@ -1,0 +1,6 @@
+{
+  "id": "nasa-fluid-lensing-reef-mapping",
+  "name": "NASA Fluid Lensing and NeMO-Net reef mapping",
+  "description": "Airborne Fluid Lensing imagery classified by a deep-learning model trained on labels from the NeMO-Net citizen science game, used to map coral reefs.",
+  "status": "active"
+}

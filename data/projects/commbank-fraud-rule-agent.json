@@ -1,0 +1,6 @@
+{
+  "id": "commbank-fraud-rule-agent",
+  "name": "CommBank fraud detection AI agent",
+  "description": "Commonwealth Bank of Australia's AI agent that spots new fraud patterns in payments and proposes detection rules for analysts to approve.",
+  "status": "active"
+}

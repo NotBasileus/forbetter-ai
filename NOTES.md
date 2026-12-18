@@ -98,5 +98,13 @@ Questions from the May 2026 window (7 entries):
 - **Results first public before May.** The physics-beats-AI extreme weather paper (preprint August 2025, journal April 2026), the Harvard emergency room diagnosis study (April 30) and GOV.UK Chat's March pilot findings are leads for the April and March windows and the 2025 backfill.
 - **Search log gaps.** The exact text of the first searches for the two math entries and the ALEKS entry was not kept; the log names those searches by topic.
 
+Questions from the April 2026 window (7 entries, 2 of them dated 2025):
+- **2025 originals added for 2026 status changes.** The Harvard emergency room diagnosis study and the physics-beats-AI extremes study were peer-reviewed in April 2026, but first appeared as preprints in May and August 2025. Following "add both", each has a 2025 entry and a 2026 update. The 2025 cells in `backfill.json` now show 1 added each while still unsearched.
+- **A preprint's later version.** The emergency room experiment was not in the Harvard preprint's first version (December 2024), only in version 2 (19 May 2025), so the entry is dated to version 2. The published paper used 76 cases instead of 79, with similar figures.
+- **Journal days not confirmed.** Science.org is blocked here. The Science paper is dated April 30 from news reports. The Science Advances paper is dated April 29, from Carbon Brief's report, the earliest exact date found; the journal may be earlier.
+- **A bank's fraud figure.** CommBank's fraud losses fell more than 20%, with its fraud technology credited in general, and the AI agent as one part. It is rated `moderate` under the program rule, like Vision Zero in May.
+- **Month-only date, a fourth case.** The French IGF and IGAS report on AI in the public administration is dated April 2026 with no day, so it stays a lead.
+- **Earlier windows missed more.** HMRC's randomized Copilot trial (July 9) was missed by the July window. VisionPal (February preprint), ECMWF's AIFL (February preprint) and Brookhaven's Potts model solution (January) are leads for later windows.
+
 Questions for automating (raised 2026-12-18 while clearing the items above):
 - **Changing an id.** `CLAUDE.md` says never change an id, but `build.py` requires the id to start with the date, so a wrong date cannot be fixed without one. The owner decided (2026-12-18) that the id follows the corrected date, as it would in an automated run; Mollie Chopper's id was changed this way. `CLAUDE.md` now says so: when a correction changes `date`, the `id` changes with it and the correction names the old id.

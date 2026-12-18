@@ -1,0 +1,38 @@
+{
+  "id": "2026-04-23-tumon-bay-reef-typhoon-map",
+  "date": "2026-04-23",
+  "added": "2026-12-18",
+  "title": "AI reef maps measured typhoon damage across a whole bay in Guam: NASA Fluid Lensing",
+  "project": "nasa-fluid-lensing-reef-mapping",
+  "category": "nature",
+  "regions": [
+    "Guam"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "88% classification accuracy; no comparison with standard surveys given",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at the University of Miami Rosenstiel School's ACES lab, using NASA's Fluid Lensing imaging and NeMO-Net game.",
+  "in_short": "Using aerial images and AI, researchers mapped every part of a coral reef in Guam before and after a major typhoon, instead of a few dive sites. The maps showed how much coral was lost.",
+  "impact": "A deep-learning model trained on labels for about 1% of the 2022 imagery classified the rest of more than 5 square kilometres of Tumon Bay with 88% accuracy, and was applied to 2024 images without retraining. The maps showed massive coral cover down 59% after Typhoon Mawar (University of Miami, on the Frontiers in Marine Science paper).",
+  "caveats": "Accuracy was not compared with conventional dive surveys, and time or cost saved was not measured. One bay. Validation used free-diver transects at 10 locations. The coral loss is a finding about the reef, not a benefit of the AI.",
+  "in_detail": "Centimetre-scale Fluid Lensing imagery from 2022 and 2024 bracketed the May 2023 typhoon. Volunteers and marine biologists labelled training data through the NeMO-Net game, and the trained model mapped habitat classes across the bay, checked against in-water transects. It also found coral fore-reef habitat down 35% and algae up 105%.",
+  "sources": [
+    {
+      "title": "New imaging technologies offer a clearer view of coral reef change (University of Miami)",
+      "url": "https://news.miami.edu/rosenstiel/stories/2026/09/new-imaging-technologies-offer-a-clearer-view-of-coral-reef-change.html",
+      "kind": "primary"
+    },
+    {
+      "title": "Tumon Bay reef habitat mapping (Frontiers in Marine Science, doi 10.3389/fmars.2026.1785978)",
+      "url": "https://doi.org/10.3389/fmars.2026.1785978",
+      "kind": "primary"
+    }
+  ]
+}

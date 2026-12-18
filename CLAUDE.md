@@ -159,6 +159,12 @@ Stages can be skipped: a public release can go straight to `in-use`. Examples: D
 
 **Significance: how big is the change?** Significance says how much better things are for the people or place affected. Take the reported figures as true. Method, evidence, maturity, reach, popularity and the standing of whoever reported it never move it.
 
+- `major` is **transformative**: people or the planet can do something they could not do before, or are several times better off on health, safety, learning, livelihoods or the environment.
+- `moderate` is **meaningful**: a clear improvement on what they had. Savings of time or cost alone reach it only when large, a third or less of what it took before.
+- `minor` is **marginal**: a small gain, a modest saving, a confirmation of a result already on the site, or a figure with nothing to compare it to.
+
+The four steps below are the test that decides each case.
+
 1. **Compare with what they had.** The baseline is what the same people actually had before: business as usual, the standard method, the tool already in use, or how well people do the task. Never compare against doing nothing; a maker's earlier version counts only if people use it. Rate the overall or typical figure, never a best case ("up to"), the best site or the best subgroup. Rate measured figures only: estimates and projections never count.
 2. **Name what changed.** A *wellbeing* outcome is health or life, safety, learning, income or harvests, food and water, emissions or ecosystems, access someone lacked, or a lab or research result aimed at one of these. An *efficiency* outcome is time, waiting, delay, cost, staff, energy or throughput for the same result, including speed that makes a task practical for the first time.
 3. **Size the gap on one scale.** Compare the result with the baseline as a ratio; a reduction counts by what remains (cut to a third is three times better). Effects reported in standard deviations (SD) use the SD column.

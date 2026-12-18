@@ -452,7 +452,11 @@ def build_about(site, tax):
 
 <h2>How each entry is rated</h2>
 <p>The three ratings are independent, and each answers one question. Maturity: how far has this got into real life? Significance: how big is the change, compared with what the same people had before? Evidence: who checked it? A lab result can be a major change; a nationwide rollout can be a minor one.</p>
-<p>Significance measures how big the change is and what it changes: gains in health, safety, learning, livelihoods or the planet can be major, while savings of time or cost top out at moderate. It takes the reported figures at face value, so a large change still reads as major when only its makers have measured it. How far to trust the figures is what evidence and method say, right beside it.</p>
+<p>Significance says how much better things are for the people or place affected, compared with what they had before:</p>
+<ul><li><strong>Major: transformative.</strong> People or the planet can do something they could not do before, or are several times better off on health, safety, learning, livelihoods or the environment.</li>
+<li><strong>Moderate: meaningful.</strong> A clear improvement on what they had. Savings of time or cost alone reach it only when large, a third or less of what it took before.</li>
+<li><strong>Minor: marginal.</strong> A small gain, a modest saving, a confirmation of a result already on the site, or a figure with nothing to compare it to.</li></ul>
+<p>It takes the reported figures at face value, so a large change still reads as major when only its makers have measured it. How far to trust the figures is what evidence and method say, right beside it.</p>
 <p>Each result is dated to when it first became public, often as a preprint. When its status changes later, for example when it passes peer review, moves into real use or is withdrawn, the change gets its own entry linked to the first. Each entry is rated as things stood on its date.</p>
 {table('maturity', 'Maturity')}
 {table('significance', 'Significance')}

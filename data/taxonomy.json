@@ -121,17 +121,17 @@
     {
       "id": "advance",
       "name": "Advance",
-      "meaning": "A result that moves the work forward"
+      "meaning": "Everything it set out to improve did, or held steady where that was the aim. Caveats say what was not measured"
     },
     {
       "id": "mixed",
       "name": "Mixed result",
-      "meaning": "Some outcomes improved and others did not"
+      "meaning": "Something measured improved and something else that counts did not, or it worked in some tasks or places and not others"
     },
     {
       "id": "setback",
       "name": "Setback",
-      "meaning": "A failed or null result, a reversal, or harm found in use"
+      "meaning": "Nothing it set out to improve did, or it was reversed, did not hold up, or caused harm in use"
     }
   ],
   "project_statuses": [

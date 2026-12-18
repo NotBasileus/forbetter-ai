@@ -32,9 +32,9 @@ There is no quota and no cap. Zero entries is a normal outcome on a quiet night,
 
 ## 4. Verify and write
 
-For each item: check whether the result first appeared earlier (a preprint or announcement) and date it by that first appearance. Open the primary source and, when one exists, an independent report. Every number must appear on a page you opened. Set the outcome and rate maturity, significance and evidence with the definitions in `CLAUDE.md` "Ratings": maturity from what is confirmed, significance against the best existing option (minor if compared only with the maker's earlier version). Reuse the existing project when there is one; otherwise create `data/projects/<id>.json` first. If a setback ends or pauses a project, update that project's status, date and note. Write the entry as `data/entries/<id>.json` with `added` set to today.
+For each item: check whether the result first appeared earlier (a preprint or announcement) and date it by that first appearance. Open the primary source and, when one exists, an independent report. Every number must appear on a page you opened. Set the outcome with the test in `CLAUDE.md` "Outcomes": an outcome that was not measured is a caveat; one that was measured and did not improve makes the result mixed or a setback. Rate maturity, significance and evidence with the definitions in `CLAUDE.md` "Ratings": maturity from what is confirmed, significance against the best existing option (minor if compared only with the maker's earlier version, or with nothing). Reuse the existing project when there is one; otherwise create `data/projects/<id>.json` first. If a setback ends or pauses a project, update that project's status, date and note. Write the entry as `data/entries/<id>.json` with `added` set to today.
 
-Before committing, reread each new entry against its sources once: numbers, names, dates, and whether the ratings follow the rubric.
+Before committing, reread each new entry against its sources once: numbers, names, dates, and whether the outcome and ratings follow the rubric. Then follow `CLAUDE.md` "Consistency": compare each new entry with one or two similar entries already on the site, and if you rated it differently, make sure the evidence differs.
 
 ## 5. Publish
 
@@ -44,4 +44,4 @@ Before committing, reread each new entry against its sources once: numbers, name
 
 ## 6. Report
 
-Finish with a short message: how many entries were added, and for each its title, outcome and three ratings. If none were added, say so in one line and name the closest near-miss and why it was left out.
+Finish with a short message: how many entries were added, and for each its title, outcome and three ratings. Name any entry rated differently from similar entries already on the site, and why. If none were added, say so in one line and name the closest near-miss and why it was left out.

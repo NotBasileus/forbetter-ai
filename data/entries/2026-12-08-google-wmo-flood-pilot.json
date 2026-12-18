@@ -17,8 +17,8 @@
     "public agency"
   ],
   "maturity": "tested",
-  "significance": "moderate",
-  "significance_reason": "Real gain; local models still lead at short range",
+  "significance": "minor",
+  "significance_reason": "Gain over Google's own model; Czechia's national model better short-range",
   "evidence": "self-reported",
   "outcome": "advance",
   "who": "Google Research and the World Meteorological Organization, with flood agencies in Czechia (CHMI), Nigeria (NIHSA), Uruguay (DINAGUA) and Viet Nam (VMHA).",
@@ -31,6 +31,12 @@
       "title": "Google Research blog",
       "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
       "kind": "primary"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Significance lowered from moderate to minor. The reported gain is over Google's own model without national river records, and the one national model compared did better at short range. The figures are unchanged."
     }
   ]
 }

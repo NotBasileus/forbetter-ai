@@ -14,7 +14,7 @@
   ],
   "maturity": "tested",
   "significance": "moderate",
-  "significance_reason": "Satellite-checked contrail cut on ordinary airline flights",
+  "significance_reason": "54% less contrail distance than flights without forecasts, 2% more fuel",
   "evidence": "self-reported",
   "outcome": "advance",
   "who": "Google Research, American Airlines and Breakthrough Energy.",
@@ -27,6 +27,12 @@
       "title": "How AI is helping airlines mitigate the climate impact of contrails (Google)",
       "url": "https://blog.google/technology/ai/ai-airlines-contrails-climate-change/",
       "kind": "primary"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Significance reason reworded to name the comparison, under updated rules. The ratings and figures are unchanged."
     }
   ]
 }

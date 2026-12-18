@@ -422,6 +422,7 @@ def build_about(site, tax):
 
 <h2>Setbacks are part of the record</h2>
 <p>When a project already listed, or one widely used or promoted, fails a trial, is withdrawn, or turns out to cause harm, it gets an entry marked as a setback. Filter by project to see its whole history, from first result to today, with its current status.</p>
+<p>Every entry also lists caveats, the limits of what was shown. A caveat is not a failure. A result is marked mixed only when something that was measured did not improve.</p>
 {table('outcomes', 'Outcome')}
 
 <h2>How each entry is rated</h2>

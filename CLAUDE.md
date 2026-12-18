@@ -43,7 +43,7 @@ File name: `data/entries/<id>.json`, where `id` is `YYYY-MM-DD-short-slug` using
 | `org_types` | Values from `taxonomy.json` `org_types`. |
 | `maturity`, `significance`, `evidence` | Ids from `taxonomy.json` (see Ratings). |
 | `outcome` | `advance`, `mixed` or `setback` (see Outcomes). |
-| `significance_reason` | Under 12 words: why this significance level. |
+| `significance_reason` | Under 12 words: what the result was compared with and how much it changed, or that there was no outside comparison. |
 | `who` | The organizations involved, one sentence. |
 | `in_short` | One or two sentences for a general reader: what changes for people or the planet. No jargon, no acronyms, no numbers beyond one simple comparison. |
 | `impact` | The measured result with its numbers and baseline. Every number must appear on a source page you opened. |
@@ -61,9 +61,19 @@ There are no project pages: filtering the feed to one project shows its whole hi
 
 ## Outcomes
 
-- `advance`: the result moves the work forward. Most entries.
-- `mixed`: some outcomes improved and others did not (for example, better detection but no change in patient outcomes).
-- `setback`: a failed or null trial, a rollout reversed or ended, harm or bias found in use, or results that did not hold up when repeated.
+The outcome says which way the result went. `caveats` say what it did not cover and how far to trust it. Nearly every entry has caveats; they never decide the outcome on their own.
+
+First decide which outcomes count: the ones the study or deployment set out to measure (its primary or pre-specified outcomes), and the one closest to the benefit the source claims. Exploratory findings, subgroup differences and minor secondary measures go in `caveats`.
+
+- `advance`: every outcome that counts improved, or held steady where that was the goal (for example, matching doctors' accuracy at lower cost). A trade-off that leaves overall performance about level, such as catching more cases with more false alarms, also counts as holding steady; describe it in `in_short` or `caveats`. Most entries.
+- `mixed`: at least one outcome that counts improved, and another that counts was measured and did not improve or got worse (for example, better clinician notes but no change in patient recovery). Also use it when the result held up in some of the main tasks, sites, tools or groups tested and failed in others, or when a measured harm rose enough to cancel part of the benefit (for example, many more false alarms for few extra cases caught).
+- `setback`: no outcome that counts improved (a failed or null trial); a rollout reversed or ended; harm or bias found in use; or results that did not hold up when repeated.
+
+The test: an outcome that was not measured is a caveat. An outcome that was measured and did not improve makes the result `mixed` or a `setback`.
+
+A follow-up entry (peer review, replication, a later version) takes the outcome of the result it reports. If the confirmed figures no longer show the gain, it is a `setback`.
+
+For `mixed` and `setback` entries, the `title` and `in_short` say what did not work, not only what did.
 
 A setback gets an entry only when the project is already on the site, or was used or promoted widely enough that readers would reasonably assume it works. This is a record of AI's real-world results, not a list of every failed product. When a setback ends a project, also update the project's `status`.
 
@@ -135,7 +145,7 @@ Stages can be skipped: a public release can go straight to `in-use`. Examples: D
 - The baseline is the best option the same people already have: never doing nothing, and never the maker's own earlier version. When the source compares only with its own earlier version, or gives no baseline, the rating is `minor`.
 - Exception: when a gain makes something practical to use for the first time (for example, real time instead of minutes per step, or running offline on a phone), it can be `moderate`, never `major`. Name what became practical in `significance_reason`. Example: OpenAI Skydive, the first computer control fast enough to steer by voice as it works.
 - Judge the outcome that was actually measured. When it is a step removed from the benefit (sign-ups rather than tests), say so in `caveats`; do not lower significance for it.
-- Reach does not raise significance; that is what maturity is for. Popularity and reactions do not either.
+- Reach does not raise significance; that is what maturity is for. Popularity and reactions do not either, and neither do the size, length or rarity of the study or the standing of the organization. `significance_reason` names what the result was compared with and how much it changed, or says there was no outside comparison.
 - Status-change entries are `minor` unless the change itself meets a higher level. Setbacks are rated by what they overturn.
 - Most entries are `moderate`. Use `major` rarely, and never for a result that only matches existing methods.
 
@@ -143,6 +153,10 @@ Stages can be skipped: a public release can go straight to `in-use`. Examples: D
 - `peer-reviewed`: published in a peer-reviewed journal.
 - `independent`: measured or checked by someone other than the builder or operator (a regulator, auditor, outside evaluator).
 - `self-reported`: only the organization that built or runs it reports the figures. Preprints count as self-reported.
+
+## Consistency
+
+Same evidence, same outcome and ratings. Judge only what the sources show, never the country, the organization, or how the result fits a story about AI, good or bad. Before finishing an entry, compare its outcome and ratings with one or two similar entries already on the site (same category and kind of result). If you rate it differently, the difference must come from the evidence, and the run's report names the case.
 
 ## Categories
 

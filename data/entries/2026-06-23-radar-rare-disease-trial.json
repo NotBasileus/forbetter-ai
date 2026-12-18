@@ -14,7 +14,7 @@
   ],
   "maturity": "tested",
   "significance": "moderate",
-  "significance_reason": "Big gain, but shown only on past cases",
+  "significance_reason": "49.4% correct versus 28.0% with web search, on past cases",
   "evidence": "self-reported",
   "outcome": "advance",
   "who": "Tsinghua University and Peking Union Medical College Hospital, with hospitals across China and partners in Singapore, Australia and the UK.",
@@ -27,6 +27,12 @@
       "title": "A specialized reasoning large language model for accelerating rare disease diagnosis (arXiv preprint)",
       "url": "https://arxiv.org/abs/2606.24510",
       "kind": "primary"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Significance reason reworded to name the comparison, under updated rules. The ratings and figures are unchanged."
     }
   ]
 }

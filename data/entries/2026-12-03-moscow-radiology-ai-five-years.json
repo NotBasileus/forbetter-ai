@@ -2,7 +2,7 @@
   "id": "2026-12-03-moscow-radiology-ai-five-years",
   "date": "2026-12-03",
   "added": "2026-12-17",
-  "title": "Five-year audit of radiology AI in public clinics: Moscow radiology AI experiment",
+  "title": "Only 11 of 72 radiology AI tasks held up over five years: Moscow radiology AI experiment",
   "project": "moscow-radiology-ai",
   "category": "health",
   "regions": [
@@ -12,8 +12,8 @@
     "public agency"
   ],
   "maturity": "at-scale",
-  "significance": "moderate",
-  "significance_reason": "Rare long-term real-world audit; few tasks proved reliable",
+  "significance": "minor",
+  "significance_reason": "Accuracy measured against reference answers, not radiologists without AI",
   "evidence": "peer-reviewed",
   "outcome": "mixed",
   "who": "The Moscow Health Care Department's Center for Diagnostics and Telemedicine, which tested tools from 39 AI developers.",
@@ -31,6 +31,12 @@
       "title": "Moscow publishes six-year study on AI adoption in Russian healthcare (Healthcare MEA)",
       "url": "https://www.healthcaremea.com/2026/12/17/moscow-publishes-six-year-study-on-ai-adoption-in-russian-healthcare/",
       "kind": "independent"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Significance lowered from moderate to minor, and the title now says what did not work, under updated rules. The study checked accuracy against reference answers, not against radiologists working without AI. A long or rare study does not raise significance. The figures are unchanged."
     }
   ]
 }

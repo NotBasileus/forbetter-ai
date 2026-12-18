@@ -16,7 +16,7 @@ Leave out routine regulatory clearances, funding, launches without results and p
 
 ## 3. Write the entries
 
-For each result: open the primary source and, where one exists, an independent report. Every number must appear on a page you opened; drop figures you cannot confirm. Skip results whose sources no longer open. Date each result by its first public appearance (often a preprint), rate it as things stood on that date, set the outcome, reuse or create its project, and set `added` to today. A later status change, such as journal publication of a preprint, is its own entry linked with `updates`, as `CLAUDE.md` describes.
+For each result: open the primary source and, where one exists, an independent report. Every number must appear on a page you opened; drop figures you cannot confirm. Skip results whose sources no longer open. Date each result by its first public appearance (often a preprint), rate it as things stood on that date, set the outcome with the test in `CLAUDE.md` "Outcomes", compare its outcome and ratings with similar entries as `CLAUDE.md` "Consistency" describes, reuse or create its project, and set `added` to today. A later status change, such as journal publication of a preprint, is its own entry linked with `updates`, as `CLAUDE.md` describes.
 
 When a project has several results in the period, add them as separate entries linked with `updates`, oldest first, so the project's history reads in order. Keep project statuses current.
 
@@ -30,4 +30,4 @@ There is no fixed number. Work through the cell's results carefully; if you run 
 
 ## 5. Report
 
-Finish with a short message: the cell worked on, how many entries were added, how many setbacks among them, and the cell's new status. If every cell is `done`, say that the backfill is complete and change nothing.
+Finish with a short message: the cell worked on, how many entries were added, how many setbacks among them, any entry rated differently from similar entries already on the site and why, and the cell's new status. If every cell is `done`, say that the backfill is complete and change nothing.

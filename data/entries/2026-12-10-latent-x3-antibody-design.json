@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-10-latent-x3-antibody-design",
+  "date": "2026-12-10",
+  "added": "2026-12-17",
+  "title": "AI-designed antibodies bind all 24 hard drug targets in lab tests: Latent-X3",
+  "project": "latent-x",
+  "category": "health",
+  "regions": [
+    "United Kingdom",
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No comparison with other design methods given",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "Latent Labs, a London and San Francisco company.",
+  "in_short": "In lab tests, an AI model designed antibodies that bound all 24 hard drug targets it was tried on, at the first attempt. Some told a cancer-linked protein apart from the normal one, which differs by a single building block.",
+  "impact": "In the company's lab tests on 24 targets left out of training, it produced binders for every target, typically from one plate of designs each, with a median best binding strength of 5.21 nM. Forty two-target antibodies built from its designs engaged both targets without further tuning.",
+  "caveats": "Company-reported and not peer reviewed, with no comparison against other design methods. All results are preclinical: safety, behavior in the body and effectiveness in animals or people are untested.",
+  "in_detail": "Validation used surface plasmon resonance, functional and cell-killing assays, and three experimental structures. Designs modulated four GPCRs and an ion channel, and antibodies against a cancer-linked KRAS variant directed T cells to kill only cells carrying it. The model is available through the company's platform; non-commercial use needs approval.",
+  "sources": [
+    {
+      "title": "Latent Labs launches Latent-X3 (Latent Labs)",
+      "url": "https://latentlabs.com/press-release/latent-labs-launches-latent-x3-a-frontier-ai-model-for-the-challenges-that-stall-drug-programs/",
+      "kind": "primary"
+    },
+    {
+      "title": "Latent-X3: lab-made binders for all 24 hard targets (BioFrontier Daily)",
+      "url": "https://biofrontierdaily.com/story/latent-x3-ai-antibody-design-labs-made-binders-all-24-hard-targets-given.html",
+      "kind": "independent"
+    }
+  ]
+}

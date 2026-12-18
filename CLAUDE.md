@@ -73,9 +73,9 @@ A setback is not a correction. A correction fixes a mistake on this site; a setb
 
 Every entry, at any maturity, must clear this bar:
 
-- a specific measured result against a named baseline, checkable on a page you opened;
+- a specific measured result, checkable on a page you opened (with no comparison point, significance is `minor`; see Ratings);
 - a benefit in one of the categories that the source itself claims;
-- notability: a peer-reviewed paper or major venue, a release people can use or download, or coverage by someone other than the maker.
+- notability: a leading journal or conference, real press coverage (not automated paper summaries), or a release people can use or download.
 
 Within that bar, Early is deliberately broad. Lab and benchmark results, preprints, open models, previews and betas all qualify, so readers can find work worth following from its first result. The ratings, not leaving things out, say how far along a result is and how far to trust it.
 

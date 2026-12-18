@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-08-28 to 2026-10-27, in two windows (2026-09-28 to 2026-10-27, then 2026-08-28 to 2026-09-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-08-01 to 2026-10-27, in three windows (2026-09-28 to 2026-10-27, 2026-08-28 to 2026-09-27, then 2026-08-01 to 2026-08-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-safety-1",
@@ -47,6 +47,21 @@
    "id": "bf-2026-safety-9",
    "query": "AI fraud scam detection OR child safety OR workplace safety results reported September 2026 percent fewer",
    "results": 10
+  },
+  {
+   "id": "bf-2026-safety-10",
+   "query": "AI safety results August 2026 crashes OR wildfire OR drowning OR fraud OR gunshot detection reduced study",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-safety-11",
+   "query": "\"August 2026\" AI camera OR detection police OR road safety OR scam prevented report numbers",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-safety-12",
+   "query": "CNET Flock cameras Roseville license plates 71% failed August 2026",
+   "results": 17
   }
  ],
  "items": [
@@ -158,6 +173,40 @@
    ],
    "outcome": "lead",
    "reason": "Publication date not shown; reports 2025 figures, so likely early 2026, before this window. Small counts; find the original report and date.",
+   "category": "safety"
+  },
+  {
+   "title": "Reducing the harm caused by distracted drivers (Victorian Auditor-General)",
+   "url": "https://www.audit.vic.gov.au/node/35432",
+   "date": "2026-06-10",
+   "found_by": [
+    "bf-2026-safety-11"
+   ],
+   "outcome": "lead",
+   "reason": "Independent audit tabled 2026-06-10 of AI phone and seatbelt cameras: 188,493 fines, but no clear road-safety effect and survey phone use unchanged. Likely mixed or setback. For the June window.",
+   "category": "safety"
+  },
+  {
+   "title": "Flock cameras misread 71% of Roseville felony-vehicle alerts (Business Insider; Gizmodo 2026-07-31)",
+   "url": "https://gizmodo.com/flock-cameras-got-the-wrong-license-plate-71-of-the-time-in-california-city-2000793483",
+   "date": "2026-07-31",
+   "found_by": [
+    "bf-2026-safety-11",
+    "bf-2026-safety-12"
+   ],
+   "outcome": "lead",
+   "reason": "First public in Business Insider in late July 2026 (slug 2026-7), before this window; setback in use (1,427 alerts, 2023 to 2024). Open the Business Insider article for the day; for the July window.",
+   "category": "safety"
+  },
+  {
+   "title": "AI safety solutions see 73% reduction in crash rates, Samsara report (FreightWaves)",
+   "url": "https://www.freightwaves.com/news/ai-safety-solutions-see-73-reduction-in-crash-rates-samsara-report",
+   "date": "2025-11-04",
+   "found_by": [
+    "bf-2026-safety-10"
+   ],
+   "outcome": "lead",
+   "reason": "2025 company report; for the 2025 backfill.",
    "category": "safety"
   }
  ]

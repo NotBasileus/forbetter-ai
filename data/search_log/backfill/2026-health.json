@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-08-28 to 2026-10-27, in two windows (2026-09-28 to 2026-10-27, then 2026-08-28 to 2026-09-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-08-01 to 2026-10-27, in three windows (2026-09-28 to 2026-10-27, 2026-08-28 to 2026-09-27, then 2026-08-01 to 2026-08-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-health-1",
@@ -126,6 +126,31 @@
   {
    "id": "bf-2026-health-25",
    "query": "AI health chatbot patients advice study harmful OR inaccurate September 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-26",
+   "query": "Mercy Aidoc faster diagnoses earlier treatment August 2026 (lead)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-health-27",
+   "query": "AI clinical trial results published August 2026 patients randomized",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-28",
+   "query": "hospital AI study August 2026 sepsis OR cancer screening OR scribe results reduced",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-29",
+   "query": "\"August 2026\" AI health study Lancet OR NEJM OR JAMA results diagnosis",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-30",
+   "query": "FDA clearance AI device August 2026 study results sensitivity",
    "results": 10
   }
  ],
@@ -472,6 +497,50 @@
    ],
    "outcome": "skipped",
    "reason": "Commentary and review; the scores are not described as AI (opinion; AI must play a named part)",
+   "category": "health"
+  },
+  {
+   "title": "Mercy and Aidoc reveal faster diagnoses and earlier treatment",
+   "url": "https://www.mercy.net/newsroom/2026-08-25/mercy-and-aidoc-reveal-faster-diagnoses-and-earlier-treatment-fo",
+   "date": "2026-08-25",
+   "found_by": [
+    "bf-2026-health-26"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-08-25-mercy-aidoc-faster-scan-results",
+   "category": "health"
+  },
+  {
+   "title": "AI support tool improved clinician decisions in real-world primary care trial (Birmingham, AI Consult)",
+   "url": "https://www.eurekalert.org/news-releases/1133583",
+   "date": "2026-06-26",
+   "found_by": [
+    "bf-2026-health-27"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-06-26-ai-consult-kenya-trial",
+   "category": "health"
+  },
+  {
+   "title": "Medical record abstraction for sepsis quality improvement using AI (UC San Diego, JAMA Netw Open)",
+   "url": "https://www.eurekalert.org/news-releases/1133658",
+   "date": "2026-06-25",
+   "found_by": [
+    "bf-2026-health-28"
+   ],
+   "outcome": "lead",
+   "reason": "Published 2026-06-25, before this window; release gives no study figures, open the paper.",
+   "category": "health"
+  },
+  {
+   "title": "Only three of 1,357 FDA-cleared AI devices tested patient outcomes (News-Medical)",
+   "url": "https://www.news-medical.net/news/20260820/Only-three-of-1357-FDA-cleared-AI-devices-tested-patient-outcomes.aspx",
+   "date": "2026-08-20",
+   "found_by": [
+    "bf-2026-health-30"
+   ],
+   "outcome": "skipped",
+   "reason": "Review of the evidence behind FDA clearances; no result for a named tool.",
    "category": "health"
   }
  ]

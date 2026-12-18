@@ -1,0 +1,32 @@
+{
+  "id": "2026-08-13-nepal-macaque-detection-trials",
+  "date": "2026-08-13",
+  "added": "2026-12-18",
+  "title": "AI cameras spotted crop-raiding monkeys in Nepal field trials: Madan Bhandari University",
+  "project": "nepal-macaque-detection",
+  "category": "food-water",
+  "regions": [
+    "Nepal"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Accuracy figure with no comparison to farmers' own watching",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "A researcher at Madan Bhandari University of Science and Technology, Nepal; a related prototype at Tribhuvan University.",
+  "in_short": "In field trials in central Nepal, a camera system with AI recognized crop-raiding monkeys and what they were doing, and sent alerts to farmers' phones.",
+  "impact": "The system, trained on more than 4,000 labeled images, detected macaques and classed their behavior with 88% accuracy across 28 field trials (developer, reported by Mongabay).",
+  "caveats": "The developer's own figure, with no comparison to guarding or other methods. No measure of crop losses or of whether alerts kept monkeys away. A related ultrasonic deterrent has not been tested on farms.",
+  "in_detail": "Cameras with small onboard computers run a detector that also labels behavior as moving, feeding or vigilant, then push phone alerts to farmers. Researchers quoted note labor shortages and macaques' ability to adapt to deterrents as limits.",
+  "sources": [
+    {
+      "title": "Nepal enlists AI to help fight against crop-raiding macaques (Mongabay)",
+      "url": "https://news.mongabay.com/short-article/2026/08/nepal-enlists-ai-to-help-fight-against-crop-raiding-macaques/",
+      "kind": "independent"
+    }
+  ]
+}

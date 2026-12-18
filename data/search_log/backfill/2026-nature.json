@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-08-28 to 2026-10-27, in two windows (2026-09-28 to 2026-10-27, then 2026-08-28 to 2026-09-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-08-01 to 2026-10-27, in three windows (2026-09-28 to 2026-10-27, 2026-08-28 to 2026-09-27, then 2026-08-01 to 2026-08-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-nature-1",
@@ -76,6 +76,26 @@
   {
    "id": "bf-2026-nature-15",
    "query": "AI coral reef OR whale OR bird migration study results September 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-16",
+   "query": "BombDetect bomb fishing Indonesia UCL (lead from earlier window)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-nature-17",
+   "query": "Thornton Washington State University SpeciesNet Journal of Applied Ecology 2026 fully automated camera trap",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-18",
+   "query": "AI conservation wildlife OR forest OR ocean results August 2026 detected protected",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-19",
+   "query": "mongabay August 2026 AI machine learning species OR deforestation study",
    "results": 10
   }
  ],
@@ -189,6 +209,72 @@
    ],
    "outcome": "lead",
    "reason": "Paper published 2026-07-14, before this window; 87.5% overlap with experts.",
+   "category": "nature"
+  },
+  {
+   "title": "AI-powered monitoring reveals widespread bomb fishing in Indonesia (UCL)",
+   "url": "https://www.ucl.ac.uk/life-sciences/news/ai-powered-monitoring-reveals-widespread-bomb-fishing-indonesia",
+   "date": "2026-08-14",
+   "found_by": [
+    "bf-2026-nature-16"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-08-14-bombdetect-indonesia-blasts",
+   "category": "nature"
+  },
+  {
+   "title": "AI cuts wildlife tracking time from months to days (WSU, SpeciesNet)",
+   "url": "https://magazine.wsu.edu/2026/08/04/quick-spot-the-animals/",
+   "date": "2026-05-07",
+   "found_by": [
+    "bf-2026-nature-17"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-05-07-speciesnet-occupancy-models",
+   "category": "nature"
+  },
+  {
+   "title": "Nepal enlists AI to help fight against crop-raiding macaques (Mongabay)",
+   "url": "https://news.mongabay.com/short-article/2026/08/nepal-enlists-ai-to-help-fight-against-crop-raiding-macaques/",
+   "date": "2026-08-13",
+   "category": "food-water",
+   "found_by": [
+    "bf-2026-nature-21"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-08-13-nepal-macaque-detection-trials"
+  },
+  {
+   "title": "From radar blobs to bird species, AI helps transform migration tracking (Mongabay, BirdFlow)",
+   "url": "https://news.mongabay.com/2026/08/from-radar-blobs-to-bird-species-ai-helps-transform-migration-tracking/",
+   "date": "2026-08-06",
+   "found_by": [
+    "bf-2026-nature-21"
+   ],
+   "outcome": "lead",
+   "reason": "Two 2026 papers (Global Ecology and Biogeography; Movement Ecology) with no dates or accuracy figures on the page; open the papers.",
+   "category": "nature"
+  },
+  {
+   "title": "Blast fishing destroys reefs. Underwater microphones can help detect it (Mongabay)",
+   "url": "https://news.mongabay.com/2026/08/blast-fishing-destroys-reefs-underwater-microphones-can-help-detect-it/",
+   "date": "2026-08-26",
+   "found_by": [
+    "bf-2026-nature-21"
+   ],
+   "outcome": "skipped",
+   "reason": "Re-reports the BombDetect study entered this run.",
+   "category": "nature"
+  },
+  {
+   "title": "How AI helps gather remote biodiversity data: interview with Microsoft's Juan Lavista Ferres (Mongabay)",
+   "url": "https://news.mongabay.com/2026/08/how-ai-helps-gather-remote-biodiversity-data-interview-with-microsofts-juan-lavista-ferres/",
+   "date": "2026-08-14",
+   "found_by": [
+    "bf-2026-nature-21"
+   ],
+   "outcome": "skipped",
+   "reason": "Interview; no new result.",
    "category": "nature"
   }
  ]

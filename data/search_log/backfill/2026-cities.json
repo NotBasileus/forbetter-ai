@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-08-28 to 2026-10-27, in two windows (2026-09-28 to 2026-10-27, then 2026-08-28 to 2026-09-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-08-01 to 2026-10-27, in three windows (2026-09-28 to 2026-10-27, 2026-08-28 to 2026-09-27, then 2026-08-01 to 2026-08-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-cities-1",
@@ -47,6 +47,21 @@
    "id": "bf-2026-cities-9",
    "query": "\"2026\" AI city government pilot results \"September\" housing OR permits OR 311 OR waste reduced percent",
    "results": 15
+  },
+  {
+   "id": "bf-2026-cities-10",
+   "query": "Cities turn to AI to speed housing permitting (lead from earlier window)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-cities-11",
+   "query": "city AI results August 2026 traffic OR transit OR potholes OR permits measured reduction",
+   "results": 19
+  },
+  {
+   "id": "bf-2026-cities-12",
+   "query": "govtech AI city pilot results August 2026",
+   "results": 18
   }
  ],
  "items": [
@@ -148,6 +163,28 @@
    ],
    "outcome": "lead",
    "reason": "Published 2026-08-21, just before this window; not opened.",
+   "category": "cities"
+  },
+  {
+   "title": "Cities turn to AI to speed housing permitting (Stateline)",
+   "url": "https://stateline.org/?p=18249",
+   "date": "2026-08-20",
+   "found_by": [
+    "bf-2026-cities-10"
+   ],
+   "outcome": "skipped",
+   "reason": "Re-reports earlier results (Honolulu CivCheck, already a lead dated 2026-07-01; Seattle pilot study of June 2026); Louisville figure is a projection.",
+   "category": "cities"
+  },
+  {
+   "title": "Seattle CivCheck permit screening pilot study (Seattle innovation hub)",
+   "url": "https://buildingconnections.seattle.gov/2026/06/17/can-ai-speed-construction-permitting-in-seattle-what-we-learned-from-testing-automated-application-screening/",
+   "date": "2026-06-17",
+   "found_by": [
+    "bf-2026-cities-10"
+   ],
+   "outcome": "lead",
+   "reason": "June 2026 city pilot: 87% and 92% accuracy, about 50% faster intake review; for the June window.",
    "category": "cities"
   }
  ]

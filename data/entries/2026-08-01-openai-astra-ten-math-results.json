@@ -1,0 +1,42 @@
+{
+  "id": "2026-08-01-openai-astra-ten-math-results",
+  "date": "2026-08-01",
+  "added": "2026-12-18",
+  "title": "Unreleased AI model posts machine-checked proofs for ten open problems: OpenAI",
+  "project": "openai-astra-math",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "major",
+  "significance_reason": "Claimed resolutions of long-open problems; no peer review yet",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "OpenAI, using an internal version of its unreleased Astra model.",
+  "in_short": "OpenAI published proofs, written by an unreleased AI model, for ten long-open problems in mathematics and computer science, including three Erdős problems. Each comes with a proof-checking certificate, but none has been through peer review.",
+  "impact": "Ten results that OpenAI says resolve or substantially advance long-standing open problems, including Erdős problems 146, 180 and 183. Each argument has a Lean certificate posted on GitHub; the tokens to find the solutions cost roughly $2,000 at API rates (OpenAI). SiliconANGLE reports a 249-page manuscript collection.",
+  "caveats": "Only OpenAI vouches for the results; no outside checkers are named and none of the ten is peer-reviewed. Lean confirms a proof compiles, not that the formal statement matches the open problem. The model is unreleased.",
+  "in_detail": "An internal Astra version generated the arguments; humans and the same model prepared them as manuscripts, and the model formalized each in Lean 4. Areas span group theory, Ehrhart theory, extremal and Ramsey-type combinatorics, sphere packing and codes, and complexity lower bounds. This came before the larger October release of manuscripts from an internal model.",
+  "sources": [
+    {
+      "title": "Ten advances in mathematics and theoretical computer science (OpenAI)",
+      "url": "https://openai.com/index/ten-advances-in-mathematics/",
+      "kind": "primary"
+    },
+    {
+      "title": "OpenAI's Astra solves 10 long-open math problems, publishes proofs (SiliconANGLE)",
+      "url": "https://siliconangle.com/2026/08/02/openais-astra-solves-10-long-open-math-problems-publishes-proofs/",
+      "kind": "independent"
+    },
+    {
+      "title": "Why the legendary Erdős problems are falling to AI (Quanta Magazine)",
+      "url": "https://quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803",
+      "kind": "independent"
+    }
+  ]
+}

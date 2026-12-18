@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-08-28 to 2026-10-27, in two windows (2026-09-28 to 2026-10-27, then 2026-08-28 to 2026-09-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-08-01 to 2026-10-27, in three windows (2026-09-28 to 2026-10-27, 2026-08-28 to 2026-09-27, then 2026-08-01 to 2026-08-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-weather-1",
@@ -57,6 +57,21 @@
    "id": "bf-2026-weather-11",
    "query": "Google DeepMind hurricane model 2026 season verification NHC",
    "results": 14
+  },
+  {
+   "id": "bf-2026-weather-12",
+   "query": "AI weather forecast OR flood warning OR wildfire detection results August 2026",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-weather-13",
+   "query": "AI hurricane OR typhoon OR monsoon forecast performed August 2026 Erin OR storm verification",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-14",
+   "query": "DeepMind cyclone model preprint arXiv 2025 \"Functional Generative Network\" tropical cyclone track intensity Weather Lab",
+   "results": 10
   }
  ],
  "items": [
@@ -148,6 +163,51 @@
    ],
    "outcome": "entry",
    "entry_id": "2026-09-10-deepmind-cyclone-season-verification"
+  },
+  {
+   "title": "WeatherNext AI model achieves breakthrough in forecasting cyclones (Google DeepMind, Nature)",
+   "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
+   "date": "2026-08-06",
+   "found_by": [
+    "bf-2026-weather-12",
+    "bf-2026-weather-13"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-08-06-weathernext-cyclones-nature",
+   "category": "weather"
+  },
+  {
+   "title": "Possible earlier preprint of the DeepMind cyclone model (2025)",
+   "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
+   "date": "2025-06-01",
+   "found_by": [
+    "bf-2026-weather-14"
+   ],
+   "outcome": "lead",
+   "reason": "Search did not confirm a preprint; if one exists from the 2025 Weather Lab launch, add it in the 2025 backfill and treat the Nature paper as its status change.",
+   "category": "weather"
+  },
+  {
+   "title": "Solving societal challenges through AI-powered weather forecasting (Weathernews)",
+   "url": "https://global.weathernews.com/blog/article-20260080701/",
+   "date": "2026-08-07",
+   "found_by": [
+    "bf-2026-weather-12"
+   ],
+   "outcome": "entry",
+   "category": "weather",
+   "entry_id": "2026-08-07-weathernews-wildfire-detection"
+  },
+  {
+   "title": "Google's AI hurricane model impresses in first real-time test with Hurricane Erin (CBS Miami)",
+   "url": "https://www.cbsnews.com/miami/news/google-ai-hurricane-forecast-model-hurricane-erin-performance",
+   "date": "2025-08-26",
+   "found_by": [
+    "bf-2026-weather-13"
+   ],
+   "outcome": "lead",
+   "reason": "2025 result; for the 2025 backfill.",
+   "category": "weather"
   }
  ]
 }

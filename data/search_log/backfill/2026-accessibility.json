@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2026-09-28 to 2026-10-27 (backfill of the weeks before the earlier sweeps, which start 2026-10-28)",
+ "searches": [
+  {
+   "id": "bf-2026-accessibility-1",
+   "query": "AI helped blind OR deaf people results October 2026",
+   "results": 15
+  },
+  {
+   "id": "bf-2026-accessibility-2",
+   "query": "AI translation low-resource languages speech recognition release results October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-accessibility-3",
+   "query": "AI sign language OR captions OR speech disability study accessibility September October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-accessibility-4",
+   "query": "brain-computer interface AI speech paralysis results October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-accessibility-5",
+   "query": "\"Say It My Way\" conversational visual question answering blind users Be My AI",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-accessibility-6",
+   "query": "disability organization tested AI tool findings report October 2026",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-accessibility-7",
+   "query": "AI interpreter OR translation used in hospitals OR courts OR schools results 2026 October",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-accessibility-8",
+   "query": "Be My Eyes OR Seeing AI OR Envision OR Gemini Live accessibility users results news October 2026",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-accessibility-9",
+   "query": "AI voice speech impaired OR dysarthria OR ALS users new tool study results 2026 October",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-accessibility-10",
+   "query": "African OR Indian languages AI model community evaluation results released September October 2026",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "AudioEye: all 15 sites built by five AI coding tools failed WCAG Level A",
+   "url": "https://www.hawaiitribune-herald.com/syndicated/study-ai-coding-tools-do-not-write-accessible-code",
+   "date": "2026-10-13",
+   "found_by": [
+    "bf-2026-accessibility-6"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-10-13-audioeye-ai-coding-tools-inaccessible",
+   "category": "accessibility"
+  },
+  {
+   "title": "Say It My Way: 11 blind users try Be My AI in daily life (UMD; Digital Trends 2026-10-23)",
+   "url": "https://digitaltrends.com/cool-tech/ai-apps-blind-users-umd-study",
+   "date": "2026-02-18",
+   "found_by": [
+    "bf-2026-accessibility-1",
+    "bf-2026-accessibility-5"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (blind users testing a tool in their own lives), but first public as arXiv 2602.16930 in February 2026; the October coverage re-reports it. For the 2026 accessibility backfill: open the preprint for its date.",
+   "category": "accessibility"
+  },
+  {
+   "title": "Cornell VisionPal diary study: 56.6% of follow-up queries correct, 22.2% false (CHI 2026)",
+   "url": "https://news.cornell.edu/node/332835",
+   "date": "2026-04-16",
+   "found_by": [
+    "bf-2026-accessibility-1"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (20 blind and low-vision users, mixed), but dated April 2026; check for an earlier preprint, for the 2026 accessibility backfill.",
+   "category": "accessibility"
+  },
+  {
+   "title": "Google Guided Vision in Gemini Live for blind and low-vision users",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/guided-vision-gemini-live/",
+   "date": "2026-10-01",
+   "found_by": [
+    "bf-2026-accessibility-8"
+   ],
+   "outcome": "skipped",
+   "reason": "Release with no reported result; the only figure is the number of testers who helped refine it (A release counts when there is a reported result)",
+   "category": "accessibility"
+  },
+  {
+   "title": "Azure AI Speech LLM 09-2026 adds 25 languages, up to 25% lower token error rate",
+   "url": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-09-2026",
+   "date": "2026-10-26",
+   "found_by": [
+    "bf-2026-accessibility-2"
+   ],
+   "outcome": "skipped",
+   "reason": "General-purpose business speech service; the source describes no benefit in a category (General-purpose models qualify only when the source describes such a benefit), and gains are up-to figures",
+   "category": "accessibility"
+  },
+  {
+   "title": "UW autoethnography of AI tools for accessibility (ASSETS 2023)",
+   "url": "https://www.washington.edu/news/?p=83374",
+   "date": "2023-10-22",
+   "found_by": [
+    "bf-2026-accessibility-6"
+   ],
+   "outcome": "skipped",
+   "reason": "Dated 2023, before the site's 2020 onward range only by scope of this window; no figures. Leave for the 2023 backfill to judge",
+   "category": "accessibility"
+  },
+  {
+   "title": "AFB AI Quagmire and Innovation for Access reports",
+   "url": "https://afb.org/research-and-initiatives/research/summaries/ai-quagmire",
+   "date": "2026-03-01",
+   "found_by": [
+    "bf-2026-accessibility-1",
+    "bf-2026-accessibility-6"
+   ],
+   "outcome": "lead",
+   "reason": "Not opened; reports by a blindness organization (dated March and August 2026) may hold user-tested results. Check for measured findings in the 2026 accessibility backfill.",
+   "category": "accessibility"
+  }
+ ]
+}

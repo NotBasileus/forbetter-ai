@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2026-09-28 to 2026-10-27 (backfill of the weeks before the earlier sweeps, which start 2026-10-28)",
+ "searches": [
+  {
+   "id": "bf-2026-food-water-1",
+   "query": "AI helped farmers yields income results October 2026",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-food-water-2",
+   "query": "AI water leaks utility detected saved water results 2026 October",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-food-water-3",
+   "query": "WeedNet weed species classification Nature Communications 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-4",
+   "query": "AI crop disease OR pest detection app farmers study September October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-5",
+   "query": "\"October 2026\" AI irrigation OR water utility OR fisheries results percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-6",
+   "query": "smallholder farmers chatbot advice study results 2026 Kenya OR India OR Nigeria randomized",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-7",
+   "query": "AI food safety OR food bank OR hunger aid targeting results October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-8",
+   "query": "AI livestock OR dairy OR aquaculture farm results study published October 2026",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "WeedNet: 91% accuracy across 1,593 weed species (arXiv 2025-05-25; Nature Communications 2026-09-30)",
+   "url": "https://arxiv.org/abs/2505.18930",
+   "date": "2025-05-25",
+   "found_by": [
+    "bf-2026-food-water-3"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies as a benchmark result (early, method none). Preprint 2025-05-25 confirmed; the Nature Communications page (2026-09-30, inside this window) would not open, so the journal date and figures are unconfirmed. Open it and enter both, the journal version linked with updates.",
+   "category": "food-water"
+  },
+  {
+   "title": "FarmerChat (Digital Green) passes one million users; 60% of active users acted on advice",
+   "url": "https://thebetterindia.com/farming/farmerchat-ai-app-for-farmers-crop-disease-detection-agriculture-better-harvest-increased-income-12519075",
+   "date": "2026-09-14",
+   "found_by": [
+    "bf-2026-food-water-4"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (use and user-reported results, minor), but dated 2026-09-14, before this window; find the 60 Decibels study and check the Kenya RCT registered as AEA 17035 for results.",
+   "category": "food-water"
+  },
+  {
+   "title": "Rice farmers AI advisor RCT (Philippines, India)",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7572761",
+   "date": "2026-10-07",
+   "found_by": [
+    "bf-2026-food-water-1",
+    "bf-2026-food-water-6"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-10-07-ai-rice-advisor-rct",
+   "category": "food-water"
+  },
+  {
+   "title": "WFP Enterprise Deduplication Service saves $431,000 in Mali pilot",
+   "url": "https://www.wfp.org/stories/every-meal-counts-how-wfp-using-ai-reach-more-people-faster",
+   "date": "2026-05-19",
+   "found_by": [
+    "bf-2026-food-water-7"
+   ],
+   "outcome": "skipped",
+   "reason": "Already in data/leads.json (public-services); outside this window",
+   "category": "food-water"
+  },
+  {
+   "title": "UMD SoyAI soybean disease diagnosis tool",
+   "url": "https://agnr.umd.edu/news/soyai-puts-instant-diagnostic-power-soybean-farmers-hands",
+   "date": "2026-08-05",
+   "found_by": [
+    "bf-2026-food-water-4"
+   ],
+   "outcome": "skipped",
+   "reason": "Launch with no measured accuracy or farmer result (announcement with no reported result)",
+   "category": "food-water"
+  },
+  {
+   "title": "Agentic AI and the water sector (Water Online)",
+   "url": "https://www.wateronline.com/doc/agentic-ai-takes-the-next-step-in-addressing-the-water-sector-s-challenges-0001",
+   "date": "2026-10-15",
+   "found_by": [
+    "bf-2026-food-water-5"
+   ],
+   "outcome": "skipped",
+   "reason": "Not opened; title describes an industry outlook piece, not a result (opinion)",
+   "category": "food-water"
+  }
+ ]
+}

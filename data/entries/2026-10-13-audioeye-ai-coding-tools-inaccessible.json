@@ -1,0 +1,32 @@
+{
+  "id": "2026-10-13-audioeye-ai-coding-tools-inaccessible",
+  "date": "2026-10-13",
+  "added": "2026-12-18",
+  "title": "AI coding tools built sites that all failed basic accessibility tests: AudioEye study",
+  "project": "ai-coding-tools-web-accessibility",
+  "category": "accessibility",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Failures shown; typical issue count near ordinary websites",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "setback",
+  "who": "AudioEye, an accessibility company, testing AI coding tools from OpenAI, Anthropic, Google, xAI and Lovable.",
+  "in_short": "When five popular AI coding tools were asked to build accessible websites, every one of the 15 sites failed the most basic accessibility level. Many had problems that would stop a disabled visitor from finishing a task.",
+  "impact": "Five AI coding tools each built a news site, a store and a financial site to the WCAG 2.2 AA standard; all 15 sites failed WCAG Level A. Tests found 306 distinct issues occurring more than 59,000 times, an average of 55 issues per page (174 on store pages), against 62 per page in AudioEye's 2026 index of existing websites. A third of issues block a task outright, and 13 of 15 sites had at least one (AudioEye).",
+  "caveats": "Published by AudioEye, which sells accessibility services, through a syndication service; it is separate from the tool makers but not neutral. Products, model versions, prompts and test methods are not given. The comparison index covers other websites, not the same sites built by people, so AI-built pages were not shown worse than usual. Tested by automated and expert review, not by disabled users.",
+  "in_detail": "Each tool got the same brief for three site types with an explicit WCAG 2.2 Level AA requirement, giving 15 generated sites. Pages were audited for conformance issues and for issues that block task completion. The result counts conformance failures with no matched human-built comparison.",
+  "sources": [
+    {
+      "title": "Study: AI coding tools do not write accessible code (AudioEye, via Stacker, Hawaii Tribune-Herald)",
+      "url": "https://www.hawaiitribune-herald.com/syndicated/study-ai-coding-tools-do-not-write-accessible-code",
+      "kind": "primary"
+    }
+  ]
+}

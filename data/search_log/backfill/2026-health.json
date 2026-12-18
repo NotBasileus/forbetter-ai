@@ -1,0 +1,311 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2026-09-28 to 2026-10-27 (backfill of the weeks before the earlier sweeps, which start 2026-10-28)",
+ "searches": [
+  {
+   "id": "bf-2026-health-1",
+   "query": "AI helped doctors patients study results October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-2",
+   "query": "AI randomized trial patients outcomes published October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-3",
+   "query": "AI cancer screening study detected more cancers 2026 October",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-4",
+   "query": "AI scribe study clinicians burnout results October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-5",
+   "query": "\"October 2026\" artificial intelligence study hospital reduced deaths OR readmissions",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-6",
+   "query": "AI tool doctors study news October 2026 [statnews.com]",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-health-7",
+   "query": "AI model patients study 2026-10 [news-medical.net]",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-8",
+   "query": "artificial intelligence trial results announced October 2026 hospital patients fewer (extended)",
+   "results": 9
+  },
+  {
+   "id": "bf-2026-health-9",
+   "query": "MAI-DxO Science paper published Microsoft diagnostic orchestrator 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-10",
+   "query": "AI sepsis OR stroke OR heart detection hospital rollout results \"October 2026\"",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-11",
+   "query": "AI chatbot mental health trial results 2026 September October",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-12",
+   "query": "AI tool failed trial no benefit patients study 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-13",
+   "query": "FDA clears AI device October 2026 study showed",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-14",
+   "query": "AI breast cancer screening results published September 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-15",
+   "query": "AI drug candidate trial results announced October 2026 phase",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-16",
+   "query": "NHS AI pilot results waiting times cut October 2026",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-health-17",
+   "query": "AI tuberculosis OR malaria OR maternal health Africa India results 2026 October",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-18",
+   "query": "\"The Signal\" biohealth edition October 2026",
+   "results": 16
+  }
+ ],
+ "items": [
+  {
+   "title": "MAI-DxO sequential diagnosis preprint (Microsoft AI)",
+   "url": "https://arxiv.org/abs/2506.22405",
+   "date": "2025-06-27",
+   "found_by": [
+    "bf-2026-health-9"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-06-27-mai-dxo-sequential-diagnosis",
+   "category": "health"
+  },
+  {
+   "title": "MAI-DxO published in Science; 83% vs 36% for generalists with references",
+   "url": "https://techcrunch.com/2026/10/22/microsofts-mustafa-suleyman-says-its-ai-outperforms-doctors-on-hard-cases-as-he-chases-medical-superintelligence/",
+   "date": "2026-10-22",
+   "found_by": [
+    "bf-2026-health-8",
+    "bf-2026-health-9"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-10-22-mai-dxo-science",
+   "category": "health"
+  },
+  {
+   "title": "Xaira de novo antibodies XA-1 and XA-4",
+   "url": "https://www.xaira.com/news/de-novo-design-of-progressable-antibodies-to-therapeutic-targets",
+   "date": "2026-10-02",
+   "found_by": [
+    "bf-2026-health-18"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-10-02-xaira-de-novo-antibodies",
+   "category": "health"
+  },
+  {
+   "title": "AMIE primary care study in The Lancet",
+   "url": "https://blog.google/innovation-and-ai/technology/health/amie-clinical-study-lancet/",
+   "date": "2026-10-08",
+   "found_by": [
+    "bf-2026-health-1",
+    "bf-2026-health-2"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-10-08-amie-lancet",
+   "category": "health"
+  },
+  {
+   "title": "Penn Medicine Percival flags hidden disease in routine CT scans (npj Digital Medicine)",
+   "url": "https://www.news-medical.net/news/20261020/New-AI-model-detects-hidden-diseases-in-routine-CT-scans.aspx",
+   "date": "2026-10-20",
+   "found_by": [
+    "bf-2026-health-7"
+   ],
+   "outcome": "lead",
+   "reason": "In window and qualifies (lab result on past records), but the opened page gives no figures; open the npj paper (DOI 10.1038/s41746-026-03257-2) for accuracy against TotalSegmentator.",
+   "category": "health"
+  },
+  {
+   "title": "AI study of 101,000 patients links brown fat to heart and mental health",
+   "url": "https://www.news-medical.net/news/20261015/AI-study-of-101000-patients-links-brown-fat-to-heart-and-mental-health.aspx",
+   "date": "2026-10-15",
+   "found_by": [
+    "bf-2026-health-7"
+   ],
+   "outcome": "skipped",
+   "reason": "AI used as a measuring tool in an association study; no result of the AI for people (What qualifies)",
+   "category": "health"
+  },
+  {
+   "title": "Rosie generative AI chatbot did not improve postpartum anxiety or depression (JAMA Network Open RCT)",
+   "url": "https://www.ajmc.com/view/generative-ai-chatbot-shows-no-postpartum-mental-health-benefit",
+   "date": "2026-11-01",
+   "found_by": [
+    "bf-2026-health-11"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifying setback (400-participant RCT, null primary outcomes), but published in the November 2026 issue, after this window; confirm the online date and enter it.",
+   "category": "health"
+  },
+  {
+   "title": "SimBioSys TumorSight Risk FDA clearance for breast cancer recurrence risk",
+   "url": "https://www.fox13news.com/news/fda-clears-use-ai-tool-designed-predict-whether-breast-cancer-will-recur",
+   "date": "2026-10-16",
+   "found_by": [
+    "bf-2026-health-13"
+   ],
+   "outcome": "skipped",
+   "reason": "Clearance with no reported result on the opened page (Past results: a clearance qualifies only with a reported result)",
+   "category": "health"
+  },
+  {
+   "title": "Health journalism roundup: Cedars-Sinai PE model, City of Hope complications tool",
+   "url": "https://healthjournalism.org/blog/2026/10/ai-tools-show-promise-in-hospitals-but-experts-say-integration-is-key/",
+   "date": "2026-10-28",
+   "found_by": [
+    "bf-2026-health-10"
+   ],
+   "outcome": "skipped",
+   "reason": "Figures are quoted from clinicians with no study, period or primary source; dated Oct 28, covered by the earlier sweep window",
+   "category": "health"
+  },
+  {
+   "title": "Singapore MR-AI missed-referral system, sevenfold rise in detection (npj Digital Medicine)",
+   "url": "https://www.nature.com/articles/s41746-026-03444-1",
+   "date": "2026-10-30",
+   "found_by": [
+    "followed"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (deployment across seven clinics with a measured comparison) but dated Oct 30, after this window; open the paper and enter it.",
+   "category": "health"
+  },
+  {
+   "title": "recruIT and KAS+ trial recruitment systems show no enrolment change (npj Digital Medicine)",
+   "url": "https://www.nature.com/articles/s41746-026-03366-y",
+   "date": "2026-10-30",
+   "found_by": [
+    "followed"
+   ],
+   "outcome": "skipped",
+   "reason": "Source describes IT-supported screening tools, not AI (What qualifies: AI must play a named part)",
+   "category": "health"
+  },
+  {
+   "title": "GEMINI study: Mia AI raises breast cancer detection 10.4% in NHS Grampian (Nature Cancer)",
+   "url": "https://www.gla.ac.uk/news/headline_1254128_en.html",
+   "date": "2026-03-13",
+   "found_by": [
+    "bf-2026-health-3"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies but first public 2026-03-13, outside this window; for the 2026 health backfill. Check for an earlier preprint.",
+   "category": "health"
+  },
+  {
+   "title": "Google AI in NHS breast screening, two Nature Cancer papers (Imperial College London)",
+   "url": "https://www.imperial.ac.uk/news/articles/global-health-innovation/2026/new-research-conducted-using-google-ai-can-match-or-exceed-radiologists-in-detecting-cancer-in-breast-scans-/",
+   "date": "2026-01-01",
+   "found_by": [
+    "bf-2026-health-3",
+    "bf-2026-health-14"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies, but the opened page gives no date; outside or unconfirmed for this window. Confirm the publication date for the 2026 health backfill.",
+   "category": "health"
+  },
+  {
+   "title": "Roche Pharma Day: 40% of pipeline decisions had an AI contribution",
+   "url": "https://stockanalysis.com/quote/swx/ROP/transcripts/734579-pharma-day-2026/",
+   "date": "2026-09-28",
+   "found_by": [
+    "bf-2026-health-18"
+   ],
+   "outcome": "skipped",
+   "reason": "Investor presentation; a count of use with a company self-rating, no measured result (Use is not benefit; survey-like)",
+   "category": "health"
+  },
+  {
+   "title": "PHTI 2026 State of Digital Health Purchasing survey",
+   "url": "https://www.phti.org/research-insight/2026-state-of-digital-health-purchasing/",
+   "date": "2026-09-29",
+   "found_by": [
+    "bf-2026-health-18"
+   ],
+   "outcome": "skipped",
+   "reason": "Survey of purchasers about adoption; opinions, not results (Whose word it is)",
+   "category": "health"
+  },
+  {
+   "title": "Isomorphic Labs scrutiny (STAT)",
+   "url": "https://www.statnews.com/2026/10/19/can-isomorphic-labs-revolutionize-drugmaking/",
+   "date": "2026-10-19",
+   "found_by": [
+    "bf-2026-health-18"
+   ],
+   "outcome": "skipped",
+   "reason": "Critique with no measured result for a tool in use (opinion piece)",
+   "category": "health"
+  },
+  {
+   "title": "Rentosertib Phase 3 GENESIS-IPF-3 starts",
+   "url": "https://clinicaltrials.gov/study/NCT07687459",
+   "date": "2026-09-09",
+   "found_by": [
+    "bf-2026-health-18"
+   ],
+   "outcome": "skipped",
+   "reason": "Trial start with no result (announcement); project already on site",
+   "category": "health"
+  },
+  {
+   "title": "EHR developer AI risk disclosure audit (npj Digital Medicine)",
+   "url": "https://www.nature.com/articles/s41746-026-03152-w",
+   "date": "2026-10-14",
+   "found_by": [
+    "bf-2026-health-18"
+   ],
+   "outcome": "skipped",
+   "reason": "Audit of vendor disclosure documents, not a result of AI for people",
+   "category": "health"
+  },
+  {
+   "title": "AI-designed drugs Phase I success rates (2minutemedicine)",
+   "url": "https://2minutemedicine.com/ai-designed-drugs-hit-90-phase-i-success-rate-in-trials",
+   "date": "2026-10-12",
+   "found_by": [
+    "bf-2026-health-15"
+   ],
+   "outcome": "skipped",
+   "reason": "Not opened; the title describes an aggregate analysis across many AI-designed drugs, not one result",
+   "category": "health"
+  }
+ ]
+}

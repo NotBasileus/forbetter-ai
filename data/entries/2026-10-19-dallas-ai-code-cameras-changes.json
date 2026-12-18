@@ -1,0 +1,38 @@
+{
+  "id": "2026-10-19-dallas-ai-code-cameras-changes",
+  "date": "2026-10-19",
+  "added": "2026-12-18",
+  "title": "AI trash-truck cameras flagged homes, raised privacy and fairness worries: Dallas",
+  "project": "dallas-city-detect-code-cameras",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Local program changed after reported harms; not widely relied on",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "setback",
+  "who": "The City of Dallas and its contractor City Detect; reported by NBC 5 and The Dallas Morning News.",
+  "in_short": "AI cameras on Dallas trash trucks flagged thousands of homes for code problems, mostly in southern Dallas, but led to few citations. After news reports on privacy and confusing notices, the city changed how the program works.",
+  "impact": "In about four months the cameras photographed more than 20,000 possible code concerns, about 13,800 in southern Dallas, leading to 57 citations at 34 properties (Dallas Morning News analysis of city data). NBC 5 found that more than 3,000 homeowners got courtesy notices, some of which residents found threatening, and that blurred images still showed people's bodies and clothing. The city then announced changes.",
+  "caveats": "No accuracy or false-flag rate has been published, so it is not known how many flags were wrong. The harms are as reported by journalists and residents, not measured in a formal evaluation. The program continues, with council oversight planned.",
+  "in_detail": "Still cameras on 50 brush and bulky-waste trucks photograph public streets, and software scores properties for possible violations such as debris, structures and graffiti. The contract is three years at $2.56 million. Reporting by two news outlets examined city data and resident experiences, On 19 October the city said whole bodies would be blurred, notices softened, repair-help links added and the term blight score dropped.",
+  "sources": [
+    {
+      "title": "Dallas makes changes to AI camera code enforcement program following NBC 5 investigation (NBC DFW)",
+      "url": "https://www.nbcdfw.com/investigations/dallas-makes-changes-to-ai-camera-code-enforcement-program-following-nbc-5-investigation/4093127/?noamp=mobile",
+      "kind": "independent"
+    },
+    {
+      "title": "AI flagged 20,000 code violations in Dallas; only 57 were cited (Dallas Morning News, via GovTech)",
+      "url": "https://www.govtech.com/artificial-intelligence/ai-flagged-20-000-code-violations-in-dallas-only-57-were-cited",
+      "kind": "independent"
+    }
+  ]
+}

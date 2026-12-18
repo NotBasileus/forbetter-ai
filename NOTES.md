@@ -46,5 +46,13 @@ Judgement calls to revisit if anyone questions them:
 Records and process:
 - **First runs on the new rules:** read tonight's collector report (it now names its model and should work through all 8 leads), and check the December 28 twice-monthly check, the first without a roundup issue.
 
+Questions from the first backfill window (Sep 28 to Oct 27, 2026; PR 8; about 9% of the credit):
+- **Pure math and science results on the significance scale.** OpenAI's math release was rated `major` as newly possible (problems open for decades), though outside checks were pending and pure math has no wellbeing outcome. Decide whether such results can be major, and whether unverified claims should wait for verification.
+- **Mixed targets in one result.** Xaira's antibodies were rated `moderate`: one target was newly possible, the other only faster. Confirm that a result with several targets is rated on the typical one.
+- **Results found outside the window.** CLAUDE.md says date never excludes a result, but the run logged out-of-window finds as `lead` to keep to one window. Decide whether windowed backfill runs should write them or carry them over.
+- **Biology design results.** SynthID Bio (2026-09-30) was held back as a lead, given the model-switch risk with biology design material. Decide how backfill runs should handle these (for example, summary pages only, or a separate run).
+- **Search minimum.** `prompts/backfill.md` asks for 10 searches per cell, written for a whole year; seven categories got 6 to 8 for one month. Set a minimum for month windows.
+- **Figures from press coverage.** Two entries (MAI-DxO in Science, the Stanford methane test) take figures from coverage because the journal pages would not open. Decide whether that is enough, or whether such entries should wait as leads.
+
 Questions for automating (raised 2026-12-18 while clearing the items above):
 - **Changing an id.** `CLAUDE.md` says never change an id, but `build.py` requires the id to start with the date, so a wrong date cannot be fixed without one. The owner decided (2026-12-18) that the id follows the corrected date, as it would in an automated run; Mollie Chopper's id was changed this way. `CLAUDE.md` now says so: when a correction changes `date`, the `id` changes with it and the correction names the old id.

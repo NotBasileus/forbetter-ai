@@ -1,0 +1,35 @@
+{
+  "id": "2026-10-14-stanford-methane-satellite-blind-test",
+  "date": "2026-10-14",
+  "added": "2026-12-18",
+  "title": "AI methods behind most false methane alarms in blind satellite test: Stanford study",
+  "project": "ai-methane-land-satellites",
+  "category": "climate",
+  "regions": [
+    "United States",
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Setback for one kind of method; not one widely relied on",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "Stanford University researchers, with 15 analysis teams in nine countries working on data from 11 government, nonprofit and commercial satellites.",
+  "in_short": "In a year-long blind test with hundreds of staged methane releases, most false alarms came from commercial teams applying AI to images from general land-mapping satellites. Dedicated methane satellites performed far better.",
+  "impact": "Researchers timed 481 controlled methane releases in Arizona during 2025 to satellite passes, plus 265 passes with no release to test for false alarms. On clear days, dedicated methane sensors detected 92 to 100% of test plumes, repurposed instruments 62 to 88%, and general land scanners 29 to 37%. Of all false positives, 79% came from commercial teams using AI methods on data from government land-scanning satellites (Stanford report of the Nature paper).",
+  "caveats": "The opened page reports false alarms for AI methods as a share of all false alarms, not their own false-alarm rate, and does not compare AI and non-AI analysis on the same satellite data. One test site in Arizona. Dedicated sensors also struggled under clouds. The teams using AI are not named on the opened page.",
+  "in_detail": "A single-blind controlled-release experiment: teams received satellite images without knowing when or how much methane was released, and the 265 no-release passes measured false positives. The study compares detection by instrument class rather than by analysis method, apart from the attribution of false positives. It was published in Nature on 14 October 2026.",
+  "sources": [
+    {
+      "title": "Satellites put to the test on methane emissions (Stanford Report)",
+      "url": "https://news.stanford.edu/stories/2026/10/satellites-methane-emissions-test",
+      "kind": "primary"
+    }
+  ]
+}

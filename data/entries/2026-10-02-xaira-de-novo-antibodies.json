@@ -1,0 +1,32 @@
+{
+  "id": "2026-10-02-xaira-de-novo-antibodies",
+  "date": "2026-10-02",
+  "added": "2026-12-18",
+  "title": "AI-designed antibodies bind a target where usual methods found none: Xaira",
+  "project": "xaira-x-design",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Binders for one target conventional screening failed on; other target faster only",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Xaira Therapeutics.",
+  "in_short": "In lab tests, antibodies designed from scratch by AI bound two drug targets, including one where standard screening and animal immunization had produced nothing usable.",
+  "impact": "For a cancer target, 18 of 182 designs (about 10%) were confirmed binders, and a lead came about 7 weeks after DNA synthesis. For a cell receptor that a two-campaign library screen and a llama immunization had failed on, 7 binders came from 92 selected hits, 6 of them confirmed inhibitors (Xaira post).",
+  "caveats": "Company post, not peer reviewed, with no preprint. Lab results only: no animal or human testing. Two targets, so the typical gain is unclear; for the first target the gain is speed over usual hit-to-lead work, which the post states but does not measure side by side.",
+  "in_detail": "Xaira reports de novo design of single-domain antibodies with its X-Design Vega model against a known oncology epitope and against a G protein-coupled receptor. The receptor result is compared with a naive library screen and an immunization campaign run on the same target. Both programs are preclinical.",
+  "sources": [
+    {
+      "title": "De novo design of progressable antibodies to therapeutic targets (Xaira)",
+      "url": "https://www.xaira.com/news/de-novo-design-of-progressable-antibodies-to-therapeutic-targets",
+      "kind": "primary"
+    }
+  ]
+}

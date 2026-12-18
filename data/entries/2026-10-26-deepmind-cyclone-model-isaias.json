@@ -1,0 +1,33 @@
+{
+  "id": "2026-10-26-deepmind-cyclone-model-isaias",
+  "date": "2026-10-26",
+  "added": "2026-12-18",
+  "title": "AI model led on Hurricane Isaias track but not intensity: Google DeepMind",
+  "project": "deepmind-weather-lab-cyclones",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "One storm, judged without published error figures",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Google DeepMind, with forecasters at the US National Hurricane Center and outside hurricane researchers.",
+  "in_short": "During Hurricane Isaias in early October, Google DeepMind's AI model picked the Florida Panhandle landfall while standard models first pointed to Louisiana. It did worse than the hurricane center's blended forecast on storm strength.",
+  "impact": "Physics-based models initially sent Isaias west toward southeastern Louisiana, while the AI model forecast a western Florida Panhandle landfall; the storm came ashore near Destin, Florida, as a Category 2 hurricane. On intensity, the AI model did not match the National Hurricane Center's blended forecast (NPR report).",
+  "caveats": "Judgments from outside hurricane researchers and the hurricane center's director, quoted by NPR; no track or intensity error figures for the season were published on the opened page. One storm. Google did not respond to NPR.",
+  "in_detail": "The National Hurricane Center uses the DeepMind model alongside physics-based models and its own consensus blend, and gives feedback to the developers. NPR reports the comparison for Isaias qualitatively: better track guidance, weaker intensity guidance. Formal season verification was not yet out.",
+  "sources": [
+    {
+      "title": "How AI is transforming hurricane forecasts (NPR, via KUOW)",
+      "url": "https://www.kuow.org/npr-news/2026-10-26/how-ai-is-transforming-hurricane-forecasts",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2026-11-09-ai-echo-insight-trial",
+  "date": "2026-11-09",
+  "added": "2026-12-18",
+  "title": "AI heart ultrasound drafts match human ones, nearly halving review time: Kaiser Permanente",
+  "project": "kaiser-ai-echo-reports",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Similar accuracy to human drafts with 46% less cardiologist time",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "Kaiser Permanente Northern California cardiologists and sonographers (AI ECHO INSIGHT trial).",
+  "in_short": "In a randomized trial on real heart ultrasound exams, cardiologists reviewed draft reports written by AI or by people without knowing which was which. The AI drafts needed changes about as often, and finishing them took cardiologists about half the time.",
+  "impact": "Across 1,200 echocardiograms from 21 centres, cardiologists substantially revised 50.6% of AI drafts versus 49.7% of human drafts, meeting the trial's non-inferiority criterion. Time to finalize a report fell from 8.5 minutes without a draft to 4.6 minutes with an AI draft, about 46% less.",
+  "caveats": "A conference abstract, not yet peer reviewed. The AI model and its developer are not named in the release. Patient health outcomes were not measured, and cardiologists knew they were in a study.",
+  "in_detail": "Exams were acquired over two weeks in March 2025. Each received preliminary reports from the AI tool, one of nine sonographers and one of 20 cardiologists, randomly routed to blinded over-reading cardiologists. The researchers say it is the first randomized trial of AI drafting a complete echocardiogram report.",
+  "sources": [
+    {
+      "title": "AI-interpreted echocardiograms comparable to human reports, cardiologists' time cut by about 50% (American Heart Association)",
+      "url": "https://newsroom.heart.org/news/ai-interpreted-echocardiograms-comparable-to-human-reports-cardiologists-time-cut-by-about-50",
+      "kind": "primary"
+    },
+    {
+      "title": "AI-Echo holds up well against clinician interpreters (TCTMD)",
+      "url": "https://www.tctmd.com/news/ai-echo-holds-well-against-clinician-interpreters",
+      "kind": "independent"
+    }
+  ]
+}

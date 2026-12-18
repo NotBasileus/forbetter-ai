@@ -1,0 +1,33 @@
+{
+  "id": "2026-07-02-honolulu-civcheck-permit-reviews",
+  "date": "2026-07-02",
+  "added": "2026-12-18",
+  "title": "AI permit pre-screening cut review time to under half on small sample: Honolulu",
+  "project": "honolulu-civcheck",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Review time 73 to 32.5 days; efficiency gain under threefold",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Honolulu's Department of Planning and Permitting, using the CivCheck screening platform.",
+  "in_short": "Honolulu homeowners whose permit applications were checked by AI before submission got through city review in under half the usual time, though the city says the sample is still small.",
+  "impact": "Comparing 19 CivCheck-screened residential permits with 17 similar unscreened projects, average review time fell from 73 to 32.5 days and plan review cycles from 3.4 to 1.4 (city permitting department, reported by the Honolulu Star-Advertiser via GovTech).",
+  "caveats": "City's own figures on a small, voluntary sample; applicants who opted in may differ. Screened projects also got a faster priority track, so the AI's separate effect is unknown. Approval is not guaranteed.",
+  "in_detail": "The platform has run since December for eligible residential work; screened applicants receive an ID that routes them to a priority prescreen stage. An earlier six-month pilot is said to have shown similar results. The city plans to make it mandatory for eligible permits.",
+  "sources": [
+    {
+      "title": "Honolulu launches AI-assisted fast-track permit review (GovTech, from the Honolulu Star-Advertiser)",
+      "url": "https://www.govtech.com/artificial-intelligence/honolulu-launches-ai-assisted-fast-track-permit-review",
+      "kind": "independent"
+    }
+  ]
+}

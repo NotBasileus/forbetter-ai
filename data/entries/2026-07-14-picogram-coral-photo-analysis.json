@@ -1,0 +1,33 @@
+{
+  "id": "2026-07-14-picogram-coral-photo-analysis",
+  "date": "2026-07-14",
+  "added": "2026-12-18",
+  "title": "AI outlined corals in monitoring photos close to experts: PICOGRAM",
+  "project": "picogram-coral",
+  "category": "nature",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Matched expert coral outlines; time saved not measured",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University of Miami Rosenstiel School researchers, using NOAA reef monitoring photos.",
+  "in_short": "In tests on reef photos, an AI tool traced individual corals nearly as well as marine ecologists, a step toward faster tracking of coral growth and death than slow manual analysis.",
+  "impact": "On 137 photos that ecologists had analyzed independently, the tool matched 87.5% of expert coral outlines in familiar conditions and 82.5% at unfamiliar sites. Its coral-cover estimates differed from the experts' by 1.2 percentage points on average, and uncertain cases needed under two corrective clicks to reach 90% agreement (University of Miami, Frontiers in Marine Science).",
+  "caveats": "Tested on past photos, not yet in routine monitoring. Time saved compared with manual analysis was not measured. Accuracy is lower at sites unlike the training data.",
+  "in_detail": "The model was trained on NOAA reef monitoring photographs and compared with independent expert annotations on a held-out set. It supports tracking individual coral growth, recruitment and mortality across repeat surveys, with a human-in-the-loop correction step for uncertain outlines.",
+  "sources": [
+    {
+      "title": "New imaging technologies offer a clearer view of coral reef change (University of Miami)",
+      "url": "https://news.miami.edu/rosenstiel/stories/2026/09/new-imaging-technologies-offer-a-clearer-view-of-coral-reef-change.html",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-08-01 to 2026-10-27, in three windows (2026-09-28 to 2026-10-27, 2026-08-28 to 2026-09-27, then 2026-08-01 to 2026-08-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-07-01 to 2026-10-27, in four windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, then 07-01 to 07-31); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-food-water-1",
@@ -71,6 +71,21 @@
   {
    "id": "bf-2026-food-water-14",
    "query": "AI water utility OR irrigation OR food waste OR fisheries result August 2026 reduced percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-15",
+   "query": "FarmerChat V2 launch performance (lead from earlier window)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-food-water-16",
+   "query": "AI agriculture OR water OR food results July 2026 farmers study yield detected",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-17",
+   "query": "\"July 2026\" AI water leaks OR irrigation OR crop disease OR fisheries reported results utility farmers",
    "results": 10
   }
  ],
@@ -184,6 +199,50 @@
    ],
    "outcome": "lead",
    "reason": "2025 coverage; AI monsoon forecasts sent to 38.8 million farmers, 31 to 52% changed sowing plans (survey). For the 2025 backfill; find the primary source.",
+   "category": "food-water"
+  },
+  {
+   "title": "FarmerChat V2 launch performance (Digital Green)",
+   "url": "https://www.digitalgreen.org/insights/v2-launch-performance",
+   "date": "2026-07-09",
+   "found_by": [
+    "bf-2026-food-water-15"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-07-09-farmerchat-v2-engagement",
+   "category": "food-water"
+  },
+  {
+   "title": "AI helps corn farmers improve planting decisions and cut costs (University of Missouri; Farms.com)",
+   "url": "https://www.farms.com/news/ai-helps-corn-farmers-improve-planting-decisions-and-cut-costs-244290.aspx",
+   "date": "2026-07-09",
+   "found_by": [
+    "bf-2026-food-water-16"
+   ],
+   "outcome": "skipped",
+   "reason": "No figures on the page; the study is not named. Find the paper.",
+   "category": "food-water"
+  },
+  {
+   "title": "AI and digital tools drive gains in climate resilience in Philippine rice landscapes (IRRI, Palay+)",
+   "url": "https://www.irri.org/news-and-events/news/ai-and-digital-tools-drive-gains-climate-resilience-philippine-rice-landscapes",
+   "date": "2026-08-19",
+   "found_by": [
+    "bf-2026-food-water-16"
+   ],
+   "outcome": "lead",
+   "reason": "August window result missed by that run: ML-guided fertilizer advice gave +0.8 t/ha (Laguna) and +0.3 t/ha (Iloilo) over farmers' practice in first dry-season trials. Add next run.",
+   "category": "food-water"
+  },
+  {
+   "title": "Using satellites, AI and acoustic sensors to hunt down leaks (Water Industry Journal, Thames Water)",
+   "url": "https://www.waterindustryjournal.co.uk/using-satellites-ai-and-acoustic-sensors-to-hunt-down-leaks-as-south-east-drought-intensifies",
+   "date": "2026-09-07",
+   "found_by": [
+    "bf-2026-food-water-17"
+   ],
+   "outcome": "lead",
+   "reason": "September window result missed by that run: 800+ leaks found in a 19-week satellite AI trial. Check whether the trial was first reported earlier; add next run.",
    "category": "food-water"
   }
  ]

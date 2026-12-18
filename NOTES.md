@@ -73,5 +73,14 @@ Questions from the third backfill window (Aug 1 to Aug 27, 2026; 7 entries; futu
 - **Crop-raiding monkeys.** Nepal's macaque alerts went to food and water (the benefit is crops), not nature. Confirm the boundary for human-wildlife conflict.
 - **Month-only date, still open.** The American Foundation for the Blind report is still a lead; all three sources say only August 2026.
 
+Questions from the July 2026 window (11 new entries, one date corrected):
+- **A published entry re-dated.** The Nepal macaque entry from the August window was first reported by Mongabay on July 13, not August 13. Its date and id were corrected, with a correction note and the log reference updated. This is the id-follows-date rule in action.
+- **Results that earlier windows missed.** This run found two results inside already-searched windows: IRRI's Palay+ rice trials (August 19) and Thames Water's satellite leak trial (September 7). Both are logged as leads. Decide whether a run should add these when found, or leave them to a sweep of the earlier month.
+- **AI results from Anthropic's own model.** Two science entries involve Claude: the Jacobian conjecture counterexample and the Parisi group's jamming proof. Both are rated `major` under the same math rule as OpenAI's results. Check that they get no softer treatment, given who wrote them.
+- **Sources disagree on facts.** On the Jacobian result, sources differ on the day (July 19 or 20) and on Alpöge's affiliation. The entry takes the earliest day and leaves the affiliation out.
+- **A map with no comparison.** The ASU global seagrass map is a first of its kind but reports no accuracy. It was rated `minor` (no usable comparison) rather than `major` (newly possible). Decide which reading of step 4 applies to first-ever maps.
+- **Robotaxi safety.** IIHS's Waymo study (68% fewer police-reportable crashes) is `major` because the crash rate is about a third of human drivers'. Austin was 4% worse on a small sample; the outcome stayed `advance`.
+- **Setback evidence from a city's own data.** The Flock misreads entry is a `setback`, `self-reported`, because the figures are the police department's alerts and the analyst is not named.
+
 Questions for automating (raised 2026-12-18 while clearing the items above):
 - **Changing an id.** `CLAUDE.md` says never change an id, but `build.py` requires the id to start with the date, so a wrong date cannot be fixed without one. The owner decided (2026-12-18) that the id follows the corrected date, as it would in an automated run; Mollie Chopper's id was changed this way. `CLAUDE.md` now says so: when a correction changes `date`, the `id` changes with it and the correction names the old id.

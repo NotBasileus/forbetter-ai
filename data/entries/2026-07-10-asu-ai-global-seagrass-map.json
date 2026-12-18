@@ -1,0 +1,32 @@
+{
+  "id": "2026-07-10-asu-ai-global-seagrass-map",
+  "date": "2026-07-10",
+  "added": "2026-12-18",
+  "title": "AI produced first detailed global map of seagrass: Arizona State University",
+  "project": "asu-global-seagrass-map",
+  "category": "nature",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "New map; accuracy and comparison with earlier estimates not given",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Arizona State University researchers, published in Nature.",
+  "in_short": "Researchers used AI to map the world's seagrass meadows from satellite images in detail for the first time, finding that most lie outside protected areas and that some have been lost in recent years.",
+  "impact": "The deep-learning map found 148,506 km2 of seagrass worldwide; about 4% (5,969 km2) was lost between 2019 to 2020 and 2023 to 2024, and another 6,220 km2 of tropical seagrass was degraded. Only 21% lies in marine protected areas, and nearly 80% of loss was outside them (Mongabay, on the Nature paper).",
+  "caveats": "Accuracy of the map and its comparison with earlier estimates were not reported on the page opened. Dated by Mongabay's report; the Nature paper's exact date was not confirmed. No conservation action from the map has been measured.",
+  "in_detail": "A deep-learning model trained on ground data from dives and underwater cameras classified seagrass in satellite imagery for two periods, giving extent and change. About 70% of mapped cover lies off five countries.",
+  "sources": [
+    {
+      "title": "Scientists use AI to produce first high-resolution map of global seagrass extent (Mongabay)",
+      "url": "https://news.mongabay.com/2026/07/scientists-use-ai-to-produce-first-high-resolution-map-of-global-seagrass-extent/",
+      "kind": "independent"
+    }
+  ]
+}

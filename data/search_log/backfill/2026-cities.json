@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-08-01 to 2026-10-27, in three windows (2026-09-28 to 2026-10-27, 2026-08-28 to 2026-09-27, then 2026-08-01 to 2026-08-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-07-01 to 2026-10-27, in four windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, then 07-01 to 07-31); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-cities-1",
@@ -62,6 +62,21 @@
    "id": "bf-2026-cities-12",
    "query": "govtech AI city pilot results August 2026",
    "results": 18
+  },
+  {
+   "id": "bf-2026-cities-13",
+   "query": "Leads for July: Waymo IIHS, Honolulu CivCheck, Atlanta potholes",
+   "results": 3
+  },
+  {
+   "id": "bf-2026-cities-14",
+   "query": "Atlanta Department of Transportation Cyvl downtown potholes 60% news release July 2026",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-cities-15",
+   "query": "city AI traffic OR transit OR 311 OR waste results July 2026 reduced percent pilot",
+   "results": 17
   }
  ],
  "items": [
@@ -185,6 +200,51 @@
    ],
    "outcome": "lead",
    "reason": "June 2026 city pilot: 87% and 92% accuracy, about 50% faster intake review; for the June window.",
+   "category": "cities"
+  },
+  {
+   "title": "Waymo's driverless cars crash less often than people (IIHS)",
+   "url": "https://www.iihs.org/news/detail/waymos-driverless-cars-crash-less-often-than-people",
+   "date": "2026-07-23",
+   "category": "safety",
+   "found_by": [
+    "bf-2026-cities-13"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-07-23-iihs-waymo-crash-rates"
+  },
+  {
+   "title": "Honolulu launches AI-assisted fast-track permit review (GovTech)",
+   "url": "https://www.govtech.com/artificial-intelligence/honolulu-launches-ai-assisted-fast-track-permit-review",
+   "date": "2026-07-02",
+   "found_by": [
+    "bf-2026-cities-13"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-07-02-honolulu-civcheck-permit-reviews",
+   "category": "cities"
+  },
+  {
+   "title": "Atlanta reports 60% fewer downtown potholes after World Cup infrastructure push (WSB-TV)",
+   "url": "https://www.wsbtv.com/news/local/atlanta-reports-60-fewer-downtown-potholes-after-world-cup-infrastructure-push/UP7GW2SRYRGDPP7W2WCZBSUZVY/",
+   "date": "2026-07-16",
+   "found_by": [
+    "bf-2026-cities-13",
+    "bf-2026-cities-14"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-07-16-atlanta-cyvl-downtown-potholes",
+   "category": "cities"
+  },
+  {
+   "title": "SEPTA AI camera program linked to sharp decline in bus lane violations (6abc)",
+   "url": "https://6abc.com/post/septa-ai-camera-program-linked-sharp-decline-bus-lane-violations/19557622/",
+   "date": "2026-07-22",
+   "found_by": [
+    "bf-2026-cities-15"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-07-22-septa-ai-bus-lane-cameras",
    "category": "cities"
   }
  ]

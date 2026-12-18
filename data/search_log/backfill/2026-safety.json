@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-08-01 to 2026-10-27, in three windows (2026-09-28 to 2026-10-27, 2026-08-28 to 2026-09-27, then 2026-08-01 to 2026-08-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-07-01 to 2026-10-27, in four windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, then 07-01 to 07-31); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-safety-1",
@@ -62,6 +62,16 @@
    "id": "bf-2026-safety-12",
    "query": "CNET Flock cameras Roseville license plates 71% failed August 2026",
    "results": 17
+  },
+  {
+   "id": "bf-2026-safety-13",
+   "query": "Business Insider Flock camera misread license plate Roseville police July 2026",
+   "results": 15
+  },
+  {
+   "id": "bf-2026-safety-14",
+   "query": "AI safety results July 2026 road crashes OR wildfire detection OR scam calls blocked OR drowning reduced report",
+   "results": 10
   }
  ],
  "items": [
@@ -207,6 +217,17 @@
    ],
    "outcome": "lead",
    "reason": "2025 company report; for the 2025 backfill.",
+   "category": "safety"
+  },
+  {
+   "title": "Flock cameras got the wrong license plate 71% of the time in California city (Gizmodo)",
+   "url": "https://gizmodo.com/flock-cameras-got-the-wrong-license-plate-71-of-the-time-in-california-city-2000793483",
+   "date": "2026-07-31",
+   "found_by": [
+    "bf-2026-safety-13"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-07-31-flock-roseville-misread-alerts",
    "category": "safety"
   }
  ]

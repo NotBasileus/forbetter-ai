@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-08-01 to 2026-10-27, in three windows (2026-09-28 to 2026-10-27, 2026-08-28 to 2026-09-27, then 2026-08-01 to 2026-08-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-07-01 to 2026-10-27, in four windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, then 07-01 to 07-31); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-public-services-1",
@@ -71,6 +71,11 @@
   {
    "id": "bf-2026-public-services-14",
    "query": "humanitarian aid AI OR legal aid chatbot results August 2026 people helped study",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-public-services-15",
+   "query": "government OR humanitarian AI tool results July 2026 benefits claims OR legal aid OR call center evaluation",
    "results": 10
   }
  ],

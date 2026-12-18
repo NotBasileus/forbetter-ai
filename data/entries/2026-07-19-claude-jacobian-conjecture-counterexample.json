@@ -1,0 +1,42 @@
+{
+  "id": "2026-07-19-claude-jacobian-conjecture-counterexample",
+  "date": "2026-07-19",
+  "added": "2026-12-18",
+  "title": "AI-found counterexample disproves 1939 Jacobian conjecture: Anthropic Claude",
+  "project": "anthropic-jacobian-counterexample",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "major",
+  "significance_reason": "Settled a conjecture open since 1939, in three or more dimensions",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Mathematician Levent Alpöge, using Anthropic's Claude Fable 5; checked by outside mathematicians.",
+  "in_short": "A mathematician used the Claude AI model to find a counterexample to the Jacobian conjecture, a famous problem open since 1939. Outside mathematicians checked it within a day, though it does not explain why the conjecture fails.",
+  "impact": "The counterexample is a map whose Jacobian determinant is -2 everywhere, yet three different points map to the same point, so the conjecture fails in three or more dimensions (Fortune, Smithsonian). Kevin Buzzard said it was verified, including in the Lean proof checker, by the next morning.",
+  "caveats": "Posted on social media, not yet peer-reviewed. It covers three or more dimensions only. Mathematicians note a counterexample is easier to check than a proof, and that it does not yet explain why the conjecture fails. Sources differ on the posting day (July 19 or 20) and on his affiliation.",
+  "in_detail": "Alpöge credits Akhil Mathew with suggesting the problem. The result is a single explicit polynomial counterexample, which can be checked by direct computation and was formalized in Lean. Commentators flagged the Leiden Declaration's call to route such claims through formal review.",
+  "sources": [
+    {
+      "title": "AI disproves a decades-old mathematical idea (Smithsonian Magazine)",
+      "url": "https://www.smithsonianmag.com/smart-news/ai-disproves-a-decades-old-mathematical-idea-the-biggest-conjecture-that-the-tech-has-played-a-role-in-yet-180989189/",
+      "kind": "independent"
+    },
+    {
+      "title": "AI solves the Jacobian conjecture (Fortune)",
+      "url": "https://www.fortune.com/2026/07/21/ai-solves-jacobian-conjecture-levant-alpoge-claude-fable-5/",
+      "kind": "independent"
+    },
+    {
+      "title": "AI helps Harvard mathematician crack near-century-old math problem (VnExpress)",
+      "url": "https://e.vnexpress.net/news/tech/tech-news/ai-helps-harvard-mathematician-crack-near-century-old-math-problem-5101182.html",
+      "kind": "independent"
+    }
+  ]
+}

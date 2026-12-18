@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-06-01 to 2026-10-27, in five windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, then June); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-05-01 to 2026-10-27, in six windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, then May); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-health-1",
@@ -191,6 +191,26 @@
   {
    "id": "bf-2026-health-38",
    "query": "Houston Methodist ambient AI peer-reviewed studies more surgeries 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-39",
+   "query": "Use of Artificial Intelligence in the Ontario Government, Auditor General special report 2026 (lead recheck)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-health-40",
+   "query": "AI study results published May 2026 hospital patients randomized trial",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-41",
+   "query": "\"May 2026\" artificial intelligence \"found that\" study patients cancer detection",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-42",
+   "query": "AI mammography screening programme results 2026 May cancers detected recall rate",
    "results": 10
   }
  ],
@@ -681,6 +701,38 @@
    ],
    "outcome": "lead",
    "reason": "October window result not on the site: synthetic-control study, about 25 more cases a month (+7%). Check for an earlier peer-reviewed paper date, then add.",
+   "category": "health"
+  },
+  {
+   "title": "Use of Artificial Intelligence in the Ontario Government (Auditor General of Ontario)",
+   "url": "https://www.auditor.on.ca/en/content/specialreports/specialreports/en26/2026_AI_EN.pdf",
+   "date": "2026-05-12",
+   "found_by": [
+    "bf-2026-health-39"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-05-12-ontario-ai-scribe-audit",
+   "category": "health"
+  },
+  {
+   "title": "In real-world test, an AI model did better than doctors at diagnosing patients (NPR)",
+   "url": "https://www.npr.org/2026/04/30/nx-s1-5804474/ai-doctors-openai-patient-care-diagnosis",
+   "date": "2026-04-30",
+   "found_by": [
+    "bf-2026-health-40"
+   ],
+   "outcome": "lead",
+   "reason": "First public on or before 2026-04-30, before this window: Harvard and Beth Israel study of OpenAI o1 on real emergency cases. For the April window; check whether a preprint came earlier.",
+   "category": "health"
+  },
+  {
+   "title": "Pioneering study finds AI increases cancer detection by more than 10 percent (University of Glasgow)",
+   "url": "https://www.gla.ac.uk/news/headline_1254128_en.html",
+   "found_by": [
+    "bf-2026-health-42"
+   ],
+   "outcome": "lead",
+   "reason": "Dated March 2026, before this window; check against the site in the March window.",
    "category": "health"
   }
  ]

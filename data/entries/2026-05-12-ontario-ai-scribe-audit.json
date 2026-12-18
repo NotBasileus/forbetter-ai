@@ -1,0 +1,32 @@
+{
+  "id": "2026-05-12-ontario-ai-scribe-audit",
+  "date": "2026-05-12",
+  "added": "2026-12-18",
+  "title": "Audit found most approved AI scribes made errors in tests: Ontario",
+  "project": "ontario-ai-scribe-program",
+  "category": "health",
+  "regions": [
+    "Canada"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "No comparison with notes written without AI; error counts only",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "setback",
+  "who": "The Auditor General of Ontario, reviewing the province's AI Scribe program and the vendor list pre-qualified by Supply Ontario.",
+  "in_short": "Ontario's auditor found that AI scribes approved for doctors' use often got notes wrong in the province's own tests, inventing details or recording the wrong drug. Accuracy counted for little when vendors were chosen.",
+  "impact": "Of 20 approved vendors, 9 produced hallucinations and 12 recorded incorrect information, including a different drug than prescribed, in procurement tests. 17 missed or left out parts of mental-health details in at least one test. Accuracy and bias criteria carried low weights in scoring (Auditor General report).",
+  "caveats": "Testing used two simulated doctor-patient recordings, not real visits, so error rates in practice are unknown. The audit did not measure harm to patients or compare with notes written without AI. 11 of 20 vendors gave no security certification report and were still approved.",
+  "in_detail": "A value-for-money style special report on the Ontario government's use of AI. Clinicians from OntarioMD and Ontario Health scored each vendor's notes from two simulated recordings, with no live demonstration. The auditor found accuracy and bias criteria weighted between 2% and 11% of a 530-point maximum.",
+  "sources": [
+    {
+      "title": "Use of Artificial Intelligence in the Ontario Government, Special Report 2026 (Auditor General of Ontario)",
+      "url": "https://www.auditor.on.ca/en/content/specialreports/specialreports/en26/2026_AI_EN.pdf",
+      "kind": "primary"
+    }
+  ]
+}

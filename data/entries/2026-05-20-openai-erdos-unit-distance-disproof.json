@@ -1,0 +1,37 @@
+{
+  "id": "2026-05-20-openai-erdos-unit-distance-disproof",
+  "date": "2026-05-20",
+  "added": "2026-12-18",
+  "title": "AI model disproved Erdős unit distance conjecture, experts confirm: OpenAI",
+  "project": "openai-unit-distance",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "major",
+  "significance_reason": "Disproved an Erdős conjecture from 1946; checked by outside mathematicians",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "who": "OpenAI, using an internal reasoning model; the proof was checked by outside mathematicians.",
+  "in_short": "An unreleased OpenAI model found a proof that a famous 1946 conjecture by Paul Erdős about distances between points is false. Outside mathematicians checked it and wrote a paper explaining it.",
+  "impact": "The proof shows that for infinitely many n, points in the plane can have at least n^(1+δ) pairs at unit distance for a fixed δ above zero, beating the square-grid construction long thought near-optimal (OpenAI). A group of external mathematicians checked the proof and wrote a companion paper.",
+  "caveats": "Not yet peer-reviewed in a journal. The model is internal and undescribed. The AI's proof gives no explicit δ; a human refinement is forthcoming. Experts say it applied existing number theory in an unexpected way rather than new mathematics.",
+  "in_detail": "The model was tested on a collection of Erdős problems; its argument uses infinite class field towers and Golod-Shafarevich theory. Tim Gowers said he would have recommended it for acceptance, and Thomas Bloom wrote the companion note. OpenAI researchers ran the model.",
+  "sources": [
+    {
+      "title": "Model disproves discrete geometry conjecture (OpenAI)",
+      "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+      "kind": "primary"
+    },
+    {
+      "title": "OpenAI chatbot solves 80-year-old math problem, drawing praise from experts (VnExpress)",
+      "url": "https://e.vnexpress.net/news/tech/enterprises/openai-chatbot-solves-80-year-old-math-problem-drawing-praise-from-experts-5076884.html",
+      "kind": "independent"
+    }
+  ]
+}

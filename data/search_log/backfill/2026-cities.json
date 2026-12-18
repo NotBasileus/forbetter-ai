@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-06-01 to 2026-10-27, in five windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, then June); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-05-01 to 2026-10-27, in six windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, then May); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-cities-1",
@@ -87,6 +87,16 @@
    "id": "bf-2026-cities-17",
    "query": "city AI traffic OR transit OR permits OR potholes results June 2026 reduced",
    "results": 18
+  },
+  {
+   "id": "bf-2026-cities-18",
+   "query": "APTA AI primer bus lane enforcement MTA results (lead recheck)",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-cities-19",
+   "query": "city AI pilot results May 2026 potholes traffic permits reduced",
+   "results": 19
   }
  ],
  "items": [
@@ -266,6 +276,28 @@
    ],
    "outcome": "entry",
    "entry_id": "2026-06-17-seattle-civcheck-permit-pilot",
+   "category": "cities"
+  },
+  {
+   "title": "APTA releases new artificial intelligence primer and guidance briefs",
+   "url": "https://www.apta.com/press-release/apta-highlights-public-transit-industry-innovation-releases-new-artificial-intelligence-primer-and-guidance-briefs/",
+   "date": "2026-05-01",
+   "found_by": [
+    "bf-2026-cities-18"
+   ],
+   "outcome": "skipped",
+   "reason": "Re-reports older MTA bus lane camera results (2023 MTA statistics); no new result.",
+   "category": "cities"
+  },
+  {
+   "title": "Atlanta uses AI to find potholes before they form (Axios)",
+   "url": "https://www.axios.com/local/atlanta/2026/09/15/atlanta-potholes-cyvl-road-improvements",
+   "date": "2026-09-15",
+   "found_by": [
+    "bf-2026-cities-19"
+   ],
+   "outcome": "skipped",
+   "reason": "Outside this window; the September window searched cities.",
    "category": "cities"
   }
  ]

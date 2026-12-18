@@ -1,0 +1,37 @@
+{
+  "id": "2026-05-28-vision-zero-south-west-casualties",
+  "date": "2026-05-28",
+  "added": "2026-12-18",
+  "title": "Road deaths and serious injuries fell almost a fifth: Vision Zero South West",
+  "project": "vision-zero-south-west",
+  "category": "safety",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Killed or seriously injured almost 20% lower than 2024",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Vision Zero South West, a road safety partnership of 17 organisations including Devon and Cornwall Police, Devon County Council and the Police and Crime Commissioner.",
+  "in_short": "Fewer people were killed or badly hurt on Devon and Cornwall roads in 2025 than in any year since modern records began. The partnership's work includes a trial of AI cameras that catch phone use and missing seatbelts.",
+  "impact": "Provisional Department for Transport data show 49 killed and 495 seriously injured in Devon and Cornwall in 2025, almost 20% fewer than in 2024 and the lowest since current recording began in 2015 (Devon County Council release).",
+  "caveats": "The AI cameras are one of many measures, alongside lower speed limits and other projects; the release does not separate their effect. One year compared with the year before, with no comparison area, so chance and wider trends could explain part of it. Figures are provisional.",
+  "in_detail": "A year-on-year comparison of provisional police-recorded casualty statistics for the partnership area. The AI camera trial, run on the A38, detects seatbelt and handheld phone offences by looking into passing vehicles. The release credits the partnership as a whole rather than any single measure.",
+  "sources": [
+    {
+      "title": "Fatal and serious collisions hit lowest levels in recent history (Devon County Council)",
+      "url": "https://www.devon.gov.uk/news/fatal-serious-collisions-hit-lowest-levels-recent-history/",
+      "kind": "primary"
+    },
+    {
+      "title": "AI road cameras that can see inside cars have 'measurable effect' (GB News)",
+      "url": "https://www.gbnews.com/lifestyle/cars/ai-road-cameras-impact-road-deaths-devon-cornwall",
+      "kind": "independent"
+    }
+  ]
+}

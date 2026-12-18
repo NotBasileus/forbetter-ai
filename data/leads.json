@@ -26,5 +26,61 @@
     "url": "https://biofrontierdaily.com/story/profluent-design-studio-protein-ai-profluents-redesigned-proteins-single.html",
     "category": "science",
     "why": "Lab-tested preprint with a named baseline (adenylate kinase melting point 79.1 C vs prior record 73.0 C). Dated Dec 1, just before the trial window."
+  },
+  {
+    "title": "Google DeepMind CellGemma open model predicts cell responses; picked drugs that let CAR T cells kill resistant thyroid cancer cells in the lab",
+    "date": "2026-12-01",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "category": "health",
+    "why": "Open model release with preprint and lab validation; beat statistical-average baseline on all 32 held-out evaluations."
+  },
+  {
+    "title": "NICE recommends CaRi-Heart AI coronary-inflammation analysis for routine NHS use (HTG788)",
+    "date": "2026-12-02",
+    "url": "https://letsdatascience.com/news/nice-recommends-cari-heart-ai-test-for-nhs-chest-pain-patien-8ac5c5e7",
+    "category": "health",
+    "why": "National recommendation for routine use; first AI tool quantifying coronary inflammation in routine NHS use. Also FDA De Novo on 2026-07-29 (first of its kind). Open the NICE guidance for evidence figures."
+  },
+  {
+    "title": "UBC AI predicts PARP inhibitor response in ovarian cancer from routine slides (Nature Communications)",
+    "date": "2026-11-30",
+    "url": "https://www.eurekalert.org/news-releases/1153684",
+    "category": "health",
+    "why": "Peer-reviewed, validated in independent cohorts totalling 3,905 and 118 niraparib-treated patients. Get numbers and baseline (HRD tests)."
+  },
+  {
+    "title": "RF-409, an AlphaFold-guided designed insulin-receptor agonist, lowers glucose in mice where insulin fails (Science Translational Medicine)",
+    "date": "2026-11-26",
+    "url": "https://www.eurekalert.org/news-releases/1152999",
+    "category": "health",
+    "why": "Peer-reviewed mouse result against insulin. Preprint on bioRxiv 2026-05-04 (10.64898/2026.05.04.722722): enter both."
+  },
+  {
+    "title": "Stanford RABIT estimates blood proteins from health records and improves risk prediction (Science Translational Medicine)",
+    "date": "2026-11-25",
+    "url": "https://www.eurekalert.org/news-releases/1152998",
+    "category": "health",
+    "why": "Peer-reviewed; beat established-risk-factor models for kidney disease progression, cardiovascular events and lung-cancer immunotherapy response. Get figures."
+  },
+  {
+    "title": "RadNet/DeepHealth prostate MRI AI raises radiologists' cancer detection 15.7% in reader study (RSNA 2026)",
+    "date": "2026-11-30",
+    "url": "https://www.auntminnie.com/resources/conference/rsna/2026/article/16579382/rsna-prostate-mri-ai-boosts-cancer-detection",
+    "category": "health",
+    "why": "Blinded 12-reader, 247-case study at RSNA; AUC-LROC 0.626 to 0.724; all readers improved."
+  },
+  {
+    "title": "ProDiT protein design model conditioned on Gene Ontology terms (Nature Machine Intelligence)",
+    "date": "2026-11-30",
+    "url": "https://biofrontierdaily.com/ai-bio/",
+    "category": "science",
+    "why": "Computational-only result in a leading journal; check for a measured gain over existing design models before including."
+  },
+  {
+    "title": "OpenAI GPT-6.2 protein binder design preprint: 35 binders from 322 lab-tested minibinders",
+    "date": "2026-11-25",
+    "url": "https://biofrontierdaily.com/ai-bio/",
+    "category": "science",
+    "why": "Preprint with lab validation; belongs to the Nov 19-25 lookback week. Check baseline and first-public date."
   }
 ]

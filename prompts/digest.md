@@ -12,7 +12,7 @@ For each of those entries:
 
 - Open every source link. Fix broken links with the working address of the same page, or replace the source with an equivalent one.
 - Check that each number still matches its source. If anything was wrong, fix it and add a `corrections` note with today's date. Never change an `id`.
-- Look for newer results on the same project, good or bad. A material change (a trial moving into real use, or a rollout withdrawn) becomes a new entry with `updates` set and the right outcome, written under the rules in `CLAUDE.md`. Keep each project's status current.
+- Look for newer results on the same project, good or bad, and for status changes on the entry's own result (a preprint passing peer review, a trial moving into real use, a rollout withdrawn). Each becomes a new entry with `updates` set and the right outcome, written under "Dates and status changes" in `CLAUDE.md`. Also check that each entry is dated to the result's first public appearance; if an earlier preprint or announcement exists, add the original as its own entry and link this one to it with `updates` and a correction note. Keep each project's status current.
 - Merge or remove nothing; if two entries cover the same result, keep the earlier one and add a correction to the later one saying it duplicates the earlier entry.
 
 Run `python3 build.py --check`, then commit and push any fixes with the message `Digest check (YYYY-MM-DD)`.

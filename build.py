@@ -149,10 +149,13 @@ def validate(entries, projects, tax):
         for c in e.get("corrections", []) or []:
             if not DATE_RE.match(str(c.get("date", ""))) or not c.get("note"):
                 errors.append(f"{w}: each correction needs a date and a note")
+    dates = {e.get("id"): str(e.get("date", "")) for _, e in entries}
     for path, e in entries:
         up = e.get("updates")
         if up and up not in ids:
             errors.append(f"{path.name}: 'updates' points to unknown id '{up}'")
+        elif up and dates[up] > str(e.get("date", "")):
+            errors.append(f"{path.name}: 'updates' points to a later entry ('{up}')")
     return errors
 
 
@@ -222,7 +225,19 @@ def rating_row(e, tax, root):
     )
 
 
-def card(e, tax, projects, root):
+def short_title(t):
+    """A title without its ': Project' ending, for links that already sit beside the project."""
+    return re.sub(r":\s[^:]+$", "", t)
+
+
+def later_lines(later, root):
+    return "".join(
+        f'<p class="later"><span>Later</span> <a href="{root}entry/{esc(x["id"])}.html">{esc(short_title(x["title"]))}</a> '
+        f'<time datetime="{esc(x["date"])}">{nice_date(x["date"])}</time></p>'
+        for x in later)
+
+
+def card(e, tax, projects, root, later=()):
     """One entry in the feed. static/app.js renders the same markup; keep them in step."""
     cat = by_id(tax["categories"])[e["category"]]
     proj = projects[e["project"]]
@@ -237,6 +252,7 @@ def card(e, tax, projects, root):
         f'{rating_row(e, tax, root)}'
         f'<p class="short">{esc(e["in_short"])}</p>'
         f'<dl class="facts"><dt>Impact</dt><dd>{esc(e["impact"])}</dd><dt>Caveats</dt><dd>{esc(e["caveats"])}</dd></dl>'
+        f'{later_lines(later, root)}'
         f'<p class="foot-row"><a class="more" href="{root}entry/{esc(e["id"])}.html">Details and {n} source{"s" if n != 1 else ""}</a>'
         f'<span class="where">{where}</span></p>'
         f'</article></li>'
@@ -244,6 +260,15 @@ def card(e, tax, projects, root):
 
 
 # ---------------------------------------------------------------- pages
+
+def later_map(entries):
+    """Entries that follow up each entry (status changes and later results), oldest first."""
+    out = {}
+    for e in sorted(entries, key=lambda x: (x["date"], x["id"])):
+        if e.get("updates"):
+            out.setdefault(e["updates"], []).append(e)
+    return out
+
 
 def build_index(site, tax, entries, projects):
     stops = "".join(
@@ -255,26 +280,40 @@ def build_index(site, tax, entries, projects):
 
     def select(fid, label, options):
         opts = "".join(f'<option value="{esc(v)}">{esc(t)}</option>' for v, t in options)
-        return f'<label for="f-{fid}">{label}<select id="f-{fid}" data-f="{fid}"><option value="">All</option>{opts}</select></label>'
+        return (f'<div class="field"><label for="f-{fid}">{label}</label>'
+                f'<select id="f-{fid}" data-f="{fid}"><option value="">All</option>{opts}</select></div>')
 
-    used_projects = sorted({e["project"] for e in entries}, key=lambda p: projects[p]["name"].lower())
     regions = sorted({r for e in entries for r in e["regions"]})
     orgs = [o for o in tax["org_types"] if any(o in e["org_types"] for e in entries)]
-    months = sorted({e["date"][:7] for e in entries})
-    month_opts = [(mo, dt.date.fromisoformat(mo + "-01").strftime("%b %Y")) for mo in months]
-    selects = "".join([
+    month_opts = '<option value="">Month</option>' + "".join(
+        f'<option value="{m:02d}">{dt.date(2000, m, 1).strftime("%b")}</option>' for m in range(1, 13))
+
+    def ends(key, label):
+        return (f'<fieldset><legend>{label}</legend>'
+                f'<div class="pair"><select id="{key}-m" aria-label="{label} month">{month_opts}</select>'
+                f'<select id="{key}-y" aria-label="{label} year"><option value="">Year</option></select></div></fieldset>')
+
+    main_filters = "".join([
         select("cat", "Category", [(c["id"], c["name"]) for c in tax["categories"]]),
-        select("project", "Project", [(p, projects[p]["name"]) for p in used_projects]),
         select("m", "Maturity", [(m["id"], m["name"]) for m in tax["maturity"]]),
-        select("sig", "Significance", [(s["id"], s["name"]) for s in tax["significance"]]),
-        select("ev", "Evidence", [(x["id"], x["name"]) for x in tax["evidence"]]),
+        select("sig", "Significance", [(x["id"], x["name"]) for x in tax["significance"]]),
         select("outcome", "Outcome", [(o["id"], o["name"]) for o in tax["outcomes"]]),
+        '<div class="field"><span class="lbl" id="dates-lbl">Dates</span>'
+        '<button type="button" id="dates-btn" class="pick" aria-expanded="false" aria-controls="dates-panel" '
+        'aria-labelledby="dates-lbl dates-val"><span id="dates-val">All dates</span></button></div>',
+    ])
+    more_filters = "".join([
+        '<div class="field combo"><label for="f-project">Project</label><div class="combo-box">'
+        '<input id="f-project" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" '
+        'aria-controls="proj-list" autocomplete="off" spellcheck="false" placeholder="Type part of a project name">'
+        '<button type="button" class="combo-x" id="proj-x" aria-label="Clear project" hidden>&times;</button>'
+        '<ul id="proj-list" class="combo-list" role="listbox" aria-label="Matching projects" hidden></ul></div></div>',
+        select("ev", "Evidence", [(x["id"], x["name"]) for x in tax["evidence"]]),
         select("region", "Region", [(r, r) for r in regions]),
         select("org", "Organization type", [(o, o[0].upper() + o[1:]) for o in orgs]),
-        select("from", "From", month_opts),
-        select("to", "To", month_opts),
     ])
-    first = "".join(card(e, tax, projects, "") for e in entries[:FIRST_PAGE])
+    later = later_map(entries)
+    first = "".join(card(e, tax, projects, "", later.get(e["id"], ())) for e in entries[:FIRST_PAGE])
     n = len(entries)
     setbacks = sum(1 for e in entries if e["outcome"] == "setback")
     newest = nice_date(entries[0]["date"]) if entries else "none yet"
@@ -292,12 +331,17 @@ def build_index(site, tax, entries, projects):
   <div class="chart-wrap">
     <h2 class="chart-title">Results by month</h2>
     <svg id="chart" role="img" aria-label="Results by month" height="150"></svg>
-    <p class="chart-key"><span class="k up"></span>Advances and mixed results above the line <span class="k down"></span>Setbacks below. Select a month to show only that month.</p>
+    <p class="chart-key"><span class="ki"><span class="k up"></span>Advances and mixed results above the line</span><span class="ki"><span class="k down"></span>Setbacks below</span></p>
+    <p class="chart-hint">Drag across months to pick a date range, or select one month.</p>
   </div>
-  <div class="row">
-    <label for="q" class="search">Search<input id="q" type="search" placeholder="Search titles and summaries" autocomplete="off"></label>
-    {selects}
+  <div class="field search"><label for="q">Search</label><input id="q" type="search" placeholder="Search titles and summaries" autocomplete="off"></div>
+  <div class="row" id="main-filters">{main_filters}</div>
+  <div class="panel" id="dates-panel" hidden>
+    <div class="presets" id="presets" role="group" aria-label="Quick date ranges"></div>
+    <div class="custom">{ends("from", "From")}{ends("to", "To")}<button type="button" class="link" id="dates-done">Done</button></div>
   </div>
+  <p class="more-row"><button type="button" class="more-toggle" id="more-toggle" aria-expanded="false" aria-controls="more-filters">More filters</button></p>
+  <div class="row" id="more-filters" hidden>{more_filters}</div>
   <div class="active" id="active" aria-label="Active filters"></div>
   <p class="status"><span id="count" aria-live="polite">Showing the latest {min(n, FIRST_PAGE)} of {n:,} results</span> <button type="button" id="clear" class="link" hidden>Clear all filters</button></p>
 </section>
@@ -320,6 +364,8 @@ def build_entry_page(site, tax, e, entries, projects):
     if e.get("updates"):
         u = by_id(entries)[e["updates"]]
         extra += f'<dt>Follows</dt><dd><a href="{root}entry/{esc(u["id"])}.html">{esc(u["title"])}</a> ({nice_date(u["date"])})</dd>'
+    for x in later_map(entries).get(e["id"], []):
+        extra += f'<dt>Later</dt><dd><a href="{root}entry/{esc(x["id"])}.html">{esc(x["title"])}</a> ({nice_date(x["date"])})</dd>'
     if e.get("corrections"):
         notes = "".join(f"<li>{nice_date(c['date'])}: {esc(c['note'])}</li>" for c in e["corrections"])
         extra += f"<dt>Corrections</dt><dd><ul>{notes}</ul></dd>"
@@ -374,7 +420,8 @@ def build_about(site, tax):
 {table('outcomes', 'Outcome')}
 
 <h2>How each entry is rated</h2>
-<p>The three ratings are independent. A lab result can be a major step; a nationwide rollout can be a minor one. Significance measures how much the result changes what is known or done, in either direction, assuming it holds. Evidence says how far to trust it. Each entry is rated as things stood on its date.</p>
+<p>The three ratings are independent. A lab result can be a major step; a nationwide rollout can be a minor one. Significance measures how much the result changes what is known or done, in either direction, assuming it holds. Evidence says how far to trust it.</p>
+<p>Each result is dated to when it first became public, often as a preprint. When its status changes later, for example when it passes peer review, moves into real use or is withdrawn, the change gets its own entry linked to the first. Each entry is rated as things stood on its date.</p>
 {table('maturity', 'Maturity')}
 {table('significance', 'Significance')}
 {table('evidence', 'Evidence')}
@@ -463,6 +510,8 @@ def write_data(out, tax, entries, projects):
     for e in entries:
         row = {k: e[k] for k in SLIM}
         row["n_src"] = len(e["sources"])
+        if e.get("updates"):
+            row["updates"] = e["updates"]
         years.setdefault(e["date"][:4], []).append(row)
     files = []
     for y in sorted(years, reverse=True):

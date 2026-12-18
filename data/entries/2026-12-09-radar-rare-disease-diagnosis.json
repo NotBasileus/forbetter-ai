@@ -2,7 +2,7 @@
   "id": "2026-12-09-radar-rare-disease-diagnosis",
   "date": "2026-12-09",
   "added": "2026-12-14",
-  "title": "Rare-disease diagnosis: RaDaR",
+  "title": "Rare-disease AI trial published after peer review: RaDaR",
   "project": "radar",
   "category": "health",
   "regions": [
@@ -13,12 +13,12 @@
     "hospital"
   ],
   "maturity": "tested",
-  "significance": "moderate",
-  "significance_reason": "Big gain, but shown only on past cases",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a trial first shared in June",
   "evidence": "peer-reviewed",
   "outcome": "advance",
   "who": "Tsinghua University and Peking Union Medical College Hospital, Beijing.",
-  "in_short": "Rare diseases are hard to spot because most doctors seldom see them. In a trial, doctors using a free AI assistant found the right diagnosis far more often than doctors using web search.",
+  "in_short": "A trial of a free AI assistant for diagnosing rare diseases, first shared in June, has passed peer review. Doctors using it found the right diagnosis far more often than doctors using web search.",
   "impact": "49.4% of diagnoses correct with RaDaR, against 28.0% with web search alone, a gain of 21.4 points. Unaided, both groups scored 11–13%.",
   "caveats": "The cases were past records, not live patients, so effects on care are unknown. 65.9% of wrong answers with RaDaR came with high confidence, against 27.1% with search.",
   "in_detail": "RaDaR is an open-source reasoning language model built for rare-disease diagnosis. Doctors in pediatrics, internal medicine and neurology from 28 hospitals were split at random into two groups. Each worked five real cases from Peking Union Medical College Hospital, cut off just before the diagnosis. One group could use RaDaR and the web; the other could use the web but no AI chatbots.",
@@ -32,6 +32,13 @@
       "title": "ScienceBlog summary",
       "url": "https://scienceblog.com/in-a-randomized-trial-in-nature-medicine-physicians-using-a-new-reasoning-language-model-for-rare-disease-diagnosis-were-markedly-more-accurate-than-physicians-using-internet-search-alone/",
       "kind": "independent"
+    }
+  ],
+  "updates": "2026-06-23-radar-rare-disease-trial",
+  "corrections": [
+    {
+      "date": "2026-12-17",
+      "note": "Linked to the June 2026 preprint that first reported this trial, now that results are dated by when they first became public. The title, summary and significance now describe this entry as the peer-reviewed publication; the figures are unchanged."
     }
   ]
 }

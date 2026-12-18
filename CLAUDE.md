@@ -33,7 +33,7 @@ File name: `data/entries/<id>.json`, where `id` is `YYYY-MM-DD-short-slug` using
 | Field | Rule |
 | --- | --- |
 | `id` | Same as the file name without `.json`. Lowercase letters, digits and hyphens. Never change it once published. |
-| `date` | When the result was published or announced (`YYYY-MM-DD`), not when you found it. |
+| `date` | When the result first became public (`YYYY-MM-DD`): the earliest of preprint, report, announcement or paper. Not when you found it, and not when a later version appeared. |
 | `added` | The day the entry was added to the site. |
 | `title` | `<Short plain description>: <Project or organization name>`. Under 90 characters. |
 | `project` | The slug of a file in `data/projects/` (e.g. `google-flood-hub`). Reuse it for every later result on the same project; create the project file first if it is new. |
@@ -78,6 +78,14 @@ A project already on the site gets a new entry only for a material new result. S
 
 Null or negative results on a project already covered are worth an entry too (for example, a promising tool that failed a larger trial). Reporting them is what makes the rest credible.
 
+## Dates and status changes
+
+Date every result by when it first became public. Many results appear first as a preprint, a report or a press release, and only later in a journal. Before writing an entry from a journal paper or news story, check for an earlier preprint or announcement of the same result.
+
+When a result already recorded changes status on a rated field, the change is a separate entry, never an edit to the earlier one. Examples: a preprint passes peer review; an outside group checks it; a pilot moves into routine or real-time use; a regulator approves it; it is withdrawn. The new entry is dated to the change, sets `updates` to the earlier entry, and says in `in_short` what changed. Rate it for the change itself: a peer-reviewed confirmation with unchanged figures is `minor` significance; a withdrawal or failed check is a `setback`. If the published figures differ from the preprint's, give the new figures and say how they changed.
+
+If you find the status change first and the original result is not on the site, add both: the original dated to its first public appearance and rated as things stood then, and the status change linked to it with `updates`. The original may fall before the search window; the later status change is what qualifies it.
+
 ## Verification and sourcing
 
 - Open (fetch) the primary source and, when one exists, an independent report. A search snippet is not a source.
@@ -118,7 +126,7 @@ One category per entry, by where the benefit lands. Drug discovery goes to Healt
 
 ## Past results (backfill)
 
-The site covers results from January 2020 onward. Past results are added by the backfill run (`prompts/backfill.md`), working through `data/backfill.json` newest year first. The bar for past results is higher than for new ones: a peer-reviewed or independent result, a deployment with measured outcomes, or an approval that was the first of its kind. Routine regulatory clearances are left out. Rate each past entry as things stood on its `date`; later progress goes in later entries on the same project.
+The site covers results from January 2020 onward. Past results are added by the backfill run (`prompts/backfill.md`), working through `data/backfill.json` newest year first. The bar for past results is higher than for new ones: a peer-reviewed or independent result, a deployment with measured outcomes, or an approval that was the first of its kind. Routine regulatory clearances are left out. Rate each past entry as things stood on its `date`; later progress goes in later entries on the same project (see Dates and status changes). A past preprint that later passed peer review or an independent check meets the bar, entered together with that later status change.
 
 The RSS feed only carries entries whose `date` is within 60 days of their `added` date, so past results never flood subscribers.
 

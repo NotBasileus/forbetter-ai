@@ -16,7 +16,7 @@ Leave out routine regulatory clearances, funding, launches without results and p
 
 ## 3. Write up to 15 entries
 
-For each result: open the primary source and, where one exists, an independent report. Every number must appear on a page you opened; drop figures you cannot confirm. Skip results whose sources no longer open. Rate each entry as things stood on its `date`, set the outcome, reuse or create its project, and set `added` to today.
+For each result: open the primary source and, where one exists, an independent report. Every number must appear on a page you opened; drop figures you cannot confirm. Skip results whose sources no longer open. Date each result by its first public appearance (often a preprint), rate it as things stood on that date, set the outcome, reuse or create its project, and set `added` to today. A later status change, such as journal publication of a preprint, is its own entry linked with `updates`, as `CLAUDE.md` describes.
 
 When a project has several results in the period, add them as separate entries linked with `updates`, oldest first, so the project's history reads in order. Keep project statuses current.
 

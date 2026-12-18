@@ -1,0 +1,32 @@
+{
+  "id": "2026-06-23-radar-rare-disease-trial",
+  "date": "2026-06-23",
+  "added": "2026-12-17",
+  "title": "AI assistant lifts doctors' rare-disease diagnoses in a trial: RaDaR",
+  "project": "radar",
+  "category": "health",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Big gain, but shown only on past cases",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "Tsinghua University and Peking Union Medical College Hospital, with hospitals across China and partners in Singapore, Australia and the UK.",
+  "in_short": "Rare diseases are hard to spot because most doctors seldom see them. In a trial, doctors using a free AI assistant found the right diagnosis far more often than doctors using web search.",
+  "impact": "Of 76 doctors who finished the trial, those using RaDaR got 49.44% of diagnoses right, against 28.00% with web search alone. In a review of past records, it flagged the final diagnosis before doctors documented suspecting it in 61.06% of cases.",
+  "caveats": "A preprint, not yet peer reviewed. The cases were past records, not live patients. Doctors using RaDaR were more often confidently wrong: 65.9% of their wrong answers came with high confidence, against 27.1% with search.",
+  "in_detail": "RaDaR is an open-source reasoning model with 32 billion parameters, trained on 49,170 real and 104,666 synthetic cases. In the trial, 84 doctors from 28 hospitals were randomized; each worked five real cases cut off before the diagnosis, using RaDaR and the web or the web alone. Calibration error was higher with RaDaR (0.48 against 0.39).",
+  "sources": [
+    {
+      "title": "A specialized reasoning large language model for accelerating rare disease diagnosis (arXiv preprint)",
+      "url": "https://arxiv.org/abs/2606.24510",
+      "kind": "primary"
+    }
+  ]
+}

@@ -18,7 +18,7 @@ Good queries name a kind of result, not just a topic: "randomized trial AI", "de
 
 ## 3. Choose
 
-Keep only items that qualify under `CLAUDE.md` ("What qualifies" and "Outcomes") and whose result falls inside the window. Look for setbacks too: failed or null trials, withdrawn or reversed rollouts, and harm found in use, for projects on the site or widely used or promoted. Then drop:
+Keep only items that qualify under `CLAUDE.md` ("What qualifies" and "Outcomes") and whose news falls inside the window. The news may be a status change on an older result (for example, a journal paper for a preprint): follow "Dates and status changes" in `CLAUDE.md`, which may mean two entries, the original result dated to its first public appearance and the status change linked to it. Look for setbacks too: failed or null trials, withdrawn or reversed rollouts, and harm found in use, for projects on the site or widely used or promoted. Then drop:
 
 - anything whose project and result already have an entry (same project, same result or same source URL); a material new result on a covered project becomes a new entry with `updates` set;
 - anything you cannot verify from a page you can open;
@@ -28,7 +28,7 @@ There is no quota. Zero entries is a normal outcome on a quiet night. Never lowe
 
 ## 4. Verify and write
 
-For each item: open the primary source and, when one exists, an independent report. Every number must appear on a page you opened. Set the outcome and rate maturity, significance and evidence with the rubric in `CLAUDE.md`. Reuse the existing project when there is one; otherwise create `data/projects/<id>.json` first. If a setback ends or pauses a project, update that project's status, date and note. Write the entry as `data/entries/<id>.json` with `added` set to today.
+For each item: check whether the result first appeared earlier (a preprint or announcement) and date it by that first appearance. Open the primary source and, when one exists, an independent report. Every number must appear on a page you opened. Set the outcome and rate maturity, significance and evidence with the rubric in `CLAUDE.md`. Reuse the existing project when there is one; otherwise create `data/projects/<id>.json` first. If a setback ends or pauses a project, update that project's status, date and note. Write the entry as `data/entries/<id>.json` with `added` set to today.
 
 Before committing, reread each new entry against its sources once: numbers, names, dates, and whether the ratings follow the rubric.
 

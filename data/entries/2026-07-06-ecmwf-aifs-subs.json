@@ -1,0 +1,32 @@
+{
+  "id": "2026-07-06-ecmwf-aifs-subs",
+  "date": "2026-07-06",
+  "added": "2026-12-17",
+  "title": "AI model matches physics model for 2–6 week forecasts: ECMWF AIFS-SUBS",
+  "project": "ecmwf-aifs",
+  "category": "weather",
+  "regions": [
+    "Europe",
+    "Global"
+  ],
+  "org_types": [
+    "intergovernmental"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Matches current skill at far lower cost",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "European Centre for Medium-Range Weather Forecasts (ECMWF), an intergovernmental agency.",
+  "in_short": "The European weather centre ECMWF built an AI model that forecasts two to six weeks ahead about as well as its traditional model, using a tiny fraction of the energy.",
+  "impact": "Across weeks 2–6, AIFS-SUBS matched the probabilistic skill of ECMWF's operational physics-based system. It extended useful forecasts of the Madden–Julian Oscillation's rainfall signal by eight days and used about 200 times less energy to run.",
+  "caveats": "ECMWF's own evaluation, on past years held back for testing (2007–2011). A preprint, not yet peer reviewed, and not yet running in real time.",
+  "in_detail": "AIFS-SUBS adapts ECMWF's AIFS-CRPS medium-range model to longer lead times. A second version trained only on ERA5 reanalysis data ran slightly ahead of the physics-based system at weeks 3 and 4 in the AI Weather Quest competition. The Madden–Julian Oscillation is a tropical rainfall pattern that shapes weather weeks later.",
+  "sources": [
+    {
+      "title": "AIFS-SUBS: Extending data-driven forecasting to sub-seasonal timescales (arXiv preprint)",
+      "url": "https://arxiv.org/abs/2607.05100",
+      "kind": "primary"
+    }
+  ]
+}

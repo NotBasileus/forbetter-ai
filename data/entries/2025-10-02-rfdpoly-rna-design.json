@@ -1,0 +1,31 @@
+{
+  "id": "2025-10-02-rfdpoly-rna-design",
+  "date": "2025-10-02",
+  "added": "2026-12-17",
+  "title": "AI-designed RNA shapes fold as planned in lab tests: RFDpoly",
+  "project": "rfdpoly",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Extends structure-based design from proteins to complex RNA folds",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "The University of Washington's Institute for Protein Design, with collaborators.",
+  "in_short": "Researchers used AI to design RNA molecules with new three-dimensional shapes, and most folded as intended in lab tests. RNA is the basis of some medicines and molecular sensors.",
+  "impact": "Of 50 compact RNA designs checked by chemical probing (SHAPE-seq), 42 scored above the 0.8 OpenKnot threshold for matching their planned base pairing. A designed protein–DNA complex matched its computer model within 1.76 Å RMSD in a crystal structure.",
+  "caveats": "A preprint, not yet peer reviewed. Passing is a base-pairing score, not a full 3D match for every design. Of 19 designs taken to electron microscopy, a detailed reconstruction is reported for one. Only one protein–DNA complex has a crystal structure.",
+  "in_detail": "RFDpoly extends the RFdiffusion protein model so it can generate RNA, DNA and mixed backbones; a companion model, NA-MPNN, then chooses the sequences. Compact RNA 'pseudocycle' designs of 240 nucleotides were probed with SHAPE-seq, and one gave a 6.6 Å cryo-EM reconstruction matching its design.",
+  "sources": [
+    {
+      "title": "De novo design of RNA and nucleoprotein complexes (bioRxiv preprint, via PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12621682",
+      "kind": "primary"
+    }
+  ]
+}

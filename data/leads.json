@@ -14,13 +14,6 @@
     "why": "Peer-reviewed in Nature 2026-09-02 (DOI 10.1038/s41586-026-10952-3); abstract reports RNA transfer several orders of magnitude above widely used vehicles, over 100 designs, pig Duchenne gene edit. Earlier preprint on Research Square 2024-10-14 (rs-5123765, DOI 10.21203/rs.3.rs-5123765/v1); its text (a .docx) could not be read. Open the preprint and get a confirmed fold figure, then enter the pair."
   },
   {
-    "title": "Khan Academy with Khanmigo: small math gains in a two-year randomized trial, no sign the AI tutor added to them (NBER w35620)",
-    "date": "2026-08-01",
-    "url": "https://www.nber.org/papers/w35620",
-    "category": "education",
-    "why": "Found in the 2026-12-18 thin-category sweep, outside its window. Cluster randomized trial in 18 Tennessee middle schools (Oreopoulos and Low): +1.3 national percentile ranks per term, about 0.06-0.08 SD a year; gains resemble Khan Academy without AI; 96% tried Khanmigo, median use about a third of practice days. KQED says NBER circulated it in August; Chalkbeat covered it 2026-08-25. Confirm the first public date (NBER issue or EdWorkingPaper 26-1551), then enter: credit the program, AI share unknown, minor."
-  },
-  {
     "title": "Antom 3-in-1 Transformer cuts payment loss rate 37.88% in a four-month online experiment (Ant International)",
     "date": "2026-11-01",
     "url": "https://arxiv.org/pdf/2611.25403",
@@ -54,5 +47,40 @@
     "url": "https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid",
     "category": "energy",
     "why": "Skipped on 2026-12-18 partly because it fell before that sweep's window, which no longer excludes results; re-judge under current rules. Reported cut in interconnection data preparation from two weeks to hours."
+  },
+  {
+    "title": "Forest Foresight: WWF and WUR AI predicts illegal deforestation; Gabon reports 34 actions in six months",
+    "date": "2025-09-10",
+    "url": "https://www.wur.nl/en/news/ai-system-predicts-illegal-deforestation-already-prevented-clearing-30-hectares-near-gold-mine",
+    "category": "nature",
+    "why": "Found in the 2026-12-18 light-category recheck. For the 2025 nature backfill cell. WUR page reports 34 actions in six months and an illegal gold mine found in time, saving 30 hectares; no accuracy or comparison (method none, self-reported). Look for WWF's own release or an independent evaluation to meet the past-results bar."
+  },
+  {
+    "title": "WFP Enterprise Deduplication Service prevented $431,000 in duplicated aid over six months in Mali",
+    "date": "2026-05-19",
+    "url": "https://www.wfp.org/stories/every-meal-counts-how-wfp-using-ai-reach-more-people-faster",
+    "category": "public-services",
+    "why": "Found in the 2026-12-18 recheck via a secondary page. Open WFP's own story for the first date, the Mali pilot figures and whether the deduplication uses AI; projected 2026 savings ($4.7 million) are projections and stay out. Self-reported; check the past-results bar."
+  },
+  {
+    "title": "MIDAS: AI grouping of court orders makes clerks 37.6% more productive in a Fortaleza pilot (IDB working paper)",
+    "date": "2026-06-01",
+    "url": "https://publications.iadb.org/publications/spanish/document/IA-y-productividad-Judicial-El-impacto-de-MIDAS-en-las-Cortes-de-Fortaleza-Brasil.pdf",
+    "category": "public-services",
+    "why": "Found in the 2026-12-18 recheck (in Spanish). Pilot 30 June to 14 August 2025, 62 staff, randomization at the resolution level: about 10 more documents a day (+37.6%). Authors include a court official and the IDB co-financed, so likely self-reported. Backlog and quality not measured. Confirm exact date and notability (press coverage) first."
+  },
+  {
+    "title": "Chile IPS predictive model locates unclaimed pension payments; unclaimed sum down 87%",
+    "date": "2025-07-25",
+    "url": "https://www.hacienda.cl/noticias-y-eventos/noticias/mejoras-en-educacion-salud-y-pensiones-a-partir-de-ia-los-casos-de-exito",
+    "category": "public-services",
+    "why": "Found in the 2026-12-18 recheck (in Spanish). For the 2025 public-services backfill cell. Seminar write-up: 1.2 million payments recovered, unclaimed US$130 million to US$17 million. Find IPS's own report with the period and whether the model's share is separated from the outreach program."
+  },
+  {
+    "title": "Gemini Guided Learning: randomized trial with 1,763 students in Sierra Leone raises math scores 0.258 SD",
+    "date": "2026-06-09",
+    "url": "https://deepmind.google/blog/measuring-the-impact-of-learning-with-ai-in-sierra-leone-and-beyond/",
+    "category": "education",
+    "why": "Found in the 2026-12-18 recheck. Pre-registered eight-week RCT in 12 Port Loko schools with Fab AI and the Ministry of Education. Check whether Laterite or Oxford MeasurEd collected the data independently (decides evidence and the past-results bar), and confirm the first public date."
   }
 ]

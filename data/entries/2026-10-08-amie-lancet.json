@@ -1,0 +1,38 @@
+{
+  "id": "2026-10-08-amie-lancet",
+  "date": "2026-10-08",
+  "added": "2026-12-18",
+  "title": "Diagnostic chatbot patient study passes peer review in The Lancet: Google AMIE",
+  "project": "google-amie",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a preprint result",
+  "evidence": "peer-reviewed",
+  "outcome": "advance",
+  "updates": "2026-03-09-amie-primary-care-feasibility",
+  "who": "Google and Beth Israel Deaconess Medical Center.",
+  "in_short": "The study of Google's diagnostic chatbot interviewing real patients before visits was published in The Lancet. The published analysis covers 98 patients and reports the same main findings as the preprint.",
+  "impact": "Among 98 patients who completed both the chat and the visit, the AI's top seven suggestions included the final diagnosis in 90% of cases. Its top suggestion matched in 56%. No conversation had to be stopped, and supervisors found one hallucination. In 44 visits where doctors read the transcript first, it helped them prepare 75% of the time.",
+  "caveats": "Small, single-clinic and supervised throughout, so it does not show safety without a doctor watching. Alphabet funded the study, and a co-author was a visiting researcher at Google.",
+  "in_detail": "The single-arm study enrolled 114 patients from 1,452 urgent care visits during the study window. Doctors said the transcript may have changed how they handled the visit 57% of the time. Patient attitudes toward AI improved after the chat and stayed higher after the visit.",
+  "sources": [
+    {
+      "title": "Google AMIE study adds evidence of medical AI's promise with patients (R&D World)",
+      "url": "https://www.rdworldonline.com/?p=83532",
+      "kind": "independent"
+    },
+    {
+      "title": "AMIE clinical study in The Lancet (Google)",
+      "url": "https://blog.google/innovation-and-ai/technology/health/amie-clinical-study-lancet/",
+      "kind": "primary"
+    }
+  ]
+}

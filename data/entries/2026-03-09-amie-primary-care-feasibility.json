@@ -1,0 +1,32 @@
+{
+  "id": "2026-03-09-amie-primary-care-feasibility",
+  "date": "2026-03-09",
+  "added": "2026-12-18",
+  "title": "Diagnostic chatbot interviews real patients before visits, no safety stops: Google AMIE",
+  "project": "google-amie",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Matched doctors' diagnoses in quality; no outcome gain measured",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "Google and Beth Israel Deaconess Medical Center.",
+  "in_short": "Real primary-care patients chatted with Google's diagnostic AI before urgent visits while a doctor watched each conversation live. No chat had to be stopped for safety, and the AI's list of likely diagnoses usually included the right one.",
+  "impact": "Preprint: 100 adults completed a text chat up to five days before their appointment, and supervisors stopped none. The AI's differential included the final diagnosis in 90% of cases, with 75% top-3 accuracy. In blinded review, its differentials and plans were similar in quality to the doctors' own (p = 0.6 for differentials).",
+  "caveats": "A small single-clinic study with a physician supervising every chat. Doctors outperformed the AI on how practical and cost-effective its management plans were. Alphabet funded the study, and it is not yet peer reviewed.",
+  "in_detail": "The prospective, single-arm feasibility study ran from April to November 2025 at a BIDMC primary care practice. Patients' attitudes toward AI improved after the chat (p < 0.001). Primary care physicians reported the AI's summaries were useful in preparing for visits.",
+  "sources": [
+    {
+      "title": "A prospective clinical feasibility study of a conversational diagnostic AI in an ambulatory primary care clinic (arXiv)",
+      "url": "https://arxiv.org/abs/2603.08448",
+      "kind": "primary"
+    }
+  ]
+}

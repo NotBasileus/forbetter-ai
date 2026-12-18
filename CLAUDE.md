@@ -13,6 +13,7 @@ Most coverage of AI focuses on harms. This site exists to record the measurable 
 | `data/taxonomy.json` | Categories, rating scales, outcomes, project statuses and organization types. The single source of truth for allowed values. |
 | `data/backfill.json` | The year-by-category checklist for adding past results (2020 onward). |
 | `data/leads.json` | Qualifying results a run found but could not finish writing; the next run works through them first. Not published. |
+| `data/skipped.json` | Results a run considered and left out, each with the date checked and a one-line reason, so exclusions can be reviewed. Not published. |
 | `data/site.json` | Site name, tagline, base URL, custom domain, repo URL. |
 | `build.py` | Validates entries and builds the site into `_site/`. Standard library only. |
 | `static/` | `style.css` and `app.js`, copied into the built site. |

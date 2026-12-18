@@ -6,7 +6,8 @@ You are adding new entries to For Better AI, a public feed of real-world results
 
 - Run `python3 build.py --check` to confirm the repository is valid before you change anything.
 - List every entry in `data/entries/` (its `id`, `date`, `project`, `title` and source URLs) and every project in `data/projects/`. You will use these to avoid duplicates and to reuse existing projects.
-- Open `data/leads.json`. These are qualifying results an earlier run found but did not finish. Work through them first, whatever their date, removing each one as you write it up or rule it out.
+- Open `data/leads.json`. These are qualifying results an earlier run found but did not finish. Work through them first, whatever their date, removing each one as you write it up or rule it out. A lead you rule out goes into `data/skipped.json` (see section 3).
+- Open `data/skipped.json`, the record of results earlier runs considered and left out. Do not re-judge an item already there (same URL or same result) unless there is new information, such as a paper, a lab result or a deployment that was missing before; then judge it again from scratch.
 - The search window starts 3 days before the newest `added` date (to catch late coverage) and ends today. If there are no entries, use the last 7 days.
 
 ## 2. Search
@@ -28,6 +29,8 @@ Keep only items that qualify under `CLAUDE.md` ("What qualifies" and "Outcomes")
 - anything whose project and result already have an entry (same project, same result or same source URL); a material new result on a covered project becomes a new entry with `updates` set;
 - anything you cannot verify from a page you can open.
 
+Record every result you considered and left out: anything you opened, or whose search result described an AI result in one of the categories, and then did not add. Add each to `data/skipped.json` as `{checked, title, date, url, category, reason}`: `checked` is today, `date` is when the news first became public, and `reason` is one line naming the rule it failed (for example "funding and unconfirmed hypotheses, no measured result", "duplicate of an existing entry", "outside the window", "could not verify the figures"). Search results that are plainly off-topic need no record.
+
 There is no quota and no cap. Zero entries is a normal outcome on a quiet night, and dozens is normal on a busy one. Never lower the bar to add something, and never drop a qualifying result to keep the count down. If you run short of time or room before writing them all, add each unfinished one to `data/leads.json` as `{title, date, url, category, why}` and commit that file with the entries.
 
 ## 4. Verify and write
@@ -39,9 +42,9 @@ Before committing, reread each new entry against its sources once: numbers, name
 ## 5. Publish
 
 - Run `python3 build.py --check`. Fix every problem it reports.
-- Commit only new or changed files in `data/entries/` and `data/projects/`, with the message `Add N entries (YYYY-MM-DD)`. Pull with rebase first (another run may have pushed), then push to `main`. Pushing publishes the site.
-- If nothing qualified, commit nothing.
+- Commit only new or changed files in `data/entries/`, `data/projects/`, `data/leads.json` and `data/skipped.json`, with the message `Add N entries (YYYY-MM-DD)`. Pull with rebase first (another run may have pushed), then push to `main`. Pushing publishes the site.
+- If nothing qualified, still commit `data/skipped.json` (and `data/leads.json` if it changed), with the message `No entries (YYYY-MM-DD)`.
 
 ## 6. Report
 
-Finish with a short message: how many entries were added, and for each its title, outcome and three ratings. Name any entry rated differently from similar entries already on the site, and why. If none were added, say so in one line and name the closest near-miss and why it was left out.
+Finish with a short message: how many entries were added, and for each its title, outcome and three ratings. Name any entry rated differently from similar entries already on the site, and why. Then list every result left out tonight, one line each: its title and the reason recorded in `data/skipped.json`. If none were added, say so in one line before that list.

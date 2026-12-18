@@ -270,9 +270,15 @@
   const renderLine = () => {
     const line = $('#line');
     if (lineShown !== lineF) {
-      const vals = tax[LINE[lineF].tax] || [];
+      let vals = tax[LINE[lineF].tax] || [];
+      // Categories have no order of their own: most results first, by the whole collection so stops stay put while filtering.
+      if (lineF === 'cat') {
+        const n = {};
+        for (const e of all) n[e.category] = (n[e.category] || 0) + 1;
+        vals = vals.map((v, i) => [v, i]).sort((a, b) => (n[b[0].id] || 0) - (n[a[0].id] || 0) || a[1] - b[1]).map(([v]) => v);
+      }
       line.innerHTML = '<span class="bend" aria-hidden="true"></span>' + vals.map((v) =>
-        `<button class="stop" type="button" data-v="${esc(v.id)}" aria-pressed="false" id="stop-${esc(v.id)}">`
+        `<button class="stop${lineF === 'outcome' ? ` o-${esc(v.id)}` : ''}" type="button" data-v="${esc(v.id)}" aria-pressed="false" id="stop-${esc(v.id)}">`
         + `<span class="dot" aria-hidden="true"></span><span class="n">0</span>`
         + `<span class="nm">${esc(v.name)}</span><span class="mn">${esc(v.meaning || v.covers || '')}</span></button>`).join('');
       const n = vals.length;

@@ -32,18 +32,10 @@ For interactive sessions working on the site with its owner. The scheduled runs 
 ## Open items
 
 - **Search tracker:** after about 10 nightly logs, run `python3 tools/search_stats.py` and prune searches it flags (finds nothing, only duplicates, or only what other searches find).
-- **Backfill:** decide whether to schedule it, once usage is clear.
-- **Claude Conjectures** (Anthropic, 2026-12-17): the owner asked to hold off judging it; revisit.
-- **Cards:** an idea, not adopted: put evidence right beside significance so a "Major" from a company preprint reads as such at a glance.
+- **Backfill:** not scheduled (owner, 2026-12-18). The owner may run a large batch later, once the open fixes are done; decide its exclusion record (below) then.
 - **Leads:** `data/leads.json` holds results found but not yet written; the nightly run works through them first.
 
 ### Handed over from the 2026-12-18 build chat
-
-Entry fixes:
-- **Seattle Green Light** (`2026-12-17-seattle-green-light-44-intersections`): add the caveat that results were measured against the previous timings, not a conventional retiming (Boston's entry already says this).
-- **NICE CaRi-Heart** (`2026-12-02-nice-cari-heart`): rated `minor` as a status change, but `updates` is not set; link it to `2026-07-29-cari-heart-fda-de-novo`.
-- **Mollie Chopper** (`2026-12-03-mollie-chopper-card-fraud`): dated December 3 from a paper-index listing; the press release was December 9. Confirm the arXiv submission date and change `date` (and `id`, before anyone links to it) if it is later.
-- **Gemini Transcribe** (`2026-12-10-gemini-transcribe-youtube-captions`): its error rates come from Artificial Analysis benchmarks, a third party. Check whether that makes `evidence` `independent` rather than `self-reported`.
 
 Judgement calls to revisit if anyone questions them:
 - **Rentosertib** (both entries): compared with placebo. Not confirmed whether placebo patients stayed on their usual lung-fibrosis drugs, which decides whether placebo counts as business as usual. Left `moderate`.
@@ -51,6 +43,10 @@ Judgement calls to revisit if anyone questions them:
 - **RhoAgent and Profluent**: kept `moderate` because their largest gains are best cases; their typical gains are smaller. **LLM trial error detection**: kept `moderate`; models range from about 2 to 3.5 times human reviewers. **Watch Duty**: `minor` because the source never names its 38% error baseline. **DeepMind SL2T**: `moderate` under the practical-first rule rather than `major` as newly possible.
 
 Records and process:
-- **Exclusions from the thin-category sweep.** The 19 results left out on 2026-12-18 were in `data/skipped.json`, which was removed when the nightly log became the only exclusion record. They were not moved into a search log, so the collector will not see them as already considered. They are in git history (`git show 08563fb:data/skipped.json`). Either migrate them into `data/search_log/2026-12-18.json` or accept that a run may re-judge them.
 - **Backfill has no exclusion record.** `prompts/backfill.md` writes no search log, so if it is scheduled, its left-out results go unrecorded. Decide when backfill is revisited.
-- **First runs on the new rules:** read tonight's collector report (it now names its model and should work through all 7 leads), and check the December 28 roundup, the first with the checks-only second pass.
+- **First runs on the new rules:** read tonight's collector report (it now names its model and should work through all 8 leads), and check the December 28 roundup, the first with the checks-only second pass.
+
+Questions for automating (raised 2026-12-18 while clearing the items above):
+- **Changing an id.** `CLAUDE.md` says never change an id, but `build.py` requires the id to start with the date, so a wrong date cannot be fixed without one. Mollie Chopper's id was changed the day it was added. A rule is needed for later cases, for example: ids may change only before the entry reaches the feed or roundup, and otherwise the date stays with a correction note.
+- **Maker-cited outside benchmarks.** Gemini Transcribe's figures were measured by Artificial Analysis, a separate firm, and cited by Google. It was rated `independent` after opening the firm's own pages. The rules do not say whether a run must open the outside party's page, or whether the maker's citation is enough; this one required opening it.
+- **Unnamed comparison points.** For Seattle Green Light, no opened source names the baseline, so the caveat says so rather than repeating Boston's wording. Runs should state only the baseline a source names.

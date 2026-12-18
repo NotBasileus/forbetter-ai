@@ -21,7 +21,7 @@
   "who": "The Seattle Department of Transportation and Google Research.",
   "in_short": "Seattle now uses Google's AI suggestions to retime traffic lights at dozens of intersections. The city and Google estimate drivers stop less and burn less fuel as a result.",
   "impact": "Signals at 44 Seattle intersections have been retimed. The city and Google estimate stops fell 10%, saving drivers about 86,000 hours, 43,000 gallons of fuel and 474 metric tons of carbon a year.",
-  "caveats": "All figures are estimates from the city and Google; the method is not published and no independent check is reported. Google says its climate figures assume a single vehicle type rather than the local mix.",
+  "caveats": "All figures are estimates from the city and Google; the method is not published and no independent check is reported. Google says its climate figures assume a single vehicle type rather than the local mix. Neither source says what the estimates are compared with, such as the previous timings or a conventional retiming.",
   "in_detail": "Green Light uses anonymized, aggregated Google Maps driving data to flag signals whose timing could improve, such as shorter reds when traffic is light or coordinated runs of green lights. City engineers review the suggestions on a dashboard and choose which to adopt. Seattle started in late 2022 with two intersections in Ballard; Google says the service is now available in more than 100 cities.",
   "sources": [
     {
@@ -33,6 +33,12 @@
       "title": "Google's AI traffic light project now covers 44 Seattle intersections (GeekWire)",
       "url": "https://www.geekwire.com/2026/googles-ai-traffic-light-project-now-covers-44-seattle-intersections-saving-drivers-86k-hours-a-year/",
       "kind": "independent"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Added the caveat that the sources do not name the comparison point."
     }
   ]
 }

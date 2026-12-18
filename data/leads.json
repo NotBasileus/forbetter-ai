@@ -47,5 +47,12 @@
     "url": "https://www.thinkbusiness.ie/articles/bank-of-ireland-ai-payment-fraud-losses-drop-featurespace/",
     "category": "safety",
     "why": "Outside the sweep window; for backfill. Bank reports attempted payment fraud down 30% and customer fraud losses down 25% since adoption in 2024; periods not stated. Look for the bank's or Featurespace's original release."
+  },
+  {
+    "title": "Duke Energy interconnection data prep cut from two weeks to hours (AWS)",
+    "date": "2026-09-01",
+    "url": "https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid",
+    "category": "energy",
+    "why": "Skipped on 2026-12-18 partly because it fell before that sweep's window, which no longer excludes results; re-judge under current rules. Reported cut in interconnection data preparation from two weeks to hours."
   }
 ]

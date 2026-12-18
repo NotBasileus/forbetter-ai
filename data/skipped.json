@@ -126,5 +126,29 @@
     "url": "https://www.preventionweb.net/collections/artificial-intelligence-ai-disaster-risk-reduction",
     "category": "weather",
     "reason": "Launch with nothing measured yet"
+  },
+  {
+    "checked": "2026-12-18",
+    "title": "Investigators deploy AI and covert teams against wildlife syndicates in Brazil (Mongabay)",
+    "date": "2026-12-11",
+    "url": "https://news.mongabay.com/2026/12/investigators-deploy-ai-and-covert-teams-to-outsmart-wildlife-syndicates-in-brazil/",
+    "category": "nature",
+    "reason": "Only AI use is a 2025 study predicting likely trafficking airports; no measured result, and the study predates this window"
+  },
+  {
+    "checked": "2026-12-18",
+    "title": "Quechua community camera-trap project records 10 Andean bears (Mongabay)",
+    "date": "2026-11-28",
+    "url": "https://news.mongabay.com/2026/11/quechua-community-in-peru-builds-up-andean-bear-camera-trap-project-on-their-own-reserve/",
+    "category": "nature",
+    "reason": "No AI involved; bears identified by camera traps and facial markings"
+  },
+  {
+    "checked": "2026-12-18",
+    "title": "EcoFarm AI decision support for smallholder fish ponds in Mandla, India (CGIAR)",
+    "date": "2026-11-25",
+    "url": "https://www.cgiar.org/news-events/news/ecofarm-ai-powered-precision-agroecology-every-pond-helps-smallholders-optimize",
+    "category": "food-water",
+    "reason": "Calls itself field-tested but gives no figures; impact evaluation with comparison groups is planned for a later phase"
   }
 ]

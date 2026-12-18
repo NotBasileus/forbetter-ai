@@ -1,0 +1,32 @@
+{
+  "id": "2026-03-23-afb-ai-quagmire-survey",
+  "date": "2026-03-23",
+  "added": "2026-12-18",
+  "title": "Blind riders keen on driverless cars, but half found them not fully accessible: AFB",
+  "project": "afb-ai-disability-survey",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Survey shares with no before-and-after or tool comparison",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "The American Foundation for the Blind's Public Policy and Research Institute.",
+  "in_short": "A large survey by a blindness organisation found disabled people use AI tools such as image recognition more than others, and blind people are keen on driverless cars. But only about half of blind riders found those cars fully accessible.",
+  "impact": "Surveys of 1,070 people with disabilities and 665 without found 74% of blind people enthusiastic about autonomous vehicles, against 41% of sighted people, yet only 49% of blind people who had ridden in them found them fully accessible. 73% of all respondents preferred a human to an AI chatbot for private matters (AFB release).",
+  "caveats": "Self-reported survey answers, not tests of specific tools. The release does not say which vehicles or services people used, and gives no figures for how well image recognition or voice assistants worked. Mostly attitudes and experiences in the United States.",
+  "in_detail": "The second phase of AFB's research on AI and disability, comparing disabled and non-disabled respondents. Disabled people reported more use of AI tools for many tasks and more trouble with automated job application and screening systems, without figures for the latter. The accessibility finding is the clearest measure of a tool falling short for the people it serves.",
+  "sources": [
+    {
+      "title": "Research reveals attitudes about the reach of AI, with a focus on disability (American Foundation for the Blind)",
+      "url": "https://afb.org/news-publications/press-room/press-release-archive/press-release-2026/research-reveals-attitudes-reach-AI-focus-disability",
+      "kind": "primary"
+    }
+  ]
+}

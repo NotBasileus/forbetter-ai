@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-04-01 to 2026-10-27, in seven windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, then April); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-03-01 to 2026-10-27, in eight windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, then March); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-cities-1",
@@ -102,6 +102,11 @@
    "id": "bf-2026-cities-20",
    "query": "city AI traffic signals transit results announced April 2026 percent reduction",
    "results": 14
+  },
+  {
+   "id": "bf-2026-cities-21",
+   "query": "city AI pilot results March 2026 traffic transit buildings reduced percent",
+   "results": 16
   }
  ],
  "items": [
@@ -303,6 +308,17 @@
    ],
    "outcome": "skipped",
    "reason": "Outside this window; the September window searched cities.",
+   "category": "cities"
+  },
+  {
+   "title": "San José AI transit signal priority raises bus speeds 20% (Route Fifty)",
+   "url": "https://www.route-fifty.com/infrastructure/2026/02/california-city-taps-ai-improve-public-bus-service-and-increase-ridership/411264/",
+   "date": "2026-02",
+   "found_by": [
+    "bf-2026-cities-21"
+   ],
+   "outcome": "lead",
+   "reason": "February 2026, before this window; already in leads.json for the February window.",
    "category": "cities"
   }
  ]

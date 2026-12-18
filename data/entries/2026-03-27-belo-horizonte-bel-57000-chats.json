@@ -1,0 +1,32 @@
+{
+  "id": "2026-03-27-belo-horizonte-bel-57000-chats",
+  "date": "2026-03-27",
+  "added": "2026-12-18",
+  "title": "City AI assistant answered 57,000 requests in three months: Belo Horizonte's Bel",
+  "project": "belo-horizonte-bel",
+  "category": "public-services",
+  "regions": [
+    "Brazil"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Usage count only; no baseline",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The city government of Belo Horizonte, Brazil, and its IT company Prodabel.",
+  "in_short": "Residents of Belo Horizonte can ask an AI assistant about city services in everyday words, day or night, on WhatsApp and city apps. In its first three months it handled tens of thousands of requests.",
+  "impact": "Bel handled more than 57,000 requests between its December 2025 launch and late March 2026. The city says people take about 15 minutes on average to get what they need (city news page, in Portuguese).",
+  "caveats": "Counts of use only, reported by the city. No comparison with phone lines or service desks, no accuracy or satisfaction figures, and no measure of whether requests were resolved.",
+  "in_detail": "The assistant uses AI to interpret free-text questions and return the relevant link or information, across WhatsApp, the city portal and apps. Common topics were property tax and fee slips, seasonal programmes and requests such as pothole repair and tree pruning.",
+  "sources": [
+    {
+      "title": "Ferramenta Bel completa três meses com mais de 57 mil chats atendidos (Prefeitura de Belo Horizonte, in Portuguese)",
+      "url": "https://prefeitura.pbh.gov.br/noticias/ferramenta-bel-completa-tres-meses-com-mais-de-57-mil-chats-atendidos",
+      "kind": "primary"
+    }
+  ]
+}

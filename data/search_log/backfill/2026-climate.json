@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-04-01 to 2026-10-27, in seven windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, then April); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-03-01 to 2026-10-27, in eight windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, then March); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-climate-1",
@@ -106,6 +106,11 @@
   {
    "id": "bf-2026-climate-21",
    "query": "AI climate pollution monitoring results April 2026 satellite detected leaks air quality",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-climate-22",
+   "query": "AI methane or emissions cut results announced March 2026 industrial",
    "results": 18
   }
  ],

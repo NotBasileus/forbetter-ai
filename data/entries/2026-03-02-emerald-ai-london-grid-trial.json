@@ -1,0 +1,33 @@
+{
+  "id": "2026-03-02-emerald-ai-london-grid-trial",
+  "date": "2026-03-02",
+  "added": "2026-12-18",
+  "title": "Data centre cut power on cue in simulated grid events: Emerald AI and National Grid",
+  "project": "emerald-ai-conductor",
+  "category": "energy",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Demonstration with no baseline for comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Emerald AI, EPRI, National Grid, Nebius and NVIDIA.",
+  "in_short": "In a London trial, software cut the power drawn by a cluster of AI chips whenever a simulated grid signal asked it to. Data centres that can do this could ease strain on the grid at peak times.",
+  "impact": "Over five days in December 2025, more than 200 simulated grid events were sent to a 96-GPU cluster. It shed about 30% of its load in roughly 30 seconds in a stress test, and held reductions for up to 10 hours (National Grid release).",
+  "caveats": "The grid events were simulated, on one small cluster, so effects on a real grid were not measured. Reported by the partners. The release gives a best case of up to 40%, not a typical figure. Capacity freed across the UK is a projection.",
+  "in_detail": "Emerald AI's Conductor software adjusted the power drawn by AI workloads on NVIDIA Blackwell Ultra hardware at Nebius's London site in response to grid signals. Tests included smoothing peaks such as football half-times and sustained reductions. There was no comparison with other ways of providing the same flexibility.",
+  "sources": [
+    {
+      "title": "UK-first trial of AI grid technology successfully demonstrates the ability of data centres to adjust power needs (National Grid)",
+      "url": "https://www.nationalgrid.com/uk-first-trial-ai-grid-technology-successfully-demonstrates-ability-data-centres-adjust-power-needs",
+      "kind": "primary"
+    }
+  ]
+}

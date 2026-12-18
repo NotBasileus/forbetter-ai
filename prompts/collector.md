@@ -6,6 +6,7 @@ You are adding new entries to For Better AI, a public feed of real-world results
 
 - Run `python3 build.py --check` to confirm the repository is valid before you change anything.
 - List every entry in `data/entries/` (its `id`, `date`, `project`, `title` and source URLs) and every project in `data/projects/`. You will use these to avoid duplicates and to reuse existing projects.
+- Open `data/leads.json`. These are qualifying results an earlier run found but did not finish. Work through them first, whatever their date, removing each one as you write it up or rule it out.
 - The search window starts 3 days before the newest `added` date (to catch late coverage) and ends today. If there are no entries, use the last 7 days.
 
 ## 2. Search
@@ -25,10 +26,9 @@ Then search for releases (see `CLAUDE.md`), which study-style queries miss. Run 
 Keep only items that qualify under `CLAUDE.md` ("What qualifies" and "Outcomes") and whose news falls inside the window. The news may be a status change on an older result (for example, a journal paper for a preprint): follow "Dates and status changes" in `CLAUDE.md`, which may mean two entries, the original result dated to its first public appearance and the status change linked to it. Look for setbacks too: failed or null trials, withdrawn or reversed rollouts, and harm found in use, for projects on the site or widely used or promoted. Then drop:
 
 - anything whose project and result already have an entry (same project, same result or same source URL); a material new result on a covered project becomes a new entry with `updates` set;
-- anything you cannot verify from a page you can open;
-- anything beyond two new entries about the same organization.
+- anything you cannot verify from a page you can open.
 
-There is no quota. Zero entries is a normal outcome on a quiet night. Never lower the bar to add something.
+There is no quota and no cap. Zero entries is a normal outcome on a quiet night, and dozens is normal on a busy one. Never lower the bar to add something, and never drop a qualifying result to keep the count down. If you run short of time or room before writing them all, add each unfinished one to `data/leads.json` as `{title, date, url, category, why}` and commit that file with the entries.
 
 ## 4. Verify and write
 

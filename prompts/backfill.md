@@ -14,13 +14,13 @@ Search at least 10 times for results published in that year in that category, se
 
 Leave out routine regulatory clearances, funding, launches without results and predictions.
 
-## 3. Write up to 15 entries
+## 3. Write the entries
 
 For each result: open the primary source and, where one exists, an independent report. Every number must appear on a page you opened; drop figures you cannot confirm. Skip results whose sources no longer open. Date each result by its first public appearance (often a preprint), rate it as things stood on that date, set the outcome, reuse or create its project, and set `added` to today. A later status change, such as journal publication of a preprint, is its own entry linked with `updates`, as `CLAUDE.md` describes.
 
 When a project has several results in the period, add them as separate entries linked with `updates`, oldest first, so the project's history reads in order. Keep project statuses current.
 
-Stop at 15 entries. Quality over coverage.
+There is no fixed number. Work through the cell's results carefully; if you run short of time or room, stop at a finished entry, set the cell to `partial`, and list what remains in its `notes` so the next run continues there.
 
 ## 4. Record progress and publish
 

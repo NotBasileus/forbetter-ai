@@ -12,6 +12,7 @@ Most coverage of AI focuses on harms. This site exists to record the measurable 
 | `data/projects/*.json` | One small record per project: name, one-line description, status. Every entry belongs to a project. |
 | `data/taxonomy.json` | Categories, rating scales, outcomes, project statuses and organization types. The single source of truth for allowed values. |
 | `data/backfill.json` | The year-by-category checklist for adding past results (2020 onward). |
+| `data/leads.json` | Qualifying results a run found but could not finish writing; the next run works through them first. Not published. |
 | `data/site.json` | Site name, tagline, base URL, custom domain, repo URL. |
 | `build.py` | Validates entries and builds the site into `_site/`. Standard library only. |
 | `static/` | `style.css` and `app.js`, copied into the built site. |
@@ -158,4 +159,4 @@ The RSS feed only carries entries whose `date` is within 60 days of their `added
 - Never invent or round a number away from its source. Never fill a gap from memory.
 - Never change an entry's `id`, or delete a published entry; add a correction instead.
 - Never pad: a night with no qualifying results adds nothing.
-- No more than two new entries about the same organization per run.
+- Never cap a run. Add every result that qualifies, however many or few, and carry over in `data/leads.json` any you cannot finish.

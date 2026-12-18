@@ -130,7 +130,9 @@ Decided 2026-12-18 after the 2026 backfill (now in `CLAUDE.md` and `prompts/back
 - When a primary page will not open, figures may come from coverage that cites it, labelled in `impact`.
 - Month windows: at least 3 searches per category plus lead rechecks.
 - Independence: any author from the builder or operator makes a result `self-reported`; the ALEKS entry was corrected to match.
-- Still open: program credit (item 4), the four significance calls (item 10). Biology design results stay as leads for now.
+- Program credit: the AI must be central to the work measured; a small piece of a much larger result does not qualify (reworded "Credit the AI only with what the comparison isolates").
+- The four significance calls (Sanford cap, seagrass map, Xaira typical target, Ontario audit) stand. Biology design results stay as leads for now.
+- Applied to existing entries: DeepMind Lean proofs, OpenAI Astra and OpenAI's October math release re-rated `major` to `moderate` with corrections. Entries that no longer qualify (WildObs, IRC SignpostChat, Vision Zero South West, Midland fleet, Oracle Opower) await a decision on how to take them off the feed, since entries are never deleted.
 
 Questions for automating (raised 2026-12-18 while clearing the items above):
 - **Changing an id.** `CLAUDE.md` says never change an id, but `build.py` requires the id to start with the date, so a wrong date cannot be fixed without one. The owner decided (2026-12-18) that the id follows the corrected date, as it would in an automated run; Mollie Chopper's id was changed this way. `CLAUDE.md` now says so: when a correction changes `date`, the `id` changes with it and the correction names the old id.

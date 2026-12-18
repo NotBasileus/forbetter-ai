@@ -12,7 +12,7 @@
     "company"
   ],
   "maturity": "early",
-  "significance": "major",
+  "significance": "moderate",
   "significance_reason": "Claimed resolutions of problems open for decades; outside checks pending",
   "evidence": "self-reported",
   "method": "none",
@@ -37,6 +37,12 @@
       "title": "AI makes discoveries in mathematics, computer science, physics, OpenAI says (Al Jazeera)",
       "url": "https://www.aljazeera.com/news/2026/10/27/ai-makes-discoveries-in-mathematics-computer-science-physics-openai-says",
       "kind": "independent"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Significance changed from major to moderate under the revised rule: a claimed solution to a long-open problem counts as newly possible only once someone other than its authors has checked it, and none had at this date."
     }
   ]
 }

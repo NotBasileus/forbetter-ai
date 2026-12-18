@@ -1,0 +1,33 @@
+{
+  "id": "2026-10-07-ai-rice-advisor-rct",
+  "date": "2026-10-07",
+  "added": "2026-12-18",
+  "title": "AI advice changed rice farmers' practices but not yields: WhatsApp rice advisor",
+  "project": "rice-ai-advisor-trial",
+  "category": "food-water",
+  "regions": [
+    "Philippines",
+    "India"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Practices improved about 0.1 SD over a chatbot without farming advice",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Researchers from MIT Sloan, the University of Pennsylvania, Cambridge Judge Business School and ESSEC, with local agronomy experts.",
+  "in_short": "In a randomized trial with nearly 2,000 rice farmers, an AI advisor on WhatsApp led farmers to change some farming practices. It did not change their yields or costs in that season.",
+  "impact": "Among 1,935 smallholder rice farmers over one production cycle, farmers given the AI advisor made more deliberate practice changes (+0.10 standard deviations) and ran better farming operations (+0.08 SD) than farmers given a chatbot with no farming content. Integrated pest management rose 0.11 SD. There were no statistically significant effects on yields, costs or other technology adoption.",
+  "caveats": "A working paper, not yet peer reviewed, by the team that built the advisor. One season only. Some adoption gains, such as new pesticides, were only suggestive. The comparison was a chatbot without farming content, not farmers' usual extension service.",
+  "in_detail": "A pre-registered randomized controlled trial assigned farmers to an agronomy advisor developed with local experts or a similar conversational bot without agronomic content. Outcomes are standardized indices of practice change, operational quality and adoption. The authors conclude that on-demand advice helps with what farmers can change using resources they have, especially time-sensitive problems.",
+  "sources": [
+    {
+      "title": "AI Advisory for Smallholder Farmers: A Randomized Field Experiment in the Philippines and India (SSRN)",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7572761",
+      "kind": "primary"
+    }
+  ]
+}

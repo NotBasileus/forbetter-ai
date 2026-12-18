@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-05-gpt-wildlife-id-colombia",
+  "date": "2026-11-05",
+  "added": "2026-12-18",
+  "title": "ChatGPT identified only about 1 in 10 Colombian wildlife photos: species ID study",
+  "project": "chatgpt-wildlife-id",
+  "category": "nature",
+  "regions": [
+    "Colombia"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No usable comparison; low accuracy against known identifications",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "setback",
+  "who": "A study by Gustavo Nicolas Paez Salamanca in the Biodiversity Data Journal, testing OpenAI's GPT-5.2.",
+  "in_short": "A general AI chatbot got most Colombian wildlife photos wrong when asked to name the species. It did worst on amphibians, birds and fish.",
+  "impact": "GPT-5.2 correctly identified 9.5% of 10,000 Colombian vertebrate photos, 2,000 per group. Species-level matches were about 17-19% for mammals and reptiles and under 5% for amphibians, birds and fishes. The author says other AI systems showed similar patterns.",
+  "caveats": "One model tested on one country's species in benchmark conditions. No comparison with specialist identification tools or human experts.",
+  "in_detail": "The study ran a fixed set of labelled photos across five vertebrate groups through GPT-5.2 and scored its answers at species level. It maps where errors cluster by group, to warn against relying on general chatbots for biodiversity records.",
+  "sources": [
+    {
+      "title": "When AI misidentifies wildlife: new study maps where species identification fails (Pensoft, via EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1151763",
+      "kind": "primary"
+    }
+  ]
+}

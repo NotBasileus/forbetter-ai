@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-02-goblins-deer-valley",
+  "date": "2026-11-02",
+  "added": "2026-12-18",
+  "title": "Frequent use of an AI math tutor linked to higher test scores in Arizona: Goblins",
+  "project": "goblins-math",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "0.11 SD higher scores for regular users than non-regular users",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Goblins and Deer Valley Unified School District in Arizona, with a study reported by Accelerate.",
+  "in_short": "In an Arizona school district, middle schoolers who regularly used an AI math tutor scored higher at year's end than those who did not. The study cannot show the tutor caused the gain.",
+  "impact": "Among about 6,000 middle schoolers in 2025-26, students who solved at least two problems a week scored 0.11 standard deviations higher on a year-end math test, which Accelerate equated to about three extra months of learning. Only 6% of students used it at least half an hour a week.",
+  "caveats": "Not randomized: regular users may differ from others in ways the study cannot rule out. The original report was not opened; figures are as reported by the Hechinger Report. Goblins' own page gives larger figures from its own analysis, not used here.",
+  "in_detail": "The study compared students by how much they used the tool, with similar classmates who had the same teachers as the comparison. Outcomes are year-end standardized math scores. A peer-reviewed University of Maryland study of the program is described as forthcoming.",
+  "sources": [
+    {
+      "title": "Proof Points: AI tutor results (The Hechinger Report)",
+      "url": "https://hechingerreport.org/proof-points-ai-tutor-results/",
+      "kind": "independent"
+    },
+    {
+      "title": "Deer Valley case study (Goblins)",
+      "url": "https://goblins.com/case-studies/deer-valley",
+      "kind": "primary"
+    }
+  ]
+}

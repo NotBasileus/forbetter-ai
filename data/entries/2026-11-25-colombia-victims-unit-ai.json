@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-25-colombia-victims-unit-ai",
+  "date": "2026-11-25",
+  "added": "2026-12-18",
+  "title": "Caseworkers handled 2.3 times as many cases at lower cost with AI: Colombia Victims Unit",
+  "project": "colombia-victims-unit-ai",
+  "category": "public-services",
+  "regions": [
+    "Colombia"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Cases per caseworker rose from 252 to 580",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Colombia's Unidad para las Víctimas with Outsourcing S.A.S.",
+  "in_short": "Colombia's agency for victims of the armed conflict says caseworkers using an AI-assisted process each handled more than twice as many cases, at lower cost per case.",
+  "impact": "From March to October, cases per caseworker rose from 252 to 580 while caseworkers fell from 136 to 97. Responses rose 81%, cost per case fell 44% including AI costs, and the backlog fell to 167,000 cases. A June pilot reviewed 4,000 cases at over 98% quality.",
+  "caveats": "Figures from the agency and its vendor, in an article written with the vendor's support (in Spanish). The AI is part of a wider process change, and its share is unknown. Whether victims got faster or better decisions is not reported. The agency's projected December backlog is a target and is left out.",
+  "in_detail": "The program combines AI tools with a redesigned case workflow run by the vendor. Figures compare the start and end of the March-October period, with no comparison group.",
+  "sources": [
+    {
+      "title": "Así funciona la IA en atención ciudadana en Colombia (Impacto TIC, in Spanish)",
+      "url": "https://impactotic.co/eventos-tic/ia-en-atencion-ciudadana-casos-colombia/",
+      "kind": "primary"
+    }
+  ]
+}

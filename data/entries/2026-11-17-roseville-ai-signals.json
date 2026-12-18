@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-17-roseville-ai-signals",
+  "date": "2026-11-17",
+  "added": "2026-12-18",
+  "title": "City reports 18% shorter waits at intersections with AI signal timing: Roseville",
+  "project": "roseville-ai-signals",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "18% shorter waits, but no baseline or period stated",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The city of Roseville, California, as described in the Digital Cities 2026 awards.",
+  "in_short": "Roseville, California, says AI-adjusted traffic signals cut average waits at intersections by almost a fifth.",
+  "impact": "The city reports AI-based signal optimization cut average intersection wait times by 18%. It also reports vehicle emissions down 12%, without saying how either was measured.",
+  "caveats": "City-reported figures in an award write-up, with no baseline period, number of intersections or method. The emissions figure may be an estimate. No comparison with a conventional signal retiming.",
+  "in_detail": "The figures appear in Government Technology's Digital Cities 2026 survey results for mid-sized cities. Without a stated comparison period or sites, the size of the change cannot be checked.",
+  "sources": [
+    {
+      "title": "Digital Cities 2026: 125,000 to 249,999 population category (Government Technology)",
+      "url": "https://www.govtech.com/digital-cities-2026-125-000-to-249-999-population-category",
+      "kind": "primary"
+    }
+  ]
+}

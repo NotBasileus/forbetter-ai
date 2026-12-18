@@ -1,0 +1,37 @@
+{
+  "id": "2026-10-01-umd-ai-tutor-lower-grades",
+  "date": "2026-10-01",
+  "added": "2026-12-18",
+  "title": "Students offered an AI course tutor got lower grades and engaged less: UMD trial",
+  "project": "umd-ai-course-assistant",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Grades fell 0.37 SD versus matched sections without the tutor",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "setback",
+  "who": "Researchers at the University of Maryland, College Park, which built the tutor.",
+  "in_short": "In a randomized trial at a large US university, students whose courses offered an AI tutor did worse and took part less than students without one. First-generation students lost the most.",
+  "impact": "Among 2,379 undergraduates and 30 instructors, tutor access cut final grades by 0.37 standard deviations among sections of the same course, and learning-system participation by 0.90 SD. Hechinger reports grades about 0.11 points lower on a 4-point scale, and only 15% of students in AI-enabled classes used the assistant.",
+  "caveats": "A working paper, not yet peer reviewed, by the university that built the tool. Few students used it, mostly to get answers. One university and one tool; other AI tutors may differ. The full-sample grade effect is not given on the abstract page.",
+  "in_detail": "Instructors were randomly assigned to offer a course-integrated generative AI tutor available around the clock in Canvas. The grade comparison uses sections of the same course with and without access. The authors suggest the tutor displaced engagement with existing course activities without improving performance.",
+  "sources": [
+    {
+      "title": "The Effects of Course-Integrated AI Tutoring on Student Performance and Engagement (EdWorkingPaper 26-1598)",
+      "url": "https://edworkingpapers.com/ai26-1598",
+      "kind": "primary"
+    },
+    {
+      "title": "Proof Points: AI tutor results (The Hechinger Report)",
+      "url": "https://hechingerreport.org/proof-points-ai-tutor-results/",
+      "kind": "independent"
+    }
+  ]
+}

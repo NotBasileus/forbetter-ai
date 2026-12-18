@@ -2,7 +2,7 @@
 
 A public feed of real-world results from AI that helps people and the planet. Each entry says what happened, who did it, what changed, how far along it is, how significant it is, and how strong the evidence is, with links to the sources.
 
-Most coverage of AI focuses on harms. This site exists to record the measurable good, honestly. Credibility is the whole point: an entry that overstates its result does more damage than a missing entry. When in doubt about a result, leave it out; when the figures fit two ratings, choose the lower one.
+Most coverage of AI focuses on harms. This site exists to record the measurable good, honestly. The net is wide: anything publicly reported or discussed where AI produced a concrete result belongs here, and the ratings say how far to trust it. Credibility is the whole point: an entry that overstates its result does more damage than a missing entry. When in doubt about a figure, leave the figure out; when the figures fit two ratings, choose the lower one.
 
 ## Repository layout
 
@@ -82,27 +82,27 @@ A follow-up entry (peer review, replication, a later version) takes the outcome 
 
 For `mixed` and `setback` entries, the `title` and `in_short` say what did not work, not only what did.
 
-A setback gets an entry only when the project is already on the site, or was used or promoted widely enough that readers would reasonably assume it works. This is a record of AI's real-world results, not a list of every failed product. When a setback ends a project, also update the project's `status`.
+A setback gets an entry whenever a published result shows an AI tool, or a kind of AI tool that people use or are being urged to use (AI tutors, AI scribes, chatbots for public services), failing to help or causing harm. When a setback ends a project, also update the project's `status`.
 
 A setback is not a correction. A correction fixes a mistake on this site; a setback records something that happened in the world.
 
 ## What qualifies
 
-Every entry, at any maturity, must clear this bar:
+The site casts a wide net over what is publicly reported or discussed. Every entry, at any maturity, needs only:
 
-- a specific measured result, checkable on a page you opened;
-- a benefit in one of the categories that the source itself claims;
-- notability: a leading journal or conference, real press coverage (not automated paper summaries), or a release people can use or download.
+- AI playing a named part in the work;
+- a concrete reported result in one of the categories, checkable on a page you opened: a figure, an outcome, a count of things done, or the account of the people it is for;
+- publication anywhere public: a news article, blog post, paper, preprint, working paper, report, an organization's or agency's own page, or a release people can use.
 
-Within that bar, Early is deliberately broad. Lab and benchmark results, preprints, open models, previews and betas all qualify, so readers can find work worth following from its first result. The ratings, not leaving things out, say how far along a result is and how far to trust it.
+There is no notability or evidence bar for inclusion. Who reported a result goes in `evidence`, how it was compared in `method`, how big it was in `significance` and how far it has got in `maturity`. Lab and benchmark results, preprints, working papers, vendor case studies, local pilots, open models, previews and betas all qualify; weak evidence gives low ratings, not a missing entry. The one exception is coverage that is itself machine-written (automated paper summaries, AI-generated news): it never counts as a source, so open the result it describes.
 
 An entry records one of: a trial or study result, a new deployment or expansion, a release, a regulatory approval, or an independent evaluation. An outside evaluation of a tool or program already in use is an entry in its own right, even if its launch never had one; create the project if needed. When the project is already on the site, set `updates` to its latest entry.
 
-A release (a product, feature, model or tool) counts when it clears the bar. An announcement of something people cannot yet use never qualifies; the release counts once it is available and there is a measured result. The strongest results for any release come from the people it is for: how it performs on their own use (their speech, photos, fields or cases), or a test with them. Its maturity follows what is confirmed (see Ratings): a preview, beta or model for developers is `early`; a general release that people are confirmed to use is `in-use` or `at-scale`. Say in `caveats` what has not been measured for the people it is meant to help. Big launches often carry their public benefit as a secondary angle (accessibility in a productivity tool), so read the launch page for it. General-purpose models and coding or business tools qualify only when the source itself describes a benefit in a category.
+A release (a product, feature, model or tool) counts when it clears the bar. An announcement of something people cannot yet use never qualifies; the release counts once it is available and there is a reported result. The strongest results for any release come from the people it is for: how it performs on their own use (their speech, photos, fields or cases), or a test with them. Its maturity follows what is confirmed (see Ratings): a preview, beta or model for developers is `early`; a general release that people are confirmed to use is `in-use` or `at-scale`. Say in `caveats` what has not been measured for the people it is meant to help. Big launches often carry their public benefit as a secondary angle (accessibility in a productivity tool), so read the launch page for it. General-purpose models and coding or business tools qualify only when the source itself describes a benefit in a category.
 
-Leave out: funding rounds, partnerships and deals, launches with nothing measured, opinion pieces, predictions, market reports, and articles that only re-report an older result. Popularity or excitement is a reason to look closely, never a reason to include something or rate it higher.
+Leave out: funding rounds, partnerships and deals, announcements and launches with no reported result, items whose only figures are expectations or projections, opinion pieces, predictions, market reports, and articles that only re-report an older result. Popularity or excitement is a reason to look closely, never a reason to rate something higher.
 
-Date never excludes a qualifying result. The search window tells a run where to look, not what to keep: a result found outside it is still added. A result that first became public more than 60 days ago meets the higher bar for past results (see "Past results"), and the feed leaves it out, so subscribers only get recent news.
+Date never excludes a qualifying result. The search window tells a run where to look, not what to keep: a result found outside it is still added. A result that first became public more than 60 days ago is added the same way, and the feed leaves it out, so subscribers only get recent news.
 
 A project already on the site gets a new entry only for a material new result. Set `updates` to the earlier entry and say what changed in `in_short`.
 
@@ -112,9 +112,9 @@ Null or negative results on a project already covered are worth an entry too (fo
 
 A result is a measured change for people or the planet, or a measured comparison of how well the AI does its job (accuracy, speed, cost). Outside academic papers, other kinds of figures often stand in its place. Judge them by these principles; the examples illustrate and are not a complete list.
 
-- **Use is not benefit.** Counts of users, downloads, queries answered or images processed show that something is used. They can support `maturity` but are never the result on their own. Counts of things done because of the AI (leaks fixed, alerts acted on, cases cleared) can be the result; with nothing to compare them against, the `method` is `none`.
-- **Measured, not projected.** Projections, targets and expected savings are never results; leave them out of `impact`. A figure worked out with a model from measured data (fuel saved estimated from fewer stops) may appear in `impact` only when labeled as an estimate and given beside the measured figure it comes from; rate on the measured figure. If the source gives only estimates and never says what was measured, the `method` is `not-stated`. Leave out equivalences such as "the same as taking X cars off the road".
-- **Credit the AI only with what the comparison isolates.** When the AI is one part of a program (new staff, funding, rules and an AI tool together), say what the AI did and whether the source separates its effect. If it does not, the result qualifies only when the source names the AI as a central part of the work measured; the `title` and `in_short` credit the program and `caveats` say the AI's share is unknown. This does not change significance, which measures the size of the result either way. Results from before the AI was in use never count.
+- **Use is not benefit.** Counts of users, downloads, queries answered or images processed show that something is used. They support `maturity`. When a published article reports nothing more than use or coverage (every notice now checked, a million questions answered), it still gets an entry, with `method` `none` and `significance` `minor`, and `caveats` say no benefit was measured. Counts of things done because of the AI (leaks fixed, alerts acted on, cases cleared) are a result; with nothing to compare them against, the `method` is `none`.
+- **Measured, not projected.** Projections, targets and expected savings are never results and never qualify an item on their own. In an entry that qualifies for another reason, they may appear in `in_short` or `impact` only when plainly labeled as expected, beside what was measured. A figure worked out with a model from measured data (fuel saved estimated from fewer stops) may appear in `impact` only when labeled as an estimate and given beside the measured figure it comes from; rate on the measured figure. If the source gives only estimates and never says what was measured, the `method` is `not-stated`. Leave out equivalences such as "the same as taking X cars off the road".
+- **Credit the AI only with what the comparison isolates.** When the AI is one part of a program (new staff, funding, rules and an AI tool together), say what the AI did and whether the source separates its effect. If it does not, the entry still goes in when the source names the AI as part of the work measured; the `title` and `in_short` credit the program and `caveats` say the AI's share is unknown. This does not change significance, which measures the size of the result either way. Results from before the AI was in use never count.
 - **Whose word it is.** The people a tool is for are the best judges of whether it works for them. Their reports on their own lives (farmers on their harvests, patients on their symptoms) and their tests of a tool (what worked and what did not on real tasks) are measured results; say who reported them in `caveats`. The same holds for organizations that represent them, such as disability organizations, language communities, farmer groups and patient groups. Their findings of what did not work count too, and can make a result `mixed` or a `setback`. Surveys of managers, executives or an industry about what AI did for them are opinions, not results.
 - **Time saved.** Staff or processing time saved is a result when measured. Say in `caveats` whether it changed the service people received, or only freed staff time, because saved time does not always reach the public.
 
@@ -131,6 +131,7 @@ If you find the status change first and the original result is not on the site, 
 - Open (fetch) the primary source and, when one exists, an independent report. A search snippet is not a source.
 - Every number in `impact`, `in_detail` and `caveats` must appear on a page you opened. Drop any figure you cannot confirm.
 - If the only source for a figure is the organization that built or runs the project, `evidence` is `self-reported`.
+- When a result is published in more than one place, cite the earliest public date you can confirm to the day. If a source gives only a month, use the earliest exact date you confirmed elsewhere, and say in the run's report that the month-only source may be earlier.
 - Sources in any language are fine. Translate carefully, keep every number exactly as published, and add the language to the source title, for example "(in Portuguese)".
 - Write everything in your own words. No quotations longer than a short phrase, and at most one per entry.
 - Do not copy images, charts or long passages from sources.
@@ -199,7 +200,7 @@ Compare against what the same people actually had before: business as usual, the
   - evaluation offices and firms, such as UN and development-bank evaluation offices, J-PAL and 3ie;
   - the people a tool is for, or organizations that represent them, when they test or evaluate it themselves;
   - evidence clearinghouses that rate study design, such as Conservation Evidence, the What Works Clearinghouse, the Education Endowment Foundation, the US crash modification factors clearinghouse and the European Road Safety Decision Support System.
-- `self-reported`: only the organization that built or runs it reports the figures. Preprints count as self-reported. A city, utility, ministry or agency reporting on its own use of a tool, including a vendor's tool, is self-reported.
+- `self-reported`: only the organization that built or runs it reports the figures, including in its own preprint. A preprint or working paper by researchers separate from the builder and operator is `independent`. A city, utility, ministry or agency reporting on its own use of a tool, including a vendor's tool, is self-reported.
 - Independence means organizational separation, judged the same way in every country. A body under the same company, ministry or agency as the operator is not independent, whatever its name. News coverage that repeats an organization's own figures is not an independent check.
 
 ## Consistency
@@ -212,7 +213,7 @@ One category per entry, by where the benefit lands. Drug discovery goes to Healt
 
 ## Past results (backfill)
 
-The site covers results from January 2020 onward. Past results are added by the backfill run (`prompts/backfill.md`), working through `data/backfill.json` newest year first. The bar for past results is higher than for new ones: a peer-reviewed or independent result, a deployment with measured outcomes, an approval that was the first of its kind, or a release (see What qualifies) that was the first of its kind for the people it serves. Routine regulatory clearances are left out. Rate each past entry as things stood on its `date`; later progress goes in later entries on the same project (see Dates and status changes). A past preprint that later passed peer review or an independent check meets the bar, entered together with that later status change.
+The site covers results from January 2020 onward. Past results are added by the backfill run (`prompts/backfill.md`), working through `data/backfill.json` newest year first. Past results meet the same bar as new ones (see What qualifies). A regulatory clearance qualifies only with a reported result, like anything else. Rate each past entry as things stood on its `date`; later progress goes in later entries on the same project (see Dates and status changes).
 
 The RSS feed only carries entries whose `date` is within 60 days of their `added` date, so past results never flood subscribers.
 

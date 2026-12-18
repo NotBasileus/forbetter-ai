@@ -18,11 +18,13 @@ Run `python3 tools/search_plan.py` for tonight's searches. It lists every search
 - For searches in other languages, read the results in that language and apply the same bar.
 - If a search returns nothing useful, you may reword it once; log the new wording under the same id.
 - Read the launch page of any big release from a major AI company for a benefit it mentions only in passing, such as accessibility.
+- The plan is a floor, not the whole search. For each category, also write 3 to 5 searches of your own in plain words, drawn from what tonight's news is talking about (a story you saw, a place, a kind of tool, the people affected), with no organization names or study terms needed. Log them with ids `free-<category>-<n>`, for example `free-education-2`.
+- Cast a wide net: anything publicly reported where AI produced a concrete result is a candidate, whatever the outlet or the strength of the evidence. Weak evidence lowers the ratings; it is not a reason to leave something out (`CLAUDE.md`, "What qualifies").
 - Follow promising links you meet along the way (a related result, a source an article cites). Log what you find that way with `found_by` set to `followed`.
 
 ## 3. Choose
 
-Keep what qualifies under `CLAUDE.md` ("What qualifies", "What counts as a result" and "Outcomes"). Look for setbacks too: failed or null trials, withdrawn or reversed rollouts, and harm found in use, for projects on the site or widely used or promoted. A journal paper for a preprint, or any other change of status, is covered by "Dates and status changes", which may mean two entries.
+Keep what qualifies under `CLAUDE.md` ("What qualifies", "What counts as a result" and "Outcomes"). Look for setbacks too: failed or null trials, withdrawn or reversed rollouts, and harm found in use, for any AI tool or kind of tool people use or are urged to use. A journal paper for a preprint, or any other change of status, is covered by "Dates and status changes", which may mean two entries.
 
 There is no quota and no cap. Zero entries is a normal outcome on a quiet night, and dozens is normal on a busy one. Never lower the bar to add something, and never drop a qualifying result to keep the count down. If you run short of time or room before writing them all, add each unfinished one to `data/leads.json` as `{title, date, url, category, why}` and commit that file with the entries.
 

@@ -295,9 +295,15 @@ def build_index(site, tax, entries, projects):
     )
 
     def select(fid, label, options):
-        opts = "".join(f'<option value="{esc(v)}">{esc(t)}</option>' for v, t in options)
-        return (f'<div class="field"><label for="f-{fid}">{label}</label>'
-                f'<select id="f-{fid}" data-f="{fid}"><option value="">All</option>{opts}</select></div>')
+        """A multi-select: a button that opens a list of checkboxes. app.js fills in the counts."""
+        opts = "".join(f'<label class="opt"><input type="checkbox" value="{esc(v)}"><span class="nm">{esc(t)}</span>'
+                       f'<span class="c"></span></label>' for v, t in options)
+        return (f'<div class="field multi" data-f="{fid}"><span class="lbl" id="{fid}-lbl">{label}</span>'
+                f'<button type="button" id="f-{fid}" class="pick" aria-expanded="false" aria-controls="{fid}-opts" '
+                f'aria-labelledby="{fid}-lbl {fid}-val"><span id="{fid}-val">All</span></button>'
+                f'<div class="opts" id="{fid}-opts" role="group" aria-labelledby="{fid}-lbl" hidden>{opts}'
+                f'<p class="opts-foot"><button type="button" class="link opts-clear">Clear</button>'
+                f'<button type="button" class="link opts-done">Done</button></p></div></div>')
 
     regions = sorted({r for e in entries for r in e["regions"]})
     orgs = [o for o in tax["org_types"] if any(o in e["org_types"] for e in entries)]
@@ -343,7 +349,7 @@ def build_index(site, tax, entries, projects):
     <span class="bend" aria-hidden="true"></span>
     {stops}
   </div>
-  <p class="note"><span id="hero-note">{n:,} result{'' if n == 1 else 's'} from {n_proj:,} project{'' if n_proj == 1 else 's'} so far, newest from {newest}{f', including {setbacks:,} setback' + ('' if setbacks == 1 else 's') if setbacks else ''}.</span> <span id="line-note">Pick a stop on the line to see only results at that stage.</span></p>
+  <p class="note"><span id="hero-note">{n:,} result{'' if n == 1 else 's'} from {n_proj:,} project{'' if n_proj == 1 else 's'} so far, newest from {newest}{f', including {setbacks:,} setback' + ('' if setbacks == 1 else 's') if setbacks else ''}.</span> <span id="line-note">Pick one or more stops on the line to see only results at those stages.</span></p>
 </section>
 <section class="tools band" id="tools" aria-label="Filters">
   <div class="chart-wrap">

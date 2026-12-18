@@ -25,6 +25,7 @@ For interactive sessions working on the site with its owner. The scheduled runs 
 - **Corrections start at launch.** All correction notes from building the site were dropped on 2026-12-18; from now on every change to a published entry gets one.
 - **Outcomes:** an outcome that was not measured is a caveat; one that was measured and did not improve makes the result mixed or a setback.
 - **Method is required on every entry** and shown small on cards and in full on entry pages.
+- **Filters are multi-select** (2026-12-18): category, maturity, significance, outcome, evidence, region, organization type and method each take several values, matched as "any of" within a field and "all" across fields; links repeat the key (`?sig=major&sig=moderate`). Project, dates and search stay single.
 - **Projects:** the feed can show one card per project ("One per project" view); filtering to a project shows its history.
 
 ## Open items

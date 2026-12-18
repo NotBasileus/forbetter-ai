@@ -71,6 +71,19 @@ button,input,select{font:inherit;color:inherit}
 .pick span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .pick::after{content:"";flex:none;width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg)}
 .pick[aria-expanded=true]::after{transform:translateY(2px) rotate(-135deg)}
+.multi{position:relative}
+.opts{position:absolute;z-index:6;left:0;top:calc(100% + 4px);min-width:100%;width:max-content;max-width:min(360px,calc(100vw - 32px));max-height:min(380px,60vh);overflow:auto;padding:4px;background:var(--bg);border:2px solid var(--ink);border-radius:8px}
+.opts[hidden]{display:none}
+.opt{display:flex;align-items:center;gap:10px;min-height:40px;padding:4px 10px;border-radius:6px;cursor:pointer}
+.opt:hover{background:var(--tint)}
+.tools .opt input{flex:none;width:18px;height:18px;min-height:0;margin:0;padding:0;accent-color:var(--ink);cursor:pointer}
+.opt .nm{flex:1}
+.opt .c{color:var(--mute);font-variant-numeric:tabular-nums}
+.opt.zero{color:var(--mute);cursor:default}
+.opt.zero:hover{background:none}
+.opts-foot{display:flex;justify-content:space-between;gap:12px;margin:2px 0 0;padding:0 4px;border-top:1px solid var(--rule)}
+.opts-foot .opts-done{margin-left:auto}
+.opts.flip{left:auto;right:0}
 .panel{margin-top:12px;padding:16px;border:2px solid var(--ink);border-radius:10px;background:var(--bg)}
 .presets{display:flex;flex-wrap:wrap;gap:8px}
 .chip{min-height:38px;padding:0 14px;border-radius:19px;border:2px solid var(--rule);background:var(--bg);font-weight:600;cursor:pointer;font-variant-numeric:tabular-nums}

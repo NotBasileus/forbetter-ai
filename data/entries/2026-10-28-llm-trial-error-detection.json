@@ -19,7 +19,7 @@
   "evidence": "self-reported",
   "outcome": "advance",
   "who": "Researchers from the ResearchHub Foundation, OrganoBit BioIntelligence, Western University and the University of Southern California.",
-  "in_short": "Researchers planted errors in clinical trial reports and asked 15 AI models to review them. Every model found far more of the serious mistakes than human peer reviewers had in an earlier experiment, though the models also raised false alarms.",
+  "in_short": "Researchers planted errors in clinical trial reports and asked 15 AI models to review them. Every model found far more of the serious mistakes than human reviewers had in an earlier test, though the models also raised false alarms.",
   "impact": "On three trial reports with inserted errors, the models detected 53% to 96% of major errors. Untrained human reviewers in an earlier experiment averaged 27%. On 58 trials published in 2026 with the same errors inserted, detection ranged from 58% to 99%. On control reports without inserted errors, models flagged 14% to 29% of error types.",
   "caveats": "Preprint, not peer reviewed. Reviews were scored by AI judges, not human editors, and the 2026 test had no human comparison. Four of five authors are tied to ResearchHub, which is building AI-assisted review.",
   "in_detail": "The team reused reports from a well-known experiment in which errors were planted in randomized trial reports and sent to human reviewers. Two blinded model judges scored 1,796 AI reviews. Open-weight models scored 66% to 89% on the 2026 trials, and mean review times ranged from 1.4 to 16.3 minutes.",

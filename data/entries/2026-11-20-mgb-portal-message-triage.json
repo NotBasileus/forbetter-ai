@@ -1,0 +1,36 @@
+{
+  "id": "2026-11-20-mgb-portal-message-triage",
+  "date": "2026-11-20",
+  "added": "2026-12-18",
+  "title": "AI flags urgent patient portal messages, including models run on hospital servers: MGB",
+  "project": "mgb-portal-triage",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Caught nearly all urgent messages the older method missed",
+  "evidence": "peer-reviewed",
+  "outcome": "advance",
+  "who": "Mass General Brigham researchers.",
+  "in_short": "On past patient messages, AI models picked out nearly all the ones physicians judged urgent. Models running on the hospital's own servers did about as well as cloud models, which could help protect privacy.",
+  "impact": "Across 1,303 messages rated by physician panels, GPT-5 missed none of 134 urgent primary-care messages, while the pre-LLM statistical method missed 74. Four of six models caught at least 97 of every 100 urgent messages, and their 'routine' calls were right about 98 times in 100. The best tool cleared 73 of every 100 routine messages.",
+  "caveats": "Retrospective; no model is in clinical use. The models over-flagged routine messages, so staff would still review a sizeable queue. Performance varied by clinic, so local validation is needed.",
+  "in_detail": "The study compared three cloud models (GPT-4o, GPT-5, GPT-5 Mini) with three run on local servers (Llama 4 Scout, Gemma 3 27B, GPT-OSS 20B). Messages came from primary care practices, an epilepsy clinic and public platforms. An audit traced each of 208 wrongly flagged messages to a single cause, such as prompts written for another specialty.",
+  "sources": [
+    {
+      "title": "AI tools accurately flag urgent portal messages from patients (Mass General Brigham, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1154289",
+      "kind": "primary"
+    },
+    {
+      "title": "Hospital-run AI rivals cloud models in flagging urgent portal messages (Becker's Hospital Review)",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/hospital-run-ai-rivals-cloud-models-in-flagging-urgent-portal-messages/",
+      "kind": "independent"
+    }
+  ]
+}

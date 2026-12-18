@@ -1,0 +1,36 @@
+{
+  "id": "2026-10-29-eedi-ai-tutor-rct",
+  "date": "2026-10-29",
+  "added": "2026-12-18",
+  "title": "AI tutor matched human tutors in class, but test scores did not rise: Eedi",
+  "project": "eedi-ai-tutor",
+  "category": "education",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Matched expert tutors in lessons; no gain on a maths test",
+  "evidence": "self-reported",
+  "outcome": "mixed",
+  "who": "Eedi and Google's LearnLM team, in 10 UK state secondary schools.",
+  "in_short": "In a 10-week randomized trial in UK schools, an AI maths tutor helped students fix mistakes as well as expert human tutors did. Neither kind of tutoring raised scores on a broader standardized maths test.",
+  "impact": "Among 1,179 students, 50.5% got the next unit's first question right after standard remediation. With AI tutoring it was 58.4%, and with expert tutors 59.1%. On Star Maths, AI tutoring's effect was −0.01 standard deviations (interval −0.15 to +0.14), and expert tutoring's −0.09. Tutors approved 94.7% of AI drafts unchanged.",
+  "caveats": "Report by Eedi and Google, not peer reviewed, though pre-registered. Tutored students covered fewer units, which may explain flat test scores. Girls gained while tutored boys trailed, an exploratory finding. Personalising the AI with student history showed no clear benefit.",
+  "in_detail": "Students were randomized within 58 classes to standard remediation, expert human tutoring, or Gemini-based tutoring with or without student context. Expert tutors reviewed each AI message before it reached students. An audit of 114,935 AI drafts flagged six problems, none of which reached students.",
+  "sources": [
+    {
+      "title": "Measuring the impact of AI tutoring, from near transfer to standardised tests (Google LearnLM and Eedi)",
+      "url": "https://services.google.com/fh/files/misc/learnlm_oct26.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Five things you should know about new AI tutor study (The 74)",
+      "url": "https://www.the74million.org/article/five-things-you-should-know-about-new-ai-tutor-study/",
+      "kind": "independent"
+    }
+  ]
+}

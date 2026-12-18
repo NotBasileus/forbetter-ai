@@ -12,25 +12,30 @@ You are adding new entries to For Better AI, a public feed of real-world results
 
 ## 2. Search
 
-Search each area separately, at least 12 searches in all, several at a time. Use mode "standard" first and "extended" when results are thin or stale:
+Run `python3 tools/search_plan.py` for tonight's searches. It lists every search with an id, its mode (standard or extended) and, for some, a list of sites. Run every search, several at a time, in the mode given; when a search lists sites, pass them as `allowed_domains`. Then open each tracker it lists and check every item against the categories.
 
-health and medicine; climate and emissions; energy; weather and disasters; nature and biodiversity; food, farming and water; cities and transport; education; accessibility and language; public services and humanitarian aid; safety and security; science and research tools.
+- Results limited to particular sites are often months old. Check each item's date against the window; a deep-dive search uses a 30-day window. Older news counts only as a status change on an older result.
+- For searches in other languages, read the results in that language and apply the same bar. A government source reporting on its own project is self-reported (see "Evidence" in `CLAUDE.md`).
+- If a search returns nothing useful, you may reword it once; log the new wording under the same id.
+- Read the launch page of any big release from a major AI company for a benefit it mentions only in passing, such as accessibility.
+- Follow promising links you meet along the way (a related result, a source an article cites). Log what you find that way with `found_by` set to `followed`.
 
-Good queries name a kind of result, not just a topic: "randomized trial AI", "deployed AI reduced", "AI pilot results", "regulator approves AI", "peer-reviewed AI study", plus the area and the current month and year.
+Keep a search log as you go, for the record of which searches work:
 
-Search for early results too, since Early is deliberately broad: "AI model" or "AI tool" with "lab tests", "benchmark", "open model" or "preprint" plus the area. Keep only those that clear the bar in "What qualifies".
+- each search run: its `id`, the `query` as sent, and the number of `results`;
+- each candidate item (anything you opened, or whose result looked like an AI result in a category): its `title`, `url`, `found_by` (the ids of every search that surfaced it tonight, or `lead` or `followed`) and its `outcome`: `entry`, `lead` (qualifies, carried over), `skipped` (left out) or `on-site` (already an entry); add `entry_id` for `entry` and `on-site`.
 
-Then search for releases (see `CLAUDE.md`), which study-style queries miss. Run at least four release searches that name the people served and use launch words: for example "AI accessibility feature rolls out", "blind OR deaf OR screen reader AI launch", "voice control disability AI", "sign language AI", "AI tool for patients OR clinicians now available", "AI for teachers OR students launch", "AI for farmers app launch". Also open at least one tracker or roundup of the window's AI releases (a monthly releases archive or a daily AI news digest) and check every item against the categories. Read the launch page of any big release from a major AI company for a benefit it mentions only in passing, such as accessibility.
+Save it as `data/search_log/YYYY-MM-DD.json` in the format described at the top of `tools/search_stats.py`, and run `python3 tools/search_stats.py --check`.
 
 ## 3. Choose
 
 Keep only items that qualify under `CLAUDE.md` ("What qualifies" and "Outcomes") and whose news falls inside the window. The news may be a status change on an older result (for example, a journal paper for a preprint): follow "Dates and status changes" in `CLAUDE.md`, which may mean two entries, the original result dated to its first public appearance and the status change linked to it. Look for setbacks too: failed or null trials, withdrawn or reversed rollouts, and harm found in use, for projects on the site or widely used or promoted. Then drop:
 
-- anything whose project and result already have an entry (same project, same result or same source URL); a material new result on a covered project becomes a new entry with `updates` set;
+- anything whose project and result already have an entry (same project, same result or same source URL); a material new result on a covered project becomes a new entry with `updates` set. Record these only in the search log, as `on-site`;
 - anything you cannot verify from a page you can open;
 - anything whose only figures are usage counts, projections, equivalences or opinion surveys, or whose result does not involve the AI (see "What counts as a result" in `CLAUDE.md`).
 
-Record every result you considered and left out: anything you opened, or whose search result described an AI result in one of the categories, and then did not add. Add each to `data/skipped.json` as `{checked, title, date, url, category, reason}`: `checked` is today, `date` is when the news first became public, and `reason` is one line naming the rule it failed (for example "funding and unconfirmed hypotheses, no measured result", "duplicate of an existing entry", "outside the window", "could not verify the figures"). Search results that are plainly off-topic need no record.
+Record every result you considered and left out: anything you opened, or whose search result described an AI result in one of the categories, and then did not add. Add each to `data/skipped.json` as `{checked, title, date, url, category, reason}`: `checked` is today, `date` is when the news first became public, and `reason` is one line naming the rule it failed (for example "funding and unconfirmed hypotheses, no measured result", "usage counts only", "outside the window", "could not verify the figures"). Search results that are plainly off-topic need no record.
 
 There is no quota and no cap. Zero entries is a normal outcome on a quiet night, and dozens is normal on a busy one. Never lower the bar to add something, and never drop a qualifying result to keep the count down. If you run short of time or room before writing them all, add each unfinished one to `data/leads.json` as `{title, date, url, category, why}` and commit that file with the entries.
 
@@ -43,9 +48,9 @@ Before committing, reread each new entry against its sources once: numbers, name
 ## 5. Publish
 
 - Run `python3 build.py --check`. Fix every problem it reports.
-- Commit only new or changed files in `data/entries/`, `data/projects/`, `data/leads.json` and `data/skipped.json`, with the message `Add N entries (YYYY-MM-DD)`. Pull with rebase first (another run may have pushed), then push to `main`. Pushing publishes the site.
-- If nothing qualified, still commit `data/skipped.json` (and `data/leads.json` if it changed), with the message `No entries (YYYY-MM-DD)`.
+- Commit only new or changed files in `data/entries/`, `data/projects/`, `data/leads.json`, `data/skipped.json` and `data/search_log/`, with the message `Add N entries (YYYY-MM-DD)`. Pull with rebase first (another run may have pushed), then push to `main`. Pushing publishes the site.
+- If nothing qualified, still commit tonight's search log and `data/skipped.json` (and `data/leads.json` if it changed), with the message `No entries (YYYY-MM-DD)`.
 
 ## 6. Report
 
-Finish with a short message: how many entries were added, and for each its title, outcome and three ratings. Name any entry rated differently from similar entries already on the site, and why. Then list every result left out tonight, one line each: its title and the reason recorded in `data/skipped.json`. If none were added, say so in one line before that list.
+Finish with a short message: how many searches ran, how many entries were added, and for each its title, outcome and three ratings. Name any entry rated differently from similar entries already on the site, and why. Then list every result left out tonight, one line each: its title and the reason recorded in `data/skipped.json`. If none were added, say so in one line before that list.

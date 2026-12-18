@@ -14,6 +14,10 @@ Most coverage of AI focuses on harms. This site exists to record the measurable 
 | `data/backfill.json` | The year-by-category checklist for adding past results (2020 onward). |
 | `data/leads.json` | Qualifying results a run found but could not finish writing; the next run works through them first. Not published. |
 | `data/skipped.json` | Results a run considered and left out, each with the date checked and a one-line reason, so exclusions can be reviewed. Not published. |
+| `data/search.json` | The nightly search plan: queries by category, the sites to search, deep-dive and language rotations. Each search has a stable id. Not published. |
+| `data/search_log/` | One file per night: which searches ran and what each one found. Not published. |
+| `data/search_report.md` | Which searches are finding results and which are flagged for review, from `tools/search_stats.py`. Not published. |
+| `tools/` | `search_plan.py` prints tonight's searches; `search_stats.py` summarizes the search logs. Standard library only. |
 | `data/site.json` | Site name, tagline, base URL, custom domain, repo URL. |
 | `build.py` | Validates entries and builds the site into `_site/`. Standard library only. |
 | `static/` | `style.css` and `app.js`, copied into the built site. |
@@ -27,6 +31,7 @@ Most coverage of AI focuses on harms. This site exists to record the measurable 
 - `python3 build.py --check` validates every entry and exits non-zero on any problem. Run it before every commit.
 - `python3 build.py` validates and builds the site into `_site/`.
 - `python3 -m http.server -d _site 8000` previews the built site at http://localhost:8000.
+- `python3 tools/search_plan.py` lists tonight's searches; `python3 tools/search_stats.py` writes the search report (`--check` only validates the logs).
 
 ## Entry format
 

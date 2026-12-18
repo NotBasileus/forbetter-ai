@@ -16,7 +16,9 @@ For each of those entries:
 - Look for newer results on the same project, good or bad, and for status changes on the entry's own result (a preprint passing peer review, a trial moving into real use, a rollout withdrawn). Each becomes a new entry with `updates` set and the right outcome, written under "Dates and status changes" in `CLAUDE.md`. Also check that each entry is dated to the result's first public appearance; if an earlier preprint or announcement exists, add the original as its own entry and link this one to it with `updates` and a correction note. Keep each project's status current.
 - Merge or remove nothing; if two entries cover the same result, keep the earlier one and add a correction to the later one saying it duplicates the earlier entry.
 
-Run `python3 build.py --check`, then commit and push any fixes with the message `Digest check (YYYY-MM-DD)`.
+Then review the searching: run `python3 tools/search_stats.py`, which rewrites `data/search_report.md`, and count the items in `data/skipped.json` checked in the last 14 days by category and by reason.
+
+Run `python3 build.py --check`, then commit and push any fixes and the search report with the message `Digest check (YYYY-MM-DD)`.
 
 ## 3. Write the roundup
 
@@ -28,4 +30,4 @@ Write the roundup for the doc named in the task instructions, newest issue at th
 
 ## 4. Report
 
-Finish with a short message: the issue number, how many entries it covers, and any corrections made.
+Finish with a short message: the issue number, how many entries it covers, any corrections made, how many searches `data/search_report.md` flags for review, and the categories with the most results left out.

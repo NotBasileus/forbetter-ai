@@ -1,0 +1,194 @@
+{
+  "about": "The nightly search plan. Each search has a stable id so data/search_log/ can track what it finds. Edit queries freely, but give a changed query a new id so its history starts fresh. Placeholders: {month} {year} {prev_month}. Run tools/search_plan.py to see tonight's searches.",
+  "ai_terms": ["AI", "artificial intelligence", "machine learning", "algorithm", "computer vision", "predictive model"],
+  "every_night": [
+    {"id": "early-lab", "q": "AI model lab tests OR benchmark results {month} {year}"},
+    {"id": "early-open", "q": "open AI model released preprint results {month} {year}"},
+    {"id": "release-access", "q": "AI accessibility feature rolls out blind OR deaf OR disability {month} {year}"},
+    {"id": "release-health", "q": "AI tool for patients OR clinicians now available {month} {year}"},
+    {"id": "release-edu", "q": "AI for teachers OR students launch {month} {year}"},
+    {"id": "release-farm", "q": "AI for farmers app launch {month} {year}"},
+    {"id": "setback", "q": "AI tool withdrawn OR failed trial OR harm found {month} {year}"}
+  ],
+  "trackers": [
+    {"id": "tracker-releases", "what": "a monthly archive or daily digest of AI releases (for example ai-tldr.dev/releases/archive)"},
+    {"id": "tracker-bio", "what": "a daily AI-in-biology tracker (for example biofrontierdaily.com/ai-bio)"}
+  ],
+  "categories": {
+    "health": {
+      "sources": ["statnews.com", "fiercehealthcare.com", "medicalxpress.com", "healthcareitnews.com", "eurekalert.org"],
+      "nightly": [
+        {"id": "health-words", "q": "AI trial patients results {month} {year}"},
+        {"id": "health-src", "q": "AI study results {month} {year}", "sources": true}
+      ],
+      "deep": []
+    },
+    "science": {
+      "sources": ["phys.org", "eurekalert.org", "sciencedaily.com", "nature.com", "science.org"],
+      "nightly": [
+        {"id": "science-words", "q": "AI model discovery lab results {month} {year}"},
+        {"id": "science-src", "q": "AI discovery results {month} {year}", "sources": true}
+      ],
+      "deep": []
+    },
+    "climate": {
+      "sources": ["carbonbrief.org", "canarymedia.com", "insideclimatenews.org", "unep.org", "iea.org"],
+      "nightly": [
+        {"id": "climate-words", "q": "AI emissions cut OR methane leaks detected results {month} {year}"},
+        {"id": "climate-src", "q": "AI emissions results {month} {year}", "sources": true}
+      ],
+      "deep": [
+        {"id": "climate-deep-ml", "q": "machine learning emissions reduction measured {prev_month} {year}"},
+        {"id": "climate-deep-sat", "q": "satellite AI methane OR deforestation OR pollution detected action taken {year}"}
+      ]
+    },
+    "energy": {
+      "sources": ["utilitydive.com", "canarymedia.com", "publicpower.org", "tdworld.com", "renewableenergyworld.com"],
+      "nightly": [
+        {"id": "energy-words", "q": "utility AI outages reduced OR forecast error OR curtailment {month} {year}"},
+        {"id": "energy-src", "q": "AI grid results {month} {year}", "sources": true}
+      ],
+      "deep": [
+        {"id": "energy-deep-ml", "q": "machine learning grid operator pilot results {prev_month} {year}"},
+        {"id": "energy-deep-fcst", "q": "AI wind OR solar forecast accuracy grid operator {year}"}
+      ]
+    },
+    "weather": {
+      "sources": ["wmo.int", "preventionweb.net", "reliefweb.int", "ecmwf.int", "noaa.gov"],
+      "nightly": [
+        {"id": "weather-words", "q": "AI forecast early warning lead time results {month} {year}"},
+        {"id": "weather-src", "q": "AI forecast OR early warning {month} {year}", "sources": true}
+      ],
+      "deep": [
+        {"id": "weather-deep-hazard", "q": "AI flood OR wildfire OR cyclone warning deployed evaluation {year}"},
+        {"id": "weather-deep-ops", "q": "weather service machine learning model operational {prev_month} {year}"}
+      ]
+    },
+    "nature": {
+      "sources": ["mongabay.com", "conservationevidence.com", "globalfishingwatch.org", "wcs.org", "worldwildlife.org"],
+      "nightly": [
+        {"id": "nature-words", "q": "AI camera traps OR acoustic monitoring OR poaching detections results {month} {year}"},
+        {"id": "nature-src", "q": "AI wildlife OR forest results {month} {year}", "sources": true}
+      ],
+      "deep": [
+        {"id": "nature-deep-alerts", "q": "machine learning deforestation OR illegal fishing alerts enforcement results {year}"},
+        {"id": "nature-deep-study", "q": "AI wildlife monitoring study accuracy ecology journal {prev_month} {year}"}
+      ]
+    },
+    "food-water": {
+      "sources": ["devex.com", "cgiar.org", "fao.org", "agfundernews.com", "waterworld.com", "smartwatermagazine.com"],
+      "nightly": [
+        {"id": "food-words", "q": "AI farmers yields OR advisory results {month} {year}"},
+        {"id": "water-words", "q": "water utility machine learning leaks OR main breaks OR lost water reduced {month} {year}"},
+        {"id": "foodwater-src", "q": "AI farmers OR water results {month} {year}", "sources": true}
+      ],
+      "deep": [
+        {"id": "food-deep-field", "q": "AI crop disease OR fisheries detection field trial {year}"},
+        {"id": "food-deep-eval", "q": "digital agriculture advisory AI randomized evaluation {year}"}
+      ]
+    },
+    "cities": {
+      "sources": ["govtech.com", "smartcitiesdive.com", "route-fifty.com", "citiestoday.com", "itskrs.its.dot.gov"],
+      "nightly": [
+        {"id": "cities-words", "q": "city AI traffic signals OR bus speeds OR permit review time reduced {month} {year}"},
+        {"id": "cities-src", "q": "AI city results {month} {year}", "sources": true}
+      ],
+      "deep": [
+        {"id": "cities-deep-dot", "q": "transportation department machine learning pilot results {prev_month} {year}"},
+        {"id": "cities-deep-infra", "q": "AI potholes OR road inspection OR transit city results {year}"}
+      ]
+    },
+    "education": {
+      "sources": ["the74million.org", "edweek.org", "edsurge.com", "chalkbeat.org", "educationendowmentfoundation.org.uk", "povertyactionlab.org"],
+      "nightly": [
+        {"id": "edu-words", "q": "AI tutoring OR AI teacher tool study learning gains {month} {year}"},
+        {"id": "edu-src", "q": "AI study students results {month} {year}", "sources": true}
+      ],
+      "deep": [
+        {"id": "edu-deep-rct", "q": "randomized trial AI education students {year}"},
+        {"id": "edu-deep-teacher", "q": "AI feedback OR grading teachers time saved evaluation {year}"}
+      ]
+    },
+    "accessibility": {
+      "sources": ["afb.org", "rnib.org.uk", "rnid.org.uk", "bemyeyes.com", "restofworld.org"],
+      "nightly": [
+        {"id": "access-lang", "q": "AI translation OR speech recognition low-resource language speakers launch {month} {year}"},
+        {"id": "access-src", "q": "AI accessibility {month} {year}", "sources": true}
+      ],
+      "deep": [
+        {"id": "access-deep-eval", "q": "AI captions OR sign language OR screen reader evaluation users {year}"},
+        {"id": "access-deep-study", "q": "AI for people with disabilities study results {year}"}
+      ]
+    },
+    "public-services": {
+      "sources": ["govtech.com", "route-fifty.com", "apolitical.co", "reliefweb.int", "devex.com", "thenewhumanitarian.org"],
+      "nightly": [
+        {"id": "gov-words", "q": "government AI processing time OR backlog reduced results {month} {year}"},
+        {"id": "aid-words", "q": "humanitarian AI pilot results evaluation {month} {year}"},
+        {"id": "gov-src", "q": "AI pilot results {month} {year}", "sources": true}
+      ],
+      "deep": [
+        {"id": "gov-deep-audit", "q": "audit office report artificial intelligence government results {year}"},
+        {"id": "gov-deep-services", "q": "AI legal aid OR benefits OR caseworkers evaluation {year}"}
+      ]
+    },
+    "safety": {
+      "sources": ["finextra.com", "iwf.org.uk", "thorn.org", "itskrs.its.dot.gov", "therecord.media"],
+      "nightly": [
+        {"id": "safety-fraud", "q": "AI scam OR fraud losses reduced bank results {month} {year}"},
+        {"id": "safety-road", "q": "AI cameras crashes OR road deaths reduced {month} {year}"},
+        {"id": "safety-src", "q": "AI results {month} {year}", "sources": true}
+      ],
+      "deep": [
+        {"id": "safety-deep-child", "q": "child sexual abuse material detection AI results {year}"},
+        {"id": "safety-deep-cyber", "q": "AI cyber defense vulnerabilities fixed results {prev_month} {year}"}
+      ]
+    }
+  },
+  "deep_dive": {
+    "per_night": 2,
+    "lookback_days": 30,
+    "rotation": ["climate", "energy", "weather", "nature", "food-water", "cities", "education", "accessibility", "public-services", "safety"]
+  },
+  "languages": {
+    "per_night": 3,
+    "rotation": [
+      {"code": "es", "name": "Spanish", "queries": [
+        {"id": "es-gov", "q": "inteligencia artificial redujo tiempo de espera alcaldía OR gobierno resultados {year}"},
+        {"id": "es-sector", "q": "inteligencia artificial piloto resultados hospital OR agricultores OR agua {year}"}
+      ]},
+      {"code": "pt", "name": "Portuguese", "queries": [
+        {"id": "pt-gov", "q": "prefeitura inteligência artificial reduziu tempo resultados {year}"},
+        {"id": "pt-sector", "q": "inteligência artificial piloto resultados agricultores OR hospital OR água {year}"}
+      ]},
+      {"code": "fr", "name": "French", "queries": [
+        {"id": "fr-gov", "q": "intelligence artificielle évaluation expérimentation résultats administration {year}"},
+        {"id": "fr-sector", "q": "intelligence artificielle a permis de réduire hôpital OR agriculteurs OR eau {year}"}
+      ]},
+      {"code": "de", "name": "German", "queries": [
+        {"id": "de-gov", "q": "künstliche Intelligenz Pilotprojekt Ergebnisse Stadt OR Behörde reduziert {year}"},
+        {"id": "de-sector", "q": "KI Studie Ergebnisse Klinik OR Landwirtschaft OR Wasserversorgung {year}"}
+      ]},
+      {"code": "zh", "name": "Chinese", "queries": [
+        {"id": "zh-pilot", "q": "人工智能 试点 准确率 提升 结果 {year}年"},
+        {"id": "zh-sector", "q": "人工智能 应用 成效 减少 医院 OR 农业 OR 水务 {year}年"}
+      ]},
+      {"code": "ja", "name": "Japanese", "queries": [
+        {"id": "ja-gov", "q": "AI 実証実験 結果 削減 自治体 {year}年"},
+        {"id": "ja-sector", "q": "人工知能 導入 効果 病院 OR 農業 OR 防災 {year}年"}
+      ]},
+      {"code": "hi", "name": "Hindi", "queries": [
+        {"id": "hi-farm", "q": "एआई किसानों को फायदा परिणाम {year}"},
+        {"id": "hi-gov", "q": "कृत्रिम बुद्धिमत्ता सरकारी सेवा समय कम परिणाम {year}"}
+      ]},
+      {"code": "id", "name": "Indonesian", "queries": [
+        {"id": "id-gov", "q": "kecerdasan buatan uji coba hasil menurunkan pemerintah daerah {year}"},
+        {"id": "id-sector", "q": "kecerdasan buatan petani OR rumah sakit hasil {year}"}
+      ]},
+      {"code": "ar", "name": "Arabic", "queries": [
+        {"id": "ar-gov", "q": "الذكاء الاصطناعي نتائج تجربة خفض الوقت الخدمات الحكومية {year}"},
+        {"id": "ar-sector", "q": "الذكاء الاصطناعي نتائج المستشفى OR المزارعين {year}"}
+      ]}
+    ]
+  }
+}

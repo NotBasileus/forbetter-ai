@@ -1,0 +1,32 @@
+{
+  "id": "2026-03-16-govuk-chat-pilot-findings",
+  "date": "2026-03-16",
+  "added": "2026-12-18",
+  "title": "Government AI assistant answers reached 90% accuracy in pilots: GOV.UK Chat",
+  "project": "govuk-chat",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Accuracy rose from 76% to 90% over pilots; no non-AI comparison",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The UK Government Digital Service, which runs GOV.UK.",
+  "in_short": "In two public pilots, an AI assistant that answers questions from official UK government guidance became more accurate as it was improved, and most people who tried it in the app found it useful.",
+  "impact": "Assessed accuracy rose from 76% at the first benchmark to 90% across topics, and 88% of in-scope questions were answered. In the app pilot, 73% of surveyed users found it useful and 64% were satisfied. The pilots had 10,136 web and 641 app users (GDS blog).",
+  "caveats": "Measured by the team that runs it. The accuracy gain compares versions of the tool, not the tool with GOV.UK search or the website. The app survey had 45 responses. Whether people completed tasks faster or more correctly was not measured.",
+  "in_detail": "Over 18 months of web and app pilots, assessors rated answers as accurate only if they met the standards of published guidance. The team also reviewed 1,338 in-scope app answers, and guardrails stopped all 508 jailbreak attempts. Answers took 10.7 seconds on average.",
+  "sources": [
+    {
+      "title": "5 things we learned testing GOV.UK Chat, an AI assistant for government (Inside GOV.UK blog)",
+      "url": "https://insidegovuk.blog.gov.uk/2026/03/16/5-things-we-learned-testing-gov-uk-chat-an-ai-assistant-for-government",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-04-01 to 2026-10-27, in seven windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, then April); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-03-01 to 2026-10-27, in eight windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, then March); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-health-1",
@@ -231,6 +231,31 @@
   {
    "id": "bf-2026-health-46",
    "query": "AI drug discovery or diagnosis trial results announced April 2026 phase study AI-designed",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-47",
+   "query": "Pioneering study finds AI increases cancer detection by more than 10 percent (lead recheck)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-health-48",
+   "query": "GEMINI Grampian Mia AI breast screening 10,889 women Nature Cancer preprint medRxiv",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-49",
+   "query": "Opmed Mayo Clinic ACC.26 cardiovascular surgery case duration prediction AI abstract (lead recheck)",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-50",
+   "query": "ACC.26 American College of Cardiology Annual Scientific Session 2026 dates New Orleans",
+   "results": 19
+  },
+  {
+   "id": "bf-2026-health-51",
+   "query": "\"March 2026\" AI study patients results published hospital trial found",
    "results": 10
   }
  ],
@@ -789,6 +814,63 @@
    ],
    "outcome": "lead",
    "reason": "Presented at ACC.26 in late March 2026, before this window; for the March window.",
+   "category": "health"
+  },
+  {
+   "title": "Pioneering study finds AI increases cancer detection by more than 10 percent (University of Glasgow)",
+   "url": "https://www.gla.ac.uk/news/headline_1254128_en.html",
+   "date": "2026-03-11",
+   "found_by": [
+    "bf-2026-health-47",
+    "bf-2026-health-48"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-03-11-gemini-mia-breast-screening",
+   "category": "health"
+  },
+  {
+   "title": "Opmed and Mayo Clinic AI cardiovascular OR scheduling (HIT Consultant)",
+   "url": "https://hitconsultant.net/2026/06/18/opmed-mayo-clinic-cardiovascular-ai-scheduling/",
+   "date": "2026-03",
+   "found_by": [
+    "bf-2026-health-49",
+    "bf-2026-health-50"
+   ],
+   "outcome": "lead",
+   "reason": "Presented at ACC.26 (late March 2026), but no source gives the day; the first dated report is 2026-06-18, after the June window. Held as a month-only date. Case-length error 1.13 to 0.564 hours on 643 held-out cases, self-reported.",
+   "category": "health"
+  },
+  {
+   "title": "AI-driven technology does not speed lung cancer diagnosis (UCLH)",
+   "url": "https://www.uclh.nhs.uk/news/ai-driven-technology-does-not-speed-lung-cancer-diagnosis",
+   "date": "2026-03-24",
+   "found_by": [
+    "bf-2026-health-51"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-03-24-lungimpact-ai-xray-no-faster-diagnosis",
+   "category": "health"
+  },
+  {
+   "title": "AI-driven chart review accurately identifies potential rare disease trial participants (Cleveland Clinic)",
+   "url": "https://newsroom.clevelandclinic.org/2026/03/03/ai-driven-chart-review-accurately-identifies-potential-rare-disease-trial-participants-in-new-study",
+   "date": "2026-03-03",
+   "found_by": [
+    "bf-2026-health-51"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-03-03-cleveland-clinic-ai-trial-screening",
+   "category": "health"
+  },
+  {
+   "title": "AI clinical support tool improved clinician decisions in real-world primary care trial (University of Birmingham)",
+   "url": "https://www.birmingham.ac.uk/news/2026/ai-clinical-support-tool-improved-clinician-decisions-in-real-world-primary-care-trial",
+   "date": "2026-06-26",
+   "found_by": [
+    "bf-2026-health-51"
+   ],
+   "outcome": "on-site",
+   "reason": "Already entered as 2026-06-26-ai-consult-kenya-trial.",
    "category": "health"
   }
  ]

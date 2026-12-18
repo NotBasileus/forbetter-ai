@@ -106,5 +106,13 @@ Questions from the April 2026 window (7 entries, 2 of them dated 2025):
 - **Month-only date, a fourth case.** The French IGF and IGAS report on AI in the public administration is dated April 2026 with no day, so it stays a lead.
 - **Earlier windows missed more.** HMRC's randomized Copilot trial (July 9) was missed by the July window. VisionPal (February preprint), ECMWF's AIFL (February preprint) and Brookhaven's Potts model solution (January) are leads for later windows.
 
+Questions from the March 2026 window (9 entries):
+- **A null trial against a national rollout.** LungIMPACT found AI flagging of chest X-rays sped reports (47 to 34 hours) but not lung cancer diagnosis (44 versus 46 days). It is a `setback` rated `moderate`, because it undercuts the "faster diagnosis" claim in the NHS chest X-ray entry (2026-06-10). It has its own project, since the trial does not name its tool; linking it to that entry is a judgment call.
+- **Is it AI?** Emerald AI's grid trial manages the power of AI workloads; the release calls it AI grid technology, but it does not say the control software itself uses AI. It is entered (`early`, `minor`), and may not belong.
+- **Maker-run trials.** OpenAI's study mode trial (`mixed`: about 15% better in microeconomics, no clear gain in neuroscience) is `self-reported` with interim figures only.
+- **Survey answers from the people tools are for.** AFB's survey (49% of blind riders found driverless cars fully accessible) is entered as `mixed`, `independent`, under the rule that people a tool serves are its best judges. Most of the survey is attitudes, not tool results.
+- **The AFB date question is settled.** Its press release gives March 23, so it no longer depends on the month-only rule. Opmed and Mayo (ACC.26, late March, no day) and the French inspectorate report (April) still do.
+- **Two entries on one project in one window.** GOV.UK Chat now has its March pilot findings and its May launch as separate entries; the May entry does not point back with `updates`, as it was published before this one existed.
+
 Questions for automating (raised 2026-12-18 while clearing the items above):
 - **Changing an id.** `CLAUDE.md` says never change an id, but `build.py` requires the id to start with the date, so a wrong date cannot be fixed without one. The owner decided (2026-12-18) that the id follows the corrected date, as it would in an automated run; Mollie Chopper's id was changed this way. `CLAUDE.md` now says so: when a correction changes `date`, the `id` changes with it and the correction names the old id.

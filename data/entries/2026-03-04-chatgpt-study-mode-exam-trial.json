@@ -1,0 +1,32 @@
+{
+  "id": "2026-03-04-chatgpt-study-mode-exam-trial",
+  "date": "2026-03-04",
+  "added": "2026-12-18",
+  "title": "ChatGPT study mode raised one exam score, not the other, in early trial: OpenAI",
+  "project": "chatgpt-study-mode",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "About 15% higher in one subject, no clear gain in the other",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "OpenAI, reporting an early randomized study with college students.",
+  "in_short": "In an early trial, college students offered an AI study tutor did better on a microeconomics exam than students using ordinary web search, but showed no clear gain on a neuroscience exam.",
+  "impact": "Among more than 300 college students, those offered study mode scored roughly 15% higher on the microeconomics exam than a control group using web search and video with AI summaries turned off. Neuroscience scores were not distinguishable from control (OpenAI, interim results).",
+  "caveats": "Reported by the tool's maker, with analysis still under way and no confidence intervals or group sizes given. Technical and onboarding problems cut some students' study time. Short sessions before two exams; lasting learning was not measured.",
+  "in_detail": "An intention-to-treat randomized comparison of two study mode variants with a control using conventional online resources, with baseline quizzes before roughly 40-minute study sessions ahead of each exam. A larger study with nearly 20,000 students in Estonia is under way.",
+  "sources": [
+    {
+      "title": "Understanding AI and learning outcomes (OpenAI)",
+      "url": "https://openai.com/index/understanding-ai-and-learning-outcomes/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-04-01 to 2026-10-27, in seven windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, then April); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-03-01 to 2026-10-27, in eight windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, then March); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-weather-1",
@@ -126,6 +126,11 @@
   {
    "id": "bf-2026-weather-25",
    "query": "ECMWF AIFL streamflow machine learning model April 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-26",
+   "query": "AI weather forecast or flood warning results March 2026 operational accuracy",
    "results": 10
   }
  ],
@@ -385,6 +390,17 @@
    ],
    "outcome": "lead",
    "reason": "Blog first posted 2026-04-17, but the AIFL preprint (arXiv 2602.16579) is from February 2026. Benchmarked against Google's model, matching or beating it at 43% of shared stations. For the February window, as a likely mixed result.",
+   "category": "weather"
+  },
+  {
+   "title": "Protecting cities with AI-driven flash flood forecasting (Google Research)",
+   "url": "https://research.google/blog/protecting-cities-with-ai-driven-flash-flood-forecasting/",
+   "date": "2026-03-12",
+   "found_by": [
+    "bf-2026-weather-26"
+   ],
+   "outcome": "on-site",
+   "reason": "Already entered as 2026-03-09-flood-hub-urban-flash-floods.",
    "category": "weather"
   }
  ]

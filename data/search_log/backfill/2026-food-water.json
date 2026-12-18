@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-04-01 to 2026-10-27, in seven windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, then April); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-03-01 to 2026-10-27, in eight windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, then March); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-food-water-1",
@@ -106,6 +106,11 @@
   {
    "id": "bf-2026-food-water-21",
    "query": "AI farmers crop advisory or irrigation results April 2026 study yields water saved",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-22",
+   "query": "AI agriculture water farmers results March 2026 study measured",
    "results": 10
   }
  ],
@@ -274,6 +279,17 @@
    ],
    "outcome": "skipped",
    "reason": "Industry survey of farmer opinions; not a result.",
+   "category": "food-water"
+  },
+  {
+   "title": "AI-powered irrigation system offers opportunities (University of California)",
+   "url": "https://www.universityofcalifornia.edu/news/ai-powered-irrigation-system-offers-opportunities-communications-well-farming",
+   "date": "2025-09-25",
+   "found_by": [
+    "bf-2026-food-water-22"
+   ],
+   "outcome": "skipped",
+   "reason": "September 2025 and no results yet; the system was not running.",
    "category": "food-water"
   }
  ]

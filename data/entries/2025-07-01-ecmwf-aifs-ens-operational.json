@@ -1,0 +1,33 @@
+{
+  "id": "2025-07-01-ecmwf-aifs-ens-operational",
+  "date": "2025-07-01",
+  "added": "2026-12-17",
+  "title": "AI ensemble weather forecasts enter daily use: ECMWF AIFS",
+  "project": "ecmwf-aifs",
+  "category": "weather",
+  "regions": [
+    "Europe",
+    "Global"
+  ],
+  "org_types": [
+    "intergovernmental"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Ensembles over 10 times faster at about 1/1,000 the energy",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "updates": "2025-02-25-ecmwf-aifs-operational",
+  "who": "The European Centre for Medium-Range Weather Forecasts (ECMWF).",
+  "in_short": "ECMWF began running an AI version of its ensemble forecast, which runs many slightly different forecasts to show the range of possible weather. It makes them much faster and with far less energy than its physics ensemble.",
+  "impact": "ECMWF reports that AIFS ENS makes its 51-member ensemble more than 10 times faster than the physics-based system, with about 1,000 times less energy. It beats physics-based models on many measures, with gains of up to 20% for surface temperature. Its grid is 31 km, versus 9 km.",
+  "caveats": "ECMWF's own figures; the page does not name the comparison for each gain. It is coarser than the physics ensemble, which ECMWF says is still needed for high-resolution and coupled Earth-system forecasts. Starting conditions still come from physics-based data assimilation.",
+  "in_detail": "AIFS ENS follows AIFS Single, which entered operations in February 2025, and runs beside the physics-based ensemble rather than replacing it. It is trained with Anemoi, an open framework ECMWF builds with its member states, and the operational system is openly available.",
+  "sources": [
+    {
+      "title": "ECMWF's ensemble AI forecasts become operational (ECMWF)",
+      "url": "https://www.ecmwf.int/en/about/media-centre/news/2025/ecmwfs-ensemble-ai-forecasts-become-operational",
+      "kind": "primary"
+    }
+  ]
+}

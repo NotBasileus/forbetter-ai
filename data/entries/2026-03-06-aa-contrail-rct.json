@@ -1,0 +1,39 @@
+{
+  "id": "2026-03-06-aa-contrail-rct",
+  "date": "2026-03-06",
+  "added": "2026-12-17",
+  "title": "Contrail avoidance built into airline flight planning: Google contrail avoidance",
+  "project": "google-contrails",
+  "category": "climate",
+  "regions": [
+    "United States",
+    "Europe"
+  ],
+  "org_types": [
+    "company",
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Works inside routine flight planning, not a custom setup",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "updates": "2024-12-20-contrail-test-peer-reviewed",
+  "who": "Google Research, American Airlines, Flightkeys, Contrails.org and Imperial College London.",
+  "in_short": "American Airlines dispatchers got Google's contrail forecasts inside their usual flight-planning software. Flights that followed the avoidance plan made far fewer contrails, but few eligible flights used it.",
+  "impact": "Randomized trial of transatlantic flights, January to May 2025 (preprint). Across 1,232 flights eligible for avoidance, contrail formation was 11.6% lower than controls (p = 0.011). The 112 flights that flew the plan formed 62% fewer contrails (p < 0.001); the partners estimate 69% less contrail warming. Fuel use did not differ significantly.",
+  "caveats": "Only about 9% of eligible flights flew the plan, so the overall effect was much smaller. Preprint by the partners, not peer reviewed. American has not made avoidance routine. Warming figures are model estimates, and the science of contrail warming is still debated.",
+  "in_detail": "Google's machine-learning contrail forecast was built into Flightkeys, the planning platform American uses, so dispatchers could file avoidance routes in their normal workflow. About 2,400 flights were split between avoidance-eligible and control groups. Contrails were matched to flights with satellite imagery and an automated attribution algorithm.",
+  "sources": [
+    {
+      "title": "Efficacy of Scalable Airline-led Contrail Avoidance (arXiv)",
+      "url": "https://arxiv.org/abs/2603.06909",
+      "kind": "primary"
+    },
+    {
+      "title": "Google's AI cut contrails 62% on American Airlines flights (R&D World)",
+      "url": "https://www.rdworldonline.com/googles-ai-cut-contrails-62-on-american-airlines-flights-getting-the-whole-industry-to-follow-could-be-a-harder-problem/",
+      "kind": "independent"
+    }
+  ]
+}

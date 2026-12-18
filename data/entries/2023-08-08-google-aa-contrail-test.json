@@ -1,0 +1,32 @@
+{
+  "id": "2023-08-08-google-aa-contrail-test",
+  "date": "2023-08-08",
+  "added": "2026-12-17",
+  "title": "Pilots cut contrails by more than half with AI forecasts: Google contrail avoidance",
+  "project": "google-contrails",
+  "category": "climate",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Satellite-checked contrail cut on ordinary airline flights",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "Google Research, American Airlines and Breakthrough Energy.",
+  "in_short": "American Airlines pilots used Google's AI forecasts to change altitude and avoid making contrails, the heat-trapping trails behind planes. Satellite images showed the test flights made about half as many contrails, at a small fuel cost.",
+  "impact": "Pilots flew 70 test flights over six months. Google's satellite analysis found that flights using the forecasts cut contrail formation, measured by distance, by 54% compared with flights that did not. Avoiding flights burned about 2% more fuel; Google estimates about 0.3% across an airline, since few flights need changing.",
+  "caveats": "A small test with one airline. Google measured the result itself from satellite images, and it counted contrails, not their warming. The fleet fuel and cost figures are estimates.",
+  "in_detail": "Google combined satellite imagery, weather and flight-path data to forecast where persistent contrails were likely, cross-checked with Breakthrough Energy's open-source contrail models. Pilots then avoided those altitudes, much as they steer around turbulence. Contrails were matched to flights afterward in satellite images.",
+  "sources": [
+    {
+      "title": "How AI is helping airlines mitigate the climate impact of contrails (Google)",
+      "url": "https://blog.google/technology/ai/ai-airlines-contrails-climate-change/",
+      "kind": "primary"
+    }
+  ]
+}

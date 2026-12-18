@@ -1,0 +1,38 @@
+{
+  "id": "2025-08-14-mit-generative-antibiotics",
+  "date": "2025-08-14",
+  "added": "2026-12-17",
+  "title": "AI-designed antibiotics clear resistant infections in mice: MIT Antibiotics-AI Project",
+  "project": "mit-antibiotics-ai",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "research institute",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "New compound classes active against drug-resistant bacteria",
+  "evidence": "peer-reviewed",
+  "outcome": "advance",
+  "who": "MIT and the Broad Institute, with the nonprofit Phare Bio.",
+  "in_short": "Generative AI designed new antibiotic molecules unlike those in use. In lab and mouse tests, two of them worked against drug-resistant gonorrhea and MRSA. They are still years from testing in people.",
+  "impact": "The models designed more than 36 million candidate compounds, and 24 were made and tested. NG1 killed drug-resistant gonorrhea bacteria in a lab dish and in a mouse model. Six compounds showed strong activity against multi-drug-resistant MRSA, and the best, DN1, cleared an MRSA skin infection in mice.",
+  "caveats": "Lab and mouse results only; no human testing. Phare Bio is modifying NG1 and DN1 before further tests. Many top designs could not be made: in the gonorrhea arm, 2 of 80 chosen candidates could be synthesized.",
+  "in_detail": "The team used two methods with genetic algorithms and variational autoencoders. One grew full molecules from a chemical fragment active against gonorrhea; the other generated molecules from scratch for MRSA. The leads are structurally distinct from known antibiotics. NG1 appears to act on LptA, which helps build the outer membrane; the MRSA compounds disrupt membranes more broadly.",
+  "sources": [
+    {
+      "title": "A generative deep learning approach to de novo antibiotic design (Cell)",
+      "url": "https://doi.org/10.1016/j.cell.2025.07.033",
+      "kind": "primary"
+    },
+    {
+      "title": "Using generative AI, researchers design compounds that can kill drug-resistant bacteria (MIT News)",
+      "url": "https://news.mit.edu/2025/using-generative-ai-researchers-design-compounds-kill-drug-resistant-bacteria-0814",
+      "kind": "primary"
+    }
+  ]
+}

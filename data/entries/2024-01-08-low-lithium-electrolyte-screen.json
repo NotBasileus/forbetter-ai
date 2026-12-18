@@ -1,0 +1,37 @@
+{
+  "id": "2024-01-08-low-lithium-electrolyte-screen",
+  "date": "2024-01-08",
+  "added": "2026-12-17",
+  "title": "AI search of 32 million materials finds low-lithium electrolyte: Azure Quantum Elements",
+  "project": "azure-quantum-elements",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No gain over existing electrolytes shown yet",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "Microsoft and the US Department of Energy's Pacific Northwest National Laboratory (PNNL).",
+  "in_short": "Microsoft's AI tools narrowed millions of possible materials to a few promising battery electrolytes in days. Lab scientists then made one that swaps much of its lithium for sodium, in lab tests.",
+  "impact": "Preprint: 32.6 million candidates were cut to 23, including 18 new compositions, in under 80 hours on about 1,000 cloud machines. Of the sodium-lithium series made, Na2LiYCl6 conducted ions at 2.2×10⁻⁶ S/cm at 100 °C, over 100 times its sodium-only parent. Microsoft says it uses about 70% less lithium than lithium-ion batteries.",
+  "caveats": "The paper compares conductivity only with the sodium-only parent, not with leading solid electrolytes. The preprint says battery performance was still being assessed; Microsoft's blog says PNNL built a working test cell. Microsoft and PNNL report all results.",
+  "in_detail": "AI models predicted which generated structures were stable (about 589,600), then screened for electrochemical and diffusion properties before physics simulations on cloud computing. PNNL made the NaxLi3-xYCl6 series at several sodium levels and measured structures and conductivities. Microsoft says its AI models predict properties about 1,500 times faster than standard quantum calculations.",
+  "sources": [
+    {
+      "title": "Accelerating computational materials discovery with AI and cloud HPC (arXiv)",
+      "url": "https://arxiv.org/abs/2401.04070",
+      "kind": "primary"
+    },
+    {
+      "title": "How Microsoft's AI screened over 32 million candidates to find a better battery (Microsoft)",
+      "url": "https://azure.microsoft.com/en-us/blog/quantum/2024/01/09/unlocking-a-new-era-for-scientific-discovery-with-ai-how-microsofts-ai-screened-over-32-million-candidates-to-find-a-better-battery/",
+      "kind": "primary"
+    }
+  ]
+}

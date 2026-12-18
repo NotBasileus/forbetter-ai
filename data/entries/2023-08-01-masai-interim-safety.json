@@ -1,0 +1,38 @@
+{
+  "id": "2023-08-01-masai-interim-safety",
+  "date": "2023-08-01",
+  "added": "2026-12-17",
+  "title": "AI-supported breast screening as safe as double reading: MASAI trial",
+  "project": "transpara",
+  "category": "health",
+  "regions": [
+    "Sweden"
+  ],
+  "org_types": [
+    "university",
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Similar cancer detection with 44% less radiologist reading",
+  "evidence": "peer-reviewed",
+  "outcome": "advance",
+  "who": "Lund University and Skåne University Hospital in Sweden, using ScreenPoint Medical's Transpara AI.",
+  "in_short": "In a randomized trial inside Sweden's regular breast screening, AI sorted mammograms and flagged suspicious spots for radiologists. It found at least as many cancers as two radiologists reading every scan, with nearly half the reading work removed.",
+  "impact": "Interim analysis of 80,033 randomized women: AI-supported screening found 244 cancers versus 203 with standard double reading (6 vs 5 per 1,000). False-positive rates were 1.5% in both groups. Screen readings fell 44%, from 83,231 to 46,345.",
+  "caveats": "Interim safety analysis; the main outcome, cancers found between screenings, needed two more years. One country, one mammography device and one AI system, with experienced radiologists. The press release gives no test of whether the extra cancers are a real difference. An outside commentator raised possible overdiagnosis of slow-growing lesions.",
+  "in_detail": "Women aged 40 to 80 at four Swedish screening sites were randomized 1:1 from April 2021 to July 2022. In the AI arm, the software's risk score decided whether an exam got one reader or two, and it highlighted suspicious findings during reading. The control arm used standard double reading without AI. The lead author said the results alone did not show the method was ready for routine use.",
+  "sources": [
+    {
+      "title": "AI-supported screen reading versus standard double reading in MASAI (The Lancet Oncology)",
+      "url": "https://doi.org/10.1016/S1470-2045(23)00298-X",
+      "kind": "primary"
+    },
+    {
+      "title": "Lancet Oncology press release (EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/997332",
+      "kind": "primary"
+    }
+  ]
+}

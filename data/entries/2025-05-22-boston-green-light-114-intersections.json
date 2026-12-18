@@ -1,0 +1,42 @@
+{
+  "id": "2025-05-22-boston-green-light-114-intersections",
+  "date": "2025-05-22",
+  "added": "2026-12-17",
+  "title": "Boston retimes 114 traffic signals with AI suggestions: Google Project Green Light",
+  "project": "google-green-light",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Local rollout, measured only against the old timings",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "The City of Boston and Google Research, with the traffic-data firm INRIX evaluating results for the city.",
+  "in_short": "Boston used Google's AI suggestions to retime or coordinate traffic lights at more than a hundred busy intersections. The city reports shorter delays and fewer needless stops at the changed lights.",
+  "impact": "City figures from an INRIX evaluation: delay fell an average 13.5% at retimed intersections, and up to 24% at some. Unnecessary stops fell an average 20%. At Atlantic Ave. and Richmond St., delay fell 21% and unnecessary stops 33%. The city estimates about 4,000 gallons of fuel saved a year per change.",
+  "caveats": "Measured against each intersection's previous timing, not against a conventional retiming. The evaluation method and period are not published, and Google also takes part in evaluating outcomes. Fuel savings are estimates.",
+  "in_detail": "Since April 2024, Green Light has analysed hundreds of Boston's signalized intersections using AI and aggregated Google Maps driving trends. City traffic engineers review each suggestion and adjust green time or coordination with nearby signals. Changes covered 114 intersections in 20 neighborhoods, and the city says gains are largest in heavy traffic.",
+  "sources": [
+    {
+      "title": "Mayor Wu announces expansion of Project Green Light (City of Boston)",
+      "url": "https://www.boston.gov/news/mayor-wu-announces-expansion-project-green-light-signal-optimization-program",
+      "kind": "primary"
+    },
+    {
+      "title": "Project Green Light expands to 114 intersections in Boston (Google)",
+      "url": "https://blog.google/outreach-initiatives/sustainability/project-green-light-boston-expansion/",
+      "kind": "primary"
+    },
+    {
+      "title": "Boston is notorious for traffic delays. Here's how Google has helped change that (Yahoo News)",
+      "url": "https://www.yahoo.com/news/boston-notorious-traffic-delays-heres-165116556.html",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2025-02-25-ecmwf-aifs-operational",
+  "date": "2025-02-25",
+  "added": "2026-12-17",
+  "title": "Europe's weather centre runs AI forecasts in daily operations: ECMWF AIFS",
+  "project": "ecmwf-aifs",
+  "category": "weather",
+  "regions": [
+    "Europe",
+    "Global"
+  ],
+  "org_types": [
+    "intergovernmental"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Beats physics model on many measures for far less energy",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "The European Centre for Medium-Range Weather Forecasts (ECMWF).",
+  "in_short": "Europe's main medium-range forecasting centre began issuing forecasts from its AI model every day, alongside its traditional physics model. The AI forecasts take far less energy to make and are openly available.",
+  "impact": "ECMWF reports that AIFS beats state-of-the-art physics-based models on many measures, with gains of up to 20% for tropical cyclone tracks. It uses about 1,000 times less energy per forecast. It runs every six hours on a 28 km grid, versus 9 km for the physics model.",
+  "caveats": "Figures are ECMWF's own, and the page does not list each measure. The AI model is coarser than the physics model and starts from the same initial conditions. This first version makes one forecast at a time, not an ensemble.",
+  "in_detail": "AIFS Single, the first operational version, runs beside the physics-based Integrated Forecasting System (IFS) using the same initial conditions. ECMWF describes it as the first fully operational open machine-learning weather model, with fields such as wind, temperature and precipitation type. An ensemble version and sub-seasonal forecasts were planned next.",
+  "sources": [
+    {
+      "title": "ECMWF's AI forecasts become operational (ECMWF)",
+      "url": "https://www.ecmwf.int/en/about/media-centre/news/2025/ecmwfs-ai-forecasts-become-operational",
+      "kind": "primary"
+    }
+  ]
+}

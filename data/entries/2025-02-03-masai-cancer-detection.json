@@ -1,0 +1,39 @@
+{
+  "id": "2025-02-03-masai-cancer-detection",
+  "date": "2025-02-03",
+  "added": "2026-12-17",
+  "title": "AI-supported screening finds 29% more breast cancers: MASAI trial",
+  "project": "transpara",
+  "category": "health",
+  "regions": [
+    "Sweden"
+  ],
+  "org_types": [
+    "university",
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "29% more cancers than double reading, few extra false alarms",
+  "evidence": "peer-reviewed",
+  "outcome": "advance",
+  "updates": "2023-08-01-masai-interim-safety",
+  "who": "Lund University and Skåne University Hospital in Sweden, using ScreenPoint Medical's Transpara AI.",
+  "in_short": "With the whole trial group now screened, AI-supported screening found nearly a third more breast cancers than standard double reading. False alarms barely rose. Many of the extra finds were invasive cancers caught early.",
+  "impact": "Among almost 106,000 randomized women, AI-supported screening found 338 cancers versus 262 with double reading (29% more). Invasive cancers: 270 vs 217. In situ lesions: 68 vs 45. Seven more women had a false-positive recall (about 1% more). Reading workload fell 44%.",
+  "caveats": "More cancers found does not yet show fewer deaths. Some extra finds may be lesions that would never cause harm; in situ finds rose by about half. The main outcome, cancers diagnosed between screenings, was still being analysed. One country, one device and one AI system.",
+  "in_detail": "This protocol-defined secondary analysis of the MASAI trial covers the full randomized cohort. The AI (Transpara 1.7.0) triaged exams to single or double reading and marked suspicious findings. The detection gain grew from 20% in the 2023 interim report to 29% here.",
+  "sources": [
+    {
+      "title": "Screening performance and characteristics of breast cancer detected in MASAI (The Lancet Digital Health)",
+      "url": "https://doi.org/10.1016/S2589-7500(24)00267-X",
+      "kind": "primary"
+    },
+    {
+      "title": "AI-supported breast cancer screening: new results suggest even higher accuracy (Lund University)",
+      "url": "https://www.lunduniversity.lu.se/article/ai-supported-breast-cancer-screening-new-results-suggest-even-higher-accuracy",
+      "kind": "primary"
+    }
+  ]
+}

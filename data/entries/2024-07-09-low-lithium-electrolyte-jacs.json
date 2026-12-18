@@ -1,0 +1,38 @@
+{
+  "id": "2024-07-09-low-lithium-electrolyte-jacs",
+  "date": "2024-07-09",
+  "added": "2026-12-17",
+  "title": "Low-lithium electrolyte search passes peer review: Azure Quantum Elements",
+  "project": "azure-quantum-elements",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a preprint result",
+  "evidence": "peer-reviewed",
+  "outcome": "advance",
+  "updates": "2024-01-08-low-lithium-electrolyte-screen",
+  "who": "Microsoft and the US Department of Energy's Pacific Northwest National Laboratory (PNNL).",
+  "in_short": "The Microsoft and PNNL study that used AI to find a low-lithium battery electrolyte passed peer review. The published abstract reports the same screening results as the preprint.",
+  "impact": "In the Journal of the American Chemical Society, the team reports screening more than 32 million candidates. Around half a million were predicted stable, and 18 promising new compositions emerged, in under 80 hours on about 1,000 cloud machines. The NaxLi3-xYCl6 series was made and its structures and conductivities measured.",
+  "caveats": "The abstract gives no conductivity values or battery results. Lab-stage material, with no comparison against leading solid electrolytes.",
+  "in_detail": "Published online on July 9, 2024, in volume 146, issue 29. The abstract adds that the screening pipeline rediscovered about a decade of known results in the field as a by-product.",
+  "sources": [
+    {
+      "title": "Accelerating Computational Materials Discovery with Machine Learning and Cloud HPC (JACS)",
+      "url": "https://doi.org/10.1021/jacs.4c03849",
+      "kind": "primary"
+    },
+    {
+      "title": "Publication record (PNNL)",
+      "url": "https://www.pnnl.gov/publications/accelerating-computational-materials-discovery-machine-learning-and-cloud-high",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2024-12-20-contrail-test-peer-reviewed",
+  "date": "2024-12-20",
+  "added": "2026-12-17",
+  "title": "Airline contrail-avoidance test passes peer review: Google contrail avoidance",
+  "project": "google-contrails",
+  "category": "climate",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of the 2023 test",
+  "evidence": "peer-reviewed",
+  "outcome": "advance",
+  "updates": "2023-08-08-google-aa-contrail-test",
+  "who": "Google Research, American Airlines, Breakthrough Energy and co-authors.",
+  "in_short": "The 2023 contrail-avoidance test with American Airlines passed peer review. The published analysis covers fewer flights than first announced and reports the same cut in contrail distance.",
+  "impact": "In Communications Engineering: 22 avoidance and 22 control flights, January to June 2023. Avoidance flights made 4 detectable contrails versus 11 (64% fewer, p = 0.033), and contrail distance per km flown fell 54.4%. Avoidance flights used about 2% more fuel.",
+  "caveats": "Small sample. Only contrails visible by satellite were counted, not their warming. The evaluators were study authors, though blinded to group. Several authors work for Google, American Airlines or Breakthrough Energy.",
+  "in_detail": "Ten senior American Airlines pilots made the altitude changes on daytime flights. Three blinded evaluators matched flights to contrails in GOES-16 infrared image sequences, with an automated detector's output shown, and settled disagreements by majority vote. Significance came from a one-sided permutation test.",
+  "sources": [
+    {
+      "title": "Feasibility test of per-flight contrail avoidance in commercial aviation (Communications Engineering)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11659620/",
+      "kind": "primary"
+    }
+  ]
+}

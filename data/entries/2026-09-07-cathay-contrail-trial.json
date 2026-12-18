@@ -1,0 +1,38 @@
+{
+  "id": "2026-09-07-cathay-contrail-trial",
+  "date": "2026-09-07",
+  "added": "2026-12-17",
+  "title": "Cathay Pacific trial cuts estimated contrail warming: Google contrail avoidance",
+  "project": "google-contrails",
+  "category": "climate",
+  "regions": [
+    "Hong Kong",
+    "Asia-Pacific"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Same method extended to a new airline and region",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "updates": "2026-03-06-aa-contrail-rct",
+  "who": "Google Research and Cathay Pacific.",
+  "in_short": "Cathay Pacific tried Google's contrail forecasts on very long flights. Flights that followed the avoidance routes cut the estimated warming from their contrails by more than a third, and the trial is expanding.",
+  "impact": "In an initial trial, more than 80 of over 100 targeted flights followed contrail-avoidance routes. Google's satellite analysis estimates the warming impact of their contrails fell roughly 40%. Hong Kong to Singapore flights accounted for more than half of the reductions.",
+  "caveats": "Google's own estimate, with no published method or control figures. It covers contrail warming only, not carbon dioxide or fuel. Airspace and payload limits kept some targeted flights from using the routes.",
+  "in_detail": "Aircraft made small altitude changes to avoid cold, humid layers where lasting contrails form. Cathay is Google's first airline partner in Asia-Pacific and the first to test avoidance on ultra-long-haul flights. A second phase covers Cathay's Asian and trans-Pacific network, with the nonprofit Contrails.org joining.",
+  "sources": [
+    {
+      "title": "Our new contrail avoidance trial in Asia-Pacific (Google)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/contrail-avoidance-ultra-long-haul-flights/",
+      "kind": "primary"
+    },
+    {
+      "title": "Cathay Pacific expands Google AI contrail trials (TechWire Asia)",
+      "url": "https://techwireasia.com/2026/09/cathay-pacific-google-ai-contrail-trial/",
+      "kind": "independent"
+    }
+  ]
+}

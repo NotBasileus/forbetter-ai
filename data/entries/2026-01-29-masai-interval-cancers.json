@@ -1,0 +1,44 @@
+{
+  "id": "2026-01-29-masai-interval-cancers",
+  "date": "2026-01-29",
+  "added": "2026-12-17",
+  "title": "Fewer aggressive cancers missed with AI-supported screening: MASAI trial",
+  "project": "transpara",
+  "category": "health",
+  "regions": [
+    "Sweden"
+  ],
+  "org_types": [
+    "university",
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Found more cancers and missed fewer aggressive ones",
+  "evidence": "peer-reviewed",
+  "outcome": "advance",
+  "updates": "2025-02-03-masai-cancer-detection",
+  "who": "Lund University and Skåne University Hospital in Sweden, with Radboud University Medical Centre, using ScreenPoint Medical's Transpara AI.",
+  "in_short": "Final results from the Swedish trial: AI-supported screening missed no more breast cancers than standard double reading, and slightly fewer. Fewer of the cancers that appeared between screenings were aggressive types.",
+  "impact": "Over two years of follow-up, cancers diagnosed between screenings were 1.55 per 1,000 women with AI support (82 of 53,043). With double reading they were 1.76 per 1,000 (93 of 52,872), so 12% fewer. Aggressive subtypes: 43 vs 59 (27% fewer). Share of cancers caught at screening: 81% vs 74%. False positives: 1.5% vs 1.4%.",
+  "caveats": "The trial was designed to show AI-supported screening was not worse; the press materials do not say whether the 12% drop is statistically significant. One country, one device and one AI system, with experienced radiologists and no race or ethnicity data. Breast cancer deaths were not measured.",
+  "in_detail": "The primary outcome was the rate of interval cancers: those found after a normal screen and before the next one. It covered the full cohort randomized from April 2021 to December 2022. Large interval cancers were 38 vs 48. The authors say the findings could support AI in screening programmes, especially where radiologists are scarce. Swedish public cancer funds paid for the trial.",
+  "sources": [
+    {
+      "title": "Interval cancer, sensitivity, and specificity in the MASAI study (The Lancet)",
+      "url": "https://doi.org/10.1016/S0140-6736(25)02464-X",
+      "kind": "primary"
+    },
+    {
+      "title": "Lancet press release (EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1114399",
+      "kind": "primary"
+    },
+    {
+      "title": "AI-supported mammography screening results in fewer aggressive and advanced breast cancers (ecancer)",
+      "url": "https://ecancer.org/en/news/27721-ai-supported-mammography-screening-results-in-fewer-aggressive-and-advanced-breast-cancers-finds-full-results-from-first-randomised-controlled-trial",
+      "kind": "independent"
+    }
+  ]
+}

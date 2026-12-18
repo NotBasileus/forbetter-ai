@@ -1,0 +1,32 @@
+{
+  "id": "2024-11-12-rentosertib-phase-2a-topline",
+  "date": "2024-11-12",
+  "added": "2026-12-17",
+  "title": "AI-designed lung fibrosis drug shows early benefit in small trial: Rentosertib",
+  "project": "rentosertib",
+  "category": "health",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "company",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Lung capacity rose on the top dose; fell on placebo",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "Insilico Medicine, with 21 trial sites in China.",
+  "in_short": "A drug whose target and molecule were both found with generative AI was tested in people with a scarring lung disease. In a small 12-week trial, lung capacity rose on the highest dose while it fell on placebo.",
+  "impact": "Company topline results covered 71 patients with idiopathic pulmonary fibrosis. Over 12 weeks, forced vital capacity rose 98.4 mL on 60 mg once daily, versus a 62.3 mL fall on placebo. Most side effects were mild or moderate. The most common drug-related ones were diarrhea and abnormal liver function, 14.8% each.",
+  "caveats": "Company press release, not yet peer reviewed. Safety was the main goal and groups were small; no per-group numbers or significance tests were given. It lasted 12 weeks and was compared with placebo, not with drugs already approved for the disease.",
+  "in_detail": "The Phase IIa trial (NCT05938920) was double-blind and placebo-controlled. Patients got placebo, 30 mg once daily, 30 mg twice daily or 60 mg once daily. The drug, then called ISM001-055, inhibits TNIK, a protein target Insilico also identified with AI. Insilico said it planned talks with regulators about a pivotal trial.",
+  "sources": [
+    {
+      "title": "Insilico announces positive topline results of ISM001-055 (Insilico Medicine)",
+      "url": "https://insilico.com/news/tnik-ipf-phase2a",
+      "kind": "primary"
+    }
+  ]
+}

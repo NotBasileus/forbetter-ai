@@ -1,0 +1,41 @@
+{
+  "id": "2026-03-09-flood-hub-urban-flash-floods",
+  "date": "2026-03-09",
+  "added": "2026-12-17",
+  "title": "AI urban flash-flood forecasts in over 150 countries: Google Flood Hub",
+  "project": "google-flood-hub",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Roughly matches US warnings using only global data",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "Google Research.",
+  "in_short": "Google's Flood Hub now shows when a flash flood is likely in a city within the next day, in most of the world's cities. On past US records it caught more floods than official warnings, with more false alarms.",
+  "impact": "The preprint scored forecasts on 20 km grid cells and 24-hour windows. In the US, the model's recall was 0.32 and precision 0.26, versus 0.22 and 0.44 for National Weather Service flood and flash-flood warnings. Globally, recall was 0.27 and precision 0.25. Training used Groundsource, 2.6 million past flood events extracted from news with Gemini.",
+  "caveats": "Unreviewed preprints by Google. Precision is likely understated because unreported floods count as false alarms. Coarse cells, urban areas only, all flood types mixed, and no severity. A University of Iowa expert said the data need outside validation and the tool may be too coarse for responders.",
+  "in_detail": "The model reads seven days of hourly global inputs, including NASA IMERG rainfall, ECMWF HRES and a Google DeepMind weather forecast. It outputs the chance of a flood within 24 hours. Training covered areas above 100 people per km², about 88% of the world's population. Forecasts went live on Flood Hub on March 12, 2026.",
+  "sources": [
+    {
+      "title": "AI expands high-quality urban flash flood forecasts globally (EarthArXiv preprint)",
+      "url": "https://doi.org/10.31223/X5177S",
+      "kind": "primary"
+    },
+    {
+      "title": "Protecting cities with AI-driven flash flood forecasting (Google Research)",
+      "url": "https://research.google/blog/protecting-cities-with-ai-driven-flash-flood-forecasting/",
+      "kind": "primary"
+    },
+    {
+      "title": "Google is using AI to fill a flood risk data gap (Heatmap News)",
+      "url": "https://heatmap.news/climate-tech/google-gemini-groundsource-flood-hub",
+      "kind": "independent"
+    }
+  ]
+}

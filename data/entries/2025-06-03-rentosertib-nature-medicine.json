@@ -1,0 +1,38 @@
+{
+  "id": "2025-06-03-rentosertib-nature-medicine",
+  "date": "2025-06-03",
+  "added": "2026-12-17",
+  "title": "AI-designed lung fibrosis drug trial passes peer review: Rentosertib",
+  "project": "rentosertib",
+  "category": "health",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "company",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation; placebo decline smaller than first reported",
+  "evidence": "peer-reviewed",
+  "outcome": "advance",
+  "updates": "2024-11-12-rentosertib-phase-2a-topline",
+  "who": "Insilico Medicine and clinical investigators at 22 sites in China.",
+  "in_short": "The trial results for Insilico's AI-designed lung drug passed peer review. The published placebo group lost less lung capacity than the company first reported, which narrows the gap between the groups.",
+  "impact": "In Nature Medicine, forced vital capacity at 12 weeks rose 98.4 mL on 60 mg once daily, versus a 20.3 mL fall on placebo. The November 2024 topline had given a 62.3 mL placebo fall. The safety goal was met, with similar side-effect rates across groups.",
+  "caveats": "The lead investigator called the groups relatively small and said larger studies are needed. Lung capacity was a secondary measure. Insilico sponsored the trial.",
+  "in_detail": "The paper reports 71 patients randomized to placebo or one of three doses for 12 weeks. In exploratory blood tests, the high-dose group had lower levels of scarring-linked proteins such as COL1A1, MMP10 and FAP. Anti-inflammatory IL-10 rose. Insilico said it had begun talks with regulators about larger studies.",
+  "sources": [
+    {
+      "title": "A generative AI-discovered TNIK inhibitor for idiopathic pulmonary fibrosis: a randomized phase 2a trial (Nature Medicine)",
+      "url": "https://doi.org/10.1038/s41591-025-03743-2",
+      "kind": "primary"
+    },
+    {
+      "title": "Insilico announces Nature Medicine publication of Phase IIa results (EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1086096",
+      "kind": "primary"
+    }
+  ]
+}

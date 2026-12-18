@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-11-prosit-ptm-nature-methods",
+  "date": "2026-12-11",
+  "added": "2026-12-17",
+  "title": "Protein-tag finding results published after peer review: Prosit-PTM",
+  "project": "prosit",
+  "category": "science",
+  "regions": [
+    "Germany"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a preprint result",
+  "evidence": "peer-reviewed",
+  "outcome": "advance",
+  "updates": "2025-11-10-prosit-ptm-modified-peptides",
+  "who": "The Technical University of Munich.",
+  "in_short": "An AI model for finding chemical tags on proteins, first shared as a preprint in November 2025, has passed peer review. The published paper reports the same main gains over standard software.",
+  "impact": "The published paper reports the same gains as the preprint: 36% more confident phosphorylation-site matches than MSFragger and 52% more than DeepFLR, and over 30% better retention-time prediction than DeepLC for unseen modifications.",
+  "caveats": "Tested on existing mass-spectrometry data, not in new experiments. Coverage of the published paper does not say how many spectra or sites were tested.",
+  "in_detail": "Prosit-PTM was trained on an expanded ProteomeTools library of more than 977,000 synthetic peptides, then stretched to 364 modification–residue combinations by swapping amino acids. It predicts retention time and fragment intensity for modified peptides and is built into several open-source tools.",
+  "sources": [
+    {
+      "title": "Prosit-PTM learns the unseen through data augmentation for PTM discovery (Nature Methods)",
+      "url": "https://www.nature.com/articles/s41592-026-03392-4",
+      "kind": "primary"
+    },
+    {
+      "title": "Prosit-PTM reads protein modifications (BioFrontier Daily)",
+      "url": "https://biofrontierdaily.com/story/prosit-ptm-ai-protein-modifications-nature-methods-proteomics-reads.html",
+      "kind": "independent"
+    }
+  ]
+}

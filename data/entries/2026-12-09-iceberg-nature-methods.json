@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-09-iceberg-nature-methods",
+  "date": "2026-12-09",
+  "added": "2026-12-17",
+  "title": "Unknown-molecule AI published after peer review: MIT ICEBERG",
+  "project": "mit-iceberg",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a preprint result",
+  "evidence": "peer-reviewed",
+  "outcome": "advance",
+  "updates": "2025-06-01-iceberg-unknown-molecules",
+  "who": "MIT, with the Broad Institute, Northeastern University, ETH Zurich and UC Riverside.",
+  "in_short": "An AI model for identifying unknown chemicals, first shared in June 2025, has passed peer review. In benchmark tests the published version had the right molecule among its top ten picks most of the time.",
+  "impact": "The published paper reports 40% top-1 and 92% top-10 accuracy on NIST'20, and 42% and 81% on MassSpecGym. The MassSpecGym figures are lower than the 46% and 86% in the preprint's January 2026 version.",
+  "caveats": "Benchmark results. MIT says it beats a commercial method but does not name it in its announcement. It ranks candidate structures supplied to it.",
+  "in_detail": "Case studies in the paper include biomarkers for depression and tuberculous meningitis, and a previously unknown product formed as a pesticide breaks down in water. A companion model, GLACIER, was presented at NeurIPS 2026.",
+  "sources": [
+    {
+      "title": "A better way to identify unknown molecules (MIT News)",
+      "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+      "kind": "primary"
+    },
+    {
+      "title": "AI in biology, December 2026 (BioFrontier Daily)",
+      "url": "https://biofrontierdaily.com/ai-bio/",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2025-11-10-prosit-ptm-modified-peptides",
+  "date": "2025-11-10",
+  "added": "2026-12-17",
+  "title": "Finding chemical tags on proteins more reliably in lab data: Prosit-PTM",
+  "project": "prosit",
+  "category": "science",
+  "regions": [
+    "Germany"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Clear gains over standard proteomics software on existing data",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "The Technical University of Munich.",
+  "in_short": "Researchers built an AI model that helps lab instruments find and place the chemical tags that switch proteins on and off. In tests on existing lab data it confidently matched more of these tags than standard software.",
+  "impact": "In the preprint's tests on existing data, its phosphorylation-site pipeline kept 36% more confident matches than MSFragger and 52% more than DeepFLR at a 5% false-localization rate. For modifications neither model had seen, it predicted retention times over 30% more accurately than DeepLC.",
+  "caveats": "A preprint, not yet peer reviewed; figures are from its second version, posted November 12. Tested on existing mass-spectrometry data. For one modification type (FAT10), rescoring gave 45% fewer confident identifications.",
+  "in_detail": "The team expanded the ProteomeTools library to more than 977,000 synthetic peptides covering 22 modification–residue combinations. Prosit-PTM encodes each modification by its chemistry and swaps amino acids to create extra training examples, which raised retention-time accuracy on unseen modifications by an average of 30%. It is built into open-source proteomics tools.",
+  "sources": [
+    {
+      "title": "Learning the unseen: data-augmented deep learning for PTM discovery with Prosit-PTM (bioRxiv preprint)",
+      "url": "https://www.biorxiv.org/content/10.1101/2025.11.07.687302.full.pdf",
+      "kind": "primary"
+    }
+  ]
+}

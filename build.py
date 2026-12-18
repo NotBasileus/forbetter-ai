@@ -267,7 +267,8 @@ def card(e, tax, projects, root, later=()):
         f'<h2><a href="{root}entry/{esc(e["id"])}.html">{esc(e["title"])}</a></h2>'
         f'{rating_row(e, tax, root)}'
         f'<p class="short">{esc(e["in_short"])}</p>'
-        f'<dl class="facts"><dt>Impact</dt><dd>{esc(e["impact"])}</dd><dt>Caveats</dt><dd>{esc(e["caveats"])}</dd></dl>'
+        f'<details class="fold" open><summary>Impact and caveats</summary>'
+        f'<dl class="facts"><dt>Impact</dt><dd>{esc(e["impact"])}</dd><dt>Caveats</dt><dd>{esc(e["caveats"])}</dd></dl></details>'
         f'{later_lines(later, root)}'
         f'<p class="foot-row"><a class="more" href="{root}entry/{esc(e["id"])}.html">Details and {n} source{"s" if n != 1 else ""}</a>'
         f'{method_note(e, tax, root)}<span class="where">{where}</span></p>'
@@ -354,11 +355,14 @@ def build_index(site, tax, entries, projects):
 <section class="tools band" id="tools" aria-label="Filters">
   <div class="chart-wrap">
     <h2 class="chart-title">Results by month</h2>
-    <svg id="chart" role="img" aria-label="Results by month" height="150"></svg>
+    <svg id="chart" role="img" aria-label="Results by month" aria-describedby="chart-sum" height="150"></svg>
+    <p class="vh" id="chart-sum"></p>
     <p class="chart-key"><span class="ki"><span class="k up"></span>Advances and mixed results above the line</span><span class="ki"><span class="k down"></span>Setbacks below</span></p>
-    <p class="chart-hint">Drag across months to pick a date range, or select one month.</p>
+    <p class="chart-hint" id="chart-hint">Drag across months to pick a date range, or tap one month. The Dates filter below does the same from a list.</p>
   </div>
   <div class="field search"><label for="q">Search</label><input id="q" type="search" placeholder="Search titles and summaries" autocomplete="off"></div>
+  <p class="ftoggle-row" id="ftoggle-row" hidden><button type="button" class="btn ftoggle" id="ftoggle" aria-expanded="true" aria-controls="fbody">Filters</button></p>
+  <div class="fbody" id="fbody">
   <div class="row" id="main-filters">{main_filters}</div>
   <div class="panel" id="dates-panel" hidden>
     <div class="presets" id="presets" role="group" aria-label="Quick date ranges"></div>
@@ -366,9 +370,10 @@ def build_index(site, tax, entries, projects):
   </div>
   <p class="more-row"><button type="button" class="more-toggle" id="more-toggle" aria-expanded="false" aria-controls="more-filters">More filters</button></p>
   <div class="row" id="more-filters" hidden>{more_filters}</div>
-  <div class="active" id="active" aria-label="Active filters"></div>
+  </div>
+  <div class="active" id="active" role="group" aria-label="Active filters"></div>
   <div class="views" id="views" hidden><span class="lbl" id="views-lbl">Show</span><div class="presets" role="group" aria-labelledby="views-lbl"><button type="button" class="chip" data-view="" aria-pressed="true">Every result</button><button type="button" class="chip" data-view="projects" aria-pressed="false">One per project</button></div></div>
-  <p class="status"><span id="count" aria-live="polite">Showing the latest {min(n, FIRST_PAGE)} of {n:,} results</span> <button type="button" id="clear" class="link" hidden>Clear all filters</button></p>
+  <p class="status"><span id="count" aria-live="polite" tabindex="-1">Showing the latest {min(n, FIRST_PAGE)} of {n:,} results</span> <button type="button" id="clear" class="link" hidden>Clear all filters</button></p>
 </section>
 <section class="feed band" aria-label="Results">
   <div class="pnote" id="pnote" hidden></div>

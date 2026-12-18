@@ -18,6 +18,8 @@
   const isMulti = (k) => MULTI.includes(k);
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Phones: Impact and Caveats fold behind a control on each card, and the filter fields behind a Filters button.
+  const narrowMQ = window.matchMedia ? matchMedia('(max-width: 640px)') : { matches: false, addEventListener() {} };
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const pad = (n) => String(n).padStart(2, '0');
   const niceDate = (d) => { const [y, m, day] = d.split('-').map(Number); return `${MONTHS[m - 1]} ${day}, ${y}`; };
@@ -148,7 +150,8 @@
       + `<p class="meta">${flink('cat', c.id, esc(c.name), 'cat')}${flink('project', p.id, esc(p.name), 'proj')}<time datetime="${esc(e.date)}">${niceDate(e.date)}</time></p>`
       + `<h2><a href="entry/${esc(e.id)}.html">${esc(e.title)}</a></h2>${ratingRow(e)}${perProject ? projectLine(p) : ''}`
       + `<p class="short">${esc(e.in_short)}</p>`
-      + `<dl class="facts"><dt>Impact</dt><dd>${esc(e.impact)}</dd><dt>Caveats</dt><dd>${esc(e.caveats)}</dd></dl>`
+      + `<details class="fold"${narrowMQ.matches ? '' : ' open'}><summary>Impact and caveats</summary>`
+      + `<dl class="facts"><dt>Impact</dt><dd>${esc(e.impact)}</dd><dt>Caveats</dt><dd>${esc(e.caveats)}</dd></dl></details>`
       + laterLines(e)
       + `<p class="foot-row"><a class="more" href="entry/${esc(e.id)}.html">Details and ${n} source${n !== 1 ? 's' : ''}</a>`
       + `${methodNote(e)}<span class="where">${e.regions.map((r) => flink('region', r, esc(r))).join(' ')}</span></p></article></li>`;
@@ -365,7 +368,7 @@
   };
   const drawChart = () => {
     if (!svg || !months.length) return;
-    const W = svg.clientWidth || 600, H = 150, top = 6, bottom = 22;
+    const W = svg.clientWidth || 600, H = 150, padTop = 6, bottom = 22;
     const up = {}, down = {};
     const perP = byProject();
     for (const e of all) {
@@ -376,8 +379,8 @@
     // One scale for both sides; the line sits where the tallest advance and setback bars meet.
     const maxUp = Math.max(0, ...months.map((m) => up[m] || 0));
     const maxDown = Math.max(0, ...months.map((m) => down[m] || 0));
-    const k = (H - top - bottom - 4) / Math.max(1, maxUp + maxDown);
-    const base = top + maxUp * k;
+    const k = (H - padTop - bottom - 4) / Math.max(1, maxUp + maxDown);
+    const base = padTop + maxUp * k;
     const bw = W / months.length, gap = bw > 6 ? 1.5 : 0.4;
     let s = '';
     months.forEach((mo, i) => {
@@ -392,6 +395,24 @@
     s += `<line x1="0" x2="${W}" y1="${base + 1}" y2="${base + 1}" class="axis"/>`;
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
     svg.innerHTML = s;
+    describeChart(up, down);
+  };
+  // What the timeline shows, in words, for screen readers; and the month picked with the keyboard.
+  const describeChart = (up, down) => {
+    const n = (m) => (up[m] || 0) + (down[m] || 0);
+    const total = months.reduce((a, m) => a + n(m), 0);
+    const sb = months.reduce((a, m) => a + (down[m] || 0), 0);
+    const unit = byProject() ? 'project results' : 'results';
+    let t = `Results by month, ${monthLabel(months[0])} to ${monthLabel(months[months.length - 1])}. `;
+    if (!total) t += `No ${unit} match the other filters.`;
+    else {
+      t += `${fmt(total)} ${total === 1 ? unit.replace(/s$/, '') : unit}${sb ? `, ${fmt(sb)} of them setback${sb !== 1 ? 's' : ''}` : ''}. `;
+      const busy = months.filter((m) => n(m)).sort((a, b) => n(b) - n(a) || (a < b ? 1 : -1)).slice(0, 3);
+      t += `Busiest month${busy.length > 1 ? 's' : ''}: ${busy.map((m) => `${monthLabel(m)} (${fmt(n(m))})`).join(', ')}.`;
+    }
+    if (st.from || st.to) t += ` Showing ${datesLabel()}.`;
+    t += ' Use the left and right arrow keys to pick a month, Shift with an arrow to widen the range, Escape to clear. The Dates filter offers the same choices.';
+    $('#chart-sum').textContent = t;
   };
   const dimDuringDrag = () => { for (const g of svg.querySelectorAll('g.mo')) g.classList.toggle('dim', !inRange(g.dataset.mo)); };
   const monthAt = (clientX) => {
@@ -427,6 +448,7 @@
     updateSelects();
     updateDates();
     updateMore();
+    updateToggle();
     updateStops();
     updateProject();
     drawChart();
@@ -434,6 +456,27 @@
   };
 
   const toTools = () => $('#tools').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  // Focus that survives a re-render: an element is focusable only when it is shown.
+  const visible = (el) => el && !el.hidden && el.getClientRects().length > 0;
+  const focusEl = (el) => { if (visible(el)) { el.focus({ preventScroll: true }); return true; } return false; };
+  const focusCount = () => focusEl($('#count'));
+  // After a tag on a card: the filter it set, or the Filters button when the fields are folded away.
+  const focusFilter = (f) => {
+    if (f !== 'project' && focusEl(document.getElementById(`f-${f}`))) return;
+    if (focusEl($('#ftoggle'))) return;
+    focusCount();
+  };
+
+  // ---- phones: the filter fields fold behind a Filters button
+  const fToggle = $('#ftoggle'), fBody = $('#fbody');
+  const setFilters = (open) => {
+    fBody.classList.toggle('closed', !open);
+    fToggle.setAttribute('aria-expanded', String(open));
+  };
+  const updateToggle = () => {
+    const n = activeKeys().filter(([k]) => k !== 'q').length;
+    fToggle.textContent = n ? `Filters (${n} on)` : 'Filters';
+  };
 
   const bind = () => {
     document.addEventListener('click', (ev) => {
@@ -446,16 +489,21 @@
         else st[f] = st[f] === v ? '' : v;
         if (HIDDEN.includes(f)) moreClosedByUser = false;
         apply();
+        focusFilter(f);
         toTools();
         return;
       }
       const pill = ev.target.closest('.pill');
       if (pill) {
         const k = pill.dataset.k;
+        const at = $$('#active .pill').indexOf(pill);
         if (k === 'dates') { st.from = ''; st.to = ''; } else if (k === 'project' || k === 'pq') { st.project = ''; st.pq = ''; }
         else if (isMulti(k)) st[k] = st[k].filter((x) => x !== pill.dataset.v);
         else st[k] = '';
         apply();
+        // the pill that took its place, or the one before it, or the result count when none remain
+        const left = $$('#active .pill');
+        if (!focusEl(left[Math.min(at, left.length - 1)])) focusCount();
       }
     });
     const mOrder = (arr) => tax.maturity.map((m) => m.id).filter((id) => arr.includes(id));
@@ -499,10 +547,24 @@
     document.addEventListener('pointerdown', (ev) => { if (!ev.target.closest('.multi')) openPick(null, false); });
     let timer = 0;
     $('#q').addEventListener('input', (ev) => { clearTimeout(timer); timer = setTimeout(() => { st.q = ev.target.value; apply(); }, 120); });
-    const reset = () => { st = blank(); apply(); };
+    const reset = () => { st = blank(); apply(); focusCount(); };
     $('#clear').addEventListener('click', reset);
     $('#clear2').addEventListener('click', reset);
-    $('#more').addEventListener('click', () => { shown += PAGE; apply(false); });
+    $('#more').addEventListener('click', () => {
+      const before = list.children.length;
+      shown += PAGE;
+      apply(false);
+      if ($('#more').hidden) focusEl(list.children[before]?.querySelector('h2 a')); // the button is gone: go to the first new result
+    });
+
+    // Filters button (phones only; on wide screens the fields always show)
+    $('#ftoggle-row').hidden = false;
+    setFilters(!narrowMQ.matches);
+    fToggle.addEventListener('click', () => setFilters(fBody.classList.contains('closed')));
+    narrowMQ.addEventListener('change', () => {
+      setFilters(!narrowMQ.matches);
+      for (const d of $$('#list details.fold')) d.open = !narrowMQ.matches;
+    });
     $('#views').addEventListener('click', (ev) => {
       const b = ev.target.closest('.chip');
       if (!b || !all.length || b.dataset.view === view) return;
@@ -598,6 +660,29 @@
         apply();
       });
       svg.addEventListener('pointercancel', () => { drag = null; drawChart(); });
+      // Keyboard: arrows move the picked month, Shift+arrows widen the range, Home and End jump, Escape clears.
+      svg.setAttribute('tabindex', '0');
+      svg.addEventListener('keydown', (ev) => {
+        if (!all.length || !months.length) return;
+        const last = months.length - 1;
+        const idx = (v) => { const i = months.indexOf(v.slice(0, 7)); return i < 0 ? null : i; };
+        let a = st.from ? idx(st.from) : null, b = st.to ? idx(st.to) : null;
+        const none = a === null && b === null;
+        if (a === null) a = none ? last : 0;
+        if (b === null) b = last;
+        const step = { ArrowLeft: -1, ArrowRight: 1, ArrowDown: -1, ArrowUp: 1 }[ev.key];
+        if (step) {
+          if (ev.shiftKey) { if (step < 0) a = Math.max(0, a - 1); else b = Math.min(last, b + 1); }
+          else if (none) { a = b = last; }
+          else { const c = Math.max(0, Math.min(last, (step < 0 ? a : b) + step)); a = b = c; }
+        } else if (ev.key === 'Home') { a = b = 0; }
+        else if (ev.key === 'End') { a = b = last; }
+        else if ((ev.key === 'Escape' || ev.key === 'Delete' || ev.key === 'Backspace') && (st.from || st.to)) { st.from = ''; st.to = ''; apply(); ev.preventDefault(); return; }
+        else return;
+        ev.preventDefault();
+        st.from = months[a]; st.to = months[b];
+        apply();
+      });
       const chartObserver = new ResizeObserver(() => drawChart());
       chartObserver.observe(svg);
     }

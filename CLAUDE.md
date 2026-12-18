@@ -90,8 +90,8 @@ A setback is not a correction. A correction fixes a mistake on this site; a setb
 
 The site casts a wide net over what is publicly reported or discussed. Every entry, at any maturity, needs only:
 
-- AI playing a named part in the work;
-- a concrete reported result in one of the categories, checkable on a page you opened: a figure, an outcome, a count of things done, or the account of the people it is for;
+- AI playing a named part in the work: the source says what the AI did;
+- a concrete reported result in one of the categories, checkable on a page you opened: a figure, an outcome, a count of things done, or the account of the people it is for. A bare assertion ("10 times faster" with nothing behind it, "outperforms" with no figure) or a rumour is not a result;
 - publication anywhere public: a news article, blog post, paper, preprint, working paper, report, an organization's or agency's own page, or a release people can use.
 
 There is no notability or evidence bar for inclusion. Who reported a result goes in `evidence`, how it was compared in `method`, how big it was in `significance` and how far it has got in `maturity`. Lab and benchmark results, preprints, working papers, vendor case studies, local pilots, open models, previews and betas all qualify; weak evidence gives low ratings, not a missing entry. The one exception is coverage that is itself machine-written (automated paper summaries, AI-generated news): it never counts as a source, so open the result it describes.
@@ -102,7 +102,7 @@ A release (a product, feature, model or tool) counts when it clears the bar. An 
 
 Leave out: funding rounds, partnerships and deals, announcements and launches with no reported result, items whose only figures are expectations or projections, opinion pieces, predictions, market reports, and articles that only re-report an older result. Popularity or excitement is a reason to look closely, never a reason to rate something higher.
 
-Date never excludes a qualifying result. The search window tells a run where to look, not what to keep: a result found outside it is still added. A result that first became public more than 60 days ago is added the same way, and the feed leaves it out, so subscribers only get recent news.
+Date never excludes a qualifying result. The search window tells a run where to look, not what to keep: a result found outside it is still added, after it is checked on its own sources against every rule here, never held back for its date alone. A result that first became public more than 60 days ago is added the same way, and the feed leaves it out, so subscribers only get recent news.
 
 A project already on the site gets a new entry only for a material new result. Set `updates` to the earlier entry and say what changed in `in_short`.
 
@@ -131,7 +131,8 @@ If you find the status change first and the original result is not on the site, 
 - Open (fetch) the primary source and, when one exists, an independent report. A search snippet is not a source.
 - Every number in `impact`, `in_detail` and `caveats` must appear on a page you opened. Drop any figure you cannot confirm.
 - If the only source for a figure is the organization that built or runs the project, `evidence` is `self-reported`.
-- When a result is published in more than one place, cite the earliest public date you can confirm to the day. If a source gives only a month, use the earliest exact date you confirmed elsewhere, and say in the run's report that the month-only source may be earlier.
+- When a result is published in more than one place, cite the earliest public date you can confirm to the day. If a source gives only a month, use the earliest exact date you confirmed elsewhere; failing that, the publication date of the article or page that reports it; only if no date at all can be found, the 1st of the month. Say in `caveats` and in the run's report that the result may be earlier.
+- If the primary page will not open (some journals block automated reading), figures may come from coverage that cites it. Say so in `impact` ("on the Nature Medicine paper") and date the result from the earliest dated report.
 - Sources in any language are fine. Translate carefully, keep every number exactly as published, and add the language to the source title, for example "(in Portuguese)".
 - Write everything in your own words. No quotations longer than a short phrase, and at most one per entry.
 - Do not copy images, charts or long passages from sources.
@@ -175,7 +176,7 @@ The four steps below are the test that decides each case.
 | `moderate` | At least a tenth better, or 0.1 SD or more | Three times better or more |
 | `minor` | Anything smaller | Anything smaller |
 
-4. **No usable comparison is `minor`.** A comparison is usable when the source names what it compared against and gives enough to size the gap. A change reported since the AI started, without starting figures or a period, is usable but rates no higher than `moderate`. An unnamed comparison ("comparable models") is not usable. A confirmation, status change or local expansion of a result already on the site is `minor`. A setback is rated by what it overturns: `major` when that was widely relied on.
+4. **No usable comparison is `minor`.** A comparison is usable when the source names what it compared against and gives enough to size the gap. A change reported since the AI started, without starting figures or a period, is usable but rates no higher than `moderate`. An unnamed comparison ("comparable models") is not usable. A confirmation, status change or local expansion of a result already on the site is `minor`. A setback is rated by what it overturns: `major` when that was widely relied on. A claimed solution to a long-open problem (a proof, a counterexample) counts as something that could not be done at all only once someone other than its authors has checked it; until then it rates no higher than `moderate`, and the outside check is its own entry, rated `major`.
 
 Rate the outcome that was measured, even when it is a step from the benefit (sign-ups rather than tests), and say so in `caveats`, as you do when the comparison is not the standard non-AI way of doing the job. Most entries are `moderate` or `minor`. Examples: UNEP's methane alerts got super-emitter leaks fixed that no one was acting on (`major`); ECMWF's AI sub-seasonal model matched its physics model at about 1/200 of the energy (`moderate`, efficiency); a city phone line cut missed calls to a sixth (`moderate`, efficiency).
 

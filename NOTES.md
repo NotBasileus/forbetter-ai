@@ -122,5 +122,14 @@ Questions from the January and February 2026 window (10 entries, 2 of them dated
 - **Later figures kept out of earlier entries.** ECMWF's AIFL preprint (February) is rated on its abstract only (`minor`, unnamed comparison). The April blog's comparison with Google's model (matching or beating it at 43% of stations) would be a separate entry if the published version confirms it.
 - **Leads for 2025 found here.** The NBER EV charging experiment (42% peak cut, first public 2025-11-13), California's methane satellite (2025-11-13) and Brookhaven's AI-assisted Potts solution (March 2025 preprint) are logged for the 2025 backfill.
 
+Decided 2026-12-18 after the 2026 backfill (now in `CLAUDE.md` and `prompts/backfill.md`):
+- Results found outside a run's window are written when they pass every rule on their own sources, never held for their date alone.
+- Month-only dates: earliest exact date found elsewhere, else the reporting page's publication date, else the 1st of the month, noted in `caveats`.
+- A claimed solution to a long-open problem rates no higher than `moderate` until someone other than its authors checks it; the check is its own `major` entry. Existing math entries are not yet re-rated.
+- No bare assertions or rumours: a result needs a figure, outcome, count or user account, and the source must say what the AI did.
+- When a primary page will not open, figures may come from coverage that cites it, labelled in `impact`.
+- Month windows: at least 3 searches per category plus lead rechecks.
+- Still open: program credit (item 4), the four significance calls (item 10). Biology design results stay as leads for now.
+
 Questions for automating (raised 2026-12-18 while clearing the items above):
 - **Changing an id.** `CLAUDE.md` says never change an id, but `build.py` requires the id to start with the date, so a wrong date cannot be fixed without one. The owner decided (2026-12-18) that the id follows the corrected date, as it would in an automated run; Mollie Chopper's id was changed this way. `CLAUDE.md` now says so: when a correction changes `date`, the `id` changes with it and the correction names the old id.

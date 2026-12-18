@@ -1,0 +1,33 @@
+{
+  "id": "2026-08-27-bocconi-chatgpt-business-case-rct",
+  "date": "2026-08-27",
+  "added": "2026-12-18",
+  "title": "ChatGPT access raised student scores on a business case in trial: Bocconi and OpenAI",
+  "project": "bocconi-chatgpt-novices-rct",
+  "category": "education",
+  "regions": [
+    "Italy"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Almost one point higher on a five-point rubric than no access",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Researchers at Bocconi University with OpenAI's economic research team.",
+  "in_short": "In a randomized experiment with first-year university students, those given ChatGPT wrote clearly better marketing recommendations on a business case than those without it. Pairing it with reasoning training also improved how students questioned assumptions.",
+  "impact": "More than 1,000 first-year Bocconi undergraduates were randomized by class period to ChatGPT access, causal-reasoning training, both, or neither. Students with ChatGPT scored almost a full point higher on a five-point graded rubric, with more ideas and closer similarity to expert answers (OpenAI summary of CEPR Discussion Paper 21882).",
+  "caveats": "OpenAI co-ran the study. It measures work done with the tool on one task, not what students learned or could do without it. Exact scores and baselines were not on the page opened. Training alone did not raise rubric scores.",
+  "in_detail": "A four-arm randomized experiment with class-period assignment; human graders scored a five-point rubric, and text analysis measured idea counts, variety, causal reasoning and similarity to three experts. ChatGPT (GPT-4o) raised rubric scores; combined with training it matched ChatGPT-only scores while widening idea variety and logical coherence.",
+  "sources": [
+    {
+      "title": "What students gain from ChatGPT and critical-thinking training (OpenAI)",
+      "url": "https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training/",
+      "kind": "primary"
+    }
+  ]
+}

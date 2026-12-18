@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-08-28 to 2026-10-27, in two windows (2026-09-28 to 2026-10-27, then 2026-08-28 to 2026-09-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-08-01 to 2026-10-27, in three windows (2026-09-28 to 2026-10-27, 2026-08-28 to 2026-09-27, then 2026-08-01 to 2026-08-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-food-water-1",
@@ -61,6 +61,16 @@
   {
    "id": "bf-2026-food-water-12",
    "query": "AI crop disease OR pest app farmers trial income results published September 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-13",
+   "query": "AI farming app farmers results August 2026 yield OR income study",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-14",
+   "query": "AI water utility OR irrigation OR food waste OR fisheries result August 2026 reduced percent",
    "results": 10
   }
  ],
@@ -163,6 +173,17 @@
    ],
    "outcome": "lead",
    "reason": "Site blocks fetching; date and figures not confirmed.",
+   "category": "food-water"
+  },
+  {
+   "title": "India AI tools for farmers: monsoon onset forecasts, Kisan E-Mitra (Navbharat Live)",
+   "url": "https://navbharatlive.com/business/india-ai-tools-farmer-yield-improvement-1452500.html",
+   "date": "2025-12-06",
+   "found_by": [
+    "bf-2026-food-water-13"
+   ],
+   "outcome": "lead",
+   "reason": "2025 coverage; AI monsoon forecasts sent to 38.8 million farmers, 31 to 52% changed sowing plans (survey). For the 2025 backfill; find the primary source.",
    "category": "food-water"
   }
  ]

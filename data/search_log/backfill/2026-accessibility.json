@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-08-28 to 2026-10-27, in two windows (2026-09-28 to 2026-10-27, then 2026-08-28 to 2026-09-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-08-01 to 2026-10-27, in three windows (2026-09-28 to 2026-10-27, 2026-08-28 to 2026-09-27, then 2026-08-01 to 2026-08-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-accessibility-1",
@@ -67,6 +67,16 @@
    "id": "bf-2026-accessibility-13",
    "query": "American Foundation for the Blind \"Innovation for Access\" AI assistive technology report released",
    "results": 18
+  },
+  {
+   "id": "bf-2026-accessibility-14",
+   "query": "AFB \"AI assistive technology\" report August 2026 blind captions survey news",
+   "results": 14
+  },
+  {
+   "id": "bf-2026-accessibility-15",
+   "query": "AI accessibility result August 2026 blind OR deaf OR disabled users study tool",
+   "results": 10
   }
  ],
  "items": [
@@ -171,6 +181,29 @@
    ],
    "outcome": "on-site",
    "entry_id": "2026-08-12-deepmind-sl2t-pixel",
+   "category": "accessibility"
+  },
+  {
+   "title": "Innovation for Access: AI Assistive Technology Report (American Foundation for the Blind)",
+   "url": "https://afb.org/AIAssistiveTech",
+   "date": "2026-08-01",
+   "found_by": [
+    "bf-2026-accessibility-14",
+    "bf-2026-accessibility-15"
+   ],
+   "outcome": "lead",
+   "reason": "Still dated only August 2026 (report, PDF and citation); no exact day found, so not entered. A 2026-08-21 newsletter from a hearing-loss group may mention it but could not be read. Needs the owner decision on month-only dates.",
+   "category": "accessibility"
+  },
+  {
+   "title": "We tested 30 AI tools (accessibilitychecker.org)",
+   "url": "https://www.accessibilitychecker.org/ai-accessibility-study-2026/",
+   "date": "2026-01-01",
+   "found_by": [
+    "bf-2026-accessibility-15"
+   ],
+   "outcome": "skipped",
+   "reason": "Tests AI tools' own accessibility for web compliance, a vendor content piece; not opened, date unknown.",
    "category": "accessibility"
   }
  ]

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-08-28 to 2026-10-27, in two windows (2026-09-28 to 2026-10-27, then 2026-08-28 to 2026-09-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-08-01 to 2026-10-27, in three windows (2026-09-28 to 2026-10-27, 2026-08-28 to 2026-09-27, then 2026-08-01 to 2026-08-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-energy-1",
@@ -72,6 +72,21 @@
    "id": "bf-2026-energy-14",
    "query": "utility AI wildfire OR outage prediction results reported September 2026 PG&E OR Xcel",
    "results": 15
+  },
+  {
+   "id": "bf-2026-energy-15",
+   "query": "AI grid OR power plant OR battery optimization results August 2026 utility reduced",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-energy-16",
+   "query": "AI building energy savings OR data center cooling OR wind solar forecast study August 2026 percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-energy-17",
+   "query": "AI energy result announced August 2026 nuclear OR transmission OR heat pump OR EV charging trial measured",
+   "results": 17
   }
  ],
  "items": [
@@ -197,6 +212,50 @@
    ],
    "outcome": "skipped",
    "reason": "Not opened; regulatory shutoff report, with no sign that AI results are reported",
+   "category": "energy"
+  },
+  {
+   "title": "Oracle Opower AI helps utilities cut peak demand by 1 GW",
+   "url": "https://www.unite.ai/?p=513082",
+   "date": "2026-11-11",
+   "found_by": [
+    "bf-2026-energy-15"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-11-11-opower-1gw-peak-demand",
+   "category": "energy"
+  },
+  {
+   "title": "Avista, PG&E, Ameren AI demonstrations (Utility Dive via Yahoo)",
+   "url": "https://www.yahoo.com/news/avista-pg-e-ameren-ai-091844645.html",
+   "date": "2025-03-07",
+   "found_by": [
+    "bf-2026-energy-15"
+   ],
+   "outcome": "lead",
+   "reason": "2025 coverage; Avista/Bidgely 27% fewer high-bill calls and Hitachi price forecasting 20% better; for the 2025 backfill.",
+   "category": "energy"
+  },
+  {
+   "title": "UK-first trial of AI grid technology: data centre power flexibility (National Grid, Emerald AI)",
+   "url": "https://www.nationalgrid.com/uk-first-trial-ai-grid-technology-successfully-demonstrates-ability-data-centres-adjust-power-needs",
+   "date": "2026-03-02",
+   "found_by": [
+    "bf-2026-energy-17"
+   ],
+   "outcome": "lead",
+   "reason": "Released 2026-03-02; for the March window. Simulated grid events, up to 40% demand cut.",
+   "category": "energy"
+  },
+  {
+   "title": "State of AI for Decarbonisation 2025 (Energy Systems Catapult)",
+   "url": "https://es.catapult.org.uk/news/new-report-tracks-ais-role-in-delivering-decarbonisation/",
+   "date": "2026-01-13",
+   "found_by": [
+    "bf-2026-energy-17"
+   ],
+   "outcome": "lead",
+   "reason": "Report of 2026-01-13 listing several UK results (NESO solar forecasting, AI-managed EV charging RCT); each needs its own primary source. For the January window.",
    "category": "energy"
   }
  ]

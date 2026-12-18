@@ -64,5 +64,14 @@ Questions from the second backfill window (Aug 28 to Sep 27, 2026; 11 entries):
 - **Month-only dates.** The American Foundation for the Blind's AI assistive technology report is dated only "August 2026". It qualifies but was held as a lead because it may fall before the window. Decide whether a month-only source should take the first of the month or wait.
 - **Low search counts again.** Most categories got 2 to 5 searches for this month, and several turned up only out-of-window results. This is the same question as the search minimum above.
 
+Questions from the third backfill window (Aug 1 to Aug 27, 2026; 7 entries; future windows are calendar months):
+- **Unverified math, third case.** OpenAI's Astra results (ten problems, Lean certificates, no peer review) were rated `major` to match the two earlier math entries. All three turn on the same open question.
+- **Possible earlier preprint.** DeepMind's WeatherNext Cyclones Nature paper was rated `moderate` as a new result. If a 2025 preprint carried the same figures, it should be `minor` as a confirmation and the preprint added in the 2025 backfill. Search did not confirm one.
+- **Sizing a gain without a baseline.** In the Bocconi trial, ChatGPT access raised scores "almost a full point" on a five-point rubric, with no mean given. It was rated `moderate`, since any such gain is at least a tenth. It is also output done with the tool, not learning. Confirm both calls.
+- **Thin company figures.** Weathernews's 76% wildfire detection rate (no test or comparison described) was added as `minor`, `not-stated`, under the wide-net rule. Confirm such single-figure company claims should be entries.
+- **A health partner's review.** Mercy's imaging results were reviewed by AVIA, which works with Mercy on AI. The entry is `self-reported`. Confirm that a partner's review is not independent.
+- **Crop-raiding monkeys.** Nepal's macaque alerts went to food and water (the benefit is crops), not nature. Confirm the boundary for human-wildlife conflict.
+- **Month-only date, still open.** The American Foundation for the Blind report is still a lead; all three sources say only August 2026.
+
 Questions for automating (raised 2026-12-18 while clearing the items above):
 - **Changing an id.** `CLAUDE.md` says never change an id, but `build.py` requires the id to start with the date, so a wrong date cannot be fixed without one. The owner decided (2026-12-18) that the id follows the corrected date, as it would in an automated run; Mollie Chopper's id was changed this way. `CLAUDE.md` now says so: when a correction changes `date`, the `id` changes with it and the correction names the old id.

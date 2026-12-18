@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-08-28 to 2026-10-27, in two windows (2026-09-28 to 2026-10-27, then 2026-08-28 to 2026-09-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-08-01 to 2026-10-27, in three windows (2026-09-28 to 2026-10-27, 2026-08-28 to 2026-09-27, then 2026-08-01 to 2026-08-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-science-1",
@@ -77,6 +77,31 @@
    "id": "bf-2026-science-15",
    "query": "Axios AI is changing math September 2026 Anthropic Google Erdos problems",
    "results": 18
+  },
+  {
+   "id": "bf-2026-science-16",
+   "query": "Why the Erdős problems are falling to AI (lead from earlier window)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-science-17",
+   "query": "OpenAI Astra model August 1 2026 math results Erdős problems",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-science-18",
+   "query": "openai.com Astra ten results mathematics theoretical computer science Lean certificates github",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-science-19",
+   "query": "AI scientific discovery result announced August 2026 materials OR physics OR astronomy new found",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-science-20",
+   "query": "machine learning discovers August 2026 study Nature OR Science researchers used AI to find",
+   "results": 10
   }
  ],
  "items": [
@@ -249,6 +274,75 @@
    ],
    "outcome": "skipped",
    "reason": "Not opened; coverage of the same Navier-Stokes result already entered",
+   "category": "science"
+  },
+  {
+   "title": "Ten advances in mathematics and theoretical computer science (OpenAI Astra)",
+   "url": "https://openai.com/index/ten-advances-in-mathematics/",
+   "date": "2026-08-01",
+   "found_by": [
+    "bf-2026-science-16",
+    "bf-2026-science-17",
+    "bf-2026-science-18"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-08-01-openai-astra-ten-math-results",
+   "category": "science"
+  },
+  {
+   "title": "Why the legendary Erdős problems are falling to AI (Quanta)",
+   "url": "https://quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803",
+   "date": "2026-08-03",
+   "found_by": [
+    "bf-2026-science-16"
+   ],
+   "outcome": "skipped",
+   "reason": "Survey of earlier results; used as a source for the Astra entry. Its other results (DeepMind Jan and May 2026 preprints, Erdős 728 and 1196, OpenAI unit-distance counterexample of 2026-05-20) predate this window and are leads for later windows.",
+   "category": "science"
+  },
+  {
+   "title": "DeepMind agent resolves 9 of 353 open Erdős problems (arXiv 2605.22763)",
+   "url": "https://quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803",
+   "date": "2026-05-01",
+   "found_by": [
+    "bf-2026-science-16"
+   ],
+   "outcome": "lead",
+   "reason": "May 2026 preprint; date to the day not confirmed. For the May window.",
+   "category": "science"
+  },
+  {
+   "title": "OpenAI counterexample to the Erdős unit distance conjecture",
+   "url": "https://quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803",
+   "date": "2026-05-20",
+   "found_by": [
+    "bf-2026-science-16"
+   ],
+   "outcome": "lead",
+   "reason": "Announced 2026-05-20 with a companion paper by nine mathematicians; for the May window.",
+   "category": "science"
+  },
+  {
+   "title": "ML-guided discovery of kagome superconductors YRu3B2 and LuRu3B2 (Physical Review Research)",
+   "url": "https://aimi.cornell.edu/?p=1955",
+   "date": "2026-06-01",
+   "found_by": [
+    "bf-2026-science-19",
+    "bf-2026-science-20"
+   ],
+   "outcome": "lead",
+   "reason": "Published June 2026, before this window; exact date not confirmed.",
+   "category": "science"
+  },
+  {
+   "title": "DeepMet reveals 36 new mammalian metabolites (Nature)",
+   "url": "https://www.amii.ca/updates-insights/exploring-the-dark-matter-of-human-chemistry-new-nature-paper-shows-how-ai-can-reveal-new-metabolites",
+   "date": "2026-01-14",
+   "found_by": [
+    "bf-2026-science-20"
+   ],
+   "outcome": "lead",
+   "reason": "Published 2026-01-14; for the January window.",
    "category": "science"
   }
  ]

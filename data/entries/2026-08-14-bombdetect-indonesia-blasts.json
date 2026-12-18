@@ -1,0 +1,33 @@
+{
+  "id": "2026-08-14-bombdetect-indonesia-blasts",
+  "date": "2026-08-14",
+  "added": "2026-12-18",
+  "title": "AI heard thousands of bomb-fishing blasts on Indonesian reefs: BombDetect",
+  "project": "bombdetect",
+  "category": "nature",
+  "regions": [
+    "Indonesia"
+  ],
+  "org_types": [
+    "university",
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Count of blasts detected; no comparison with other monitoring",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "University College London and the Zoological Society of London, with collaborators.",
+  "in_short": "Cheap underwater microphones and an AI sound detector revealed that bomb fishing on Indonesian reefs is far more common than was known, giving reef managers a record of when and where blasts happen.",
+  "impact": "BombDetect found and verified 3,567 bomb-fishing blasts in more than 3,650 hours of underwater audio over 16 months, detecting blasts from at least 16.95 km away. The authors estimate 8,446 blasts a year in the area, almost one an hour (UCL, Remote Sensing in Ecology and Conservation).",
+  "caveats": "Detection accuracy against manual listening is not reported on the page opened. The yearly total and reef damage figures are estimates. One monitoring area; no effect on enforcement or reef health was measured.",
+  "in_detail": "A classifier trained on the acoustic signature of fishing blasts scanned recordings from low-cost hydrophones; detections were verified. The study maps timing patterns (year-round, mostly daylight, peaking in the morning, fewer on Fridays) that could guide patrols. Published in Remote Sensing in Ecology and Conservation.",
+  "sources": [
+    {
+      "title": "AI-powered monitoring reveals widespread bomb fishing in Indonesia (UCL)",
+      "url": "https://www.ucl.ac.uk/life-sciences/news/ai-powered-monitoring-reveals-widespread-bomb-fishing-indonesia",
+      "kind": "primary"
+    }
+  ]
+}

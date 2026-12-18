@@ -1,0 +1,33 @@
+{
+  "id": "2026-08-06-weathernext-cyclones-nature",
+  "date": "2026-08-06",
+  "added": "2026-12-18",
+  "title": "AI cyclone model gave about a day more forecast lead time in study: Google DeepMind",
+  "project": "deepmind-weather-lab-cyclones",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Three-day forecasts as good as other top models' two-day forecasts",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google DeepMind and Google Research, with the US National Hurricane Center, CIRA, the UK Met Office and other agencies.",
+  "in_short": "In a peer-reviewed study on past storms, Google DeepMind's cyclone model forecast storm track, strength and size with lower errors than other top models, giving about a day more warning for the same accuracy.",
+  "impact": "On 2023 to 2024 cyclones, the model had the lowest track, intensity and wind-extent errors of the models compared, and on average gained more than 24 hours of lead time: its three-day forecasts matched what earlier models gave two days out (Google DeepMind, Nature paper).",
+  "caveats": "Tested on past storms; the comparison models are named only as other top weather models. Several hurricane center staff are co-authors. An earlier preprint of this model may exist and was not checked. Forecast skill is a step from lives or losses, which were not measured.",
+  "in_detail": "WeatherNext Cyclones predicts track, intensity and wind structure in one ensemble model built on functional generative networks. The Nature paper benchmarks it against leading physics and AI ensembles on 2023 to 2024 storms; annual three-day errors for 2023 to 2025 are plotted against ECMWF's ensemble for track and HWRF for intensity. The hurricane center used it operationally in 2025.",
+  "sources": [
+    {
+      "title": "WeatherNext AI model achieves breakthrough in forecasting cyclones (Google DeepMind)",
+      "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2026-07-16-atlanta-cyvl-downtown-potholes",
+  "date": "2026-07-16",
+  "added": "2026-12-18",
+  "title": "Repair program guided by AI road scans cut downtown potholes 60%: Atlanta",
+  "project": "atlanta-cyvl-roads",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Downtown potholes 60% fewer than in 2024",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Atlanta's Department of Transportation, using road-condition data from Cyvl.",
+  "in_short": "Atlanta used AI road scans to pick which downtown streets to repair first, and its repair push left downtown with far fewer potholes than two years earlier. The credit goes to the program; the AI's own share is not separated.",
+  "impact": "Downtown had 60% fewer potholes than in 2024, and its pavement condition index rose from 63.5 (fair) to 75.3 (good) on a 100-point scale, after a 2025 repaving program prioritized with Cyvl scan data (city figures reported by WSB-TV and FOX 5 Atlanta).",
+  "caveats": "City and vendor figures; raw counts and cost were not given. The gain comes from repaving, which the AI only helped target, so its separate effect is unknown. The push was timed for World Cup matches and may not reflect routine funding.",
+  "in_detail": "Cyvl's vehicle-mounted imaging and lidar scanned downtown streets in 2024 to rate their condition; the Downtown Pavement Program then repaired the worst corridors. The city has since extended the partnership citywide to roads, sidewalks, curb ramps and signs.",
+  "sources": [
+    {
+      "title": "Atlanta reports 60% fewer downtown potholes after World Cup infrastructure push (WSB-TV)",
+      "url": "https://www.wsbtv.com/news/local/atlanta-reports-60-fewer-downtown-potholes-after-world-cup-infrastructure-push/UP7GW2SRYRGDPP7W2WCZBSUZVY/",
+      "kind": "independent"
+    },
+    {
+      "title": "Atlanta potholes: City cuts downtown road hazards by 60% (FOX 5 Atlanta)",
+      "url": "https://www.fox5atlanta.com/news/atlanta-potholes-city-cuts-downtown-road-hazards-60",
+      "kind": "independent"
+    }
+  ]
+}

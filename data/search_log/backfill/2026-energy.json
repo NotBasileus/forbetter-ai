@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-08-01 to 2026-10-27, in three windows (2026-09-28 to 2026-10-27, 2026-08-28 to 2026-09-27, then 2026-08-01 to 2026-08-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-07-01 to 2026-10-27, in four windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, then 07-01 to 07-31); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-energy-1",
@@ -87,6 +87,16 @@
    "id": "bf-2026-energy-17",
    "query": "AI energy result announced August 2026 nuclear OR transmission OR heat pump OR EV charging trial measured",
    "results": 17
+  },
+  {
+   "id": "bf-2026-energy-18",
+   "query": "AI energy grid OR buildings OR renewables results July 2026 measured savings utility",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-energy-19",
+   "query": "AI power grid OR data center OR battery OR wind farm optimization result reported July 2026 percent",
+   "results": 10
   }
  ],
  "items": [
@@ -256,6 +266,28 @@
    ],
    "outcome": "lead",
    "reason": "Report of 2026-01-13 listing several UK results (NESO solar forecasting, AI-managed EV charging RCT); each needs its own primary source. For the January window.",
+   "category": "energy"
+  },
+  {
+   "title": "ORNL develops faster method to optimize power generation",
+   "url": "https://www.ornl.gov/news/ornl-develops-faster-method-optimize-power-generation",
+   "date": "2026-09-16",
+   "found_by": [
+    "bf-2026-energy-19"
+   ],
+   "outcome": "skipped",
+   "reason": "Optimization method with no AI or machine learning named.",
+   "category": "energy"
+  },
+  {
+   "title": "ACEEE Summer Study 2026 proceedings (buildings)",
+   "url": "https://www.aceee.org/sites/default/files/proceedings/ssb26/pdfs/088_0959_1434_000936.pdf",
+   "date": "2026-08-01",
+   "found_by": [
+    "bf-2026-energy-18"
+   ],
+   "outcome": "lead",
+   "reason": "Listing of 1,288 papers, not one paper; may hold measured AI building-control results. Worth a dedicated search.",
    "category": "energy"
   }
  ]

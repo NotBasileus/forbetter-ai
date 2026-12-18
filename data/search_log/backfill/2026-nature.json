@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-08-01 to 2026-10-27, in three windows (2026-09-28 to 2026-10-27, 2026-08-28 to 2026-09-27, then 2026-08-01 to 2026-08-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-07-01 to 2026-10-27, in four windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, then 07-01 to 07-31); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-nature-1",
@@ -97,6 +97,21 @@
    "id": "bf-2026-nature-19",
    "query": "mongabay August 2026 AI machine learning species OR deforestation study",
    "results": 10
+  },
+  {
+   "id": "bf-2026-nature-20",
+   "query": "PICOGRAM coral photo analysis (lead from earlier window)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-nature-21",
+   "query": "AI wildlife OR biodiversity OR ocean conservation results July 2026 detected study",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-22",
+   "query": "Mongabay artificial intelligence topic page, July 2026 articles",
+   "results": 7
   }
  ],
  "items": [
@@ -242,7 +257,7 @@
     "bf-2026-nature-21"
    ],
    "outcome": "entry",
-   "entry_id": "2026-08-13-nepal-macaque-detection-trials"
+   "entry_id": "2026-07-13-nepal-macaque-detection-trials"
   },
   {
    "title": "From radar blobs to bird species, AI helps transform migration tracking (Mongabay, BirdFlow)",
@@ -275,6 +290,50 @@
    ],
    "outcome": "skipped",
    "reason": "Interview; no new result.",
+   "category": "nature"
+  },
+  {
+   "title": "PICOGRAM coral photo analysis (Frontiers in Marine Science)",
+   "url": "https://news.miami.edu/rosenstiel/stories/2026/09/new-imaging-technologies-offer-a-clearer-view-of-coral-reef-change.html",
+   "date": "2026-07-14",
+   "found_by": [
+    "bf-2026-nature-20"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-07-14-picogram-coral-photo-analysis",
+   "category": "nature"
+  },
+  {
+   "title": "Scientists use AI to produce first high-resolution map of global seagrass extent (Mongabay)",
+   "url": "https://news.mongabay.com/2026/07/scientists-use-ai-to-produce-first-high-resolution-map-of-global-seagrass-extent/",
+   "date": "2026-07-10",
+   "found_by": [
+    "bf-2026-nature-23"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-07-10-asu-ai-global-seagrass-map",
+   "category": "nature"
+  },
+  {
+   "title": "Monkey vs machine: Nepal tests AI to fight crop-raiding macaques (Mongabay)",
+   "url": "https://news.mongabay.com/2026/07/monkey-vs-machine-nepal-tests-ai-to-fight-crop-raiding-macaques/",
+   "date": "2026-07-13",
+   "category": "food-water",
+   "found_by": [
+    "bf-2026-nature-23"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-07-13-nepal-macaque-detection-trials"
+  },
+  {
+   "title": "Tech helps Vietnam rangers turn the tide on poaching (Mongabay)",
+   "url": "https://news.mongabay.com/short-article/2026/07/tech-helps-vietnam-rangers-turn-the-tide-on-poaching/",
+   "date": "2026-07-29",
+   "found_by": [
+    "bf-2026-nature-23"
+   ],
+   "outcome": "skipped",
+   "reason": "No AI in use (SMART software and cameras).",
    "category": "nature"
   }
  ]

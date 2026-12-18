@@ -1,0 +1,32 @@
+{
+  "id": "2026-07-22-septa-ai-bus-lane-cameras",
+  "date": "2026-07-22",
+  "added": "2026-12-18",
+  "title": "AI bus cameras halved bus-lane violations; trips 3-6% faster: SEPTA",
+  "project": "septa-ai-bus-lane-cameras",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Bus travel times 3% to 6% shorter on equipped routes",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "SEPTA and the Philadelphia Parking Authority.",
+  "in_short": "Since Philadelphia put AI cameras on buses to catch cars blocking bus lanes, violations have roughly halved and trips on equipped routes have become slightly faster.",
+  "impact": "Bus-lane no-stopping violations fell 51% since the program began, and bus-stop violations fell 27% from June 2025 to June 2026; at 16th and Chestnut they dropped from 545 to 56. SEPTA reports travel times 3% to 6% shorter on equipped routes (Parking Authority and SEPTA figures, 6abc).",
+  "caveats": "Agencies' own figures, before and after with no comparison routes. Fines, not the AI alone, drive the change, and the camera vendor and accuracy were not reported. How travel time was measured is not described.",
+  "in_detail": "Bus-mounted cameras flag vehicles stopped in bus lanes and at stops; the Parking Authority reviews and tickets. The program launched in 2025. Comparisons are by location and year over year.",
+  "sources": [
+    {
+      "title": "SEPTA AI camera program linked to sharp decline in bus lane violations (6abc)",
+      "url": "https://6abc.com/post/septa-ai-camera-program-linked-sharp-decline-bus-lane-violations/19557622/",
+      "kind": "independent"
+    }
+  ]
+}

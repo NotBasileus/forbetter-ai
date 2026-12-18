@@ -1,0 +1,38 @@
+{
+  "id": "2026-07-31-flock-roseville-misread-alerts",
+  "date": "2026-07-31",
+  "added": "2026-12-18",
+  "title": "License plate cameras misread most felony-vehicle alerts in one city: Flock Safety",
+  "project": "flock-plate-readers",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "One city's alert error rate; no comparison with other systems",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "setback",
+  "who": "Flock Safety cameras used by the Roseville, California, police; findings reported by Business Insider and Gizmodo.",
+  "in_short": "In Roseville, California, most alerts from AI license plate cameras about stolen or felony-linked cars were based on misread plates, raising the risk of police stopping the wrong drivers. Flock disputes the figure.",
+  "impact": "Of 1,427 Flock alerts sent to Roseville police in 2023 and 2024, 71% of alerts about stolen or felony-linked vehicles involved a misread plate. The city has spent about $450,000 and reported bad reads to Flock dozens of times over four years (Gizmodo, citing Business Insider).",
+  "caveats": "Based on the police department's alerts as reported by Business Insider, which was not opened; who did the analysis is not stated. Flock blames older hardware and camera placement, says performance has improved since 2025, and calls the figure a mischaracterization. One city.",
+  "in_detail": "The figure covers watch-list alerts, not all plate scans; Flock cites over 96% character-recognition accuracy under good conditions, a different measure. Coverage spread widely after Business Insider's late-July report, whose exact date was not confirmed.",
+  "sources": [
+    {
+      "title": "Flock cameras got the wrong license plate 71% of the time in California city (Gizmodo)",
+      "url": "https://gizmodo.com/flock-cameras-got-the-wrong-license-plate-71-of-the-time-in-california-city-2000793483",
+      "kind": "independent"
+    },
+    {
+      "title": "Flock cameras misread license plates in 71% of cases in California study (Planetizen)",
+      "url": "https://www.planetizen.com/node/138177",
+      "kind": "independent"
+    }
+  ]
+}

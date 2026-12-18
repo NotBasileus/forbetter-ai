@@ -1,0 +1,39 @@
+{
+  "id": "2026-07-28-rwjbarnabas-deterioration-alerts-mortality",
+  "date": "2026-07-28",
+  "added": "2026-12-18",
+  "title": "Hospital early-warning program with AI score linked to fewer deaths: RWJBarnabas",
+  "project": "epic-deterioration-index",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "university",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "High-risk patient deaths fell from 23.1% to 18.6%",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "RWJBarnabas Health and Rutgers researchers, using Epic's Deterioration Index.",
+  "in_short": "Across 11 New Jersey hospitals, an early-warning program built around an AI risk score in the health record was followed by fewer deaths among high-risk patients. The program also included staff training and automatic alerts, so the AI's own share is not known.",
+  "impact": "Among 23,132 high-risk adult patients in 11 hospitals, in-hospital deaths fell from 23.1% to 18.6% after the program began, an 18% cut in risk-adjusted odds of death. Rapid response team calls rose from 25.3% to 37.5% of stays, while ICU transfers did not rise significantly (Rutgers release, NEJM AI paper).",
+  "caveats": "Before-and-after comparison with no control hospitals, so other changes over time could explain part of it. The authors say the gain likely came from staff education, awareness and alerts together, not the algorithm alone. Lead time was not quantified.",
+  "in_detail": "The score is recalculated every 15 minutes and automatically notifies rapid response teams for high-risk patients. The study compares outcomes before and after implementation across academic, community teaching and community hospitals, with risk adjustment, and was published in NEJM AI.",
+  "sources": [
+    {
+      "title": "RWJBarnabas Health and Rutgers researchers find AI tool helps detect patients at risk earlier (Rutgers)",
+      "url": "https://www.rutgers.edu/news/rwjbarnabas-health-and-rutgers-researchers-find-ai-tool-helps-detect-patients-risk-earlier",
+      "kind": "primary"
+    },
+    {
+      "title": "RWJBarnabas AI study links early warnings to lower mortality (NJBIZ)",
+      "url": "https://njbiz.com/rwjbarnabas-ai-early-warning-system-lower-mortality-study/",
+      "kind": "independent"
+    }
+  ]
+}

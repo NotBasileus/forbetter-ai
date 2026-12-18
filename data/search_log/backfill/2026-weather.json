@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-08-01 to 2026-10-27, in three windows (2026-09-28 to 2026-10-27, 2026-08-28 to 2026-09-27, then 2026-08-01 to 2026-08-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-07-01 to 2026-10-27, in four windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, then 07-01 to 07-31); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-weather-1",
@@ -71,6 +71,21 @@
   {
    "id": "bf-2026-weather-14",
    "query": "DeepMind cyclone model preprint arXiv 2025 \"Functional Generative Network\" tropical cyclone track intensity Weather Lab",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-15",
+   "query": "\"July 2026\" AI wildfire smoke OR deforestation OR emissions monitoring satellite launched results climate (weather finds)",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-16",
+   "query": "AI weather forecast OR flood warning OR hurricane model results July 2026",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-weather-17",
+   "query": "AI disaster OR flood OR heat early warning people alerted study July 2026 Texas floods OR monsoon",
    "results": 10
   }
  ],
@@ -207,6 +222,39 @@
    ],
    "outcome": "lead",
    "reason": "2025 result; for the 2025 backfill.",
+   "category": "weather"
+  },
+  {
+   "title": "FireSat satellites launch (Google)",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/firesat-satellites/",
+   "date": "2026-07-07",
+   "found_by": [
+    "bf-2026-weather-15"
+   ],
+   "outcome": "skipped",
+   "reason": "Launch of three satellites with no results yet. The 2025 pilot satellite detected fires as small as 5x5 meters; that is a lead for the 2025 backfill.",
+   "category": "weather"
+  },
+  {
+   "title": "Identifying severe weather hazards further in the future with AI (NCAR)",
+   "url": "https://news.ucar.edu/133068/identifying-severe-weather-hazards-further-future-ai",
+   "date": "2026-05-04",
+   "found_by": [
+    "bf-2026-weather-16"
+   ],
+   "outcome": "lead",
+   "reason": "May 2026; no skill scores on the page. Open the AIES paper; for the May window.",
+   "category": "weather"
+  },
+  {
+   "title": "Texas Hill Country floods test new warning systems (PBS NewsHour)",
+   "url": "https://www.pbs.org/newshour/nation/texas-hill-country-floods-test-new-warning-systems-after-last-years-deadly-disaster",
+   "date": "2026-07-18",
+   "found_by": [
+    "bf-2026-weather-17"
+   ],
+   "outcome": "skipped",
+   "reason": "Sirens and alert systems; no AI role named in the results.",
    "category": "weather"
   }
  ]

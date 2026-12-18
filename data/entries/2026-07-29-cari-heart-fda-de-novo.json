@@ -1,0 +1,47 @@
+{
+  "id": "2026-07-29-cari-heart-fda-de-novo",
+  "date": "2026-07-29",
+  "added": "2026-12-18",
+  "title": "FDA authorizes AI heart-inflammation analysis, a US first: CaRi-Heart",
+  "project": "cari-heart",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "First US-authorized measure of artery inflammation from routine heart CT",
+  "evidence": "independent",
+  "outcome": "advance",
+  "who": "Caristo Diagnostics and the US Food and Drug Administration (FDA).",
+  "in_short": "The US medical device regulator authorized AI software that measures inflammation around the heart's arteries on routine heart CT scans. It also estimates the risk of dying from heart disease. Caristo says it is the first such tool authorized in the US.",
+  "impact": "FDA granted De Novo authorization (DEN250042), in a letter dated July 28, 2026, for adults aged 30 to 80 referred for coronary CT angiography. The supporting UK study followed more than 40,000 people scanned at eight hospitals for a median 2.7 years. People without blocked arteries had about two-thirds of the major heart events and cardiac deaths.",
+  "caveats": "The FDA order sets testing requirements but reports no performance figures. The 10-year risk score is a prediction; it is not shown that acting on it prevents heart attacks. The first-in-US claim is the company's. A US launch was planned for later in 2026.",
+  "in_detail": "CaRi-Heart's AI measures the fat attenuation index around the coronary arteries on scans patients already have. It combines this with plaque burden and risk factors to sort patients into risk groups. FDA placed it in a new Class II category for predictors of long-term cardiovascular outcomes. Its special controls require an independent test dataset from at least three geographically diverse sites.",
+  "sources": [
+    {
+      "title": "De Novo classification order DEN250042 (FDA)",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/DEN250042.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "CaRi-Heart coronary inflammation technology authorized by US FDA (Caristo, via BioSpace)",
+      "url": "https://www.biospace.com/press-releases/caristo-diagnostics-cari-heart-coronary-inflammation-technology-authorized-by-u-s-fda",
+      "kind": "primary"
+    },
+    {
+      "title": "Caristo wins FDA authorization for cardiovascular risk predictor (MedTech Dive)",
+      "url": "https://www.medtechdive.com/news/caristo-wins-fda-authorization-for-cardiovascular-risk-predictor/826911/",
+      "kind": "independent"
+    },
+    {
+      "title": "CaRi-Heart receives FDA De Novo authorization (HCPLive)",
+      "url": "https://www.hcplive.com/view/cari-heart-receives-fda-de-novo-authorization-for-coronary-inflammation",
+      "kind": "independent"
+    }
+  ]
+}

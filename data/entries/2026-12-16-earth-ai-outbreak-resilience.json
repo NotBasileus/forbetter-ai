@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-16-earth-ai-outbreak-resilience",
+  "date": "2026-12-16",
+  "added": "2026-12-18",
+  "title": "AI tools to forecast disease outbreaks open to health groups: Google Earth AI",
+  "project": "google-earth-ai-outbreaks",
+  "category": "health",
+  "regions": [
+    "Democratic Republic of the Congo",
+    "Malawi",
+    "Brazil"
+  ],
+  "org_types": [
+    "company",
+    "intergovernmental",
+    "research institute",
+    "university",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Ebola spread forecast beat a published method by about 10 points",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "Google Research, with WHO's Africa office, the National Institute of Biomedical Research (INRB), Cooper/Smith and the University of Oxford.",
+  "in_short": "Google opened early access to AI tools that map at-risk populations and forecast disease outbreaks for public health groups. In test forecasts during Congo's 2026 Ebola outbreak, it predicted which areas would be hit next better than a published method.",
+  "impact": "Google's engine made five weekly test forecasts during Congo's 2026 Ebola outbreak. Its top ten picks caught 15 of 18 newly affected zones (83.3%), about 10.3 points above a published Bayesian method at roughly 73%. In Malawi, it beat standard geostatistical methods on 13 of 15 indicators across 552 clinic areas.",
+  "caveats": "All figures are Google's, from few forecasts, and the baseline is approximate. Google says the demonstrations are not operational forecasts. Gains were modest in Malawi and poor where data were sparse. No health outcomes, such as cases averted, were measured.",
+  "in_detail": "The tools are a population foundation model that summarizes places as embeddings, a geospatial reasoning agent, and an automated forecasting engine. In Brazil, adding the embeddings improved dengue forecasts in 19 of 20 model and time-horizon combinations across over 5,500 municipalities. That result comes from a preprint with Google co-authors. Access is by application.",
+  "sources": [
+    {
+      "title": "Building planetary resilience against disease outbreaks (Google Research)",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+      "kind": "primary"
+    },
+    {
+      "title": "Google launches Outbreak Resilience with early access to Earth AI (Unite.AI)",
+      "url": "https://www.unite.ai/google-launches-outbreak-resilience-with-early-access-to-earth-ai/",
+      "kind": "independent"
+    }
+  ]
+}

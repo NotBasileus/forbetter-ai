@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-16-gemini-titanium",
+  "date": "2026-12-16",
+  "added": "2026-12-18",
+  "title": "AI model for cyber defense finds more confirmed Chrome flaws: Gemini Titanium",
+  "project": "gemini-titanium",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Found five times more verified Chrome flaws than rival models",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "Google DeepMind and Google, with early security partners including CrowdStrike, Palo Alto Networks and Wiz.",
+  "in_short": "Google released an AI model built for cyber defense to vetted security firms, critical infrastructure operators and allied governments. In Google's own use on the Chrome browser, it found more confirmed security flaws than comparable AI models.",
+  "impact": "Google reports that Chrome's security team, using Titanium, found five times as many verified vulnerabilities as comparable models, including 140 previously unknown flaws. On Wiz's 42-environment penetration-testing benchmark it averaged a 76.19% first-try pass rate, against 46.03% for Google's Gemini 4 Neon.",
+  "caveats": "All figures are Google's, and the comparable models are not named. Access is limited to vetted organizations. Google has not said how many flaws have been fixed, or how often its patches break untested behavior. The same skills could help attackers, which is why access is gated.",
+  "in_detail": "Titanium covers finding vulnerabilities, exploiting them in authorized tests, penetration testing, patching, reverse engineering and security operations. Access runs through Fairwind Beacon, a tier with background checks and security reviews. In 48 hours of early access, five researchers or groups reported more than 100 previously unknown flaws, still pending disclosure.",
+  "sources": [
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium (Google)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "kind": "primary"
+    },
+    {
+      "title": "Gemini Titanium cybersecurity model (The New Stack)",
+      "url": "https://thenewstack.io/gemini-titanium-cybersecurity-model/",
+      "kind": "independent"
+    }
+  ]
+}

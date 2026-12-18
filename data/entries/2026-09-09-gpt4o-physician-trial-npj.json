@@ -1,0 +1,39 @@
+{
+  "id": "2026-09-09-gpt4o-physician-trial-npj",
+  "date": "2026-09-09",
+  "added": "2026-12-18",
+  "title": "Three-country GPT-4o doctor trial passes peer review: Maastricht trial",
+  "project": "gpt4o-physician-trial",
+  "category": "health",
+  "regions": [
+    "Indonesia",
+    "Kenya",
+    "Netherlands"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a preprint result",
+  "evidence": "peer-reviewed",
+  "outcome": "advance",
+  "updates": "2025-08-12-gpt4o-physician-trial-preprint",
+  "who": "Maastricht University, Aga Khan University Nairobi and the University of Indonesia.",
+  "in_short": "The three-country trial of resident doctors using GPT-4o on written practice cases passed peer review in npj Digital Medicine. The published gains are the same as the preprint's.",
+  "impact": "The trial of 249 resident doctors was published in npj Digital Medicine. Scores with GPT-4o access were higher by 18.0 percentage points in Kenya, 10.7 in Indonesia and 7.2 in the Netherlands. These match the preprint.",
+  "caveats": "Same limits as the preprint: written cases, a control group without search or guidelines, and no measure of harm. Data were collected in 2024 and early 2025, so newer models were not tested.",
+  "in_detail": "The International Labour Organization also published the trial as a working paper in June 2026. It reported that heavier use went with better scores, and that less specialized doctors appeared to benefit more. The authors conclude such tools complement rather than replace clinical expertise.",
+  "sources": [
+    {
+      "title": "Does a general-purpose large language model improve physicians' clinical performance? (ILO Working Paper 175)",
+      "url": "https://www.ilo.org/publications/does-general-purpose-large-language-model-improve-physicians%E2%80%99-clinical",
+      "kind": "primary"
+    },
+    {
+      "title": "GPT-4o improved doctors' clinical performance in a new randomised trial: what the results really show (iatroX)",
+      "url": "https://www.iatrox.com/blog/gpt-4o-improved-doctors-clinical-performance-in-a-new-randomised-trial-what-the-results-really-show",
+      "kind": "independent"
+    }
+  ]
+}

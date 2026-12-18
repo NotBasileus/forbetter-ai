@@ -1,0 +1,41 @@
+{
+  "id": "2026-11-06-deepmind-verified-quantum-programs",
+  "date": "2026-11-06",
+  "added": "2026-12-18",
+  "title": "AI agents find proven-correct, far cheaper quantum programs: Google DeepMind",
+  "project": "deepmind-verified-quantum-programs",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Several-fold verified savings; some baselines are the team's own",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "Google DeepMind and Google Quantum AI.",
+  "in_short": "Teams of AI agents rewrote quantum computer programs for chemistry and fusion research so they need far fewer resources. Each version was proven correct with computer-checked math. These are paper estimates; no quantum computer can run them yet.",
+  "impact": "Preprint, in estimated cost (logical qubits times T gates): a routine for loading numbers became over 290 times cheaper than the best-known published version. Simulations for fusion, photochemistry and drug metabolism became 11.8, 8.22 and 2.49 times cheaper than published baselines.",
+  "caveats": "Estimates from proofs, not hardware runs; full simulations still need far more than early fault-tolerant machines will offer. The fusion and drug-metabolism baselines are earlier work by co-authors. The first version reported 10.9 and 8.08 times for fusion and photochemistry. The agent system is not public.",
+  "in_detail": "Gemini 4 agent teams optimized programs against fixed specifications that people wrote in Lean 4, a proof language. Every submission had to pass formal verification. The arcsin routine fell from 245 to 100 logical qubits, needing 3,698 T gates. Google released the verification framework as open source but kept its agent coordination system internal.",
+  "sources": [
+    {
+      "title": "Discovering formally verified quantum programs with AI (arXiv 2611.09822)",
+      "url": "https://arxiv.org/pdf/2611.09822",
+      "kind": "primary"
+    },
+    {
+      "title": "DeepMind agents and Lean verification for quantum algorithms (The New Stack)",
+      "url": "https://thenewstack.io/deepmind-lean-quantum-verification/",
+      "kind": "independent"
+    },
+    {
+      "title": "Google DeepMind and Google Quantum AI use Lean 4 to discover verified quantum algorithms (Quantum Computing Report)",
+      "url": "https://quantumcomputingreport.com/google-deepmind-and-google-quantum-ai-use-lean-4-to-discover-formally-verified-quantum-algorithms/amp/",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2026-05-07-rf-409-insulin-receptor-preprint",
+  "date": "2026-05-07",
+  "added": "2026-12-18",
+  "title": "Designed protein switches on faulty insulin receptors in mice: RF-409",
+  "project": "rf-409",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Activates a mutant receptor that insulin cannot, in mice",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "A 17-author team including Eunhee Choi of Columbia University, Domenico Accili, Matthias Mann and David Baker.",
+  "in_short": "In mice with a severe inherited form of insulin resistance, a computer-designed protein switched on faulty insulin receptors that insulin could not. It brought blood sugar back under control. These are animal results only.",
+  "impact": "Preprint: in mice carrying a patient-derived insulin receptor mutation (D707A), RF-409 activated the mutant receptor while insulin did not. It reversed high blood sugar, high insulin levels, fat loss and pancreatic shrinkage. The pages opened give no figures for these changes.",
+  "caveats": "Mouse results only, reported by the developers in a preprint. No effect sizes were available on the pages opened. There are no human data, and long-term safety is untested.",
+  "in_detail": "RF-409 is a de novo protein made by computational protein engineering; the later journal paper says the team used AlphaFold 2 in its design. It binds the receptor in an unusual way and holds it in an active shape like insulin's. It stays in the blood much longer than insulin, and protein-signalling tests showed insulin-like signals with different timing.",
+  "sources": [
+    {
+      "title": "Reprogramming insulin receptor activation with a de novo agonist to overcome severe insulin resistance (bioRxiv, via Sciety)",
+      "url": "https://sciety.org/articles/activity/10.64898/2026.05.04.722722",
+      "kind": "primary"
+    }
+  ]
+}

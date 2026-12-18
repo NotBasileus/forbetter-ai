@@ -1,0 +1,38 @@
+{
+  "id": "2025-08-12-gpt4o-physician-trial-preprint",
+  "date": "2025-08-12",
+  "added": "2026-12-18",
+  "title": "Doctors scored higher on test cases with GPT-4o in three countries: Maastricht trial",
+  "project": "gpt4o-physician-trial",
+  "category": "health",
+  "regions": [
+    "Indonesia",
+    "Kenya",
+    "Netherlands"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Control doctors had no search or guidelines, unlike normal practice",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "Maastricht University, Aga Khan University Nairobi and the University of Indonesia.",
+  "in_short": "In a randomized trial on written practice cases, resident doctors in Kenya, Indonesia and the Netherlands scored higher when they could use GPT-4o. The biggest gain was in Kenya. No real patients were involved.",
+  "impact": "Preprint: 249 resident doctors were randomized. With GPT-4o access, mean scores on four clinical vignettes rose from 47.0% to 65.0% in Kenya and 39.2% to 49.9% in Indonesia. In the Netherlands they rose from 54.2% to 61.4%. GPT-4o alone scored 66.7% to 74.2%.",
+  "caveats": "Written cases in a test setting, not real patients. The comparison group had no internet search or guidelines, so the gain over normal practice is unknown. Score spread widened in Indonesia and the Netherlands, and some doctors with access did worse than some without. Harms were not measured.",
+  "in_detail": "The trial ran from August 2024 to January 2025 and was preregistered. Cases covered common primary-care conditions and were graded against locally adapted rubrics based on NICE and Dutch guidelines. Using GPT-4o was optional, and the analysis counted everyone as assigned. Heavier users gained more, but usage was not randomized.",
+  "sources": [
+    {
+      "title": "Impact of LLM assistance on physician decision-making: a multi-country randomized controlled trial (medRxiv)",
+      "url": "https://www.medrxiv.org/content/10.1101/2025.08.08.25333272.full.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Preprint listing with posting dates (Sciety)",
+      "url": "https://sciety.org/articles/activity/10.1101/2025.08.08.25333272",
+      "kind": "primary"
+    }
+  ]
+}

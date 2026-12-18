@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-25-rf-409-stm",
+  "date": "2026-11-25",
+  "added": "2026-12-18",
+  "title": "Designed insulin-receptor protein mouse study passes peer review: RF-409",
+  "project": "rf-409",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a preprint result",
+  "evidence": "peer-reviewed",
+  "outcome": "advance",
+  "updates": "2026-05-07-rf-409-insulin-receptor-preprint",
+  "who": "A team with first author Albert Hung and contact author Eunhee Choi of Columbia University.",
+  "in_short": "The mouse study of RF-409, a computer-designed protein that switches on faulty insulin receptors, passed peer review in Science Translational Medicine. The published findings match the preprint's.",
+  "impact": "In a mouse model of severe insulin resistance, RF-409 activated the mutant insulin receptor, lowered excess blood sugar and countered complications including pancreatic damage. The press materials give no figures.",
+  "caveats": "Mice only. The authors call for longer-term studies of safety and durability, and say how well it reaches tissues could be improved.",
+  "in_detail": "The team used AlphaFold 2 to design RF-409. Two RF-409 molecules bind one receptor unit at two different sites, holding it rigidly in its active form. The targets are rare inherited conditions such as Donohue and Rabson-Mendenhall syndromes, where current treatments give limited benefit.",
+  "sources": [
+    {
+      "title": "AlphaFold-designed compound bypasses defective insulin signaling in mice (EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1152999",
+      "kind": "primary"
+    }
+  ]
+}

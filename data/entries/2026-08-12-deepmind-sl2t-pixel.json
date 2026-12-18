@@ -1,0 +1,41 @@
+{
+  "id": "2026-08-12-deepmind-sl2t-pixel",
+  "date": "2026-08-12",
+  "added": "2026-12-18",
+  "title": "Signing instead of typing on Pixel phones: Google DeepMind SL2T",
+  "project": "deepmind-sl2t",
+  "category": "accessibility",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Top reported sign-to-English benchmark score, built into a phone keyboard",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "Google DeepMind, in Google's Gboard keyboard and Live Transcribe app on Pixel 11 phones.",
+  "in_short": "Deaf and hard of hearing people with Pixel 11 phones can sign in American Sign Language to the camera. The phone turns it into English text wherever they would type. It came free with the phones, for that one sign language only.",
+  "impact": "On the FLEURS-ASL benchmark, the model scored 70 BLEURT translating American Sign Language to English without task-specific training. Google says that is higher than any previously reported score. It was trained on over 100,000 hours of signing in more than 50 sign languages, about a quarter of it ASL.",
+  "caveats": "The benchmark score is Google's; no accuracy, error-rate or user-study figures were published for real use. Google notes errors with fast fingerspelling and missing context. Body-position coordinates are sent to Google's servers. Only ASL to English.",
+  "in_detail": "SL2T translates directly from hand, face and body landmarks to text, skipping the intermediate sign labels (glosses) that earlier systems used. An on-device model first turns camera video into landmark coordinates. Google published a joint impact report with an outside sign-language advisory committee.",
+  "sources": [
+    {
+      "title": "Putting sign language AI into users' hands (Google DeepMind)",
+      "url": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands/",
+      "kind": "primary"
+    },
+    {
+      "title": "DeepMind's newest model allows Pixel 11 devices to transcribe sign language into text (Engadget)",
+      "url": "https://engadget.com/2234618/deepmind-newest-model-allows-pixel-11-devices-to-transcribe-sign-language-into-text",
+      "kind": "independent"
+    },
+    {
+      "title": "Google Pixel 11 turns American Sign Language into typed text (Notebookcheck)",
+      "url": "https://www.notebookcheck.net/Google-Pixel-11-turns-American-Sign-Language-into-typed-text.1367397.0.html",
+      "kind": "independent"
+    }
+  ]
+}

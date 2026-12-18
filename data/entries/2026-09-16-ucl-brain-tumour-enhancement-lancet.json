@@ -1,0 +1,37 @@
+{
+  "id": "2026-09-16-ucl-brain-tumour-enhancement-lancet",
+  "date": "2026-09-16",
+  "added": "2026-12-18",
+  "title": "No-dye brain tumour AI study passes peer review: UCL brain tumour AI",
+  "project": "ucl-brain-tumour-enhancement",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a preprint result",
+  "evidence": "peer-reviewed",
+  "outcome": "advance",
+  "updates": "2025-08-19-ucl-brain-tumour-enhancement-preprint",
+  "who": "Researchers at University College London.",
+  "in_short": "UCL's AI that predicts from ordinary MRI whether a brain tumour would light up with contrast dye passed peer review. The published accuracy matches the preprint, and the authors say it cannot yet replace dye scans.",
+  "impact": "In The Lancet Medical Imaging & Theranostics, on 1,109 test images, the AI correctly predicted enhancement about 83% of the time. It caught 92% of tumours that enhanced and 74% of those that did not. It got 93 of 100 meningioma cases right, but only 9 of 20 in children.",
+  "caveats": "Past scans only. The researchers say performance is not yet enough to replace contrast-enhanced MRI. Children were likely underrepresented in training data.",
+  "in_detail": "The study used 11,089 MRI scans from more than 8,500 patients in the UK, US, the Netherlands and Nigeria, taken between 2006 and 2024. The researchers propose it as a triage or decision-support aid. The long-term effects of gadolinium dye are unknown, and the dye raises environmental concerns.",
+  "sources": [
+    {
+      "title": "AI tool may help avoid MRI dye injections for brain tumour patients (UCL News)",
+      "url": "https://www.ucl.ac.uk/news/2026/sep/ai-tool-may-help-avoid-mri-dye-injections-brain-tumour-patients",
+      "kind": "primary"
+    },
+    {
+      "title": "AI could help spare brain tumour patients MRI dye injections (The Star, dpa)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/09/16/ai-could-help-spare-brain-tumour-patients-mri-dye-injections",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "2025-08-19-ucl-brain-tumour-enhancement-preprint",
+  "date": "2025-08-19",
+  "added": "2026-12-18",
+  "title": "AI predicts brain tumour enhancement without contrast dye: UCL brain tumour AI",
+  "project": "ucl-brain-tumour-enhancement",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "More accurate than radiologists at the same no-dye task",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "Researchers at University College London.",
+  "in_short": "On past brain scans, an AI judged from ordinary MRI whether a tumour would light up with contrast dye. It did this more accurately than radiologists given the same task. The aim is to let some patients skip dye injections; that has not been tested.",
+  "impact": "Preprint, on 1,109 held-out past scans: the best model (nnU-Net) had 83.0% balanced accuracy, 91.5% sensitivity and 74.4% specificity. On a 564-case subset, the majority vote of 11 radiologists reached 71.7% balanced accuracy, 77.6% sensitivity and 65.8% specificity.",
+  "caveats": "Past scans, not live use. Radiologists do not normally make this call without dye, so the comparison is with an unusual task. Results were weakest in children. Not yet peer reviewed.",
+  "in_detail": "The team trained three model designs on 11,089 MRI studies from 2006 to 2024, drawn from 10 datasets in four countries on three continents. Inputs were non-contrast T1, T2 and FLAIR sequences. Beyond the yes-or-no call, the model mapped where enhancement would appear; 50.2% of enhancing cases reached a Dice overlap of 0.7 or more.",
+  "sources": [
+    {
+      "title": "Predicting brain tumour enhancement from non-contrast MR imaging with artificial intelligence (arXiv)",
+      "url": "https://arxiv.org/abs/2508.16650v1",
+      "kind": "primary"
+    }
+  ]
+}

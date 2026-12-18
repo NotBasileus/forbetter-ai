@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-02-peint-protein-evolution",
+  "date": "2026-12-02",
+  "added": "2026-12-18",
+  "title": "Modelling how whole proteins evolve over time: PEINT",
+  "project": "peint",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Lab success rate shown, with no comparison to other methods",
+  "evidence": "peer-reviewed",
+  "outcome": "advance",
+  "who": "Yun Song's group at UC Berkeley and Dave Savage's lab at the Innovative Genomics Institute.",
+  "in_short": "An AI model learned how entire proteins change over evolutionary time and used that to design new enzyme variants. In lab tests, about a third of the designs it tried worked inside living bacteria.",
+  "impact": "In lab tests reported in Nature, 6 of 20 randomly chosen carbonic anhydrase variants designed with PEINT (30%) restored growth in E. coli bacteria lacking their own copy of the enzyme, which they need to grow.",
+  "caveats": "A single experiment on one enzyme with 20 designs. The pages opened report no comparison with other design methods. Uses on fast-changing proteins such as antibodies are a stated goal, not a result.",
+  "in_detail": "PEINT models how whole sequences evolve, rather than treating each position as changing on its own. It was trained on millions of sequences from many protein families and works on raw sequences without a prior alignment. The lab test removed the bacteria's own carbonic anhydrase gene and checked whether designed variants could stand in for it.",
+  "sources": [
+    {
+      "title": "AI model PEINT learns to replay and predict protein evolution (Innovative Genomics Institute)",
+      "url": "https://innovativegenomics.org/news/ai-model-peint-protein-evolution/",
+      "kind": "primary"
+    }
+  ]
+}

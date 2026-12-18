@@ -16,6 +16,7 @@
   "significance": "moderate",
   "significance_reason": "Beat the average baseline on all 32 tests, unlike other models",
   "evidence": "self-reported",
+  "method": "controlled",
   "outcome": "advance",
   "who": "Google DeepMind, with academic partners.",
   "in_short": "Google DeepMind released an open model that predicts how human cells react to drugs, gene changes and immune signals. In lab tests, drugs it picked made resistant thyroid cancer cells vulnerable to CAR T immune cells.",

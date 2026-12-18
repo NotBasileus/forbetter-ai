@@ -15,6 +15,7 @@
   "significance": "moderate",
   "significance_reason": "Beats specialized models on several tasks; clinical tasks still weak",
   "evidence": "self-reported",
+  "method": "controlled",
   "outcome": "advance",
   "who": "Meta's FAIR Brain & AI team.",
   "in_short": "Meta released an open AI model that reads five kinds of brain recordings, from scalp sensors to brain scans, with one system. In benchmark tests it beat specialized models, though spotting conditions such as ADHD stayed near chance.",

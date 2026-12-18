@@ -34,7 +34,6 @@ TEXT_LIMITS = {"title": 90, "significance_reason": 90, "in_short": 400, "impact"
 ID_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-[a-z0-9]+(?:-[a-z0-9]+)*$")
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
-METHOD_FROM = "2026-12-19"  # entries added from this day must give a method; older ones are filled in by a sweep
 FIRST_PAGE = 20          # entries written into index.html for first paint and no-JS readers
 RSS_FRESH_DAYS = 60      # past results added later stay out of the feed
 
@@ -131,7 +130,7 @@ def validate(entries, projects, tax):
                 errors.append(f"{w}: unknown {label} '{e.get(key)}'")
         if "method" in e and e["method"] not in meths:
             errors.append(f"{w}: unknown method '{e.get('method')}'")
-        elif "method" not in e and str(e.get("added", "")) >= METHOD_FROM:
+        elif "method" not in e:
             errors.append(f"{w}: missing 'method'")
         for o in e.get("org_types", []) or []:
             if o not in orgs:

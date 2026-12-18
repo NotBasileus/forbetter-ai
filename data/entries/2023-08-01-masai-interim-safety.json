@@ -17,6 +17,7 @@
   "significance": "moderate",
   "significance_reason": "Similar cancer detection with 44% less radiologist reading",
   "evidence": "peer-reviewed",
+  "method": "randomized",
   "outcome": "advance",
   "who": "Lund University and Skåne University Hospital in Sweden, using ScreenPoint Medical's Transpara AI.",
   "in_short": "In a randomized trial inside Sweden's regular breast screening, AI sorted mammograms and flagged suspicious spots for radiologists. It found at least as many cancers as two radiologists reading every scan, with nearly half the reading work removed.",

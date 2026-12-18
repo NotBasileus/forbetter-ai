@@ -15,6 +15,7 @@
   "significance": "minor",
   "significance_reason": "Hit rates near, not above, specialized design tools",
   "evidence": "self-reported",
+  "method": "none",
   "outcome": "advance",
   "who": "OpenAI, with lab partner Onava.",
   "in_short": "OpenAI reports that its general-purpose GPT-6.2 model designed small proteins that stuck to medically relevant targets in lab tests. Specialized protein tools still helped pick and finish the designs.",

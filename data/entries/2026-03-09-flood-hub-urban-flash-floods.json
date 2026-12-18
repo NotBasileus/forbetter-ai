@@ -15,6 +15,7 @@
   "significance": "moderate",
   "significance_reason": "Roughly matches US warnings using only global data",
   "evidence": "self-reported",
+  "method": "controlled",
   "outcome": "advance",
   "who": "Google Research.",
   "in_short": "Google's Flood Hub now shows when a flash flood is likely in a city within the next day, in most of the world's cities. On past US records it caught more floods than official warnings, with more false alarms.",

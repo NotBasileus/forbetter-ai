@@ -16,6 +16,7 @@
   "significance": "minor",
   "significance_reason": "Local rollout, measured only against the old timings",
   "evidence": "self-reported",
+  "method": "before-after",
   "outcome": "advance",
   "who": "The City of Boston and Google Research, with the traffic-data firm INRIX evaluating results for the city.",
   "in_short": "Boston used Google's AI suggestions to retime or coordinate traffic lights at more than a hundred busy intersections. The city reports shorter delays and fewer needless stops at the changed lights.",

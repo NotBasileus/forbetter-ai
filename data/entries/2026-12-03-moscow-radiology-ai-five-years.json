@@ -15,6 +15,7 @@
   "significance": "minor",
   "significance_reason": "Accuracy measured against reference answers, not radiologists without AI",
   "evidence": "peer-reviewed",
+  "method": "none",
   "outcome": "mixed",
   "who": "The Moscow Health Care Department's Center for Diagnostics and Telemedicine, which tested tools from 39 AI developers.",
   "in_short": "Moscow spent five years testing AI tools that read scans across its public clinics. Only about one in seven diagnostic tasks proved reliable enough for routine use.",

@@ -12,20 +12,27 @@
     "intergovernmental"
   ],
   "maturity": "at-scale",
-  "significance": "moderate",
-  "significance_reason": "Analysts can process 12 to 15 times more data",
+  "significance": "minor",
+  "significance_reason": "Throughput gain given without method; AI's share of cuts unknown",
   "evidence": "self-reported",
+  "method": "not-stated",
   "outcome": "advance",
   "who": "The UN Environment Programme's International Methane Emissions Observatory.",
   "in_short": "The UN's satellite methane-alert system uses AI to sort satellite images, so its analysts can review far more of them. Its alerts have helped stop or cut dozens of large oil and gas leaks.",
   "impact": "UNEP reports that AI lets analysts process 12 to 15 times more satellite data. AI-assisted workflows flagged 80 to 85% of confirmed detections before expert review. MARS has contributed to more than 40 mitigation actions since becoming fully operational in 2024. The sources addressed had emitted an estimated 1.2 million tonnes of methane.",
-  "caveats": "All figures are UNEP's own. The 1.2 million tonnes are emissions from the sources addressed, not a measured reduction. UNEP likens the benefit to the yearly emissions of almost 24 million gasoline cars, without giving its method. Analysts check every AI flag before an alert goes out.",
+  "caveats": "All figures are UNEP's own. The 1.2 million tonnes are emissions from the sources addressed, not a measured reduction. UNEP likens the benefit to the yearly emissions of almost 24 million gasoline cars, without giving its method. Analysts check every AI flag before an alert goes out. UNEP does not say how the 12 to 15 times figure was measured. The mitigations also depend on satellites, analysts and operators, so the AI's share is unknown.",
   "in_detail": "MARS draws on more than 30 satellite instruments to detect super-emitters and notifies the governments and companies responsible. Lightweight AI models separate methane plumes from background noise, and analysts verify each detection. The system has analysed over 1.3 million satellite observations since 2023.",
   "sources": [
     {
       "title": "AI helping UN detect methane emissions and spark real reductions (UNEP)",
       "url": "https://www.unep.org/en/news-and-stories/press-release/ai-helping-un-detect-methane-emissions-and-spark-real-reductions",
       "kind": "primary"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Significance lowered from moderate to minor under the site's updated rules. UNEP does not say how its throughput figure was measured, and the AI's share of the mitigations is not separated from the rest of the program. The figures are unchanged."
     }
   ]
 }

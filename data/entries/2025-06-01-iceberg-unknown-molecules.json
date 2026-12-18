@@ -15,6 +15,7 @@
   "significance": "minor",
   "significance_reason": "Numbers given only against its own earlier version",
   "evidence": "self-reported",
+  "method": "controlled",
   "outcome": "advance",
   "who": "MIT, with the Broad Institute and other universities.",
   "in_short": "Researchers improved an AI model that helps identify unknown chemicals in lab samples, from disease markers to pollutants. In benchmark tests it named the right molecule first far more often than its earlier version.",

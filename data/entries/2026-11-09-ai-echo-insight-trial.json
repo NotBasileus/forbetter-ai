@@ -15,6 +15,7 @@
   "significance": "moderate",
   "significance_reason": "Similar accuracy to human drafts with 46% less cardiologist time",
   "evidence": "self-reported",
+  "method": "randomized",
   "outcome": "advance",
   "who": "Kaiser Permanente Northern California cardiologists and sonographers (AI ECHO INSIGHT trial).",
   "in_short": "In a randomized trial on real heart ultrasound exams, cardiologists reviewed draft reports written by AI or by people without knowing which was which. The AI drafts needed changes about as often, and finishing them took cardiologists about half the time.",

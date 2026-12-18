@@ -15,6 +15,7 @@
   "significance": "moderate",
   "significance_reason": "Caught nearly all urgent messages the older method missed",
   "evidence": "peer-reviewed",
+  "method": "controlled",
   "outcome": "advance",
   "who": "Mass General Brigham researchers.",
   "in_short": "On past patient messages, AI models picked out nearly all the ones physicians judged urgent. Models running on the hospital's own servers did about as well as cloud models, which could help protect privacy.",

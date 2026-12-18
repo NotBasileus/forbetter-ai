@@ -15,6 +15,7 @@
   "significance": "moderate",
   "significance_reason": "All 12 radiologists detected cancer better with AI",
   "evidence": "self-reported",
+  "method": "controlled",
   "outcome": "advance",
   "who": "RadNet and its AI subsidiary DeepHealth.",
   "in_short": "In a blinded test on past cases, radiologists reading prostate MRI scans found cancer more reliably with AI help. Every one of the 12 readers improved.",

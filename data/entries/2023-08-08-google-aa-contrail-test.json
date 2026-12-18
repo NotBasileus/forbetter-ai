@@ -16,6 +16,7 @@
   "significance": "moderate",
   "significance_reason": "54% less contrail distance than flights without forecasts, 2% more fuel",
   "evidence": "self-reported",
+  "method": "controlled",
   "outcome": "advance",
   "who": "Google Research, American Airlines and Breakthrough Energy.",
   "in_short": "American Airlines pilots used Google's AI forecasts to change altitude and avoid making contrails, the heat-trapping trails behind planes. Satellite images showed the test flights made about half as many contrails, at a small fuel cost.",

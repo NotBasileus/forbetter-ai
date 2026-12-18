@@ -15,6 +15,7 @@
   "significance": "minor",
   "significance_reason": "Compared only with unnamed models and its maker's own",
   "evidence": "self-reported",
+  "method": "controlled",
   "outcome": "advance",
   "who": "Google DeepMind and Google, with early security partners including CrowdStrike, Palo Alto Networks and Wiz.",
   "in_short": "Google released an AI model built for cyber defense to vetted security firms, critical infrastructure operators and allied governments. In Google's own use on the Chrome browser, it found more confirmed security flaws than comparable AI models.",

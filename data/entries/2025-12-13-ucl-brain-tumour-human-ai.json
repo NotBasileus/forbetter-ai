@@ -16,6 +16,7 @@
   "significance": "moderate",
   "significance_reason": "More accurate and a third faster than radiologists alone",
   "evidence": "self-reported",
+  "method": "controlled",
   "outcome": "advance",
   "who": "University College London and the National Hospital for Neurology and Neurosurgery.",
   "in_short": "On past cases, radiologists judged from ordinary brain MRI scans whether a tumour would show up with contrast dye, with and without AI help. Most became more accurate and faster with AI, and the AI also improved when given their answers.",

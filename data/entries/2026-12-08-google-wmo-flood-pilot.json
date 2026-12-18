@@ -20,6 +20,7 @@
   "significance": "minor",
   "significance_reason": "Gain over Google's own model; Czechia's national model better short-range",
   "evidence": "self-reported",
+  "method": "controlled",
   "outcome": "advance",
   "who": "Google Research and the World Meteorological Organization, with flood agencies in Czechia (CHMI), Nigeria (NIHSA), Uruguay (DINAGUA) and Viet Nam (VMHA).",
   "in_short": "Google's AI flood forecasts became more accurate when national flood agencies added their own river records. Uruguay's water agency now uses the forecasts in its own forecasting system.",

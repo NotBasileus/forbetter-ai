@@ -17,6 +17,7 @@
   "significance": "moderate",
   "significance_reason": "Works inside routine flight planning, not a custom setup",
   "evidence": "self-reported",
+  "method": "randomized",
   "outcome": "advance",
   "updates": "2024-12-20-contrail-test-peer-reviewed",
   "who": "Google Research, American Airlines, Flightkeys, Contrails.org and Imperial College London.",

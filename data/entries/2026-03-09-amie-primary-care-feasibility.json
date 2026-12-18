@@ -16,6 +16,7 @@
   "significance": "minor",
   "significance_reason": "Matched doctors' diagnoses in quality; no outcome gain measured",
   "evidence": "self-reported",
+  "method": "controlled",
   "outcome": "advance",
   "who": "Google and Beth Israel Deaconess Medical Center.",
   "in_short": "Real primary-care patients chatted with Google's diagnostic AI before urgent visits while a doctor watched each conversation live. No chat had to be stopped for safety, and the AI's list of likely diagnoses usually included the right one.",

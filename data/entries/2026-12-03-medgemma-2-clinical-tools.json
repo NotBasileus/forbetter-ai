@@ -15,6 +15,7 @@
   "significance": "minor",
   "significance_reason": "Compared only with its own base model, not other medical AI",
   "evidence": "self-reported",
+  "method": "controlled",
   "outcome": "advance",
   "who": "Google Research.",
   "in_short": "Google released a free, downloadable medical AI model that can look up patient records and run clinical calculations, for developers building health tools. In benchmark tests it beat the general model it was built from.",

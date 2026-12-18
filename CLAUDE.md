@@ -49,7 +49,7 @@ File name: `data/entries/<id>.json`, where `id` is `YYYY-MM-DD-short-slug` using
 | `regions` | Countries or regions where it happened or applies; `Global` if worldwide. |
 | `org_types` | Values from `taxonomy.json` `org_types`. |
 | `maturity`, `significance`, `evidence` | Ids from `taxonomy.json` (see Ratings). |
-| `method` | One id from `taxonomy.json` `methods`: how the result was compared (see Ratings). Required on every new entry. Entries added before 2026-12-19 are filled in by a separate sweep; leave them alone. |
+| `method` | One id from `taxonomy.json` `methods`: how the result was compared (see Ratings). Required on every entry. |
 | `outcome` | `advance`, `mixed` or `setback` (see Outcomes). |
 | `significance_reason` | Under 12 words: what the result was compared with and how much it changed, or that there was no outside comparison. |
 | `who` | The organizations involved, one sentence. |

@@ -15,6 +15,7 @@
   "significance": "minor",
   "significance_reason": "Main gain reported is over its own earlier version",
   "evidence": "self-reported",
+  "method": "controlled",
   "outcome": "advance",
   "who": "Google DeepMind.",
   "in_short": "Google DeepMind released a model that predicts how DNA changes affect gene activity in hundreds of specific cell types, not just whole-tissue averages. In benchmark tests it found nearly twice as many disease-relevant variants as its first version.",

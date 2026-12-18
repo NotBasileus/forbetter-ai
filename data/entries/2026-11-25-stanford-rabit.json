@@ -16,6 +16,7 @@
   "significance": "moderate",
   "significance_reason": "Doubled to tripled risk separation over risk-factor models",
   "evidence": "peer-reviewed",
+  "method": "controlled",
   "outcome": "advance",
   "who": "Stanford University School of Medicine.",
   "in_short": "On past records, Stanford's AI estimated thousands of blood proteins from ordinary health records. Adding these estimates separated high- and low-risk patients better than risk factors alone for kidney disease, heart events and lung cancer treatment.",

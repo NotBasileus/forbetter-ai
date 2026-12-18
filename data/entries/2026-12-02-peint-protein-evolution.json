@@ -16,6 +16,7 @@
   "significance": "minor",
   "significance_reason": "Lab success rate shown, with no comparison to other methods",
   "evidence": "peer-reviewed",
+  "method": "none",
   "outcome": "advance",
   "who": "Yun Song's group at UC Berkeley and Dave Savage's lab at the Innovative Genomics Institute.",
   "in_short": "An AI model learned how entire proteins change over evolutionary time and used that to design new enzyme variants. In lab tests, about a third of the designs it tried worked inside living bacteria.",

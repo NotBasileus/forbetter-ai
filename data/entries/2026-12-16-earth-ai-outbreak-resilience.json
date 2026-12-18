@@ -21,6 +21,7 @@
   "significance": "moderate",
   "significance_reason": "Ebola spread forecast beat a published method by about 10 points",
   "evidence": "self-reported",
+  "method": "controlled",
   "outcome": "advance",
   "who": "Google Research, with WHO's Africa office, the National Institute of Biomedical Research (INRB), Cooper/Smith and the University of Oxford.",
   "in_short": "Google opened early access to AI tools that map at-risk populations and forecast disease outbreaks for public health groups. In test forecasts during Congo's 2026 Ebola outbreak, it predicted which areas would be hit next better than a published method.",

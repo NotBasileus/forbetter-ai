@@ -16,6 +16,7 @@
   "significance": "minor",
   "significance_reason": "Gain reported without a named baseline",
   "evidence": "self-reported",
+  "method": "not-stated",
   "outcome": "advance",
   "who": "OpenAI, with the US National Center for Missing and Exploited Children (NCMEC).",
   "in_short": "OpenAI released a free tool for vetted child-safety teams that flags likely child sexual abuse images, including AI-generated ones, for human review. OpenAI says early tests cut the number of images reviewers must check.",

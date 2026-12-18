@@ -15,6 +15,7 @@
   "significance": "moderate",
   "significance_reason": "Clear gains over standard proteomics software on existing data",
   "evidence": "self-reported",
+  "method": "controlled",
   "outcome": "advance",
   "who": "The Technical University of Munich.",
   "in_short": "Researchers built an AI model that helps lab instruments find and place the chemical tags that switch proteins on and off. In tests on existing lab data it confidently matched more of these tags than standard software.",

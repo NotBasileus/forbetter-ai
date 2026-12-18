@@ -15,6 +15,7 @@
   "significance": "moderate",
   "significance_reason": "Several-fold verified savings; some baselines are the team's own",
   "evidence": "self-reported",
+  "method": "controlled",
   "outcome": "advance",
   "who": "Google DeepMind and Google Quantum AI.",
   "in_short": "Teams of AI agents rewrote quantum computer programs for chemistry and fusion research so they need far fewer resources. Each version was proven correct with computer-checked math. These are paper estimates; no quantum computer can run them yet.",

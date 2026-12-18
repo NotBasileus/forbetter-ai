@@ -17,6 +17,7 @@
   "significance": "moderate",
   "significance_reason": "Two to over three times human reviewers' detection, with false flags",
   "evidence": "self-reported",
+  "method": "controlled",
   "outcome": "advance",
   "who": "Researchers from the ResearchHub Foundation, OrganoBit BioIntelligence, Western University and the University of Southern California.",
   "in_short": "Researchers planted errors in clinical trial reports and asked 15 AI models to review them. Every model found far more of the serious mistakes than human reviewers had in an earlier test, though the models also raised false alarms.",

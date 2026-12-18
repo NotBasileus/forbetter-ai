@@ -15,6 +15,7 @@
   "significance": "moderate",
   "significance_reason": "Same quality as standard tools, far faster; simulation only",
   "evidence": "self-reported",
+  "method": "controlled",
   "outcome": "advance",
   "who": "Google DeepMind's Energy Grids team.",
   "in_short": "When power lines overload, the usual fix is costly changes to which power plants run. Two AI models found ways to reroute power with equipment already on the grid in milliseconds, so far only in simulation.",

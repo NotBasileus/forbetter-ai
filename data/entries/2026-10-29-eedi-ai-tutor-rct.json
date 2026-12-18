@@ -15,6 +15,7 @@
   "significance": "minor",
   "significance_reason": "Matched expert tutors in lessons; no gain on a maths test",
   "evidence": "self-reported",
+  "method": "randomized",
   "outcome": "mixed",
   "who": "Eedi and Google's LearnLM team, in 10 UK state secondary schools.",
   "in_short": "In a 10-week randomized trial in UK schools, an AI maths tutor helped students fix mistakes as well as expert human tutors did. Neither kind of tutoring raised scores on a broader standardized maths test.",

@@ -15,6 +15,7 @@
   "significance": "minor",
   "significance_reason": "Small accuracy gain over Google's previous transcription model",
   "evidence": "self-reported",
+  "method": "controlled",
   "outcome": "advance",
   "who": "Google, which now uses the models for YouTube's automatic captions.",
   "in_short": "YouTube's automatic captions now come from new Google speech models that make fewer mistakes, on every video including Shorts. Captions help deaf and hard-of-hearing viewers, and anyone watching without sound.",

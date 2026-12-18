@@ -12,7 +12,7 @@ For each of those entries:
 
 - Open every source link. Fix broken links with the working address of the same page, or replace the source with an equivalent one.
 - Check that each number still matches its source. If anything was wrong, fix it and add a `corrections` note with today's date. Never change an `id`.
-- Look for newer results on the same project. A material change (for example, a trial moving into real use) becomes a new entry with `updates` set, written under the rules in `CLAUDE.md`.
+- Look for newer results on the same project, good or bad. A material change (a trial moving into real use, or a rollout withdrawn) becomes a new entry with `updates` set and the right outcome, written under the rules in `CLAUDE.md`. Keep each project's status current.
 - Merge or remove nothing; if two entries cover the same result, keep the earlier one and add a correction to the later one saying it duplicates the earlier entry.
 
 Run `python3 build.py --check`, then commit and push any fixes with the message `Digest check (YYYY-MM-DD)`.
@@ -22,7 +22,7 @@ Run `python3 build.py --check`, then commit and push any fixes with the message 
 Write the roundup for the doc named in the task instructions, newest issue at the top, with:
 
 - a heading `Issue N · Month D, YYYY` and one or two sentences on the strongest evidence this fortnight and the overall picture;
-- the fortnight's entries grouped by category, each with its title, its three ratings, and its "In short" and "Impact" text, linking to its page on the site;
+- the fortnight's entries grouped by category, each with its title, outcome, three ratings, and its "In short" and "Impact" text, linking to its page on the site (new results only; leave out past results added by the backfill run, which have a `date` more than 60 days before their `added` date);
 - one line naming any corrections made in step 2.
 
 ## 4. Report

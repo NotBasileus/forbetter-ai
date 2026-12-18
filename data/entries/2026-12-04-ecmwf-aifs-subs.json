@@ -5,19 +5,33 @@
   "title": "Forecasts 2–6 weeks ahead: ECMWF AIFS-SUBS",
   "project": "ecmwf-aifs",
   "category": "weather",
-  "regions": ["Europe", "Global"],
-  "org_types": ["intergovernmental"],
+  "regions": [
+    "Europe",
+    "Global"
+  ],
+  "org_types": [
+    "intergovernmental"
+  ],
   "maturity": "tested",
   "significance": "moderate",
   "significance_reason": "Matches current skill at far lower cost",
   "evidence": "self-reported",
+  "outcome": "advance",
   "who": "European Centre for Medium-Range Weather Forecasts (ECMWF), an intergovernmental agency.",
   "in_short": "The European weather centre ECMWF now has an AI model that forecasts 2–6 weeks ahead about as well as its traditional model, using a tiny fraction of the energy. Farmers, energy suppliers and water managers plan on this timescale.",
   "impact": "Matches the skill of ECMWF's physics-based system from week 2 to week 6, with markedly smaller systematic errors. A 46-day forecast uses about 200 times less energy.",
   "caveats": "Still experimental, and the figures are ECMWF's own evaluation of its model.",
   "in_detail": "AIFS-SUBS is adapted from AIFS-ENS, ECMWF's operational medium-range AI ensemble, and runs in experimental real-time mode out to 46 days. Charts are public and the model weights are on Hugging Face. Its clearest gain is on the Madden–Julian Oscillation, a tropical rainfall pattern that shapes weather weeks later, which it tracks about 8 days longer than the physics-based system.",
   "sources": [
-    {"title": "ECMWF announcement", "url": "https://www.ecmwf.int/en/about/media-centre/news/2026/aifs-subs-ecmwfs-first-machine-learning-model-sub-seasonal-forecasts", "kind": "primary"},
-    {"title": "EurekAlert release", "url": "https://www.eurekalert.org/news-releases/1154534", "kind": "primary"}
+    {
+      "title": "ECMWF announcement",
+      "url": "https://www.ecmwf.int/en/about/media-centre/news/2026/aifs-subs-ecmwfs-first-machine-learning-model-sub-seasonal-forecasts",
+      "kind": "primary"
+    },
+    {
+      "title": "EurekAlert release",
+      "url": "https://www.eurekalert.org/news-releases/1154534",
+      "kind": "primary"
+    }
   ]
 }

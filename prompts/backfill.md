@@ -1,0 +1,33 @@
+# Backfill: past results from 2020 onward
+
+You are adding past results to For Better AI, one year in one category per run. Read `CLAUDE.md` first, especially "Past results (backfill)", "Outcomes" and "Ratings". The bar is higher than for new results.
+
+## 1. Pick the cell
+
+- Run `python3 build.py --check` to confirm the repository is valid.
+- Open `data/backfill.json`. Take the first cell whose `status` is `partial`, or else the first `todo` cell. Cells are listed newest year first.
+- List the existing entries and projects so you can reuse projects and skip results already on the site.
+
+## 2. Search that year and category
+
+Search at least 10 times for results published in that year in that category, several searches at a time. Look for: peer-reviewed trials and studies with measured outcomes, deployments with measured results, first-of-their-kind approvals, independent evaluations, and setbacks (failed trials, withdrawn systems, harm found in use) for projects that were widely used or promoted. Review articles and systematic reviews from later years are good leads, but each entry must be sourced to the result itself.
+
+Leave out routine regulatory clearances, funding, launches without results and predictions.
+
+## 3. Write up to 15 entries
+
+For each result: open the primary source and, where one exists, an independent report. Every number must appear on a page you opened; drop figures you cannot confirm. Skip results whose sources no longer open. Rate each entry as things stood on its `date`, set the outcome, reuse or create its project, and set `added` to today.
+
+When a project has several results in the period, add them as separate entries linked with `updates`, oldest first, so the project's history reads in order. Keep project statuses current.
+
+Stop at 15 entries. Quality over coverage.
+
+## 4. Record progress and publish
+
+- Update the cell in `data/backfill.json`: `added` (running total for the cell), `last_run` (today), a short `notes` line on what remains, and `status`: `done` when the cell's notable results are covered, otherwise `partial`.
+- Run `python3 build.py --check` and fix every problem.
+- Commit the new and changed files in `data/entries/`, `data/projects/` and `data/backfill.json` with the message `Backfill <year> <category>: N entries`. Pull with rebase first, then push to `main`.
+
+## 5. Report
+
+Finish with a short message: the cell worked on, how many entries were added, how many setbacks among them, and the cell's new status. If every cell is `done`, say that the backfill is complete and change nothing.

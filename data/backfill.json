@@ -1,0 +1,677 @@
+{
+ "_note": "Backfill checklist. Each cell is one year in one category. status: todo, partial or done. The backfill run picks the first todo or partial cell, newest year first, and records how many entries it added.",
+ "cells": [
+  {
+   "year": 2026,
+   "category": "health",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2026,
+   "category": "science",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2026,
+   "category": "climate",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2026,
+   "category": "energy",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2026,
+   "category": "weather",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2026,
+   "category": "nature",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2026,
+   "category": "food-water",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2026,
+   "category": "cities",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2026,
+   "category": "education",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2026,
+   "category": "accessibility",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2026,
+   "category": "public-services",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2026,
+   "category": "safety",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2025,
+   "category": "health",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2025,
+   "category": "science",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2025,
+   "category": "climate",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2025,
+   "category": "energy",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2025,
+   "category": "weather",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2025,
+   "category": "nature",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2025,
+   "category": "food-water",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2025,
+   "category": "cities",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2025,
+   "category": "education",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2025,
+   "category": "accessibility",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2025,
+   "category": "public-services",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2025,
+   "category": "safety",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2024,
+   "category": "health",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2024,
+   "category": "science",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2024,
+   "category": "climate",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2024,
+   "category": "energy",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2024,
+   "category": "weather",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2024,
+   "category": "nature",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2024,
+   "category": "food-water",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2024,
+   "category": "cities",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2024,
+   "category": "education",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2024,
+   "category": "accessibility",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2024,
+   "category": "public-services",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2024,
+   "category": "safety",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2023,
+   "category": "health",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2023,
+   "category": "science",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2023,
+   "category": "climate",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2023,
+   "category": "energy",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2023,
+   "category": "weather",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2023,
+   "category": "nature",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2023,
+   "category": "food-water",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2023,
+   "category": "cities",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2023,
+   "category": "education",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2023,
+   "category": "accessibility",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2023,
+   "category": "public-services",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2023,
+   "category": "safety",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2022,
+   "category": "health",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2022,
+   "category": "science",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2022,
+   "category": "climate",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2022,
+   "category": "energy",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2022,
+   "category": "weather",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2022,
+   "category": "nature",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2022,
+   "category": "food-water",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2022,
+   "category": "cities",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2022,
+   "category": "education",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2022,
+   "category": "accessibility",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2022,
+   "category": "public-services",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2022,
+   "category": "safety",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2021,
+   "category": "health",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2021,
+   "category": "science",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2021,
+   "category": "climate",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2021,
+   "category": "energy",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2021,
+   "category": "weather",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2021,
+   "category": "nature",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2021,
+   "category": "food-water",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2021,
+   "category": "cities",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2021,
+   "category": "education",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2021,
+   "category": "accessibility",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2021,
+   "category": "public-services",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2021,
+   "category": "safety",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2020,
+   "category": "health",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2020,
+   "category": "science",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2020,
+   "category": "climate",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2020,
+   "category": "energy",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2020,
+   "category": "weather",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2020,
+   "category": "nature",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2020,
+   "category": "food-water",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2020,
+   "category": "cities",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2020,
+   "category": "education",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2020,
+   "category": "accessibility",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2020,
+   "category": "public-services",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  },
+  {
+   "year": 2020,
+   "category": "safety",
+   "status": "todo",
+   "added": 0,
+   "last_run": null,
+   "notes": ""
+  }
+ ]
+}

@@ -9,12 +9,15 @@ Most coverage of AI focuses on harms. This site exists to record the measurable 
 | Path | What it is |
 | --- | --- |
 | `data/entries/*.json` | One file per entry. The site is built from these. |
-| `data/taxonomy.json` | Categories, rating scales and organization types. The single source of truth for allowed values. |
+| `data/projects/*.json` | One small record per project: name, one-line description, status. Every entry belongs to a project. |
+| `data/taxonomy.json` | Categories, rating scales, outcomes, project statuses and organization types. The single source of truth for allowed values. |
+| `data/backfill.json` | The year-by-category checklist for adding past results (2020 onward). |
 | `data/site.json` | Site name, tagline, base URL, custom domain, repo URL. |
 | `build.py` | Validates entries and builds the site into `_site/`. Standard library only. |
 | `static/` | `style.css` and `app.js`, copied into the built site. |
 | `prompts/collector.md` | Instructions for the nightly research run. |
 | `prompts/digest.md` | Instructions for the twice-monthly roundup. |
+| `prompts/backfill.md` | Instructions for adding past results, one year and category per run. |
 | `.github/workflows/deploy.yml` | Builds and publishes to GitHub Pages on every push to `main`. |
 
 ## Commands
@@ -33,11 +36,12 @@ File name: `data/entries/<id>.json`, where `id` is `YYYY-MM-DD-short-slug` using
 | `date` | When the result was published or announced (`YYYY-MM-DD`), not when you found it. |
 | `added` | The day the entry was added to the site. |
 | `title` | `<Short plain description>: <Project or organization name>`. Under 90 characters. |
-| `project` | A stable slug for the project or program (e.g. `google-flood-hub`). Reuse it for later updates on the same project. |
+| `project` | The slug of a file in `data/projects/` (e.g. `google-flood-hub`). Reuse it for every later result on the same project; create the project file first if it is new. |
 | `category` | One id from `taxonomy.json`, chosen by where the benefit lands (see Categories). |
 | `regions` | Countries or regions where it happened or applies; `Global` if worldwide. |
 | `org_types` | Values from `taxonomy.json` `org_types`. |
 | `maturity`, `significance`, `evidence` | Ids from `taxonomy.json` (see Ratings). |
+| `outcome` | `advance`, `mixed` or `setback` (see Outcomes). |
 | `significance_reason` | Under 12 words: why this significance level. |
 | `who` | The organizations involved, one sentence. |
 | `in_short` | One or two sentences for a general reader: what changes for people or the planet. No jargon, no acronyms, no numbers beyond one simple comparison. |
@@ -47,6 +51,22 @@ File name: `data/entries/<id>.json`, where `id` is `YYYY-MM-DD-short-slug` using
 | `sources` | List of `{title, url, kind}`; `kind` is `primary` (paper, agency or organization page) or `independent` (coverage or evaluation by someone else). Primary first. |
 | `updates` | Optional. The `id` of an earlier entry this one follows up. |
 | `corrections` | Optional. List of `{date, note}` when a published entry is fixed. Never silently change a published number. |
+
+## Project records
+
+File name: `data/projects/<id>.json`. Fields: `id` (same as file name), `name` (how people know it, e.g. "Google Flood Hub"), `description` (one plain sentence on what it is), `status` (`active`, `paused`, `ended` or `replaced`). When status is not `active`, also set `status_date` (`YYYY-MM-DD`) and `status_note` (one sentence on what happened, e.g. "Withdrawn after a validation study found it missed most cases."). A project is a specific system, program or deployment, not a company: "Google Flood Hub", not "Google".
+
+There are no project pages: filtering the feed to one project shows its whole history, with the project's description and status above it.
+
+## Outcomes
+
+- `advance`: the result moves the work forward. Most entries.
+- `mixed`: some outcomes improved and others did not (for example, better detection but no change in patient outcomes).
+- `setback`: a failed or null trial, a rollout reversed or ended, harm or bias found in use, or results that did not hold up when repeated.
+
+A setback gets an entry only when the project is already on the site, or was used or promoted widely enough that readers would reasonably assume it works. This is a record of AI's real-world results, not a list of every failed product. When a setback ends a project, also update the project's `status`.
+
+A setback is not a correction. A correction fixes a mistake on this site; a setback records something that happened in the world.
 
 ## What qualifies
 
@@ -80,10 +100,10 @@ The three ratings are independent. A lab result can be Major; a nationwide rollo
 - `in-use`: routine use by at least one real operator.
 - `at-scale`: many sites, a national program, or millions of people.
 
-**Significance** (size of the step in its field, compared with the best existing approach, not with doing nothing):
-- `major`: a step change, or something newly possible. Example: AlphaFold Kinome, a free multi-species map that narrows candidates far better than lab screens.
-- `moderate`: a clear, measured improvement in a specific setting. Example: ECMWF's AI sub-seasonal model matching its physics model at about 1/200 of the energy.
-- `minor`: a small or local gain, or confirmation of an earlier result.
+**Significance** (how much the result changes what is known or done in its field, in either direction, compared with the best existing approach, not with doing nothing):
+- `major`: a step change, or something newly possible. Example: AlphaFold Kinome, a free multi-species map that narrows candidates far better than lab screens. A setback is major when it overturns something widely relied on.
+- `moderate`: a clear, measured change in a specific setting. Example: ECMWF's AI sub-seasonal model matching its physics model at about 1/200 of the energy.
+- `minor`: a small or local change, or confirmation of an earlier result.
 
 Most entries are `moderate`. Use `major` rarely, and never for a result that only matches existing methods.
 
@@ -95,6 +115,12 @@ Most entries are `moderate`. Use `major` rarely, and never for a result that onl
 ## Categories
 
 One category per entry, by where the benefit lands. Drug discovery goes to Health even at the lab stage; a general research tool with no single downstream area goes to Science & discovery. See `data/taxonomy.json` for the list and boundary rules.
+
+## Past results (backfill)
+
+The site covers results from January 2020 onward. Past results are added by the backfill run (`prompts/backfill.md`), working through `data/backfill.json` newest year first. The bar for past results is higher than for new ones: a peer-reviewed or independent result, a deployment with measured outcomes, or an approval that was the first of its kind. Routine regulatory clearances are left out. Rate each past entry as things stood on its `date`; later progress goes in later entries on the same project.
+
+The RSS feed only carries entries whose `date` is within 60 days of their `added` date, so past results never flood subscribers.
 
 ## Don'ts
 

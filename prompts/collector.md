@@ -5,7 +5,7 @@ You are adding new entries to For Better AI, a public feed of real-world results
 ## 1. Know what is already there
 
 - Run `python3 build.py --check` to confirm the repository is valid before you change anything.
-- List every entry in `data/entries/`: its `id`, `date`, `project`, `title` and source URLs. You will use this to avoid duplicates.
+- List every entry in `data/entries/` (its `id`, `date`, `project`, `title` and source URLs) and every project in `data/projects/`. You will use these to avoid duplicates and to reuse existing projects.
 - The search window starts 3 days before the newest `added` date (to catch late coverage) and ends today. If there are no entries, use the last 7 days.
 
 ## 2. Search
@@ -18,7 +18,7 @@ Good queries name a kind of result, not just a topic: "randomized trial AI", "de
 
 ## 3. Choose
 
-Keep only items that qualify under `CLAUDE.md` ("What qualifies") and whose result falls inside the window. Then drop:
+Keep only items that qualify under `CLAUDE.md` ("What qualifies" and "Outcomes") and whose result falls inside the window. Look for setbacks too: failed or null trials, withdrawn or reversed rollouts, and harm found in use, for projects on the site or widely used or promoted. Then drop:
 
 - anything whose project and result already have an entry (same project, same result or same source URL); a material new result on a covered project becomes a new entry with `updates` set;
 - anything you cannot verify from a page you can open;
@@ -28,16 +28,16 @@ There is no quota. Zero entries is a normal outcome on a quiet night. Never lowe
 
 ## 4. Verify and write
 
-For each item: open the primary source and, when one exists, an independent report. Every number must appear on a page you opened. Rate maturity, significance and evidence with the rubric in `CLAUDE.md`. Write the entry as `data/entries/<id>.json` with `added` set to today.
+For each item: open the primary source and, when one exists, an independent report. Every number must appear on a page you opened. Set the outcome and rate maturity, significance and evidence with the rubric in `CLAUDE.md`. Reuse the existing project when there is one; otherwise create `data/projects/<id>.json` first. If a setback ends or pauses a project, update that project's status, date and note. Write the entry as `data/entries/<id>.json` with `added` set to today.
 
 Before committing, reread each new entry against its sources once: numbers, names, dates, and whether the ratings follow the rubric.
 
 ## 5. Publish
 
 - Run `python3 build.py --check`. Fix every problem it reports.
-- Commit only the new or corrected files in `data/entries/`, with the message `Add N entries (YYYY-MM-DD)`, and push to `main`. Pushing publishes the site.
+- Commit only new or changed files in `data/entries/` and `data/projects/`, with the message `Add N entries (YYYY-MM-DD)`. Pull with rebase first (another run may have pushed), then push to `main`. Pushing publishes the site.
 - If nothing qualified, commit nothing.
 
 ## 6. Report
 
-Finish with a short message: how many entries were added, and for each its title and the three ratings. If none were added, say so in one line and name the closest near-miss and why it was left out.
+Finish with a short message: how many entries were added, and for each its title, outcome and three ratings. If none were added, say so in one line and name the closest near-miss and why it was left out.

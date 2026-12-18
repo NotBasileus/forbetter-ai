@@ -5,6 +5,7 @@ Usage:
   python3 build.py           validate, then build into _site/
   python3 build.py --check   validate only (exit 1 on any problem)
   python3 build.py --out DIR build into DIR instead of _site/
+  python3 build.py --entries DIR  read entries from DIR (for testing)
 
 Standard library only, so it runs anywhere Python 3.9+ does.
 """
@@ -18,21 +19,23 @@ import shutil
 import sys
 from email.utils import format_datetime
 from pathlib import Path
+from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
-ENTRIES_DIR = DATA / "entries"
 STATIC = ROOT / "static"
 
 REQUIRED = [
     "id", "date", "added", "title", "project", "category", "regions", "org_types",
-    "maturity", "significance", "significance_reason", "evidence", "who",
+    "maturity", "significance", "significance_reason", "evidence", "outcome", "who",
     "in_short", "impact", "caveats", "in_detail", "sources",
 ]
 TEXT_LIMITS = {"title": 90, "significance_reason": 90, "in_short": 400, "impact": 500, "caveats": 450, "in_detail": 900, "who": 300}
 ID_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-[a-z0-9]+(?:-[a-z0-9]+)*$")
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+FIRST_PAGE = 20          # entries written into index.html for first paint and no-JS readers
+RSS_FRESH_DAYS = 60      # past results added later stay out of the feed
 
 
 def esc(s):
@@ -53,77 +56,99 @@ def nice_date(s):
     return f"{d.strftime('%B')} {d.day}, {d.year}"
 
 
+def by_id(items):
+    return {x["id"]: x for x in items}
+
+
 # ---------------------------------------------------------------- validation
 
-def validate(entries, tax):
+def validate_projects(projects, tax):
+    errors = []
+    statuses = {s["id"] for s in tax["project_statuses"]}
+    for path, p in projects:
+        w = f"projects/{path.name}"
+        if p.get("id") != path.stem or not SLUG_RE.match(str(p.get("id", ""))):
+            errors.append(f"{w}: id must match the file name and be a lowercase slug")
+        for k in ("name", "description", "status"):
+            if not p.get(k):
+                errors.append(f"{w}: missing '{k}'")
+        if p.get("status") not in statuses:
+            errors.append(f"{w}: unknown status '{p.get('status')}'")
+        if p.get("status") and p.get("status") != "active":
+            if not DATE_RE.match(str(p.get("status_date", ""))) or not p.get("status_note"):
+                errors.append(f"{w}: a status other than active needs status_date and status_note")
+    return errors
+
+
+def validate(entries, projects, tax):
     errors = []
     cats = {c["id"] for c in tax["categories"]}
     mats = {m["id"] for m in tax["maturity"]}
     sigs = {s["id"] for s in tax["significance"]}
     evs = {e["id"] for e in tax["evidence"]}
+    outs = {o["id"] for o in tax["outcomes"]}
     orgs = set(tax["org_types"])
+    pids = {p.get("id") for _, p in projects}
     ids = {}
     today = dt.date.today()
 
     for path, e in entries:
-        where = path.name
+        w = path.name
         for k in REQUIRED:
             if k not in e or e[k] in ("", None, []):
-                errors.append(f"{where}: missing '{k}'")
+                errors.append(f"{w}: missing '{k}'")
         eid = e.get("id", "")
         if eid != path.stem:
-            errors.append(f"{where}: id '{eid}' must match the file name")
+            errors.append(f"{w}: id '{eid}' must match the file name")
         if not ID_RE.match(eid or ""):
-            errors.append(f"{where}: id must look like YYYY-MM-DD-short-slug")
+            errors.append(f"{w}: id must look like YYYY-MM-DD-short-slug")
         if eid in ids:
-            errors.append(f"{where}: duplicate id (also in {ids[eid]})")
-        ids[eid] = where
+            errors.append(f"{w}: duplicate id (also in {ids[eid]})")
+        ids[eid] = w
         for k in ("date", "added"):
-            v = e.get(k, "")
-            if not DATE_RE.match(str(v)):
-                errors.append(f"{where}: '{k}' must be YYYY-MM-DD")
+            v = str(e.get(k, ""))
+            if not DATE_RE.match(v):
+                errors.append(f"{w}: '{k}' must be YYYY-MM-DD")
                 continue
             try:
-                d = parse_date(v)
-                if d > today + dt.timedelta(days=1):
-                    errors.append(f"{where}: '{k}' is in the future")
+                if parse_date(v) > today + dt.timedelta(days=1):
+                    errors.append(f"{w}: '{k}' is in the future")
             except ValueError:
-                errors.append(f"{where}: '{k}' is not a real date")
-        if DATE_RE.match(str(e.get("date", ""))) and eid[:10] != e.get("date"):
-            errors.append(f"{where}: id must start with the entry's date")
-        if not SLUG_RE.match(str(e.get("project", ""))):
-            errors.append(f"{where}: 'project' must be a lowercase slug")
-        if e.get("category") not in cats:
-            errors.append(f"{where}: unknown category '{e.get('category')}'")
-        if e.get("maturity") not in mats:
-            errors.append(f"{where}: unknown maturity '{e.get('maturity')}'")
-        if e.get("significance") not in sigs:
-            errors.append(f"{where}: unknown significance '{e.get('significance')}'")
-        if e.get("evidence") not in evs:
-            errors.append(f"{where}: unknown evidence '{e.get('evidence')}'")
-        for o in e.get("org_types", []):
+                errors.append(f"{w}: '{k}' is not a real date")
+        if DATE_RE.match(str(e.get("date", ""))):
+            if eid[:10] != e.get("date"):
+                errors.append(f"{w}: id must start with the entry's date")
+            if e["date"] < "2020-01-01":
+                errors.append(f"{w}: the site covers results from 2020 onward")
+        if e.get("project") not in pids:
+            errors.append(f"{w}: project '{e.get('project')}' has no file in data/projects/")
+        for key, allowed, label in (("category", cats, "category"), ("maturity", mats, "maturity"),
+                                    ("significance", sigs, "significance"), ("evidence", evs, "evidence"),
+                                    ("outcome", outs, "outcome")):
+            if e.get(key) not in allowed:
+                errors.append(f"{w}: unknown {label} '{e.get(key)}'")
+        for o in e.get("org_types", []) or []:
             if o not in orgs:
-                errors.append(f"{where}: unknown org_type '{o}'")
+                errors.append(f"{w}: unknown org_type '{o}'")
         if not isinstance(e.get("regions", []), list):
-            errors.append(f"{where}: 'regions' must be a list")
+            errors.append(f"{w}: 'regions' must be a list")
         for k, limit in TEXT_LIMITS.items():
             if len(str(e.get(k, ""))) > limit:
-                errors.append(f"{where}: '{k}' is longer than {limit} characters")
+                errors.append(f"{w}: '{k}' is longer than {limit} characters")
         srcs = e.get("sources", [])
         if not isinstance(srcs, list) or not srcs:
-            errors.append(f"{where}: needs at least one source")
+            errors.append(f"{w}: needs at least one source")
         else:
             for i, s in enumerate(srcs):
                 if not str(s.get("url", "")).startswith(("https://", "http://")):
-                    errors.append(f"{where}: source {i + 1} needs an http(s) url")
+                    errors.append(f"{w}: source {i + 1} needs an http(s) url")
                 if not s.get("title"):
-                    errors.append(f"{where}: source {i + 1} needs a title")
+                    errors.append(f"{w}: source {i + 1} needs a title")
                 if s.get("kind") not in ("primary", "independent"):
-                    errors.append(f"{where}: source {i + 1} kind must be 'primary' or 'independent'")
+                    errors.append(f"{w}: source {i + 1} kind must be 'primary' or 'independent'")
         for c in e.get("corrections", []) or []:
             if not DATE_RE.match(str(c.get("date", ""))) or not c.get("note"):
-                errors.append(f"{where}: each correction needs a date and a note")
-
+                errors.append(f"{w}: each correction needs a date and a note")
     for path, e in entries:
         up = e.get("updates")
         if up and up not in ids:
@@ -131,7 +156,7 @@ def validate(entries, tax):
     return errors
 
 
-# ---------------------------------------------------------------- rendering
+# ---------------------------------------------------------------- shared markup
 
 def page(site, title, body, root="", description=None, scripts=""):
     desc = esc(description or site["tagline"])
@@ -141,7 +166,7 @@ def page(site, title, body, root="", description=None, scripts=""):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
-<meta name="claude:search" content="A public feed of real-world results from AI that helps people and the planet. Each result is rated for maturity, significance and strength of evidence, with links to its sources. Filter by category, stage or evidence, or follow by RSS.">
+<meta name="claude:search" content="A public feed of real-world results from AI that helps people and the planet, including setbacks. Every result is rated for maturity, significance and strength of evidence, links to its sources, and can be filtered by any field, with a timeline of results by month.">
 <meta name="description" content="{desc}">
 <link rel="alternate" type="application/rss+xml" title="{esc(site['name'])}" href="{root}feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -149,18 +174,19 @@ def page(site, title, body, root="", description=None, scripts=""):
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{root}static/style.css">
 </head>
-<body>
+<body data-root="{root}">
 <header class="top band">
   <a class="mark" href="{root}index.html"><span class="roundel" aria-hidden="true"></span>{esc(site['name'])}</a>
   <nav aria-label="Site">
     <a href="{root}index.html">Results</a>
     <a href="{root}about.html">How it works</a>
+    <a href="{root}archive.html">Archive</a>
     <a href="{root}feed.xml">RSS</a>
   </nav>
 </header>
 {body}
 <footer class="foot band">
-  <p><strong>{esc(site['name'])}</strong> records measurable good done with AI, with honest ratings and links to every source.</p>
+  <p><strong>{esc(site['name'])}</strong> records measurable results from AI used for good, setbacks included, with honest ratings and links to every source.</p>
   <p>Entries are researched and written by Claude, an AI model from Anthropic, which checks each number against the linked source. <a href="{root}about.html#corrections">How to report a mistake</a>.</p>
   <p><a href="{root}feed.xml">RSS feed</a> <a href="{root}entries.json">All entries as JSON</a></p>
 </footer>
@@ -170,150 +196,160 @@ def page(site, title, body, root="", description=None, scripts=""):
 """
 
 
-def lookup(tax, key):
-    return {x["id"]: x for x in tax[key]}
+def flink(root, field, value, text, cls="", title=None):
+    t = f' title="{esc(title)}"' if title else ""
+    return (f'<a class="f {cls}" href="{root}index.html?{field}={quote(str(value))}" '
+            f'data-f="{field}" data-v="{esc(value)}"{t}>{text}</a>')
 
 
-def rating_row(e, tax):
+def rating_row(e, tax, root):
     mats = tax["maturity"]
     idx = [m["id"] for m in mats].index(e["maturity"])
     pips = "".join(f'<i class="{"on" if i <= idx else ""}"></i>' for i in range(len(mats)))
     m = mats[idx]
-    s = lookup(tax, "significance")[e["significance"]]
-    ev_list = tax["evidence"]
-    ev_idx = [x["id"] for x in ev_list].index(e["evidence"])
-    ev = ev_list[ev_idx]
-    bars = "".join(f'<i class="{"on" if i < len(ev_list) - ev_idx else ""}"></i>' for i in range(len(ev_list)))
+    s = by_id(tax["significance"])[e["significance"]]
+    evl = tax["evidence"]
+    ei = [x["id"] for x in evl].index(e["evidence"])
+    bars = "".join(f'<i class="{"on" if i < len(evl) - ei else ""}"></i>' for i in range(len(evl)))
+    o = by_id(tax["outcomes"])[e["outcome"]]
+    out = "" if e["outcome"] == "advance" else flink(root, "outcome", o["id"], esc(o["name"]), f"out out-{o['id']}", o["meaning"])
     return (
-        f'<div class="rate">'
-        f'<span class="mat" title="Maturity: {esc(m["meaning"])}"><span class="pips" aria-hidden="true">{pips}</span>{esc(m["name"])}</span>'
-        f'<span class="sig sig-{esc(s["id"])}" title="Significance: {esc(s["meaning"])}">{esc(s["name"])} significance</span>'
-        f'<span class="ev" title="Evidence: {esc(ev["meaning"])}"><span class="bars" aria-hidden="true">{bars}</span>{esc(ev["name"])}</span>'
-        f'</div>'
+        '<div class="rate">' + out
+        + flink(root, "m", m["id"], f'<span class="pips" aria-hidden="true">{pips}</span>{esc(m["name"])}', "mat", f"Maturity: {m['meaning']}")
+        + flink(root, "sig", s["id"], f'{esc(s["name"])} significance', f"sig sig-{s['id']}", f"Significance: {s['meaning']}")
+        + flink(root, "ev", evl[ei]["id"], f'<span class="bars" aria-hidden="true">{bars}</span>{esc(evl[ei]["name"])}', "ev", f"Evidence: {evl[ei]['meaning']}")
+        + "</div>"
     )
 
 
-def sources_list(e):
-    items = []
-    for s in e["sources"]:
-        kind = "primary source" if s["kind"] == "primary" else "independent"
-        items.append(f'<li><a href="{esc(s["url"])}" rel="noopener">{esc(s["title"])}</a> <span class="kind">{kind}</span></li>')
-    return '<ul class="src">' + "".join(items) + "</ul>"
-
-
-def detail_block(e, tax, by_id, root):
-    sig = lookup(tax, "significance")[e["significance"]]
-    extra = ""
-    if e.get("updates") and e["updates"] in by_id:
-        u = by_id[e["updates"]]
-        extra += f'<dt>Follows</dt><dd><a href="{root}entry/{esc(u["id"])}.html">{esc(u["title"])}</a> ({nice_date(u["date"])})</dd>'
-    if e.get("corrections"):
-        notes = "".join(f"<li>{nice_date(c['date'])}: {esc(c['note'])}</li>" for c in e["corrections"])
-        extra += f"<dt>Corrections</dt><dd><ul>{notes}</ul></dd>"
+def card(e, tax, projects, root):
+    """One entry in the feed. static/app.js renders the same markup; keep them in step."""
+    cat = by_id(tax["categories"])[e["category"]]
+    proj = projects[e["project"]]
+    where = " ".join(flink(root, "region", r, esc(r)) for r in e["regions"])
+    n = len(e["sources"])
     return (
-        f'<dl class="more">'
-        f'<dt>In detail</dt><dd>{esc(e["in_detail"])}</dd>'
-        f'<dt>Who</dt><dd>{esc(e["who"])}</dd>'
-        f'<dt>Why {esc(sig["name"].lower())}</dt><dd>{esc(e["significance_reason"])}.</dd>'
-        f'<dt>Where</dt><dd>{esc(", ".join(e["regions"]))}</dd>'
-        f'{extra}'
-        f'<dt>Sources</dt><dd>{sources_list(e)}</dd>'
-        f'</dl>'
-    )
-
-
-def entry_article(e, tax, by_id, root, full=False, heading="h2"):
-    cat = lookup(tax, "categories")[e["category"]]
-    link = f'{root}entry/{esc(e["id"])}.html'
-    title = esc(e["title"]) if full else f'<a href="{link}">{esc(e["title"])}</a>'
-    more = detail_block(e, tax, by_id, root)
-    more = more if full else f"<details><summary>More detail and sources</summary>{more}</details>"
-    return (
-        f'<article class="entry">'
-        f'<p class="meta"><span class="cat">{esc(cat["name"])}</span> <time datetime="{esc(e["date"])}">{nice_date(e["date"])}</time></p>'
-        f'<{heading}>{title}</{heading}>'
-        f'{rating_row(e, tax)}'
+        f'<li class="item o-{esc(e["outcome"])}"><article class="entry">'
+        f'<p class="meta">{flink(root, "cat", cat["id"], esc(cat["name"]), "cat")}'
+        f'{flink(root, "project", proj["id"], esc(proj["name"]), "proj")}'
+        f'<time datetime="{esc(e["date"])}">{nice_date(e["date"])}</time></p>'
+        f'<h2><a href="{root}entry/{esc(e["id"])}.html">{esc(e["title"])}</a></h2>'
+        f'{rating_row(e, tax, root)}'
         f'<p class="short">{esc(e["in_short"])}</p>'
         f'<dl class="facts"><dt>Impact</dt><dd>{esc(e["impact"])}</dd><dt>Caveats</dt><dd>{esc(e["caveats"])}</dd></dl>'
-        f'{more}'
-        f'</article>'
+        f'<p class="foot-row"><a class="more" href="{root}entry/{esc(e["id"])}.html">Details and {n} source{"s" if n != 1 else ""}</a>'
+        f'<span class="where">{where}</span></p>'
+        f'</article></li>'
     )
 
 
-def search_text(e, tax):
-    cat = lookup(tax, "categories")[e["category"]]["name"]
-    parts = [e["title"], e["who"], e["in_short"], e["impact"], cat, " ".join(e["regions"])]
-    return " ".join(parts).lower()
+# ---------------------------------------------------------------- pages
 
-
-def build_index(site, tax, entries, by_id):
-    counts = {m["id"]: 0 for m in tax["maturity"]}
-    cat_counts = {c["id"]: 0 for c in tax["categories"]}
-    for e in entries:
-        counts[e["maturity"]] += 1
-        cat_counts[e["category"]] += 1
-
+def build_index(site, tax, entries, projects):
     stops = "".join(
-        f'<button class="stop{" zero" if counts[m["id"]] == 0 else ""}" type="button" data-m="{esc(m["id"])}" aria-pressed="false" id="stop-{esc(m["id"])}">'
-        f'<span class="dot" aria-hidden="true"></span><span class="n">{counts[m["id"]]}</span>'
+        f'<button class="stop" type="button" data-m="{esc(m["id"])}" aria-pressed="false" id="stop-{esc(m["id"])}">'
+        f'<span class="dot" aria-hidden="true"></span><span class="n">{sum(1 for e in entries if e["maturity"] == m["id"]):,}</span>'
         f'<span class="nm">{esc(m["name"])}</span><span class="mn">{esc(m["meaning"])}</span></button>'
         for m in tax["maturity"]
     )
-    chips = [f'<button class="chip" type="button" data-cat="" aria-pressed="true" id="cat-all">All <span>{len(entries)}</span></button>']
-    for c in tax["categories"]:
-        if cat_counts[c["id"]]:
-            chips.append(
-                f'<button class="chip" type="button" data-cat="{esc(c["id"])}" aria-pressed="false" id="cat-{esc(c["id"])}">'
-                f'{esc(c["name"])} <span>{cat_counts[c["id"]]}</span></button>'
-            )
-    sig_opts = "".join(f'<option value="{esc(s["id"])}">{esc(s["name"])}</option>' for s in tax["significance"])
-    ev_opts = "".join(f'<option value="{esc(x["id"])}">{esc(x["name"])}</option>' for x in tax["evidence"])
 
-    items = "".join(
-        f'<li class="item" data-cat="{esc(e["category"])}" data-m="{esc(e["maturity"])}" data-sig="{esc(e["significance"])}" '
-        f'data-ev="{esc(e["evidence"])}" data-text="{esc(search_text(e, tax))}">{entry_article(e, tax, by_id, "")}</li>'
-        for e in entries
-    )
-    newest = nice_date(entries[0]["date"]) if entries else "none yet"
+    def select(fid, label, options):
+        opts = "".join(f'<option value="{esc(v)}">{esc(t)}</option>' for v, t in options)
+        return f'<label for="f-{fid}">{label}<select id="f-{fid}" data-f="{fid}"><option value="">All</option>{opts}</select></label>'
+
+    used_projects = sorted({e["project"] for e in entries}, key=lambda p: projects[p]["name"].lower())
+    regions = sorted({r for e in entries for r in e["regions"]})
+    orgs = [o for o in tax["org_types"] if any(o in e["org_types"] for e in entries)]
+    months = sorted({e["date"][:7] for e in entries})
+    month_opts = [(mo, dt.date.fromisoformat(mo + "-01").strftime("%b %Y")) for mo in months]
+    selects = "".join([
+        select("cat", "Category", [(c["id"], c["name"]) for c in tax["categories"]]),
+        select("project", "Project", [(p, projects[p]["name"]) for p in used_projects]),
+        select("m", "Maturity", [(m["id"], m["name"]) for m in tax["maturity"]]),
+        select("sig", "Significance", [(s["id"], s["name"]) for s in tax["significance"]]),
+        select("ev", "Evidence", [(x["id"], x["name"]) for x in tax["evidence"]]),
+        select("outcome", "Outcome", [(o["id"], o["name"]) for o in tax["outcomes"]]),
+        select("region", "Region", [(r, r) for r in regions]),
+        select("org", "Organization type", [(o, o[0].upper() + o[1:]) for o in orgs]),
+        select("from", "From", month_opts),
+        select("to", "To", month_opts),
+    ])
+    first = "".join(card(e, tax, projects, "") for e in entries[:FIRST_PAGE])
     n = len(entries)
+    setbacks = sum(1 for e in entries if e["outcome"] == "setback")
+    newest = nice_date(entries[0]["date"]) if entries else "none yet"
     body = f"""<main id="main">
 <section class="hero band">
   <h1>What AI is making better, with the evidence</h1>
-  <p class="lede">{esc(site['tagline'])}</p>
-  <div class="line" role="group" aria-label="Filter by how far along a result is">
+  <p class="lede">{esc(site['tagline'])} Setbacks are recorded too.</p>
+  <div class="line" role="group" aria-label="Filter by maturity">
     <span class="bend" aria-hidden="true"></span>
     {stops}
   </div>
-  <p class="note">{n} result{'s' if n != 1 else ''} so far, newest from {newest}. Pick a stop on the line to see only results at that stage.</p>
+  <p class="note"><span id="hero-note">{n:,} results so far, newest from {newest}{f', including {setbacks:,} setbacks' if setbacks else ''}.</span> Pick a stop on the line to see only results at that stage.</p>
 </section>
-<section class="tools band" aria-label="Filters">
-  <div class="cats scroll" role="group" aria-label="Category">{''.join(chips)}</div>
-  <div class="row">
-    <label for="q">Search<input id="q" type="search" placeholder="Search results" autocomplete="off"></label>
-    <label for="sig">Significance<select id="sig"><option value="">Any</option>{sig_opts}</select></label>
-    <label for="ev">Evidence<select id="ev"><option value="">Any</option>{ev_opts}</select></label>
+<section class="tools band" id="tools" aria-label="Filters">
+  <div class="chart-wrap">
+    <h2 class="chart-title">Results by month</h2>
+    <svg id="chart" role="img" aria-label="Results by month" height="150"></svg>
+    <p class="chart-key"><span class="k up"></span>Advances and mixed results above the line <span class="k down"></span>Setbacks below. Select a month to show only that month.</p>
   </div>
-  <p class="status"><span id="count" aria-live="polite">Showing all {n} results</span> <button type="button" id="clear" class="link" hidden>Clear filters</button></p>
+  <div class="row">
+    <label for="q" class="search">Search<input id="q" type="search" placeholder="Search titles and summaries" autocomplete="off"></label>
+    {selects}
+  </div>
+  <div class="active" id="active" aria-label="Active filters"></div>
+  <p class="status"><span id="count" aria-live="polite">Showing the latest {min(n, FIRST_PAGE)} of {n:,} results</span> <button type="button" id="clear" class="link" hidden>Clear all filters</button></p>
 </section>
 <section class="feed band" aria-label="Results">
-  <ol class="list">{items}</ol>
-  <p class="empty" id="empty" hidden>No results match these filters. <button type="button" class="link" id="clear2">Clear filters</button></p>
+  <div class="pnote" id="pnote" hidden></div>
+  <ol class="list" id="list">{first}</ol>
+  <p class="empty" id="empty" hidden>No results match these filters. <button type="button" class="link" id="clear2">Clear all filters</button></p>
+  <p class="more-wrap"><button type="button" id="more" class="btn" hidden>Show more results</button></p>
 </section>
 </main>"""
     return page(site, site["name"], body, root="", scripts='<script src="static/app.js"></script>')
 
 
-def build_entry_page(site, tax, e, entries, by_id):
+def build_entry_page(site, tax, e, entries, projects):
     root = "../"
-    related = [x for x in entries if x["project"] == e["project"] and x["id"] != e["id"]]
-    rel = ""
-    if related:
-        lis = "".join(f'<li><a href="{root}entry/{esc(x["id"])}.html">{esc(x["title"])}</a> ({nice_date(x["date"])})</li>' for x in related)
-        rel = f'<section class="related"><h2>More on this project</h2><ul>{lis}</ul></section>'
+    proj = projects[e["project"]]
+    sig = by_id(tax["significance"])[e["significance"]]
+    same = [x for x in entries if x["project"] == e["project"]]
+    extra = ""
+    if e.get("updates"):
+        u = by_id(entries)[e["updates"]]
+        extra += f'<dt>Follows</dt><dd><a href="{root}entry/{esc(u["id"])}.html">{esc(u["title"])}</a> ({nice_date(u["date"])})</dd>'
+    if e.get("corrections"):
+        notes = "".join(f"<li>{nice_date(c['date'])}: {esc(c['note'])}</li>" for c in e["corrections"])
+        extra += f"<dt>Corrections</dt><dd><ul>{notes}</ul></dd>"
+    srcs = "".join(
+        f'<li><a href="{esc(s["url"])}" rel="noopener">{esc(s["title"])}</a> <span class="kind">{"primary source" if s["kind"] == "primary" else "independent"}</span></li>'
+        for s in e["sources"])
+    status = ""
+    if proj["status"] != "active":
+        st = by_id(tax["project_statuses"])[proj["status"]]
+        status = f' {esc(st["name"])} {nice_date(proj["status_date"])}: {esc(proj["status_note"])}'
+    orgs = " ".join(flink(root, "org", o, esc(o[0].upper() + o[1:])) for o in e["org_types"])
+    cat = by_id(tax["categories"])[e["category"]]
     body = f"""<main id="main" class="band single">
 <p class="back"><a href="{root}index.html">All results</a></p>
-{entry_article(e, tax, by_id, root, full=True, heading="h1")}
-{rel}
+<article class="entry o-{esc(e['outcome'])}">
+<p class="meta">{flink(root, "cat", cat["id"], esc(cat["name"]), "cat")}{flink(root, "project", proj["id"], esc(proj["name"]), "proj")}<time datetime="{esc(e['date'])}">{nice_date(e['date'])}</time></p>
+<h1>{esc(e['title'])}</h1>
+{rating_row(e, tax, root)}
+<p class="short">{esc(e['in_short'])}</p>
+<dl class="facts"><dt>Impact</dt><dd>{esc(e['impact'])}</dd><dt>Caveats</dt><dd>{esc(e['caveats'])}</dd></dl>
+<dl class="more">
+<dt>In detail</dt><dd>{esc(e['in_detail'])}</dd>
+<dt>Who</dt><dd>{esc(e['who'])} <span class="tags">{orgs}</span></dd>
+<dt>Why {esc(sig['name'].lower())}</dt><dd>{esc(e['significance_reason'])}.</dd>
+<dt>Where</dt><dd>{" ".join(flink(root, "region", r, esc(r)) for r in e["regions"])}</dd>
+<dt>Project</dt><dd>{esc(proj['description'])}{status} <a href="{root}index.html?project={quote(proj['id'])}">All {len(same)} result{"s" if len(same) != 1 else ""} for {esc(proj['name'])}</a></dd>
+{extra}
+<dt>Sources</dt><dd><ul class="src">{srcs}</ul></dd>
+</dl>
+</article>
 </main>"""
     return page(site, f'{e["title"]} | {site["name"]}', body, root=root, description=e["in_short"])
 
@@ -321,61 +357,85 @@ def build_entry_page(site, tax, e, entries, by_id):
 def build_about(site, tax):
     def table(key, head):
         rows = "".join(f'<tr><td>{esc(x["name"])}</td><td>{esc(x["meaning"])}</td></tr>' for x in tax[key])
-        return f'<table class="key"><thead><tr><th>{head}</th><th>Meaning</th></tr></thead><tbody>{rows}</tbody></table>'
+        return f'<div class="scroll"><table class="key"><thead><tr><th>{head}</th><th>Meaning</th></tr></thead><tbody>{rows}</tbody></table></div>'
 
     cats = "".join(f'<tr><td>{esc(c["name"])}</td><td>{esc(c["covers"])}</td></tr>' for c in tax["categories"])
+    repo = site.get("repo_url")
+    report = (f' Report a mistake by opening an issue at <a href="{esc(repo)}/issues">the project repository</a>.' if repo else "")
     body = f"""<main id="main" class="band prose">
 <h1>How it works</h1>
-<p class="lede">Every entry is a real-world result: a deployment, a trial, a study or an approval with a measured outcome. Each one says what happened, who did it, what changed, and how far to trust it.</p>
+<p class="lede">Every entry is a real-world result from January 2020 onward: a deployment, a trial, a study or an approval with a measured outcome. Each one says what happened, who did it, what changed, and how far to trust it.</p>
 
 <h2>What gets included</h2>
-<p>An entry needs a reported outcome: a new deployment or expansion, a trial or study result, a regulatory approval, or an independent evaluation. Funding rounds, partnerships, launches without results, predictions and market reports are left out. When a project already listed has a new result, it gets a new entry linked to the earlier one, and that includes results that disappoint.</p>
+<p>An entry needs a reported outcome: a new deployment or expansion, a trial or study result, a regulatory approval, or an independent evaluation. Funding rounds, partnerships, launches without results, predictions and market reports are left out. Past results meet a higher bar: peer-reviewed or independent results, deployments with measured outcomes, and approvals that were the first of their kind.</p>
+
+<h2>Setbacks are part of the record</h2>
+<p>When a project already listed, or one widely used or promoted, fails a trial, is withdrawn, or turns out to cause harm, it gets an entry marked as a setback. Filter by project to see its whole history, from first result to today, with its current status.</p>
+{table('outcomes', 'Outcome')}
 
 <h2>How each entry is rated</h2>
-<p>The three ratings are independent. A lab result can be a major step; a nationwide rollout can be a minor one. Significance assumes the reported result holds. Evidence says how far to trust it.</p>
-<div class="scroll">{table('maturity', 'Maturity')}</div>
-<div class="scroll">{table('significance', 'Significance')}</div>
-<div class="scroll">{table('evidence', 'Evidence')}</div>
+<p>The three ratings are independent. A lab result can be a major step; a nationwide rollout can be a minor one. Significance measures how much the result changes what is known or done, in either direction, assuming it holds. Evidence says how far to trust it. Each entry is rated as things stood on its date.</p>
+{table('maturity', 'Maturity')}
+{table('significance', 'Significance')}
+{table('evidence', 'Evidence')}
 
 <h2>Categories</h2>
 <p>Each entry gets one category, chosen by where the benefit lands.</p>
 <div class="scroll"><table class="key"><thead><tr><th>Category</th><th>Covers</th></tr></thead><tbody>{cats}</tbody></table></div>
 
 <h2>How entries are made</h2>
-<p>Each night, Claude, an AI model from Anthropic, searches for new results across these categories. It opens the original sources, keeps only results with a reported outcome, and checks every number against a linked page. Summaries are written in plain words for general readers, with a more detailed note for professionals. Figures reported only by the organization behind a project are rated self-reported.</p>
+<p>Each night, Claude, an AI model from Anthropic, searches for new results across these categories. It opens the original sources, keeps only results with a reported outcome, and checks every number against a linked page. A separate run works back through past results to 2020, one year and category at a time. Figures reported only by the organization behind a project are rated self-reported.</p>
 
 <h2 id="corrections">Corrections</h2>
-<p>Published entries are never quietly changed. When a number or rating is wrong, the entry is fixed and a dated correction note is added to it.{(' Report a mistake by opening an issue at <a href="' + esc(site['repo_url']) + '/issues">the project repository</a>.') if site.get('repo_url') else ''}</p>
+<p>Published entries are never quietly changed. When a number or rating is wrong, the entry is fixed and a dated correction note is added to it.{report}</p>
 
 <h2>Follow along</h2>
-<p>Subscribe with any feed reader using the <a href="feed.xml">RSS feed</a>, or download <a href="entries.json">all entries as JSON</a>.</p>
+<p>Subscribe with any feed reader using the <a href="feed.xml">RSS feed</a>, which carries new results only. Download <a href="entries.json">all entries as JSON</a>, or browse the <a href="archive.html">archive</a> by month.</p>
 </main>"""
     return page(site, f'How it works | {site["name"]}', body, root="")
 
 
+def build_archive(site, tax, entries, projects):
+    groups = {}
+    for e in entries:
+        groups.setdefault(e["date"][:7], []).append(e)
+    parts = []
+    for mo in sorted(groups, reverse=True):
+        label = dt.date.fromisoformat(mo + "-01").strftime("%B %Y")
+        outs = by_id(tax["outcomes"])
+
+        def tag(e):
+            return "" if e["outcome"] == "advance" else f' <span class="out-tag">{esc(outs[e["outcome"]]["name"])}</span>'
+        lis = "".join(f'<li><a href="entry/{esc(e["id"])}.html">{esc(e["title"])}</a>{tag(e)}</li>' for e in groups[mo])
+        parts.append(f'<h2 id="m-{mo}">{label}</h2><ul class="arch">{lis}</ul>')
+    body = f'<main id="main" class="band prose"><h1>Archive</h1><p class="lede">All {len(entries):,} results by month, newest first.</p>{"".join(parts)}</main>'
+    return page(site, f'Archive | {site["name"]}', body, root="")
+
+
 def build_feed(site, tax, entries):
     base = site["base_url"].rstrip("/")
-    cats = lookup(tax, "categories")
+    cats = by_id(tax["categories"])
+    fresh = [e for e in entries if (parse_date(e["added"]) - parse_date(e["date"])).days <= RSS_FRESH_DAYS]
     items = []
-    for e in sorted(entries, key=lambda x: (x["added"], x["date"]), reverse=True)[:50]:
+    for e in sorted(fresh, key=lambda x: (x["added"], x["date"]), reverse=True)[:50]:
         added = dt.datetime.combine(parse_date(e["added"]), dt.time(9, 0), tzinfo=dt.timezone.utc)
-        m = lookup(tax, "maturity")[e["maturity"]]["name"]
-        s = lookup(tax, "significance")[e["significance"]]["name"]
-        ev = lookup(tax, "evidence")[e["evidence"]]["name"]
+        m = by_id(tax["maturity"])[e["maturity"]]["name"]
+        s = by_id(tax["significance"])[e["significance"]]["name"]
+        ev = by_id(tax["evidence"])[e["evidence"]]["name"]
+        o = by_id(tax["outcomes"])[e["outcome"]]["name"]
         desc = (f"<p>{esc(e['in_short'])}</p><p><strong>Impact:</strong> {esc(e['impact'])}</p>"
                 f"<p><strong>Caveats:</strong> {esc(e['caveats'])}</p>"
-                f"<p>Maturity: {m}. Significance: {s}. Evidence: {ev}.</p>")
+                f"<p>Outcome: {o}. Maturity: {m}. Significance: {s}. Evidence: {ev}.</p>")
         url = f"{base}/entry/{e['id']}.html"
+        title = e["title"] if e["outcome"] == "advance" else f"{o}: {e['title']}"
         items.append(
             "<item>"
-            f"<title>{esc(e['title'])}</title>"
-            f"<link>{esc(url)}</link>"
+            f"<title>{esc(title)}</title><link>{esc(url)}</link>"
             f'<guid isPermaLink="true">{esc(url)}</guid>'
             f"<pubDate>{format_datetime(added)}</pubDate>"
             f"<category>{esc(cats[e['category']]['name'])}</category>"
             f"<description>{esc(desc)}</description>"
-            "</item>"
-        )
+            "</item>")
     now = format_datetime(dt.datetime.now(dt.timezone.utc))
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
@@ -390,49 +450,86 @@ def build_404(site):
     return page(site, f'Not found | {site["name"]}', body, root="/")
 
 
+# ---------------------------------------------------------------- data files for the browser
+
+SLIM = ["id", "date", "title", "project", "category", "regions", "org_types", "maturity",
+        "significance", "evidence", "outcome", "in_short", "impact", "caveats"]
+
+
+def write_data(out, tax, entries, projects):
+    d = out / "data"
+    d.mkdir()
+    years = {}
+    for e in entries:
+        row = {k: e[k] for k in SLIM}
+        row["n_src"] = len(e["sources"])
+        years.setdefault(e["date"][:4], []).append(row)
+    files = []
+    for y in sorted(years, reverse=True):
+        name = f"{y}.json"
+        (d / name).write_text(json.dumps(years[y], ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        files.append({"year": y, "file": name, "count": len(years[y])})
+    (d / "manifest.json").write_text(json.dumps({"total": len(entries), "files": files}, separators=(",", ":")), encoding="utf-8")
+    keep = ("categories", "maturity", "significance", "evidence", "outcomes", "project_statuses")
+    (d / "taxonomy.json").write_text(json.dumps({k: tax[k] for k in keep}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    (d / "projects.json").write_text(json.dumps(projects, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
 # ---------------------------------------------------------------- main
+
+def load_dir(path):
+    out = []
+    for p in sorted(path.glob("*.json")):
+        try:
+            out.append((p, load_json(p)))
+        except json.JSONDecodeError as ex:
+            print(f"{p.name}: invalid JSON ({ex})", file=sys.stderr)
+            sys.exit(1)
+    return out
+
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true", help="validate only")
     ap.add_argument("--out", default="_site")
+    ap.add_argument("--entries", default=str(DATA / "entries"))
+    ap.add_argument("--projects", default=str(DATA / "projects"))
     args = ap.parse_args()
 
     site = load_json(DATA / "site.json")
     tax = load_json(DATA / "taxonomy.json")
-    raw = []
-    for p in sorted(ENTRIES_DIR.glob("*.json")):
-        try:
-            raw.append((p, load_json(p)))
-        except json.JSONDecodeError as ex:
-            print(f"{p.name}: invalid JSON ({ex})", file=sys.stderr)
-            sys.exit(1)
+    raw = load_dir(Path(args.entries))
+    rawp = load_dir(Path(args.projects))
 
-    errors = validate(raw, tax)
+    errors = validate_projects(rawp, tax) + validate(raw, rawp, tax)
     if errors:
         print("Validation failed:", file=sys.stderr)
         for err in errors:
             print("  - " + err, file=sys.stderr)
         sys.exit(1)
     entries = sorted((e for _, e in raw), key=lambda e: (e["date"], e["added"], e["id"]), reverse=True)
-    print(f"{len(entries)} entries valid.")
+    projects = {p["id"]: p for _, p in rawp}
+    print(f"{len(entries)} entries and {len(projects)} projects valid.")
     if args.check:
         return
 
-    out = ROOT / args.out
+    out = Path(args.out)
+    if not out.is_absolute():
+        out = ROOT / out
     if out.exists():
         shutil.rmtree(out)
     (out / "entry").mkdir(parents=True)
     shutil.copytree(STATIC, out / "static")
-    by_id = {e["id"]: e for e in entries}
 
-    (out / "index.html").write_text(build_index(site, tax, entries, by_id), encoding="utf-8")
+    (out / "index.html").write_text(build_index(site, tax, entries, projects), encoding="utf-8")
     (out / "about.html").write_text(build_about(site, tax), encoding="utf-8")
+    (out / "archive.html").write_text(build_archive(site, tax, entries, projects), encoding="utf-8")
     (out / "404.html").write_text(build_404(site), encoding="utf-8")
     for e in entries:
-        (out / "entry" / f"{e['id']}.html").write_text(build_entry_page(site, tax, e, entries, by_id), encoding="utf-8")
+        (out / "entry" / f"{e['id']}.html").write_text(build_entry_page(site, tax, e, entries, projects), encoding="utf-8")
     (out / "feed.xml").write_text(build_feed(site, tax, entries), encoding="utf-8")
     (out / "entries.json").write_text(json.dumps(entries, ensure_ascii=False, indent=1), encoding="utf-8")
+    write_data(out, tax, entries, projects)
     if site.get("domain"):
         (out / "CNAME").write_text(site["domain"].strip() + "\n", encoding="utf-8")
     (out / ".nojekyll").write_text("", encoding="utf-8")

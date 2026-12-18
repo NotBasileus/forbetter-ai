@@ -176,6 +176,11 @@ button,input,select{font:inherit;color:inherit}
 .key td:first-child{font-weight:600;white-space:nowrap}
 .key th:first-child,.key td:first-child{width:12em}
 .arch{padding-left:20px}
+.steps{padding-left:22px;max-width:40em}
+.steps li{margin-bottom:14px}
+.copy{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;max-width:560px}
+.copy input{flex:1 1 260px;font:inherit;font-size:16px;min-height:44px;padding:0 10px;border:2px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink)}
+.copied{margin:6px 0 0;font-size:14px;color:var(--mute);min-height:1.2em}
 .arch li{margin-bottom:6px}
 .out-tag{font-size:13px;font-weight:600;padding:1px 8px;border-radius:10px;background:var(--amber);color:#000;margin-left:6px}
 

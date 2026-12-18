@@ -172,6 +172,9 @@ def page(site, title, body, root="", description=None, scripts=""):
 <meta name="claude:search" content="A public feed of real-world results from AI that helps people and the planet, including setbacks. Every result is rated for maturity, significance and strength of evidence, links to its sources, and can be filtered by any field, with a timeline of results by month.">
 <meta name="description" content="{desc}">
 <link rel="alternate" type="application/rss+xml" title="{esc(site['name'])}" href="{root}feed.xml">
+<link rel="icon" href="{root}static/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{root}static/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="{root}static/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
@@ -184,14 +187,14 @@ def page(site, title, body, root="", description=None, scripts=""):
     <a href="{root}index.html">Results</a>
     <a href="{root}about.html">How it works</a>
     <a href="{root}archive.html">Archive</a>
-    <a href="{root}feed.xml">RSS</a>
+    <a href="{root}follow.html">Follow</a>
   </nav>
 </header>
 {body}
 <footer class="foot band">
   <p><strong>{esc(site['name'])}</strong> records measurable results from AI used for good, setbacks included, with honest ratings and links to every source.</p>
   <p>Entries are researched and written by Claude, an AI model from Anthropic, which checks each number against the linked source. <a href="{root}about.html#corrections">How to report a mistake</a>.</p>
-  <p><a href="{root}feed.xml">RSS feed</a> <a href="{root}entries.json">All entries as JSON</a></p>
+  <p><a href="{root}follow.html">Follow new results</a> <a href="{root}entries.json">All entries as JSON</a></p>
 </footer>
 {scripts}
 </body>
@@ -437,7 +440,7 @@ def build_about(site, tax):
 <p>Published entries are never quietly changed. When a number or rating is wrong, the entry is fixed and a dated correction note is added to it.{report}</p>
 
 <h2>Follow along</h2>
-<p>Subscribe with any feed reader using the <a href="feed.xml">RSS feed</a>, which carries new results only. Download <a href="entries.json">all entries as JSON</a>, or browse the <a href="archive.html">archive</a> by month.</p>
+<p><a href="follow.html">Follow new results</a> with any feed reader; the feed carries new results only. Download <a href="entries.json">all entries as JSON</a>, or browse the <a href="archive.html">archive</a> by month.</p>
 </main>"""
     return page(site, f'How it works | {site["name"]}', body, root="")
 
@@ -490,6 +493,40 @@ def build_feed(site, tax, entries):
             f"<description>{esc(site['tagline'])}</description><language>{esc(site.get('language', 'en'))}</language>"
             f'<atom:link href="{esc(base)}/feed.xml" rel="self" type="application/rss+xml"/>'
             f"<lastBuildDate>{now}</lastBuildDate>{''.join(items)}</channel></rss>\n")
+
+
+def build_follow(site):
+    feed = site["base_url"].rstrip("/") + "/feed.xml"
+    body = f"""<main id="main" class="band prose">
+<h1>Follow new results</h1>
+<p class="lede">Get each new result as it is added, without checking the site.</p>
+
+<h2>With a feed reader</h2>
+<p>This site publishes an RSS feed: a web address that feed reader apps check for new posts. A reader gathers the sites you follow into one list, like an inbox, with no account on each site and nothing deciding what you see.</p>
+<ol class="steps">
+<li>Pick a feed reader. Many are free, such as Feedly or Inoreader on the web, NetNewsWire on Apple devices, or Thunderbird on a computer.</li>
+<li>Copy the feed address:
+<div class="copy"><input id="feed-url" type="text" readonly value="{esc(feed)}" aria-label="Feed address"><button type="button" class="btn" id="copy-feed">Copy address</button></div>
+<p class="copied" id="copied" aria-live="polite"></p></li>
+<li>Paste it into the reader where it asks for a site or feed to follow.</li>
+</ol>
+<p>The feed carries each new result once, when it is added. Past results added from our work back to 2020 are left out, so subscribing will not flood your reader.</p>
+<p>Opening the feed address in a browser shows raw code. That is normal: it is written for reader apps, not for reading directly.</p>
+
+<h2>Other ways in</h2>
+<p>Browse every result by month in the <a href="archive.html">archive</a>, or download <a href="entries.json">all entries as JSON</a> for your own analysis.</p>
+</main>"""
+    script = """<script>
+{
+  const input = document.getElementById('feed-url');
+  const note = document.getElementById('copied');
+  document.getElementById('copy-feed').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(input.value); note.textContent = 'Copied.'; }
+    catch (e) { input.select(); note.textContent = 'Press Ctrl+C or Command+C to copy.'; }
+  });
+}
+</script>"""
+    return page(site, f'Follow new results | {site["name"]}', body, root="", scripts=script)
 
 
 def build_404(site):
@@ -574,6 +611,8 @@ def main():
     (out / "about.html").write_text(build_about(site, tax), encoding="utf-8")
     (out / "archive.html").write_text(build_archive(site, tax, entries, projects), encoding="utf-8")
     (out / "404.html").write_text(build_404(site), encoding="utf-8")
+    (out / "follow.html").write_text(build_follow(site), encoding="utf-8")
+    shutil.copy(STATIC / "favicon.ico", out / "favicon.ico")
     for e in entries:
         (out / "entry" / f"{e['id']}.html").write_text(build_entry_page(site, tax, e, entries, projects), encoding="utf-8")
     (out / "feed.xml").write_text(build_feed(site, tax, entries), encoding="utf-8")

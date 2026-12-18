@@ -6,8 +6,8 @@ For interactive sessions working on the site with its owner. The scheduled runs 
 
 - **Publishing.** Every push to `main` builds and deploys to GitHub Pages at https://forbetter.ai. Check a deploy with the GitHub API (`/repos/NotBasileus/forbetter-ai/actions/runs?per_page=1`); the live site is cached for a few minutes, so a fetch right after a push can show the old page.
 - **Nightly collector.** A scheduled task runs `prompts/collector.md` at 3:45 a.m. US Central, in a fresh session with this repository cloned. It commits as "For Better AI collector".
-- **Roundup.** A scheduled task runs `prompts/digest.md` at 5:44 a.m. Central on the 14th and 28th. It writes a new issue into the owner's roundup doc (the task's own prompt names the doc) and commits fixes as "For Better AI roundup".
-- **Backfill.** `prompts/backfill.md` and `data/backfill.json` exist but no scheduled task runs them. Off until the owner has looked at usage.
+- **Twice-monthly check.** A scheduled task runs `prompts/digest.md` at 5:44 a.m. Central on the 14th and 28th: a second check of new entries and a refreshed search report, committed as "For Better AI roundup". Since 2026-12-18 it writes no roundup issue (the digest was a relic of the site's first idea); the scheduled task's own prompt must be updated to match.
+- **Backfill.** `prompts/backfill.md` and `data/backfill.json` exist but no scheduled task runs them. Each run logs to `data/search_log/backfill/<year>-<category>.json`, checks for duplicates against all entries and logs, and runs one at a time. Backfilled entries get no separate second check.
 
 ## Working rules for interactive sessions
 
@@ -20,7 +20,7 @@ For interactive sessions working on the site with its owner. The scheduled runs 
 ## Decisions so far (2026-12-18)
 
 - **Significance measures size only.** Take the figures as reported; compare with what the same people had before (business as usual is valid); fixed thresholds in `CLAUDE.md`. How sure we are lives in `method` and `evidence`, never in significance.
-- **The search window guides searching, not inclusion.** A qualifying result found outside it is still added; results more than 60 days old meet the past-results bar and stay out of the feed and roundup.
+- **The search window guides searching, not inclusion.** A qualifying result found outside it is still added; results more than 60 days old meet the past-results bar and stay out of the feed and the twice-monthly check.
 - **The nightly search log is the only record of what was left out**, with a one-line reason on each skipped item. `tools/search_stats.py` builds the search report from these logs.
 - **Corrections start at launch.** All correction notes from building the site were dropped on 2026-12-18; from now on every change to a published entry gets one.
 - **Outcomes:** an outcome that was not measured is a caveat; one that was measured and did not improve makes the result mixed or a setback.
@@ -32,7 +32,7 @@ For interactive sessions working on the site with its owner. The scheduled runs 
 ## Open items
 
 - **Search tracker:** after about 10 nightly logs, run `python3 tools/search_stats.py` and prune searches it flags (finds nothing, only duplicates, or only what other searches find).
-- **Backfill:** not scheduled (owner, 2026-12-18). The owner may run a large batch later, once the open fixes are done; decide its exclusion record (below) then.
+- **Backfill:** not scheduled (owner, 2026-12-18). The owner may run a large batch later, once the open fixes are done; start with one cell and check its cost.
 - **Leads:** `data/leads.json` holds results found but not yet written; the nightly run works through them first.
 
 ### Handed over from the 2026-12-18 build chat
@@ -43,8 +43,7 @@ Judgement calls to revisit if anyone questions them:
 - **RhoAgent and Profluent**: kept `moderate` because their largest gains are best cases; their typical gains are smaller. **LLM trial error detection**: kept `moderate`; models range from about 2 to 3.5 times human reviewers. **Watch Duty**: `minor` because the source never names its 38% error baseline. **DeepMind SL2T**: `moderate` under the practical-first rule rather than `major` as newly possible.
 
 Records and process:
-- **Backfill has no exclusion record.** `prompts/backfill.md` writes no search log, so if it is scheduled, its left-out results go unrecorded. Decide when backfill is revisited.
-- **First runs on the new rules:** read tonight's collector report (it now names its model and should work through all 8 leads), and check the December 28 roundup, the first with the checks-only second pass.
+- **First runs on the new rules:** read tonight's collector report (it now names its model and should work through all 8 leads), and check the December 28 twice-monthly check, the first without a roundup issue.
 
 Questions for automating (raised 2026-12-18 while clearing the items above):
 - **Changing an id.** `CLAUDE.md` says never change an id, but `build.py` requires the id to start with the date, so a wrong date cannot be fixed without one. The owner decided (2026-12-18) that the id follows the corrected date, as it would in an automated run; Mollie Chopper's id was changed this way. `CLAUDE.md` now says so: when a correction changes `date`, the `id` changes with it and the correction names the old id.

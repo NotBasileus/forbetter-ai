@@ -22,7 +22,7 @@ Most coverage of AI focuses on harms. This site exists to record the measurable 
 | `build.py` | Validates entries and builds the site into `_site/`. Standard library only. |
 | `static/` | `style.css` and `app.js`, copied into the built site. |
 | `prompts/collector.md` | Instructions for the nightly research run. |
-| `prompts/digest.md` | Instructions for the twice-monthly roundup. |
+| `prompts/digest.md` | Instructions for the twice-monthly check: a second check of new entries and the search report. |
 | `prompts/backfill.md` | Instructions for adding past results, one year and category per run. |
 | `.github/workflows/deploy.yml` | Builds and publishes to GitHub Pages on every push to `main`. |
 
@@ -39,7 +39,7 @@ File name: `data/entries/<id>.json`, where `id` is `YYYY-MM-DD-short-slug` using
 
 | Field | Rule |
 | --- | --- |
-| `id` | Same as the file name without `.json`. Lowercase letters, digits and hyphens. Never change it once published, except that when a correction changes `date`, the `id` changes with it; note the old id in the correction. |
+| `id` | Same as the file name without `.json`. Lowercase letters, digits and hyphens. Never change it once published, except that when a correction changes `date`, the `id` changes with it; note the old id in the correction, and update every reference to it in the repository (other entries' `updates`, `entry_id` in search logs, leads). |
 | `date` | When the result first became public (`YYYY-MM-DD`): the earliest of preprint, report, announcement or paper. Not when you found it, and not when a later version appeared. |
 | `added` | The day the entry was added to the site. |
 | `title` | `<Short plain description>: <Project or organization name>`. Under 90 characters. |
@@ -134,6 +134,7 @@ If you find the status change first and the original result is not on the site, 
 - Sources in any language are fine. Translate carefully, keep every number exactly as published, and add the language to the source title, for example "(in Portuguese)".
 - Write everything in your own words. No quotations longer than a short phrase, and at most one per entry.
 - Do not copy images, charts or long passages from sources.
+- Existing entries are revisited only when a run finds a source that conflicts with what an entry records. Then fix the entry and add a dated correction note.
 - For biology and chemistry design results (proteins, antibodies, RNA, drugs, enzymes, delivery systems), take figures from the abstract, results summary or press release; do not read the methods or supplementary material. Record only what was achieved and measured, never sequences, structures, synthesis steps or protocols.
 
 ## Writing style

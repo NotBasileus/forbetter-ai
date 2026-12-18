@@ -166,6 +166,31 @@ def validate(entries, projects, tax):
 
 # ---------------------------------------------------------------- shared markup
 
+# Light and dark mode: the page follows the system setting until the reader picks one with the
+# sun and moon button; the pick is kept in localStorage (read early in <head> to avoid a flash).
+THEME_SCRIPT = """<script>
+{
+  const btn = document.getElementById('theme'), root = document.documentElement;
+  const sys = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : { matches: false, addEventListener() {} };
+  const dark = () => (root.dataset.theme ? root.dataset.theme === 'dark' : sys.matches);
+  const show = () => {
+    const d = dark();
+    btn.setAttribute('aria-pressed', String(d));
+    btn.title = d ? 'Dark mode is on' : 'Dark mode is off';
+  };
+  btn.addEventListener('click', () => {
+    const t = dark() ? 'light' : 'dark';
+    root.dataset.theme = t;
+    try { localStorage.setItem('theme', t); } catch (e) { /* private mode: applies to this page only */ }
+    show();
+  });
+  sys.addEventListener('change', show);
+  show();
+  btn.hidden = false;
+}
+</script>"""
+
+
 def page(site, title, body, root="", description=None, scripts=""):
     desc = esc(description or site["tagline"])
     return f"""<!DOCTYPE html>
@@ -184,6 +209,7 @@ def page(site, title, body, root="", description=None, scripts=""):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{root}static/style.css">
+<script>try{{const t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}}catch(e){{}}</script>
 </head>
 <body data-root="{root}">
 <header class="top band">
@@ -194,6 +220,7 @@ def page(site, title, body, root="", description=None, scripts=""):
     <a href="{root}archive.html">Archive</a>
     <a href="{root}follow.html">Follow</a>
   </nav>
+  <button type="button" class="theme" id="theme" aria-pressed="false" aria-label="Dark mode" title="Dark mode" hidden><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg></button>
 </header>
 {body}
 <footer class="foot band">
@@ -201,6 +228,7 @@ def page(site, title, body, root="", description=None, scripts=""):
   <p>Entries are researched and written by Claude, an AI model from Anthropic, which checks each number against the linked source. <a href="{root}about.html#corrections">How to report a mistake</a>.</p>
   <p><a href="{root}follow.html">Follow new results</a> <a href="{root}entries.json">All entries as JSON</a></p>
 </footer>
+{THEME_SCRIPT}
 {scripts}
 </body>
 </html>
@@ -501,7 +529,7 @@ def build_archive(site, tax, entries, projects):
         outs = by_id(tax["outcomes"])
 
         def tag(e):
-            return "" if e["outcome"] == "advance" else f' <span class="out-tag">{esc(outs[e["outcome"]]["name"])}</span>'
+            return "" if e["outcome"] == "advance" else f' <span class="out-tag out-{esc(e["outcome"])}">{esc(outs[e["outcome"]]["name"])}</span>'
         lis = "".join(f'<li><a href="entry/{esc(e["id"])}.html">{esc(e["title"])}</a>{tag(e)}</li>' for e in groups[mo])
         parts.append(f'<h2 id="m-{mo}">{label}</h2><ul class="arch">{lis}</ul>')
     body = f'<main id="main" class="band prose"><h1>Archive</h1><p class="lede">All {len(entries):,} results by month, newest first.</p>{"".join(parts)}</main>'

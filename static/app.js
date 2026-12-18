@@ -12,6 +12,10 @@
   // pq: typed part of a project name, used until a project is picked from the list.
   const KEYS = [...Object.keys(FIELDS), 'pq', 'from', 'to', 'q'];
   const HIDDEN = ['project', 'pq', 'ev', 'region', 'org', 'meth']; // filters under "More filters"
+  // Fields that take several values at once: an entry matches when it has any of the picked values.
+  // Their state is an array; the URL repeats the key (?sig=major&sig=moderate). The project stays single.
+  const MULTI = ['cat', 'm', 'sig', 'ev', 'meth', 'outcome', 'region', 'org'];
+  const isMulti = (k) => MULTI.includes(k);
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -25,7 +29,9 @@
   const fold = (s) => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   const words = (s) => fold(s).split(/\s+/).filter(Boolean);
   const byId = (arr) => Object.fromEntries(arr.map((x) => [x.id, x]));
-  const blank = () => Object.fromEntries(KEYS.map((k) => [k, '']));
+  const blank = () => Object.fromEntries(KEYS.map((k) => [k, isMulti(k) ? [] : '']));
+  const on = (k) => (isMulti(k) ? st[k].length > 0 : !!(st[k] && st[k].trim()));
+  const has = (k, v) => (isMulti(k) ? st[k].includes(v) : st[k] === v);
   const fmt = (n) => n.toLocaleString('en-US');
   // Date filters hold a month (YYYY-MM) or a day (YYYY-MM-DD); entries are compared by day.
   const lo = (v) => (v.length === 7 ? `${v}-01` : v);
@@ -38,13 +44,19 @@
 
   const readURL = () => {
     const p = new URLSearchParams(location.search);
-    for (const k of KEYS) if (p.has(k)) st[k] = p.get(k);
+    for (const k of KEYS) {
+      if (!p.has(k)) continue;
+      st[k] = isMulti(k) ? [...new Set(p.getAll(k).filter(Boolean))] : p.get(k);
+    }
     view = p.get('view') === 'projects' ? 'projects' : '';
   };
   const writeURL = () => {
     try {
       const p = new URLSearchParams();
-      for (const k of KEYS) if (st[k]) p.set(k, st[k]);
+      for (const k of KEYS) {
+        if (isMulti(k)) for (const v of st[k]) p.append(k, v);
+        else if (st[k]) p.set(k, st[k]);
+      }
       if (view) p.set('view', view);
       const qs = p.toString();
       history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
@@ -55,9 +67,9 @@
   // skipM leaves out the maturity filter too, for the project view, which applies it per project.
   const match = (e, skip, skipM = false) => {
     for (const f in FIELDS) {
-      if (f === skip || (skipM && f === 'm') || !st[f]) continue;
+      if (f === skip || (skipM && f === 'm') || !on(f)) continue;
       const v = e[FIELDS[f]];
-      if (Array.isArray(v) ? !v.includes(st[f]) : v !== st[f]) return false;
+      if (Array.isArray(v) ? !v.some((x) => has(f, x)) : !has(f, v)) return false;
     }
     if (skip !== 'project' && !st.project && st.pq.trim()) {
       const name = projects[e.project]?._f || e.project;
@@ -80,7 +92,7 @@
     const g = new Map();
     for (const e of all) {
       if (!match(e, skip, true)) continue;
-      if (skip !== 'm' && st.m && top[e.project] !== st.m) continue;
+      if (skip !== 'm' && st.m.length && !st.m.includes(top[e.project])) continue;
       if (!g.has(e.project)) g.set(e.project, []);
       g.get(e.project).push(e);
     }
@@ -177,9 +189,18 @@
   }[k]());
 
   // ---- parts of the page that follow the filters
+  // The button shows what is picked: "All", one or two names, or the first and how many more.
+  const pickedText = (box) => {
+    const names = st[box.dataset.f].map((v) => {
+      const cb = [...box.querySelectorAll('input[type=checkbox]')].find((x) => x.value === v);
+      return cb ? cb.closest('.opt').querySelector('.nm').textContent : v;
+    });
+    if (!names.length) return 'All';
+    return names.length <= 2 ? names.join(', ') : `${names[0]} and ${names.length - 1} more`;
+  };
   const updateSelects = () => {
-    for (const sel of $$('select[data-f]')) {
-      const f = sel.dataset.f;
+    for (const box of $$('.multi[data-f]')) {
+      const f = box.dataset.f;
       const counts = {};
       const add = (x) => { counts[x] = (counts[x] || 0) + 1; };
       if (byProject()) {
@@ -197,15 +218,17 @@
           for (const x of Array.isArray(v) ? v : [v]) add(x);
         }
       }
-      for (const opt of sel.options) {
-        if (!opt.value) continue;
-        if (!opt.dataset.name) opt.dataset.name = opt.textContent;
-        const n = counts[opt.value] || 0;
-        opt.textContent = `${opt.dataset.name} (${fmt(n)})`;
-        opt.disabled = n === 0 && opt.value !== st[f];
+      for (const cb of box.querySelectorAll('input[type=checkbox]')) {
+        const n = counts[cb.value] || 0;
+        const opt = cb.closest('.opt');
+        cb.checked = st[f].includes(cb.value);
+        cb.disabled = n === 0 && !cb.checked;
+        opt.querySelector('.c').textContent = fmt(n);
+        opt.classList.toggle('zero', cb.disabled);
       }
-      sel.value = st[f];
-      sel.classList.toggle('set', !!st[f]);
+      box.querySelector(`#${f}-val`).textContent = pickedText(box);
+      box.querySelector('.pick').classList.toggle('set', on(f));
+      box.querySelector('.opts-clear').hidden = !on(f);
     }
   };
 
@@ -228,35 +251,41 @@
       const n = counts[s.dataset.m] || 0;
       s.querySelector('.n').textContent = fmt(n);
       s.classList.toggle('zero', n === 0);
-      s.setAttribute('aria-pressed', String(st.m === s.dataset.m));
+      s.setAttribute('aria-pressed', String(st.m.includes(s.dataset.m)));
     }
-    $('.line').classList.toggle('filtered', !!st.m);
+    $('.line').classList.toggle('filtered', st.m.length > 0);
     $('#line-note').textContent = byProject()
-      ? 'The line counts each project once, at the furthest stage it has reached. Pick a stop to see only those projects.'
-      : 'Pick a stop on the line to see only results at that stage.';
+      ? 'The line counts each project once, at the furthest stage it has reached. Pick one or more stops to see only those projects.'
+      : 'Pick one or more stops on the line to see only results at those stages.';
   };
 
   const updateViews = () => {
     for (const b of $$('#views .chip')) b.setAttribute('aria-pressed', String(b.dataset.view === view));
   };
 
+  // Active filters as [key, value] pairs: one pill for each picked value.
   const activeKeys = () => {
-    const keys = KEYS.filter((k) => k !== 'from' && k !== 'to' && st[k] && st[k].trim() && !(k === 'pq' && st.project));
-    if (st.from || st.to) keys.splice(keys.indexOf('q') >= 0 ? keys.indexOf('q') : keys.length, 0, 'dates');
-    return keys;
+    const out = [];
+    for (const k of KEYS) {
+      if (k === 'from' || k === 'to' || k === 'q' || !on(k) || (k === 'pq' && st.project)) continue;
+      if (isMulti(k)) for (const v of st[k]) out.push([k, v]); else out.push([k, st[k]]);
+    }
+    if (st.from || st.to) out.push(['dates', '']);
+    if (on('q')) out.push(['q', st.q]);
+    return out;
   };
 
   const updateActive = () => {
     const act = activeKeys();
-    $('#active').innerHTML = act.map((k) => {
-      const t = esc(label(k, st[k]));
-      return `<button type="button" class="pill" data-k="${k}" aria-label="Remove filter ${t}">${t}<span aria-hidden="true">×</span></button>`;
+    $('#active').innerHTML = act.map(([k, v]) => {
+      const t = esc(label(k, v));
+      return `<button type="button" class="pill" data-k="${k}" data-v="${esc(v)}" aria-label="Remove filter ${t}">${t}<span aria-hidden="true">×</span></button>`;
     }).join('');
     return act.length;
   };
 
   const updateMore = () => {
-    const n = HIDDEN.filter((k) => st[k] && st[k].trim() && !(k === 'pq' && st.project)).length;
+    const n = HIDDEN.filter((k) => on(k) && !(k === 'pq' && st.project)).length;
     const panel = $('#more-filters'), btn = $('#more-toggle');
     if (n && panel.hidden && !moreClosedByUser) { panel.hidden = false; }
     btn.setAttribute('aria-expanded', String(!panel.hidden));
@@ -340,7 +369,7 @@
     const up = {}, down = {};
     const perP = byProject();
     for (const e of all) {
-      if (perP ? !match(e, 'date', true) || (st.m && top[e.project] !== st.m) : !match(e, 'date')) continue;
+      if (perP ? !match(e, 'date', true) || (st.m.length && !st.m.includes(top[e.project])) : !match(e, 'date')) continue;
       const mo = e.date.slice(0, 7);
       if (e.outcome === 'setback') down[mo] = (down[mo] || 0) + 1; else up[mo] = (up[mo] || 0) + 1;
     }
@@ -413,6 +442,7 @@
         ev.preventDefault();
         const f = a.dataset.f, v = a.dataset.v;
         if (f === 'project' && st.project !== v) { st = blank(); st.project = v; } // a project link shows its whole history
+        else if (isMulti(f)) st[f] = st[f].length === 1 && st[f][0] === v ? [] : [v]; // a tag on a card narrows to that value
         else st[f] = st[f] === v ? '' : v;
         if (HIDDEN.includes(f)) moreClosedByUser = false;
         apply();
@@ -422,12 +452,51 @@
       const pill = ev.target.closest('.pill');
       if (pill) {
         const k = pill.dataset.k;
-        if (k === 'dates') { st.from = ''; st.to = ''; } else if (k === 'project' || k === 'pq') { st.project = ''; st.pq = ''; } else st[k] = '';
+        if (k === 'dates') { st.from = ''; st.to = ''; } else if (k === 'project' || k === 'pq') { st.project = ''; st.pq = ''; }
+        else if (isMulti(k)) st[k] = st[k].filter((x) => x !== pill.dataset.v);
+        else st[k] = '';
         apply();
       }
     });
-    for (const s of $$('.stop')) s.addEventListener('click', () => { if (!all.length) return; st.m = st.m === s.dataset.m ? '' : s.dataset.m; apply(); });
-    for (const sel of $$('select[data-f]')) sel.addEventListener('change', () => { st[sel.dataset.f] = sel.value; apply(); });
+    const mOrder = (arr) => tax.maturity.map((m) => m.id).filter((id) => arr.includes(id));
+    for (const s of $$('.stop')) s.addEventListener('click', () => {
+      if (!all.length) return;
+      const v = s.dataset.m;
+      st.m = mOrder(st.m.includes(v) ? st.m.filter((x) => x !== v) : [...st.m, v]);
+      apply();
+    });
+
+    // Multi-select pickers: a button opens a list of checkboxes; one list is open at a time.
+    const openPick = (box, open) => {
+      for (const b of $$('.multi[data-f]')) {
+        const show = open && b === box;
+        b.querySelector('.opts').hidden = !show;
+        b.querySelector('.pick').setAttribute('aria-expanded', String(show));
+        if (show) { // open leftward when the list would run off the right edge
+          const o = b.querySelector('.opts');
+          o.classList.remove('flip');
+          if (o.getBoundingClientRect().right > document.documentElement.clientWidth - 8) o.classList.add('flip');
+        }
+      }
+    };
+    for (const box of $$('.multi[data-f]')) {
+      const f = box.dataset.f, btn = box.querySelector('.pick'), panel = box.querySelector('.opts');
+      btn.addEventListener('click', () => {
+        const open = panel.hidden;
+        openPick(box, open);
+        if (open) (panel.querySelector('input:checked') || panel.querySelector('input:not(:disabled)'))?.focus();
+      });
+      panel.addEventListener('change', () => {
+        if (!all.length) return;
+        st[f] = [...panel.querySelectorAll('input:checked')].map((cb) => cb.value);
+        apply();
+      });
+      box.querySelector('.opts-clear').addEventListener('click', () => { st[f] = []; apply(); openPick(box, false); btn.focus(); });
+      box.querySelector('.opts-done').addEventListener('click', () => { openPick(box, false); btn.focus(); });
+      box.addEventListener('keydown', (ev) => { if (ev.key === 'Escape' && !panel.hidden) { openPick(box, false); btn.focus(); } });
+      box.addEventListener('focusout', (ev) => { if (!panel.hidden && ev.relatedTarget && !box.contains(ev.relatedTarget)) openPick(box, false); });
+    }
+    document.addEventListener('pointerdown', (ev) => { if (!ev.target.closest('.multi')) openPick(null, false); });
     let timer = 0;
     $('#q').addEventListener('input', (ev) => { clearTimeout(timer); timer = setTimeout(() => { st.q = ev.target.value; apply(); }, 120); });
     const reset = () => { st = blank(); apply(); };

@@ -82,5 +82,12 @@ Questions from the July 2026 window (11 new entries, one date corrected):
 - **Robotaxi safety.** IIHS's Waymo study (68% fewer police-reportable crashes) is `major` because the crash rate is about a third of human drivers'. Austin was 4% worse on a small sample; the outcome stayed `advance`.
 - **Setback evidence from a city's own data.** The Flock misreads entry is a `setback`, `self-reported`, because the figures are the police department's alerts and the analyst is not named.
 
+Questions from the June 2026 window (10 entries):
+- **Month-only dates, three cases now.** The IDB MIDAS court paper (June 2026) and the AFB report (August 2026) stay leads with no exact day. The marine-trafficking X-ray study was dated by Mongabay's June 16 report under the "earliest exact date confirmed elsewhere" rule. That rule could also date the other two if dated coverage turns up. A standing decision would let runs stop holding these.
+- **An auditor's mixed verdict.** Victoria's audit of its AI phone and seatbelt cameras is `mixed`. The camera-measured offence rate fell, but surveyed phone use did not and belt misuse rose. It is rated `minor`, the lower of two readings.
+- **Results that earlier windows missed, again.** Houston Methodist's Apella study (October 9, not on the site) and Cedars-Sinai's surgical video AI (July 23, no figures) turned up here. This is the same question as in July.
+- **Preprint months from arXiv ids.** The ALEKS "less learning" study was called a June working paper, but its arXiv id (2605) means May. It is held for the May window.
+- **Claims with no method.** WildObs ("10 times faster", the director's word) and WindBorne (no figures) were handled differently: WildObs is an entry (`not-stated`, `minor`), and WindBorne was skipped because it gave no figure at all. Confirm that line.
+
 Questions for automating (raised 2026-12-18 while clearing the items above):
 - **Changing an id.** `CLAUDE.md` says never change an id, but `build.py` requires the id to start with the date, so a wrong date cannot be fixed without one. The owner decided (2026-12-18) that the id follows the corrected date, as it would in an automated run; Mollie Chopper's id was changed this way. `CLAUDE.md` now says so: when a correction changes `date`, the `id` changes with it and the correction names the old id.

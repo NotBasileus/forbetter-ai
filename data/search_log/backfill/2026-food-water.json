@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-07-01 to 2026-10-27, in four windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, then 07-01 to 07-31); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-06-01 to 2026-10-27, in five windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, then June); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-food-water-1",
@@ -86,6 +86,11 @@
   {
    "id": "bf-2026-food-water-17",
    "query": "\"July 2026\" AI water leaks OR irrigation OR crop disease OR fisheries reported results utility farmers",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-18",
+   "query": "AI farming OR water OR food security results June 2026 farmers study",
    "results": 10
   }
  ],
@@ -243,6 +248,17 @@
    ],
    "outcome": "lead",
    "reason": "September window result missed by that run: 800+ leaks found in a 19-week satellite AI trial. Check whether the trial was first reported earlier; add next run.",
+   "category": "food-water"
+  },
+  {
+   "title": "Global farmer insights 2026 (McKinsey)",
+   "url": "https://www.mckinsey.com/industries/agriculture/our-insights/global-farmer-insights",
+   "date": "2026-06-01",
+   "found_by": [
+    "bf-2026-food-water-18"
+   ],
+   "outcome": "skipped",
+   "reason": "Industry survey of farmer opinions; not a result.",
    "category": "food-water"
   }
  ]

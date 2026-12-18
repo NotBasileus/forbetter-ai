@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-07-01 to 2026-10-27, in four windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, then 07-01 to 07-31); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-06-01 to 2026-10-27, in five windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, then June); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-health-1",
@@ -171,6 +171,26 @@
   {
    "id": "bf-2026-health-34",
    "query": "AI health tool FDA OR NHS rollout results announced July 2026 study",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-35",
+   "query": "Leads for June: NHS chest X-ray, UCSD sepsis, NYU clinical AI benchmark",
+   "results": 3
+  },
+  {
+   "id": "bf-2026-health-36",
+   "query": "AI hospital OR clinical study results June 2026 patients outcomes published",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-37",
+   "query": "\"June 2026\" AI screening OR diagnosis OR scribe study results doctors patients",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-38",
+   "query": "Houston Methodist ambient AI peer-reviewed studies more surgeries 2026",
    "results": 10
   }
  ],
@@ -617,6 +637,50 @@
    ],
    "outcome": "lead",
    "reason": "Page would not load (robots); July 2026. Check for measured results.",
+   "category": "health"
+  },
+  {
+   "title": "AI to speed up cancer diagnosis for millions of NHS patients (UK government)",
+   "url": "https://www.gov.uk/government/news/ai-to-speed-up-cancer-diagnosis-for-millions-of-nhs-patients",
+   "date": "2026-06-10",
+   "found_by": [
+    "bf-2026-health-35"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-06-10-nhs-chest-xray-ai-four-million",
+   "category": "health"
+  },
+  {
+   "title": "Opmed and Mayo Clinic AI cardiovascular OR scheduling (HIT Consultant)",
+   "url": "https://hitconsultant.net/2026/06/18/opmed-mayo-clinic-cardiovascular-ai-scheduling/",
+   "date": "2026-03-28",
+   "found_by": [
+    "bf-2026-health-36"
+   ],
+   "outcome": "lead",
+   "reason": "Study was presented at ACC.26 (spring 2026) before this June article; case-length error halved vs human schedulers on 643 held-out cases. Confirm the presentation date; for the March or April window.",
+   "category": "health"
+  },
+  {
+   "title": "AI analyzes surgical technique to improve prostate cancer care (Cedars-Sinai, npj Digital Medicine)",
+   "url": "https://www.cedars-sinai.org/newsroom/ai-analyzes-surgical-technique-to-improve-prostate-cancer-care/",
+   "date": "2026-07-23",
+   "found_by": [
+    "bf-2026-health-36"
+   ],
+   "outcome": "skipped",
+   "reason": "July 2026 release with no figures (matched expert reviewers, no numbers); open the paper for figures.",
+   "category": "health"
+  },
+  {
+   "title": "Houston Methodist measures 7% surgical volume gain with AI (Healthcare IT News, Apella)",
+   "url": "https://www.healthcareitnews.com/news/houston-methodist-measures-7-surgical-volume-gain-ai",
+   "date": "2026-10-09",
+   "found_by": [
+    "bf-2026-health-38"
+   ],
+   "outcome": "lead",
+   "reason": "October window result not on the site: synthetic-control study, about 25 more cases a month (+7%). Check for an earlier peer-reviewed paper date, then add.",
    "category": "health"
   }
  ]

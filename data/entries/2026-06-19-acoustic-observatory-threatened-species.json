@@ -1,0 +1,32 @@
+{
+  "id": "2026-06-19-acoustic-observatory-threatened-species",
+  "date": "2026-06-19",
+  "added": "2026-12-18",
+  "title": "AI found 41 threatened species in national audio recordings: Australia",
+  "project": "australian-acoustic-observatory-ai",
+  "category": "nature",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Count of species detected; no accuracy or comparison given",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "James Cook University researchers, using recordings from the Australian Acoustic Observatory.",
+  "in_short": "Researchers used AI sound recognition on years of recordings from a national network of microphones and picked up calls from more than half the threatened species they were looking for.",
+  "impact": "Analyzing over 2 million hours of audio from 63 sites, the team detected 41 of 74 target threatened species at one or more sites, using the BirdNET recognizer plus embedding search and transfer learning for species outside its classes (James Cook University).",
+  "caveats": "No accuracy or false-detection figures were given on the page opened. Detection is not the same as confirmed presence. Analysis of past recordings; no management action was measured.",
+  "in_detail": "BirdNET handled species in its existing classes, and embedding-based search with transfer learning extended detection to others. The study assessed recognizer performance and is published in a ScienceDirect journal.",
+  "sources": [
+    {
+      "title": "Acoustic observatory tracks threatened species (James Cook University)",
+      "url": "https://www.jcu.edu.au/news/releases/2026/june/acoustic-observatory-tracks-threatened-species",
+      "kind": "primary"
+    }
+  ]
+}

@@ -43,6 +43,7 @@ File name: `data/entries/<id>.json`, where `id` is `YYYY-MM-DD-short-slug` using
 | `regions` | Countries or regions where it happened or applies; `Global` if worldwide. |
 | `org_types` | Values from `taxonomy.json` `org_types`. |
 | `maturity`, `significance`, `evidence` | Ids from `taxonomy.json` (see Ratings). |
+| `method` | One id from `taxonomy.json` `methods`: how the result was compared (see Ratings). Required on every new entry. Entries added before 2026-12-19 are filled in by a separate sweep; leave them alone. |
 | `outcome` | `advance`, `mixed` or `setback` (see Outcomes). |
 | `significance_reason` | Under 12 words: what the result was compared with and how much it changed, or that there was no outside comparison. |
 | `who` | The organizations involved, one sentence. |
@@ -113,6 +114,7 @@ If you find the status change first and the original result is not on the site, 
 - Open (fetch) the primary source and, when one exists, an independent report. A search snippet is not a source.
 - Every number in `impact`, `in_detail` and `caveats` must appear on a page you opened. Drop any figure you cannot confirm.
 - If the only source for a figure is the organization that built or runs the project, `evidence` is `self-reported`.
+- Sources in any language are fine. Translate carefully, keep every number exactly as published, and add the language to the source title, for example "(in Portuguese)".
 - Write everything in your own words. No quotations longer than a short phrase, and at most one per entry.
 - Do not copy images, charts or long passages from sources.
 
@@ -144,16 +146,39 @@ Stages can be skipped: a public release can go straight to `in-use`. Examples: D
 | `minor` | A small gain, a local expansion of something already shown, a confirmation of an earlier result (peer review, replication), or a gain shown only against the maker's own earlier version. |
 
 - The baseline is the best option the same people already have: never doing nothing, and never the maker's own earlier version. When the source compares only with its own earlier version, or gives no baseline, the rating is `minor`.
+- Business as usual is a valid baseline, not "doing nothing": what the same people actually had before, such as standard care, the existing signal plan or the usual inspection routine. Trials in every field compare against it.
+- When the AI delivers a fix that also exists in a standard non-AI form (conventional signal retiming, acoustic leak surveys, a standard screening checklist), the source must compare with that form. Otherwise the rating is `minor`, unless the AI matched it at a fraction of the cost, time or staff (`moderate`).
+- A `method` of `none` or `not-stated` is `minor`.
 - Exception: when a gain makes something practical to use for the first time (for example, real time instead of minutes per step, or running offline on a phone), it can be `moderate`, never `major`. Name what became practical in `significance_reason`. Example: OpenAI Skydive, the first computer control fast enough to steer by voice as it works.
 - Judge the outcome that was actually measured. When it is a step removed from the benefit (sign-ups rather than tests), say so in `caveats`; do not lower significance for it.
 - Reach does not raise significance; that is what maturity is for. Popularity and reactions do not either, and neither do the size, length or rarity of the study or the standing of the organization. `significance_reason` names what the result was compared with and how much it changed, or says there was no outside comparison.
 - Status-change entries are `minor` unless the change itself meets a higher level. Setbacks are rated by what they overturn.
 - Most entries are `moderate`. Use `major` rarely, and never for a result that only matches existing methods.
 
-**Evidence**:
-- `peer-reviewed`: published in a peer-reviewed journal.
-- `independent`: measured or checked by someone other than the builder or operator (a regulator, auditor, outside evaluator).
-- `self-reported`: only the organization that built or runs it reports the figures. Preprints count as self-reported.
+**Method: how was the result compared?** The same scale applies in every field and every country, whatever each field calls its studies.
+
+| Method | When |
+| --- | --- |
+| `randomized` | People, places or cases were randomly assigned to the AI or to a comparison (a randomized trial, an A/B test, a cluster trial). |
+| `controlled` | The AI and a comparison were measured side by side: on the same cases (a reader study, a benchmark), or on similar sites or groups over the same period (matched groups, difference-in-differences, a before-and-after with comparison sites). |
+| `before-after` | The same place or group measured before and after, with no comparison group. |
+| `none` | A result with nothing to compare it against (for example, 42 of 50 designs folded as planned). |
+| `not-stated` | The source does not say how the figures were obtained. Such results still qualify when the bar is otherwise met; they are rated `minor`. |
+
+- In `in_detail`, use the field's own term for the design: a quasi-experiment, a measured baseline under an energy-savings protocol, a validated water audit, an empirical Bayes crash study.
+- A `before-after` result built on small counts (a handful of crashes or deaths) or less than a year of data says in `caveats` that chance alone could explain it.
+- Method and maturity are separate: a randomized trial on past cases is `randomized` and `tested`; a benchmark comparison is `controlled` and `early`.
+
+**Evidence: who checked it?**
+- `peer-reviewed`: published in a peer-reviewed journal, in any field (medicine, ecology, transport, development economics and so on).
+- `independent`: measured or checked by someone separate from both the builder and the operator. Each field has its own:
+  - regulators: decisions, approvals and accepted filings;
+  - national audit offices and inspectors general (most countries have a supreme audit institution);
+  - third-party validation under a field standard, such as a validated water audit under the IWA water balance, or energy savings verified under ISO 50015 or IPMVP by an outside verifier;
+  - evaluation offices and firms, such as UN and development-bank evaluation offices, J-PAL and 3ie;
+  - evidence clearinghouses that rate study design, such as Conservation Evidence, the What Works Clearinghouse, the Education Endowment Foundation, the US crash modification factors clearinghouse and the European Road Safety Decision Support System.
+- `self-reported`: only the organization that built or runs it reports the figures. Preprints count as self-reported. A city, utility, ministry or agency reporting on its own use of a tool, including a vendor's tool, is self-reported.
+- Independence means organizational separation, judged the same way in every country. A body under the same company, ministry or agency as the operator is not independent, whatever its name. News coverage that repeats an organization's own figures is not an independent check.
 
 ## Consistency
 

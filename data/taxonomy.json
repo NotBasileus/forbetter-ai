@@ -117,6 +117,33 @@
       "meaning": "Reported only by the organization that built or runs it"
     }
   ],
+  "methods": [
+    {
+      "id": "randomized",
+      "name": "Randomized trial",
+      "meaning": "People, places or cases were randomly assigned to the AI or to a comparison"
+    },
+    {
+      "id": "controlled",
+      "name": "Side-by-side comparison",
+      "meaning": "The AI and a comparison were measured on the same cases, or on similar sites or groups over the same period"
+    },
+    {
+      "id": "before-after",
+      "name": "Before and after",
+      "meaning": "The same place or group was measured before and after, with no comparison group"
+    },
+    {
+      "id": "none",
+      "name": "No comparison",
+      "meaning": "The result was reported with nothing to compare it against"
+    },
+    {
+      "id": "not-stated",
+      "name": "Not stated",
+      "meaning": "The source does not say how the figures were obtained"
+    }
+  ],
   "outcomes": [
     {
       "id": "advance",

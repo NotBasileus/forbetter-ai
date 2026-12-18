@@ -8,10 +8,10 @@
   const $$ = (s) => [...document.querySelectorAll(s)];
   const list = $('#list');
   const PAGE = 30;
-  const FIELDS = { cat: 'category', project: 'project', m: 'maturity', sig: 'significance', ev: 'evidence', outcome: 'outcome', region: 'regions', org: 'org_types' };
+  const FIELDS = { cat: 'category', project: 'project', m: 'maturity', sig: 'significance', ev: 'evidence', meth: 'method', outcome: 'outcome', region: 'regions', org: 'org_types' };
   // pq: typed part of a project name, used until a project is picked from the list.
   const KEYS = [...Object.keys(FIELDS), 'pq', 'from', 'to', 'q'];
-  const HIDDEN = ['project', 'pq', 'ev', 'region', 'org']; // filters under "More filters"
+  const HIDDEN = ['project', 'pq', 'ev', 'region', 'org', 'meth']; // filters under "More filters"
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -123,6 +123,11 @@
     return `${s}</p>`;
   };
 
+  const methodNote = (e) => {
+    const m = e.method && T.meth[e.method];
+    return m ? `<span class="how">Method: ${flink('meth', m.id, esc(m.name), 'meth', m.meaning)}</span>` : '';
+  };
+
   const card = (e, perProject = false) => {
     const c = T.cat[e.category];
     const p = projects[e.project] || { id: e.project, name: e.project };
@@ -134,7 +139,7 @@
       + `<dl class="facts"><dt>Impact</dt><dd>${esc(e.impact)}</dd><dt>Caveats</dt><dd>${esc(e.caveats)}</dd></dl>`
       + laterLines(e)
       + `<p class="foot-row"><a class="more" href="entry/${esc(e.id)}.html">Details and ${n} source${n !== 1 ? 's' : ''}</a>`
-      + `<span class="where">${e.regions.map((r) => flink('region', r, esc(r))).join(' ')}</span></p></article></li>`;
+      + `${methodNote(e)}<span class="where">${e.regions.map((r) => flink('region', r, esc(r))).join(' ')}</span></p></article></li>`;
   };
 
   // ---- dates: quick ranges, month and year pickers, and the timeline
@@ -163,6 +168,7 @@
     m: () => `${byProject() ? 'Furthest stage' : 'Maturity'}: ${T.mat[v]?.name || v}`,
     sig: () => `${T.sig[v]?.name || v} significance`,
     ev: () => `Evidence: ${T.ev[v]?.name || v}`,
+    meth: () => `Method: ${T.meth[v]?.name || v}`,
     outcome: () => T.out[v]?.name || v,
     region: () => v,
     org: () => cap(v),
@@ -548,7 +554,7 @@
       tax = tx;
       projects = pj;
       for (const p of Object.values(projects)) p._f = fold(`${p.name} ${p.id}`);
-      T = { cat: byId(tax.categories), mat: byId(tax.maturity), sig: byId(tax.significance), ev: byId(tax.evidence), out: byId(tax.outcomes), pst: byId(tax.project_statuses) };
+      T = { cat: byId(tax.categories), mat: byId(tax.maturity), sig: byId(tax.significance), ev: byId(tax.evidence), meth: byId(tax.methods || []), out: byId(tax.outcomes), pst: byId(tax.project_statuses) };
       let done = 0;
       const parts = await Promise.all(man.files.map((f) => get(f.file).then((rows) => {
         done += rows.length;

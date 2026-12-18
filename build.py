@@ -34,6 +34,7 @@ TEXT_LIMITS = {"title": 90, "significance_reason": 90, "in_short": 400, "impact"
 ID_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-[a-z0-9]+(?:-[a-z0-9]+)*$")
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+METHOD_FROM = "2026-12-19"  # entries added from this day must give a method; older ones are filled in by a sweep
 FIRST_PAGE = 20          # entries written into index.html for first paint and no-JS readers
 RSS_FRESH_DAYS = 60      # past results added later stay out of the feed
 
@@ -86,6 +87,7 @@ def validate(entries, projects, tax):
     mats = {m["id"] for m in tax["maturity"]}
     sigs = {s["id"] for s in tax["significance"]}
     evs = {e["id"] for e in tax["evidence"]}
+    meths = {m["id"] for m in tax["methods"]}
     outs = {o["id"] for o in tax["outcomes"]}
     orgs = set(tax["org_types"])
     pids = {p.get("id") for _, p in projects}
@@ -127,6 +129,10 @@ def validate(entries, projects, tax):
                                     ("outcome", outs, "outcome")):
             if e.get(key) not in allowed:
                 errors.append(f"{w}: unknown {label} '{e.get(key)}'")
+        if "method" in e and e["method"] not in meths:
+            errors.append(f"{w}: unknown method '{e.get('method')}'")
+        elif "method" not in e and str(e.get("added", "")) >= METHOD_FROM:
+            errors.append(f"{w}: missing 'method'")
         for o in e.get("org_types", []) or []:
             if o not in orgs:
                 errors.append(f"{w}: unknown org_type '{o}'")
@@ -240,6 +246,14 @@ def later_lines(later, root):
         for x in later)
 
 
+def method_note(e, tax, root):
+    """How the result was compared, shown small at the foot of a card."""
+    if not e.get("method"):
+        return ""
+    m = by_id(tax["methods"])[e["method"]]
+    return f'<span class="how">Method: {flink(root, "meth", m["id"], esc(m["name"]), "meth", m["meaning"])}</span>'
+
+
 def card(e, tax, projects, root, later=()):
     """One entry in the feed. static/app.js renders the same markup; keep them in step."""
     cat = by_id(tax["categories"])[e["category"]]
@@ -257,7 +271,7 @@ def card(e, tax, projects, root, later=()):
         f'<dl class="facts"><dt>Impact</dt><dd>{esc(e["impact"])}</dd><dt>Caveats</dt><dd>{esc(e["caveats"])}</dd></dl>'
         f'{later_lines(later, root)}'
         f'<p class="foot-row"><a class="more" href="{root}entry/{esc(e["id"])}.html">Details and {n} source{"s" if n != 1 else ""}</a>'
-        f'<span class="where">{where}</span></p>'
+        f'{method_note(e, tax, root)}<span class="where">{where}</span></p>'
         f'</article></li>'
     )
 
@@ -314,6 +328,7 @@ def build_index(site, tax, entries, projects):
         select("ev", "Evidence", [(x["id"], x["name"]) for x in tax["evidence"]]),
         select("region", "Region", [(r, r) for r in regions]),
         select("org", "Organization type", [(o, o[0].upper() + o[1:]) for o in orgs]),
+        select("meth", "Method", [(m["id"], m["name"]) for m in tax["methods"]]),
     ])
     later = later_map(entries)
     first = "".join(card(e, tax, projects, "", later.get(e["id"], ())) for e in entries[:FIRST_PAGE])
@@ -382,6 +397,10 @@ def build_entry_page(site, tax, e, entries, projects):
         st = by_id(tax["project_statuses"])[proj["status"]]
         status = f' {esc(st["name"])} {nice_date(proj["status_date"])}: {esc(proj["status_note"])}'
     orgs = " ".join(flink(root, "org", o, esc(o[0].upper() + o[1:])) for o in e["org_types"])
+    method_dd = ""
+    if e.get("method"):
+        mm = by_id(tax["methods"])[e["method"]]
+        method_dd = f'<dt>Method</dt><dd>{flink(root, "meth", mm["id"], esc(mm["name"]))}: {esc(mm["meaning"][0].lower() + mm["meaning"][1:])}.</dd>'
     cat = by_id(tax["categories"])[e["category"]]
     body = f"""<main id="main" class="band single">
 <p class="back"><a href="{root}index.html">All results</a></p>
@@ -395,6 +414,7 @@ def build_entry_page(site, tax, e, entries, projects):
 <dt>In detail</dt><dd>{esc(e['in_detail'])}</dd>
 <dt>Who</dt><dd>{esc(e['who'])} <span class="tags">{orgs}</span></dd>
 <dt>Why {esc(sig['name'].lower())}</dt><dd>{esc(e['significance_reason'])}.</dd>
+{method_dd}
 <dt>Where</dt><dd>{" ".join(flink(root, "region", r, esc(r)) for r in e["regions"])}</dd>
 <dt>Project</dt><dd>{esc(proj['description'])}{status} <a href="{root}index.html?project={quote(proj['id'])}">All {len(same)} result{"s" if len(same) != 1 else ""} for {esc(proj['name'])}</a></dd>
 {extra}
@@ -431,6 +451,8 @@ def build_about(site, tax):
 {table('maturity', 'Maturity')}
 {table('significance', 'Significance')}
 {table('evidence', 'Evidence')}
+<p>Each entry also notes its method: how the result was compared. The same five steps apply in every field and every country, whatever each field calls its studies. A result with no comparison, or with no stated method, is rated minor.</p>
+{table('methods', 'Method')}
 
 <h2>Categories</h2>
 <p>Each entry gets one category, chosen by where the benefit lands.</p>
@@ -478,7 +500,8 @@ def build_feed(site, tax, entries):
         o = by_id(tax["outcomes"])[e["outcome"]]["name"]
         desc = (f"<p>{esc(e['in_short'])}</p><p><strong>Impact:</strong> {esc(e['impact'])}</p>"
                 f"<p><strong>Caveats:</strong> {esc(e['caveats'])}</p>"
-                f"<p>Outcome: {o}. Maturity: {m}. Significance: {s}. Evidence: {ev}.</p>")
+                f"<p>Outcome: {o}. Maturity: {m}. Significance: {s}. Evidence: {ev}."
+                + (f" Method: {by_id(tax['methods'])[e['method']]['name']}." if e.get("method") else "") + "</p>")
         url = f"{base}/entry/{e['id']}.html"
         title = e["title"] if e["outcome"] == "advance" else f"{o}: {e['title']}"
         items.append(
@@ -540,7 +563,7 @@ def build_404(site):
 # ---------------------------------------------------------------- data files for the browser
 
 SLIM = ["id", "date", "title", "project", "category", "regions", "org_types", "maturity",
-        "significance", "evidence", "outcome", "in_short", "impact", "caveats"]
+        "significance", "evidence", "method", "outcome", "in_short", "impact", "caveats"]
 
 
 def write_data(out, tax, entries, projects):
@@ -548,7 +571,7 @@ def write_data(out, tax, entries, projects):
     d.mkdir()
     years = {}
     for e in entries:
-        row = {k: e[k] for k in SLIM}
+        row = {k: e[k] for k in SLIM if k in e}
         row["n_src"] = len(e["sources"])
         if e.get("updates"):
             row["updates"] = e["updates"]
@@ -559,7 +582,7 @@ def write_data(out, tax, entries, projects):
         (d / name).write_text(json.dumps(years[y], ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         files.append({"year": y, "file": name, "count": len(years[y])})
     (d / "manifest.json").write_text(json.dumps({"total": len(entries), "files": files}, separators=(",", ":")), encoding="utf-8")
-    keep = ("categories", "maturity", "significance", "evidence", "outcomes", "project_statuses")
+    keep = ("categories", "maturity", "significance", "evidence", "methods", "outcomes", "project_statuses")
     (d / "taxonomy.json").write_text(json.dumps({k: tax[k] for k in keep}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (d / "projects.json").write_text(json.dumps(projects, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 

@@ -103,6 +103,8 @@ button,input,select{font:inherit;color:inherit}
 .pill{display:inline-flex;align-items:center;gap:10px;min-height:40px;padding:0 14px;border-radius:20px;border:0;background:var(--ink);color:var(--bg);font-weight:600;cursor:pointer}
 .pill span{font-size:18px;line-height:1}
 .status{margin:14px 0 0;font-size:15px;color:var(--mute)}
+.views{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:18px 0 0}
+.views[hidden]{display:none}
 .link{background:none;border:0;padding:8px 4px;color:var(--link);text-decoration:underline;cursor:pointer;font-weight:600}
 
 /* feed: one thick line, a station per result */
@@ -140,6 +142,9 @@ button,input,select{font:inherit;color:inherit}
 .bars i:nth-child(1){height:5px}.bars i:nth-child(2){height:9px}.bars i:nth-child(3){height:13px}
 .bars i.on{background:var(--ink)}
 .short{font-size:18px;line-height:1.5;margin:0 0 14px;max-width:40em}
+.psum{margin:-2px 0 14px;line-height:1.6;padding:8px 12px;border-radius:10px;background:var(--tint);font-size:15px;max-width:46em}
+.psum .pips{vertical-align:-1px;margin:0 6px 0 4px}
+.psum .all{font-weight:600;color:var(--link)}
 .later{margin:12px 0 0;font-size:15px;max-width:46em}
 .later span{font-weight:600;margin-right:4px}
 .facts,.more{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px 16px;margin:0;max-width:46em}

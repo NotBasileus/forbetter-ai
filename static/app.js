@@ -1,6 +1,8 @@
 // For Better AI feed. The page works without this script (it lists the latest results);
 // this loads every result and adds filters on any field, the timeline and shareable links.
 // card(), ratingRow() and laterLines() mirror card(), rating_row() and later_lines() in build.py: keep them in step.
+// "One per project" view (view=projects): the feed shows each project once, by its most recent matching result,
+// and maturity counts and filters use the furthest stage the project has reached across all its results.
 {
   const $ = (s) => document.querySelector(s);
   const $$ = (s) => [...document.querySelectorAll(s)];
@@ -31,24 +33,29 @@
 
   let all = [], tax = null, projects = {}, T = {}, shown = PAGE, months = [], years = [], later = {}, st = blank();
   let moreClosedByUser = false;
+  let view = ''; // '' = every result, 'projects' = one per project
+  let top = {}, ptotal = {}; // per project: furthest maturity id, number of results
 
   const readURL = () => {
     const p = new URLSearchParams(location.search);
     for (const k of KEYS) if (p.has(k)) st[k] = p.get(k);
+    view = p.get('view') === 'projects' ? 'projects' : '';
   };
   const writeURL = () => {
     try {
       const p = new URLSearchParams();
       for (const k of KEYS) if (st[k]) p.set(k, st[k]);
+      if (view) p.set('view', view);
       const qs = p.toString();
       history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
     } catch (e) { /* some framed previews refuse; filters still work */ }
   };
 
   // An entry matches every active filter except the one named in `skip` (used for counts).
-  const match = (e, skip) => {
+  // skipM leaves out the maturity filter too, for the project view, which applies it per project.
+  const match = (e, skip, skipM = false) => {
     for (const f in FIELDS) {
-      if (f === skip || !st[f]) continue;
+      if (f === skip || (skipM && f === 'm') || !st[f]) continue;
       const v = e[FIELDS[f]];
       if (Array.isArray(v) ? !v.includes(st[f]) : v !== st[f]) return false;
     }
@@ -63,6 +70,21 @@
     const q = st.q.trim().toLowerCase();
     if (q) for (const t of q.split(/\s+/)) if (!e._t.includes(t)) return false;
     return true;
+  };
+
+  // ---- one per project
+  const byProject = () => view === 'projects' && !st.project;
+  // Projects with a result that matches the filters (all but `skip`), newest result first,
+  // in order of their newest matching result. The maturity filter compares the project's furthest stage.
+  const grouped = (skip) => {
+    const g = new Map();
+    for (const e of all) {
+      if (!match(e, skip, true)) continue;
+      if (skip !== 'm' && st.m && top[e.project] !== st.m) continue;
+      if (!g.has(e.project)) g.set(e.project, []);
+      g.get(e.project).push(e);
+    }
+    return g;
   };
 
   // ---- markup
@@ -90,13 +112,24 @@
     `<p class="later"><span>Later</span> <a href="entry/${esc(x.id)}.html">${esc(x.title.replace(/:\s[^:]+$/, ''))}</a> `
     + `<time datetime="${esc(x.date)}">${niceDate(x.date)}</time></p>`).join('');
 
-  const card = (e) => {
+  // Project view: the furthest stage the project has reached and a link to all its results.
+  const projectLine = (p) => {
+    const mi = tax.maturity.findIndex((m) => m.id === top[p.id]);
+    const pips = tax.maturity.map((_, i) => `<i class="${i <= mi ? 'on' : ''}"></i>`).join('');
+    const n = ptotal[p.id] || 1;
+    let s = `<p class="psum">This project's furthest stage: <span class="pips" aria-hidden="true">${pips}</span><b>${esc(tax.maturity[mi].name)}</b>. `;
+    s += n > 1 ? `${fmt(n)} results so far. ${flink('project', p.id, `See all ${fmt(n)}`, 'all')}` : 'This is its only result so far.';
+    if (p.status && p.status !== 'active') s += ` <b>${esc(T.pst[p.status]?.name || p.status)} ${niceDate(p.status_date)}.</b>`;
+    return `${s}</p>`;
+  };
+
+  const card = (e, perProject = false) => {
     const c = T.cat[e.category];
     const p = projects[e.project] || { id: e.project, name: e.project };
     const n = e.n_src;
     return `<li class="item o-${esc(e.outcome)}"><article class="entry">`
       + `<p class="meta">${flink('cat', c.id, esc(c.name), 'cat')}${flink('project', p.id, esc(p.name), 'proj')}<time datetime="${esc(e.date)}">${niceDate(e.date)}</time></p>`
-      + `<h2><a href="entry/${esc(e.id)}.html">${esc(e.title)}</a></h2>${ratingRow(e)}`
+      + `<h2><a href="entry/${esc(e.id)}.html">${esc(e.title)}</a></h2>${ratingRow(e)}${perProject ? projectLine(p) : ''}`
       + `<p class="short">${esc(e.in_short)}</p>`
       + `<dl class="facts"><dt>Impact</dt><dd>${esc(e.impact)}</dd><dt>Caveats</dt><dd>${esc(e.caveats)}</dd></dl>`
       + laterLines(e)
@@ -127,7 +160,7 @@
     cat: () => T.cat[v]?.name || v,
     project: () => `Project: ${projects[v]?.name || v}`,
     pq: () => `Project name has: ${v}`,
-    m: () => `Maturity: ${T.mat[v]?.name || v}`,
+    m: () => `${byProject() ? 'Furthest stage' : 'Maturity'}: ${T.mat[v]?.name || v}`,
     sig: () => `${T.sig[v]?.name || v} significance`,
     ev: () => `Evidence: ${T.ev[v]?.name || v}`,
     outcome: () => T.out[v]?.name || v,
@@ -142,10 +175,21 @@
     for (const sel of $$('select[data-f]')) {
       const f = sel.dataset.f;
       const counts = {};
-      for (const e of all) {
-        if (!match(e, f)) continue;
-        const v = e[FIELDS[f]];
-        for (const x of Array.isArray(v) ? v : [v]) counts[x] = (counts[x] || 0) + 1;
+      const add = (x) => { counts[x] = (counts[x] || 0) + 1; };
+      if (byProject()) {
+        // count projects, each once per value it has
+        for (const [pid, rows] of grouped(f)) {
+          if (f === 'm') { add(top[pid]); continue; }
+          const seen = new Set();
+          for (const e of rows) { const v = e[FIELDS[f]]; for (const x of Array.isArray(v) ? v : [v]) seen.add(x); }
+          seen.forEach(add);
+        }
+      } else {
+        for (const e of all) {
+          if (!match(e, f)) continue;
+          const v = e[FIELDS[f]];
+          for (const x of Array.isArray(v) ? v : [v]) add(x);
+        }
       }
       for (const opt of sel.options) {
         if (!opt.value) continue;
@@ -172,7 +216,8 @@
 
   const updateStops = () => {
     const counts = {};
-    for (const e of all) if (match(e, 'm')) counts[e.maturity] = (counts[e.maturity] || 0) + 1;
+    if (byProject()) for (const pid of grouped('m').keys()) counts[top[pid]] = (counts[top[pid]] || 0) + 1;
+    else for (const e of all) if (match(e, 'm')) counts[e.maturity] = (counts[e.maturity] || 0) + 1;
     for (const s of $$('.stop')) {
       const n = counts[s.dataset.m] || 0;
       s.querySelector('.n').textContent = fmt(n);
@@ -180,6 +225,13 @@
       s.setAttribute('aria-pressed', String(st.m === s.dataset.m));
     }
     $('.line').classList.toggle('filtered', !!st.m);
+    $('#line-note').textContent = byProject()
+      ? 'The line counts each project once, at the furthest stage it has reached. Pick a stop to see only those projects.'
+      : 'Pick a stop on the line to see only results at that stage.';
+  };
+
+  const updateViews = () => {
+    for (const b of $$('#views .chip')) b.setAttribute('aria-pressed', String(b.dataset.view === view));
   };
 
   const activeKeys = () => {
@@ -280,8 +332,9 @@
     if (!svg || !months.length) return;
     const W = svg.clientWidth || 600, H = 150, top = 6, bottom = 22;
     const up = {}, down = {};
+    const perP = byProject();
     for (const e of all) {
-      if (!match(e, 'date')) continue;
+      if (perP ? !match(e, 'date', true) || (st.m && top[e.project] !== st.m) : !match(e, 'date')) continue;
       const mo = e.date.slice(0, 7);
       if (e.outcome === 'setback') down[mo] = (down[mo] || 0) + 1; else up[mo] = (up[mo] || 0) + 1;
     }
@@ -315,21 +368,27 @@
   // ---- apply the current filters to everything
   const apply = (resetPage = true) => {
     if (resetPage) shown = PAGE;
-    if (st.project) st.pq = '';
-    const res = all.filter((e) => match(e));
-    list.innerHTML = res.slice(0, shown).map(card).join('');
+    if (st.project) { st.pq = ''; view = ''; } // a picked project shows its whole history
+    const perP = byProject();
+    const res = perP ? [...grouped().values()].map((rows) => rows[0]) : all.filter((e) => match(e));
+    const unit = perP ? 'project' : 'result';
+    const total = perP ? Object.keys(top).length : all.length;
+    list.innerHTML = res.slice(0, shown).map((e) => card(e, perP)).join('');
     const more = $('#more');
     more.hidden = res.length <= shown;
-    more.textContent = `Show more results (${fmt(Math.max(0, res.length - shown))} more)`;
+    more.textContent = `Show more ${unit}s (${fmt(Math.max(0, res.length - shown))} more)`;
     $('#empty').hidden = res.length > 0;
     const nAct = updateActive();
-    $('#count').textContent = nAct ? `${fmt(res.length)} of ${fmt(all.length)} results match` : `All ${fmt(all.length)} results, newest first`;
+    $('#count').textContent = nAct
+      ? `${fmt(res.length)} of ${fmt(total)} ${unit}s match`
+      : perP ? `All ${fmt(total)} projects, each shown by its most recent result` : `All ${fmt(total)} results, newest first`;
     $('#clear').hidden = !nAct;
     const q = $('#q');
     if (document.activeElement !== q) q.value = st.q;
     if (document.activeElement !== pin) pin.value = st.project ? (projects[st.project]?.name || st.project) : st.pq;
     pin.classList.toggle('set', !!(st.project || st.pq));
     px.hidden = !pin.value;
+    updateViews();
     updateSelects();
     updateDates();
     updateMore();
@@ -369,6 +428,13 @@
     $('#clear').addEventListener('click', reset);
     $('#clear2').addEventListener('click', reset);
     $('#more').addEventListener('click', () => { shown += PAGE; apply(false); });
+    $('#views').addEventListener('click', (ev) => {
+      const b = ev.target.closest('.chip');
+      if (!b || !all.length || b.dataset.view === view) return;
+      view = b.dataset.view;
+      if (view && st.project) { st.project = ''; st.pq = ''; } // one per project means across projects
+      apply();
+    });
 
     // More filters
     $('#more-toggle').addEventListener('click', () => {
@@ -496,6 +562,13 @@
         if (e.updates) (later[e.updates] = later[e.updates] || []).push(e);
       }
       for (const k in later) later[k].sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : 0));
+      const mIdx = Object.fromEntries(tax.maturity.map((m, i) => [m.id, i]));
+      top = {}; ptotal = {};
+      for (const e of all) {
+        ptotal[e.project] = (ptotal[e.project] || 0) + 1;
+        if (!top[e.project] || mIdx[e.maturity] > mIdx[top[e.project]]) top[e.project] = e.maturity;
+      }
+      $('#views').hidden = false;
       months = monthRange();
       buildDateControls();
       readURL();

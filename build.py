@@ -318,6 +318,7 @@ def build_index(site, tax, entries, projects):
     later = later_map(entries)
     first = "".join(card(e, tax, projects, "", later.get(e["id"], ())) for e in entries[:FIRST_PAGE])
     n = len(entries)
+    n_proj = len({e["project"] for e in entries})
     setbacks = sum(1 for e in entries if e["outcome"] == "setback")
     newest = nice_date(entries[0]["date"]) if entries else "none yet"
     body = f"""<main id="main">
@@ -328,7 +329,7 @@ def build_index(site, tax, entries, projects):
     <span class="bend" aria-hidden="true"></span>
     {stops}
   </div>
-  <p class="note"><span id="hero-note">{n:,} results so far, newest from {newest}{f', including {setbacks:,} setbacks' if setbacks else ''}.</span> Pick a stop on the line to see only results at that stage.</p>
+  <p class="note"><span id="hero-note">{n:,} result{'' if n == 1 else 's'} from {n_proj:,} project{'' if n_proj == 1 else 's'} so far, newest from {newest}{f', including {setbacks:,} setback' + ('' if setbacks == 1 else 's') if setbacks else ''}.</span> <span id="line-note">Pick a stop on the line to see only results at that stage.</span></p>
 </section>
 <section class="tools band" id="tools" aria-label="Filters">
   <div class="chart-wrap">
@@ -346,6 +347,7 @@ def build_index(site, tax, entries, projects):
   <p class="more-row"><button type="button" class="more-toggle" id="more-toggle" aria-expanded="false" aria-controls="more-filters">More filters</button></p>
   <div class="row" id="more-filters" hidden>{more_filters}</div>
   <div class="active" id="active" aria-label="Active filters"></div>
+  <div class="views" id="views" hidden><span class="lbl" id="views-lbl">Show</span><div class="presets" role="group" aria-labelledby="views-lbl"><button type="button" class="chip" data-view="" aria-pressed="true">Every result</button><button type="button" class="chip" data-view="projects" aria-pressed="false">One per project</button></div></div>
   <p class="status"><span id="count" aria-live="polite">Showing the latest {min(n, FIRST_PAGE)} of {n:,} results</span> <button type="button" id="clear" class="link" hidden>Clear all filters</button></p>
 </section>
 <section class="feed band" aria-label="Results">

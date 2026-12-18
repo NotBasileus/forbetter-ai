@@ -1,0 +1,33 @@
+{
+  "id": "2026-10-15-alertcalifornia-ai-first-spotted",
+  "date": "2026-10-15",
+  "added": "2026-12-18",
+  "title": "AI cameras now first to spot about half of California wildfires: ALERTCalifornia",
+  "project": "alert-california",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Share of fires found first, with no earlier figure to compare",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "ALERTCalifornia at UC San Diego, funded mostly by Cal Fire and large utilities.",
+  "in_short": "A statewide network of cameras scanned by AI is now the first to spot about half of California's wildfires, often before anyone calls 911.",
+  "impact": "The network's principal investigator told the New York Times that 51% of California wildfires are first spotted through its AI, and that the share is growing. The network has about 1,300 cameras, with a goal of 1,800, and AI has scanned its footage since 2023.",
+  "caveats": "The figure comes from the people who run the network, with no period, method or earlier share given. The opened page does not say how many minutes earlier fires are found, or whether faster detection changed fire size or damage. Human staff and fire agencies confirm each detection.",
+  "in_detail": "Mountaintop cameras stream to an AI system that flags likely smoke, and alerts go to fire agencies for confirmation. The network covers much of the state and has run AI detection since 2023. The share of first detections is a count of things done because of the AI, with nothing to compare it against.",
+  "sources": [
+    {
+      "title": "Remote cameras and AI spot wildfires (New York Times, via The Philadelphia Inquirer)",
+      "url": "https://www.inquirer.com/news/nation-world/remote-cameras-ai-spot-wildfires-crew-satellite-wifi-california-20261015.html",
+      "kind": "independent"
+    }
+  ]
+}

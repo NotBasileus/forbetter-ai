@@ -1,0 +1,37 @@
+{
+  "id": "2025-06-27-mai-dxo-sequential-diagnosis",
+  "date": "2025-06-27",
+  "added": "2026-12-18",
+  "title": "AI solves four times as many hard case puzzles as generalist doctors: Microsoft MAI-DxO",
+  "project": "microsoft-mai-dxo",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "80% vs 20% correct, but doctors worked without their usual references",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Microsoft AI, using models from OpenAI and other developers.",
+  "in_short": "In benchmark tests on published hard cases, a Microsoft AI system reached the right diagnosis far more often than generalist doctors, while ordering cheaper tests. No real patients were involved.",
+  "impact": "On 304 New England Journal of Medicine case records, MAI-DxO paired with OpenAI o3 was correct in 80% of cases, about four times the 20% average of generalist physicians; its most accurate setting reached 85.5%. It cut estimated diagnostic costs 20% against the physicians and 70% against o3 used on its own (Microsoft preprint).",
+  "caveats": "Microsoft's own preprint, not peer reviewed at the time. Cases are published teaching puzzles, not real patients, and test costs are simulated. The physicians were generalists, and the opened pages do not show that they could use the references or colleagues they normally would, which favours the AI; the significance is held at moderate for that reason.",
+  "in_detail": "The benchmark turns case records into sequential diagnosis: the solver starts from a short summary and must ask a gatekeeper model for each history detail or test, paying a virtual cost for each. MAI-DxO is an orchestration layer that simulates a panel of clinician roles over a base language model. Twenty-one practicing physicians from the US and UK took the same cases.",
+  "sources": [
+    {
+      "title": "Sequential Diagnosis with Language Models (arXiv preprint)",
+      "url": "https://arxiv.org/abs/2506.22405",
+      "kind": "primary"
+    },
+    {
+      "title": "The Path to Medical Superintelligence (Microsoft AI)",
+      "url": "https://microsoft.ai/news/the-path-to-medical-superintelligence/",
+      "kind": "primary"
+    }
+  ]
+}

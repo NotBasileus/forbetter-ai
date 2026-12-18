@@ -1,0 +1,117 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2026-09-28 to 2026-10-27 (backfill of the weeks before the earlier sweeps, which start 2026-10-28)",
+ "searches": [
+  {
+   "id": "bf-2026-cities-1",
+   "query": "city used AI traffic signals OR transit results October 2026",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-cities-2",
+   "query": "AI potholes OR road maintenance OR building permits city results 2026 October",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-cities-3",
+   "query": "bus commute times faster AI study city 2026 September October",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-cities-4",
+   "query": "robotaxi OR autonomous vehicle safety crash study results published October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-cities-5",
+   "query": "AI building energy OR city street safety camera results reported October 2026 city council",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-cities-6",
+   "query": "AI parking OR congestion OR traffic deaths reduced city announcement figures fall 2026",
+   "results": 19
+  }
+ ],
+ "items": [
+  {
+   "title": "Dallas changes AI trash-truck code cameras after NBC 5 investigation",
+   "url": "https://www.nbcdfw.com/investigations/dallas-makes-changes-to-ai-camera-code-enforcement-program-following-nbc-5-investigation/4093127/?noamp=mobile",
+   "date": "2026-10-19",
+   "found_by": [
+    "bf-2026-cities-5"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-10-19-dallas-ai-code-cameras-changes",
+   "category": "cities"
+  },
+  {
+   "title": "Dayton RTA AI tool finds rider transfer routes within five minutes (Cities Today, via Planetizen)",
+   "url": "https://www.planetizen.com/news/2026/10/138639-ohio-town-using-ai-speed-transit-analysis",
+   "date": "2026-10-08",
+   "found_by": [
+    "bf-2026-cities-1"
+   ],
+   "outcome": "lead",
+   "reason": "In window and may qualify (a test result with no baseline, minor), but the original Cities Today page would not open and the only figure is a time with no accuracy or comparison; open the original before writing.",
+   "category": "cities"
+  },
+  {
+   "title": "APTA AI in transit primer: NYC MTA bus lane cameras cut collisions 20% (ASCE report)",
+   "url": "https://www.asce.org/publications-and-news/civil-engineering-source/article/2026/10/21/transit-agencies-are-testing-ais-potential-report-finds-with-broader-adoption-likely",
+   "date": "2026-05-01",
+   "found_by": [
+    "bf-2026-cities-1"
+   ],
+   "outcome": "lead",
+   "reason": "Re-reports a May 2026 APTA primer; the MTA bus-lane camera results (5% faster, 20% fewer collisions) qualify for the 2026 cities or safety backfill from the primer or MTA source.",
+   "category": "cities"
+  },
+  {
+   "title": "Boston AI and GPS signal priority for buses cuts travel time 8%",
+   "url": "https://www.yahoo.com/news/articles/boston-testing-ai-manage-traffic-104139522.html",
+   "date": "2026-01-01",
+   "found_by": [
+    "bf-2026-cities-3"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (pilot with a measured cut), but the opened page gives no date; find the city release and date it.",
+   "category": "cities"
+  },
+  {
+   "title": "Waymo robotaxis crash less than people (IIHS)",
+   "url": "https://www.iihs.org/news/detail/waymos-driverless-cars-crash-less-often-than-people",
+   "date": "2026-07-23",
+   "found_by": [
+    "bf-2026-cities-4"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (independent evaluation, safety), but dated 2026-07-23, before this window; check the site for an existing Waymo entry first.",
+   "category": "cities"
+  },
+  {
+   "title": "San José buses 20% faster with AI signal priority",
+   "url": "https://www.planetizen.com/news/2026/02/136917-san-joses-buses-run-20-faster-thanks-ai",
+   "date": "2026-02-05",
+   "found_by": [
+    "bf-2026-cities-1",
+    "bf-2026-cities-3"
+   ],
+   "outcome": "skipped",
+   "reason": "Already in data/leads.json; outside this window",
+   "category": "cities"
+  },
+  {
+   "title": "Atlanta uses AI to find potholes before they form (Axios)",
+   "url": "https://www.axios.com/local/atlanta/2026/09/15/atlanta-potholes-cyvl-road-improvements",
+   "date": "2026-09-15",
+   "found_by": [
+    "bf-2026-cities-2"
+   ],
+   "outcome": "lead",
+   "reason": "Not opened; dated 2026-09-15, before this window. Check for a measured result.",
+   "category": "cities"
+  }
+ ]
+}

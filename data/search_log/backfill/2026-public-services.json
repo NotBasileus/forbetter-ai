@@ -1,0 +1,115 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2026-09-28 to 2026-10-27 (backfill of the weeks before the earlier sweeps, which start 2026-10-28)",
+ "searches": [
+  {
+   "id": "bf-2026-public-services-1",
+   "query": "government agency AI chatbot residents results October 2026",
+   "results": 19
+  },
+  {
+   "id": "bf-2026-public-services-2",
+   "query": "AI benefits claims backlog processing time cut agency 2026 October",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-public-services-3",
+   "query": "AI legal aid OR court help people without lawyers results 2026 September October",
+   "results": 13
+  },
+  {
+   "id": "bf-2026-public-services-4",
+   "query": "humanitarian aid AI targeting OR cash transfers OR refugees results report October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-public-services-5",
+   "query": "\"October 2026\" city OR state AI pilot results residents permits OR 311 OR benefits faster",
+   "results": 15
+  },
+  {
+   "id": "bf-2026-public-services-6",
+   "query": "audit OR inspector general report AI system government errors 2026 October",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-public-services-7",
+   "query": "UK government AI tool civil servants trial results October 2026 Humphrey OR Consult",
+   "results": 20
+  },
+  {
+   "id": "bf-2026-public-services-8",
+   "query": "IA governo serviço público resultados outubro 2026 OR inteligencia artificial gobierno resultados octubre 2026 (Portuguese, Spanish)",
+   "results": 18
+  }
+ ],
+ "items": [
+  {
+   "title": "Social Security FY2026 best performance; 800-number answer time 5.6 vs 28 minutes",
+   "url": "https://www.ssa.gov/news/en/press/releases/2026-10-23.html",
+   "date": "2026-10-23",
+   "found_by": [
+    "bf-2026-public-services-2"
+   ],
+   "outcome": "skipped",
+   "reason": "The release never names AI; credits IVR, call routing and process changes (What qualifies: AI must play a named part)",
+   "category": "public-services"
+  },
+  {
+   "title": "GiveDirectly's AI flood-cash experiment in Nigeria left vulnerable farmers behind (The New Humanitarian)",
+   "url": "https://www.thenewhumanitarian.org/investigations/2026/08/31/givedirectlys-ai-experiment-left-vulnerable-flood-victims-behind-nigeria",
+   "date": "2026-08-31",
+   "found_by": [
+    "bf-2026-public-services-4"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies as a setback (harm found in use, independent investigation), but dated 2026-08-31, before this window. Enter with the original 2024 GiveDirectly result if one was published.",
+   "category": "public-services"
+  },
+  {
+   "title": "Humphrey Minute trial at 25 councils (ITPro)",
+   "url": "https://www.itpro.com/uk/business/public-sector/governments-humphrey-ai-tool-helps-local-authorities-cut-costs",
+   "date": "2025-05-26",
+   "found_by": [
+    "bf-2026-public-services-7"
+   ],
+   "outcome": "lead",
+   "reason": "Possibly qualifies (an hour of admin saved per meeting hour in early tests, self-reported), dated 2025-05-26; for the 2025 public-services backfill from the DSIT release.",
+   "category": "public-services"
+  },
+  {
+   "title": "Bellevue permitting AI smart assistant (Govstream.ai)",
+   "url": "https://www.govtech.com/artificial-intelligence/ai-smart-assistant-gets-to-work-in-city-planning-department",
+   "date": "2025-08-29",
+   "found_by": [
+    "bf-2026-public-services-5"
+   ],
+   "outcome": "skipped",
+   "reason": "Deployment with no figures (needs a concrete reported result)",
+   "category": "public-services"
+  },
+  {
+   "title": "Pentagon responsible-AI guidelines not always followed (GAO, NPR)",
+   "url": "https://www.stlpr.org/npr/2026-10-23/the-pentagons-guidelines-for-responsible-ai-arent-always-followed-report-shows",
+   "date": "2026-10-23",
+   "found_by": [
+    "bf-2026-public-services-6"
+   ],
+   "outcome": "skipped",
+   "reason": "Not opened; title describes a governance compliance audit, not a result of an AI tool for people",
+   "category": "public-services"
+  },
+  {
+   "title": "Stanford study of AI tools in Los Angeles tenant cases",
+   "url": "https://news.stanford.edu/stories/2026/08/ai-tools-tenant-cases-los-angeles-superior-court",
+   "date": "2026-08-01",
+   "found_by": [
+    "bf-2026-public-services-3"
+   ],
+   "outcome": "lead",
+   "reason": "Not opened; dated August 2026, before this window. May hold a measured result for self-represented tenants; check in the next window.",
+   "category": "public-services"
+  }
+ ]
+}

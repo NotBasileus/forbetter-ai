@@ -1,0 +1,121 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2026-09-28 to 2026-10-27 (backfill of the weeks before the earlier sweeps, which start 2026-10-28)",
+ "searches": [
+  {
+   "id": "bf-2026-safety-1",
+   "query": "AI stopped scams OR fraud results bank October 2026",
+   "results": 13
+  },
+  {
+   "id": "bf-2026-safety-2",
+   "query": "AI found software vulnerabilities fixed security results October 2026",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-safety-3",
+   "query": "SynthID Bio watermark AI-designed proteins Nature DeepMind",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-safety-4",
+   "query": "AI child safety OR road safety OR crash reduction results announced October 2026",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-safety-5",
+   "query": "AI scam detection phone calls OR messages blocked results announced October 2026",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-safety-6",
+   "query": "AI cybersecurity agent defenders results study published October 2026 vulnerabilities patched open source",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-safety-7",
+   "query": "AI deepfake OR child abuse content detection results report October 2026",
+   "results": 16
+  }
+ ],
+ "items": [
+  {
+   "title": "Google DeepMind SynthID Bio watermarking for AI-designed proteins (Nature)",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synthid-bio/",
+   "date": "2026-09-30",
+   "found_by": [
+    "bf-2026-safety-3"
+   ],
+   "outcome": "lead",
+   "reason": "In window and likely qualifies (lab result, release to researchers), but not written in this run; flagged for the owner to decide how biology-design entries should be handled before entering it.",
+   "category": "safety"
+  },
+  {
+   "title": "Does AI Help Cyber Attackers or Defenders? (XOR, Protego, CISPA; arXiv 2610.06584)",
+   "url": "https://arxiv.org/pdf/2610.06584",
+   "date": "2026-10-01",
+   "found_by": [
+    "bf-2026-safety-6"
+   ],
+   "outcome": "lead",
+   "reason": "Likely qualifies (independent preprint, mixed: repair beat attack in two of five environments; attacker won 115 of 117 follow-up rounds), but the exact October date is not on the opened page; confirm it on the arXiv abstract page and enter it.",
+   "category": "safety"
+  },
+  {
+   "title": "Samsara Safety Report: 73% crash-rate reduction for fleets on its full AI package",
+   "url": "https://www.freightwaves.com/news/ai-safety-solutions-see-73-reduction-in-crash-rates-samsara-report",
+   "date": "2025-11-04",
+   "found_by": [
+    "bf-2026-safety-4"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (self-reported, controlled against fleets overall), dated 2025-11-04; for the 2025 safety backfill. Check whether Midland fleet entry overlaps.",
+   "category": "safety"
+  },
+  {
+   "title": "Vision Zero South West AI seatbelt and phone cameras (GB News)",
+   "url": "https://www.gbnews.com/lifestyle/cars/ai-road-cameras-impact-road-deaths-devon-cornwall",
+   "date": "2026-05-29",
+   "found_by": [
+    "bf-2026-safety-4"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (offences halved in camera data; casualty drop credited to several initiatives), dated May 2026 with results from 2024; for the 2024 or 2026 safety backfill.",
+   "category": "safety"
+  },
+  {
+   "title": "Virgin Media O2 AI flags 1 billion suspected scam and spam calls",
+   "url": "https://news.virginmediao2.co.uk/ai-helps-virgin-media-o2-detect-and-flag-1-billion-suspected-scam-and-spam-calls-to-customers/",
+   "date": "2026-03-06",
+   "found_by": [
+    "bf-2026-safety-5"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies as a use count (method none, minor), dated March 2026; for the 2026 safety backfill.",
+   "category": "safety"
+  },
+  {
+   "title": "Bank of Ireland payment fraud losses down 25% (Featurespace)",
+   "url": "https://www.thinkbusiness.ie/articles/bank-of-ireland-ai-payment-fraud-losses-drop-featurespace/",
+   "date": "2026-06-19",
+   "found_by": [
+    "bf-2026-safety-1"
+   ],
+   "outcome": "skipped",
+   "reason": "Already in data/leads.json; outside this window",
+   "category": "safety"
+  },
+  {
+   "title": "IWF 2026 report on AI-generated child sexual abuse material",
+   "url": "https://www.iwf.org.uk/aireport",
+   "date": "2026-03-24",
+   "found_by": [
+    "bf-2026-safety-7"
+   ],
+   "outcome": "skipped",
+   "reason": "Not opened; title describes a report on harm made with AI, not a result of an AI tool used for safety",
+   "category": "safety"
+  }
+ ]
+}

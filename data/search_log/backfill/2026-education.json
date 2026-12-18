@@ -1,0 +1,160 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2026-09-28 to 2026-10-27 (backfill of the weeks before the earlier sweeps, which start 2026-10-28)",
+ "searches": [
+  {
+   "id": "bf-2026-education-1",
+   "query": "AI tutor students test scores study results October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-2",
+   "query": "students using ChatGPT learned less OR more study 2026 September October",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-3",
+   "query": "school district AI teachers time saved results 2026 October",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-education-4",
+   "query": "AI reading OR math learning app children low-income countries randomized trial 2026 results",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-5",
+   "query": "\"October 2026\" study AI chatbot students learning outcomes randomized working paper",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-6",
+   "query": "AI tutoring program results announced university OR state October 2026 pass rates",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-education-7",
+   "query": "AI grading OR feedback essays teachers study accuracy published 2026 October",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-8",
+   "query": "Hechinger proof points AI October 2026",
+   "results": 18
+  }
+ ],
+ "items": [
+  {
+   "title": "Course-integrated AI tutor lowered grades 0.37 SD in a randomized university trial (IZA DP 18989)",
+   "url": "https://www.iza.org/publications/dp/18989",
+   "date": "2026-10-01",
+   "found_by": [
+    "bf-2026-education-5"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-10-01-umd-ai-tutor-lower-grades",
+   "category": "education"
+  },
+  {
+   "title": "UMD AI tutoring study coverage (WINS Solutions)",
+   "url": "https://www.winssolutions.org/ai-tutoring-college-grades-maryland-study/",
+   "date": "2026-10-07",
+   "found_by": [
+    "bf-2026-education-6"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-10-01-umd-ai-tutor-lower-grades",
+   "category": "education"
+  },
+  {
+   "title": "Making AI Tutoring Work for Poorer Schools (IZA DP 19025): reviews Rori Ghana, Copilot Nigeria, Gemini Sierra Leone and a null rural China trial",
+   "url": "https://docs.iza.org/dp19025.pdf",
+   "date": "2026-10-01",
+   "found_by": [
+    "bf-2026-education-4",
+    "bf-2026-education-5"
+   ],
+   "outcome": "lead",
+   "reason": "A review essay, not a result itself (Review articles are leads). Trials it names not on the site: Rori in Ghana (0.36 SD), Microsoft Copilot in Nigeria (0.31 SD) and an AI personalization trial in rural China (-0.04 SD, a setback); find each original paper and enter it by its own date.",
+   "category": "education"
+  },
+  {
+   "title": "From Cheap Answers to Lasting Learning (IZA DP 19072)",
+   "url": "https://docs.iza.org/dp19072.pdf",
+   "date": "2026-11-01",
+   "found_by": [
+    "bf-2026-education-4"
+   ],
+   "outcome": "skipped",
+   "reason": "Perspective and review paper with no new result (Review articles are leads, sourced to the results themselves)",
+   "category": "education"
+  },
+  {
+   "title": "Faster Completion, Less Learning: ALEKS word-problem accuracy fell after ChatGPT (UC Irvine, McGraw Hill)",
+   "url": "https://hechingerreport.org/proof-points-ai-eroding-math-skills/",
+   "date": "2026-06-01",
+   "found_by": [
+    "bf-2026-education-2"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies as a setback for a kind of tool students use (observational, independent preprint), but dated June 2026 (arXiv 2605.21629), before this window; for the 2026 education backfill.",
+   "category": "education"
+  },
+  {
+   "title": "Bocconi and OpenAI randomized experiment: ChatGPT and causal-reasoning training on business case writing",
+   "url": "https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training/",
+   "date": "2026-08-27",
+   "found_by": [
+    "bf-2026-education-5"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (randomized, self-reported), but dated 2026-08-27, before this window; open the working paper for effect sizes.",
+   "category": "education"
+  },
+  {
+   "title": "GED and Me AI tutor linked to higher math retake pass rates (PR Newswire)",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261201dc09887/new-data-shows-ai-tutor-is-helping-adult-learners-improve-ged-outcomes",
+   "date": "2026-12-01",
+   "found_by": [
+    "bf-2026-education-6"
+   ],
+   "outcome": "lead",
+   "reason": "Not opened; dated 2026-12-01, after this window and inside the earlier sweep range, not on the site. Open and check for a measured comparison.",
+   "category": "education"
+  },
+  {
+   "title": "Five things to know about a new AI tutor study (The 74)",
+   "url": "https://www.the74million.org/article/five-things-you-should-know-about-new-ai-tutor-study/",
+   "date": "2026-12-09",
+   "found_by": [
+    "bf-2026-education-1"
+   ],
+   "outcome": "lead",
+   "reason": "Not opened; December 2026, after this window. Identify the study and check whether it is on the site.",
+   "category": "education"
+  },
+  {
+   "title": "Harvard AI tutor study eleven months later (ETC Journal)",
+   "url": "https://etcjournal.com/2026/10/17/the-harvard-ai-tutor-study-eleven-months-later/",
+   "date": "2026-10-17",
+   "found_by": [
+    "bf-2026-education-6"
+   ],
+   "outcome": "skipped",
+   "reason": "Commentary written with AI assistance about an older study (opinion; machine-assisted coverage is not a source)",
+   "category": "education"
+  },
+  {
+   "title": "Teachers save time with AI surveys (Gallup, EdSource)",
+   "url": "https://edsource.org/updates/artificial-intelligence-tools-help-teachers-save-time-new-survey-finds",
+   "date": "2026-06-01",
+   "found_by": [
+    "bf-2026-education-3"
+   ],
+   "outcome": "skipped",
+   "reason": "Survey of teachers' own estimates of time saved, outside this window; not a measured result for students",
+   "category": "education"
+  }
+ ]
+}

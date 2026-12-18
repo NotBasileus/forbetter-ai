@@ -1,0 +1,127 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2026-09-28 to 2026-10-27 (backfill of the weeks before the earlier sweeps, which start 2026-10-28)",
+ "searches": [
+  {
+   "id": "bf-2026-energy-1",
+   "query": "AI power grid results utility October 2026",
+   "results": 20
+  },
+  {
+   "id": "bf-2026-energy-2",
+   "query": "AI helped utility customers save energy bills results 2026 October",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-energy-3",
+   "query": "AI fusion OR solar OR wind forecasting improvement study published October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-energy-4",
+   "query": "AI data center cooling OR building energy use cut percent results September October 2026",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-energy-5",
+   "query": "\"October 2026\" AI grid operator OR transmission OR battery storage results announced percent",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-energy-6",
+   "query": "AI interconnection study faster utility results October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-energy-7",
+   "query": "AI energy news week of October 12 2026 canary media OR utility dive",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-energy-8",
+   "query": "virtual power plant AI demand response results megawatts October 2026",
+   "results": 20
+  },
+  {
+   "id": "bf-2026-energy-9",
+   "query": "AI helped homes OR factories use less electricity study 2026 September October findings",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-energy-10",
+   "query": "AI wind turbine OR solar farm maintenance output increase reported 2026 October",
+   "results": 18
+  }
+ ],
+ "items": [
+  {
+   "title": "NextEra Grid Composer: over $20 million in customer savings this year (FPL)",
+   "url": "https://www.powermag.com/nextera-santee-cooper-point-to-real-dollar-savings-from-ai-deployments/",
+   "date": "2026-09-02",
+   "found_by": [
+    "bf-2026-energy-2"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (use with a reported saving, method not-stated, self-reported), but dated 2026-09-02, before this window; Santee Cooper figures in the same article are projections and stay out.",
+   "category": "energy"
+  },
+  {
+   "title": "Schneider Electric study: AI building management cuts HVAC energy 15-27% in simulation",
+   "url": "https://www.achrnews.com/articles/166716-study-ai-enabled-bms-cuts-hvac-energy-use-by-up-to-27",
+   "date": "2026-09-23",
+   "found_by": [
+    "bf-2026-energy-4",
+    "bf-2026-energy-9"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies as a simulation result (early, self-reported), but dated 2026-09-23, five days before this window; rate on the 7.2-12.7% added saving over a traditional BMS, not the up-to figure.",
+   "category": "energy"
+  },
+  {
+   "title": "Portland General Electric and GridCARE unlock 80 MW for data centers",
+   "url": "https://www.energycentral.com/intelligent-utility/post/news-portland-general-electric-invests-in-ai-powered-flexibility-to-ytyCkFKmNBXD6dt",
+   "date": "2025-10-20",
+   "found_by": [
+    "bf-2026-energy-7"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (count of capacity unlocked, method none), but dated 2025-10-20; for the 2025 energy backfill.",
+   "category": "energy"
+  },
+  {
+   "title": "AI in Charge: AI-controlled EV charging cuts peak household demand 42% in a randomized field experiment (NBER w34709)",
+   "url": "https://www.nber.org/papers/w34709",
+   "date": "2026-01-01",
+   "found_by": [
+    "bf-2026-energy-9"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (randomized, independent working paper), but the opened page gives only the year 2026; confirm the exact date for the 2026 energy backfill.",
+   "category": "energy"
+  },
+  {
+   "title": "Oracle Opower 1 GW peak demand reduction",
+   "url": "https://www.unite.ai/da/oracle-opower-ai-helps-utilities-cut-peak-demand-by-1-gw/",
+   "date": "2026-11-11",
+   "found_by": [
+    "bf-2026-energy-2",
+    "bf-2026-energy-8"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-11-11-opower-1gw-peak-demand",
+   "category": "energy"
+  },
+  {
+   "title": "CPower, Bentaus and Supermicro flex AI compute load for demand response",
+   "url": "https://www.barchart.com/story/news/415314/cpower-bentaus-and-supermicro-successfully-flex-ai-compute-load-for-demand-response",
+   "date": "2026-01-01",
+   "found_by": [
+    "bf-2026-energy-8"
+   ],
+   "outcome": "skipped",
+   "reason": "Source page would not open (Skip results whose sources no longer open); title suggests AI is the load, not the tool",
+   "category": "energy"
+  }
+ ]
+}

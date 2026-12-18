@@ -1,0 +1,33 @@
+{
+  "id": "2026-10-31-deepdelivery-mrna-scaffolds",
+  "date": "2026-10-31",
+  "added": "2026-12-18",
+  "title": "AI finds human proteins that can carry mRNA into cells: DeepDelivery",
+  "project": "deepdelivery",
+  "category": "health",
+  "regions": [
+    "China",
+    "Hong Kong"
+  ],
+  "org_types": [
+    "research institute",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Best find beat known delivery proteins in lab tests",
+  "evidence": "peer-reviewed",
+  "outcome": "advance",
+  "who": "The Shenzhen Institutes of Advanced Technology, with the Chinese University of Hong Kong and Zhejiang Lab.",
+  "in_short": "An AI screen of the whole human protein set found proteins that can form tiny shells to carry mRNA into cells, in lab tests. Using the body's own proteins could make mRNA medicines less likely to trigger the immune system.",
+  "impact": "The pipeline screened 109,375 human protein sequences down to 512 candidates. Of 15 candidates tested, 12 formed capsid-like shells and delivered working mRNA. The best, RTL8B, reached 73.2% transduction efficiency, above the reference proteins Arc, PEG10 and PNMA2. Trimming TRIM25 raised its efficiency from 37.8% to 65.4%.",
+  "caveats": "Cell-culture results only; safety, dosing and behaviour in animals are untested, and immune data are preliminary. Delivery efficiency depends on yield, dose and cell type, with no standard measures yet.",
+  "in_detail": "DeepDelivery uses a 1D convolutional network that reached 93.4% recall and 96.2% precision on a low-similarity test set. It ran about 25 times faster than the Diamond search tool. Candidates were fitted with a membrane-binding domain, a budding peptide and an RNA-binding module so all could be compared on equal terms.",
+  "sources": [
+    {
+      "title": "AI-driven discovery and engineering of human-derived protein scaffolds for mRNA delivery (BAAI Hub summary of the Nature Communications paper)",
+      "url": "https://hub.baai.ac.cn/view/59932",
+      "kind": "independent"
+    }
+  ]
+}

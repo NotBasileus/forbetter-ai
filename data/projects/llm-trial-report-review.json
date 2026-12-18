@@ -1,0 +1,6 @@
+{
+  "id": "llm-trial-report-review",
+  "name": "LLM review of clinical trial reports (ResearchHub study)",
+  "description": "Tests of whether large language models can catch methodological errors in reports of clinical trials.",
+  "status": "active"
+}

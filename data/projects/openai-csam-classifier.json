@@ -1,0 +1,6 @@
+{
+  "id": "openai-csam-classifier",
+  "name": "OpenAI CSAM image classifier",
+  "description": "An OpenAI image classifier, built with NCMEC, that flags likely child sexual abuse material for human review.",
+  "status": "active"
+}

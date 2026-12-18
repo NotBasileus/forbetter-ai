@@ -1,0 +1,37 @@
+{
+  "id": "2026-11-16-openai-csam-classifier",
+  "date": "2026-11-16",
+  "added": "2026-12-18",
+  "title": "Free classifier helps safety teams find child abuse images, including AI-made: OpenAI",
+  "project": "openai-csam-classifier",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Gain reported without a named baseline",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "OpenAI, with the US National Center for Missing and Exploited Children (NCMEC).",
+  "in_short": "OpenAI released a free tool for vetted child-safety teams that flags likely child sexual abuse images, including AI-generated ones, for human review. OpenAI says early tests cut the number of images reviewers must check.",
+  "impact": "OpenAI reports early-testing results: the classifier flagged 48% fewer images while finding the same number of abusive ones. Images it flagged were twice as likely to be abusive.",
+  "caveats": "OpenAI's own early-testing figures, with no named comparison system and no independent evaluation. Access is limited to vetted organizations. A score alone cannot establish that an image is abuse material; people make that call.",
+  "in_detail": "The classifier scores new images that hash-matching against known material cannot catch and returns a separate signal for likely AI-generated material. It is free through OpenAI's API after an intake review. OpenAI paired the release with warnings and 24-hour pauses for ChatGPT users who seek such material.",
+  "sources": [
+    {
+      "title": "OpenAI releases CSAM image classifier and ChatGPT suspension warnings (Let's Data Science)",
+      "url": "https://letsdatascience.com/news/openai-releases-csam-image-classifier-and-chatgpt-suspension-0986afd3",
+      "kind": "independent"
+    },
+    {
+      "title": "OpenAI releases a new image classifier and ChatGPT warnings to combat CSAM (TechCrunch)",
+      "url": "https://techcrunch.com/2026/11/16/openai-releases-a-new-image-classifier-and-chatgpt-warnings-to-combat-csam/",
+      "kind": "independent"
+    }
+  ]
+}

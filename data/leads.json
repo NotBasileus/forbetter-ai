@@ -12,5 +12,40 @@
     "url": "https://www.news-medical.net/news/20260902/Generative-AI-helps-scientists-design-entirely-new-RNA-transporters.aspx",
     "category": "health",
     "why": "Peer-reviewed in Nature 2026-09-02 (DOI 10.1038/s41586-026-10952-3); abstract reports RNA transfer several orders of magnitude above widely used vehicles, over 100 designs, pig Duchenne gene edit. Earlier preprint on Research Square 2024-10-14 (rs-5123765, DOI 10.21203/rs.3.rs-5123765/v1); its text (a .docx) could not be read. Open the preprint and get a confirmed fold figure, then enter the pair."
+  },
+  {
+    "title": "Khan Academy with Khanmigo: small math gains in a two-year randomized trial, no sign the AI tutor added to them (NBER w35620)",
+    "date": "2026-08-01",
+    "url": "https://www.nber.org/papers/w35620",
+    "category": "education",
+    "why": "Found in the 2026-12-18 thin-category sweep, outside its window. Cluster randomized trial in 18 Tennessee middle schools (Oreopoulos and Low): +1.3 national percentile ranks per term, about 0.06-0.08 SD a year; gains resemble Khan Academy without AI; 96% tried Khanmigo, median use about a third of practice days. KQED says NBER circulated it in August; Chalkbeat covered it 2026-08-25. Confirm the first public date (NBER issue or EdWorkingPaper 26-1551), then enter: credit the program, AI share unknown, minor."
+  },
+  {
+    "title": "Antom 3-in-1 Transformer cuts payment loss rate 37.88% in a four-month online experiment (Ant International)",
+    "date": "2026-11-01",
+    "url": "https://arxiv.org/pdf/2611.25403",
+    "category": "safety",
+    "why": "Seen in a search snippet on 2026-12-18: preprint dated November 2026 reports a four-month online experiment on Ant International's payment platform, loss rate down 37.88% versus XGB-Online. Open the paper for design (randomized or not) and exact date, and check for real press coverage (notability)."
+  },
+  {
+    "title": "San José AI transit signal priority raises bus speeds 20% on 24 routes (LYT)",
+    "date": "2026-02-05",
+    "url": "https://www.smartcitiesdive.com/news/san-jose-california-ai-transit-bus-priority/811479/",
+    "category": "cities",
+    "why": "Outside the sweep window; for backfill. City reports 20% faster buses citywide and a 2023 pilot that halved red-light waits. Check the city's own release date and whether the 2023 pilot result was public earlier (enter both if so)."
+  },
+  {
+    "title": "Honolulu CivCheck AI pre-screening cuts permit review times from 73 to 32.5 days",
+    "date": "2026-07-01",
+    "url": "https://www.govtech.com/artificial-intelligence/honolulu-launches-ai-assisted-fast-track-permit-review",
+    "category": "cities",
+    "why": "Outside the sweep window; for backfill. City department figures: average review 73 to 32.5 days; review cycles 3.4 to 1.4 for small residential projects; only about 50 applications, voluntary. Confirm first public date and sample."
+  },
+  {
+    "title": "Bank of Ireland payment fraud losses down 25% after AI detection (Featurespace)",
+    "date": "2026-06-19",
+    "url": "https://www.thinkbusiness.ie/articles/bank-of-ireland-ai-payment-fraud-losses-drop-featurespace/",
+    "category": "safety",
+    "why": "Outside the sweep window; for backfill. Bank reports attempted payment fraud down 30% and customer fraud losses down 25% since adoption in 2024; periods not stated. Look for the bank's or Featurespace's original release."
   }
 ]

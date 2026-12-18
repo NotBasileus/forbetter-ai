@@ -1,0 +1,37 @@
+{
+  "id": "2026-11-11-tapestry-hyperq-pjm-site-control",
+  "date": "2026-11-11",
+  "added": "2026-12-18",
+  "title": "AI checks land rights for 811 grid applications in under a day: Tapestry HyperQ",
+  "project": "tapestry-hyperq",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "60 times faster than manual review; accuracy not reported",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Tapestry, a Google company, and PJM Interconnection, the largest US grid operator.",
+  "in_short": "The largest US grid operator used an AI tool to check that developers of new power projects hold rights to their land. A step that usually takes about two months finished in under a day.",
+  "impact": "Tapestry reports that HyperQ reviewed site control documents for 811 applications, covering 220 GW of proposed generation, in less than a day. The median run took 6 minutes 15 seconds per application. Tapestry says the same work usually takes two months by hand, making this step 60 times faster.",
+  "caveats": "All figures come from Tapestry, as reported in the press; no accuracy or error rates are published, and PJM engineers make the final decisions. The two-month manual figure is Tapestry's estimate of usual practice. Site control is one early step in a study process that takes years, so overall connection times are not shown to have changed.",
+  "in_detail": "HyperQ reads application documents and checks that each developer legally controls the project site, linking each finding to the source page or clause for engineers to verify. It ran on Cycle 1, the first window of PJM's reformed interconnection process. PJM staff told Canary Media that results now arrive overnight rather than after several weeks. Of the 220 GW screened, 202 GW moved on to the first study phase.",
+  "sources": [
+    {
+      "title": "Google-backed Tapestry completes deployment of HyperQ AI platform for PJM's Cycle 1 interconnection review (Data Center Dynamics)",
+      "url": "https://datacenterdynamics.com/en/news/google-backed-tapestry-completes-deployment-of-hyperq-ai-platform-for-pjms-cycle-1-interconnection-review",
+      "kind": "independent"
+    },
+    {
+      "title": "AI tools are starting to speed up grid interconnection (Canary Media)",
+      "url": "https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid",
+      "kind": "independent"
+    }
+  ]
+}

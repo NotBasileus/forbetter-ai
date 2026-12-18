@@ -1,0 +1,6 @@
+{
+  "id": "watch-duty-radio-ai",
+  "name": "Watch Duty radio transcription",
+  "description": "A Gemini-based tool, built with a Google.org Fellowship, that turns emergency radio traffic into text for Watch Duty's wildfire alert team.",
+  "status": "active"
+}

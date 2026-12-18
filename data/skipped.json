@@ -1,1 +1,130 @@
-[]
+[
+  {
+    "checked": "2026-12-18",
+    "title": "UNEP MARS confirms five more methane sources mitigated",
+    "date": "2026-11-12",
+    "url": "https://www.unep.org/en/news-and-stories/press-release/unep-nations-show-real-progress-reducing-methane-emissions",
+    "category": "climate",
+    "reason": "Incremental count for a project already on the site; not a material new result"
+  },
+  {
+    "checked": "2026-12-18",
+    "title": "Duke Energy interconnection data prep cut from two weeks to hours (AWS)",
+    "date": "2026-09-01",
+    "url": "https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid",
+    "category": "energy",
+    "reason": "Announced in September, before this sweep's window; mostly tested on past study data; exact date unknown"
+  },
+  {
+    "checked": "2026-12-18",
+    "title": "Escambia County cuts traffic signal complaint analysis to 5 minutes (Miovision)",
+    "date": "2026-11-23",
+    "url": "https://unite.ai/miovision-ai-studio-escambia-traffic-signal-complaints",
+    "category": "cities",
+    "reason": "Only coverage is an AI-written article of a vendor case study; saves internal investigation time only"
+  },
+  {
+    "checked": "2026-12-18",
+    "title": "Corona, Calif., AI permit plan review up to 97% faster (Blitz Permits)",
+    "date": "2026-11-17",
+    "url": "https://www.govtech.com/digital-cities-2026-125-000-to-249-999-population-category",
+    "category": "cities",
+    "reason": "Only figure is an 'as much as 97%' best case with no baseline; the city calls the tool a voluntary prescreen still in testing"
+  },
+  {
+    "checked": "2026-12-18",
+    "title": "Roseville, Calif., AI signal timing cuts intersection waits 18%",
+    "date": "2026-11-17",
+    "url": "https://www.govtech.com/digital-cities-2026-125-000-to-249-999-population-category",
+    "category": "cities",
+    "reason": "Award write-up gives no baseline, period or first public date"
+  },
+  {
+    "checked": "2026-12-18",
+    "title": "Midland, Texas, fleet collisions down 86% with tracking, cameras and AI coaching",
+    "date": "2026-11-17",
+    "url": "https://www.govtech.com/digital-cities-2026-125-000-to-249-999-population-category",
+    "category": "safety",
+    "reason": "No measurement period or baseline; AI is one part of a tracking and camera program; first public date unknown"
+  },
+  {
+    "checked": "2026-12-18",
+    "title": "Bogotá Línea 195 AI voice agent cuts missed calls 81%",
+    "date": "2026-11-25",
+    "url": "https://impactotic.co/eventos-tic/ia-en-atencion-ciudadana-casos-colombia/",
+    "category": "public-services",
+    "reason": "Only coverage is content written with the operator's vendor under a commercial agreement; first public date of figures unclear"
+  },
+  {
+    "checked": "2026-12-18",
+    "title": "IRC SignpostChat pilot suggests 92% faster responses",
+    "date": "2026-11-11",
+    "url": "https://www.developmentaid.org/news-stream/post/214703/irc-deploys-ai-tools-to-expand-humanitarian-reach-in-crisis-zones",
+    "category": "public-services",
+    "reason": "Pilot only 'suggests' the gain; no baseline, sample, place or period"
+  },
+  {
+    "checked": "2026-12-18",
+    "title": "Nebraska DMV AI assistant cuts call volume up to 20%",
+    "date": "2026-12-03",
+    "url": "https://www.route-fifty.com/sponsors/2026/12/trustworthy-ai-depends-strong-ongoing-governance/417514/",
+    "category": "public-services",
+    "reason": "Only source found is sponsored content; date of the pilot results unclear"
+  },
+  {
+    "checked": "2026-12-18",
+    "title": "Puerto Varas pilot to halve complaint handling time with AI",
+    "date": "2026-11-16",
+    "url": "https://ecosistemastartup.com/?p=135872",
+    "category": "cities",
+    "reason": "Pilot launch with a target only; nothing measured yet"
+  },
+  {
+    "checked": "2026-12-18",
+    "title": "Stanford AI Hub review of 52 studies of generative AI in education",
+    "date": "2026-11-13",
+    "url": "https://www.edweek.org/technology/is-ai-good-or-bad-for-learning-the-answer-isnt-so-simple/2026/11",
+    "category": "education",
+    "reason": "Review of many studies, not a result from one tool or program"
+  },
+  {
+    "checked": "2026-12-18",
+    "title": "Treefera AI yield forecasts beat USDA reports",
+    "date": "2026-12-02",
+    "url": "https://www.farmprogress.com/marketing/satellite-data-can-give-farmers-an-early-market-edge",
+    "category": "food-water",
+    "reason": "Vendor claim with no figures; benefit is market timing"
+  },
+  {
+    "checked": "2026-12-18",
+    "title": "MaiWater AI river basin modeling platform launched",
+    "date": "2026-12-08",
+    "url": "https://www.cgiar.org/news-events/news/maiwater-ai-launched-2026-un-water-conference",
+    "category": "food-water",
+    "reason": "Launch announcement with no measured result"
+  },
+  {
+    "checked": "2026-12-18",
+    "title": "SukhaRakshak AI drought advisories in Marathwada",
+    "date": "2026-12-01",
+    "url": "https://www.downtoearth.org.in/climate-change/when-el-ni%C3%B1o-stops-being-a-probabilitya-field-journey-into-marathwada-with-sukharakshak-ai",
+    "category": "food-water",
+    "reason": "Field article with farmer anecdotes only; no measured result found; exact date unconfirmed"
+  },
+  {
+    "checked": "2026-12-18",
+    "title": "AI photo-ID speeds humpback whale identification off Rio",
+    "date": "2026-12-03",
+    "url": "https://www.karmactive.com/humpback-whales-surge-rio-de-janeiro-tail-photo-id-brazil/",
+    "category": "nature",
+    "reason": "Speed-up credited to digitized photos generally; AI matching's share not separated, and reports disagree on the size"
+  },
+  {
+    "checked": "2026-12-18",
+    "title": "North Gyeongsang AI evacuation system in 47 pilot villages",
+    "date": "2026-11-20",
+    "url": "https://www.preventionweb.net/collections/artificial-intelligence-ai-disaster-risk-reduction",
+    "category": "weather",
+    "reason": "Launch with nothing measured yet"
+  }
+]

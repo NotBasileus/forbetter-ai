@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-20-watch-duty-radio-transcription",
+  "date": "2026-11-20",
+  "added": "2026-12-18",
+  "title": "AI transcribes noisy fire radio to speed wildfire alerts: Watch Duty",
+  "project": "watch-duty-radio-ai",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Error rate cut against an unnamed baseline; method not stated",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Watch Duty, a nonprofit wildfire alert service, with Google.org Fellows from Google.",
+  "in_short": "Watch Duty's team now gets live text of emergency radio, so it can spot new fire dispatches sooner. In July the tool helped the service send its first overnight critical alert, for a fire in Washington state.",
+  "impact": "Google reports that the word error rate on degraded VHF fire radio fell from 38% to 22.34%. The tool flagged the Railroad Fire dispatch in under 30 seconds. Satisfaction with radio transcription among Watch Duty's volunteer reporters rose from 35.3% to 92.3%. It transcribes more than 200 hours of radio a day from about 400 feeds.",
+  "caveats": "The figures are Google's. The source does not say what the 38% baseline was, how error rates were tested, or how long detection took before the tool. Only one live incident is described, and no count of faster alerts is given. People still verify each incident before an alert goes out.",
+  "in_detail": "A Google.org Fellowship team spent six months with Watch Duty and built the tool from more than 20,000 hours of past radio recordings. It cleans and transcribes radio traffic in real time, so reporters can read and search it instead of listening to every channel. Google says the system is designed for more than 10,000 feeds at once.",
+  "sources": [
+    {
+      "title": "How Watch Duty is using Gemini to get wildfire alerts out faster (Google)",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/watch-duty-gemini-tool/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-14-campinas-gama-ai-visits",
+  "date": "2026-12-14",
+  "added": "2026-12-18",
+  "title": "Women's protection patrol makes 19% more daily visits after adding AI: Campinas GAMA",
+  "project": "campinas-gama-ai",
+  "category": "safety",
+  "regions": [
+    "Brazil"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Before and after only; the AI's share is not separated",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The Municipal Guard and city government of Campinas, Brazil.",
+  "in_short": "A city program that checks on women with protective orders made more visits each day after it began using a data and AI tool to plan routes and flag risks. The comparison covers less than a month.",
+  "impact": "The city reports that from October 7 to November 1, 2026, daily field visits rose 19% and scheduled visits 10% compared with the same period in 2025; enrollments rose 6%. It also reports 22% more attendances per day since adopting the tool, without giving the baseline.",
+  "caveats": "Figures come from the city at a press conference, with no method or raw counts. The comparison covers under four weeks, so chance alone could explain it. Changes in staffing or routines are not ruled out, so the AI's share is unknown. More visits are a step removed from women's safety, which was not measured.",
+  "in_detail": "The program, created in 2016, monitors compliance with protective orders through field visits, follow-up and a reception room for women. Since October 7, 2026, the tool has compiled agents' daily records, found patterns, planned daily routes, and flagged higher-risk cases or missed visits. About 353 women are monitored. The mayor said the tool supports, and does not replace, staff assessment.",
+  "sources": [
+    {
+      "title": "GAMA de Campinas amplia atendimentos com IA e dados (Correio da Manhã, in Portuguese)",
+      "url": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/2026/12/343621-gama-de-campinas-amplia-atendimentos-com-ia-e-dados.html",
+      "kind": "independent"
+    }
+  ]
+}

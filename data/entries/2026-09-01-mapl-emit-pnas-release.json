@@ -1,0 +1,40 @@
+{
+  "id": "2026-09-01-mapl-emit-pnas-release",
+  "date": "2026-09-01",
+  "added": "2026-12-18",
+  "title": "Methane plume AI passes peer review, global plume map released: MAPL-EMIT",
+  "project": "google-mapl-emit",
+  "category": "climate",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "public agency",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google Research and NASA's Jet Propulsion Laboratory, with the Carnegie Institution for Science.",
+  "in_short": "The methane plume study was published in PNAS, and Google released a global map of the plumes and the model for anyone to use. It again found about half again as many plumes as human analysts.",
+  "impact": "In a test on 1,084 EMIT scenes the model found about 50% more plausible plumes than human analysts; human review of random samples found false positives of about 3 to 5% for high-confidence plumes and 50 to 55% for medium-confidence candidates (R&D World). Google reports more than 23,000 additional plumes worldwide and 24 of the 25 highest-emitting landfills found (Google).",
+  "caveats": "Same method and team as the preprint. The plume database and model are released, but the opened pages show no confirmed use by regulators or operators yet, and no emission cuts. Medium-confidence detections are wrong about half the time.",
+  "in_detail": "The PNAS paper confirms the preprint's comparison with analysts and adds sampled human review of detections by confidence level. Google released the plume catalog on Earth Engine, model weights and training data on Kaggle, and inference code on GitHub on 9 September 2026.",
+  "sources": [
+    {
+      "title": "Mapping global methane emissions from space (Google)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/mapping-global-methane-emissions-from-space/",
+      "kind": "primary"
+    },
+    {
+      "title": "Google AI finds more methane plumes in NASA satellite data (R&D World)",
+      "url": "https://www.rdworldonline.com/google-ai-finds-more-methane-plumes-in-nasa-satellite-data/",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2026-04-11-mapl-emit-preprint"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "epic-end-of-life-care-index",
+  "name": "Epic End-of-Life Care Index",
+  "description": "A model in Epic's health record system that estimates a hospitalized patient's risk of dying within a year, to prompt care planning.",
+  "status": "active"
+}

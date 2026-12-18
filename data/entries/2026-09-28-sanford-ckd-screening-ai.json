@@ -1,0 +1,32 @@
+{
+  "id": "2026-09-28-sanford-ckd-screening-ai",
+  "date": "2026-09-28",
+  "added": "2026-12-18",
+  "title": "Health system reports doubled kidney disease screening with AI: Sanford Health",
+  "project": "sanford-health-ai",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Diagnoses tripled per an executive; no period, so capped at moderate",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Sanford Health.",
+  "in_short": "Sanford Health says its use of AI doubled screening for chronic kidney disease and tripled how often it is diagnosed. The figures come from an executive, with no period or method given.",
+  "impact": "Sanford Health's chief transformation officer told a Newsweek health summit that chronic kidney disease screening doubled and the diagnosis rate tripled with AI. Automating billing and payment tasks is expected to save 100,000 staff hours this year, an expectation rather than a measured figure (Newsweek).",
+  "caveats": "An executive's statement at a conference, with no period, baseline numbers, method or published data. The AI's share of the change is unknown. More diagnoses is a step toward benefit; whether patients' outcomes changed is not reported.",
+  "in_detail": "Newsweek reported the figures from its AI Health Summit, where health-system leaders described their AI use. The article gives no details on the tool or how screening and diagnosis were counted. The change is reported since the AI started, without starting figures, so it rates no higher than moderate.",
+  "sources": [
+    {
+      "title": "'Would have been dead': hospitals using AI to save lives (Newsweek)",
+      "url": "https://www.newsweek.com/would-have-been-dead-hospitals-using-ai-to-save-lives-12495607",
+      "kind": "independent"
+    }
+  ]
+}

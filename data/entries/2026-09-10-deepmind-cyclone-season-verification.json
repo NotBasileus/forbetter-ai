@@ -1,0 +1,35 @@
+{
+  "id": "2026-09-10-deepmind-cyclone-season-verification",
+  "date": "2026-09-10",
+  "added": "2026-12-18",
+  "title": "AI hurricane model beat official track forecasts, not intensity: Google DeepMind",
+  "project": "deepmind-weather-lab-cyclones",
+  "category": "weather",
+  "regions": [
+    "United States",
+    "Atlantic",
+    "Eastern Pacific",
+    "Central Pacific"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Track errors lower than official forecasts; typical gap not given",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Google DeepMind built the model; season verification compiled by James Franklin, former branch chief at the US National Hurricane Center.",
+  "in_short": "Through early September 2026, Google DeepMind's AI hurricane model gave better storm track forecasts than every public guide, including the hurricane center's own. On storm strength it kept pace with the official forecast but did not beat it.",
+  "impact": "Season verification through Sept. 6 found the model had lower track errors than all public track guidance, including the National Hurricane Center official forecast, in the Atlantic, eastern Pacific and central Pacific basins; at five days it was up to 30% better than the official forecast. On intensity it was about level with the official forecast, and a consensus aid did best (Local10 report).",
+  "caveats": "Part-season figures shared by a former hurricane center official, not an official verification. The 30% is a best case at one lead time; typical error figures were only in charts. Better track guidance is a step from fewer losses, which were not measured.",
+  "in_detail": "The verification compares forecast track and intensity errors of the DeepMind model against operational guidance and the official forecast for 2026 storms to Sept. 6, a homogeneous comparison of the kind used in annual hurricane center verification. The model is run in real time and used by forecasters alongside physics models.",
+  "sources": [
+    {
+      "title": "The AI hurricane model that continues to blow away the competition (Local10)",
+      "url": "https://www.local10.com/weather/hurricane/2026/09/10/the-ai-hurricane-model-that-continues-to-blow-away-the-competition/",
+      "kind": "independent"
+    }
+  ]
+}

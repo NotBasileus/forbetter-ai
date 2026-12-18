@@ -1,0 +1,33 @@
+{
+  "id": "2026-08-31-givedirectly-nigeria-flood-cash-exclusion",
+  "date": "2026-08-31",
+  "added": "2026-12-18",
+  "title": "AI-triggered flood cash left out some victims and paid late in Nigeria: GiveDirectly",
+  "project": "givedirectly-flood-anticipatory-cash",
+  "category": "public-services",
+  "regions": [
+    "Nigeria"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Exclusion and late payment found; no comparison with other aid",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "setback",
+  "who": "GiveDirectly ran the program using Google Flood Hub forecasts and JBA hydrology analysis; The New Humanitarian investigated it.",
+  "in_short": "An investigation of GiveDirectly's 2024 flood cash program in Nigeria, which used AI flood forecasts to pick where to pay, found many flood-hit people were left out and nearly a third of recipients were paid after the flood peaked.",
+  "impact": "About 39,000 people pre-enrolled; almost half were ruled out for living outside the six wards forecast to flood, and over 13,000 of about 18,000 sent for checks were ruled out for not being confirmed in an eligible area. 4,600 people were paid; nearly a third got money in late October 2024, after flooding peaked (The New Humanitarian).",
+  "caveats": "Based on reporters' interviews with at least 10 flood-hit farmers and the charity's own figures. The share of exclusion due to the AI forecasts, rather than phone and ID checks, is not separated. GiveDirectly calls the limits deliberate trade-offs for speed.",
+  "in_detail": "Payouts were triggered when forecasts projected flooding over 20% of a community's area, then limited to verified residents of eligible wards reached by phone. The investigation reports exclusions at each step and late payment for part of the group. GiveDirectly retracted a household count and updated its website to acknowledge that the design excluded some vulnerable residents.",
+  "sources": [
+    {
+      "title": "GiveDirectly's AI experiment left flood victims behind in Nigeria (The New Humanitarian)",
+      "url": "https://www.thenewhumanitarian.org/investigations/2026/08/31/givedirectlys-ai-experiment-left-flood-victims-behind-nigeria",
+      "kind": "independent"
+    }
+  ]
+}

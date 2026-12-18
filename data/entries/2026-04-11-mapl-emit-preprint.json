@@ -1,0 +1,39 @@
+{
+  "id": "2026-04-11-mapl-emit-preprint",
+  "date": "2026-04-11",
+  "added": "2026-12-18",
+  "title": "AI finds about half again as many methane plumes as analysts: MAPL-EMIT",
+  "project": "google-mapl-emit",
+  "category": "climate",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "public agency",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "About 1.5 times the plausible plumes human analysts found",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google Research with scientists from NASA's Jet Propulsion Laboratory and the Carnegie Institution for Science.",
+  "in_short": "On past satellite data, an AI model found about one and a half times as many plausible methane plumes as human analysts working on the same images, while capturing most plumes NASA had already logged.",
+  "impact": "MAPL-EMIT captured 84% of known NASA plume complexes and found about 1.5 times as many plausible plumes as human analysts. In 20,000 image granules expected to be nearly plume-free, it made 1,513 detections, of which 1,158 were not confirmed by spectral checks, about 0.07 per granule (arXiv preprint).",
+  "caveats": "The builders' own preprint, not peer reviewed at the time. The paper's main text says twice as many plumes in one place and 1.5 times in the abstract; the lower figure is used. Detections were checked against analyst catalogs and spectral fits, not against ground measurements. Finding plumes does not by itself cut emissions.",
+  "in_detail": "The model was trained on 3.6 million physics-simulated plumes inserted into real EMIT imagery and estimates each plume's source location. Performance was compared with NASA's analyst-built plume product on the same scenes. False positives were bounded with a set of granules expected to be nearly free of plumes.",
+  "sources": [
+    {
+      "title": "Global monitoring of methane point sources using deep learning on hyperspectral radiance measurements from EMIT (arXiv)",
+      "url": "https://arxiv.org/abs/2604.10094",
+      "kind": "primary"
+    },
+    {
+      "title": "Global monitoring of methane point sources using deep learning (alphaXiv full text)",
+      "url": "https://www.alphaxiv.org/abs/2604.10094.md",
+      "kind": "primary"
+    }
+  ]
+}

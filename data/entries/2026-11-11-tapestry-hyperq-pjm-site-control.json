@@ -12,8 +12,8 @@
     "company"
   ],
   "maturity": "in-use",
-  "significance": "minor",
-  "significance_reason": "60 times faster than manual review; accuracy not reported",
+  "significance": "moderate",
+  "significance_reason": "Site-control review in under a day, versus about two months",
   "evidence": "self-reported",
   "method": "before-after",
   "outcome": "advance",

@@ -437,7 +437,7 @@ def build_about(site, tax):
 <p class="lede">Every entry is a real-world result from January 2020 onward: a deployment, a trial, a study or an approval with a measured outcome. Each one says what happened, who did it, what changed, and how far to trust it.</p>
 
 <h2>What gets included</h2>
-<p>Every entry has a measured result, a benefit in one of the categories below, and a notable source you can check: a leading journal or conference, real press coverage, or a release people can use. Early work is included on purpose, from lab results to open models and previews, so you can follow a project from its first result; the ratings say how far along it is. Funding rounds, partnerships, launches with nothing measured, predictions and market reports are left out. So are announcements of things people cannot use yet, and usage counts, projections and opinion surveys standing in for results. The people a tool is for are the best judges of whether it works, so their own tests and reports count as evidence. When AI is one part of a larger program, the entry credits the program and says the AI's share is unknown. Past results meet a higher bar: peer-reviewed or independent results, deployments with measured outcomes, and approvals or releases that were the first of their kind.</p>
+<p>Every entry has a measured result, a benefit in one of the categories below, and a notable source you can check: a leading journal or conference, real press coverage, or a release people can use. Early work is included on purpose, from lab results to open models and previews, so you can follow a project from its first result; the ratings say how far along it is. Funding rounds, partnerships, launches with nothing measured, predictions and market reports are left out. So are announcements of things people cannot use yet, and usage counts, projections and opinion surveys standing in for results. The people a tool is for are the best judges of whether it works, so their own tests and reports count as evidence. When AI is one part of a larger program, the entry credits the program and says so. Past results meet a higher bar: peer-reviewed or independent results, deployments with measured outcomes, and approvals or releases that were the first of their kind.</p>
 
 <h2>Setbacks are part of the record</h2>
 <p>When a project already listed, or one widely used or promoted, fails a trial, is withdrawn, or turns out to cause harm, it gets an entry marked as a setback. Filter by project to see its whole history, from first result to today, with its current status.</p>
@@ -445,12 +445,13 @@ def build_about(site, tax):
 {table('outcomes', 'Outcome')}
 
 <h2>How each entry is rated</h2>
-<p>The three ratings are independent. A lab result can be a major step; a nationwide rollout can be a minor one. Maturity says how far the result has got into real life. Significance says how much it changes things compared with the best option people already have, assuming it holds; a gain measured only against the maker's own earlier version counts as minor. Evidence says how far to trust it.</p>
+<p>The three ratings are independent, and each answers one question. Maturity: how far has this got into real life? Significance: how big is the change, compared with what the same people had before? Evidence: who checked it? A lab result can be a major change; a nationwide rollout can be a minor one.</p>
+<p>Significance measures size only. It takes the reported figures at face value and asks how much better things are, so a large change still reads as major when only its makers have measured it. How far to trust the figures is what evidence and method say, right beside it.</p>
 <p>Each result is dated to when it first became public, often as a preprint. When its status changes later, for example when it passes peer review, moves into real use or is withdrawn, the change gets its own entry linked to the first. Each entry is rated as things stood on its date.</p>
 {table('maturity', 'Maturity')}
 {table('significance', 'Significance')}
 {table('evidence', 'Evidence')}
-<p>Each entry also notes its method: how the result was compared. The same five steps apply in every field and every country, whatever each field calls its studies. A result with no comparison, or with no stated method, is rated minor.</p>
+<p>Each entry also notes its method: how the result was compared. The same five steps apply in every field and every country, whatever each field calls its studies.</p>
 {table('methods', 'Method')}
 
 <h2>Categories</h2>

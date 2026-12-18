@@ -4,7 +4,7 @@ You are writing a roundup of the last two weeks of For Better AI entries, and gi
 
 ## 1. Gather
 
-Collect every entry whose `added` date falls in the 14 days before today. If there are none, stop and report that the fortnight was quiet.
+Collect every entry added since the date of the newest issue (the task instructions say where the issues live). If there are none, stop and report that the fortnight was quiet.
 
 ## 2. Second check
 
@@ -13,10 +13,10 @@ For each of those entries:
 - Open every source link. Fix broken links with the working address of the same page, or replace the source with an equivalent one.
 - Check that each rating follows the definitions in `CLAUDE.md` "Ratings"; if one does not, fix it and add a dated `corrections` note.
 - Check that each number still matches its source. If anything was wrong, fix it and add a `corrections` note with today's date. Never change an `id`.
-- Look for newer results on the same project, good or bad, and for status changes on the entry's own result (a preprint passing peer review, a trial moving into real use, a rollout withdrawn). Each becomes a new entry with `updates` set and the right outcome, written under "Dates and status changes" in `CLAUDE.md`. Also check that each entry is dated to the result's first public appearance; if an earlier preprint or announcement exists, add the original as its own entry and link this one to it with `updates` and a correction note. Keep each project's status current.
+- Check that each entry is dated to the result's first public appearance; if an earlier preprint or announcement exists, add the original as its own entry and link this one to it with `updates` and a correction note. Finding newer results is the nightly run's job, not this one's.
 - Merge or remove nothing; if two entries cover the same result, keep the earlier one and add a correction to the later one saying it duplicates the earlier entry.
 
-Then review the searching: run `python3 tools/search_stats.py`, which rewrites `data/search_report.md`, and count the items in `data/skipped.json` checked in the last 14 days by category and by reason.
+Then review the searching: run `python3 tools/search_stats.py`, which rewrites `data/search_report.md` from the nightly logs.
 
 Run `python3 build.py --check`, then commit and push any fixes and the search report with the message `Digest check (YYYY-MM-DD)`.
 
@@ -30,4 +30,4 @@ Write the roundup for the doc named in the task instructions, newest issue at th
 
 ## 4. Report
 
-Finish with a short message: the issue number, how many entries it covers, any corrections made, how many searches `data/search_report.md` flags for review, the categories with the most results left out, and any entries added to `data/review.json` in the fortnight.
+Finish with a short message: the issue number, how many entries it covers, any corrections made, how many searches `data/search_report.md` flags for review, and the categories with the most results left out.

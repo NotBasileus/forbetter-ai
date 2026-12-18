@@ -16,7 +16,7 @@ Leave out routine regulatory clearances, funding, launches without results and p
 
 ## 3. Write the entries
 
-For each result: open the primary source and, where one exists, an independent report. Every number must appear on a page you opened; drop figures you cannot confirm. Skip results whose sources no longer open. Date each result by its first public appearance (often a preprint), rate it as things stood on that date, set the outcome with the test in `CLAUDE.md` "Outcomes", set the `method`, apply "What counts as a result" in `CLAUDE.md`, compare its outcome and ratings with similar entries as `CLAUDE.md` "Consistency" describes, reuse or create its project, and set `added` to today. A later status change, such as journal publication of a preprint, is its own entry linked with `updates`, as `CLAUDE.md` describes.
+For each result: open the primary source and, where one exists, an independent report. Every number must appear on a page you opened; drop figures you cannot confirm. Skip results whose sources no longer open. Date each result by its first public appearance (often a preprint) and rate it as things stood on that date. Write the entry by `CLAUDE.md` for the fields, the outcome, the three ratings and the method, run its "Consistency" check, reuse or create its project, and set `added` to today. A later status change, such as journal publication of a preprint, is its own entry linked with `updates`, as `CLAUDE.md` describes.
 
 When a project has several results in the period, add them as separate entries linked with `updates`, oldest first, so the project's history reads in order. Keep project statuses current.
 

@@ -13,7 +13,7 @@ Each nightly log looks like:
   "items": [{"title": "...", "url": "...", "found_by": ["cities-words"], "outcome": "entry", "entry_id": "..."}]
 }
 outcome is one of: entry (became an entry tonight), lead (qualifies, carried over),
-skipped (left out; also in data/skipped.json), on-site (already an entry on the site).
+skipped (left out; carries a one-line reason), on-site (already an entry on the site).
 """
 import argparse
 import datetime as dt

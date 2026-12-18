@@ -12,8 +12,8 @@
     "intergovernmental"
   ],
   "maturity": "at-scale",
-  "significance": "minor",
-  "significance_reason": "Throughput gain given without method; AI's share of cuts unknown",
+  "significance": "major",
+  "significance_reason": "Got super-emitter leaks fixed that no one was acting on",
   "evidence": "self-reported",
   "method": "not-stated",
   "outcome": "advance",
@@ -27,12 +27,6 @@
       "title": "AI helping UN detect methane emissions and spark real reductions (UNEP)",
       "url": "https://www.unep.org/en/news-and-stories/press-release/ai-helping-un-detect-methane-emissions-and-spark-real-reductions",
       "kind": "primary"
-    }
-  ],
-  "corrections": [
-    {
-      "date": "2026-12-18",
-      "note": "Significance lowered from moderate to minor under the site's updated rules. UNEP does not say how its throughput figure was measured, and the AI's share of the mitigations is not separated from the rest of the program. The figures are unchanged."
     }
   ]
 }

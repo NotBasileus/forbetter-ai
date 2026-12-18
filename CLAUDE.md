@@ -13,10 +13,8 @@ Most coverage of AI focuses on harms. This site exists to record the measurable 
 | `data/taxonomy.json` | Categories, rating scales, outcomes, project statuses and organization types. The single source of truth for allowed values. |
 | `data/backfill.json` | The year-by-category checklist for adding past results (2020 onward). |
 | `data/leads.json` | Qualifying results a run found but could not finish writing; the next run works through them first. Not published. |
-| `data/skipped.json` | Results a run considered and left out, each with the date checked and a one-line reason, so exclusions can be reviewed. Not published. |
-| `data/review.json` | Entries where a rule on trial changed a rating, kept for the owner to review the rule. Not published. |
 | `data/search.json` | The nightly search plan: queries by category, the sites to search, deep-dive and language rotations. Each search has a stable id. Not published. |
-| `data/search_log/` | One file per night: which searches ran and what each one found. Not published. |
+| `data/search_log/` | One file per night: which searches ran, and every result considered with what became of it. The only record of what was left out. Not published. |
 | `data/search_report.md` | Which searches are finding results and which are flagged for review, from `tools/search_stats.py`. Not published. |
 | `tools/` | `search_plan.py` prints tonight's searches; `search_stats.py` summarizes the search logs. Standard library only. |
 | `data/site.json` | Site name, tagline, base URL, custom domain, repo URL. |
@@ -91,7 +89,7 @@ A setback is not a correction. A correction fixes a mistake on this site; a setb
 
 Every entry, at any maturity, must clear this bar:
 
-- a specific measured result, checkable on a page you opened (with no comparison point, significance is `minor`; see Ratings);
+- a specific measured result, checkable on a page you opened;
 - a benefit in one of the categories that the source itself claims;
 - notability: a leading journal or conference, real press coverage (not automated paper summaries), or a release people can use or download.
 
@@ -103,6 +101,8 @@ A release (a product, feature, model or tool) counts when it clears the bar. An 
 
 Leave out: funding rounds, partnerships and deals, launches with nothing measured, opinion pieces, predictions, market reports, and articles that only re-report an older result. Popularity or excitement is a reason to look closely, never a reason to include something or rate it higher.
 
+Date never excludes a qualifying result. The search window tells a run where to look, not what to keep: a result found outside it is still added. A result that first became public more than 60 days ago meets the higher bar for past results (see "Past results"), and the feed leaves it out, so subscribers only get recent news.
+
 A project already on the site gets a new entry only for a material new result. Set `updates` to the earlier entry and say what changed in `in_short`.
 
 Null or negative results on a project already covered are worth an entry too (for example, a promising tool that failed a larger trial). Reporting them is what makes the rest credible.
@@ -113,7 +113,7 @@ A result is a measured change for people or the planet, or a measured comparison
 
 - **Use is not benefit.** Counts of users, downloads, queries answered or images processed show that something is used. They can support `maturity` but are never the result on their own. Counts of things done because of the AI (leaks fixed, alerts acted on, cases cleared) can be the result; with nothing to compare them against, the `method` is `none`.
 - **Measured, not projected.** Projections, targets and expected savings are never results; leave them out of `impact`. A figure worked out with a model from measured data (fuel saved estimated from fewer stops) may appear in `impact` only when labeled as an estimate and given beside the measured figure it comes from; rate on the measured figure. If the source gives only estimates and never says what was measured, the `method` is `not-stated`. Leave out equivalences such as "the same as taking X cars off the road".
-- **Credit the AI only with what the comparison isolates.** When the AI is one part of a program (new staff, funding, rules and an AI tool together), say what the AI did and whether the source separates its effect. If it does not, the result qualifies only when the source names the AI as a central part of the work measured; the `title` and `in_short` credit the program, `caveats` say the AI's share is unknown, and significance is `minor`. Results from before the AI was in use never count.
+- **Credit the AI only with what the comparison isolates.** When the AI is one part of a program (new staff, funding, rules and an AI tool together), say what the AI did and whether the source separates its effect. If it does not, the result qualifies only when the source names the AI as a central part of the work measured; the `title` and `in_short` credit the program and `caveats` say the AI's share is unknown. This does not change significance, which measures the size of the result either way. Results from before the AI was in use never count.
 - **Whose word it is.** The people a tool is for are the best judges of whether it works for them. Their reports on their own lives (farmers on their harvests, patients on their symptoms) and their tests of a tool (what worked and what did not on real tasks) are measured results; say who reported them in `caveats`. The same holds for organizations that represent them, such as disability organizations, language communities, farmer groups and patient groups. Their findings of what did not work count too, and can make a result `mixed` or a `setback`. Surveys of managers, executives or an industry about what AI did for them are opinions, not results.
 - **Time saved.** Staff or processing time saved is a result when measured. Say in `caveats` whether it changed the service people received, or only freed staff time, because saved time does not always reach the public.
 
@@ -153,25 +153,25 @@ The three ratings are independent. Rate the result in this entry from what the s
 
 Stages can be skipped: a public release can go straight to `in-use`. Examples: DeepMind's CANOS grid models, tested only in simulation (`early`); RaDaR's randomized trial with doctors on past cases (`tested`); Seattle's retimed traffic signals (`in-use`); YouTube's automatic captions (`at-scale`).
 
-**Significance: if the result holds, how much does it change things compared with the best existing option for the same people?**
+**Significance: how big is the change?** Significance measures size alone. Take the reported figures as true and ask how much better things are for these people. How well the result was shown is what `method` and `evidence` are for, and how far it has got is `maturity`; none of them, and no judgement about who reported the figures, ever moves significance up or down.
+
+Compare against what the same people actually had before: business as usual, the standard method, the tool or service they already use, or how well people do the task. Never compare against doing nothing. The maker's own earlier version counts only when that version is what people actually use, as YouTube's previous captions were.
 
 | Level | Test |
 | --- | --- |
-| `major` | Something newly possible for these people, or a several-fold change against the best existing option. A setback is major when it overturns something widely relied on. Example: AlphaFold Kinome, a free multi-species map that narrows candidates far better than lab screens. |
-| `moderate` | A clear, measured improvement over the best existing option in a specific setting, or matching it at a small fraction of the cost, time or energy. Example: ECMWF's AI sub-seasonal model matching its physics model at about 1/200 of the energy. |
-| `minor` | A small gain, a local expansion of something already shown, a confirmation of an earlier result (peer review, replication), or a gain shown only against the maker's own earlier version. |
+| `major` | Something these people could not do at all before, or at least three times better than what they had (or a harm cut to a third or less). Example: UNEP's methane alerts, which got super-emitter leaks fixed that no one was acting on. |
+| `moderate` | At least a tenth better than what they had, or the same result at a third or less of the cost, time, staff or energy. Example: ECMWF's AI sub-seasonal model matching its physics model at about 1/200 of the energy. |
+| `minor` | Less than a tenth better; a confirmation, status change or local expansion of a result already on the site; or no usable comparison. Example: a preprint that passes peer review with its figures unchanged. |
 
-- The baseline is the best option the same people already have: never doing nothing, and never the maker's own earlier version. When the source compares only with its own earlier version, or gives no baseline, the rating is `minor`.
-- Business as usual is a valid baseline, not "doing nothing": what the same people actually had before, such as standard care, the existing signal plan or the usual inspection routine. Trials in every field compare against it.
-- For a new capability, the baseline is what the same people already use for the task: an assistive tool, a human service, the advice they already get or a manual method. It is not nothing, and not what the general public has.
-- `major` for something newly possible needs evidence beyond the maker's own figures: a test with the people it is for, an evaluation by them or a group that represents them, or another independent check. On the maker's figures alone, the rating is at most `moderate`. This limit is on trial: whenever it is what keeps an entry from `major`, add the entry to `data/review.json` as `{date, entry_id, rule, note}` (rule `newly-possible-cap`, note one line on why it would otherwise be `major`) and name it in the run's report.
-- When the AI delivers a fix that also exists in a standard non-AI form (conventional signal retiming, acoustic leak surveys, a standard screening checklist), the source must compare with that form. Otherwise the rating is `minor`, unless the AI matched it at a fraction of the cost, time or staff (`moderate`).
-- A `method` of `none` or `not-stated` is `minor`.
-- Exception: when a gain makes something practical to use for the first time (for example, real time instead of minutes per step, or running offline on a phone), it can be `moderate`, never `major`. Name what became practical in `significance_reason`. Example: OpenAI Skydive, the first computer control fast enough to steer by voice as it works.
+- Rate the outcome the source itself puts forward, by its overall figure, never its best case: not "up to 97%", not the best of several sites, and not the one subgroup that did best. When a source reports several results of different sizes, rate the typical one.
+- Rate on measured figures only. Estimates, projections and modelled savings never raise significance, even when `impact` reports them beside the measured figure they come from.
+- A comparison is usable when the source names what it compared against and gives enough to size the gap. An unnamed baseline ("comparable models"), or a gap the source never quantifies, is no usable comparison: `minor`.
+- When the comparison is not with the standard non-AI way of doing the job (a conventional signal retiming, an acoustic leak survey), say so in `caveats`. That is a limit on what was shown, not a reason to rate it lower.
+- Exception: when a gain makes something practical to use for the first time (real time instead of minutes per step, or running offline on a phone), it is `moderate`, never `major`, since the task was already possible. Name what became practical in `significance_reason`. Example: OpenAI Skydive, the first computer control fast enough to steer by voice as it works.
 - Judge the outcome that was actually measured. When it is a step removed from the benefit (sign-ups rather than tests), say so in `caveats`; do not lower significance for it.
-- Reach does not raise significance; that is what maturity is for. Popularity and reactions do not either, and neither do the size, length or rarity of the study or the standing of the organization. `significance_reason` names what the result was compared with and how much it changed, or says there was no outside comparison.
-- Status-change entries are `minor` unless the change itself meets a higher level. Setbacks are rated by what they overturn.
-- Most entries are `moderate`. Use `major` rarely, and never for a result that only matches existing methods.
+- Reach does not raise significance; that is what maturity is for. Popularity and reactions do not either, and neither do the size, length or rarity of the study or the standing of the organization. `significance_reason` names what the result was compared with and how much it changed, or says there was no usable comparison.
+- Setbacks are rated by what they overturn: `major` when it overturns something widely relied on.
+- Most entries are `moderate` or `minor`. `major` is rare: check that the source really shows a new capability or a threefold gap before using it.
 
 **Method: how was the result compared?** The same scale applies in every field and every country, whatever each field calls its studies.
 
@@ -181,7 +181,7 @@ Stages can be skipped: a public release can go straight to `in-use`. Examples: D
 | `controlled` | The AI and a comparison were measured side by side: on the same cases (a reader study, a benchmark), or on similar sites or groups over the same period (matched groups, difference-in-differences, a before-and-after with comparison sites). |
 | `before-after` | The same place or group measured before and after, with no comparison group. |
 | `none` | A result with nothing to compare it against (for example, 42 of 50 designs folded as planned). |
-| `not-stated` | The source does not say how the figures were obtained. Such results still qualify when the bar is otherwise met; they are rated `minor`. |
+| `not-stated` | The source does not say how the figures were obtained. Such results still qualify when the bar is otherwise met. |
 
 - In `in_detail`, use the field's own term for the design: a quasi-experiment, a measured baseline under an energy-savings protocol, a validated water audit, an empirical Bayes crash study.
 - A `before-after` result built on small counts (a handful of crashes or deaths) or less than a year of data says in `caveats` that chance alone could explain it.

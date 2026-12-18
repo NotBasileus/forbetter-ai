@@ -12,8 +12,8 @@
     "company"
   ],
   "maturity": "at-scale",
-  "significance": "minor",
-  "significance_reason": "Small accuracy gain over Google's previous transcription model",
+  "significance": "moderate",
+  "significance_reason": "35% fewer live caption errors than the model it replaces",
   "evidence": "self-reported",
   "method": "controlled",
   "outcome": "advance",

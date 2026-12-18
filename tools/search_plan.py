@@ -90,7 +90,7 @@ def main():
         print(f"  {s['id']}  ({s['mode']})  {s['q']}{src}")
     print("\ntrackers")
     for t in plan["trackers"]:
-        print(f"  {t['id']}  open {t['what']}")
+        print(f"  {t['id']}  {t['what']}: {t['find']}")
 
 
 if __name__ == "__main__":

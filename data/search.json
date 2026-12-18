@@ -45,11 +45,13 @@
   "trackers": [
     {
       "id": "tracker-releases",
-      "what": "a monthly archive or daily digest of AI releases (for example ai-tldr.dev/releases/archive)"
+      "what": "a monthly archive or daily digest of AI releases",
+      "find": "search for an AI release tracker or daily AI release digest, then open the archive page for this month"
     },
     {
       "id": "tracker-bio",
-      "what": "a daily AI-in-biology tracker (for example biofrontierdaily.com/ai-bio)"
+      "what": "a daily AI-in-biology tracker",
+      "find": "search for a daily AI in biology or AI drug discovery news tracker, then open its latest days"
     }
   ],
   "categories": {

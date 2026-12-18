@@ -1,0 +1,32 @@
+{
+  "id": "2026-06-22-uq-drone-bird-detection",
+  "date": "2026-06-22",
+  "added": "2026-12-18",
+  "title": "AI found birds in drone images 85 times faster than people: University of Queensland",
+  "project": "uq-drone-bird-detection",
+  "category": "nature",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Detection 85 times faster than human counting",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University of Queensland researchers with international collaborators.",
+  "in_short": "A model trained on drone photos of nearly 50,000 birds can find birds in new images far faster than people counting by eye, which could make surveys of threatened species quicker.",
+  "impact": "Trained and tested on a global dataset of almost 50,000 birds from more than 100 species, the model detected birds in drone imagery 85 times faster than humans (University of Queensland, Remote Sensing in Ecology and Conservation).",
+  "caveats": "The page opened gives no accuracy figure, so how many birds it misses or miscounts is not known. Tested on existing image sets, not yet shown in routine surveys. Speed is an efficiency gain; no conservation outcome was measured.",
+  "in_detail": "The study pooled annotated drone imagery from many sites and species to train a general bird detector, then compared its processing speed with human annotation. Published in Remote Sensing in Ecology and Conservation (DOI 10.1002/rse2.70059).",
+  "sources": [
+    {
+      "title": "AI could help endangered birds (University of Queensland)",
+      "url": "https://news.uq.edu.au/2026-06-ai-could-help-endangered-birds",
+      "kind": "primary"
+    }
+  ]
+}

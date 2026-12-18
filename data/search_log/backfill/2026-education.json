@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-07-01 to 2026-10-27, in four windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, then 07-01 to 07-31); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-06-01 to 2026-10-27, in five windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, then June); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-education-1",
@@ -86,6 +86,16 @@
   {
    "id": "bf-2026-education-17",
    "query": "\"July 2026\" AI school OR university OR teachers study results learning scores published",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-18",
+   "query": "Leads for June: Gemini Sierra Leone RCT, ALEKS study",
+   "results": 2
+  },
+  {
+   "id": "bf-2026-education-19",
+   "query": "AI education OR accessibility study results June 2026 students OR blind OR deaf",
    "results": 10
   }
  ],
@@ -299,6 +309,28 @@
    ],
    "outcome": "lead",
    "reason": "NBER 2026 (issue date not shown; numbering suggests August, next to w35620 of 2026-08-18). RCT with 6,000+ students; abstract gives no effect sizes. Likely mixed. Open the paper and date it.",
+   "category": "education"
+  },
+  {
+   "title": "Measuring the impact of learning with AI in Sierra Leone and beyond (Google DeepMind)",
+   "url": "https://deepmind.google/blog/measuring-the-impact-of-learning-with-ai-in-sierra-leone-and-beyond/",
+   "date": "2026-06-09",
+   "found_by": [
+    "bf-2026-education-18"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-06-09-gemini-guided-learning-sierra-leone-rct",
+   "category": "education"
+  },
+  {
+   "title": "Faster completion, less learning: ALEKS word-problem accuracy fell after ChatGPT (arXiv 2605.21629)",
+   "url": "https://hechingerreport.org/proof-points-ai-eroding-math-skills/",
+   "date": "2026-05-01",
+   "found_by": [
+    "bf-2026-education-18"
+   ],
+   "outcome": "lead",
+   "reason": "arXiv id 2605 means first posted in May 2026; Hechinger (2026-07-06) calls it a June working paper. Proctored word-problem accuracy fell from about 80% to 60%. Setback; for the May window, with the arXiv date.",
    "category": "education"
   }
  ]

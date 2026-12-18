@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-07-01 to 2026-10-27, in four windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, then 07-01 to 07-31); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-06-01 to 2026-10-27, in five windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, then June); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-weather-1",
@@ -86,6 +86,11 @@
   {
    "id": "bf-2026-weather-17",
    "query": "AI disaster OR flood OR heat early warning people alerted study July 2026 Texas floods OR monsoon",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-18",
+   "query": "AI weather forecast OR flood OR wildfire model results June 2026 study outperforms",
    "results": 10
   }
  ],
@@ -255,6 +260,28 @@
    ],
    "outcome": "skipped",
    "reason": "Sirens and alert systems; no AI role named in the results.",
+   "category": "weather"
+  },
+  {
+   "title": "Physics-based models still beat AI for predicting extreme weather events (Physics World; Science Advances)",
+   "url": "https://physicsworld.com/?p=128590",
+   "date": "2026-05-18",
+   "found_by": [
+    "bf-2026-weather-18"
+   ],
+   "outcome": "lead",
+   "reason": "Covered by Carbon Brief on 2026-05-18, before this window: ECMWF HRES beat GraphCast, Pangu-Weather and Fuxi on record-breaking extremes. Setback for AI weather models; date the Science Advances paper; for the May window.",
+   "category": "weather"
+  },
+  {
+   "title": "AI weather startup outperforms official forecasts (Semafor, WindBorne)",
+   "url": "https://www.semafor.com/article/06/02/2026/ai-weather-startup-outperforms-official-forecasts",
+   "date": "2026-06-02",
+   "found_by": [
+    "bf-2026-weather-18"
+   ],
+   "outcome": "skipped",
+   "reason": "No figures, comparison systems or measurer named; reported claim only.",
    "category": "weather"
   }
  ]

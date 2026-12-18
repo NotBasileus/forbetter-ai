@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-07-01 to 2026-10-27, in four windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, then 07-01 to 07-31); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-06-01 to 2026-10-27, in five windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, then June); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-safety-1",
@@ -71,6 +71,16 @@
   {
    "id": "bf-2026-safety-14",
    "query": "AI safety results July 2026 road crashes OR wildfire detection OR scam calls blocked OR drowning reduced report",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-safety-15",
+   "query": "Leads for June: Victorian audit, Bank of Ireland fraud",
+   "results": 2
+  },
+  {
+   "id": "bf-2026-safety-16",
+   "query": "AI government services OR legal aid OR road safety OR fraud results June 2026 evaluation (safety finds)",
    "results": 10
   }
  ],
@@ -228,6 +238,28 @@
    ],
    "outcome": "entry",
    "entry_id": "2026-07-31-flock-roseville-misread-alerts",
+   "category": "safety"
+  },
+  {
+   "title": "Reducing the harm caused by distracted drivers (Victorian Auditor-General)",
+   "url": "https://www.audit.vic.gov.au/node/35432",
+   "date": "2026-06-10",
+   "found_by": [
+    "bf-2026-safety-15"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-06-10-vago-phone-seatbelt-cameras-audit",
+   "category": "safety"
+  },
+  {
+   "title": "Bank of Ireland AI payment fraud losses drop (ThinkBusiness)",
+   "url": "https://www.thinkbusiness.ie/articles/bank-of-ireland-ai-payment-fraud-losses-drop-featurespace/",
+   "date": "2026-06-19",
+   "found_by": [
+    "bf-2026-safety-15"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-06-19-bank-of-ireland-fraud-losses",
    "category": "safety"
   }
  ]

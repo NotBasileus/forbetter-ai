@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-07-01 to 2026-10-27, in four windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, then 07-01 to 07-31); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-06-01 to 2026-10-27, in five windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, then June); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-cities-1",
@@ -77,6 +77,16 @@
    "id": "bf-2026-cities-15",
    "query": "city AI traffic OR transit OR 311 OR waste results July 2026 reduced percent pilot",
    "results": 17
+  },
+  {
+   "id": "bf-2026-cities-16",
+   "query": "Seattle CivCheck pilot (lead from earlier window)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-cities-17",
+   "query": "city AI traffic OR transit OR permits OR potholes results June 2026 reduced",
+   "results": 18
   }
  ],
  "items": [
@@ -245,6 +255,17 @@
    ],
    "outcome": "entry",
    "entry_id": "2026-07-22-septa-ai-bus-lane-cameras",
+   "category": "cities"
+  },
+  {
+   "title": "Seattle CivCheck permit screening pilot (via Stateline)",
+   "url": "https://stateline.org/?p=18249",
+   "date": "2026-06-17",
+   "found_by": [
+    "bf-2026-cities-16"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-06-17-seattle-civcheck-permit-pilot",
    "category": "cities"
   }
  ]

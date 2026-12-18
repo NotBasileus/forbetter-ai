@@ -1,0 +1,32 @@
+{
+  "id": "2026-06-11-uk-probation-ai-150000-meetings",
+  "date": "2026-06-11",
+  "added": "2026-12-18",
+  "title": "AI tools summarised over 150,000 probation meetings: UK government",
+  "project": "uk-probation-ai-notes",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Count of meetings summarised; no time saved measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The UK Government Digital Service and probation services, under the Prime Minister's AI Exemplars programme.",
+  "in_short": "The UK government says AI tools have written up more than 150,000 probation meetings, taking paperwork off probation officers. It gave no measure of time saved or effect on supervision.",
+  "impact": "AI tools in probation services have summarised over 150,000 meetings (Government Digital Service blog).",
+  "caveats": "A use count only, from the government's own blog; no time saved, accuracy or effect on supervision was reported. The tools are not named. The blog says scaling beyond pilots was slow and proving value early was hard.",
+  "in_detail": "The figure comes from a review of the Prime Minister's AI Exemplars programme, which also cites the NHS AI Diagnostic Fund supporting millions of scans without exact figures. The review lists procurement, data readiness and duplication across departments as obstacles.",
+  "sources": [
+    {
+      "title": "What we learned from the Prime Minister's AI Exemplars programme (Government Digital Service)",
+      "url": "https://gds.blog.gov.uk/2026/06/11/what-we-learned-from-the-prime-ministers-ai-exemplars-programme-and-how-it-is-shaping-the-next-phase/",
+      "kind": "primary"
+    }
+  ]
+}

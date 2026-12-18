@@ -413,7 +413,7 @@ def build_about(site, tax):
 <p class="lede">Every entry is a real-world result from January 2020 onward: a deployment, a trial, a study or an approval with a measured outcome. Each one says what happened, who did it, what changed, and how far to trust it.</p>
 
 <h2>What gets included</h2>
-<p>An entry needs a reported outcome: a new deployment or expansion, a trial or study result, a regulatory approval, or an independent evaluation. Funding rounds, partnerships, launches without results, predictions and market reports are left out. Past results meet a higher bar: peer-reviewed or independent results, deployments with measured outcomes, and approvals that were the first of their kind.</p>
+<p>An entry needs a reported outcome: a new deployment or expansion, a trial or study result, a regulatory approval, or an independent evaluation. A major public release counts when it puts a new capability directly in people's hands and comes with a measured result; its caveats say what has not yet been measured for the people it serves. Funding rounds, partnerships, launches without measured results, betas, predictions and market reports are left out. Past results meet a higher bar: peer-reviewed or independent results, deployments with measured outcomes, and approvals that were the first of their kind.</p>
 
 <h2>Setbacks are part of the record</h2>
 <p>When a project already listed, or one widely used or promoted, fails a trial, is withdrawn, or turns out to cause harm, it gets an entry marked as a setback. Filter by project to see its whole history, from first result to today, with its current status.</p>

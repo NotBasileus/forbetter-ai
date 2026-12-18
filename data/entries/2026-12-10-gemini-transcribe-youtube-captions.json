@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-10-gemini-transcribe-youtube-captions",
+  "date": "2026-12-10",
+  "added": "2026-12-17",
+  "title": "More accurate automatic captions on all YouTube videos: Gemini Transcribe",
+  "project": "gemini-transcribe",
+  "category": "accessibility",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Small accuracy gain over Google's previous transcription model",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "Google, which now uses the models for YouTube's automatic captions.",
+  "in_short": "YouTube's automatic captions now come from new Google speech models that make fewer mistakes, on every video including Shorts. Captions help deaf and hard-of-hearing viewers, and anyone watching without sound.",
+  "impact": "On Artificial Analysis benchmarks cited by Google, word errors on recorded audio fell to 2.2% from 2.6% for its previous model, and on live audio to 2.6% from 4.0%. The models now write captions for all YouTube videos.",
+  "caveats": "Google's own announcement. It does not report caption quality for deaf viewers or how YouTube's captions changed in practice, and benchmark audio is not the same as everyday video.",
+  "in_detail": "Gemini Transcribe 1 handles recordings up to eight hours in 93 languages; Transcribe Live 1 streams in 88. Both detect the language automatically and give word-level timestamps for tighter caption timing. On the FLEURS test, 19 of 25 major languages scored under 5% error. The models also run in the Gemini app, with Chrome next.",
+  "sources": [
+    {
+      "title": "Gemini Transcribe 1 and Transcribe Live 1 (Google)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "kind": "primary"
+    },
+    {
+      "title": "Gemini 3.5 Transcribe, the previous model (Google)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5-transcribe/",
+      "kind": "primary"
+    },
+    {
+      "title": "Google has new speech-to-text models; they're already writing YouTube captions (iPhone in Canada)",
+      "url": "https://www.iphoneincanada.ca/2026/12/11/gemini-transcribe-1-youtube-captions/",
+      "kind": "independent"
+    }
+  ]
+}

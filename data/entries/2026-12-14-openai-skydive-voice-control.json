@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-14-openai-skydive-voice-control",
+  "date": "2026-12-14",
+  "added": "2026-12-17",
+  "title": "Running a whole computer by voice, now on Mac: OpenAI Skydive",
+  "project": "openai-skydive",
+  "category": "accessibility",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Plain-speech control of any app; gains for disabled users unmeasured",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "OpenAI, in its ChatGPT desktop app for Mac.",
+  "in_short": "People on some paid ChatGPT plans can now run a Mac by talking to it: an AI watches the screen and clicks, types and opens apps as asked. OpenAI's launch showed disability advocates with muscular dystrophy editing video this way.",
+  "impact": "On a standard set of desktop tasks (OSWorld 2.1), Skydive took about 2 minutes per task against 11 minutes for ChatGPT's earlier computer control, with similar accuracy. By default it responds 17 times faster.",
+  "caveats": "All figures are OpenAI's; it gives no overall success rate, and a reviewer found it slower than the demo. Nothing has been measured for disabled users. Mac only, on Pro (not yet in the EEA, UK or Switzerland) and Business Premium plans, with as little as 5 hours a week.",
+  "in_detail": "Skydive sees the screen as it works and takes spoken or typed instructions mid-task, so users can interrupt, redirect or take over with the mouse. It pauses for review before sending messages or permanently deleting files. OpenAI says it keeps no screen video or microphone audio, though transcripts and action records may be kept when safety checks flag a concern. OpenAI cites a median of 1.6 hours for people doing the same benchmark tasks.",
+  "sources": [
+    {
+      "title": "Meet Skydive (OpenAI)",
+      "url": "https://openai.com/index/meet-skydive/",
+      "kind": "primary"
+    },
+    {
+      "title": "OpenAI's Skydive offers high-speed voice-controlled computer use (TechCrunch)",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "kind": "independent"
+    },
+    {
+      "title": "ChatGPT's Skydive lets users control computers by voice (Ynetnews)",
+      "url": "https://www.ynetnews.com/tech-and-digital/article/hyzh7bewmg",
+      "kind": "independent"
+    }
+  ]
+}

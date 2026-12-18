@@ -70,9 +70,11 @@ A setback is not a correction. A correction fixes a mistake on this site; a setb
 
 ## What qualifies
 
-An entry needs, inside the search window, one of: a new real-world deployment or expansion, a trial or study result, a regulatory approval, or an independent evaluation, with a reported outcome.
+An entry needs, inside the search window, one of: a new real-world deployment or expansion, a trial or study result, a regulatory approval, an independent evaluation, or a major release (below), with a reported outcome.
 
-Leave out: funding rounds, partnerships and deals, product launches without results, opinion pieces, predictions, market reports, and articles that only re-report an older result.
+A major release puts a new capability directly in the hands of the people it helps, in one of the categories: for example, an accessibility feature in a widely used product, or a free tool for clinicians or farmers. It qualifies when it is generally available (not a waitlist, beta, preview or demo), widely used or promoted, and backed by at least one measured result: a benchmark or evaluation against the previous best tool, or documented use by the people it serves. File it under the category where the benefit lands, and only when the release itself describes that benefit. Rate maturity `in-use` or `at-scale`, and say in `caveats` what has not been measured for the people it is meant to help. Big launches often carry their public benefit as a secondary angle (accessibility in a productivity tool), so read the launch page for it. General-purpose model launches, models for developers, and coding or business tools do not qualify on their own.
+
+Leave out: funding rounds, partnerships and deals, launches with no measured result or no direct benefit, betas and previews, opinion pieces, predictions, market reports, and articles that only re-report an older result.
 
 A project already on the site gets a new entry only for a material new result. Set `updates` to the earlier entry and say what changed in `in_short`.
 
@@ -126,7 +128,7 @@ One category per entry, by where the benefit lands. Drug discovery goes to Healt
 
 ## Past results (backfill)
 
-The site covers results from January 2020 onward. Past results are added by the backfill run (`prompts/backfill.md`), working through `data/backfill.json` newest year first. The bar for past results is higher than for new ones: a peer-reviewed or independent result, a deployment with measured outcomes, or an approval that was the first of its kind. Routine regulatory clearances are left out. Rate each past entry as things stood on its `date`; later progress goes in later entries on the same project (see Dates and status changes). A past preprint that later passed peer review or an independent check meets the bar, entered together with that later status change.
+The site covers results from January 2020 onward. Past results are added by the backfill run (`prompts/backfill.md`), working through `data/backfill.json` newest year first. The bar for past results is higher than for new ones: a peer-reviewed or independent result, a deployment with measured outcomes, an approval that was the first of its kind, or a major release (see What qualifies) that was the first of its kind for the people it serves. Routine regulatory clearances are left out. Rate each past entry as things stood on its `date`; later progress goes in later entries on the same project (see Dates and status changes). A past preprint that later passed peer review or an independent check meets the bar, entered together with that later status change.
 
 The RSS feed only carries entries whose `date` is within 60 days of their `added` date, so past results never flood subscribers.
 

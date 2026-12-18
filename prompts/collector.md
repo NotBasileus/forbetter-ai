@@ -16,6 +16,8 @@ health and medicine; climate and emissions; energy; weather and disasters; natur
 
 Good queries name a kind of result, not just a topic: "randomized trial AI", "deployed AI reduced", "AI pilot results", "regulator approves AI", "peer-reviewed AI study", plus the area and the current month and year.
 
+Then search for major releases (see `CLAUDE.md`), which study-style queries miss. Run at least four release searches that name the people served and use launch words: for example "AI accessibility feature rolls out", "blind OR deaf OR screen reader AI launch", "voice control disability AI", "sign language AI", "AI tool for patients OR clinicians now available", "AI for teachers OR students launch", "AI for farmers app launch". Also open at least one tracker or roundup of the window's AI releases (a monthly releases archive or a daily AI news digest) and check every item against the categories. Read the launch page of any big release from a major AI company for a benefit it mentions only in passing, such as accessibility.
+
 ## 3. Choose
 
 Keep only items that qualify under `CLAUDE.md` ("What qualifies" and "Outcomes") and whose news falls inside the window. The news may be a status change on an older result (for example, a journal paper for a preprint): follow "Dates and status changes" in `CLAUDE.md`, which may mean two entries, the original result dated to its first public appearance and the status change linked to it. Look for setbacks too: failed or null trials, withdrawn or reversed rollouts, and harm found in use, for projects on the site or widely used or promoted. Then drop:

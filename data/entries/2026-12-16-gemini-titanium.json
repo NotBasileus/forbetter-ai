@@ -12,8 +12,8 @@
     "company"
   ],
   "maturity": "early",
-  "significance": "moderate",
-  "significance_reason": "Found five times more verified Chrome flaws than rival models",
+  "significance": "minor",
+  "significance_reason": "Compared only with unnamed models and its maker's own",
   "evidence": "self-reported",
   "outcome": "advance",
   "who": "Google DeepMind and Google, with early security partners including CrowdStrike, Palo Alto Networks and Wiz.",
@@ -31,6 +31,12 @@
       "title": "Gemini Titanium cybersecurity model (The New Stack)",
       "url": "https://thenewstack.io/gemini-titanium-cybersecurity-model/",
       "kind": "independent"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Significance lowered from moderate to minor. Google compares Titanium only with unnamed models and its own Gemini 4 Neon, and the site's rules rate results without a named outside baseline as minor. The figures are unchanged."
     }
   ]
 }

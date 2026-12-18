@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-09-meta-universal-brain-model",
+  "date": "2026-12-09",
+  "added": "2026-12-17",
+  "title": "One open model reads five kinds of brain recording: Meta Universal Brain Model",
+  "project": "meta-universal-brain-model",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Beats specialized models on several tasks; clinical tasks still weak",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "Meta's FAIR Brain & AI team.",
+  "in_short": "Meta released an open AI model that reads five kinds of brain recordings, from scalp sensors to brain scans, with one system. In benchmark tests it beat specialized models, though spotting conditions such as ADHD stayed near chance.",
+  "impact": "On Meta's 74-task NeuralBench, it ranked first for each of the five recording types, ahead of the next model by 1.8 to 11.2 points. It scored sleep stages with 79% balanced accuracy, against 69% for a standard method.",
+  "caveats": "A preprint, tested on Meta's own benchmark. The top scores come from a larger model that is not released, and the released versions will not reproduce them. With hospital cues removed, ADHD detection reached 54% where chance is 50%. Weights are for non-commercial use only.",
+  "in_detail": "One shared encoder reads EEG, MEG, intracranial EEG, fMRI and fNIRS through device-specific input layers. It was pretrained on 113,100 hours from 526 public studies by filling in masked signals and predicting what people saw or heard. Decoding typed text from MEG reached 71% median character accuracy, against 63% for Meta's earlier Brain2Qwerty.",
+  "sources": [
+    {
+      "title": "Universal Brain Model code and model card (Meta FAIR on GitHub)",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "kind": "primary"
+    },
+    {
+      "title": "Meta FAIR releases Universal Brain Model, from EEG to fMRI (Pebblous)",
+      "url": "https://blog.pebblous.ai/blog/meta-universal-brain-model-five-devices/en/",
+      "kind": "independent"
+    }
+  ]
+}

@@ -65,17 +65,17 @@
     {
       "id": "early",
       "name": "Early",
-      "meaning": "Lab, simulation or benchmark only"
+      "meaning": "Lab, simulation, benchmarks or past records, or a preview without confirmed use"
     },
     {
       "id": "tested",
       "name": "Tested",
-      "meaning": "A trial or pilot with real people or places"
+      "meaning": "A trial or pilot with the people or places it is for, with a measured outcome"
     },
     {
       "id": "in-use",
       "name": "In use",
-      "meaning": "Routine use by at least one real operator"
+      "meaning": "Confirmed routine use outside a trial, by an operator or the public"
     },
     {
       "id": "at-scale",
@@ -87,17 +87,17 @@
     {
       "id": "major",
       "name": "Major",
-      "meaning": "A step change, in either direction, from what was known or done before"
+      "meaning": "Newly possible, or a several-fold change against the best existing option"
     },
     {
       "id": "moderate",
       "name": "Moderate",
-      "meaning": "A clear, measured change in a specific setting"
+      "meaning": "A clear measured gain over the best existing option, or the same result for far less"
     },
     {
       "id": "minor",
       "name": "Minor",
-      "meaning": "A small or local change, or confirmation of an earlier result"
+      "meaning": "A small gain, a local expansion, a confirmation, or a gain only over the maker's earlier version"
     }
   ],
   "evidence": [

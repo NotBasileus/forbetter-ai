@@ -12,7 +12,7 @@
   "org_types": [
     "intergovernmental"
   ],
-  "maturity": "tested",
+  "maturity": "early",
   "significance": "minor",
   "significance_reason": "Real-time trial of a model already shown to match skill",
   "evidence": "self-reported",
@@ -39,6 +39,10 @@
     {
       "date": "2026-12-17",
       "note": "Linked to the July 2026 preprint that first reported the model's skill, now that results are dated by when they first became public. The title, summary and significance now describe this entry as the start of real-time running; the figures are unchanged."
+    },
+    {
+      "date": "2026-12-17",
+      "note": "Maturity changed from tested to early under the site's formal definitions: the model runs in experimental real-time mode, but no outcome from that use has been measured yet."
     }
   ]
 }

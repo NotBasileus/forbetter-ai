@@ -10,7 +10,7 @@ You are adding past results to For Better AI, one year in one category per run. 
 
 ## 2. Search that year and category
 
-Search at least 10 times for results published in that year in that category, several searches at a time. Look for: peer-reviewed trials and studies with measured outcomes, deployments with measured results, first-of-their-kind approvals, independent evaluations, major releases that were the first of their kind for the people they serve (search with launch words and the people served, for example "accessibility feature launch" with the year), and setbacks (failed trials, withdrawn systems, harm found in use) for projects that were widely used or promoted. Review articles and systematic reviews from later years are good leads, but each entry must be sourced to the result itself.
+Search at least 10 times for results published in that year in that category, several searches at a time. Look for: peer-reviewed trials and studies with measured outcomes, deployments with measured results, first-of-their-kind approvals, independent evaluations, releases that were the first of their kind for the people they serve (search with launch words and the people served, for example "accessibility feature launch" with the year), and setbacks (failed trials, withdrawn systems, harm found in use) for projects that were widely used or promoted. Review articles and systematic reviews from later years are good leads, but each entry must be sourced to the result itself.
 
 Leave out routine regulatory clearances, funding, launches without results and predictions.
 

@@ -413,14 +413,14 @@ def build_about(site, tax):
 <p class="lede">Every entry is a real-world result from January 2020 onward: a deployment, a trial, a study or an approval with a measured outcome. Each one says what happened, who did it, what changed, and how far to trust it.</p>
 
 <h2>What gets included</h2>
-<p>An entry needs a reported outcome: a new deployment or expansion, a trial or study result, a regulatory approval, or an independent evaluation. A major public release counts when it puts a new capability directly in people's hands and comes with a measured result; its caveats say what has not yet been measured for the people it serves. Funding rounds, partnerships, launches without measured results, betas, predictions and market reports are left out. Past results meet a higher bar: peer-reviewed or independent results, deployments with measured outcomes, and approvals that were the first of their kind.</p>
+<p>Every entry has a measured result against a named comparison, a benefit in one of the categories below, and a source you can check: a peer-reviewed paper, a release people can use, or coverage by someone other than the maker. Early work is included on purpose, from lab results to open models and previews, so you can follow a project from its first result; the ratings say how far along it is. Funding rounds, partnerships, launches with nothing measured, predictions and market reports are left out. Past results meet a higher bar: peer-reviewed or independent results, deployments with measured outcomes, and approvals or releases that were the first of their kind.</p>
 
 <h2>Setbacks are part of the record</h2>
 <p>When a project already listed, or one widely used or promoted, fails a trial, is withdrawn, or turns out to cause harm, it gets an entry marked as a setback. Filter by project to see its whole history, from first result to today, with its current status.</p>
 {table('outcomes', 'Outcome')}
 
 <h2>How each entry is rated</h2>
-<p>The three ratings are independent. A lab result can be a major step; a nationwide rollout can be a minor one. Significance measures how much the result changes what is known or done, in either direction, assuming it holds. Evidence says how far to trust it.</p>
+<p>The three ratings are independent. A lab result can be a major step; a nationwide rollout can be a minor one. Maturity says how far the result has got into real life. Significance says how much it changes things compared with the best option people already have, assuming it holds; a gain measured only against the maker's own earlier version counts as minor. Evidence says how far to trust it.</p>
 <p>Each result is dated to when it first became public, often as a preprint. When its status changes later, for example when it passes peer review, moves into real use or is withdrawn, the change gets its own entry linked to the first. Each entry is rated as things stood on its date.</p>
 {table('maturity', 'Maturity')}
 {table('significance', 'Significance')}

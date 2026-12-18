@@ -16,7 +16,9 @@ health and medicine; climate and emissions; energy; weather and disasters; natur
 
 Good queries name a kind of result, not just a topic: "randomized trial AI", "deployed AI reduced", "AI pilot results", "regulator approves AI", "peer-reviewed AI study", plus the area and the current month and year.
 
-Then search for major releases (see `CLAUDE.md`), which study-style queries miss. Run at least four release searches that name the people served and use launch words: for example "AI accessibility feature rolls out", "blind OR deaf OR screen reader AI launch", "voice control disability AI", "sign language AI", "AI tool for patients OR clinicians now available", "AI for teachers OR students launch", "AI for farmers app launch". Also open at least one tracker or roundup of the window's AI releases (a monthly releases archive or a daily AI news digest) and check every item against the categories. Read the launch page of any big release from a major AI company for a benefit it mentions only in passing, such as accessibility.
+Search for early results too, since Early is deliberately broad: "AI model" or "AI tool" with "lab tests", "benchmark", "open model" or "preprint" plus the area. Keep only those that clear the bar in "What qualifies".
+
+Then search for releases (see `CLAUDE.md`), which study-style queries miss. Run at least four release searches that name the people served and use launch words: for example "AI accessibility feature rolls out", "blind OR deaf OR screen reader AI launch", "voice control disability AI", "sign language AI", "AI tool for patients OR clinicians now available", "AI for teachers OR students launch", "AI for farmers app launch". Also open at least one tracker or roundup of the window's AI releases (a monthly releases archive or a daily AI news digest) and check every item against the categories. Read the launch page of any big release from a major AI company for a benefit it mentions only in passing, such as accessibility.
 
 ## 3. Choose
 
@@ -30,7 +32,7 @@ There is no quota. Zero entries is a normal outcome on a quiet night. Never lowe
 
 ## 4. Verify and write
 
-For each item: check whether the result first appeared earlier (a preprint or announcement) and date it by that first appearance. Open the primary source and, when one exists, an independent report. Every number must appear on a page you opened. Set the outcome and rate maturity, significance and evidence with the rubric in `CLAUDE.md`. Reuse the existing project when there is one; otherwise create `data/projects/<id>.json` first. If a setback ends or pauses a project, update that project's status, date and note. Write the entry as `data/entries/<id>.json` with `added` set to today.
+For each item: check whether the result first appeared earlier (a preprint or announcement) and date it by that first appearance. Open the primary source and, when one exists, an independent report. Every number must appear on a page you opened. Set the outcome and rate maturity, significance and evidence with the definitions in `CLAUDE.md` "Ratings": maturity from what is confirmed, significance against the best existing option (minor if compared only with the maker's earlier version). Reuse the existing project when there is one; otherwise create `data/projects/<id>.json` first. If a setback ends or pauses a project, update that project's status, date and note. Write the entry as `data/entries/<id>.json` with `added` set to today.
 
 Before committing, reread each new entry against its sources once: numbers, names, dates, and whether the ratings follow the rubric.
 

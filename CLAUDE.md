@@ -70,11 +70,19 @@ A setback is not a correction. A correction fixes a mistake on this site; a setb
 
 ## What qualifies
 
-An entry needs, inside the search window, one of: a new real-world deployment or expansion, a trial or study result, a regulatory approval, an independent evaluation, or a major release (below), with a reported outcome.
+Every entry, at any maturity, must clear this bar:
 
-A major release puts a new capability directly in the hands of the people it helps, in one of the categories: for example, an accessibility feature in a widely used product, or a free tool for clinicians or farmers. It qualifies when it is generally available (not a waitlist, beta, preview or demo), widely used or promoted, and backed by at least one measured result: a benchmark or evaluation against the previous best tool, or documented use by the people it serves. File it under the category where the benefit lands, and only when the release itself describes that benefit. Rate maturity `in-use` or `at-scale`, and say in `caveats` what has not been measured for the people it is meant to help. Big launches often carry their public benefit as a secondary angle (accessibility in a productivity tool), so read the launch page for it. General-purpose model launches, models for developers, and coding or business tools do not qualify on their own.
+- a specific measured result against a named baseline, checkable on a page you opened;
+- a benefit in one of the categories that the source itself claims;
+- notability: a peer-reviewed paper or major venue, a release people can use or download, or coverage by someone other than the maker.
 
-Leave out: funding rounds, partnerships and deals, launches with no measured result or no direct benefit, betas and previews, opinion pieces, predictions, market reports, and articles that only re-report an older result.
+Within that bar, Early is deliberately broad. Lab and benchmark results, preprints, open models, previews and betas all qualify, so readers can find work worth following from its first result. The ratings, not leaving things out, say how far along a result is and how far to trust it.
+
+An entry records one of: a trial or study result, a new deployment or expansion, a release, a regulatory approval, or an independent evaluation.
+
+A release (a product, feature, model or tool) counts when it clears the bar. Its maturity follows what is confirmed (see Ratings): a preview, beta or model for developers is `early`; a general release that people are confirmed to use is `in-use` or `at-scale`. Say in `caveats` what has not been measured for the people it is meant to help. Big launches often carry their public benefit as a secondary angle (accessibility in a productivity tool), so read the launch page for it. General-purpose models and coding or business tools qualify only when the source itself describes a benefit in a category.
+
+Leave out: funding rounds, partnerships and deals, launches with nothing measured, opinion pieces, predictions, market reports, and articles that only re-report an older result. Popularity or excitement is a reason to look closely, never a reason to include something or rate it higher.
 
 A project already on the site gets a new entry only for a material new result. Set `updates` to the earlier entry and say what changed in `in_short`.
 
@@ -98,24 +106,37 @@ If you find the status change first and the original result is not on the site, 
 
 ## Writing style
 
-Plain words for a general reader. Sentences under 25 words. No hype: avoid "revolutionary", "breakthrough", "game-changing", "transformative" and similar. No emoji. State results as measured ("cut overloads 31% in simulation"), never as potential ("could transform grids").
+Plain words for a general reader. Sentences under 25 words. No hype: avoid "revolutionary", "breakthrough", "game-changing", "transformative" and similar. No emoji. State results as measured ("cut overloads 31% in simulation"), never as potential ("could transform grids"). For anything not yet in real use, say the stage in plain words in `in_short`: "in lab tests", "in simulation", "on past records", "in benchmark tests". `impact` always says where its numbers come from.
 
 ## Ratings
 
-The three ratings are independent. A lab result can be Major; a nationwide rollout can be Minor. Significance assumes the reported result holds; Evidence says how far to trust it.
+The three ratings are independent. Rate the result in this entry from what the sources confirm, not from plans or reactions.
 
-**Maturity** (where this result stands, not the parent project):
-- `early`: lab, simulation or benchmark only. Example: DeepMind's CANOS grid models, tested only on simulated networks.
-- `tested`: a trial or pilot with real people or places. Example: RaDaR's randomized trial with doctors on past cases.
-- `in-use`: routine use by at least one real operator.
-- `at-scale`: many sites, a national program, or millions of people.
+**Maturity: how far has this got into real life?**
 
-**Significance** (how much the result changes what is known or done in its field, in either direction, compared with the best existing approach, not with doing nothing):
-- `major`: a step change, or something newly possible. Example: AlphaFold Kinome, a free multi-species map that narrows candidates far better than lab screens. A setback is major when it overturns something widely relied on.
-- `moderate`: a clear, measured change in a specific setting. Example: ECMWF's AI sub-seasonal model matching its physics model at about 1/200 of the energy.
-- `minor`: a small or local change, or confirmation of an earlier result.
+| Stage | To be here | Not enough |
+| --- | --- | --- |
+| `early` | Shown in the lab, in simulation, on benchmarks or on past records; or released as an open model, preview or beta with no confirmed use by the people it is for. | |
+| `tested` | Used by the intended people or in the intended setting, in a time-limited trial, pilot or field test, with a measured outcome. Studies where real clinicians, teachers or other intended users work with it on real cases count. | A demo; a preview or beta with nothing measured from its use |
+| `in-use` | Confirmed routine use outside a trial, by at least one real operator or by the public. | Announced, waitlisted or "rolling out soon" |
+| `at-scale` | Routine use across many sites, in a national program, or reaching millions of people. | One city's or one hospital's rollout |
 
-Most entries are `moderate`. Use `major` rarely, and never for a result that only matches existing methods.
+Stages can be skipped: a public release can go straight to `in-use`. Examples: DeepMind's CANOS grid models, tested only in simulation (`early`); RaDaR's randomized trial with doctors on past cases (`tested`); Seattle's retimed traffic signals (`in-use`); YouTube's automatic captions (`at-scale`).
+
+**Significance: if the result holds, how much does it change things compared with the best existing option for the same people?**
+
+| Level | Test |
+| --- | --- |
+| `major` | Something newly possible for these people, or a several-fold change against the best existing option. A setback is major when it overturns something widely relied on. Example: AlphaFold Kinome, a free multi-species map that narrows candidates far better than lab screens. |
+| `moderate` | A clear, measured improvement over the best existing option in a specific setting, or matching it at a small fraction of the cost, time or energy. Example: ECMWF's AI sub-seasonal model matching its physics model at about 1/200 of the energy. |
+| `minor` | A small gain, a local expansion of something already shown, a confirmation of an earlier result (peer review, replication), or a gain shown only against the maker's own earlier version. |
+
+- The baseline is the best option the same people already have: never doing nothing, and never the maker's own earlier version. When the source compares only with its own earlier version, or gives no baseline, the rating is `minor`.
+- Exception: when a gain makes something practical to use for the first time (for example, real time instead of minutes per step, or running offline on a phone), it can be `moderate`, never `major`. Name what became practical in `significance_reason`. Example: OpenAI Skydive, the first computer control fast enough to steer by voice as it works.
+- Judge the outcome that was actually measured. When it is a step removed from the benefit (sign-ups rather than tests), say so in `caveats`; do not lower significance for it.
+- Reach does not raise significance; that is what maturity is for. Popularity and reactions do not either.
+- Status-change entries are `minor` unless the change itself meets a higher level. Setbacks are rated by what they overturn.
+- Most entries are `moderate`. Use `major` rarely, and never for a result that only matches existing methods.
 
 **Evidence**:
 - `peer-reviewed`: published in a peer-reviewed journal.
@@ -128,7 +149,7 @@ One category per entry, by where the benefit lands. Drug discovery goes to Healt
 
 ## Past results (backfill)
 
-The site covers results from January 2020 onward. Past results are added by the backfill run (`prompts/backfill.md`), working through `data/backfill.json` newest year first. The bar for past results is higher than for new ones: a peer-reviewed or independent result, a deployment with measured outcomes, an approval that was the first of its kind, or a major release (see What qualifies) that was the first of its kind for the people it serves. Routine regulatory clearances are left out. Rate each past entry as things stood on its `date`; later progress goes in later entries on the same project (see Dates and status changes). A past preprint that later passed peer review or an independent check meets the bar, entered together with that later status change.
+The site covers results from January 2020 onward. Past results are added by the backfill run (`prompts/backfill.md`), working through `data/backfill.json` newest year first. The bar for past results is higher than for new ones: a peer-reviewed or independent result, a deployment with measured outcomes, an approval that was the first of its kind, or a release (see What qualifies) that was the first of its kind for the people it serves. Routine regulatory clearances are left out. Rate each past entry as things stood on its `date`; later progress goes in later entries on the same project (see Dates and status changes). A past preprint that later passed peer review or an independent check meets the bar, entered together with that later status change.
 
 The RSS feed only carries entries whose `date` is within 60 days of their `added` date, so past results never flood subscribers.
 

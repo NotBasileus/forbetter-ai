@@ -1,0 +1,31 @@
+{
+  "id": "2026-12-03-medgemma-2-clinical-tools",
+  "date": "2026-12-03",
+  "added": "2026-12-17",
+  "title": "Open medical AI model that can use clinical tools: Google MedGemma 2",
+  "project": "medgemma",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Compared only with its own base model, not other medical AI",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "Google Research.",
+  "in_short": "Google released a free, downloadable medical AI model that can look up patient records and run clinical calculations, for developers building health tools. In benchmark tests it beat the general model it was built from.",
+  "impact": "In Google's benchmark tests against its base model, Gemma 4, the smaller version scored 56% higher on clinical calculations (MedCalc-Bench-Verified) and over 2.5 times higher on a patient-records task (AgentEHR). The larger version gained 10% and 31% on the same tests.",
+  "caveats": "Google's own benchmarks, compared only with its own base model. Google says it is a starting point for developers, not meant to inform diagnosis or treatment directly. No clinical use is reported.",
+  "in_detail": "MedGemma 2 comes as a 26-billion-parameter mixture-of-experts model with 4 billion active per token, and a smaller 4-billion-effective model for devices. It adds structured tool calling for record queries and guideline calculations. The MedGemma family has been downloaded more than 10 million times.",
+  "sources": [
+    {
+      "title": "Introducing MedGemma 2 (Google Research)",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "kind": "primary"
+    }
+  ]
+}

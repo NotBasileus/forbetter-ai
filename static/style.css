@@ -32,7 +32,7 @@ button,input,select{font:inherit;color:inherit}
 .line{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:clamp(56px,7vw,88px)}
 .line::before{content:"";position:absolute;left:0;right:calc(-1 * var(--gut));top:12px;height:12px;background:var(--blue);border-radius:6px 0 0 6px}
 .bend{position:absolute;left:0;top:12px;width:96px;height:12px;background:var(--blue);border-radius:6px;transform-origin:6px 6px;transform:rotate(-135deg)}
-.stop{position:relative;display:grid;justify-items:start;gap:2px;text-align:left;background:none;border:0;padding:0 0 6px;cursor:pointer;color:var(--ink)}
+.stop{position:relative;display:grid;justify-items:start;align-content:start;gap:2px;text-align:left;background:none;border:0;padding:0 0 6px;cursor:pointer;color:var(--ink)}
 .dot{width:36px;height:36px;border-radius:50%;border:8px solid var(--ink);background:var(--bg);margin-bottom:12px}
 .stop .n{font-size:clamp(30px,4.4vw,48px);font-weight:800;line-height:1}
 .stop .nm{font-weight:600;font-size:17px}

@@ -13,8 +13,8 @@
     "intergovernmental"
   ],
   "maturity": "tested",
-  "significance": "minor",
-  "significance_reason": "Short pilot; measures chatbot sign-ups, not HIV testing",
+  "significance": "moderate",
+  "significance_reason": "Clear gain over the program's usual approach, in one setting",
   "evidence": "self-reported",
   "outcome": "advance",
   "who": "Harvard's Teamcore group, Wits University and World Health Organization collaborators, in the Gates Foundation-funded HIV-LIFT program.",
@@ -27,6 +27,12 @@
       "title": "Study: Artificial intelligence can connect people to much-needed HIV healthcare (Harvard SEAS)",
       "url": "https://seas.harvard.edu/news/study-artificial-intelligence-can-connect-people-much-needed-hiv-healthcare",
       "kind": "primary"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-17",
+      "note": "Significance raised from minor to moderate under the site's formal definitions: it is judged on the outcome measured, a 50% gain over the program's usual approach. The proxy outcome is noted in the caveats."
     }
   ]
 }

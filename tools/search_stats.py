@@ -13,12 +13,16 @@ Each nightly log looks like:
   "searches": [{"id": "cities-words", "query": "...", "results": 10}],
   "items": [{"title": "...", "url": "...", "found_by": ["cities-words"], "outcome": "entry", "entry_id": "..."}]
 }
+Backfill runs write data/search_log/backfill/<year>-<category>.json in the same format
+(date = the latest run on that cell); --check validates them, but they stay out of the
+search stats, since their searches are not in the nightly plan.
 outcome is one of: entry (became an entry tonight), lead (qualifies, carried over),
 skipped (left out; carries a one-line reason), on-site (already an entry on the site).
 """
 import argparse
 import datetime as dt
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -52,7 +56,9 @@ def plan_groups():
 def load_logs(days):
     errors, logs = [], []
     cutoff = dt.date.today() - dt.timedelta(days=days)
-    for p in sorted(LOGS.glob("*.json")):
+    backfill = sorted((LOGS / "backfill").glob("*.json"))
+    for p in sorted(LOGS.glob("*.json")) + backfill:
+        is_backfill = p in backfill
         try:
             log = json.loads(p.read_text(encoding="utf-8"))
         except json.JSONDecodeError as ex:
@@ -63,7 +69,10 @@ def load_logs(days):
         except ValueError:
             errors.append(f"{p.name}: 'date' must be YYYY-MM-DD")
             continue
-        if p.stem != log["date"]:
+        if is_backfill:
+            if not re.fullmatch(r"20\d\d-[a-z-]+", p.stem):
+                errors.append(f"backfill/{p.name}: file name must be <year>-<category>")
+        elif p.stem != log["date"]:
             errors.append(f"{p.name}: file name must match its date")
         if not log.get("model"):
             errors.append(f"{p.name}: needs model (the model the run ran on)")
@@ -75,7 +84,7 @@ def load_logs(days):
                 errors.append(f"{p.name}: item {i + 1} outcome must be one of {sorted(OUTCOMES)}")
             if not it.get("found_by"):
                 errors.append(f"{p.name}: item {i + 1} needs found_by (search ids, or 'lead')")
-        if d >= cutoff:
+        if d >= cutoff and not is_backfill:
             logs.append(log)
     return logs, errors
 

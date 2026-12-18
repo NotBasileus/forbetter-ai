@@ -129,6 +129,7 @@ Decided 2026-12-18 after the 2026 backfill (now in `CLAUDE.md` and `prompts/back
 - No bare assertions or rumours: a result needs a figure, outcome, count or user account, and the source must say what the AI did.
 - When a primary page will not open, figures may come from coverage that cites it, labelled in `impact`.
 - Month windows: at least 3 searches per category plus lead rechecks.
+- Independence: any author from the builder or operator makes a result `self-reported`; the ALEKS entry was corrected to match.
 - Still open: program credit (item 4), the four significance calls (item 10). Biology design results stay as leads for now.
 
 Questions for automating (raised 2026-12-18 while clearing the items above):

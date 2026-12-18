@@ -12,8 +12,8 @@
     "hospital"
   ],
   "maturity": "tested",
-  "significance": "moderate",
-  "significance_reason": "Similar accuracy to human drafts with 46% less cardiologist time",
+  "significance": "minor",
+  "significance_reason": "Similar accuracy with 46% less cardiologist time, under threefold",
   "evidence": "self-reported",
   "method": "randomized",
   "outcome": "advance",
@@ -32,6 +32,12 @@
       "title": "AI-Echo holds up well against clinician interpreters (TCTMD)",
       "url": "https://www.tctmd.com/news/ai-echo-holds-well-against-clinician-interpreters",
       "kind": "independent"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Significance changed from moderate to minor under the revised significance rules, which rate efficiency gains (time, cost, staff) separately from wellbeing gains and give a scale for effects in standard deviations."
     }
   ]
 }

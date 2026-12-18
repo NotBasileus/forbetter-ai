@@ -12,7 +12,7 @@
     "company"
   ],
   "maturity": "early",
-  "significance": "major",
+  "significance": "moderate",
   "significance_reason": "8 to 290 times cheaper than published versions",
   "evidence": "self-reported",
   "method": "controlled",
@@ -37,6 +37,12 @@
       "title": "Google DeepMind and Google Quantum AI use Lean 4 to discover verified quantum algorithms (Quantum Computing Report)",
       "url": "https://quantumcomputingreport.com/google-deepmind-and-google-quantum-ai-use-lean-4-to-discover-formally-verified-quantum-algorithms/amp/",
       "kind": "independent"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Significance changed from major to moderate under the revised significance rules, which rate efficiency gains (time, cost, staff) separately from wellbeing gains and give a scale for effects in standard deviations."
     }
   ]
 }

@@ -13,8 +13,8 @@
     "company"
   ],
   "maturity": "in-use",
-  "significance": "moderate",
-  "significance_reason": "Cases per caseworker rose from 252 to 580",
+  "significance": "minor",
+  "significance_reason": "Cases per caseworker rose from 252 to 580, under threefold",
   "evidence": "self-reported",
   "method": "before-after",
   "outcome": "advance",
@@ -28,6 +28,12 @@
       "title": "Así funciona la IA en atención ciudadana en Colombia (Impacto TIC, in Spanish)",
       "url": "https://impactotic.co/eventos-tic/ia-en-atencion-ciudadana-casos-colombia/",
       "kind": "primary"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Significance changed from moderate to minor under the revised significance rules, which rate efficiency gains (time, cost, staff) separately from wellbeing gains and give a scale for effects in standard deviations."
     }
   ]
 }

@@ -13,7 +13,7 @@
     "university"
   ],
   "maturity": "tested",
-  "significance": "minor",
+  "significance": "moderate",
   "significance_reason": "Practices improved about 0.1 SD over a chatbot without farming advice",
   "evidence": "self-reported",
   "method": "randomized",
@@ -28,6 +28,12 @@
       "title": "AI Advisory for Smallholder Farmers: A Randomized Field Experiment in the Philippines and India (SSRN)",
       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7572761",
       "kind": "primary"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Significance changed from minor to moderate under the revised significance rules, which rate efficiency gains (time, cost, staff) separately from wellbeing gains and give a scale for effects in standard deviations."
     }
   ]
 }

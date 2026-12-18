@@ -12,8 +12,8 @@
     "public agency"
   ],
   "maturity": "in-use",
-  "significance": "minor",
-  "significance_reason": "Large reported drop, but no baseline or period stated",
+  "significance": "moderate",
+  "significance_reason": "86% fewer collisions since rollout; no starting figures given",
   "evidence": "self-reported",
   "method": "not-stated",
   "outcome": "advance",
@@ -27,6 +27,12 @@
       "title": "Digital Cities 2026: 125,000 to 249,999 population category (Government Technology)",
       "url": "https://www.govtech.com/digital-cities-2026-125-000-to-249-999-population-category",
       "kind": "primary"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Significance changed from minor to moderate under the revised significance rules, which rate efficiency gains (time, cost, staff) separately from wellbeing gains and give a scale for effects in standard deviations."
     }
   ]
 }

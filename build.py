@@ -452,7 +452,7 @@ def build_about(site, tax):
 
 <h2>How each entry is rated</h2>
 <p>The three ratings are independent, and each answers one question. Maturity: how far has this got into real life? Significance: how big is the change, compared with what the same people had before? Evidence: who checked it? A lab result can be a major change; a nationwide rollout can be a minor one.</p>
-<p>Significance measures size only. It takes the reported figures at face value and asks how much better things are, so a large change still reads as major when only its makers have measured it. How far to trust the figures is what evidence and method say, right beside it.</p>
+<p>Significance measures how big the change is and what it changes: gains in health, safety, learning, livelihoods or the planet can be major, while savings of time or cost top out at moderate. It takes the reported figures at face value, so a large change still reads as major when only its makers have measured it. How far to trust the figures is what evidence and method say, right beside it.</p>
 <p>Each result is dated to when it first became public, often as a preprint. When its status changes later, for example when it passes peer review, moves into real use or is withdrawn, the change gets its own entry linked to the first. Each entry is rated as things stood on its date.</p>
 {table('maturity', 'Maturity')}
 {table('significance', 'Significance')}

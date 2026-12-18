@@ -19,7 +19,7 @@ For interactive sessions working on the site with its owner. The scheduled runs 
 
 ## Decisions so far (2026-12-18)
 
-- **Significance measures size only.** Take the figures as reported; compare with what the same people had before (business as usual is valid); fixed thresholds in `CLAUDE.md`. How sure we are lives in `method` and `evidence`, never in significance.
+- **Significance measures size and what changed** (revised 2026-12-18). Take the figures as reported; compare with what the same people had before. Wellbeing outcomes (health, safety, learning, livelihoods, the planet) can be major; efficiency outcomes (time, cost, staff, throughput) need three times better for moderate and are never major; effects in SD: 0.1 moderate, 0.5 major. How sure we are lives in `method` and `evidence`, never in significance.
 - **The search window guides searching, not inclusion.** A qualifying result found outside it is still added; results more than 60 days old meet the past-results bar and stay out of the feed and the twice-monthly check.
 - **The nightly search log is the only record of what was left out**, with a one-line reason on each skipped item. `tools/search_stats.py` builds the search report from these logs.
 - **Corrections start at launch.** All correction notes from building the site were dropped on 2026-12-18; from now on every change to a published entry gets one.
@@ -41,7 +41,7 @@ For interactive sessions working on the site with its owner. The scheduled runs 
 Judgement calls to revisit if anyone questions them:
 - **Rentosertib** (both entries): compared with placebo. Not confirmed whether placebo patients stayed on their usual lung-fibrosis drugs, which decides whether placebo counts as business as usual. Left `moderate`.
 - **Flood Hub urban flash floods**: left `moderate` (matches US warnings on recall, more false alarms). It might be `major` as newly possible for cities with no flash-flood warnings at all, but no opened source says such places had none.
-- **RhoAgent and Profluent**: kept `moderate` because their largest gains are best cases; their typical gains are smaller. **LLM trial error detection**: kept `moderate`; models range from about 2 to 3.5 times human reviewers. **Watch Duty**: `minor` because the source never names its 38% error baseline. **DeepMind SL2T**: `moderate` under the practical-first rule rather than `major` as newly possible.
+- **RhoAgent and Profluent**: kept `moderate` because their largest gains are best cases; their typical gains are smaller. **LLM trial error detection**: kept `moderate`; models range from about 2 to 3.5 times human reviewers. **Watch Duty**: `minor` because the source never names its 38% error baseline. **DeepMind SL2T**: `moderate` (better benchmark score on a wellbeing outcome), not `major` as newly possible.
 
 Records and process:
 - **First runs on the new rules:** read tonight's collector report (it now names its model and should work through all 8 leads), and check the December 28 twice-monthly check, the first without a roundup issue.

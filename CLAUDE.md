@@ -101,6 +101,16 @@ A project already on the site gets a new entry only for a material new result. S
 
 Null or negative results on a project already covered are worth an entry too (for example, a promising tool that failed a larger trial). Reporting them is what makes the rest credible.
 
+## What counts as a result
+
+A result is a measured change for people or the planet, or a measured comparison of how well the AI does its job (accuracy, speed, cost). Outside academic papers, other kinds of figures often stand in its place. Judge them by these principles; the examples illustrate and are not a complete list.
+
+- **Use is not benefit.** Counts of users, downloads, queries answered or images processed show that something is used. They can support `maturity` but are never the result on their own. Counts of things done because of the AI (leaks fixed, alerts acted on, cases cleared) can be the result; with nothing to compare them against, the `method` is `none`.
+- **Measured, not projected.** Projections, targets and expected savings are never results; leave them out of `impact`. A figure worked out with a model from measured data (fuel saved estimated from fewer stops) may appear in `impact` only when labeled as an estimate and given beside the measured figure it comes from; rate on the measured figure. If the source gives only estimates and never says what was measured, the `method` is `not-stated`. Leave out equivalences such as "the same as taking X cars off the road".
+- **Credit the AI only with what the comparison isolates.** When the AI is one part of a program (new staff, funding, rules and an AI tool together), say what the AI did and whether the source separates its effect. If it does not, the result qualifies only when the source names the AI as a central part of the work measured; the `title` and `in_short` credit the program, `caveats` say the AI's share is unknown, and significance is `minor`. Results from before the AI was in use never count.
+- **Whose word it is.** Surveys of the people served about their own lives (farmers on their harvests, patients on their symptoms) are measured results reported by users; say so in `caveats`. Surveys of managers, executives or an industry about what AI did for them are opinions, not results.
+- **Time saved.** Staff or processing time saved is a result when measured. Say in `caveats` whether it changed the service people received, or only freed staff time, because saved time does not always reach the public.
+
 ## Dates and status changes
 
 Date every result by when it first became public. Many results appear first as a preprint, a report or a press release, and only later in a journal. Before writing an entry from a journal paper or news story, check for an earlier preprint or announcement of the same result.
@@ -171,7 +181,7 @@ Stages can be skipped: a public release can go straight to `in-use`. Examples: D
 
 **Evidence: who checked it?**
 - `peer-reviewed`: published in a peer-reviewed journal, in any field (medicine, ecology, transport, development economics and so on).
-- `independent`: measured or checked by someone separate from both the builder and the operator. Each field has its own:
+- `independent`: measured or checked by someone separate from both the builder and the operator. Any such checker counts; the test is the separation, not the type of body. Common ones include:
   - regulators: decisions, approvals and accepted filings;
   - national audit offices and inspectors general (most countries have a supreme audit institution);
   - third-party validation under a field standard, such as a validated water audit under the IWA water balance, or energy savings verified under ISO 50015 or IPMVP by an outside verifier;

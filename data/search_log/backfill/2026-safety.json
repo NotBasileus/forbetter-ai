@@ -305,9 +305,9 @@
     "bf-2026-safety-17",
     "bf-2026-safety-18"
    ],
-   "outcome": "entry",
-   "entry_id": "2026-05-28-vision-zero-south-west-casualties",
-   "category": "safety"
+   "outcome": "skipped",
+   "category": "safety",
+   "reason": "Withdrawn 2026-12-18: the AI cameras were a small piece of a region-wide casualty fall, which the revised program-credit rule does not credit to the AI."
   },
   {
    "title": "AI road cameras that can see inside cars have 'measurable effect' (GB News)",

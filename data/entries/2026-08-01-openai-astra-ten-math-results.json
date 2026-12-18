@@ -12,7 +12,7 @@
     "company"
   ],
   "maturity": "early",
-  "significance": "major",
+  "significance": "moderate",
   "significance_reason": "Claimed resolutions of long-open problems; no peer review yet",
   "evidence": "self-reported",
   "method": "none",
@@ -37,6 +37,12 @@
       "title": "Why the legendary Erdős problems are falling to AI (Quanta Magazine)",
       "url": "https://quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803",
       "kind": "independent"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Significance changed from major to moderate under the revised rule: a claimed solution to a long-open problem counts as newly possible only once someone other than its authors has checked it, and none had at this date."
     }
   ]
 }

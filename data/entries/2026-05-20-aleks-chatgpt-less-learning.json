@@ -15,7 +15,7 @@
   "maturity": "at-scale",
   "significance": "moderate",
   "significance_reason": "Proctored odds of a correct answer down 25% on affected problems",
-  "evidence": "independent",
+  "evidence": "self-reported",
   "method": "controlled",
   "outcome": "setback",
   "who": "Researchers at UC Irvine and McGraw Hill, using data from McGraw Hill's ALEKS math platform.",
@@ -33,6 +33,12 @@
       "title": "Proof Points: AI eroding math skills (The Hechinger Report)",
       "url": "https://hechingerreport.org/proof-points-ai-eroding-math-skills/",
       "kind": "independent"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Evidence changed from independent to self-reported: McGraw Hill, which runs ALEKS, co-authored the study, so it is not organizationally separate."
     }
   ]
 }

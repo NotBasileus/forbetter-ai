@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-14-instructor-ai-19-universities",
+  "date": "2026-11-14",
+  "added": "2026-12-18",
+  "title": "Instructor-designed AI raised exam scores in a trial at 19 universities",
+  "project": "instructor-designed-ai-trial",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Exam scores up 0.32 SD versus classes without the tools",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "A team of 52 authors led from the University of Michigan, with instructors at 19 universities.",
+  "in_short": "In a randomized trial across 19 universities, students in classes using AI tools designed by their own instructors scored higher on exams taken without AI.",
+  "impact": "Across 7,200 students in 55 applied STEM classes, with 4,768 students in the exam analysis, scores on proctored, AI-free exams rose 0.32 standard deviations at the student level and 0.26 SD at the class level. Engagement (−0.07 SD) and satisfaction (−0.11 SD) changed little, and neither change was significant.",
+  "caveats": "A preprint, not yet peer reviewed, by the people who designed and ran the tools. Applied STEM courses only. It is not known whether gains last beyond one term, and different AI designs were not compared. Student data are restricted.",
+  "in_detail": "Classes were randomly assigned to introduce the tools immediately or one term later, from spring 2025 to spring 2026, under a pre-registered protocol. The analysis combines the randomized timing with difference-in-differences against earlier years of the same courses, with class and term fixed effects.",
+  "sources": [
+    {
+      "title": "Instructor-designed AI improves learning in a randomized trial across 19 universities (arXiv)",
+      "url": "https://arxiv.org/abs/2611.19099",
+      "kind": "primary"
+    }
+  ]
+}

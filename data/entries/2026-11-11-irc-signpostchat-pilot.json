@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-11-irc-signpostchat-pilot",
+  "date": "2026-11-11",
+  "added": "2026-12-18",
+  "title": "Early pilot suggests faster answers for people in crises: IRC SignpostChat",
+  "project": "irc-signpostchat",
+  "category": "public-services",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Hedged pilot figure with no baseline",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The International Rescue Committee's Signpost program.",
+  "in_short": "The International Rescue Committee says an early pilot of an AI assistant suggests its teams can answer people seeking help much faster.",
+  "impact": "The IRC says an early pilot suggests SignpostChat can increase response speed by 92%. Signpost itself has reached more than 20 million people across 20 countries in 12 languages.",
+  "caveats": "A hedged figure from the IRC, with no baseline, sample, place or period. Whether answers were accurate or helpful is not reported. Signpost's reach predates and is not due to the AI assistant.",
+  "in_detail": "SignpostChat drafts answers for Signpost's information service, which gives people affected by crises information on services and rights. The 92% figure is reported as a pilot indication, not a measured result with a stated design.",
+  "sources": [
+    {
+      "title": "IRC deploys AI tools to expand humanitarian reach in crisis zones (DevelopmentAid)",
+      "url": "https://www.developmentaid.org/news-stream/post/214703/irc-deploys-ai-tools-to-expand-humanitarian-reach-in-crisis-zones",
+      "kind": "independent"
+    }
+  ]
+}

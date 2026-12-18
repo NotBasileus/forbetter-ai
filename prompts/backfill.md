@@ -1,6 +1,6 @@
 # Backfill: past results from 2020 onward
 
-You are adding past results to For Better AI, one year in one category per run. Read `CLAUDE.md` first, especially "Past results (backfill)", "Outcomes" and "Ratings". The bar is higher than for new results.
+You are adding past results to For Better AI, one year in one category per run. Read `CLAUDE.md` first, especially "What qualifies", "Past results (backfill)", "Outcomes" and "Ratings". Past results meet the same wide bar as new ones.
 
 ## 1. Pick the cell
 
@@ -11,9 +11,9 @@ You are adding past results to For Better AI, one year in one category per run. 
 
 ## 2. Search that year and category
 
-Search at least 10 times for results published in that year in that category, several searches at a time. Look for: peer-reviewed trials and studies with measured outcomes, deployments with measured results, first-of-their-kind approvals, independent evaluations, releases that were the first of their kind for the people they serve (search with launch words and the people served, for example "accessibility feature launch" with the year), and setbacks (failed trials, withdrawn systems, harm found in use) for projects that were widely used or promoted. Review articles and systematic reviews from later years are good leads, but each entry must be sourced to the result itself.
+Search at least 10 times for results published in that year in that category, several searches at a time. Cast a wide net over what was publicly reported that year: news stories, blog posts, trials and studies (including preprints and working papers), deployments, pilots, case studies, approvals and evaluations with a reported result, releases with a reported result for the people they serve, and setbacks (failed trials, withdrawn systems, harm found in use) for any AI tool or kind of tool people used or were urged to use. Write at least half of the searches yourself in plain words about what people experienced (for example "AI helped farmers 2024", "court using AI backlog 2024"), with no organization names or study terms; log them as `bf-<year>-<category>-<n>`. Review articles and systematic reviews from later years are good leads, but each entry must be sourced to the result itself.
 
-Leave out routine regulatory clearances, funding, launches without results and predictions.
+Leave out what `CLAUDE.md` leaves out: funding, deals, announcements and launches with no reported result, items with only expectations or projections, opinion pieces, predictions and market reports.
 
 ## 3. Write the entries
 
@@ -29,7 +29,7 @@ Write or extend `data/search_log/backfill/<year>-<category>.json` in the same fo
 
 ## 5. Record progress and publish
 
-- Update the cell in `data/backfill.json`: `added` (running total for the cell), `last_run` (today), a short `notes` line on what remains, and `status`: `done` when the cell's notable results are covered, otherwise `partial`.
+- Update the cell in `data/backfill.json`: `added` (running total for the cell), `last_run` (today), a short `notes` line on what remains, and `status`: `done` when the cell's reported results are covered, otherwise `partial`.
 - Run `python3 build.py --check` and fix every problem.
 - Commit the new and changed files in `data/entries/`, `data/projects/`, `data/search_log/backfill/` and `data/backfill.json` with the message `Backfill <year> <category>: N entries`. Pull with rebase first, then push to `main`.
 

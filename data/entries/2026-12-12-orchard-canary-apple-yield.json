@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-12-orchard-canary-apple-yield",
+  "date": "2026-12-12",
+  "added": "2026-12-18",
+  "title": "Growers say AI estimates apple harvests about 95% accurately: Orchard AI Canary",
+  "project": "orchard-canary",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Growers' accuracy estimate; no measured comparison with hand counts",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Orchard AI, acquired by John Deere, and fruit growers using its Canary agent, including Wyckoff Farms in Washington.",
+  "in_short": "Fruit growers using an AI tool to estimate their harvests say it is about 95% accurate. One grower's own hand count turned out to be the wrong one.",
+  "impact": "Growers who use Canary say it is roughly 95% accurate at estimating harvest yields. At Wyckoff Farms in Prosser, Washington, it estimated a June harvest 15% lower in pounds of apples than the grower's hand count, and the grower later found his own count was wrong. It costs about US$100 per acre a year.",
+  "caveats": "Growers' own reports in a news story, not a measured test. No comparison with standard hand counts across farms. Whether better estimates change growers' income or waste is not shown.",
+  "in_detail": "Canary analyses orchard imagery to forecast harvest size for planning labour, storage and sales. The accuracy figure is growers' own estimate as reported to a journalist, and the Wyckoff example is a single season on one farm.",
+  "sources": [
+    {
+      "title": "Farmers are struggling. Could AI be part of the solution? (The Star)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/12/farmers-are-struggling-could-ai-be-part-of-the-solution",
+      "kind": "independent"
+    }
+  ]
+}

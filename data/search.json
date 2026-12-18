@@ -1,5 +1,5 @@
 {
-  "about": "The nightly search plan. Each search has a stable id so data/search_log/ can track what it finds. Edit queries freely, but give a changed query a new id so its history starts fresh. Placeholders: {month} {year} {prev_month}. Run tools/search_plan.py to see tonight's searches. Each category's sources should include places where the people it serves, or groups that represent them, publish.",
+  "about": "The nightly search plan. Each search has a stable id so data/search_log/ can track what it finds. Edit queries freely, but give a changed query a new id so its history starts fresh. Placeholders: {month} {year} {prev_month}. Run tools/search_plan.py to see tonight's searches. Each category's sources should include places where the people it serves, or groups that represent them, publish. Each category's 'open-' searches use plain words about what people experience, with no organization names or study terms, to catch news the fixed terms miss.",
   "ai_terms": [
     "AI",
     "artificial intelligence",
@@ -40,6 +40,10 @@
     {
       "id": "eval-users",
       "q": "study with users OR participants evaluates AI tool already in use results {month} {year}"
+    },
+    {
+      "id": "open-any",
+      "q": "\"using AI\" OR \"with AI\" helped people results {month} {year}"
     }
   ],
   "trackers": [
@@ -52,6 +56,11 @@
       "id": "tracker-bio",
       "what": "a daily AI-in-biology tracker",
       "find": "search for a daily AI in biology or AI drug discovery news tracker, then open its latest days"
+    },
+    {
+      "id": "tracker-news",
+      "what": "general news, any outlet, past few days",
+      "find": "run a news search (not web) for 'AI' or 'artificial intelligence' sorted by date, page through the last few days, and open every story that describes AI doing something in any category"
     }
   ],
   "categories": {
@@ -72,6 +81,14 @@
           "id": "health-src",
           "q": "AI study results {month} {year}",
           "sources": true
+        },
+        {
+          "id": "open-health-1",
+          "q": "AI helped patients OR doctors {month} {year}"
+        },
+        {
+          "id": "open-health-2",
+          "q": "hospital started using AI what happened {month} {year}"
         }
       ],
       "deep": []
@@ -93,6 +110,10 @@
           "id": "science-src",
           "q": "AI discovery results {month} {year}",
           "sources": true
+        },
+        {
+          "id": "open-science-1",
+          "q": "scientists used AI to find OR discover {month} {year}"
         }
       ],
       "deep": []
@@ -114,6 +135,10 @@
           "id": "climate-src",
           "q": "AI emissions results {month} {year}",
           "sources": true
+        },
+        {
+          "id": "open-climate-1",
+          "q": "using AI to cut pollution OR emissions {month} {year}"
         }
       ],
       "deep": [
@@ -144,6 +169,10 @@
           "id": "energy-src",
           "q": "AI grid results {month} {year}",
           "sources": true
+        },
+        {
+          "id": "open-energy-1",
+          "q": "AI helped cut power outages OR energy bills {month} {year}"
         }
       ],
       "deep": [
@@ -174,6 +203,10 @@
           "id": "weather-src",
           "q": "AI forecast OR early warning {month} {year}",
           "sources": true
+        },
+        {
+          "id": "open-weather-1",
+          "q": "AI warned people flood OR fire OR storm OR earthquake {month} {year}"
         }
       ],
       "deep": [
@@ -204,6 +237,14 @@
           "id": "nature-src",
           "q": "AI wildlife OR forest results {month} {year}",
           "sources": true
+        },
+        {
+          "id": "open-nature-1",
+          "q": "AI helps protect animals OR forests OR oceans {month} {year}"
+        },
+        {
+          "id": "open-nature-2",
+          "q": "rangers OR conservationists using AI {month} {year}"
         }
       ],
       "deep": [
@@ -239,6 +280,14 @@
           "id": "foodwater-src",
           "q": "AI farmers OR water results {month} {year}",
           "sources": true
+        },
+        {
+          "id": "open-food-water-1",
+          "q": "AI helped farmers OR fishers {month} {year}"
+        },
+        {
+          "id": "open-food-water-2",
+          "q": "using AI to find water leaks OR save water OR clean water {month} {year}"
         }
       ],
       "deep": [
@@ -269,6 +318,10 @@
           "id": "cities-src",
           "q": "AI city results {month} {year}",
           "sources": true
+        },
+        {
+          "id": "open-cities-1",
+          "q": "city using AI to fix traffic OR potholes OR buses OR housing {month} {year}"
         }
       ],
       "deep": [
@@ -300,6 +353,14 @@
           "id": "edu-src",
           "q": "AI study students results {month} {year}",
           "sources": true
+        },
+        {
+          "id": "open-education-1",
+          "q": "students using AI tutor test scores {month} {year}"
+        },
+        {
+          "id": "open-education-2",
+          "q": "teachers using AI what changed {month} {year}"
         }
       ],
       "deep": [
@@ -337,6 +398,14 @@
         {
           "id": "access-eval",
           "q": "study with blind OR deaf OR disabled participants AI tool results {month} {year}"
+        },
+        {
+          "id": "open-accessibility-1",
+          "q": "AI helps blind OR deaf OR disabled people {month} {year}"
+        },
+        {
+          "id": "open-accessibility-2",
+          "q": "AI translation for people who speak {month} {year}"
         }
       ],
       "deep": [
@@ -372,6 +441,14 @@
           "id": "gov-src",
           "q": "AI pilot results {month} {year}",
           "sources": true
+        },
+        {
+          "id": "open-public-services-1",
+          "q": "AI helped residents get benefits OR services faster {month} {year}"
+        },
+        {
+          "id": "open-public-services-2",
+          "q": "court OR agency OR caseworkers using AI backlog OR wait {month} {year}"
         }
       ],
       "deep": [
@@ -406,6 +483,10 @@
           "id": "safety-src",
           "q": "AI results {month} {year}",
           "sources": true
+        },
+        {
+          "id": "open-safety-1",
+          "q": "AI stopped scams OR fraud OR attacks {month} {year}"
         }
       ],
       "deep": [

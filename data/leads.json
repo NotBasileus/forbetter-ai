@@ -53,21 +53,21 @@
     "date": "2025-09-10",
     "url": "https://www.wur.nl/en/news/ai-system-predicts-illegal-deforestation-already-prevented-clearing-30-hectares-near-gold-mine",
     "category": "nature",
-    "why": "Found in the 2026-12-18 light-category recheck. For the 2025 nature backfill cell. WUR page reports 34 actions in six months and an illegal gold mine found in time, saving 30 hectares; no accuracy or comparison (method none, self-reported). Look for WWF's own release or an independent evaluation to meet the past-results bar."
+    "why": "Found in the 2026-12-18 light-category recheck. For the 2025 nature backfill cell. WUR page reports 34 actions in six months and an illegal gold mine found in time, saving 30 hectares; no accuracy or comparison (method none, self-reported). Look for WWF's own release for the first date."
   },
   {
     "title": "WFP Enterprise Deduplication Service prevented $431,000 in duplicated aid over six months in Mali",
     "date": "2026-05-19",
     "url": "https://www.wfp.org/stories/every-meal-counts-how-wfp-using-ai-reach-more-people-faster",
     "category": "public-services",
-    "why": "Found in the 2026-12-18 recheck via a secondary page. Open WFP's own story for the first date, the Mali pilot figures and whether the deduplication uses AI; projected 2026 savings ($4.7 million) are projections and stay out. Self-reported; check the past-results bar."
+    "why": "Found in the 2026-12-18 recheck via a secondary page. Open WFP's own story for the first date, the Mali pilot figures and whether the deduplication uses AI; projected 2026 savings ($4.7 million) are projections and stay out. Self-reported."
   },
   {
     "title": "MIDAS: AI grouping of court orders makes clerks 37.6% more productive in a Fortaleza pilot (IDB working paper)",
     "date": "2026-06-01",
     "url": "https://publications.iadb.org/publications/spanish/document/IA-y-productividad-Judicial-El-impacto-de-MIDAS-en-las-Cortes-de-Fortaleza-Brasil.pdf",
     "category": "public-services",
-    "why": "Found in the 2026-12-18 recheck (in Spanish). Pilot 30 June to 14 August 2025, 62 staff, randomization at the resolution level: about 10 more documents a day (+37.6%). Authors include a court official and the IDB co-financed, so likely self-reported. Backlog and quality not measured. Confirm exact date and notability (press coverage) first."
+    "why": "Found in the 2026-12-18 recheck (in Spanish). Pilot 30 June to 14 August 2025, 62 staff, randomization at the resolution level: about 10 more documents a day (+37.6%). Authors include a court official and the IDB co-financed, so likely self-reported. Backlog and quality not measured. Confirm the exact date first."
   },
   {
     "title": "Chile IPS predictive model locates unclaimed pension payments; unclaimed sum down 87%",
@@ -81,6 +81,34 @@
     "date": "2026-06-09",
     "url": "https://deepmind.google/blog/measuring-the-impact-of-learning-with-ai-in-sierra-leone-and-beyond/",
     "category": "education",
-    "why": "Found in the 2026-12-18 recheck. Pre-registered eight-week RCT in 12 Port Loko schools with Fab AI and the Ministry of Education. Check whether Laterite or Oxford MeasurEd collected the data independently (decides evidence and the past-results bar), and confirm the first public date."
+    "why": "Found in the 2026-12-18 recheck. Pre-registered eight-week RCT in 12 Port Loko schools with Fab AI and the Ministry of Education. Check whether Laterite or Oxford MeasurEd collected the data independently (decides evidence), and confirm the first public date."
+  },
+  {
+    "title": "Bett/YouGov survey: UK teachers' weekly AI use doubles, but only 35% of users work fewer hours",
+    "date": "2026-08-27",
+    "url": "https://www.tes.com/magazine/news/general/teacher-use-ai-soars-little-impact-working-hours",
+    "category": "education",
+    "why": "Found 2026-12-18. Teachers' own reports on their workload (1,033 teachers, YouGov for Bett): 52% use AI weekly, up from 26%; among users 51% say it eased workload, 35% work fewer hours, 55% the same. Possibly mixed for AI as a teacher time-saver. Open Bett's report for the date and fieldwork, and decide the project (a kind of tool, not one product)."
+  },
+  {
+    "title": "Ulangizi WhatsApp AI chatbot advises Malawi farmers (Opportunity International, AP)",
+    "date": "2025-09-12",
+    "url": "https://www.yahoo.com/news/articles/malawi-taking-ai-technology-small-044111059.html",
+    "category": "food-water",
+    "why": "Found 2026-12-18, for the 2025 food-water backfill cell. AP story with a farmer's own account: chatbot suggested potatoes, which brought more than $800 in sales after Cyclone Freddy. Find the AP original date and any Opportunity International figures."
+  },
+  {
+    "title": "Belo Horizonte's AI assistant Bel answers 57,000 chats in three months (in Portuguese)",
+    "date": "2026-03-27",
+    "url": "https://prefeitura.pbh.gov.br/noticias/ferramenta-bel-completa-tres-meses-com-mais-de-57-mil-chats-atendidos",
+    "category": "public-services",
+    "why": "Found 2026-12-18. City page: more than 57,000 requests since the December 2025 launch, average 15 minutes to a solution, no baseline. Use count only, so method none, minor. Check for a later page with more results."
+  },
+  {
+    "title": "Ontario Auditor General: 9 of 20 approved AI scribe vendors produced hallucinations in procurement tests",
+    "date": "2026-05-12",
+    "url": "https://www.auditor.on.ca/en/content/specialreports/specialreports/en26/2026_AI_EN.pdf",
+    "category": "health",
+    "why": "Found 2026-12-18 in the public-services recheck. Independent audit: of 20 approved AI scribe vendors, 9 produced hallucinations, 12 captured a different drug than prescribed and 17 missed mental-health details in at least one of two tests. A setback for a kind of tool clinicians are urged to use. Confirm the release date and the procurement program's name for the project."
   }
 ]

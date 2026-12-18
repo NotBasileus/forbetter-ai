@@ -148,7 +148,7 @@ def main():
 
     by_group = {}
     for i, r in st.items():
-        g = groups.get(i, "retired")
+        g = groups.get(i) or (f"free: {i.split('-', 1)[1].rsplit('-', 1)[0]}" if i.startswith("free-") else "retired")
         b = by_group.setdefault(g, {"searches": 0, "entry": 0, "lead": 0, "alone": 0, "skipped": 0})
         b["searches"] += 1
         for k in ("entry", "lead", "alone", "skipped"):

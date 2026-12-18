@@ -1,0 +1,36 @@
+{
+  "id": "2026-11-11-alphagenome-2",
+  "date": "2026-11-11",
+  "added": "2026-12-17",
+  "title": "DNA model predicts variant effects in specific cell types: AlphaGenome 2",
+  "project": "alphagenome",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Main gain reported is over its own earlier version",
+  "evidence": "self-reported",
+  "outcome": "advance",
+  "who": "Google DeepMind.",
+  "in_short": "Google DeepMind released a model that predicts how DNA changes affect gene activity in hundreds of specific cell types, not just whole-tissue averages. In benchmark tests it found nearly twice as many disease-relevant variants as its first version.",
+  "impact": "Google reports results on the TenK10K dataset of 28 immune cell types. AlphaGenome 2 identified 30% of causal variants, versus 16% for the original AlphaGenome fine-tuned on single-cell data. It detected 43% of directional gene effects, versus 23%. It was trained on over 107 million single-cell profiles across 68 tissues.",
+  "caveats": "Benchmarks are Google's own, in a preprint; the comparison named is mainly its earlier model, with other tools unnamed. Research use only, not validated for clinical or diagnostic use. A separate outside preprint reported flaws in the original model's expression predictions.",
+  "in_detail": "AlphaGenome 2 takes a biological condition, chosen from a catalog or derived from a scientist's own single-cell data, alongside a DNA sequence. It can also infer unmeasured properties, such as chromatin accessibility, from one measured modality. It is available for non-commercial research through the AlphaGenome API.",
+  "sources": [
+    {
+      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease (Google DeepMind)",
+      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "kind": "primary"
+    },
+    {
+      "title": "DeepMind AlphaGenome 2 cell-type variants (Implicator)",
+      "url": "https://implicator.ai/deepmind-alphagenome-2-cell-type-variants",
+      "kind": "independent"
+    }
+  ]
+}

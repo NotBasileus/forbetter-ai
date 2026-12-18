@@ -1,0 +1,38 @@
+{
+  "id": "2026-06-26-ai-consult-kenya-trial",
+  "date": "2026-06-26",
+  "added": "2026-12-17",
+  "title": "AI help improved clinician decisions, not patient outcomes, in Kenya trial: AI Consult",
+  "project": "ai-consult-kenya",
+  "category": "health",
+  "regions": [
+    "Kenya"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Better notes and plans; no significant change in patient outcomes",
+  "evidence": "peer-reviewed",
+  "outcome": "mixed",
+  "who": "PATH, Penda Health and the University of Birmingham, testing a GPT-4o-based tool.",
+  "in_short": "A large randomized trial in Kenyan primary care clinics found an AI assistant improved the quality of clinicians' notes and treatment plans. It did not significantly change how many patients got better within two weeks.",
+  "impact": "In Nature Medicine, 9,691 patients at 16 clinics were seen by clinical officers randomized to use AI Consult or not. Treatment failure within 14 days was 2.2% with AI versus 2.0% without (adjusted odds ratio 0.77, 95% CI 0.55–1.08, p = 0.13). A blinded clinician panel rated documentation and treatment planning significantly better with AI.",
+  "caveats": "Treatment failures were rare, so the trial could not detect modest effects; the authors say over 100,000 patients might be needed. Follow-up was 14 days in one private urban network. Two authors held stock options in Penda; OpenAI gave compute and technical help.",
+  "in_detail": "AI Consult runs in the background of the electronic record and flags suggestions against Kenyan national guidelines with green, yellow or red alerts. Clinicians could ignore it, and patients did not see it. Antibiotic prescribing rates were similar, antibiotic costs were lower, and no safety signal was found.",
+  "sources": [
+    {
+      "title": "AI clinical support tool improved clinician decisions in real-world primary care trial (University of Birmingham)",
+      "url": "https://www.birmingham.ac.uk/news/2026/ai-clinical-support-tool-improved-clinician-decisions-in-real-world-primary-care-trial",
+      "kind": "primary"
+    },
+    {
+      "title": "Clinical AI scores rise, but patient benefits remain unclear (Streamline Feed)",
+      "url": "https://streamlinefeed.co.ke/news/clinical-ai-scores-rise-patient-benefits-remain-unclear",
+      "kind": "independent"
+    }
+  ]
+}

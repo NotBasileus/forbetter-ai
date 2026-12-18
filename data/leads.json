@@ -49,13 +49,6 @@
     "why": "Preprint with verified cost reductions versus published baselines (2.5x to 290x; fusion simulation about 11x). Decide whether it shows a benefit in a category and how to rate a several-fold gain on resource estimates."
   },
   {
-    "title": "AI Consult randomized trial in 16 Kenyan primary care clinics: better clinician decisions, no significant change in patient outcomes (Nature Medicine)",
-    "date": "2026-06-26",
-    "url": "https://www.birmingham.ac.uk/news/2026/ai-clinical-support-tool-improved-clinician-decisions-in-real-world-primary-care-trial",
-    "category": "health",
-    "why": "Large peer-reviewed RCT with a mixed outcome; 9,600+ patients. Check for an earlier preprint or announcement and the link to the 2025 Penda Health study."
-  },
-  {
     "title": "Google AMIE pre-visit chats with 98 real primary-care patients at BIDMC (The Lancet)",
     "date": "2026-10-08",
     "url": "https://www.rdworldonline.com/?p=83532",
@@ -68,5 +61,33 @@
     "url": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands/",
     "category": "accessibility",
     "why": "Major accessibility release, first sign-language AI in consumer products per Google; open the launch page and impact report for measured accuracy."
+  },
+  {
+    "title": "Multi-country RCT: GPT-4o access raised physicians' vignette scores in Kenya, Indonesia and the Netherlands (medRxiv 2025-08-12; npj Digital Medicine 2026-09-09)",
+    "date": "2025-08-12",
+    "url": "https://streamlinefeed.co.ke/news/clinical-ai-scores-rise-patient-benefits-remain-unclear",
+    "category": "health",
+    "why": "Enter the preprint and the peer-reviewed paper as a pair. Published figures: 249 physicians; Kenya 47% to 65%, Indonesia 39.2% to 49.9%, Netherlands 54.2% to 61.4%. Needs an opened page with the preprint's own figures (medRxiv 10.1101/2025.08.08.25333272)."
+  },
+  {
+    "title": "Hist2Prot infers single-cell spatial proteomics from routine H&E slides (Nature Cancer)",
+    "date": "2026-11-13",
+    "url": "https://www.deepdyve.com/lp/springer-journals/the-deep-learning-framework-hist2prot-infers-single-cell-spatial-HH7Md004v2",
+    "category": "health",
+    "why": "Peer-reviewed; 7 cohorts, 1,774 patients. Need measured gains over existing biomarkers before writing."
+  },
+  {
+    "title": "Open-source AI co-scientist for biomedical analysis (Nature Medicine)",
+    "date": "2026-11-17",
+    "url": "https://biofrontierdaily.com/ai-bio/",
+    "category": "science",
+    "why": "Peer-reviewed; five expert-evaluated case studies. Check for a specific measured result and an earlier preprint."
+  },
+  {
+    "title": "Kaiser Permanente blinded RCT of AI-drafted echocardiogram reports: revision rates similar, reading time nearly halved (AHA 2026)",
+    "date": "2026-11-10",
+    "url": "https://biofrontierdaily.com/ai-bio/",
+    "category": "health",
+    "why": "Randomized, blinded non-inferiority trial on 1,200 echocardiograms at 21 centres; open a primary page or real coverage for figures."
   }
 ]

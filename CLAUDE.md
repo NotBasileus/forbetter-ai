@@ -2,7 +2,7 @@
 
 A public feed of real-world results from AI that helps people and the planet. Each entry says what happened, who did it, what changed, how far along it is, how significant it is, and how strong the evidence is, with links to the sources.
 
-Most coverage of AI focuses on harms. This site exists to record the measurable good, honestly. Credibility is the whole point: an entry that overstates its result does more damage than a missing entry. When in doubt, leave it out or rate it lower.
+Most coverage of AI focuses on harms. This site exists to record the measurable good, honestly. Credibility is the whole point: an entry that overstates its result does more damage than a missing entry. When in doubt about a result, leave it out; when the figures fit two ratings, choose the lower one.
 
 ## Repository layout
 
@@ -18,6 +18,7 @@ Most coverage of AI focuses on harms. This site exists to record the measurable 
 | `data/search_report.md` | Which searches are finding results and which are flagged for review, from `tools/search_stats.py`. Not published. |
 | `tools/` | `search_plan.py` prints tonight's searches; `search_stats.py` summarizes the search logs. Standard library only. |
 | `data/site.json` | Site name, tagline, base URL, custom domain, repo URL. |
+| `NOTES.md` | Working notes for interactive sessions: how the site runs, decisions so far, open items. The scheduled runs do not need it. |
 | `build.py` | Validates entries and builds the site into `_site/`. Standard library only. |
 | `static/` | `style.css` and `app.js`, copied into the built site. |
 | `prompts/collector.md` | Instructions for the nightly research run. |
@@ -49,7 +50,7 @@ File name: `data/entries/<id>.json`, where `id` is `YYYY-MM-DD-short-slug` using
 | `maturity`, `significance`, `evidence` | Ids from `taxonomy.json` (see Ratings). |
 | `method` | One id from `taxonomy.json` `methods`: how the result was compared (see Ratings). Required on every entry. |
 | `outcome` | `advance`, `mixed` or `setback` (see Outcomes). |
-| `significance_reason` | Under 12 words: what the result was compared with and how much it changed, or that there was no outside comparison. |
+| `significance_reason` | Under 12 words: what the result was compared with and how much it changed, or that there was no usable comparison. |
 | `who` | The organizations involved, one sentence. |
 | `in_short` | One or two sentences for a general reader: what changes for people or the planet. No jargon, no acronyms, no numbers beyond one simple comparison. |
 | `impact` | The measured result with its numbers and baseline. Every number must appear on a source page you opened. |

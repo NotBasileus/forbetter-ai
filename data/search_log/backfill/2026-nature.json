@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-05-01 to 2026-10-27, in six windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, then May); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-04-01 to 2026-10-27, in seven windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, then April); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-nature-1",
@@ -131,6 +131,21 @@
   {
    "id": "bf-2026-nature-26",
    "query": "AI deforestation illegal fishing poaching detection results 2026 May arrests hectares",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-27",
+   "query": "TNC launches edge AI reports (lead recheck)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-nature-28",
+   "query": "Tumon Bay coral habitat mapping Frontiers in Marine Science (lead recheck)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-nature-29",
+   "query": "AI wildlife poaching forest detection results April 2026",
    "results": 10
   }
  ],
@@ -420,6 +435,28 @@
    ],
    "outcome": "skipped",
    "reason": "A review of AI tools for enforcement that re-reports others' results; no new result of its own.",
+   "category": "nature"
+  },
+  {
+   "title": "TNC launches edge AI reports (The Nature Conservancy)",
+   "url": "https://www.nature.org/en-us/newsroom/tnc-launches-edge-ai-reports/",
+   "date": "2026-04-27",
+   "found_by": [
+    "bf-2026-nature-27"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-04-27-tnc-edge-ai-catch-monitoring",
+   "category": "nature"
+  },
+  {
+   "title": "New imaging technologies offer a clearer view of coral reef change (University of Miami)",
+   "url": "https://news.miami.edu/rosenstiel/stories/2026/09/new-imaging-technologies-offer-a-clearer-view-of-coral-reef-change.html",
+   "date": "2026-04-23",
+   "found_by": [
+    "bf-2026-nature-28"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-04-23-tumon-bay-reef-typhoon-map",
    "category": "nature"
   }
  ]

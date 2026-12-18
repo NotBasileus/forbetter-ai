@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-05-01 to 2026-10-27, in six windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, then May); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-04-01 to 2026-10-27, in seven windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, then April); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-health-1",
@@ -211,6 +211,26 @@
   {
    "id": "bf-2026-health-42",
    "query": "AI mammography screening programme results 2026 May cancers detected recall rate",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-43",
+   "query": "In real-world test, an AI model did better than doctors at diagnosing patients (lead recheck)",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-44",
+   "query": "Science 2026 Rodman Manrai o1 emergency department 76 cases diagnosis accuracy triage 67% physicians",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-45",
+   "query": "\"April 2026\" AI study results patients hospital accuracy published",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-46",
+   "query": "AI drug discovery or diagnosis trial results announced April 2026 phase study AI-designed",
    "results": 10
   }
  ],
@@ -733,6 +753,42 @@
    ],
    "outcome": "lead",
    "reason": "Dated March 2026, before this window; check against the site in the March window.",
+   "category": "health"
+  },
+  {
+   "title": "Superhuman performance of a large language model on the reasoning tasks of a physician, v2 (arXiv 2412.10849)",
+   "url": "https://arxiv.org/abs/2412.10849",
+   "date": "2025-05-19",
+   "found_by": [
+    "bf-2026-health-43",
+    "bf-2026-health-44"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-05-19-o1-er-diagnosis-preprint",
+   "category": "health"
+  },
+  {
+   "title": "In Harvard study, AI offered more accurate diagnoses than emergency room doctors (TechCrunch)",
+   "url": "https://techcrunch.com/2026/05/03/in-harvard-study-ai-offered-more-accurate-diagnoses-than-emergency-room-doctors",
+   "date": "2026-04-30",
+   "found_by": [
+    "bf-2026-health-43",
+    "bf-2026-health-44",
+    "bf-2026-health-45"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-04-30-o1-er-diagnosis-science",
+   "category": "health"
+  },
+  {
+   "title": "Opmed and Mayo Clinic AI cardiovascular OR scheduling (HIT Consultant)",
+   "url": "https://hitconsultant.net/2026/06/18/opmed-mayo-clinic-cardiovascular-ai-scheduling/",
+   "date": "2026-03-28",
+   "found_by": [
+    "bf-2026-health-45"
+   ],
+   "outcome": "lead",
+   "reason": "Presented at ACC.26 in late March 2026, before this window; for the March window.",
    "category": "health"
   }
  ]

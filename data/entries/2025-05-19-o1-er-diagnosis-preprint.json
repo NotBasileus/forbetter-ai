@@ -1,0 +1,33 @@
+{
+  "id": "2025-05-19-o1-er-diagnosis-preprint",
+  "date": "2025-05-19",
+  "added": "2026-12-18",
+  "title": "AI model beat two doctors at diagnosing past emergency cases: Harvard and Beth Israel",
+  "project": "o1-er-diagnosis-study",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Exact or close diagnosis at triage 65.8% versus 54.4% and 48.1%",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at Harvard Medical School, Beth Israel Deaconess Medical Center and other institutions, testing OpenAI's o1-preview model.",
+  "in_short": "On records of real emergency room visits, an AI model named the right or a very close diagnosis more often than two experienced doctors given the same notes. The test used past records and did not affect patient care.",
+  "impact": "On 79 randomly chosen emergency cases, o1 gave an exact or very close diagnosis in 65.8% at triage, against 54.4% and 48.1% for two physicians; 69.6% against 60.8% and 50.6% at first physician review; and 79.7% against 75.9% and 68.4% at admission (arXiv preprint, version 2).",
+  "caveats": "Past records only, scored from written notes; the AI did not see patients or change care. Two comparison physicians. A preprint, not yet peer-reviewed, and no significance tests were reported for this experiment. The ER experiment first appeared in the preprint's second version.",
+  "in_detail": "A retrospective second-opinion study: at three touchpoints from triage to admission, o1-preview and two internal medicine attendings produced differential diagnoses from the same electronic record data, scored on the Bond scale. The preprint also reports vignette and case-report benchmarks against large physician baselines.",
+  "sources": [
+    {
+      "title": "Superhuman performance of a large language model on the reasoning tasks of a physician, v2 (arXiv 2412.10849)",
+      "url": "https://arxiv.org/abs/2412.10849",
+      "kind": "primary"
+    }
+  ]
+}

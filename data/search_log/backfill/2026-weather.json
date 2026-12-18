@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-05-01 to 2026-10-27, in six windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, then May); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-04-01 to 2026-10-27, in seven windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, then April); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-weather-1",
@@ -106,6 +106,26 @@
   {
    "id": "bf-2026-weather-21",
    "query": "AI weather model operational launch May 2026 forecast skill national meteorological service",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-22",
+   "query": "Numerical models outperform AI weather forecasts of record-breaking extremes (lead recheck)",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-23",
+   "query": "\"sciadv.aec1433\"",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-24",
+   "query": "AI weather flood forecast operational results April 2026 lead time improvement agency",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-25",
+   "query": "ECMWF AIFL streamflow machine learning model April 2026",
    "results": 10
   }
  ],
@@ -330,6 +350,41 @@
    ],
    "outcome": "lead",
    "reason": "GEML hybrid made operational 2026-05-27, but the release gives no skill figures. Find an ECCC technical note or evaluation with measured results before entering.",
+   "category": "weather"
+  },
+  {
+   "title": "Numerical models outperform AI weather forecasts of record-breaking extremes (arXiv 2508.15724)",
+   "url": "https://arxiv.org/abs/2508.15724",
+   "date": "2025-08-21",
+   "found_by": [
+    "bf-2026-weather-22"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-08-21-ai-weather-models-miss-record-extremes",
+   "category": "weather"
+  },
+  {
+   "title": "Traditional models still 'outperform AI' for extreme weather forecasts (Carbon Brief)",
+   "url": "https://carbonbrief.org/traditional-models-still-outperform-ai-for-extreme-weather-forecasts",
+   "date": "2026-04-29",
+   "found_by": [
+    "bf-2026-weather-22",
+    "bf-2026-weather-23"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-04-29-ai-weather-extremes-science-advances",
+   "category": "weather"
+  },
+  {
+   "title": "AIFL: advancing global streamflow prediction with operational machine learning (ECMWF)",
+   "url": "https://www.ecmwf.int/en/about/media-centre/aifs-blog/2026/aifl-global-streamflow-prediction",
+   "date": "2026-04-17",
+   "found_by": [
+    "bf-2026-weather-24",
+    "bf-2026-weather-25"
+   ],
+   "outcome": "lead",
+   "reason": "Blog first posted 2026-04-17, but the AIFL preprint (arXiv 2602.16579) is from February 2026. Benchmarked against Google's model, matching or beating it at 43% of shared stations. For the February window, as a likely mixed result.",
    "category": "weather"
   }
  ]

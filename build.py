@@ -289,10 +289,15 @@ def later_map(entries):
 
 def build_index(site, tax, entries, projects):
     stops = "".join(
-        f'<button class="stop" type="button" data-m="{esc(m["id"])}" aria-pressed="false" id="stop-{esc(m["id"])}">'
+        f'<button class="stop" type="button" data-v="{esc(m["id"])}" aria-pressed="false" id="stop-{esc(m["id"])}">'
         f'<span class="dot" aria-hidden="true"></span><span class="n">{sum(1 for e in entries if e["maturity"] == m["id"]):,}</span>'
         f'<span class="nm">{esc(m["name"])}</span><span class="mn">{esc(m["meaning"])}</span></button>'
         for m in tax["maturity"]
+    )
+
+    line_chips = "".join(
+        f'<button type="button" class="chip" data-line="{k}" aria-pressed="{str(k == "m").lower()}" aria-controls="line">{t}</button>'
+        for k, t in (("m", "Maturity"), ("cat", "Category"), ("sig", "Significance"), ("outcome", "Outcome"), ("ev", "Evidence"), ("meth", "Method"))
     )
 
     def select(fid, label, options):
@@ -346,7 +351,8 @@ def build_index(site, tax, entries, projects):
 <section class="hero band">
   <h1>What AI is making better, with the evidence</h1>
   <p class="lede">{esc(site['tagline'])} Setbacks are recorded too.</p>
-  <div class="line" role="group" aria-label="Filter by maturity">
+  <div class="views lineby" id="lineby" hidden><span class="lbl" id="lineby-lbl">The line shows</span><div class="presets" role="group" aria-labelledby="lineby-lbl">{line_chips}</div></div>
+  <div class="line" id="line" role="group" aria-label="Filter by maturity" style="--cols:4">
     <span class="bend" aria-hidden="true"></span>
     {stops}
   </div>
@@ -357,7 +363,7 @@ def build_index(site, tax, entries, projects):
     <h2 class="chart-title">Results by month</h2>
     <svg id="chart" role="img" aria-label="Results by month" aria-describedby="chart-sum" height="150"></svg>
     <p class="vh" id="chart-sum"></p>
-    <p class="chart-key"><span class="ki"><span class="k up"></span>Advances and mixed results above the line</span><span class="ki"><span class="k down"></span>Setbacks below</span></p>
+    <p class="chart-key"><span class="ki"><span class="k up"></span>Advances on top</span><span class="ki"><span class="k mid"></span>Mixed results just above the line</span><span class="ki"><span class="k down"></span>Setbacks below the line</span></p>
     <p class="chart-hint" id="chart-hint">Drag across months to pick a date range, or tap one month. The Dates filter below does the same from a list.</p>
   </div>
   <div class="field search"><label for="q">Search</label><input id="q" type="search" placeholder="Search titles and summaries" autocomplete="off"></div>

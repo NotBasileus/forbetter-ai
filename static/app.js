@@ -16,6 +16,16 @@
   // Their state is an array; the URL repeats the key (?sig=major&sig=moderate). The project stays single.
   const MULTI = ['cat', 'm', 'sig', 'ev', 'meth', 'outcome', 'region', 'org'];
   const isMulti = (k) => MULTI.includes(k);
+  // The line at the top can show any of these fields; each stop filters by its value. Maturity is the default.
+  // tax: the taxonomy list; what: the word for its values in the note under the line.
+  const LINE = {
+    m: { tax: 'maturity', name: 'maturity', what: 'stages' },
+    cat: { tax: 'categories', name: 'category', what: 'categories' },
+    sig: { tax: 'significance', name: 'significance', what: 'levels of significance' },
+    outcome: { tax: 'outcomes', name: 'outcome', what: 'outcomes' },
+    ev: { tax: 'evidence', name: 'evidence', what: 'kinds of evidence' },
+    meth: { tax: 'methods', name: 'method', what: 'methods' },
+  };
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   // Phones: Impact and Caveats fold behind a control on each card, and the filter fields behind a Filters button.
@@ -42,6 +52,7 @@
   let all = [], tax = null, projects = {}, T = {}, shown = PAGE, months = [], years = [], later = {}, st = blank();
   let moreClosedByUser = false;
   let view = ''; // '' = every result, 'projects' = one per project
+  let lineF = 'm'; // the field the line at the top shows (URL: line=cat and so on)
   let top = {}, ptotal = {}; // per project: furthest maturity id, number of results
 
   const readURL = () => {
@@ -51,6 +62,7 @@
       st[k] = isMulti(k) ? [...new Set(p.getAll(k).filter(Boolean))] : p.get(k);
     }
     view = p.get('view') === 'projects' ? 'projects' : '';
+    lineF = LINE[p.get('line')] ? p.get('line') : 'm';
   };
   const writeURL = () => {
     try {
@@ -60,6 +72,7 @@
         else if (st[k]) p.set(k, st[k]);
       }
       if (view) p.set('view', view);
+      if (lineF !== 'm') p.set('line', lineF);
       const qs = p.toString();
       history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
     } catch (e) { /* some framed previews refuse; filters still work */ }
@@ -201,26 +214,31 @@
     if (!names.length) return 'All';
     return names.length <= 2 ? names.join(', ') : `${names[0]} and ${names.length - 1} more`;
   };
+  // How many results (or projects, in the project view) have each value of field f, under every other filter.
+  const countsFor = (f) => {
+    const counts = {};
+    const add = (x) => { counts[x] = (counts[x] || 0) + 1; };
+    if (byProject()) {
+      // count projects, each once per value it has; maturity counts the furthest stage only
+      for (const [pid, rows] of grouped(f)) {
+        if (f === 'm') { add(top[pid]); continue; }
+        const seen = new Set();
+        for (const e of rows) { const v = e[FIELDS[f]]; for (const x of Array.isArray(v) ? v : [v]) seen.add(x); }
+        seen.forEach(add);
+      }
+    } else {
+      for (const e of all) {
+        if (!match(e, f)) continue;
+        const v = e[FIELDS[f]];
+        for (const x of Array.isArray(v) ? v : [v]) add(x);
+      }
+    }
+    return counts;
+  };
   const updateSelects = () => {
     for (const box of $$('.multi[data-f]')) {
       const f = box.dataset.f;
-      const counts = {};
-      const add = (x) => { counts[x] = (counts[x] || 0) + 1; };
-      if (byProject()) {
-        // count projects, each once per value it has
-        for (const [pid, rows] of grouped(f)) {
-          if (f === 'm') { add(top[pid]); continue; }
-          const seen = new Set();
-          for (const e of rows) { const v = e[FIELDS[f]]; for (const x of Array.isArray(v) ? v : [v]) seen.add(x); }
-          seen.forEach(add);
-        }
-      } else {
-        for (const e of all) {
-          if (!match(e, f)) continue;
-          const v = e[FIELDS[f]];
-          for (const x of Array.isArray(v) ? v : [v]) add(x);
-        }
-      }
+      const counts = countsFor(f);
       for (const cb of box.querySelectorAll('input[type=checkbox]')) {
         const n = counts[cb.value] || 0;
         const opt = cb.closest('.opt');
@@ -246,20 +264,42 @@
     $('#to-m').value = st.to ? st.to.slice(5, 7) : '';
   };
 
+  // The line's stops for the field it shows. Rebuilt only when the field changes, so a stop keeps focus after a click.
+  // Columns: as even as possible, at most 6 a row on wide screens and 4 on phones (set in style.css).
+  let lineShown = 'm';
+  const renderLine = () => {
+    const line = $('#line');
+    if (lineShown !== lineF) {
+      const vals = tax[LINE[lineF].tax] || [];
+      line.innerHTML = '<span class="bend" aria-hidden="true"></span>' + vals.map((v) =>
+        `<button class="stop" type="button" data-v="${esc(v.id)}" aria-pressed="false" id="stop-${esc(v.id)}">`
+        + `<span class="dot" aria-hidden="true"></span><span class="n">0</span>`
+        + `<span class="nm">${esc(v.name)}</span><span class="mn">${esc(v.meaning || v.covers || '')}</span></button>`).join('');
+      const n = vals.length;
+      line.style.setProperty('--cols', String(Math.ceil(n / Math.ceil(n / 6))));
+      line.style.setProperty('--cols-narrow', String(Math.ceil(n / Math.ceil(n / 4))));
+      line.dataset.f = lineF;
+      lineShown = lineF;
+    }
+    line.setAttribute('aria-label', `Filter by ${LINE[lineF].name}`);
+    for (const b of $$('#lineby .chip')) b.setAttribute('aria-pressed', String(b.dataset.line === lineF));
+  };
   const updateStops = () => {
-    const counts = {};
-    if (byProject()) for (const pid of grouped('m').keys()) counts[top[pid]] = (counts[top[pid]] || 0) + 1;
-    else for (const e of all) if (match(e, 'm')) counts[e.maturity] = (counts[e.maturity] || 0) + 1;
+    renderLine();
+    const f = lineF, counts = countsFor(f);
     for (const s of $$('.stop')) {
-      const n = counts[s.dataset.m] || 0;
+      const n = counts[s.dataset.v] || 0;
       s.querySelector('.n').textContent = fmt(n);
       s.classList.toggle('zero', n === 0);
-      s.setAttribute('aria-pressed', String(st.m.includes(s.dataset.m)));
+      s.setAttribute('aria-pressed', String(st[f].includes(s.dataset.v)));
     }
-    $('.line').classList.toggle('filtered', st.m.length > 0);
-    $('#line-note').textContent = byProject()
-      ? 'The line counts each project once, at the furthest stage it has reached. Pick one or more stops to see only those projects.'
-      : 'Pick one or more stops on the line to see only results at those stages.';
+    $('#line').classList.toggle('filtered', st[f].length > 0);
+    const what = LINE[f].what;
+    $('#line-note').textContent = !byProject()
+      ? `Pick one or more stops on the line to see only results ${f === 'm' ? 'at' : 'with'} those ${what}.`
+      : f === 'm'
+        ? 'The line counts each project once, at the furthest stage it has reached. Pick one or more stops to see only those projects.'
+        : `The line counts each project once for each of its ${what}, so a project can count more than once. Pick one or more stops to see only those projects.`;
   };
 
   const updateViews = () => {
@@ -369,44 +409,50 @@
   const drawChart = () => {
     if (!svg || !months.length) return;
     const W = svg.clientWidth || 600, H = 150, padTop = 6, bottom = 22;
-    const up = {}, down = {};
+    // up: advances, mid: mixed results, down: setbacks. Mixed sit just above the line, advances stacked on them.
+    const up = {}, mid = {}, down = {};
     const perP = byProject();
     for (const e of all) {
       if (perP ? !match(e, 'date', true) || (st.m.length && !st.m.includes(top[e.project])) : !match(e, 'date')) continue;
       const mo = e.date.slice(0, 7);
-      if (e.outcome === 'setback') down[mo] = (down[mo] || 0) + 1; else up[mo] = (up[mo] || 0) + 1;
+      const o = e.outcome === 'setback' ? down : e.outcome === 'mixed' ? mid : up;
+      o[mo] = (o[mo] || 0) + 1;
     }
-    // One scale for both sides; the line sits where the tallest advance and setback bars meet.
-    const maxUp = Math.max(0, ...months.map((m) => up[m] || 0));
+    // One scale for both sides; the line sits where the tallest stack above and setback bar below meet.
+    const maxUp = Math.max(0, ...months.map((m) => (up[m] || 0) + (mid[m] || 0)));
     const maxDown = Math.max(0, ...months.map((m) => down[m] || 0));
     const k = (H - padTop - bottom - 4) / Math.max(1, maxUp + maxDown);
     const base = padTop + maxUp * k;
     const bw = W / months.length, gap = bw > 6 ? 1.5 : 0.4;
     let s = '';
     months.forEach((mo, i) => {
-      const x = i * bw, u = up[mo] || 0, d = down[mo] || 0;
+      const x = i * bw, u = up[mo] || 0, mx = mid[mo] || 0, d = down[mo] || 0;
+      const bx = x + gap / 2, w = Math.max(1, bw - gap);
       s += `<g class="mo${inRange(mo) ? '' : ' dim'}" data-mo="${mo}"><rect class="hit" x="${x}" y="0" width="${bw}" height="${H - 18}"/>`;
-      if (u) s += `<rect class="up" x="${x + gap / 2}" y="${base - u * k}" width="${Math.max(1, bw - gap)}" height="${u * k}"/>`;
-      if (d) s += `<rect class="down" x="${x + gap / 2}" y="${base + 2}" width="${Math.max(1, bw - gap)}" height="${d * k}"/>`;
-      s += `<title>${monthLabel(mo)}: ${u} advance${u !== 1 ? 's' : ''} or mixed, ${d} setback${d !== 1 ? 's' : ''}</title></g>`;
+      if (mx) s += `<rect class="mid" x="${bx}" y="${base - mx * k}" width="${w}" height="${mx * k}"/>`;
+      if (u) s += `<rect class="up" x="${bx}" y="${base - (mx + u) * k}" width="${w}" height="${u * k}"/>`;
+      if (d) s += `<rect class="down" x="${bx}" y="${base + 2}" width="${w}" height="${d * k}"/>`;
+      s += `<title>${monthLabel(mo)}: ${u} advance${u !== 1 ? 's' : ''}, ${mx} mixed, ${d} setback${d !== 1 ? 's' : ''}</title></g>`;
       const mn = Number(mo.slice(5));
       if (mn === 1 || (i === 0 && mn <= 9)) s += `<text x="${x + 2}" y="${H - 3}" class="yr">${mo.slice(0, 4)}</text>`;
     });
     s += `<line x1="0" x2="${W}" y1="${base + 1}" y2="${base + 1}" class="axis"/>`;
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
     svg.innerHTML = s;
-    describeChart(up, down);
+    describeChart(up, mid, down);
   };
   // What the timeline shows, in words, for screen readers; and the month picked with the keyboard.
-  const describeChart = (up, down) => {
-    const n = (m) => (up[m] || 0) + (down[m] || 0);
+  const describeChart = (up, mid, down) => {
+    const n = (m) => (up[m] || 0) + (mid[m] || 0) + (down[m] || 0);
     const total = months.reduce((a, m) => a + n(m), 0);
     const sb = months.reduce((a, m) => a + (down[m] || 0), 0);
+    const mx = months.reduce((a, m) => a + (mid[m] || 0), 0);
     const unit = byProject() ? 'project results' : 'results';
     let t = `Results by month, ${monthLabel(months[0])} to ${monthLabel(months[months.length - 1])}. `;
     if (!total) t += `No ${unit} match the other filters.`;
     else {
-      t += `${fmt(total)} ${total === 1 ? unit.replace(/s$/, '') : unit}${sb ? `, ${fmt(sb)} of them setback${sb !== 1 ? 's' : ''}` : ''}. `;
+      const of = [mx ? `${fmt(mx)} mixed` : '', sb ? `${fmt(sb)} setback${sb !== 1 ? 's' : ''}` : ''].filter(Boolean).join(' and ');
+      t += `${fmt(total)} ${total === 1 ? unit.replace(/s$/, '') : unit}${of ? `, including ${of}` : ''}. `;
       const busy = months.filter((m) => n(m)).sort((a, b) => n(b) - n(a) || (a < b ? 1 : -1)).slice(0, 3);
       t += `Busiest month${busy.length > 1 ? 's' : ''}: ${busy.map((m) => `${monthLabel(m)} (${fmt(n(m))})`).join(', ')}.`;
     }
@@ -506,12 +552,22 @@
         if (!focusEl(left[Math.min(at, left.length - 1)])) focusCount();
       }
     });
-    const mOrder = (arr) => tax.maturity.map((m) => m.id).filter((id) => arr.includes(id));
-    for (const s of $$('.stop')) s.addEventListener('click', () => {
-      if (!all.length) return;
-      const v = s.dataset.m;
-      st.m = mOrder(st.m.includes(v) ? st.m.filter((x) => x !== v) : [...st.m, v]);
+    // The line: a stop adds or removes its value from the filter for the field the line shows.
+    $('#line').addEventListener('click', (ev) => {
+      const s = ev.target.closest('.stop');
+      if (!s || !all.length) return;
+      const f = lineF, v = s.dataset.v;
+      const order = (tax[LINE[f].tax] || []).map((x) => x.id);
+      const next = st[f].includes(v) ? st[f].filter((x) => x !== v) : [...st[f], v];
+      st[f] = order.filter((id) => next.includes(id));
+      if (HIDDEN.includes(f)) moreClosedByUser = false;
       apply();
+    });
+    $('#lineby').addEventListener('click', (ev) => {
+      const b = ev.target.closest('.chip');
+      if (!b || !all.length || b.dataset.line === lineF) return;
+      lineF = b.dataset.line;
+      apply(false);
     });
 
     // Multi-select pickers: a button opens a list of checkboxes; one list is open at a time.
@@ -729,6 +785,7 @@
         if (!top[e.project] || mIdx[e.maturity] > mIdx[top[e.project]]) top[e.project] = e.maturity;
       }
       $('#views').hidden = false;
+      $('#lineby').hidden = false;
       months = monthRange();
       buildDateControls();
       readURL();

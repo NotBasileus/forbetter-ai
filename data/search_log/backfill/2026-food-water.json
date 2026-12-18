@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-09-28 to 2026-10-27 (backfill of the weeks before the earlier sweeps, which start 2026-10-28)",
+ "window": "2026-08-28 to 2026-10-27, in two windows (2026-09-28 to 2026-10-27, then 2026-08-28 to 2026-09-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-food-water-1",
@@ -41,6 +41,26 @@
   {
    "id": "bf-2026-food-water-8",
    "query": "AI livestock OR dairy OR aquaculture farm results study published October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-9",
+   "query": "FarmerChat Digital Green September 2026 farmers results",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-food-water-10",
+   "query": "AI agriculture farmers yield OR water leak study results September 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-11",
+   "query": "utility AI water leak detection OR pipe failure results 2026 saved liters September",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-12",
+   "query": "AI crop disease OR pest app farmers trial income results published September 2026",
    "results": 10
   }
  ],
@@ -110,6 +130,39 @@
    ],
    "outcome": "skipped",
    "reason": "Not opened; title describes an industry outlook piece, not a result (opinion)",
+   "category": "food-water"
+  },
+  {
+   "title": "FarmerChat V2 launch performance (Digital Green)",
+   "url": "https://www.digitalgreen.org/insights/v2-launch-performance",
+   "date": "2026-07-09",
+   "found_by": [
+    "bf-2026-food-water-9"
+   ],
+   "outcome": "lead",
+   "reason": "Published 2026-07-09, before this window. Engagement figures only (activation, questions per farmer); use counts, would be minor/none.",
+   "category": "food-water"
+  },
+  {
+   "title": "Nakuru farmers set to access extension services through digital platform (Kenya News Agency)",
+   "url": "https://www.kenyanews.go.ke/?p=180915",
+   "date": "2026-09-03",
+   "found_by": [
+    "bf-2026-food-water-9"
+   ],
+   "outcome": "skipped",
+   "reason": "Launch announcement with no reported result.",
+   "category": "food-water"
+  },
+  {
+   "title": "Digital tools bridge Kenya extension gap as farmers face climate shocks (Nation)",
+   "url": "https://nation.africa/kenya/climate/digital-tools-bridge-kenya-s-extension-gap-as-farmers-face-climate-shocks-5599768",
+   "date": "2026-09-14",
+   "found_by": [
+    "bf-2026-food-water-9"
+   ],
+   "outcome": "lead",
+   "reason": "Site blocks fetching; date and figures not confirmed.",
    "category": "food-water"
   }
  ]

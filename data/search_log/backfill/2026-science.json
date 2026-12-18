@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-09-28 to 2026-10-27 (backfill of the weeks before the earlier sweeps, which start 2026-10-28)",
+ "window": "2026-08-28 to 2026-10-27, in two windows (2026-09-28 to 2026-10-27, then 2026-08-28 to 2026-09-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-science-1",
@@ -57,6 +57,26 @@
    "id": "bf-2026-science-11",
    "query": "Gemini agents AlphaFold CASP17 accuracy DeepMind",
    "results": 10
+  },
+  {
+   "id": "bf-2026-science-12",
+   "query": "AI discovery mathematics physics chemistry result announced September 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-13",
+   "query": "scientists used AI to find new results study university news September 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-14",
+   "query": "AI materials OR astronomy OR archaeology discovery confirmed published late August September 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-15",
+   "query": "Axios AI is changing math September 2026 Anthropic Google Erdos problems",
+   "results": 18
   }
  ],
  "items": [
@@ -163,6 +183,72 @@
    ],
    "outcome": "skipped",
    "reason": "Opinion and analysis piece, not a result (What qualifies)",
+   "category": "science"
+  },
+  {
+   "title": "OpenAI Navier-Stokes blow-up proof (NPR, HPCwire)",
+   "url": "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little",
+   "date": "2026-09-08",
+   "found_by": [
+    "bf-2026-science-12"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-08-openai-navier-stokes-blowup",
+   "category": "science"
+  },
+  {
+   "title": "Wolf-Rayet stars confirmed with SPHEREx (arXiv 2609.28640)",
+   "url": "https://arxiv.org/abs/2609.28640",
+   "date": "2026-09-23",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "The abstract does not describe machine learning in this study; it is suggested only for future searches (What qualifies: AI must play a named part)",
+   "category": "science"
+  },
+  {
+   "title": "Anthropic ART enzyme system found by Claude agents",
+   "url": "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system",
+   "date": "2026-09-23",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead",
+   "reason": "In this window and likely qualifies, but held with other biology lab results until the owner decides how backfill runs handle biology design and discovery material (NOTES.md open question).",
+   "category": "science"
+  },
+  {
+   "title": "StriMap screens bacterial peptides for immune-receptor lookalikes (Nature Communications)",
+   "url": "https://www.nature.com/articles/s41467-026-78063-1",
+   "date": "2026-09-25",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead",
+   "reason": "Held with other biology lab results pending the owner's decision (NOTES.md open question).",
+   "category": "science"
+  },
+  {
+   "title": "Why the Erdős problems are falling to AI (Quanta)",
+   "url": "https://quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803",
+   "date": "2026-08-03",
+   "found_by": [
+    "bf-2026-science-15"
+   ],
+   "outcome": "lead",
+   "reason": "Not opened; dated 2026-08-03, before this window. Likely describes AI solutions to Erdős problems; find the original results for the next window.",
+   "category": "science"
+  },
+  {
+   "title": "MIT Technology Review on AI and math (2026-09-08)",
+   "url": "https://www.technologyreview.com/2026/09/08/1143747/",
+   "date": "2026-09-08",
+   "found_by": [
+    "bf-2026-science-15"
+   ],
+   "outcome": "skipped",
+   "reason": "Not opened; coverage of the same Navier-Stokes result already entered",
    "category": "science"
   }
  ]

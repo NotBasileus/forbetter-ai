@@ -1,0 +1,6 @@
+{
+  "id": "google-mapl-emit",
+  "name": "MAPL-EMIT methane plume mapping",
+  "description": "A Google and NASA deep-learning model that finds methane plumes in images from NASA's EMIT instrument on the International Space Station.",
+  "status": "active"
+}

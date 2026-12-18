@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-09-28 to 2026-10-27 (backfill of the weeks before the earlier sweeps, which start 2026-10-28)",
+ "window": "2026-08-28 to 2026-10-27, in two windows (2026-09-28 to 2026-10-27, then 2026-08-28 to 2026-09-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-safety-1",
@@ -37,6 +37,16 @@
    "id": "bf-2026-safety-7",
    "query": "AI deepfake OR child abuse content detection results report October 2026",
    "results": 16
+  },
+  {
+   "id": "bf-2026-safety-8",
+   "query": "AI road safety OR wildfire camera OR gunshot detection results September 2026 crashes reduced",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-safety-9",
+   "query": "AI fraud scam detection OR child safety OR workplace safety results reported September 2026 percent fewer",
+   "results": 10
   }
  ],
  "items": [
@@ -115,6 +125,39 @@
    ],
    "outcome": "skipped",
    "reason": "Not opened; title describes a report on harm made with AI, not a result of an AI tool used for safety",
+   "category": "safety"
+  },
+  {
+   "title": "AI traffic enforcement minimizes crashes without shifting risk (INFORMS, Management Science)",
+   "url": "https://www.eurekalert.org/news-releases/1084606",
+   "date": "2025-05-20",
+   "found_by": [
+    "bf-2026-safety-8"
+   ],
+   "outcome": "lead",
+   "reason": "2025 result; for the 2025 backfill. Release gives modeled prevented-crash counts; open the paper for measured figures.",
+   "category": "safety"
+  },
+  {
+   "title": "AI partnership with Nev. law enforcement reduces crashes, data shows (Police1, Waycare)",
+   "url": "https://www.police1.com/traffic-patrol/articles/ai-partnership-with-nev-law-enforcement-reduces-crashes-data-shows-6z3BT30DzoTWGUJ8",
+   "date": "2021-06-14",
+   "found_by": [
+    "bf-2026-safety-8"
+   ],
+   "outcome": "lead",
+   "reason": "2021 result; for the 2021 backfill (18% fewer primary crashes, baseline not stated).",
+   "category": "safety"
+  },
+  {
+   "title": "AI crackdown on Highway 7 helps cut deadly crashes to zero (South Lake Minnetonka police)",
+   "url": "https://www.aol.com/news/ai-crackdown-highway-7-helps-042546763.html",
+   "date": "2026-01-01",
+   "found_by": [
+    "bf-2026-safety-8"
+   ],
+   "outcome": "lead",
+   "reason": "Publication date not shown; reports 2025 figures, so likely early 2026, before this window. Small counts; find the original report and date.",
    "category": "safety"
   }
  ]

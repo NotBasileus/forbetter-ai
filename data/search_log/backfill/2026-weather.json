@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-09-28 to 2026-10-27 (backfill of the weeks before the earlier sweeps, which start 2026-10-28)",
+ "window": "2026-08-28 to 2026-10-27, in two windows (2026-09-28 to 2026-10-27, then 2026-08-28 to 2026-09-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-weather-1",
@@ -42,6 +42,21 @@
    "id": "bf-2026-weather-8",
    "query": "AI weather forecasting Africa OR India farmers monsoon forecast results 2026 October",
    "results": 10
+  },
+  {
+   "id": "bf-2026-weather-9",
+   "query": "AI flood OR wildfire OR storm warning results September 2026 people alerted",
+   "results": 6
+  },
+  {
+   "id": "bf-2026-weather-10",
+   "query": "AI weather model forecast study published September 2026 outperforms ECMWF OR NOAA",
+   "results": 8
+  },
+  {
+   "id": "bf-2026-weather-11",
+   "query": "Google DeepMind hurricane model 2026 season verification NHC",
+   "results": 14
   }
  ],
  "items": [
@@ -122,6 +137,17 @@
    "outcome": "lead",
    "reason": "Not opened; dated 2026-11-02, after this window. May hold official verification of AI cyclone guidance; open it and update the DeepMind cyclone project if it has figures.",
    "category": "weather"
+  },
+  {
+   "title": "The AI hurricane model that continues to blow away the competition",
+   "url": "https://www.local10.com/weather/hurricane/2026/09/10/the-ai-hurricane-model-that-continues-to-blow-away-the-competition/",
+   "date": "2026-09-10",
+   "category": "weather",
+   "found_by": [
+    "bf-2026-weather-11"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-10-deepmind-cyclone-season-verification"
   }
  ]
 }

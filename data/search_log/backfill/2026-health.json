@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-09-28 to 2026-10-27 (backfill of the weeks before the earlier sweeps, which start 2026-10-28)",
+ "window": "2026-08-28 to 2026-10-27, in two windows (2026-09-28 to 2026-10-27, then 2026-08-28 to 2026-09-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-health-1",
@@ -92,6 +92,41 @@
    "id": "bf-2026-health-18",
    "query": "\"The Signal\" biohealth edition October 2026",
    "results": 16
+  },
+  {
+   "id": "bf-2026-health-19",
+   "query": "AI helped patients doctors study results September 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-20",
+   "query": "AI randomized trial patients results published September 2026 hospital",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-21",
+   "query": "\"The Signal\" biohealth edition September 2026",
+   "results": 19
+  },
+  {
+   "id": "bf-2026-health-22",
+   "query": "AI tool hospital rollout results fewer deaths OR faster diagnosis September 2026",
+   "results": 20
+  },
+  {
+   "id": "bf-2026-health-23",
+   "query": "AI mammography OR lung cancer screening program results September 2026 study published",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-24",
+   "query": "AI ambient scribe randomized trial results September 2026 NEJM AI OR JAMA",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-health-25",
+   "query": "AI health chatbot patients advice study harmful OR inaccurate September 2026",
+   "results": 10
   }
  ],
  "items": [
@@ -305,6 +340,138 @@
    ],
    "outcome": "skipped",
    "reason": "Not opened; the title describes an aggregate analysis across many AI-designed drugs, not one result",
+   "category": "health"
+  },
+  {
+   "title": "EFF records on Medicare WISeR AI prior authorization: 5,944 denials, 83-day wait",
+   "url": "https://www.eff.org/deeplinks/2026/09/new-records-reveal-problems-medicares-ai-prior-authorization-experiment",
+   "date": "2026-09-08",
+   "found_by": [
+    "bf-2026-health-21"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-08-cms-wiser-records-delays",
+   "category": "health"
+  },
+  {
+   "title": "External validation of the Epic End-of-Life Care Index across 39 hospitals (JAMA Network Open)",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2853919",
+   "date": "2026-09-11",
+   "found_by": [
+    "bf-2026-health-21"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-11-epic-eol-index-validation",
+   "category": "health"
+  },
+  {
+   "title": "Sanford Health: CKD screening doubled, diagnosis rate tripled with AI (Newsweek summit)",
+   "url": "https://www.newsweek.com/would-have-been-dead-hospitals-using-ai-to-save-lives-12495607",
+   "date": "2026-09-28",
+   "found_by": [
+    "bf-2026-health-22"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-28-sanford-ckd-screening-ai",
+   "category": "health"
+  },
+  {
+   "title": "Tampa General: AI helped save over 1,000 lives (Newsweek summit)",
+   "url": "https://www.newsweek.com/would-have-been-dead-hospitals-using-ai-to-save-lives-12495607",
+   "date": "2026-09-28",
+   "found_by": [
+    "bf-2026-health-22"
+   ],
+   "outcome": "skipped",
+   "reason": "A claim of lives saved with no period, count method or comparison; the mortality rates quoted are not tied to the AI (Measured, not projected; Credit the AI only with what the comparison isolates)",
+   "category": "health"
+  },
+  {
+   "title": "Emergency-department LLM decision support: adoption fell from 67.9% to 29.7%; scribes did not shorten waits (STAT)",
+   "url": "https://www.statnews.com/2026/09/09/ai-healthcare-limitations-emergency-room-study-medical-scribe-impact/",
+   "date": "2026-09-09",
+   "found_by": [
+    "bf-2026-health-21"
+   ],
+   "outcome": "lead",
+   "reason": "Likely a qualifying mixed result, but the STAT article is paywalled and the opened text names no study; find the study (figures from a newsletter only) before writing.",
+   "category": "health"
+  },
+  {
+   "title": "FDA De Novo for Queen of Hearts STEMI ECG model (Powerful Medical)",
+   "url": "https://buttondown.com/fjgoff/archive/the-signal-biohealth-week-of-sep-14-2026-edition-5/",
+   "date": "2026-09-14",
+   "found_by": [
+    "bf-2026-health-21"
+   ],
+   "outcome": "lead",
+   "reason": "Approval mentioned in a newsletter without date or figures; open the FDA decision or company release and check for a reported result.",
+   "category": "health"
+  },
+  {
+   "title": "Mercy and Aidoc report faster diagnoses and earlier treatment",
+   "url": "https://www.mercy.net/newsroom/2026-08-25/mercy-and-aidoc-reveal-faster-diagnoses-and-earlier-treatment-fo",
+   "date": "2026-08-25",
+   "found_by": [
+    "bf-2026-health-22"
+   ],
+   "outcome": "lead",
+   "reason": "Not opened; dated 2026-08-25, three days before this window. Check for measured figures in the next window.",
+   "category": "health"
+  },
+  {
+   "title": "RWJBarnabas and Rutgers AI early warning linked to lower mortality",
+   "url": "https://www.rutgers.edu/news/rwjbarnabas-health-and-rutgers-researchers-find-ai-tool-helps-detect-patients-risk-earlier",
+   "date": "2026-07-29",
+   "found_by": [
+    "bf-2026-health-22"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (deployment with a measured mortality change), but dated July 2026, before this window.",
+   "category": "health"
+  },
+  {
+   "title": "Mass General Brigham picks Microsoft over Abridge after scribe pilot",
+   "url": "https://buttondown.com/fjgoff/archive/the-signal-biohealth-week-of-sep-14-2026-edition-5/",
+   "date": "2026-09-14",
+   "found_by": [
+    "bf-2026-health-21"
+   ],
+   "outcome": "skipped",
+   "reason": "Purchasing decision with no reported result (deals and announcements)",
+   "category": "health"
+  },
+  {
+   "title": "ARPA-H ADVOCATE program awards for autonomous heart-failure AI",
+   "url": "https://www.statnews.com/2026/09/09/arpa-h-advocate-program-autonomous-ai-bots-for-heart-failure/",
+   "date": "2026-09-09",
+   "found_by": [
+    "bf-2026-health-21"
+   ],
+   "outcome": "skipped",
+   "reason": "Funding awards (Leave out: funding)",
+   "category": "health"
+  },
+  {
+   "title": "Counsel Health joins CMS ACCESS model",
+   "url": "https://www.businesswire.com/news/home/20260917750816/en/Counsel-Health-Joins-ACCESS-Model-to-Bring-AI-Native-Chronic-Care-to-Medicare-Beneficiaries",
+   "date": "2026-09-17",
+   "found_by": [
+    "bf-2026-health-21"
+   ],
+   "outcome": "skipped",
+   "reason": "Announcement of future participation with no result",
+   "category": "health"
+  },
+  {
+   "title": "Topol: no study links wearable readiness scores to health outcomes",
+   "url": "https://erictopol.substack.com/p/the-big-holes-in-wearable-heart-rate",
+   "date": "2026-09-19",
+   "found_by": [
+    "bf-2026-health-21"
+   ],
+   "outcome": "skipped",
+   "reason": "Commentary and review; the scores are not described as AI (opinion; AI must play a named part)",
    "category": "health"
   }
  ]

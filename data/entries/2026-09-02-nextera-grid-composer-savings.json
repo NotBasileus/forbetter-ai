@@ -1,0 +1,32 @@
+{
+  "id": "2026-09-02-nextera-grid-composer-savings",
+  "date": "2026-09-02",
+  "added": "2026-12-18",
+  "title": "AI dispatch tool credited with over $20 million in customer savings: NextEra",
+  "project": "nextera-grid-composer",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Dollar saving given with no total cost or method to compare",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "NextEra Energy and its utility Florida Power & Light.",
+  "in_short": "NextEra says an AI tool that schedules its power plants saved Florida Power & Light customers more than $20 million so far this year.",
+  "impact": "NextEra Analytics' president said Grid Composer, rolled out across Florida Power & Light's generating fleet, has produced over $20 million of savings to customers so far in 2026. The tool compares manual dispatch decisions with an AI-optimized alternative (Power Magazine report of a 2 September briefing).",
+  "caveats": "A company figure from a briefing; the article does not say how the saving was calculated or what share of total fuel and dispatch costs it is. Whether savings reached customer bills is not shown. Santee Cooper figures in the same article are expectations and are left out.",
+  "in_detail": "Grid Composer supports generator dispatch and outage scheduling across the utility's fleet; its first version was built in under 12 weeks. The saving is reported against the dispatch human planners would have chosen, but the comparison method is not described.",
+  "sources": [
+    {
+      "title": "NextEra, Santee Cooper point to real dollar savings from AI deployments (Power Magazine)",
+      "url": "https://www.powermag.com/nextera-santee-cooper-point-to-real-dollar-savings-from-ai-deployments/",
+      "kind": "independent"
+    }
+  ]
+}

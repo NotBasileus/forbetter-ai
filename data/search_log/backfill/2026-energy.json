@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-09-28 to 2026-10-27 (backfill of the weeks before the earlier sweeps, which start 2026-10-28)",
+ "window": "2026-08-28 to 2026-10-27, in two windows (2026-09-28 to 2026-10-27, then 2026-08-28 to 2026-09-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-energy-1",
@@ -52,6 +52,26 @@
    "id": "bf-2026-energy-10",
    "query": "AI wind turbine OR solar farm maintenance output increase reported 2026 October",
    "results": 18
+  },
+  {
+   "id": "bf-2026-energy-11",
+   "query": "AI grid utility results September 2026 savings OR outages OR interconnection",
+   "results": 19
+  },
+  {
+   "id": "bf-2026-energy-12",
+   "query": "AI helped households OR buildings cut energy use study results September 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-energy-13",
+   "query": "AI wind solar battery forecasting OR fusion result announced September 2026 measured",
+   "results": 19
+  },
+  {
+   "id": "bf-2026-energy-14",
+   "query": "utility AI wildfire OR outage prediction results reported September 2026 PG&E OR Xcel",
+   "results": 15
   }
  ],
  "items": [
@@ -121,6 +141,62 @@
    ],
    "outcome": "skipped",
    "reason": "Source page would not open (Skip results whose sources no longer open); title suggests AI is the load, not the tool",
+   "category": "energy"
+  },
+  {
+   "title": "NextEra Grid Composer: over $20 million customer savings (Power Magazine)",
+   "url": "https://www.powermag.com/nextera-santee-cooper-point-to-real-dollar-savings-from-ai-deployments/",
+   "date": "2026-09-02",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-02-nextera-grid-composer-savings",
+   "category": "energy"
+  },
+  {
+   "title": "Schneider Electric AI BMS simulation study",
+   "url": "https://www.achrnews.com/articles/166716-study-ai-enabled-bms-cuts-hvac-energy-use-by-up-to-27",
+   "date": "2026-09-23",
+   "found_by": [
+    "lead",
+    "bf-2026-energy-12"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-23-schneider-ai-bms-simulation",
+   "category": "energy"
+  },
+  {
+   "title": "Duke Energy and AWS cut interconnection data prep from two weeks to hours (Canary Media)",
+   "url": "https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid",
+   "date": "2026-12-02",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead",
+   "reason": "The opened article is dated 2026-12-02 and gives only an AWS-reported figure; find the AWS or Duke release to date the result (still in data/leads.json).",
+   "category": "energy"
+  },
+  {
+   "title": "National Grid 2026 utility innovation survey",
+   "url": "https://www.placera.se/pressmeddelanden/national-grid-2026-utility-innovation-survey-industry-leaders-turning-more-to-ai-as-data-center-boom-reshapes-grid-planning-20260918",
+   "date": "2026-09-18",
+   "found_by": [
+    "bf-2026-energy-11"
+   ],
+   "outcome": "skipped",
+   "reason": "Not opened; title describes a survey of industry leaders (opinions, not results)",
+   "category": "energy"
+  },
+  {
+   "title": "PG&E PSPS post-event report, 2026-09-12 event",
+   "url": "https://www.pge.com/assets/pge/docs/outages-and-safety/outage-preparedness-and-support/09-12-2026-psps-post-event-report.pdf",
+   "date": "2026-09-28",
+   "found_by": [
+    "bf-2026-energy-14"
+   ],
+   "outcome": "skipped",
+   "reason": "Not opened; regulatory shutoff report, with no sign that AI results are reported",
    "category": "energy"
   }
  ]

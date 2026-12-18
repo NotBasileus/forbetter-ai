@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-09-28 to 2026-10-27 (backfill of the weeks before the earlier sweeps, which start 2026-10-28)",
+ "window": "2026-08-28 to 2026-10-27, in two windows (2026-09-28 to 2026-10-27, then 2026-08-28 to 2026-09-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-climate-1",
@@ -41,6 +41,31 @@
   {
    "id": "bf-2026-climate-8",
    "query": "AI cement OR steel OR industrial plant emissions reduced percent 2026 announcement measured",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-climate-9",
+   "query": "MAPL-EMIT Google NASA methane plumes EMIT PNAS",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-climate-10",
+   "query": "AI cut emissions OR pollution results September 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-climate-11",
+   "query": "Climate Week 2026 AI emissions results measured company September",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-climate-12",
+   "query": "AI methane OR flaring OR landfill detection operators fixed leaks results September 2026",
+   "results": 19
+  },
+  {
+   "id": "bf-2026-climate-13",
+   "query": "AI air quality forecast OR pollution enforcement city results reported September 2026",
    "results": 18
   }
  ],
@@ -110,6 +135,62 @@
    ],
    "outcome": "skipped",
    "reason": "Re-reports older company results (Winnow Hilton figure is from 2023); article that only re-reports older results",
+   "category": "climate"
+  },
+  {
+   "title": "MAPL-EMIT preprint: 1.5 times as many plausible plumes as analysts (arXiv 2604.10094)",
+   "url": "https://arxiv.org/abs/2604.10094",
+   "date": "2026-04-11",
+   "found_by": [
+    "bf-2026-climate-9"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-04-11-mapl-emit-preprint",
+   "category": "climate"
+  },
+  {
+   "title": "MAPL-EMIT in PNAS and global plume database release (Google, R&D World)",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/mapping-global-methane-emissions-from-space/",
+   "date": "2026-09-01",
+   "found_by": [
+    "bf-2026-climate-9",
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-01-mapl-emit-pnas-release",
+   "category": "climate"
+  },
+  {
+   "title": "California's methane satellite helps stop 10 large leaks (CARB)",
+   "url": "https://arb.ca.gov/news/californias-methane-satellite-helps-stop-10-large-leaks",
+   "date": "2026-01-01",
+   "found_by": [
+    "bf-2026-climate-12"
+   ],
+   "outcome": "lead",
+   "reason": "Page would not open; date and AI role unknown. Open it and check whether AI plays a named part.",
+   "category": "climate"
+  },
+  {
+   "title": "Abu Dhabi AI tools track residents' air pollution exposure",
+   "url": "https://www.khaleejtimes.com/uae/transport/abu-dhabi-ai-tool-track-residents-exposure-air-pollution-real-time",
+   "date": "2026-01-01",
+   "found_by": [
+    "bf-2026-climate-13"
+   ],
+   "outcome": "skipped",
+   "reason": "Not opened; title describes a launch, with no sign of a reported result",
+   "category": "climate"
+  },
+  {
+   "title": "MIT Technology Review on AI at Climate Week",
+   "url": "https://technologyreview.com/2026/09/24/1145048/ai-climate-week",
+   "date": "2026-09-24",
+   "found_by": [
+    "bf-2026-climate-11"
+   ],
+   "outcome": "skipped",
+   "reason": "Not opened; title describes event coverage and analysis, not a result",
    "category": "climate"
   }
  ]

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-09-28 to 2026-10-27 (backfill of the weeks before the earlier sweeps, which start 2026-10-28)",
+ "window": "2026-08-28 to 2026-10-27, in two windows (2026-09-28 to 2026-10-27, then 2026-08-28 to 2026-09-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-education-1",
@@ -42,6 +42,26 @@
    "id": "bf-2026-education-8",
    "query": "Hechinger proof points AI October 2026",
    "results": 18
+  },
+  {
+   "id": "bf-2026-education-9",
+   "query": "AI tutor study results students learning gains September 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-10",
+   "query": "randomized trial generative AI education working paper 2026 test scores NBER OR SSRN September",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-11",
+   "query": "\"Effects of Teacher-Facing Generative AI\" Campos Chyn Singleton",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-12",
+   "query": "AI reading OR math app school evaluation results released late August September 2026 district",
+   "results": 15
   }
  ],
  "items": [
@@ -154,6 +174,51 @@
    ],
    "outcome": "skipped",
    "reason": "Survey of teachers' own estimates of time saved, outside this window; not a measured result for students",
+   "category": "education"
+  },
+  {
+   "title": "AI tutors not yet a replacement for humans (The 74)",
+   "url": "https://www.the74million.org/article/ai-tutors-not-yet-a-replacement-for-humans/",
+   "date": "2026-09-01",
+   "found_by": [
+    "bf-2026-education-9"
+   ],
+   "outcome": "skipped",
+   "reason": "Re-reports the Khanmigo trial already on the site and earlier studies; no new result.",
+   "category": "education"
+  },
+  {
+   "title": "One Click Away: AI Tutoring with Khanmigo in a Two-Year School Experiment (NBER w35620)",
+   "url": "https://www.nber.org/papers/w35620",
+   "date": "2026-08-18",
+   "found_by": [
+    "bf-2026-education-10"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-08-18-khanmigo-tennessee-rct",
+   "category": "education"
+  },
+  {
+   "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence (NBER w36146)",
+   "url": "https://www.nber.org/papers/w36146",
+   "date": "2026-12-14",
+   "found_by": [
+    "bf-2026-education-10",
+    "bf-2026-education-11"
+   ],
+   "outcome": "lead",
+   "reason": "Released 2026-12-14 (Hechinger/KQED), after this window and not yet on the site; 0.066 SD gain two years after adoption across 4,243 schools. For the nightly run.",
+   "category": "education"
+  },
+  {
+   "title": "New project identifies strengths and weaknesses of a collection of AI learning tools (Education Week)",
+   "url": "https://www.edweek.org/technology/new-project-identifies-strengths-and-weaknesses-of-a-collection-of-ai-learning-tools/2026/09",
+   "date": "2026-09-14",
+   "found_by": [
+    "bf-2026-education-12"
+   ],
+   "outcome": "skipped",
+   "reason": "Qualitative profiles by Instruction Partners that it says are not ratings; no result tied to a named tool.",
    "category": "education"
   }
  ]

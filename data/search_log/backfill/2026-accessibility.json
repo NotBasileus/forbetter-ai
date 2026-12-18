@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2026-09-28 to 2026-10-27 (backfill of the weeks before the earlier sweeps, which start 2026-10-28)",
+ "window": "2026-08-28 to 2026-10-27, in two windows (2026-09-28 to 2026-10-27, then 2026-08-28 to 2026-09-27); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
  "searches": [
   {
    "id": "bf-2026-accessibility-1",
@@ -52,6 +52,21 @@
    "id": "bf-2026-accessibility-10",
    "query": "African OR Indian languages AI model community evaluation results released September October 2026",
    "results": 10
+  },
+  {
+   "id": "bf-2026-accessibility-11",
+   "query": "AI accessibility blind OR deaf OR speech impairment tool results September 2026",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-accessibility-12",
+   "query": "AI sign language OR captions OR screen reader release September 2026 users tested",
+   "results": 14
+  },
+  {
+   "id": "bf-2026-accessibility-13",
+   "query": "American Foundation for the Blind \"Innovation for Access\" AI assistive technology report released",
+   "results": 18
   }
  ],
  "items": [
@@ -132,6 +147,30 @@
    ],
    "outcome": "lead",
    "reason": "Not opened; reports by a blindness organization (dated March and August 2026) may hold user-tested results. Check for measured findings in the 2026 accessibility backfill.",
+   "category": "accessibility"
+  },
+  {
+   "title": "Innovation for Access: AI Assistive Technology Report (American Foundation for the Blind)",
+   "url": "https://afb.org/AIAssistiveTech",
+   "date": "2026-08-01",
+   "found_by": [
+    "bf-2026-accessibility-11",
+    "bf-2026-accessibility-12",
+    "bf-2026-accessibility-13"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (disability organization survey of AI description, caption and AAC users; e.g. 64% said human captions were better), but only dated August 2026; exact day not found, so it may fall before this window. Find the release date, then add (likely mixed).",
+   "category": "accessibility"
+  },
+  {
+   "title": "Google DeepMind's SL2T model brings real-time ASL sign-to-text input to Pixel 11",
+   "url": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands/",
+   "date": "2026-08-12",
+   "found_by": [
+    "bf-2026-accessibility-12"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-08-12-deepmind-sl2t-pixel",
    "category": "accessibility"
   }
  ]

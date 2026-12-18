@@ -1,0 +1,33 @@
+{
+  "id": "2026-09-08-cms-wiser-records-delays",
+  "date": "2026-09-08",
+  "added": "2026-12-18",
+  "title": "Records show denials and long delays in Medicare AI prior authorization: WISeR",
+  "project": "cms-wiser-ai-prior-auth",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Problems found in a new pilot; no comparison with usual review",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "setback",
+  "who": "The US Centers for Medicare and Medicaid Services and its contracted review vendors; records obtained and published by the Electronic Frontier Foundation.",
+  "in_short": "Government records from Medicare's AI-assisted prior authorization pilot show thousands of denials, one vendor denying more than it approved, and requests left waiting for weeks. Providers reported cancelled surgeries and patients waiting in pain.",
+  "impact": "In the pilot's first three months, two vendors denied 5,944 requests, and one, which CMS required to file a corrective action plan, denied more requests than it approved. One status report cites a request unanswered for 83 days, against CMS's stated 72-hour response target. Provider feedback on one vendor's Ohio work describes cancelled surgeries and waits of over a month (EFF review of public records).",
+  "caveats": "Records obtained under freedom-of-information requests, not a formal evaluation; no denial rate is compared with usual Medicare review. EFF notes that turnaround times reflect the whole request path, not only the vendors. CMS says a clinician reviews every denial, so the AI's own share of the decisions is unknown.",
+  "in_detail": "The Wasteful and Inappropriate Service Reduction model began in January 2026 in six states, requiring prior authorization for 13 services and paying vendors partly according to denials. EFF analyzed status reports and program documents released by CMS. The findings are counts and accounts from the records, with no comparison group.",
+  "sources": [
+    {
+      "title": "New records reveal problems with Medicare's AI prior authorization experiment (EFF)",
+      "url": "https://www.eff.org/deeplinks/2026/09/new-records-reveal-problems-medicares-ai-prior-authorization-experiment",
+      "kind": "independent"
+    }
+  ]
+}

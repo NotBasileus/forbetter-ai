@@ -48,9 +48,9 @@ Before committing, reread each new entry against its sources once: numbers, name
 ## 5. Publish
 
 - Run `python3 build.py --check`. Fix every problem it reports.
-- Commit only new or changed files in `data/entries/`, `data/projects/`, `data/leads.json`, `data/skipped.json` and `data/search_log/`, with the message `Add N entries (YYYY-MM-DD)`. Pull with rebase first (another run may have pushed), then push to `main`. Pushing publishes the site.
+- Commit only new or changed files in `data/entries/`, `data/projects/`, `data/leads.json`, `data/skipped.json`, `data/review.json` and `data/search_log/`, with the message `Add N entries (YYYY-MM-DD)`. Pull with rebase first (another run may have pushed), then push to `main`. Pushing publishes the site.
 - If nothing qualified, still commit tonight's search log and `data/skipped.json` (and `data/leads.json` if it changed), with the message `No entries (YYYY-MM-DD)`.
 
 ## 6. Report
 
-Finish with a short message: how many searches ran, how many entries were added, and for each its title, outcome and three ratings. Name any entry rated differently from similar entries already on the site, and why. Then list every result left out tonight, one line each: its title and the reason recorded in `data/skipped.json`. If none were added, say so in one line before that list.
+Finish with a short message: how many searches ran, how many entries were added, and for each its title, outcome and three ratings. Name any entry rated differently from similar entries already on the site, and why, and any entry added to `data/review.json`. Then list every result left out tonight, one line each: its title and the reason recorded in `data/skipped.json`. If none were added, say so in one line before that list.

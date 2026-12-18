@@ -30,4 +30,4 @@ Write the roundup for the doc named in the task instructions, newest issue at th
 
 ## 4. Report
 
-Finish with a short message: the issue number, how many entries it covers, any corrections made, how many searches `data/search_report.md` flags for review, and the categories with the most results left out.
+Finish with a short message: the issue number, how many entries it covers, any corrections made, how many searches `data/search_report.md` flags for review, the categories with the most results left out, and any entries added to `data/review.json` in the fortnight.

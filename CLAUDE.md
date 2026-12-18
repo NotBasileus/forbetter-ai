@@ -14,6 +14,7 @@ Most coverage of AI focuses on harms. This site exists to record the measurable 
 | `data/backfill.json` | The year-by-category checklist for adding past results (2020 onward). |
 | `data/leads.json` | Qualifying results a run found but could not finish writing; the next run works through them first. Not published. |
 | `data/skipped.json` | Results a run considered and left out, each with the date checked and a one-line reason, so exclusions can be reviewed. Not published. |
+| `data/review.json` | Entries where a rule on trial changed a rating, kept for the owner to review the rule. Not published. |
 | `data/search.json` | The nightly search plan: queries by category, the sites to search, deep-dive and language rotations. Each search has a stable id. Not published. |
 | `data/search_log/` | One file per night: which searches ran and what each one found. Not published. |
 | `data/search_report.md` | Which searches are finding results and which are flagged for review, from `tools/search_stats.py`. Not published. |
@@ -163,7 +164,7 @@ Stages can be skipped: a public release can go straight to `in-use`. Examples: D
 - The baseline is the best option the same people already have: never doing nothing, and never the maker's own earlier version. When the source compares only with its own earlier version, or gives no baseline, the rating is `minor`.
 - Business as usual is a valid baseline, not "doing nothing": what the same people actually had before, such as standard care, the existing signal plan or the usual inspection routine. Trials in every field compare against it.
 - For a new capability, the baseline is what the same people already use for the task: an assistive tool, a human service, the advice they already get or a manual method. It is not nothing, and not what the general public has.
-- `major` for something newly possible needs evidence beyond the maker's own figures: a test with the people it is for, an evaluation by them or a group that represents them, or another independent check. On the maker's figures alone, the rating is at most `moderate`.
+- `major` for something newly possible needs evidence beyond the maker's own figures: a test with the people it is for, an evaluation by them or a group that represents them, or another independent check. On the maker's figures alone, the rating is at most `moderate`. This limit is on trial: whenever it is what keeps an entry from `major`, add the entry to `data/review.json` as `{date, entry_id, rule, note}` (rule `newly-possible-cap`, note one line on why it would otherwise be `major`) and name it in the run's report.
 - When the AI delivers a fix that also exists in a standard non-AI form (conventional signal retiming, acoustic leak surveys, a standard screening checklist), the source must compare with that form. Otherwise the rating is `minor`, unless the AI matched it at a fraction of the cost, time or staff (`moderate`).
 - A `method` of `none` or `not-stated` is `minor`.
 - Exception: when a gain makes something practical to use for the first time (for example, real time instead of minutes per step, or running offline on a phone), it can be `moderate`, never `major`. Name what became practical in `significance_reason`. Example: OpenAI Skydive, the first computer control fast enough to steer by voice as it works.

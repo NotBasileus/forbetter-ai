@@ -157,25 +157,27 @@ The three ratings are independent. Rate the result in this entry from what the s
 
 Stages can be skipped: a public release can go straight to `in-use`. Examples: DeepMind's CANOS grid models, tested only in simulation (`early`); RaDaR's randomized trial with doctors on past cases (`tested`); Seattle's retimed traffic signals (`in-use`); YouTube's automatic captions (`at-scale`).
 
-**Significance: how big is the change?** Significance measures size alone. Take the reported figures as true and ask how much better things are for these people. How well the result was shown is what `method` and `evidence` are for, and how far it has got is `maturity`; none of them, and no judgement about who reported the figures, ever moves significance up or down.
+**Significance: how big is the change?** Significance says how much better things are for the people or place affected. Take the reported figures as true. Method, evidence, maturity, reach, popularity and the standing of whoever reported it never move it.
 
-Compare against what the same people actually had before: business as usual, the standard method, the tool or service they already use, or how well people do the task. Never compare against doing nothing. The maker's own earlier version counts only when that version is what people actually use, as YouTube's previous captions were.
+- `major` is **transformative**: people or the planet can do something they could not do before, or are several times better off on health, safety, learning, livelihoods or the environment.
+- `moderate` is **meaningful**: a clear improvement on what they had. Savings of time or cost alone reach it only when large, a third or less of what it took before.
+- `minor` is **marginal**: a small gain, a modest saving, a confirmation of a result already on the site, or a figure with nothing to compare it to.
 
-| Level | Test |
-| --- | --- |
-| `major` | Something these people could not do at all before, or at least three times better than what they had (or a harm cut to a third or less). Example: UNEP's methane alerts, which got super-emitter leaks fixed that no one was acting on. |
-| `moderate` | At least a tenth better than what they had, or the same result at a third or less of the cost, time, staff or energy. Example: ECMWF's AI sub-seasonal model matching its physics model at about 1/200 of the energy. |
-| `minor` | Less than a tenth better; a confirmation, status change or local expansion of a result already on the site; or no usable comparison. Example: a preprint that passes peer review with its figures unchanged. |
+The four steps below are the test that decides each case.
 
-- Rate the outcome the source itself puts forward, by its overall figure, never its best case: not "up to 97%", not the best of several sites, and not the one subgroup that did best. When a source reports several results of different sizes, rate the typical one.
-- Rate on measured figures only. Estimates, projections and modelled savings never raise significance, even when `impact` reports them beside the measured figure they come from.
-- A comparison is usable when the source names what it compared against and gives enough to size the gap. An unnamed baseline ("comparable models"), or a gap the source never quantifies, is no usable comparison: `minor`.
-- When the comparison is not with the standard non-AI way of doing the job (a conventional signal retiming, an acoustic leak survey), say so in `caveats`. That is a limit on what was shown, not a reason to rate it lower.
-- Exception: when a gain makes something practical to use for the first time (real time instead of minutes per step, or running offline on a phone), it is `moderate`, never `major`, since the task was already possible. Name what became practical in `significance_reason`. Example: OpenAI Skydive, the first computer control fast enough to steer by voice as it works.
-- Judge the outcome that was actually measured. When it is a step removed from the benefit (sign-ups rather than tests), say so in `caveats`; do not lower significance for it.
-- Reach does not raise significance; that is what maturity is for. Popularity and reactions do not either, and neither do the size, length or rarity of the study or the standing of the organization. `significance_reason` names what the result was compared with and how much it changed, or says there was no usable comparison.
-- Setbacks are rated by what they overturn: `major` when it overturns something widely relied on.
-- Most entries are `moderate` or `minor`. `major` is rare: check that the source really shows a new capability or a threefold gap before using it.
+1. **Compare with what they had.** The baseline is what the same people actually had before: business as usual, the standard method, the tool already in use, or how well people do the task. Never compare against doing nothing; a maker's earlier version counts only if people use it. Rate the overall or typical figure, never a best case ("up to"), the best site or the best subgroup. Rate measured figures only: estimates and projections never count.
+2. **Name what changed.** A *wellbeing* outcome is health or life, safety, learning, income or harvests, food and water, emissions or ecosystems, access someone lacked, or a lab or research result aimed at one of these. An *efficiency* outcome is time, waiting, delay, cost, staff, energy or throughput for the same result, including speed that makes a task practical for the first time.
+3. **Size the gap on one scale.** Compare the result with the baseline as a ratio; a reduction counts by what remains (cut to a third is three times better). Effects reported in standard deviations (SD) use the SD column.
+
+| Level | Wellbeing outcome | Efficiency outcome |
+| --- | --- | --- |
+| `major` | Three times better or more, something these people could not do at all, or 0.5 SD or more | Never |
+| `moderate` | At least a tenth better, or 0.1 SD or more | Three times better or more |
+| `minor` | Anything smaller | Anything smaller |
+
+4. **No usable comparison is `minor`.** A comparison is usable when the source names what it compared against and gives enough to size the gap. A change reported since the AI started, without starting figures or a period, is usable but rates no higher than `moderate`. An unnamed comparison ("comparable models") is not usable. A confirmation, status change or local expansion of a result already on the site is `minor`. A setback is rated by what it overturns: `major` when that was widely relied on.
+
+Rate the outcome that was measured, even when it is a step from the benefit (sign-ups rather than tests), and say so in `caveats`, as you do when the comparison is not the standard non-AI way of doing the job. Most entries are `moderate` or `minor`. Examples: UNEP's methane alerts got super-emitter leaks fixed that no one was acting on (`major`); ECMWF's AI sub-seasonal model matched its physics model at about 1/200 of the energy (`moderate`, efficiency); a city phone line cut missed calls to a sixth (`moderate`, efficiency).
 
 **Method: how was the result compared?** The same scale applies in every field and every country, whatever each field calls its studies.
 

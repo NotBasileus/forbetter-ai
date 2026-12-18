@@ -13,7 +13,7 @@
     "nonprofit"
   ],
   "maturity": "in-use",
-  "significance": "minor",
+  "significance": "moderate",
   "significance_reason": "0.11 SD higher scores for regular users than non-regular users",
   "evidence": "self-reported",
   "method": "controlled",
@@ -33,6 +33,12 @@
       "title": "Deer Valley case study (Goblins)",
       "url": "https://goblins.com/case-studies/deer-valley",
       "kind": "primary"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Significance changed from minor to moderate under the revised significance rules, which rate efficiency gains (time, cost, staff) separately from wellbeing gains and give a scale for effects in standard deviations."
     }
   ]
 }

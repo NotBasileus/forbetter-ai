@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-19",
+ "model": "claude-opus-5-5",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2024-food-water-1",
+   "query": "AI farmers advisory results October November 2024 yields income chatbot",
+   "results": 14
+  },
+  {
+   "id": "bf-2024-food-water-2",
+   "query": "AI water leak detection utility results 2024 December gallons saved",
+   "results": 14
+  },
+  {
+   "id": "bf-2024-food-water-3",
+   "query": "AI crop pest disease OR livestock OR fisheries results 2024 field trial measured",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Farmer.Chat: Scaling AI-Powered Agricultural Services for Smallholder Farmers (arXiv)",
+   "url": "https://arxiv.org/abs/2409.08916v2",
+   "date": "2024-09-13",
+   "outcome": "entry",
+   "entry_id": "2024-09-13-farmer-chat-four-countries",
+   "found_by": [
+    "bf-2024-food-water-1"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "AI saving water in Sweden: VA SYD and SIWA Leak Finder (Siemens)",
+   "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:0c97a0f3-8a1e-451b-a76a-27cbf58ab59e/PICS-00214-0624-AI-Saving-Water-in-Sweden.pdf",
+   "date": "2024",
+   "outcome": "lead",
+   "reason": "Vendor case study, no date (order number suggests June 2024); non-revenue water from 10% to 8%. Confirm date and the AI share.",
+   "found_by": [
+    "bf-2024-food-water-2"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Hailey and Midwest CivilSense case studies (Oldcastle)",
+   "url": "https://oldcastleinfrastructure.com/study/leak-detection-technology-saves-hailey/",
+   "date": "2025-11-18",
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2024-food-water-2"
+   ],
+   "category": "food-water"
+  }
+ ]
+}

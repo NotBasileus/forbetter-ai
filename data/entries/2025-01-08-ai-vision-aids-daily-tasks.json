@@ -1,0 +1,33 @@
+{
+  "id": "2025-01-08-ai-vision-aids-daily-tasks",
+  "date": "2025-01-08",
+  "added": "2026-12-19",
+  "title": "AI vision aids help blind users read text, but less with finding things: four tools tested",
+  "project": "ai-vision-aids-lighthouse-study",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "nonprofit",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Task completion odds up against no-AI baseline on most text tasks",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Lighthouse Guild and NYU Grossman School of Medicine, with Amsterdam UMC, in Translational Vision Science & Technology.",
+  "in_short": "People with vision loss did everyday tasks with and without four AI aids. All four clearly helped with reading text, but results for finding and identifying objects were patchy, especially for some tools.",
+  "impact": "Against a no-AI baseline, odds of completing text tasks were significantly higher on all tasks with Envision, Seeing AI and Lookout, and 83% of tasks with OrCam. For searching and identifying, only 83% (Seeing AI), 50% (OrCam, Envision) and 33% (Lookout) of tasks improved significantly. Usability scores ranged from 57.2 to 77.9 (TVST).",
+  "caveats": "25 adults, mostly older, in a lab-style session on 14 set tasks, not daily life. The authors are separate from the tool makers. Rated mixed because search and identification tasks often did not improve. Long-term use was not measured.",
+  "in_detail": "A counterbalanced crossover study: each participant did 14 timed and scored daily-living tasks in a no-AI baseline session and one session per tool, about a week apart. Tools were two smart glasses (OrCam MyEye 2 Pro, Envision) and two phone apps (Seeing AI, Lookout).",
+  "sources": [
+    {
+      "title": "Performance on Activities of Daily Living and User Experience When Using Artificial Intelligence by Individuals With Vision Impairment (TVST)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11721483/",
+      "kind": "primary"
+    }
+  ]
+}

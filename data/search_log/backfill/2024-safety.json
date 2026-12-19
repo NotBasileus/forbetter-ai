@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-19",
+ "model": "claude-opus-5-5",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2024-safety-1",
+   "query": "AI road safety camera results 2024 crashes reduced study OR evaluation November 2024",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-safety-2",
+   "query": "AI wildfire detection cameras results 2024 fires detected first alert before 911 calls",
+   "results": 18
+  },
+  {
+   "id": "bf-2024-safety-3",
+   "query": "AI workplace OR mining OR drowning safety system results December 2024 incidents reduced",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "AI traffic enforcement minimizes crashes without shifting risk (INFORMS)",
+   "url": "https://www.informs.org/News-Room/INFORMS-Releases/News-Releases/AI-Traffic-Enforcement-Minimizes-Crashes-Without-Shifting-Risk-Study-Finds",
+   "date": "2025-05-20",
+   "outcome": "skipped",
+   "reason": "Already considered in the 2025 backfill: modelled estimates only.",
+   "found_by": [
+    "bf-2024-safety-1"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "No deaths, injuries down since AI camera added on Highway 7 (CBS Minnesota)",
+   "url": "https://www.cbsnews.com/minnesota/news/no-deaths-injuries-down-ai-camera-highway-7",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-02-04-highway-7-ai-camera-crashes.",
+   "found_by": [
+    "bf-2024-safety-1"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Kuwait AI-powered traffic cameras detect 40,000 violations in 20 days",
+   "url": "https://www.zawya.com/en/world/middle-east/kuwait-ai-powered-traffic-cameras-detect-40-000-violations-in-20-days-y7dwd674",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Violation counts only; detecting offences is not a safety result.",
+   "found_by": [
+    "bf-2024-safety-1"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI-trained cameras beat the naked eye at spotting first sign of wildfires (GeekWire)",
+   "url": "https://www.geekwire.com/2024/ai-trained-cameras-beat-the-naked-eye-at-spotting-first-sign-of-wildfires/",
+   "date": "2024-07-29",
+   "outcome": "entry",
+   "entry_id": "2024-07-29-washington-dnr-ai-camera-warden-fire",
+   "found_by": [
+    "bf-2024-safety-2"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Cal Fire scores successes using AI to spot wildfires (CBS Sacramento)",
+   "url": "https://www.cbsnews.com/sacramento/news/cal-fire-scores-successes-using-ai-spot-wildfires",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "ALERTCalifornia already on the site (2025-09-19 and 2026-10-15 entries).",
+   "found_by": [
+    "bf-2024-safety-2"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Harnessing AI to make mining safer (McKinsey)",
+   "url": "https://www.mckinsey.com/industries/metals-and-mining/our-insights/harnessing-ai-to-make-mining-safer",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Consultancy overview; no specific measured result.",
+   "found_by": [
+    "bf-2024-safety-3"
+   ],
+   "category": "safety"
+  }
+ ]
+}

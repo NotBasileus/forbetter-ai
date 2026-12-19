@@ -1,0 +1,32 @@
+{
+  "id": "2024-10-03-tutor-copilot-randomized-trial",
+  "date": "2024-10-03",
+  "added": "2026-12-19",
+  "title": "AI prompts for human tutors raise student mastery 4 points in trial: Tutor CoPilot",
+  "project": "tutor-copilot",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Mastery up 4 percentage points; base rate not given in summary",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Stanford University researchers, who built the tool and ran the trial.",
+  "in_short": "Human tutors working online were randomly given an AI assistant that suggests how to guide students. Their students were slightly more likely to master topics, and the students of weaker tutors gained most.",
+  "impact": "Across 900 tutors and 1,800 K-12 students, students whose tutors had Tutor CoPilot were 4 percentage points more likely to master topics; for lower-rated tutors the gain was 9 points. The tool cost about $20 per tutor a year (arXiv preprint).",
+  "caveats": "A preprint by the tool's builders. The summary does not give the base mastery rate, so the gain is rated minor. Effects on longer-term learning and standardized test scores were not reported in the summary.",
+  "in_detail": "A randomized controlled trial gave some tutors access to Tutor CoPilot during live sessions with K-12 students from historically under-served communities, comparing their students' topic mastery with that of students whose tutors did not have it.",
+  "sources": [
+    {
+      "title": "Tutor CoPilot: A Human-AI Approach for Scaling Real-Time Expertise (arXiv 2410.03017)",
+      "url": "https://arxiv.org/abs/2410.03017v1",
+      "kind": "primary"
+    }
+  ]
+}

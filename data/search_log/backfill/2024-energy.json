@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-19",
+ "model": "claude-opus-5-5",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2024-energy-1",
+   "query": "AI energy grid utility results October November 2024 measured savings",
+   "results": 15
+  },
+  {
+   "id": "bf-2024-energy-2",
+   "query": "AI building HVAC energy savings verified case study December 2024 percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-energy-3",
+   "query": "machine learning battery OR solar OR wind operations results 2024 Q4 output increased measured",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "AI-powered HVAC in educational buildings (Schneider Electric SRI)",
+   "url": "https://www.se.com/ww/en/insights/sustainability/sustainability-research-institute/ai-powered-hvac-in-educational-buildings",
+   "date": "2024-12-02",
+   "outcome": "entry",
+   "entry_id": "2024-12-02-ai-hvac-87-school-buildings",
+   "found_by": [
+    "bf-2024-energy-2"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Erna Fastigheter AI-powered HVAC optimization (Siemens)",
+   "url": "https://www.siemens.com/en-us/content/erna-fastigheter-ai-powered-hvac-optimization/",
+   "date": "",
+   "outcome": "skipped",
+   "reason": "Vendor case study with no date at all; 6.4% cost saving over eight months.",
+   "found_by": [
+    "bf-2024-energy-2"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Utility avoids 2K+ incident escalations with intelligent grid monitoring (C3 AI)",
+   "url": "https://c3.ai/customers/utility-avoids-2k-incident-escalations-with-intelligent-grid-monitoring",
+   "date": "2026",
+   "outcome": "lead",
+   "reason": "Vendor case study, likely April 2026 from the PDF name; 3.3 TWh voltage savings with no baseline. Confirm date before writing.",
+   "found_by": [
+    "bf-2024-energy-1"
+   ],
+   "category": "energy"
+  }
+ ]
+}

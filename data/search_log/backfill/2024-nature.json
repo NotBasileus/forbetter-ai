@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-19",
+ "model": "claude-opus-5-5",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2024-nature-1",
+   "query": "AI wildlife conservation results October November 2024 species detected poaching",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-nature-2",
+   "query": "AI ocean OR marine monitoring results December 2024 study whales OR coral OR fishing vessels",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-nature-3",
+   "query": "SpeciesNet OR Wildlife Insights OR TrailGuard AI results 2024 camera traps detections",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-nature-4",
+   "query": "AI conservation study results published November 2024 accuracy camera traps OR acoustic monitoring species",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "UK's Conservation AI makes huge leap detecting threats (NVIDIA)",
+   "url": "https://blogs.nvidia.com/blog/conservation-ai-detects-threats-to-endangered-species/",
+   "date": "2023-02-16",
+   "outcome": "lead",
+   "reason": "Dated 2023, outside this window; use counts and a founder's 4x speed claim; left for the 2023 nature backfill to check.",
+   "found_by": [
+    "bf-2024-nature-1"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Global Fishing Watch AI map of industrial activity at sea",
+   "url": "https://globalfishingwatch.org/",
+   "date": "2024-01-03",
+   "outcome": "lead",
+   "reason": "January 2024 Nature paper; belongs to the Q1 2024 window.",
+   "found_by": [
+    "bf-2024-nature-2"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "AI cuts wildlife tracking time from months to days (WSU)",
+   "url": "https://cas.wsu.edu/?p=35585",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-05-07-speciesnet-occupancy-models.",
+   "found_by": [
+    "bf-2024-nature-3",
+    "bf-2024-nature-4"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Towards automated detection of the endangered southern black-throated finch (Wildlife Research)",
+   "url": "https://www.publish.csiro.au/wr/WR23151",
+   "date": "2024-09-30",
+   "outcome": "entry",
+   "entry_id": "2024-09-30-black-throated-finch-call-detection",
+   "found_by": [
+    "bf-2024-nature-4"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "The potential for AI to revolutionize conservation: a horizon scan",
+   "url": "https://www.cl.cam.ac.uk/~avsm2/2024-ai-conhorizon/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Horizon scan of possible uses; no measured result.",
+   "found_by": [
+    "bf-2024-nature-4"
+   ],
+   "category": "nature"
+  }
+ ]
+}

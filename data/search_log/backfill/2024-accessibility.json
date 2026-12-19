@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-19",
+ "model": "claude-opus-5-5",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2024-accessibility-1",
+   "query": "AI accessibility blind OR deaf users study results October November 2024",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-2",
+   "query": "AI speech or sign language tool for disabled people evaluation December 2024 results",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-3",
+   "query": "Be My Eyes OR Seeing AI OR Project Relate OR Voiceitt results 2024 users study",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Performance on ADL and user experience using AI by individuals with vision impairment (TVST)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11721483/",
+   "date": "2025-01-08",
+   "outcome": "entry",
+   "entry_id": "2025-01-08-ai-vision-aids-daily-tasks",
+   "found_by": [
+    "bf-2024-accessibility-3"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Remote sighted assistance app use and thoughts about AI assistance (AFB AccessWorld, Fall 2024)",
+   "url": "https://afb.org/aw/fall2024/ai-usage-research",
+   "date": "2024",
+   "outcome": "lead",
+   "reason": "Blind users rated Be My AI positively (75 of 76); issue has no date. Find a dated version before writing.",
+   "found_by": [
+    "bf-2024-accessibility-3"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Turning gestures into speech for people with limited communication (Penn State)",
+   "url": "https://www.psu.edu/news/health-and-human-development/story/turning-gestures-speech-people-limited-communication",
+   "date": "2025-07-30",
+   "outcome": "skipped",
+   "reason": "Three-person prototype test with no figures.",
+   "found_by": [
+    "bf-2024-accessibility-2"
+   ],
+   "category": "accessibility"
+  }
+ ]
+}

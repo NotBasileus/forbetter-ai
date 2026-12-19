@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-19",
+ "model": "claude-opus-5-5",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2024-health-1",
+   "query": "AI randomized trial results October 2024 patients published diagnosis OR screening",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-2",
+   "query": "GPT-4 diagnostic reasoning randomized trial physicians JAMA Network Open October 2024",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-3",
+   "query": "AI health deployment results December 2024 hospital OR NHS measured patients faster",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Large Language Model Influence on Diagnostic Reasoning: RCT (JAMA Network Open)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11519755/",
+   "date": "2024-10-28",
+   "outcome": "entry",
+   "entry_id": "2024-10-28-gpt4-diagnostic-reasoning-jama",
+   "found_by": [
+    "bf-2024-health-2"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Influence of a Large Language Model on Diagnostic Reasoning (medRxiv preprint, cited in the JAMA paper)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11519755/",
+   "date": "2024-03-14",
+   "outcome": "entry",
+   "entry_id": "2024-03-14-gpt4-diagnostic-reasoning-preprint",
+   "found_by": [
+    "bf-2024-health-2"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI-driven technology does not speed lung cancer diagnosis (UCLH)",
+   "url": "https://www.uclh.nhs.uk/news/ai-driven-technology-does-not-speed-lung-cancer-diagnosis",
+   "date": "2026-03-24",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-03-24-lungimpact-ai-xray-no-faster-diagnosis.",
+   "found_by": [
+    "bf-2024-health-1"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "GOSH-led trial of AI scribe technology (TORTUS)",
+   "url": "https://www.gosh.nhs.uk/news/researchgosh-led-trial-of-ai-scribe-technology-shows-transformative-benefits-for-patients-and-clinicians-across-london/",
+   "date": "2025-09-04",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-09-04-tortus-ai-scribe-london-trial.",
+   "found_by": [
+    "bf-2024-health-3"
+   ],
+   "category": "health"
+  }
+ ]
+}

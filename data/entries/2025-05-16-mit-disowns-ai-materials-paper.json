@@ -1,0 +1,38 @@
+{
+  "id": "2025-05-16-mit-disowns-ai-materials-paper",
+  "date": "2025-05-16",
+  "added": "2026-12-19",
+  "title": "MIT disowns study claiming AI boosted materials discovery: MIT working paper",
+  "project": "ai-materials-discovery-lab-study",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Overturns a working paper result already on the site",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "setback",
+  "who": "MIT and its Department of Economics.",
+  "in_short": "MIT said it no longer trusted the data behind a widely discussed paper that credited an AI tool with more materials discoveries, and asked for it to be withdrawn. The reported gains can no longer be relied on.",
+  "impact": "Per MIT's statement of 16 May 2025, a confidential internal review led it to say it had no confidence in the provenance, reliability or validity of the paper's data, or in the research's veracity. MIT asked arXiv to mark the paper withdrawn and asked the Quarterly Journal of Economics, where it had been submitted, to withdraw it.",
+  "caveats": "MIT did not publish the review's findings, citing student privacy. It does not show whether AI tools help materials research in general, only that this study's figures cannot be trusted. Rated minor because the overturned result was rated minor, the lower of two readings.",
+  "in_detail": "The review was carried out within MIT after questions about the working paper. MIT said only the author could withdraw it from arXiv and that he had not done so. The author is no longer at MIT, per TechCrunch.",
+  "sources": [
+    {
+      "title": "Assuring an accurate research record (MIT Economics)",
+      "url": "https://economics.mit.edu/news/assuring-accurate-research-record",
+      "kind": "primary"
+    },
+    {
+      "title": "MIT disavows doctoral student's paper on AI productivity benefits (TechCrunch)",
+      "url": "https://techcrunch.com/2025/05/17/mit-disavows-doctoral-students-paper-on-ai-productivity-benefits",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2024-12-09-ai-materials-discovery-lab-study"
+}

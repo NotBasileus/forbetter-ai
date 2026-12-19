@@ -1,0 +1,35 @@
+{
+  "id": "2024-10-28-gpt4-diagnostic-reasoning-jama",
+  "date": "2024-10-28",
+  "added": "2026-12-19",
+  "title": "Peer review confirms GPT-4 access did not improve doctors' diagnoses in trial: Stanford",
+  "project": "stanford-llm-diagnostic-reasoning-trial",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "setback",
+  "who": "Stanford-led researchers with partner institutions, published in JAMA Network Open.",
+  "in_short": "The trial finding that GPT-4 did not help doctors reason through diagnostic cases passed peer review. The chatbot on its own still scored higher than doctors in either group.",
+  "impact": "Median diagnostic reasoning scores were 76% with GPT-4 and 74% with conventional resources, an adjusted difference of 2 points (95% CI -4 to 8). Time per case was not significantly shorter. GPT-4 alone scored 16 points higher than the conventional group in an exploratory analysis (JAMA Network Open).",
+  "caveats": "Fifty physicians on written vignettes, not real patients. The chatbot-alone result was exploratory and not the trial's main question. Results may differ with training in how to use the tool.",
+  "in_detail": "The published single-blind randomized clinical trial, registered as NCT06157944, ran from November to December 2023 with 50 US-licensed physicians given 60 minutes for up to six cases. It found no significant effect on the primary reasoning score or on final diagnosis accuracy.",
+  "sources": [
+    {
+      "title": "Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial (JAMA Network Open)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11519755/",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2024-03-14-gpt4-diagnostic-reasoning-preprint"
+}

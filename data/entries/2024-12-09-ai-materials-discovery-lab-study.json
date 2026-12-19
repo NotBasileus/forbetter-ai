@@ -1,0 +1,38 @@
+{
+  "id": "2024-12-09-ai-materials-discovery-lab-study",
+  "date": "2024-12-09",
+  "added": "2026-12-19",
+  "title": "AI tool linked to more materials found but less job satisfaction: MIT working paper",
+  "project": "ai-materials-discovery-lab-study",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "44% more materials than teams without the tool",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "A doctoral student in economics at MIT, studying an unnamed US corporate materials lab.",
+  "in_short": "A working paper reported that scientists at a large company lab found more new materials with an AI tool, but most said they enjoyed their work less. MIT later disowned the paper.",
+  "impact": "Per the working paper on arXiv, researchers using the AI tool discovered 44% more materials, filed 39% more patents and produced 17% more downstream product innovation. 82% of scientists reported lower satisfaction with their work. Slashdot, citing Nature news, described the comparison as against teams using standard methods at a lab of over 1,000 scientists.",
+  "caveats": "A single-author working paper, not peer reviewed, about one unnamed lab. Throughput gains were rated as efficiency, not wellbeing. In May 2025 MIT said it had no confidence in the data and asked for the paper to be withdrawn; see the later entry. The paper may have circulated before this date, in November 2024.",
+  "in_detail": "The paper studied the introduction of an AI materials-discovery tool among research scientists and compared output measures between those with and without it. It also surveyed scientists on job satisfaction. It was posted to arXiv on 24 December 2024 after earlier circulation.",
+  "sources": [
+    {
+      "title": "Artificial Intelligence, Scientific Discovery, and Product Innovation (arXiv)",
+      "url": "https://arxiv.org/abs/2412.17866",
+      "kind": "primary"
+    },
+    {
+      "title": "AI boosts materials discovery by 44% at major US lab (Slashdot)",
+      "url": "https://slashdot.org/story/24/12/09/159202/ai-boosts-materials-discovery-by-44-at-major-us-lab",
+      "kind": "independent"
+    }
+  ]
+}

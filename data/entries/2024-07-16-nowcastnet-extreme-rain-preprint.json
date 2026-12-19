@@ -1,0 +1,33 @@
+{
+  "id": "2024-07-16-nowcastnet-extreme-rain-preprint",
+  "date": "2024-07-16",
+  "added": "2026-12-19",
+  "title": "Hybrid AI beats US weather model at short-range extreme rain forecasts: NowcastNet",
+  "project": "nowcastnet-us-extreme-rain-evaluation",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "research institute",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Extreme-rain hit score 0.30 against 0.04 for HRRR",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "A US research team led by Auroop R. Ganguly; the paper is listed by RTI International and Oak Ridge National Laboratory.",
+  "in_short": "On past US storms, a hybrid physics and AI model predicted where very heavy rain would fall in the short term far better than the main US short-range weather model.",
+  "impact": "Per the preprint, for grid cells with rain over 16 mm per hour, NowcastNet had a median critical success index of 0.30, against 0.04 for HRRR. It also beat simple advection and persistence forecasts, most clearly for heavy rain.",
+  "caveats": "Tested on past events, not in live forecasting. The model overestimated total rainfall over wider areas at longer lead times. The figure is for the most extreme rain cells, not overall skill, so it was rated moderate rather than major (the lower reading). The preprint does not say whether the authors are separate from the model's builders, so it is treated as self-reported.",
+  "in_detail": "The study compared the NowcastNet nowcasting model with the operational High-Resolution Rapid Refresh model, advection and persistence on extreme precipitation events. Skill was scored with the critical success index at several intensity thresholds. The authors also carried out a co-evaluation with hydrologists and river managers.",
+  "sources": [
+    {
+      "title": "Hybrid physics-AI outperforms numerical weather prediction for extreme precipitation nowcasting (arXiv)",
+      "url": "https://arxiv.org/abs/2407.11317v1",
+      "kind": "primary"
+    }
+  ]
+}

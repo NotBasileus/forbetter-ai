@@ -18,7 +18,7 @@ Most coverage of AI focuses on harms. This site exists to record the measurable 
 | `data/search_report.md` | Which searches are finding results and which are flagged for review, from `tools/search_stats.py`. Not published. |
 | `tools/` | `search_plan.py` prints tonight's searches; `search_stats.py` summarizes the search logs. Standard library only. |
 | `data/site.json` | Site name, tagline, base URL, custom domain, repo URL. |
-| `NOTES.md` | Working notes for interactive sessions: how the site runs, decisions so far, open items. The scheduled runs do not need it. |
+| `NOTES.md` | Rolling scratchpad for interactive sessions: how the site runs and issues being worked through. The scheduled runs do not need it. |
 | `build.py` | Validates entries and builds the site into `_site/`. Standard library only. |
 | `static/` | `style.css` and `app.js`, copied into the built site. |
 | `prompts/collector.md` | Instructions for the nightly research run. |

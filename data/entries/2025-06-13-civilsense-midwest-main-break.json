@@ -1,0 +1,33 @@
+{
+  "id": "2025-06-13-civilsense-midwest-main-break",
+  "date": "2025-06-13",
+  "added": "2026-12-18",
+  "title": "AI leak detection finds a main break that three other methods missed: CivilSense",
+  "project": "civilsense-midwest-utility",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "One leak found, with water saved only estimated",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Oldcastle Infrastructure's CivilSense, for an unnamed suburban city utility in the US Midwest.",
+  "in_short": "A city water utility that had spent two years failing to find a hidden leak located it with AI-analysed sound sensors. The break was on a water main and was leaking a large amount of water.",
+  "impact": "The utility had tried three other detection methods over two years without success. CivilSense located a full circumferential break on a 6-inch metal main. Its loss was estimated at about 243 gallons a minute, or 350,000 gallons a day, from the break size; these are estimates, not measurements (vendor case study).",
+  "caveats": "A single case in a vendor case study, with the utility not named. Water loss and cost are estimated from the break's size, and no measured saving after repair was given.",
+  "in_detail": "Acoustic sensors on the network record sound for AI analysis, and correlation between sensors pinpoints the leak. Water from this break surfaced at a manhole about 334 feet away, which had hidden its source.",
+  "sources": [
+    {
+      "title": "New AI leak detection saves water utility (Oldcastle Infrastructure)",
+      "url": "https://oldcastleinfrastructure.com/study/new-ai-leak-detection-saves-water-utility/",
+      "kind": "primary"
+    }
+  ]
+}

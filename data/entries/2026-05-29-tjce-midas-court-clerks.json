@@ -1,0 +1,39 @@
+{
+  "id": "2026-05-29-tjce-midas-court-clerks",
+  "date": "2026-05-29",
+  "added": "2026-12-19",
+  "title": "Clerks prepare 37.6% more case files a day with AI grouping: MIDAS, Ceará courts",
+  "project": "tjce-midas",
+  "category": "public-services",
+  "regions": [
+    "Brazil"
+  ],
+  "org_types": [
+    "public agency",
+    "intergovernmental",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "About 38% more files per clerk a day than control clerks",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The Court of Justice of Ceará (TJCE) in Fortaleza, Brazil, with researchers from the Inter-American Development Bank and FGV Law School.",
+  "in_short": "In a pilot at courts in Fortaleza, Brazil, some clerks used an AI tool that groups similar court orders. They prepared more case files each day than clerks working the usual way. Whether waits for people with cases got shorter was not measured.",
+  "impact": "On the IDB working paper, clerks using MIDAS prepared about 10 more case files a day than control clerks, 37.6% above the control average of about 30. By the authors' estimate, preparation time per file fell from about 16 to about 12 minutes. The IDB mission head first gave the gain as 33% in a court news item on 29 May 2026.",
+  "caveats": "A six-week pilot with 62 clerks in one court service. Rulings were randomly allocated between the tool and the usual workflow, but clerks were not randomly assigned, so the method is rated controlled. Authors include a court clerk and IDB staff, and the IDB co-finances the court's modernisation program. File quality and effects on the case backlog were not measured.",
+  "in_detail": "MIDAS uses natural language processing and unsupervised machine learning to cluster judicial rulings by textual similarity, so clerks can prepare files in batches. The pilot ran from 30 June to 14 August 2025 with 37 treatment and 25 control clerks in Fortaleza's first-instance judicial secretariat. The authors estimate the effect with regressions and treat it as a lower bound because some treatment clerks also worked the usual way.",
+  "sources": [
+    {
+      "title": "AI and Judicial Productivity: The Impact of MIDAS on the Courts of Fortaleza, Brazil (IDB Working Paper 1856)",
+      "url": "https://publications.iadb.org/publications/english/document/AI-and-Judicial-Productivity-The-Impact-of-MIDAS-on-the-Courts-of-Fortaleza-Brazil.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Missão do BID avalia ferramentas de IA que têm alavancado produtividade no Poder Judiciário cearense (TJCE, in Portuguese)",
+      "url": "https://www.tjce.jus.br/noticias/missao-do-bid-avalia-ferramentas-de-ia-que-tem-alavancado-produtividade-no-poder-judiciario-cearense/",
+      "kind": "primary"
+    }
+  ]
+}

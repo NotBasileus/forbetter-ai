@@ -1,0 +1,44 @@
+{
+  "id": "2026-03-10-google-nhs-breast-screening-studies",
+  "date": "2026-03-10",
+  "added": "2026-12-18",
+  "title": "Google AI found more breast cancers on past scans but recalled more in live test: NHS",
+  "project": "google-nhs-breast-screening-ai",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university",
+    "company",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Detection 9.33 versus 7.54 per 1,000 women as second reader",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Imperial College London, Google, the Universities of Cambridge and Surrey, several NHS trusts and the AIMS public engagement group.",
+  "in_short": "On past NHS screening scans, Google's AI used as a second reader found more cancers with fewer false alarms. But when tried on current cases at two London services, it recalled more women than the human readers did, even after adjustment.",
+  "impact": "On 115,973 past scans, AI as second reader detected 9.33 cancers per 1,000 women against 7.54 for the human second reader, caught 25% of interval cancers, and would have cut reads 32.1%. In a prospective study of 9,266 current cases its recall rate stayed above the readers' (Imperial College London, on two Nature Cancer papers).",
+  "caveats": "The detection gains come from past scans; the prospective test showed more recalls, and its detection figures are not given. Google built the AI and co-wrote both papers. An arbitration study of about 50,000 women found AI comparable to human arbitrators.",
+  "in_detail": "Retrospective study across five NHS screening services with 39 months of follow-up, a prospective study across 12 sites of two London services, and a test of AI as third reader when two readers disagree. In the prospective study AI took 17.7 minutes per read against 2.08 days for the first human reader.",
+  "sources": [
+    {
+      "title": "New research conducted using Google AI can match or exceed radiologists in detecting cancer in breast scans (Imperial College London)",
+      "url": "https://www.imperial.ac.uk/news/articles/global-health-innovation/2026/new-research-conducted-using-google-ai-can-match-or-exceed-radiologists-in-detecting-cancer-in-breast-scans-/",
+      "kind": "primary"
+    },
+    {
+      "title": "How AI can improve breast cancer detection in the UK (Google)",
+      "url": "https://blog.google/innovation-and-ai/technology/health/google-ai-breast-cancer-detection/",
+      "kind": "primary"
+    },
+    {
+      "title": "Google's mammography AI system slashes interpretation times by one-third (Radiology Business)",
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/googles-mammography-ai-system-slashes-interpretation-times-one-third",
+      "kind": "independent"
+    }
+  ]
+}

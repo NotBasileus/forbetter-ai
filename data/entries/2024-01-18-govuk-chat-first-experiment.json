@@ -1,0 +1,32 @@
+{
+  "id": "2024-01-18-govuk-chat-first-experiment",
+  "date": "2024-01-18",
+  "added": "2026-12-19",
+  "title": "First GOV.UK chatbot pilot found useful by most users but not accurate enough: GOV.UK Chat",
+  "project": "govuk-chat",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "User ratings with no comparison; accuracy fell short",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "The UK Government Digital Service, using an OpenAI model.",
+  "in_short": "In a private pilot, most people who tried an AI chatbot answering questions from GOV.UK pages found it useful. But its answers were not yet accurate enough for official government information, and it sometimes made things up.",
+  "impact": "Per the Government Digital Service, of 157 survey responses from a 1,000-user private pilot, nearly 70% found the answers useful and just under 65% were satisfied. The team found answers did not reach the accuracy GOV.UK requires, and hallucinations occurred, mostly with ambiguous or inappropriate questions.",
+  "caveats": "The government's own evaluation, with survey replies from a minority of invited users and no comparison with search or browsing. Some users trusted the answers more than they should because of the GOV.UK brand. Some long pages could not be used by the model.",
+  "in_detail": "The chatbot used retrieval from GOV.UK content to ground its answers, and was tested in five phases, three of them internal, including red teaming. Phase 4 had about a dozen users and phase 5 was a live private pilot with 1,000 invited users.",
+  "sources": [
+    {
+      "title": "The findings of our first generative AI experiment: GOV.UK Chat (Inside GOV.UK)",
+      "url": "https://insidegovuk.blog.gov.uk/2024/01/18/the-findings-of-our-first-generative-ai-experiment-gov-uk-chat/",
+      "kind": "primary"
+    }
+  ]
+}

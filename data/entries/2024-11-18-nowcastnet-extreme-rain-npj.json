@@ -1,0 +1,39 @@
+{
+  "id": "2024-11-18-nowcastnet-extreme-rain-npj",
+  "date": "2024-11-18",
+  "added": "2026-12-19",
+  "title": "Peer review confirms AI nowcasts beat US model on extreme rain: NowcastNet",
+  "project": "nowcastnet-us-extreme-rain-evaluation",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "research institute",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "A US research team led by Auroop R. Ganguly; the paper is listed by RTI International and Oak Ridge National Laboratory.",
+  "in_short": "A study finding that a hybrid physics and AI model forecast extreme rain in the short term much better than the main US short-range model passed peer review with the same headline figures.",
+  "impact": "Per the npj Climate and Atmospheric Science abstract, the median critical success index for rain over 16 mm per hour was 0.30 for NowcastNet and 0.04 for HRRR, the same as in the July 2024 preprint.",
+  "caveats": "Still tested on past events rather than in live forecasting. The figures are for the most extreme rain cells only. The journal pages opened give no author affiliations.",
+  "in_detail": "The peer-reviewed version keeps the comparison of NowcastNet with HRRR, advection and persistence, scored by the critical success index. It was published in npj Climate and Atmospheric Science, volume 7, article 282.",
+  "sources": [
+    {
+      "title": "Hybrid physics-AI outperforms numerical weather prediction for extreme precipitation nowcasting (npj Climate and Atmospheric Science, via RTI International)",
+      "url": "https://rti.org/publication/hybrid-physics-ai-outperforms-numerical-weather-prediction-extreme-precipitation-nowcasting",
+      "kind": "primary"
+    },
+    {
+      "title": "Hybrid physics-AI outperforms numerical weather prediction for extreme precipitation nowcasting (DOAJ)",
+      "url": "https://doaj.org/article/18c418c2aee9420f8704e4725f7abd57",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2024-07-16-nowcastnet-extreme-rain-preprint"
+}

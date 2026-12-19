@@ -1,0 +1,6 @@
+{
+  "id": "whoi-reef-fish-call-detector",
+  "name": "WHOI coral reef fish call detector",
+  "description": "A neural network from Woods Hole Oceanographic Institution that finds fish calls in coral reef sound recordings.",
+  "status": "active"
+}

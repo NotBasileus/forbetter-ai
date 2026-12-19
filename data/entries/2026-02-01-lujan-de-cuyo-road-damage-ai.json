@@ -1,0 +1,38 @@
+{
+  "id": "2026-02-01-lujan-de-cuyo-road-damage-ai",
+  "date": "2026-02-01",
+  "added": "2026-12-19",
+  "title": "AI road scans raise share of repairs done before complaints to 40%: Luján de Cuyo",
+  "project": "lujan-de-cuyo-road-damage-ai",
+  "category": "cities",
+  "regions": [
+    "Argentina"
+  ],
+  "org_types": [
+    "public agency",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Repairs made before complaints rose from about 10% to 40%",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The municipality of Luján de Cuyo, Argentina, in Bloomberg Philanthropies' City Data Alliance with Johns Hopkins University.",
+  "in_short": "An Argentine city put cameras on its vehicles and uses AI to spot road damage as they drive. On pilot routes, crews now fix four times as many problems before residents complain.",
+  "impact": "On pilot routes, the share of repairs finished before any resident complaint rose from about 10% to 40%, and damage that once took months to find is now detected within three to five days (Bloomberg Cities impact story).",
+  "caveats": "The page is undated; the date used is the month its images were uploaded, so the result may be earlier. Figures come from the city's program, with no named routes, periods or outside check. Road condition, repair times and costs were not reported. Rated as an efficiency gain in how quickly damage is found and fixed.",
+  "in_detail": "Cameras and GPS on municipal vehicles feed a computer vision model that classifies potholes and cracks by type and severity and maps them into a maintenance backlog. The comparison is a before-and-after on pilot routes. A February 2026 GovEx podcast describes the tool but gives no figures.",
+  "sources": [
+    {
+      "title": "How Luján de Cuyo is using AI to shift to proactive municipal maintenance services (Bloomberg Cities, Johns Hopkins)",
+      "url": "https://bloombergcities.jhu.edu/program/city-data-alliance/impact-stories/lujan-de-cuyo",
+      "kind": "primary"
+    },
+    {
+      "title": "GovEx Data Points podcast, episode 105 (Johns Hopkins GovEx)",
+      "url": "https://govex.jhu.edu/podcast/episode-105/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "searches": [
+  {
+   "id": "bf-2026-public-services-1",
+   "query": "government agency AI chatbot residents results October 2026",
+   "results": 19
+  },
+  {
+   "id": "bf-2026-public-services-2",
+   "query": "AI benefits claims backlog processing time cut agency 2026 October",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-public-services-3",
+   "query": "AI legal aid OR court help people without lawyers results 2026 September October",
+   "results": 13
+  },
+  {
+   "id": "bf-2026-public-services-4",
+   "query": "humanitarian aid AI targeting OR cash transfers OR refugees results report October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-public-services-5",
+   "query": "\"October 2026\" city OR state AI pilot results residents permits OR 311 OR benefits faster",
+   "results": 15
+  },
+  {
+   "id": "bf-2026-public-services-6",
+   "query": "audit OR inspector general report AI system government errors 2026 October",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-public-services-7",
+   "query": "UK government AI tool civil servants trial results October 2026 Humphrey OR Consult",
+   "results": 20
+  },
+  {
+   "id": "bf-2026-public-services-8",
+   "query": "IA governo serviço público resultados outubro 2026 OR inteligencia artificial gobierno resultados octubre 2026 (Portuguese, Spanish)",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-public-services-9",
+   "query": "The New Humanitarian GiveDirectly Nigeria AI targeting cash transfers 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-public-services-10",
+   "query": "government AI chatbot OR caseworker tool evaluation results September 2026 benefits claims",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-public-services-11",
+   "query": "AI legal aid OR court OR tax agency tool results published September 2026 time saved study",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-public-services-12",
+   "query": "Stanford AI tools tenant cases Los Angeles Superior Court (lead from earlier window)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-public-services-13",
+   "query": "government AI tool results August 2026 benefits OR call center OR caseworkers time saved evaluation",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-public-services-14",
+   "query": "humanitarian aid AI OR legal aid chatbot results August 2026 people helped study",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-public-services-15",
+   "query": "government OR humanitarian AI tool results July 2026 benefits claims OR legal aid OR call center evaluation",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-public-services-16",
+   "query": "MIDAS court productivity IDB working paper (lead)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-public-services-17",
+   "query": "AI government services OR legal aid OR road safety OR fraud results June 2026 evaluation",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-public-services-18",
+   "query": "Every meal counts: how WFP is using AI (lead recheck)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-public-services-19",
+   "query": "\"May 2026\" AI chatbot government service evaluation results residents",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-public-services-20",
+   "query": "AI and the public administration, IGF and IGAS report (lead recheck)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-public-services-21",
+   "query": "government AI tool pilot results April 2026 caseworkers time saved evaluation",
+   "results": 20
+  },
+  {
+   "id": "bf-2026-public-services-22",
+   "query": "5 things we learned testing GOV.UK Chat (lead recheck)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-public-services-23",
+   "query": "Belo Horizonte Bel three months 57,000 chats (lead recheck)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-public-services-24",
+   "query": "government AI chatbot or service results January February 2026 residents answered evaluation",
+   "results": 17
+  }
+ ],
+ "items": [
+  {
+   "title": "Social Security FY2026 best performance; 800-number answer time 5.6 vs 28 minutes",
+   "url": "https://www.ssa.gov/news/en/press/releases/2026-10-23.html",
+   "date": "2026-10-23",
+   "found_by": [
+    "bf-2026-public-services-2"
+   ],
+   "outcome": "skipped",
+   "reason": "The release never names AI; credits IVR, call routing and process changes (What qualifies: AI must play a named part)",
+   "category": "public-services"
+  },
+  {
+   "title": "GiveDirectly's AI flood-cash experiment in Nigeria left vulnerable farmers behind (The New Humanitarian)",
+   "url": "https://www.thenewhumanitarian.org/investigations/2026/08/31/givedirectlys-ai-experiment-left-vulnerable-flood-victims-behind-nigeria",
+   "date": "2026-08-31",
+   "found_by": [
+    "bf-2026-public-services-4"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies as a setback (harm found in use, independent investigation), but dated 2026-08-31, before this window. Enter with the original 2024 GiveDirectly result if one was published.",
+   "category": "public-services"
+  },
+  {
+   "title": "Humphrey Minute trial at 25 councils (ITPro)",
+   "url": "https://www.itpro.com/uk/business/public-sector/governments-humphrey-ai-tool-helps-local-authorities-cut-costs",
+   "date": "2025-05-26",
+   "found_by": [
+    "bf-2026-public-services-7"
+   ],
+   "outcome": "lead",
+   "reason": "Possibly qualifies (an hour of admin saved per meeting hour in early tests, self-reported), dated 2025-05-26; for the 2025 public-services backfill from the DSIT release.",
+   "category": "public-services"
+  },
+  {
+   "title": "Bellevue permitting AI smart assistant (Govstream.ai)",
+   "url": "https://www.govtech.com/artificial-intelligence/ai-smart-assistant-gets-to-work-in-city-planning-department",
+   "date": "2025-08-29",
+   "found_by": [
+    "bf-2026-public-services-5"
+   ],
+   "outcome": "skipped",
+   "reason": "Deployment with no figures (needs a concrete reported result)",
+   "category": "public-services"
+  },
+  {
+   "title": "Pentagon responsible-AI guidelines not always followed (GAO, NPR)",
+   "url": "https://www.stlpr.org/npr/2026-10-23/the-pentagons-guidelines-for-responsible-ai-arent-always-followed-report-shows",
+   "date": "2026-10-23",
+   "found_by": [
+    "bf-2026-public-services-6"
+   ],
+   "outcome": "skipped",
+   "reason": "Not opened; title describes a governance compliance audit, not a result of an AI tool for people",
+   "category": "public-services"
+  },
+  {
+   "title": "Stanford study of AI tools in Los Angeles tenant cases",
+   "url": "https://news.stanford.edu/stories/2026/08/ai-tools-tenant-cases-los-angeles-superior-court",
+   "date": "2026-08-01",
+   "found_by": [
+    "bf-2026-public-services-3"
+   ],
+   "outcome": "lead",
+   "reason": "Not opened; dated August 2026, before this window. May hold a measured result for self-represented tenants; check in the next window.",
+   "category": "public-services"
+  },
+  {
+   "title": "GiveDirectly's AI experiment left flood victims behind in Nigeria (The New Humanitarian)",
+   "url": "https://www.thenewhumanitarian.org/investigations/2026/08/31/givedirectlys-ai-experiment-left-flood-victims-behind-nigeria",
+   "date": "2026-08-31",
+   "found_by": [
+    "bf-2026-public-services-9"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-08-31-givedirectly-nigeria-flood-cash-exclusion",
+   "category": "public-services"
+  },
+  {
+   "title": "Stanford study of AI tools in Los Angeles tenant cases",
+   "url": "https://news.stanford.edu/stories/2026/08/ai-tools-tenant-cases-los-angeles-superior-court",
+   "date": "2026-08-12",
+   "found_by": [
+    "bf-2026-public-services-12"
+   ],
+   "outcome": "skipped",
+   "reason": "Announces pilots of three AI tools with no results yet; figures given are 2023 baselines.",
+   "category": "public-services"
+  },
+  {
+   "title": "MIDAS: AI and judicial productivity in Fortaleza courts (IDB WP 1856, in Spanish)",
+   "url": "https://publications.iadb.org/publications/spanish/document/IA-y-productividad-Judicial-El-impacto-de-MIDAS-en-las-Cortes-de-Fortaleza-Brasil.pdf",
+   "date": "2026-06-01",
+   "found_by": [
+    "bf-2026-public-services-16"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (+37.6% documents per staff-day, randomized at ruling level), but dated only June 2026; same month-only question as the AFB report.",
+   "category": "public-services"
+  },
+  {
+   "title": "What we learned from the Prime Minister's AI Exemplars programme (GDS)",
+   "url": "https://gds.blog.gov.uk/2026/06/11/what-we-learned-from-the-prime-ministers-ai-exemplars-programme-and-how-it-is-shaping-the-next-phase/",
+   "date": "2026-06-11",
+   "found_by": [
+    "bf-2026-public-services-17"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-06-11-uk-probation-ai-150000-meetings",
+   "category": "public-services"
+  },
+  {
+   "title": "AI and the public administration (French IGF and IGAS inspectorates)",
+   "url": "https://www.igas.gouv.fr/sites/igas/files/2026-09/AI%20and%20the%20public%20administration_Report%20IGAS%20IGF%20IGA_June%2026%20%28Summary%20and%20proposals%29.pdf",
+   "date": "2026-04-01",
+   "found_by": [
+    "bf-2026-public-services-17"
+   ],
+   "outcome": "lead",
+   "reason": "Inspectorate report dated April 2026 (file title says June, posted under 2026-09); reports Services publics+ search cut response time 19 to 3 days and Plaisir chatbots cut missed calls 55% to 8%. Each needs its first public date; independent evidence.",
+   "category": "public-services"
+  },
+  {
+   "title": "Every meal counts: how WFP is using AI to reach more people faster (WFP)",
+   "url": "https://www.wfp.org/stories/every-meal-counts-how-wfp-using-ai-reach-more-people-faster",
+   "date": "2026-05-19",
+   "found_by": [
+    "bf-2026-public-services-18"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-05-19-wfp-deduplication-mali",
+   "category": "public-services"
+  },
+  {
+   "title": "GOV.UK Chat launches (Government Digital Service blog)",
+   "url": "https://gds.blog.gov.uk/2026/05/14/gov-uk-chat-launches/",
+   "date": "2026-05-14",
+   "found_by": [
+    "bf-2026-public-services-19"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-05-14-govuk-chat-app-launch",
+   "category": "public-services"
+  },
+  {
+   "title": "5 things we learned testing GOV.UK Chat (Inside GOV.UK blog)",
+   "url": "https://insidegovuk.blog.gov.uk/2026/03/16/5-things-we-learned-testing-gov-uk-chat-an-ai-assistant-for-government",
+   "date": "2026-03-16",
+   "found_by": [
+    "bf-2026-public-services-19"
+   ],
+   "outcome": "lead",
+   "reason": "Pilot findings for GOV.UK Chat, first public 2026-03-16, before this window. For the March window; open for accuracy figures.",
+   "category": "public-services"
+  },
+  {
+   "title": "AI and the public administration (French IGF and IGAS inspectorates)",
+   "url": "https://www.igas.gouv.fr/sites/igas/files/2026-09/AI%20and%20the%20public%20administration_Report%20IGAS%20IGF%20IGA_June%2026%20%28Summary%20and%20proposals%29.pdf",
+   "date": "2026-04",
+   "found_by": [
+    "bf-2026-public-services-20"
+   ],
+   "outcome": "lead",
+   "reason": "Report dated April 2026 with no day. Still a month-only date; held until an exact date is confirmed. Its Services publics+ and Plaisir figures have no named measurer.",
+   "category": "public-services"
+  },
+  {
+   "title": "Evaluating the impact of Microsoft Copilot in HMRC (GOV.UK)",
+   "url": "https://www.gov.uk/government/publications/evaluation-report-phase-3-trial-of-microsoft-copilot/evaluating-the-impact-of-microsoft-copilot-in-hmrc",
+   "date": "2026-07-09",
+   "found_by": [
+    "bf-2026-public-services-21"
+   ],
+   "outcome": "lead",
+   "reason": "Published 2026-07-09 and missed by the July window: randomized licence allocation to 3,000 staff, self-reported saving of about 60 minutes a week. Check whether it qualifies as a public-services benefit.",
+   "category": "public-services"
+  },
+  {
+   "title": "5 things we learned testing GOV.UK Chat (Inside GOV.UK blog)",
+   "url": "https://insidegovuk.blog.gov.uk/2026/03/16/5-things-we-learned-testing-gov-uk-chat-an-ai-assistant-for-government",
+   "date": "2026-03-16",
+   "found_by": [
+    "bf-2026-public-services-22"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-03-16-govuk-chat-pilot-findings",
+   "category": "public-services"
+  },
+  {
+   "title": "Ferramenta Bel completa três meses com mais de 57 mil chats atendidos (Prefeitura de Belo Horizonte)",
+   "url": "https://prefeitura.pbh.gov.br/noticias/ferramenta-bel-completa-tres-meses-com-mais-de-57-mil-chats-atendidos",
+   "date": "2026-03-27",
+   "found_by": [
+    "bf-2026-public-services-23"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-03-27-belo-horizonte-bel-57000-chats",
+   "category": "public-services"
+  },
+  {
+   "title": "Large language models provide unreliable answers about public services, ODI finds (Computer Weekly)",
+   "url": "https://www.computerweekly.com/news/366638829/Large-language-models-provide-unreliable-answers-about-public-services-Open-Data-Institute-finds",
+   "date": "2026-02-12",
+   "found_by": [
+    "bf-2026-public-services-24"
+   ],
+   "outcome": "lead",
+   "reason": "Independent test of chatbots on 22,000 public-service prompts; coverage gives no error rates. Open the ODI report for figures; likely a setback.",
+   "category": "public-services"
+  }
+ ]
+}

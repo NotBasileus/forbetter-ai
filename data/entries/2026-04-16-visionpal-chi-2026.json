@@ -1,0 +1,33 @@
+{
+  "id": "2026-04-16-visionpal-chi-2026",
+  "date": "2026-04-16",
+  "added": "2026-12-19",
+  "title": "Peer review confirms AI describer app study: 56.6% of follow-ups right: VisionPal",
+  "project": "cornell-visionpal",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Researchers at Cornell University and Cornell Tech, at the ACM CHI 2026 conference.",
+  "in_short": "The study of an AI app that describes photos for blind and low vision people passed peer review. For follow-up questions, such as on cooking or medicine doses, it was right just over half the time.",
+  "impact": "The published paper reports that VisionPal correctly answered 56.6% of follow-up queries and that 22.2% of responses contained false information, while participants reported high satisfaction and trust (Cornell Chronicle).",
+  "caveats": "Same 20-person, two-week study as the preprint, by the app's builders. The 56.6% figure covers follow-up questions; how it relates to the preprint's figures is not explained in the summary. An earlier publication date at the conference may apply.",
+  "in_detail": "The paper appeared at ACM CHI 2026 in Barcelona, held April 13 to 17, and received an honorable mention. It reports the two-week diary study of 20 participants run from October to December 2024.",
+  "sources": [
+    {
+      "title": "AI tools to help vision-impaired are good, but could be better (Cornell Chronicle)",
+      "url": "https://news.cornell.edu/node/332835",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2026-02-13-visionpal-diary-study-full"
+}

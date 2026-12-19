@@ -1,0 +1,32 @@
+{
+  "id": "2025-03-03-skylight-atlantes-vessel-model",
+  "date": "2025-03-03",
+  "added": "2026-12-19",
+  "title": "AI model flags likely illegal fishing within minutes, about 80% accurate: Skylight",
+  "project": "skylight-maritime",
+  "category": "nature",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Accuracy with no comparison to earlier methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Allen Institute for AI (Ai2), which runs the Skylight platform.",
+  "in_short": "A new AI model inside an ocean monitoring service reads ship tracking signals to spot vessels that may be fishing illegally, and alerts authorities within about 15 minutes.",
+  "impact": "The Atlantes model predicts vessel activity with around 80% accuracy and alerts authorities about 15 minutes after first detecting possibly illicit activity. It analyses more than five billion GPS signals a day from nearly 600,000 ocean-going vessels (NVIDIA blog).",
+  "caveats": "Figures come from the builder, via its chip supplier's blog, with no comparison to Skylight's earlier models or human analysts. How many alerts led to enforcement, or less illegal fishing, was not reported.",
+  "in_detail": "Atlantes is a small transformer model trained on vessel tracking (AIS) messages from January 2022 to June 2024, with more than 15 million location signals annotated by 20 maritime experts. It runs within Skylight to classify vessel behaviour such as fishing.",
+  "sources": [
+    {
+      "title": "AI model offers conservationists new tools to protect fisheries and wildlife at scale (NVIDIA Developer blog)",
+      "url": "https://developer.nvidia.com/blog/ai-model-offers-conservationists-new-tools-to-protect-fisheries-wildlife-at-scale",
+      "kind": "independent"
+    }
+  ]
+}

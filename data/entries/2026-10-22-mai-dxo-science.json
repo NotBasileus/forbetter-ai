@@ -1,0 +1,33 @@
+{
+  "id": "2026-10-22-mai-dxo-science",
+  "date": "2026-10-22",
+  "added": "2026-12-18",
+  "title": "Diagnosis benchmark result passes peer review, gain mostly from base models: MAI-DxO",
+  "project": "microsoft-mai-dxo",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Microsoft AI.",
+  "in_short": "The Microsoft diagnosis benchmark study was published in Science. It again beat generalist doctors on hard published cases, this time with doctors allowed reference materials, but much of the gain came from the underlying AI models.",
+  "impact": "In the peer-reviewed version, MAI-DxO was correct on about 83% of complex case records in simulation, against 36% for primary care doctors and general internists working alone with reference materials (TechCrunch report of the Science paper). GPT-5 alone scored 78.9% at about $8,400 in simulated costs per case; the orchestrator cut that cost by about $3,000 and raised accuracy about four points.",
+  "caveats": "Still a simulation on teaching cases, not real patients. Specialists and physician teams, who usually handle such cases, were not compared. Microsoft itself notes that most of the improvement comes from the base models, and that the orchestrator gave little or no gain on emergency department cases. The Science page itself could not be opened; figures are from press coverage of the paper.",
+  "in_detail": "The journal version keeps the sequential diagnosis design, where each question or test is requested from a gatekeeper with a simulated cost, and adds newer base models and emergency department admissions. Compared with the 2025 preprint, physicians now had reference materials, and their accuracy rose from 20% to 36%. The gap over physicians narrowed but stayed large.",
+  "sources": [
+    {
+      "title": "Microsoft's Mustafa Suleyman says its AI outperforms doctors on hard cases (TechCrunch)",
+      "url": "https://techcrunch.com/2026/10/22/microsofts-mustafa-suleyman-says-its-ai-outperforms-doctors-on-hard-cases-as-he-chases-medical-superintelligence/",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2025-06-27-mai-dxo-sequential-diagnosis"
+}

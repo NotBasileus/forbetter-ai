@@ -1,0 +1,38 @@
+{
+  "id": "2024-01-03-gfw-dark-vessels-nature",
+  "date": "2024-01-03",
+  "added": "2026-12-19",
+  "title": "AI satellite map finds most industrial fishing boats go untracked: Global Fishing Watch",
+  "project": "gfw-satellite-activity-map",
+  "category": "nature",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "nonprofit",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Shows over three-quarters of fishing vessels missing from public tracking",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Global Fishing Watch with university co-authors, published in Nature.",
+  "in_short": "Researchers used AI on years of satellite images to map industrial fishing boats, ships and offshore structures. Most fishing boats turned out to be missing from public tracking systems, giving a fuller picture of fishing at sea.",
+  "impact": "Per the Nature study as reported by Mongabay, more than three-quarters of industrial fishing activity and almost a third of transport and energy vessel activity was missing from public tracking. The team analysed 2 petabytes of imagery from 2017 to 2021 covering more than 15% of the ocean, cross-referenced with 53 billion vessel positions. Offshore oil structures rose about 16% over the period.",
+  "caveats": "A research map, not a measured change in fishing or ocean health. It covers coastal waters, where most industrial activity is, not the open ocean. Untracked shares are estimates from satellite detections matched to public tracking data. Global Fishing Watch built the models and co-wrote the paper. Rated moderate, the lower of two readings of how much more the map shows.",
+  "in_detail": "Deep learning models detected vessels and fixed infrastructure in Sentinel-1 radar and Sentinel-2 optical imagery, then matched detections to automatic identification system (AIS) records to separate publicly tracked from untracked vessels. Comparing the two on the same scenes gives the share of activity missing from public monitoring.",
+  "sources": [
+    {
+      "title": "Sentinel-1 and AI reveal 75% of fishing vessels not tracked (European Space Agency)",
+      "url": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Sentinel-1_and_AI_reveal_75_of_fishing_vessels_not_tracked",
+      "kind": "independent"
+    },
+    {
+      "title": "AI and satellite data map true scale of untracked fishing and ocean industry (Mongabay)",
+      "url": "https://news.mongabay.com/2024/01/ai-and-satellite-data-map-true-scale-of-untracked-fishing-and-ocean-industry/",
+      "kind": "independent"
+    }
+  ]
+}

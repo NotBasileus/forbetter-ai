@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-18-tenncare-noticesiq",
+  "date": "2026-12-18",
+  "added": "2026-12-18",
+  "title": "AI now checks every Tennessee Medicaid notice, not 5%: TennCare NoticesIQ",
+  "project": "tenncare-noticesiq",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Coverage rose; no measure of errors caught or fixed",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Tennessee's Medicaid agency, TennCare, with Deloitte, reported by KFF Health News.",
+  "in_short": "Tennessee's Medicaid agency uses an AI tool to check letters to enrollees before they are mailed, so all are checked instead of a small sample. No one has reported whether this cut mistakes.",
+  "impact": "Staff used to review about 5% of notices by hand each day; officials say NoticesIQ lets them check 100% of notices in scope. About 0.01% are flagged for manual review, and about 3.6 million notices have been reviewed so far. Deloitte's materials claim 7,800 staff hours saved a year.",
+  "caveats": "Figures come from TennCare and Deloitte; no error rate or count of errors fixed is reported. Lawyers at the Tennessee Justice Center say they still see notice errors. The staff-hours figure is a vendor claim. Cost and savings were not disclosed.",
+  "in_detail": "NoticesIQ, in use since May 2025, reviews four letter types, about 42% of roughly 400,000 notices a month, against 68 undisclosed quality standards. The result is a change in review coverage, not a measured change in notice accuracy.",
+  "sources": [
+    {
+      "title": "Inside Deloitte's 'Wizard of Oz' playbook to deploy AI in Tennessee Medicaid (KFF Health News, via Route Fifty)",
+      "url": "https://www.route-fifty.com/artificial-intelligence/2026/12/inside-deloittes-wizard-oz-playbook-deploy-ai-tennessee-medicaid/417884/",
+      "kind": "independent"
+    }
+  ]
+}

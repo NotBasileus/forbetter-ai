@@ -1,0 +1,38 @@
+{
+  "id": "2023-12-14-funsearch-cap-sets-bin-packing",
+  "date": "2023-12-14",
+  "added": "2026-12-19",
+  "title": "AI program search finds larger cap sets and better bin packing rules: FunSearch",
+  "project": "funsearch",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Small gains over best known bounds and standard packing rules",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google DeepMind with a mathematician at the University of Wisconsin–Madison.",
+  "in_short": "A Google DeepMind system that has a language model write programs found better answers to a long-studied math puzzle, in computer tests. It also found packing rules that waste fewer bins than standard methods.",
+  "impact": "On the Nature paper, FunSearch found a cap set of 512 vectors in 8 dimensions, larger than previously known. It raised the best lower bound on cap set capacity from 2.2180 to 2.2202. In bin packing tests, its rule left fewer excess bins than best fit: 5.30% against 5.81% on OR1, 0.68% against 3.98% on Weibull 5k.",
+  "caveats": "Results on math problems and benchmark sets, not a system in use. The gains are small steps beyond the best known bounds. The bin savings are in excess bins, a small share of all bins used. All figures come from the builders' paper.",
+  "in_detail": "FunSearch pairs a pretrained language model with an automatic evaluator in an evolutionary loop, keeping and recombining the best-scoring programs. It searched for programs that build cap sets and admissible sets, and for online bin packing heuristics. Results were compared with the best known constructions and with first fit and best fit heuristics on OR and Weibull benchmark sets.",
+  "sources": [
+    {
+      "title": "Mathematical discoveries from program search with large language models (Nature, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10794145",
+      "kind": "primary"
+    },
+    {
+      "title": "FunSearch: making new discoveries in mathematical sciences using large language models (Google DeepMind)",
+      "url": "https://deepmind.google/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models/",
+      "kind": "primary"
+    }
+  ]
+}

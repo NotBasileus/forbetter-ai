@@ -18,23 +18,25 @@ Run `python3 tools/search_plan.py` for tonight's searches. It lists every search
 - For searches in other languages, read the results in that language and apply the same bar.
 - If a search returns nothing useful, you may reword it once; log the new wording under the same id.
 - Read the launch page of any big release from a major AI company for a benefit it mentions only in passing, such as accessibility.
+- The plan is a floor, not the whole search. For each category, also write 3 to 5 searches of your own in plain words, drawn from what tonight's news is talking about (a story you saw, a place, a kind of tool, the people affected), with no organization names or study terms needed. Log them with ids `free-<category>-<n>`, for example `free-education-2`.
+- Cast a wide net: anything publicly reported where AI produced a concrete result is a candidate, whatever the outlet or the strength of the evidence. Weak evidence lowers the ratings; it is not a reason to leave something out (`CLAUDE.md`, "What qualifies").
 - Follow promising links you meet along the way (a related result, a source an article cites). Log what you find that way with `found_by` set to `followed`.
 
 ## 3. Choose
 
-Keep what qualifies under `CLAUDE.md` ("What qualifies", "What counts as a result" and "Outcomes"). Look for setbacks too: failed or null trials, withdrawn or reversed rollouts, and harm found in use, for projects on the site or widely used or promoted. A journal paper for a preprint, or any other change of status, is covered by "Dates and status changes", which may mean two entries.
+Keep what qualifies under `CLAUDE.md` ("What qualifies", "What counts as a result" and "Outcomes"). Look for setbacks too: failed or null trials, withdrawn or reversed rollouts, and harm found in use, for any AI tool or kind of tool people use or are urged to use. A journal paper for a preprint, or any other change of status, is covered by "Dates and status changes", which may mean two entries.
 
 There is no quota and no cap. Zero entries is a normal outcome on a quiet night, and dozens is normal on a busy one. Never lower the bar to add something, and never drop a qualifying result to keep the count down. If you run short of time or room before writing them all, add each unfinished one to `data/leads.json` as `{title, date, url, category, why}` and commit that file with the entries.
 
 ## 4. Verify and write
 
-For each item: check whether the result first appeared earlier (a preprint or announcement) and date it by that first appearance. Open the primary source and, when one exists, an independent report. Every number must appear on a page you opened. Then write the entry as `data/entries/<id>.json` with `added` set to today, following `CLAUDE.md` for the fields, the outcome, the three ratings and the method. Reuse the existing project when there is one; otherwise create `data/projects/<id>.json` first. If a setback ends or pauses a project, update that project's status, date and note.
+For each item: check whether the result first appeared earlier (a preprint or announcement) and date it by that first appearance. Open the primary source and, when one exists, an independent report, starting from summaries as `CLAUDE.md` "Verification and sourcing" says. Every number must appear on a page you opened. Then write the entry as `data/entries/<id>.json` with `added` set to today, following `CLAUDE.md` for the fields, the outcome, the three ratings and the method. Reuse the existing project when there is one; otherwise create `data/projects/<id>.json` first. If a setback ends or pauses a project, update that project's status, date and note.
 
 Before committing, reread each new entry against its sources once: numbers, names, dates, and whether the outcome and ratings follow the rubric. Then follow `CLAUDE.md` "Consistency": compare each new entry with one or two similar entries already on the site, and if you rated it differently, make sure the evidence differs.
 
 ## 5. Log the night
 
-Write `data/search_log/YYYY-MM-DD.json` in the format at the top of `tools/search_stats.py`. It is the only record of what you considered, so it carries both:
+Write `data/search_log/YYYY-MM-DD.json` in the format at the top of `tools/search_stats.py`. It is the only record of what you considered. Set `model` to the model you ran on, and record both:
 
 - each search run: its `id`, the `query` as sent, and the number of `results`;
 - each candidate item (anything you opened, or whose search result described an AI result in one of the categories): its `title`, `url`, `date` (when the news first became public), `category`, `found_by` (the ids of every search that surfaced it tonight, or `lead` or `followed`) and its `outcome`: `entry`, `lead` (qualifies, carried over), `skipped` (left out) or `on-site` (already an entry). Add `entry_id` for `entry` and `on-site`, and for `skipped` a one-line `reason` naming the rule it failed, for example "usage counts only", "launch with nothing measured" or "could not verify the figures".
@@ -49,4 +51,4 @@ Search results that are plainly off-topic need no record. Then run `python3 tool
 
 ## 7. Report
 
-Finish with a short message: how many searches ran, how many entries were added, and for each its title, outcome and three ratings. Name any entry rated differently from similar entries already on the site, and why. Then list every result left out tonight, one line each: its title and the reason you logged. If none were added, say so in one line before that list.
+Finish with a short message: the model you ran on, how many searches ran, how many entries were added, and for each its title, outcome and three ratings. Name any entry rated differently from similar entries already on the site, and why. Then list every result left out tonight, one line each: its title and the reason you logged. Decide close calls yourself as `CLAUDE.md` "Consistency" says; list a question only when no rule covers the case, with the gap and the call you made. If none were added, say so in one line before that list.

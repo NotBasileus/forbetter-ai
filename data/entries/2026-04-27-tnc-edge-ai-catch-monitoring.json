@@ -1,0 +1,33 @@
+{
+  "id": "2026-04-27-tnc-edge-ai-catch-monitoring",
+  "date": "2026-04-27",
+  "added": "2026-12-18",
+  "title": "Onboard AI counts fishing-boat catch within 6% of experts: The Nature Conservancy",
+  "project": "tnc-edge-ai-monitoring",
+  "category": "nature",
+  "regions": [
+    "Eastern Tropical Pacific"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy against expert reviewers; no baseline for the gain",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The Nature Conservancy with Tryolabs, which built the system.",
+  "in_short": "Cameras on fishing boats record the catch, but people take a long time to review the footage. A system released openly by The Nature Conservancy counts the catch on the boat itself, and its counts came within 6% of expert reviewers.",
+  "impact": "The partners report a 6% catch count error against expert reviewers, after about three years of prototyping in the Eastern Tropical Pacific. They say review that took months now takes minutes, without measured figures (TNC release).",
+  "caveats": "The release does not describe the test, its sample or the reviewers, and the figure comes from the system's builders. The review-time claim is not measured. Whether it changes fishing practices or bycatch was not measured. Use in the Western and Central Pacific is planned, not yet reported.",
+  "in_detail": "The system runs detection and counting models on electronic monitoring hardware aboard longline vessels, so catch can be checked close to real time rather than after footage is shipped ashore. The release makes the whole pipeline open source. Accuracy is stated as catch count error against human expert review.",
+  "sources": [
+    {
+      "title": "TNC launches edge AI reports (The Nature Conservancy)",
+      "url": "https://www.nature.org/en-us/newsroom/tnc-launches-edge-ai-reports/",
+      "kind": "primary"
+    }
+  ]
+}

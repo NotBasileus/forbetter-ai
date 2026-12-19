@@ -1,0 +1,33 @@
+{
+  "id": "2024-02-01-qure-ai-tb-screening-philippines",
+  "date": "2024-02-01",
+  "added": "2026-12-19",
+  "title": "AI X-ray reading finds more confirmed TB than human readers in the Philippines: Qure.ai",
+  "project": "qure-ai-tb-screening-philippines",
+  "category": "health",
+  "regions": [
+    "Philippines"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Confirmed TB yield 3.8% against 2.4% with human readers",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers including Irene Nampewo, Proochista Ariana, Shibu Vijayan and Bruno Holthof, published on Qure.ai's site.",
+  "in_short": "In tuberculosis screening in the Philippines, people whose chest X-rays were read by AI were more likely to go on to testing and to be confirmed with TB than those read by people.",
+  "impact": "Per the study summary on Qure.ai's site, presumptive TB was flagged in 11.2% of people with AI and 11.3% with human readers. 83.4% of AI-flagged people went on to GeneXpert testing, against 56.7%. Confirmed TB was 3.8% with AI and 2.4% with human readers, and the number needed to screen fell from 41.5 to 26.3.",
+  "caveats": "Hosted by the AI's maker, with no journal named and no statement of the authors' independence. The case counts and percentages do not line up clearly between groups. Much of the gain comes from fewer people dropping out before testing (16.6% against 43.1%), which may reflect how each arm was run, not only the reading.",
+  "in_detail": "The study compared screening with AI chest X-ray reading against screening read by humans, following people through to confirmatory molecular testing. It reported diagnostic yield, dropout and number needed to screen. The authors recommended further cost-effectiveness studies.",
+  "sources": [
+    {
+      "title": "AI chest X-ray screening can outperform human readers in the Philippines (Qure.ai)",
+      "url": "https://qure.ai/evidence/AI%20chest%20X-ray%20screening%20can%20outperform%20human%20readers%20in%20the%20Philippines",
+      "kind": "primary"
+    }
+  ]
+}

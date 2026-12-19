@@ -1,0 +1,44 @@
+{
+  "id": "2025-09-17-ai-managed-ev-charging-peak-cut",
+  "date": "2025-09-17",
+  "added": "2026-12-18",
+  "title": "AI-managed EV charging cuts household peak demand 42% in a field trial: Octopus",
+  "project": "intelligent-octopus-go",
+  "category": "energy",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "research institute",
+    "company",
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Peak-hour demand cut 42% versus households not on the tariff",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Centre for Net Zero, the research institute founded by Octopus Energy, with economists from Columbia University and others, studying Octopus's AI-managed charging tariff.",
+  "in_short": "Households whose electric car charging was scheduled by an AI tariff used much less power at peak times, moving it to cheaper, cleaner hours. Most never overrode the system and stayed on the tariff for the year.",
+  "impact": "In a field experiment over more than a year, the AI-managed tariff cut household electricity demand in peak hours by 42%, and all shifted demand moved off-peak. The AI managed 97.7% of the households' electricity use, more than half never used manual overrides, and 85% who switched stayed for the 12-month trial (on the Centre for Net Zero findings as reported, and the NBER abstract).",
+  "caveats": "Measured by a research institute founded by the tariff's provider, so self-reported. Households were randomly offered incentives to sign up, not randomly assigned to the tariff. Bill savings were given only as an upper figure, and emissions cuts were not measured in the sources opened. Results are from Great Britain.",
+  "in_detail": "This natural field experiment randomized financial incentives to enrol in Intelligent Octopus Go among households not previously on smart tariffs. Charging followed real-time wholesale and ancillary-market prices within drivers' charge and departure limits. The working paper also finds experimental estimates differ from difference-in-differences estimates, and similar charging behaviour in the US, Germany and Spain.",
+  "sources": [
+    {
+      "title": "AI in Charge: Large-Scale Experimental Evidence on Electric Vehicle Charging Demand (NBER Working Paper 34709)",
+      "url": "https://www.nber.org/papers/w34709",
+      "kind": "primary"
+    },
+    {
+      "title": "AI in Charge lecture, Becker Friedman Institute, 13 November 2025",
+      "url": "https://bfi.uchicago.edu/?p=65605",
+      "kind": "primary"
+    },
+    {
+      "title": "AI-managed EV charging could save £650 on bills (Transport + Energy)",
+      "url": "https://transportandenergy.com/2025/09/17/ai-managed-ev-charging-could-save-650-on-bills/",
+      "kind": "independent"
+    }
+  ]
+}

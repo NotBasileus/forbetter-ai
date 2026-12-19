@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-06-smartberry-strawberry-nigeria",
+  "date": "2026-11-06",
+  "added": "2026-12-18",
+  "title": "AI and sensors raised strawberry yields and fruit quality on a Nigerian farm: SmartBerry",
+  "project": "smartberry",
+  "category": "food-water",
+  "regions": [
+    "Nigeria"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Market-grade fruit rose from about 70% to 88%",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Nottingham Trent University with Ashley's Strawberry Farms and Covenant University, funded by Innovate UK.",
+  "in_short": "On a strawberry farm in Nigeria, an AI and sensor system was followed by bigger harvests, less waste and more fruit good enough to sell, the university reports.",
+  "impact": "The university reports strawberry yield up 40%, post-harvest waste down 15%, and market-grade fruit up from about 70% to 88%. The farm's turnover rose from about £18,000 to £32,000.",
+  "caveats": "Reported only by the university that built the system, for one partner farm. The page does not give the comparison period or how the figures were measured, so other changes may explain part of the gain. Turnover also reflects prices and sales, not only the AI.",
+  "in_detail": "SmartBerry combines field sensors, edge computing and AI models to guide strawberry growing, part of Nottingham Trent's ENVIROBRAIN programme. The figures appear to compare the farm before and after the system, but the source does not set out the design. Its final report was graded Outstanding by the funder.",
+  "sources": [
+    {
+      "title": "AI helping farmers (Nottingham Trent University)",
+      "url": "https://www.ntu.ac.uk/about-us/news/news-articles/2026/10/ai-helping-farmers",
+      "kind": "primary"
+    }
+  ]
+}

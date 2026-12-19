@@ -1,0 +1,43 @@
+{
+  "id": "2026-09-08-oecd-pisa-2025-student-ai-use",
+  "date": "2026-09-08",
+  "added": "2026-12-19",
+  "title": "Daily AI users scored lower in science, moderate users higher: OECD PISA 2025",
+  "project": "chatgpt-student-homework",
+  "category": "education",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "intergovernmental"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Daily users 28 points below non-users; gap under a tenth",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "The OECD, in its PISA 2025 results for 15-year-olds.",
+  "in_short": "In the world's largest school test, 15-year-olds who used AI chatbots for schoolwork almost daily scored lower in science than those who rarely did. Those who used it about weekly, especially to learn, did as well or better.",
+  "impact": "Across more than 760,000 students in 91 countries, those who used AI daily or almost daily to draft writing assignments averaged 481 in science, against 509 for those who never or almost never did, after adjusting for socio-economic status. Daily users regularly asked in class to assess AI answers scored 13 points higher. Weekly users outscored daily and rare users (Bloomberg coverage; the OECD chapter would not open).",
+  "caveats": "A snapshot of students' own reports of AI use, not a trial: the OECD says the links may reflect who uses AI and how, not harm from AI itself. Figures come from news coverage. Tools are not named. Gains for weekly users vary by task; on some they only matched non-users.",
+  "in_detail": "PISA 2025 asked students how often they used AI for school tasks such as drafting writing, early research on a topic and summarising reading, and compared science scores by frequency with adjustment for family background. About one in five used AI almost daily, and 14% never or almost never. The pattern is an association across countries, not a measured effect of a tool.",
+  "updates": "2026-08-18-common-sense-teens-ai-schoolwork",
+  "sources": [
+    {
+      "title": "PISA 2025 Results (Volume I) (OECD)",
+      "url": "https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en",
+      "kind": "primary"
+    },
+    {
+      "title": "School students who use AI get worse test scores, OECD warns (Bloomberg, via The Star)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/09/09/school-students-who-use-ai-get-worse-test-scores-oecd-warns",
+      "kind": "independent"
+    },
+    {
+      "title": "PISA 2025: student AI use and test scores, moderate versus daily users (Fortune)",
+      "url": "https://fortune.com/2026/09/11/students-ai-school-test-scores-moderate-use-vs-daily-users/?rand=8593",
+      "kind": "independent"
+    }
+  ]
+}

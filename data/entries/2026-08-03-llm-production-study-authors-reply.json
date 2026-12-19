@@ -1,0 +1,33 @@
+{
+  "id": "2026-08-03-llm-production-study-authors-reply",
+  "date": "2026-08-03",
+  "added": "2026-12-19",
+  "title": "Study authors say AI-writing paper boost survives critique, at a smaller size: Cornell",
+  "project": "llm-scientific-production-study",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "About 17% to 25% more output; smaller than first reported",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The original study's authors, led from Cornell University.",
+  "in_short": "Answering a critique, the study's authors re-ran their analysis with tighter checks. Scientists flagged as using AI writing tools still posted more papers, though by less than first reported. The authors say this is a link, not proof that AI caused it.",
+  "impact": "In the authors' arXiv reply, adopters posted about 17.3% more from January to June 2024 than in those months of 2022, at the looser cutoff. At the stricter cutoff it was 25.1% higher. A pre-ChatGPT placebo gave about -0.9% and 0.0%. Against random flags at the detector's own rate, the excess after adoption was 0.119 log points.",
+  "caveats": "Reported by the original authors, not peer reviewed at this stage. They accept that the critique's timing artifact exists but argue it is small. They say the results are associations, not causal effects, since adoption was not random. Their claim is about direction more than size. The reply covers output only, not journal acceptance.",
+  "in_detail": "The reply tests the critique with rate-matched placebo flags and a calendar before-and-after comparison. It adds a conservative control group in a pooled difference-in-differences, which gives 0.068 log points. It also uses an intensity specification with lagged detector scores and a rank-based flagging rule.",
+  "updates": "2026-05-18-llm-production-study-placebo-critique",
+  "sources": [
+    {
+      "title": "A robust association between LLM use and scientific productivity: Assessing stopping-time selection (arXiv 2607.28968)",
+      "url": "https://arxiv.org/pdf/2607.28968",
+      "kind": "primary"
+    }
+  ]
+}

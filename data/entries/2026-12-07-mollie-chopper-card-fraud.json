@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-07-mollie-chopper-card-fraud",
+  "date": "2026-12-07",
+  "added": "2026-12-18",
+  "title": "AI model catches 27% more card fraud than standard models in tests: Mollie Chopper",
+  "project": "mollie-chopper",
+  "category": "safety",
+  "regions": [
+    "Europe"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "27% more fraud caught than tuned LightGBM at equal false alarms",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Mollie, a European payments company, and NVIDIA.",
+  "in_short": "Tested on a month of past card payments, a new AI model caught more fraud than the standard approach without blocking more honest buyers. It is not yet in live use.",
+  "impact": "On a held-out month of about 5 million Mollie card payments (July 2026), Chopper's recall at a 1% false-positive rate was 27.2% higher than a LightGBM model given more than 300 engineered features over the same payment sequences. Its PR-AUC was 105.2% higher. Results are averages over five training runs; absolute rates are withheld as commercially sensitive.",
+  "caveats": "Measured offline on Mollie's own past payments, in a preprint by Mollie and NVIDIA, with no outside check. The paper does not say whether the LightGBM baseline is Mollie's production model. Chopper is not yet deployed, so effects on fraud losses or on wrongly declined customers are not shown.",
+  "in_detail": "Chopper has 6.2 million parameters and reads up to 512 consecutive payments at a merchant's checkout, so it can spot patterns such as card-testing bursts across many cards. It is pre-trained by masking patches of the payment grid, then fine-tuned on scarce fraud labels. Training used payments from February 2024 to May 2026, with June 2026 for validation.",
+  "sources": [
+    {
+      "title": "Chopper: A Merchant-Level Payment Transformer for Credit Card Fraud Detection (arXiv)",
+      "url": "https://arxiv.org/pdf/2612.06476",
+      "kind": "primary"
+    },
+    {
+      "title": "Mollie and NVIDIA unveil Chopper, an AI model for card fraud (The Paypers)",
+      "url": "https://thepaypers.com/fraud-and-fincrime/news/mollie-and-nvidia-unveil-chopper-an-ai-model-for-card-fraud",
+      "kind": "independent"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Date changed from December 3 to December 7, the preprint's first submission date on arXiv; the id changed with it (was 2026-12-03-mollie-chopper-card-fraud)."
+    }
+  ]
+}

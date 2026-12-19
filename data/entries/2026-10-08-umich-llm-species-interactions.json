@@ -1,0 +1,37 @@
+{
+  "id": "2026-10-08-umich-llm-species-interactions",
+  "date": "2026-10-08",
+  "added": "2026-12-18",
+  "title": "AI sorts birdwatchers' notes for wildlife interactions, but misses a quarter: U. Michigan",
+  "project": "umich-llm-species-interactions",
+  "category": "nature",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "About 80 times faster than a student, but less complete",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University of Michigan researchers, using Anthropic's Claude and OpenAI's ChatGPT.",
+  "in_short": "On past records, AI chatbots sorted birdwatchers' notes for descriptions of animals and plants interacting in minutes instead of hours. They got about four in five right and missed nearly a quarter of known cases.",
+  "impact": "On a sample of nearly 500 eBird comments, Claude did in six minutes what took an undergraduate eight hours (University of Michigan release). In a 485-comment test the AI classified about four in five correctly and missed nearly a quarter of known interaction comments; across more than 18 million Michigan eBird records it flagged 29,345 comments. In butterfly records it found 299 interaction comments and 21 plant groups missing from an existing database (Earth.com report).",
+  "caveats": "A method study on past records, not a conservation outcome. The student's labels are the reference, so the AI's misses are counted against a single human sorter. Tests covered one US state for birds and one butterfly species. A recorded flower visit does not prove pollination.",
+  "in_detail": "Large language models screened free-text comments attached to citizen-science observations on eBird and GBIF for mentions of species interactions such as feeding or flower visits. Accuracy was checked against a hand-sorted sample of 485 comments. Published in PNAS on 8 October 2026.",
+  "sources": [
+    {
+      "title": "How nature lovers can aid ecology with an assist from AI (University of Michigan, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1147174",
+      "kind": "primary"
+    },
+    {
+      "title": "AI reveals hidden wildlife relationships in millions of birdwatching records (Earth.com)",
+      "url": "https://www.earth.com/science/ai-reveals-hidden-wildlife-relationships-in-millions-of-birdwatching-records/",
+      "kind": "independent"
+    }
+  ]
+}

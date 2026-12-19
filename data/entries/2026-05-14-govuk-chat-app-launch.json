@@ -1,0 +1,39 @@
+{
+  "id": "2026-05-14-govuk-chat-app-launch",
+  "date": "2026-05-14",
+  "added": "2026-12-18",
+  "title": "AI assistant answering questions from official guidance opens to app users: GOV.UK Chat",
+  "project": "govuk-chat",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Usage counts only; no accuracy or outcome figures",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The UK Government Digital Service, which runs GOV.UK.",
+  "in_short": "People in the UK can now ask questions about government services in plain language in the GOV.UK app and get answers drawn from official guidance. So far only usage has been reported.",
+  "impact": "Since a soft launch on 26 March 2026, more than 7,800 people had used GOV.UK Chat and asked more than 15,000 questions by its official launch on 14 May (Government Digital Service blog).",
+  "caveats": "Counts of use only: the launch post gives no accuracy, error or satisfaction figures and does not say whether people got correct answers or reached services faster. Available only in the smartphone app in the UK. Reported by the team that runs it.",
+  "in_detail": "An AI assistant that answers from official GOV.UK information, launched in the GOV.UK app after a pilot and a soft launch. The team says performance matched the pilot but gives no figures in the launch post. A web version has not yet been offered.",
+  "sources": [
+    {
+      "title": "GOV.UK Chat launches (Government Digital Service blog)",
+      "url": "https://gds.blog.gov.uk/2026/05/14/gov-uk-chat-launches/",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2026-03-16-govuk-chat-pilot-findings",
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Linked to the earlier entry on the March 2026 pilot findings, added after this one."
+    }
+  ]
+}

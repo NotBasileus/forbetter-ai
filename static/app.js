@@ -12,8 +12,24 @@
   // pq: typed part of a project name, used until a project is picked from the list.
   const KEYS = [...Object.keys(FIELDS), 'pq', 'from', 'to', 'q'];
   const HIDDEN = ['project', 'pq', 'ev', 'region', 'org', 'meth']; // filters under "More filters"
+  // Fields that take several values at once: an entry matches when it has any of the picked values.
+  // Their state is an array; the URL repeats the key (?sig=major&sig=moderate). The project stays single.
+  const MULTI = ['cat', 'm', 'sig', 'ev', 'meth', 'outcome', 'region', 'org'];
+  const isMulti = (k) => MULTI.includes(k);
+  // The line at the top can show any of these fields; each stop filters by its value. Maturity is the default.
+  // tax: the taxonomy list; what: the word for its values in the note under the line.
+  const LINE = {
+    m: { tax: 'maturity', name: 'maturity', what: 'stages' },
+    cat: { tax: 'categories', name: 'category', what: 'categories' },
+    sig: { tax: 'significance', name: 'significance', what: 'levels of significance' },
+    outcome: { tax: 'outcomes', name: 'outcome', what: 'outcomes' },
+    ev: { tax: 'evidence', name: 'evidence', what: 'kinds of evidence' },
+    meth: { tax: 'methods', name: 'method', what: 'methods' },
+  };
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Phones: Impact and Caveats fold behind a control on each card, and the filter fields behind a Filters button.
+  const narrowMQ = window.matchMedia ? matchMedia('(max-width: 640px)') : { matches: false, addEventListener() {} };
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const pad = (n) => String(n).padStart(2, '0');
   const niceDate = (d) => { const [y, m, day] = d.split('-').map(Number); return `${MONTHS[m - 1]} ${day}, ${y}`; };
@@ -25,7 +41,9 @@
   const fold = (s) => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   const words = (s) => fold(s).split(/\s+/).filter(Boolean);
   const byId = (arr) => Object.fromEntries(arr.map((x) => [x.id, x]));
-  const blank = () => Object.fromEntries(KEYS.map((k) => [k, '']));
+  const blank = () => Object.fromEntries(KEYS.map((k) => [k, isMulti(k) ? [] : '']));
+  const on = (k) => (isMulti(k) ? st[k].length > 0 : !!(st[k] && st[k].trim()));
+  const has = (k, v) => (isMulti(k) ? st[k].includes(v) : st[k] === v);
   const fmt = (n) => n.toLocaleString('en-US');
   // Date filters hold a month (YYYY-MM) or a day (YYYY-MM-DD); entries are compared by day.
   const lo = (v) => (v.length === 7 ? `${v}-01` : v);
@@ -34,18 +52,27 @@
   let all = [], tax = null, projects = {}, T = {}, shown = PAGE, months = [], years = [], later = {}, st = blank();
   let moreClosedByUser = false;
   let view = ''; // '' = every result, 'projects' = one per project
+  let lineF = 'm'; // the field the line at the top shows (URL: line=cat and so on)
   let top = {}, ptotal = {}; // per project: furthest maturity id, number of results
 
   const readURL = () => {
     const p = new URLSearchParams(location.search);
-    for (const k of KEYS) if (p.has(k)) st[k] = p.get(k);
+    for (const k of KEYS) {
+      if (!p.has(k)) continue;
+      st[k] = isMulti(k) ? [...new Set(p.getAll(k).filter(Boolean))] : p.get(k);
+    }
     view = p.get('view') === 'projects' ? 'projects' : '';
+    lineF = LINE[p.get('line')] ? p.get('line') : 'm';
   };
   const writeURL = () => {
     try {
       const p = new URLSearchParams();
-      for (const k of KEYS) if (st[k]) p.set(k, st[k]);
+      for (const k of KEYS) {
+        if (isMulti(k)) for (const v of st[k]) p.append(k, v);
+        else if (st[k]) p.set(k, st[k]);
+      }
       if (view) p.set('view', view);
+      if (lineF !== 'm') p.set('line', lineF);
       const qs = p.toString();
       history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
     } catch (e) { /* some framed previews refuse; filters still work */ }
@@ -55,9 +82,9 @@
   // skipM leaves out the maturity filter too, for the project view, which applies it per project.
   const match = (e, skip, skipM = false) => {
     for (const f in FIELDS) {
-      if (f === skip || (skipM && f === 'm') || !st[f]) continue;
+      if (f === skip || (skipM && f === 'm') || !on(f)) continue;
       const v = e[FIELDS[f]];
-      if (Array.isArray(v) ? !v.includes(st[f]) : v !== st[f]) return false;
+      if (Array.isArray(v) ? !v.some((x) => has(f, x)) : !has(f, v)) return false;
     }
     if (skip !== 'project' && !st.project && st.pq.trim()) {
       const name = projects[e.project]?._f || e.project;
@@ -80,7 +107,7 @@
     const g = new Map();
     for (const e of all) {
       if (!match(e, skip, true)) continue;
-      if (skip !== 'm' && st.m && top[e.project] !== st.m) continue;
+      if (skip !== 'm' && st.m.length && !st.m.includes(top[e.project])) continue;
       if (!g.has(e.project)) g.set(e.project, []);
       g.get(e.project).push(e);
     }
@@ -136,7 +163,8 @@
       + `<p class="meta">${flink('cat', c.id, esc(c.name), 'cat')}${flink('project', p.id, esc(p.name), 'proj')}<time datetime="${esc(e.date)}">${niceDate(e.date)}</time></p>`
       + `<h2><a href="entry/${esc(e.id)}.html">${esc(e.title)}</a></h2>${ratingRow(e)}${perProject ? projectLine(p) : ''}`
       + `<p class="short">${esc(e.in_short)}</p>`
-      + `<dl class="facts"><dt>Impact</dt><dd>${esc(e.impact)}</dd><dt>Caveats</dt><dd>${esc(e.caveats)}</dd></dl>`
+      + `<details class="fold"${narrowMQ.matches ? '' : ' open'}><summary>Impact and caveats</summary>`
+      + `<dl class="facts"><dt>Impact</dt><dd>${esc(e.impact)}</dd><dt>Caveats</dt><dd>${esc(e.caveats)}</dd></dl></details>`
       + laterLines(e)
       + `<p class="foot-row"><a class="more" href="entry/${esc(e.id)}.html">Details and ${n} source${n !== 1 ? 's' : ''}</a>`
       + `${methodNote(e)}<span class="where">${e.regions.map((r) => flink('region', r, esc(r))).join(' ')}</span></p></article></li>`;
@@ -177,35 +205,51 @@
   }[k]());
 
   // ---- parts of the page that follow the filters
+  // The button shows what is picked: "All", one or two names, or the first and how many more.
+  const pickedText = (box) => {
+    const names = st[box.dataset.f].map((v) => {
+      const cb = [...box.querySelectorAll('input[type=checkbox]')].find((x) => x.value === v);
+      return cb ? cb.closest('.opt').querySelector('.nm').textContent : v;
+    });
+    if (!names.length) return 'All';
+    return names.length <= 2 ? names.join(', ') : `${names[0]} and ${names.length - 1} more`;
+  };
+  // How many results (or projects, in the project view) have each value of field f, under every other filter.
+  const countsFor = (f) => {
+    const counts = {};
+    const add = (x) => { counts[x] = (counts[x] || 0) + 1; };
+    if (byProject()) {
+      // count projects, each once per value it has; maturity counts the furthest stage only
+      for (const [pid, rows] of grouped(f)) {
+        if (f === 'm') { add(top[pid]); continue; }
+        const seen = new Set();
+        for (const e of rows) { const v = e[FIELDS[f]]; for (const x of Array.isArray(v) ? v : [v]) seen.add(x); }
+        seen.forEach(add);
+      }
+    } else {
+      for (const e of all) {
+        if (!match(e, f)) continue;
+        const v = e[FIELDS[f]];
+        for (const x of Array.isArray(v) ? v : [v]) add(x);
+      }
+    }
+    return counts;
+  };
   const updateSelects = () => {
-    for (const sel of $$('select[data-f]')) {
-      const f = sel.dataset.f;
-      const counts = {};
-      const add = (x) => { counts[x] = (counts[x] || 0) + 1; };
-      if (byProject()) {
-        // count projects, each once per value it has
-        for (const [pid, rows] of grouped(f)) {
-          if (f === 'm') { add(top[pid]); continue; }
-          const seen = new Set();
-          for (const e of rows) { const v = e[FIELDS[f]]; for (const x of Array.isArray(v) ? v : [v]) seen.add(x); }
-          seen.forEach(add);
-        }
-      } else {
-        for (const e of all) {
-          if (!match(e, f)) continue;
-          const v = e[FIELDS[f]];
-          for (const x of Array.isArray(v) ? v : [v]) add(x);
-        }
+    for (const box of $$('.multi[data-f]')) {
+      const f = box.dataset.f;
+      const counts = countsFor(f);
+      for (const cb of box.querySelectorAll('input[type=checkbox]')) {
+        const n = counts[cb.value] || 0;
+        const opt = cb.closest('.opt');
+        cb.checked = st[f].includes(cb.value);
+        cb.disabled = n === 0 && !cb.checked;
+        opt.querySelector('.c').textContent = fmt(n);
+        opt.classList.toggle('zero', cb.disabled);
       }
-      for (const opt of sel.options) {
-        if (!opt.value) continue;
-        if (!opt.dataset.name) opt.dataset.name = opt.textContent;
-        const n = counts[opt.value] || 0;
-        opt.textContent = `${opt.dataset.name} (${fmt(n)})`;
-        opt.disabled = n === 0 && opt.value !== st[f];
-      }
-      sel.value = st[f];
-      sel.classList.toggle('set', !!st[f]);
+      box.querySelector(`#${f}-val`).textContent = pickedText(box);
+      box.querySelector('.pick').classList.toggle('set', on(f));
+      box.querySelector('.opts-clear').hidden = !on(f);
     }
   };
 
@@ -220,43 +264,79 @@
     $('#to-m').value = st.to ? st.to.slice(5, 7) : '';
   };
 
+  // The line's stops for the field it shows. Rebuilt only when the field changes, so a stop keeps focus after a click.
+  // Columns: as even as possible, at most 6 a row on wide screens and 4 on phones (set in style.css).
+  let lineShown = 'm';
+  const renderLine = () => {
+    const line = $('#line');
+    if (lineShown !== lineF) {
+      let vals = tax[LINE[lineF].tax] || [];
+      // Categories have no order of their own: most results first, by the whole collection so stops stay put while filtering.
+      if (lineF === 'cat') {
+        const n = {};
+        for (const e of all) n[e.category] = (n[e.category] || 0) + 1;
+        vals = vals.map((v, i) => [v, i]).sort((a, b) => (n[b[0].id] || 0) - (n[a[0].id] || 0) || a[1] - b[1]).map(([v]) => v);
+      }
+      line.innerHTML = '<span class="bend" aria-hidden="true"></span>' + vals.map((v) =>
+        `<button class="stop${lineF === 'outcome' ? ` o-${esc(v.id)}` : ''}" type="button" data-v="${esc(v.id)}" aria-pressed="false" id="stop-${esc(v.id)}">`
+        + `<span class="dot" aria-hidden="true"></span><span class="n">0</span>`
+        + `<span class="nm">${esc(v.name)}</span><span class="mn">${esc(v.meaning || v.covers || '')}</span></button>`).join('');
+      const n = vals.length;
+      line.style.setProperty('--cols', String(Math.ceil(n / Math.ceil(n / 6))));
+      // phones: categories have long names, so 3 a row keeps them whole
+      const narrow = lineF === 'cat' ? 3 : 4;
+      line.style.setProperty('--cols-narrow', String(Math.ceil(n / Math.ceil(n / narrow))));
+      line.dataset.f = lineF;
+      lineShown = lineF;
+    }
+    line.setAttribute('aria-label', `Filter by ${LINE[lineF].name}`);
+    for (const b of $$('#lineby .chip')) b.setAttribute('aria-pressed', String(b.dataset.line === lineF));
+  };
   const updateStops = () => {
-    const counts = {};
-    if (byProject()) for (const pid of grouped('m').keys()) counts[top[pid]] = (counts[top[pid]] || 0) + 1;
-    else for (const e of all) if (match(e, 'm')) counts[e.maturity] = (counts[e.maturity] || 0) + 1;
+    renderLine();
+    const f = lineF, counts = countsFor(f);
     for (const s of $$('.stop')) {
-      const n = counts[s.dataset.m] || 0;
+      const n = counts[s.dataset.v] || 0;
       s.querySelector('.n').textContent = fmt(n);
       s.classList.toggle('zero', n === 0);
-      s.setAttribute('aria-pressed', String(st.m === s.dataset.m));
+      s.setAttribute('aria-pressed', String(st[f].includes(s.dataset.v)));
     }
-    $('.line').classList.toggle('filtered', !!st.m);
-    $('#line-note').textContent = byProject()
-      ? 'The line counts each project once, at the furthest stage it has reached. Pick a stop to see only those projects.'
-      : 'Pick a stop on the line to see only results at that stage.';
+    $('#line').classList.toggle('filtered', st[f].length > 0);
+    const what = LINE[f].what;
+    $('#line-note').textContent = !byProject()
+      ? 'Pick one or more stops to filter.'
+      : f === 'm'
+        ? 'Each project counts once, at its furthest stage. Pick one or more stops to filter.'
+        : `Each project counts once for each of its ${what}. Pick one or more stops to filter.`;
   };
 
   const updateViews = () => {
     for (const b of $$('#views .chip')) b.setAttribute('aria-pressed', String(b.dataset.view === view));
   };
 
+  // Active filters as [key, value] pairs: one pill for each picked value.
   const activeKeys = () => {
-    const keys = KEYS.filter((k) => k !== 'from' && k !== 'to' && st[k] && st[k].trim() && !(k === 'pq' && st.project));
-    if (st.from || st.to) keys.splice(keys.indexOf('q') >= 0 ? keys.indexOf('q') : keys.length, 0, 'dates');
-    return keys;
+    const out = [];
+    for (const k of KEYS) {
+      if (k === 'from' || k === 'to' || k === 'q' || !on(k) || (k === 'pq' && st.project)) continue;
+      if (isMulti(k)) for (const v of st[k]) out.push([k, v]); else out.push([k, st[k]]);
+    }
+    if (st.from || st.to) out.push(['dates', '']);
+    if (on('q')) out.push(['q', st.q]);
+    return out;
   };
 
   const updateActive = () => {
     const act = activeKeys();
-    $('#active').innerHTML = act.map((k) => {
-      const t = esc(label(k, st[k]));
-      return `<button type="button" class="pill" data-k="${k}" aria-label="Remove filter ${t}">${t}<span aria-hidden="true">×</span></button>`;
+    $('#active').innerHTML = act.map(([k, v]) => {
+      const t = esc(label(k, v));
+      return `<button type="button" class="pill" data-k="${k}" data-v="${esc(v)}" aria-label="Remove filter ${t}">${t}<span aria-hidden="true">×</span></button>`;
     }).join('');
     return act.length;
   };
 
   const updateMore = () => {
-    const n = HIDDEN.filter((k) => st[k] && st[k].trim() && !(k === 'pq' && st.project)).length;
+    const n = HIDDEN.filter((k) => on(k) && !(k === 'pq' && st.project)).length;
     const panel = $('#more-filters'), btn = $('#more-toggle');
     if (n && panel.hidden && !moreClosedByUser) { panel.hidden = false; }
     btn.setAttribute('aria-expanded', String(!panel.hidden));
@@ -336,33 +416,60 @@
   };
   const drawChart = () => {
     if (!svg || !months.length) return;
-    const W = svg.clientWidth || 600, H = 150, top = 6, bottom = 22;
-    const up = {}, down = {};
+    const W = svg.clientWidth || 600, H = 150, padTop = 6, bottom = 22;
+    // up: advances, mid: mixed results, down: setbacks. Mixed sit just above the line, advances stacked on them.
+    const up = {}, mid = {}, down = {};
     const perP = byProject();
     for (const e of all) {
-      if (perP ? !match(e, 'date', true) || (st.m && top[e.project] !== st.m) : !match(e, 'date')) continue;
+      if (perP ? !match(e, 'date', true) || (st.m.length && !st.m.includes(top[e.project])) : !match(e, 'date')) continue;
       const mo = e.date.slice(0, 7);
-      if (e.outcome === 'setback') down[mo] = (down[mo] || 0) + 1; else up[mo] = (up[mo] || 0) + 1;
+      const o = e.outcome === 'setback' ? down : e.outcome === 'mixed' ? mid : up;
+      o[mo] = (o[mo] || 0) + 1;
     }
-    // One scale for both sides; the line sits where the tallest advance and setback bars meet.
-    const maxUp = Math.max(0, ...months.map((m) => up[m] || 0));
+    // One scale for both sides; the line sits where the tallest stack above and setback bar below meet.
+    const maxUp = Math.max(0, ...months.map((m) => (up[m] || 0) + (mid[m] || 0)));
     const maxDown = Math.max(0, ...months.map((m) => down[m] || 0));
-    const k = (H - top - bottom - 4) / Math.max(1, maxUp + maxDown);
-    const base = top + maxUp * k;
+    // MIN: the least height a mixed band gets, so one result still shows; SEP: the gap between mixed and advances.
+    const MIN = 3, SEP = 2;
+    const k = (H - padTop - bottom - 4 - MIN - SEP) / Math.max(1, maxUp + maxDown);
+    const base = padTop + MIN + SEP + maxUp * k;
     const bw = W / months.length, gap = bw > 6 ? 1.5 : 0.4;
     let s = '';
     months.forEach((mo, i) => {
-      const x = i * bw, u = up[mo] || 0, d = down[mo] || 0;
+      const x = i * bw, u = up[mo] || 0, mx = mid[mo] || 0, d = down[mo] || 0;
+      const bx = x + gap / 2, w = Math.max(1, bw - gap);
       s += `<g class="mo${inRange(mo) ? '' : ' dim'}" data-mo="${mo}"><rect class="hit" x="${x}" y="0" width="${bw}" height="${H - 18}"/>`;
-      if (u) s += `<rect class="up" x="${x + gap / 2}" y="${base - u * k}" width="${Math.max(1, bw - gap)}" height="${u * k}"/>`;
-      if (d) s += `<rect class="down" x="${x + gap / 2}" y="${base + 2}" width="${Math.max(1, bw - gap)}" height="${d * k}"/>`;
-      s += `<title>${monthLabel(mo)}: ${u} advance${u !== 1 ? 's' : ''} or mixed, ${d} setback${d !== 1 ? 's' : ''}</title></g>`;
+      const mh = mx ? Math.max(MIN, mx * k) : 0, upBase = base - mh - (mx ? SEP : 0);
+      if (mx) s += `<rect class="mid" x="${bx}" y="${base - mh}" width="${w}" height="${mh}"/>`;
+      if (u) s += `<rect class="up" x="${bx}" y="${upBase - u * k}" width="${w}" height="${u * k}"/>`;
+      if (d) s += `<rect class="down" x="${bx}" y="${base + 2}" width="${w}" height="${d * k}"/>`;
+      s += `<title>${monthLabel(mo)}: ${u} advance${u !== 1 ? 's' : ''}, ${mx} mixed, ${d} setback${d !== 1 ? 's' : ''}</title></g>`;
       const mn = Number(mo.slice(5));
       if (mn === 1 || (i === 0 && mn <= 9)) s += `<text x="${x + 2}" y="${H - 3}" class="yr">${mo.slice(0, 4)}</text>`;
     });
     s += `<line x1="0" x2="${W}" y1="${base + 1}" y2="${base + 1}" class="axis"/>`;
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
     svg.innerHTML = s;
+    describeChart(up, mid, down);
+  };
+  // What the timeline shows, in words, for screen readers; and the month picked with the keyboard.
+  const describeChart = (up, mid, down) => {
+    const n = (m) => (up[m] || 0) + (mid[m] || 0) + (down[m] || 0);
+    const total = months.reduce((a, m) => a + n(m), 0);
+    const sb = months.reduce((a, m) => a + (down[m] || 0), 0);
+    const mx = months.reduce((a, m) => a + (mid[m] || 0), 0);
+    const unit = byProject() ? 'project results' : 'results';
+    let t = `Results by month, ${monthLabel(months[0])} to ${monthLabel(months[months.length - 1])}. `;
+    if (!total) t += `No ${unit} match the other filters.`;
+    else {
+      const of = [mx ? `${fmt(mx)} mixed` : '', sb ? `${fmt(sb)} setback${sb !== 1 ? 's' : ''}` : ''].filter(Boolean).join(' and ');
+      t += `${fmt(total)} ${total === 1 ? unit.replace(/s$/, '') : unit}${of ? `, including ${of}` : ''}. `;
+      const busy = months.filter((m) => n(m)).sort((a, b) => n(b) - n(a) || (a < b ? 1 : -1)).slice(0, 3);
+      t += `Busiest month${busy.length > 1 ? 's' : ''}: ${busy.map((m) => `${monthLabel(m)} (${fmt(n(m))})`).join(', ')}.`;
+    }
+    if (st.from || st.to) t += ` Showing ${datesLabel()}.`;
+    t += ' Use the left and right arrow keys to pick a month, Shift with an arrow to widen the range, Escape to clear. The Dates filter offers the same choices.';
+    $('#chart-sum').textContent = t;
   };
   const dimDuringDrag = () => { for (const g of svg.querySelectorAll('g.mo')) g.classList.toggle('dim', !inRange(g.dataset.mo)); };
   const monthAt = (clientX) => {
@@ -398,6 +505,7 @@
     updateSelects();
     updateDates();
     updateMore();
+    updateToggle();
     updateStops();
     updateProject();
     drawChart();
@@ -405,6 +513,27 @@
   };
 
   const toTools = () => $('#tools').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  // Focus that survives a re-render: an element is focusable only when it is shown.
+  const visible = (el) => el && !el.hidden && el.getClientRects().length > 0;
+  const focusEl = (el) => { if (visible(el)) { el.focus({ preventScroll: true }); return true; } return false; };
+  const focusCount = () => focusEl($('#count'));
+  // After a tag on a card: the filter it set, or the Filters button when the fields are folded away.
+  const focusFilter = (f) => {
+    if (f !== 'project' && focusEl(document.getElementById(`f-${f}`))) return;
+    if (focusEl($('#ftoggle'))) return;
+    focusCount();
+  };
+
+  // ---- phones: the filter fields fold behind a Filters button
+  const fToggle = $('#ftoggle'), fBody = $('#fbody');
+  const setFilters = (open) => {
+    fBody.classList.toggle('closed', !open);
+    fToggle.setAttribute('aria-expanded', String(open));
+  };
+  const updateToggle = () => {
+    const n = activeKeys().filter(([k]) => k !== 'q').length;
+    fToggle.textContent = n ? `Filters (${n} on)` : 'Filters';
+  };
 
   const bind = () => {
     document.addEventListener('click', (ev) => {
@@ -413,27 +542,96 @@
         ev.preventDefault();
         const f = a.dataset.f, v = a.dataset.v;
         if (f === 'project' && st.project !== v) { st = blank(); st.project = v; } // a project link shows its whole history
+        else if (isMulti(f)) st[f] = st[f].length === 1 && st[f][0] === v ? [] : [v]; // a tag on a card narrows to that value
         else st[f] = st[f] === v ? '' : v;
         if (HIDDEN.includes(f)) moreClosedByUser = false;
         apply();
+        focusFilter(f);
         toTools();
         return;
       }
       const pill = ev.target.closest('.pill');
       if (pill) {
         const k = pill.dataset.k;
-        if (k === 'dates') { st.from = ''; st.to = ''; } else if (k === 'project' || k === 'pq') { st.project = ''; st.pq = ''; } else st[k] = '';
+        const at = $$('#active .pill').indexOf(pill);
+        if (k === 'dates') { st.from = ''; st.to = ''; } else if (k === 'project' || k === 'pq') { st.project = ''; st.pq = ''; }
+        else if (isMulti(k)) st[k] = st[k].filter((x) => x !== pill.dataset.v);
+        else st[k] = '';
         apply();
+        // the pill that took its place, or the one before it, or the result count when none remain
+        const left = $$('#active .pill');
+        if (!focusEl(left[Math.min(at, left.length - 1)])) focusCount();
       }
     });
-    for (const s of $$('.stop')) s.addEventListener('click', () => { if (!all.length) return; st.m = st.m === s.dataset.m ? '' : s.dataset.m; apply(); });
-    for (const sel of $$('select[data-f]')) sel.addEventListener('change', () => { st[sel.dataset.f] = sel.value; apply(); });
+    // The line: a stop adds or removes its value from the filter for the field the line shows.
+    $('#line').addEventListener('click', (ev) => {
+      const s = ev.target.closest('.stop');
+      if (!s || !all.length) return;
+      const f = lineF, v = s.dataset.v;
+      const order = (tax[LINE[f].tax] || []).map((x) => x.id);
+      const next = st[f].includes(v) ? st[f].filter((x) => x !== v) : [...st[f], v];
+      st[f] = order.filter((id) => next.includes(id));
+      if (HIDDEN.includes(f)) moreClosedByUser = false;
+      apply();
+    });
+    $('#lineby').addEventListener('click', (ev) => {
+      const b = ev.target.closest('.chip');
+      if (!b || !all.length || b.dataset.line === lineF) return;
+      lineF = b.dataset.line;
+      apply(false);
+    });
+
+    // Multi-select pickers: a button opens a list of checkboxes; one list is open at a time.
+    const openPick = (box, open) => {
+      for (const b of $$('.multi[data-f]')) {
+        const show = open && b === box;
+        b.querySelector('.opts').hidden = !show;
+        b.querySelector('.pick').setAttribute('aria-expanded', String(show));
+        if (show) { // open leftward when the list would run off the right edge
+          const o = b.querySelector('.opts');
+          o.classList.remove('flip');
+          if (o.getBoundingClientRect().right > document.documentElement.clientWidth - 8) o.classList.add('flip');
+        }
+      }
+    };
+    for (const box of $$('.multi[data-f]')) {
+      const f = box.dataset.f, btn = box.querySelector('.pick'), panel = box.querySelector('.opts');
+      btn.addEventListener('click', () => {
+        const open = panel.hidden;
+        openPick(box, open);
+        if (open) (panel.querySelector('input:checked') || panel.querySelector('input:not(:disabled)'))?.focus();
+      });
+      panel.addEventListener('change', () => {
+        if (!all.length) return;
+        st[f] = [...panel.querySelectorAll('input:checked')].map((cb) => cb.value);
+        apply();
+      });
+      box.querySelector('.opts-clear').addEventListener('click', () => { st[f] = []; apply(); openPick(box, false); btn.focus(); });
+      box.querySelector('.opts-done').addEventListener('click', () => { openPick(box, false); btn.focus(); });
+      box.addEventListener('keydown', (ev) => { if (ev.key === 'Escape' && !panel.hidden) { openPick(box, false); btn.focus(); } });
+      box.addEventListener('focusout', (ev) => { if (!panel.hidden && ev.relatedTarget && !box.contains(ev.relatedTarget)) openPick(box, false); });
+    }
+    document.addEventListener('pointerdown', (ev) => { if (!ev.target.closest('.multi')) openPick(null, false); });
     let timer = 0;
     $('#q').addEventListener('input', (ev) => { clearTimeout(timer); timer = setTimeout(() => { st.q = ev.target.value; apply(); }, 120); });
-    const reset = () => { st = blank(); apply(); };
+    const reset = () => { st = blank(); apply(); focusCount(); };
     $('#clear').addEventListener('click', reset);
     $('#clear2').addEventListener('click', reset);
-    $('#more').addEventListener('click', () => { shown += PAGE; apply(false); });
+    $('#more').addEventListener('click', () => {
+      const before = list.children.length;
+      shown += PAGE;
+      apply(false);
+      if ($('#more').hidden) focusEl(list.children[before]?.querySelector('h2 a')); // the button is gone: go to the first new result
+    });
+
+    // Filters button (phones only; on wide screens the fields always show)
+    $('#ftoggle-row').hidden = false;
+    setFilters(!narrowMQ.matches);
+    fToggle.addEventListener('click', () => setFilters(fBody.classList.contains('closed')));
+    narrowMQ.addEventListener('change', () => {
+      setFilters(!narrowMQ.matches);
+      for (const d of $$('#list details.fold')) d.open = !narrowMQ.matches;
+    });
     $('#views').addEventListener('click', (ev) => {
       const b = ev.target.closest('.chip');
       if (!b || !all.length || b.dataset.view === view) return;
@@ -529,6 +727,29 @@
         apply();
       });
       svg.addEventListener('pointercancel', () => { drag = null; drawChart(); });
+      // Keyboard: arrows move the picked month, Shift+arrows widen the range, Home and End jump, Escape clears.
+      svg.setAttribute('tabindex', '0');
+      svg.addEventListener('keydown', (ev) => {
+        if (!all.length || !months.length) return;
+        const last = months.length - 1;
+        const idx = (v) => { const i = months.indexOf(v.slice(0, 7)); return i < 0 ? null : i; };
+        let a = st.from ? idx(st.from) : null, b = st.to ? idx(st.to) : null;
+        const none = a === null && b === null;
+        if (a === null) a = none ? last : 0;
+        if (b === null) b = last;
+        const step = { ArrowLeft: -1, ArrowRight: 1, ArrowDown: -1, ArrowUp: 1 }[ev.key];
+        if (step) {
+          if (ev.shiftKey) { if (step < 0) a = Math.max(0, a - 1); else b = Math.min(last, b + 1); }
+          else if (none) { a = b = last; }
+          else { const c = Math.max(0, Math.min(last, (step < 0 ? a : b) + step)); a = b = c; }
+        } else if (ev.key === 'Home') { a = b = 0; }
+        else if (ev.key === 'End') { a = b = last; }
+        else if ((ev.key === 'Escape' || ev.key === 'Delete' || ev.key === 'Backspace') && (st.from || st.to)) { st.from = ''; st.to = ''; apply(); ev.preventDefault(); return; }
+        else return;
+        ev.preventDefault();
+        st.from = months[a]; st.to = months[b];
+        apply();
+      });
       const chartObserver = new ResizeObserver(() => drawChart());
       chartObserver.observe(svg);
     }
@@ -575,6 +796,7 @@
         if (!top[e.project] || mIdx[e.maturity] > mIdx[top[e.project]]) top[e.project] = e.maturity;
       }
       $('#views').hidden = false;
+      $('#lineby').hidden = false;
       months = monthRange();
       buildDateControls();
       readURL();

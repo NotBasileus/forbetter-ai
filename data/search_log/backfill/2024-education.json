@@ -1,0 +1,267 @@
+{
+ "date": "2026-12-19",
+ "model": "claude-opus-5-5",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2024-education-1",
+   "query": "AI tutoring randomized trial results 2024 October November students learning",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-education-2",
+   "query": "Tutor CoPilot Stanford randomized trial results 2024 students mastery",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-education-3",
+   "query": "AI chatbot teachers lesson planning time saved study December 2024 OR EEF ChatGPT trial",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-education-4",
+   "query": "AI tutor randomized trial results 2024 August September students learning gains working paper",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-education-5",
+   "query": "AI feedback OR grading tool school study results July 2024 teachers students measured effect",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-education-6",
+   "query": "\"2024\" AI literacy OR reading app low-income countries evaluation results August children learning",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-education-7",
+   "query": "AI education study results April 2024 OR May 2024 students OR teachers randomized OR pilot learning measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-education-8",
+   "query": "Khanmigo OR AI tutor school district results 2024 spring evaluation students",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-education-9",
+   "query": "AI tutoring OR chatbot university course study results June 2024 exam scores",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-education-10",
+   "query": "AI tutor OR chatbot education study results January February March 2024 students learning randomized",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-education-11",
+   "query": "AI education results 2024 February school pilot teachers time saved OR students outcomes measured report",
+   "results": 18
+  },
+  {
+   "id": "bf-2024-education-12",
+   "query": "AI reading OR math app evaluation low-income countries 2024 results learning gains SD",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Tutor CoPilot: A Human-AI Approach for Scaling Real-Time Expertise (arXiv)",
+   "url": "https://arxiv.org/abs/2410.03017v1",
+   "date": "2024-10-03",
+   "outcome": "entry",
+   "entry_id": "2024-10-03-tutor-copilot-randomized-trial",
+   "found_by": [
+    "bf-2024-education-2"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Teachers using ChatGPT can cut lesson planning time by over 30 per cent (EEF)",
+   "url": "https://educationendowmentfoundation.org.uk/news/teachers-using-chatgpt-alongside-a-guide-to-support-them-to-use-it-effectively-can-cut-lesson-planning-time-by-over-30-per-cent",
+   "date": "2024-12-12",
+   "outcome": "entry",
+   "entry_id": "2024-12-12-eef-chatgpt-lesson-planning-trial",
+   "found_by": [
+    "bf-2024-education-3"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "AI tutoring can safely and effectively support students: exploratory RCT (arXiv 2512.23633)",
+   "url": "https://arxiv.org/pdf/2512.23633",
+   "date": "2025-12-29",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-12-29-eedi-learnlm-exploratory-rct.",
+   "found_by": [
+    "bf-2024-education-1"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Professor tailored AI tutor to physics course; engagement doubled (Harvard Gazette)",
+   "url": "https://news.harvard.edu/gazette/story/2024/09/professor-tailored-ai-tutor-to-physics-course-engagement-doubled/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2024-05-14-harvard-ai-tutor-physics-preprint and its 2025 follow-up.",
+   "found_by": [
+    "bf-2024-education-4"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "5 things you should know about new AI tutor study (WSB-TV)",
+   "url": "https://www.wsbtv.com/news/5-things-you-should/6MNALY4B5A3IPNXW5B5BMTAB7Q/",
+   "date": "2026-12-09",
+   "outcome": "on-site",
+   "reason": "Eedi and Google DeepMind trial already on the site as 2026-10-29-eedi-ai-tutor-rct.",
+   "found_by": [
+    "bf-2024-education-4"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Implementation considerations for automated AI grading of student work (arXiv)",
+   "url": "https://arxiv.org/html/2506.07955v1",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "2025 paper outside this window, on implementation issues; no measured benefit in the title or snippet. Not opened.",
+   "found_by": [
+    "bf-2024-education-5"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Inside the impact: supporting literacy with AI in low-resource classrooms (AI for Good)",
+   "url": "https://aiforgood.itu.int/inside-the-impact-supporting-literacy-with-ai-in-low-resource-classrooms/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; date unclear. Left as a lead.",
+   "found_by": [
+    "bf-2024-education-6"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Newark Public Schools considers AI tutor chatbot after pilot testing (Chalkbeat)",
+   "url": "https://www.chalkbeat.org/newark/2024/05/13/artificial-intelligence-khanmigo-chatbot-tutor-pilot-testing-districtwide-expansion/",
+   "date": "2024-05-13",
+   "outcome": "skipped",
+   "reason": "Opened: no measured results; analysis only planned.",
+   "found_by": [
+    "bf-2024-education-8"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "From chalkboards to chatbots: transforming learning in Nigeria (World Bank)",
+   "url": "https://blogs.worldbank.org/en/education/From-chalkboards-to-chatbots-Transforming-learning-in-Nigeria",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-01-09-edo-nigeria-ai-tutor-trial.",
+   "found_by": [
+    "bf-2024-education-7"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Students didn't get answers from Khanmigo; they didn't want its questions either (KQED)",
+   "url": "https://www.kqed.org/mindshift/66662/students-didnt-get-answers-from-khanmigo-they-didnt-want-its-questions-either",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; date unclear. Left as a lead.",
+   "found_by": [
+    "bf-2024-education-8"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Macquarie University students' exam scores up by nearly 10 per cent (Microsoft)",
+   "url": "https://news.microsoft.com/source/asia/2025/03/24/macquarie-university-students-exam-scores-up-by-nearly-10-per-cent-thanks-to-new-ai-powered-chatbot/",
+   "date": "2025-03-24",
+   "outcome": "entry",
+   "entry_id": "2025-03-24-macquarie-virtual-peer-exam-scores",
+   "found_by": [
+    "bf-2024-education-9"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "AI tutoring enhances student learning without crowding out reading effort (IZA DP 18338)",
+   "url": "https://docs.iza.org/dp18338.pdf",
+   "date": "2025-12-01",
+   "outcome": "entry",
+   "entry_id": "2025-12-01-ai-tutor-reading-effort-experiment",
+   "found_by": [
+    "bf-2024-education-10"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "An AI tutor helped Harvard students learn more physics in less time (KQED)",
+   "url": "https://kqed.org/mindshift/64694/an-ai-tutor-helped-harvard-students-learn-more-physics-in-less-time",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Harvard AI tutor already on the site.",
+   "found_by": [
+    "bf-2024-education-10"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "How AI is giving Northern Ireland teachers time back (Google)",
+   "url": "https://blog.google/technology/google-deepmind/ai-classroom-northern-ireland/",
+   "date": "2025-11-10",
+   "outcome": "entry",
+   "entry_id": "2025-11-10-northern-ireland-teachers-gemini-pilot",
+   "found_by": [
+    "bf-2024-education-11"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Teachers using ChatGPT alongside a guide can cut lesson planning time by over 30% (EEF)",
+   "url": "https://educationendowmentfoundation.org.uk/news/teachers-using-chatgpt-alongside-a-guide-to-support-them-to-use-it-effectively-can-cut-lesson-planning-time-by-over-30-per-cent",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2024-12-12-eef-chatgpt-lesson-planning-trial.",
+   "found_by": [
+    "bf-2024-education-11"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Connecticut AI pilot project report, October 2026 (CCERC)",
+   "url": "https://portal.ct.gov/ccerc/-/media/ccerc/reports/ai-pilot-project-october-2026.pdf",
+   "date": "2026-10",
+   "outcome": "lead",
+   "reason": "Not opened; 2026 report. Left as a lead.",
+   "found_by": [
+    "bf-2024-education-11"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Effective and scalable math support: evidence on the impact of an AI tutor in Ghana (arXiv)",
+   "url": "https://arxiv.org/abs/2402.09809v1",
+   "date": "2024-02-15",
+   "outcome": "entry",
+   "entry_id": "2024-02-15-rori-ghana-math-trial",
+   "found_by": [
+    "bf-2024-education-12"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Making AI tutoring work for poorer schools (IZA DP 19025)",
+   "url": "https://docs.iza.org/dp19025.pdf",
+   "date": "2026-10",
+   "outcome": "skipped",
+   "reason": "Review essay, already logged; its Rori trial is now on the site.",
+   "found_by": [
+    "bf-2024-education-12"
+   ],
+   "category": "education"
+  }
+ ]
+}

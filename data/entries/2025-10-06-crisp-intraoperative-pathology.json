@@ -1,0 +1,33 @@
+{
+  "id": "2025-10-06-crisp-intraoperative-pathology",
+  "date": "2025-10-06",
+  "added": "2026-12-19",
+  "title": "AI read frozen tissue during surgery and cut pathologists' workload 35%: CRISP",
+  "project": "crisp-intraoperative-pathology",
+  "category": "health",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "significance_reason": "35% less diagnostic workload; comparison basis not stated",
+  "who": "Hong Kong University of Science and Technology with Chinese cancer centres, in a preprint.",
+  "in_short": "Surgeons often wait for a pathologist to read frozen tissue mid-operation. A model that reads those slides helped guide decisions in most cases at three cancer centres and cut the slides pathologists had to review.",
+  "impact": "In a prospective group of over 2,000 patients, the model's reading informed the surgical decision in 92.6% of cases, cut diagnostic workload by 35%, avoided 105 extra laboratory tests and spotted small spreads of cancer in lymph nodes with 87.5% accuracy, on the preprint abstract.",
+  "caveats": "A preprint, not yet peer reviewed at this date, by the team that built the model. The abstract does not say what the workload cut was measured against. Three Chinese cancer centres only, and the code and weights were offered for academic research rather than clinical use.",
+  "in_detail": "CRISP was trained on frozen sections rather than the processed slides most pathology models use, then validated prospectively on real cases during surgery at Sun Yat-sen University Cancer Center and two other hospitals. The preprint reports how often its reading was used in the decision and how much slide review it removed, rather than a side-by-side comparison with pathologists working alone.",
+  "sources": [
+    {
+      "title": "A clinical-grade universal foundation model for intraoperative pathology (preprint)",
+      "url": "https://arxiv.org/abs/2510.04861v1",
+      "kind": "primary"
+    }
+  ]
+}

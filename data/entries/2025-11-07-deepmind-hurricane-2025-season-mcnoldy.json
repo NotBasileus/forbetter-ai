@@ -1,0 +1,45 @@
+{
+  "id": "2025-11-07-deepmind-hurricane-2025-season-mcnoldy",
+  "date": "2025-11-07",
+  "added": "2026-12-18",
+  "title": "AI hurricane model had half the five-day track error of GFS in 2025: Google DeepMind",
+  "project": "deepmind-weather-lab-cyclones",
+  "category": "weather",
+  "regions": [
+    "United States",
+    "Atlantic"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Beat the US GFS model at five days; no figure against official forecasts",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google DeepMind's cyclone model, used as guidance by the US National Hurricane Center; checked by Brian McNoldy of the University of Miami.",
+  "in_short": "In the 2025 Atlantic hurricane season, Google DeepMind's AI model predicted where storms would go far better than the main US physics model, an outside meteorologist found. Forecasters called it the best guidance they had that year.",
+  "impact": "In a preliminary comparison across 13 named storms to October 31, the AI model's average five-day track error was 165 nautical miles, versus 360 for the US GFS model, and it had lower average errors at lead times up to five days (on TechSpot's report of McNoldy's analysis). No figures against the official forecast or for intensity were given.",
+  "caveats": "A preliminary, part-season check by one researcher; official verification came later. GFS is one model, not the official forecast that people rely on. Only the five-day figure was given. Better tracks are a step from fewer losses, which were not measured. The analysis may have been shared before this date.",
+  "in_detail": "McNoldy compared average position errors of the DeepMind model and the GFS across the season's named storms through October 31, from charts he published. A former hurricane center branch chief later called the model the best guidance of the year (NPR). The model was built with the hurricane center and Colorado State University's CIRA.",
+  "sources": [
+    {
+      "title": "Google's AI weather model is outperforming US supercomputer forecasts this hurricane season (TechSpot)",
+      "url": "https://www.techspot.com/news/110152-google-ai-weather-model-outperforming-us-supercomputer-forecasts.html",
+      "kind": "independent"
+    },
+    {
+      "title": "This AI aced hurricane season in 2025 (Gizmodo)",
+      "url": "https://gizmodo.com/this-ai-aced-hurricane-season-in-2025-heres-what-that-means-2000682445",
+      "kind": "independent"
+    },
+    {
+      "title": "Atlantic hurricane season forecast: AI and Google (NPR)",
+      "url": "https://www.npr.org/2025/11/29/nx-s1-5604290/atlantic-hurricane-season-forecast-ai-google",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2025-06-12-weather-lab-cyclone-model-launch"
+}

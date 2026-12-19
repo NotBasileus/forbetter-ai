@@ -1,0 +1,38 @@
+{
+  "id": "2026-01-13-colorado-ui-ai-questions-trial",
+  "date": "2026-01-13",
+  "added": "2026-12-18",
+  "title": "AI drafting tool saves adjudicators no time and does not improve questions: Colorado",
+  "project": "colorado-ui-fact-finding-assistant",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No time saved and no quality gain in a randomized trial",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "setback",
+  "who": "Stanford University researchers with the Colorado Department of Labor and Employment and the US Department of Labor.",
+  "in_short": "In a trial at Colorado's unemployment office, staff who used an AI tool to draft questions for claimants took about as long as without it, and quality reviewers did not prefer their questions. Staff still found the tool useful.",
+  "impact": "Eight adjudicators were randomized weekly to work with or without the tool on 200 quit claims. Drafting time fell by only 4 seconds, not significant (p=0.8). In 750 blinded comparisons, quality reviewers showed no clear preference for tool-assisted drafts (p=0.37). Tool drafts were longer, and all eight adjudicators rated the tool useful (working paper).",
+  "caveats": "A small trial with eight staff, reported by the researchers who built the tool. Effects on claimants, such as decision speed or accuracy, were not measured. Two adjudicators who said the tool often helped did get preferred drafts, an exploratory finding. Dated to the earliest posted copy found; it may be earlier.",
+  "in_detail": "The randomized crossover trial used two fine-tuned open-weight Llama 3 8B models running inside the agency's secure systems: one suggested follow-up topics from the claim, the other drafted questions. Six quality assurance staff made 1,598 blinded head-to-head comparisons. The paper was presented at the CSLAW 2026 symposium.",
+  "sources": [
+    {
+      "title": "Evaluating Generative AI in Benefits Administration: A Demonstration Project (Yale Tobin Center copy, January 2026)",
+      "url": "https://tobin.yale.edu/sites/default/files/2026-01/CDLE_AI_Jan13_2026.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Evaluating Generative AI in Benefits Administration (Stanford, CSLAW 2026)",
+      "url": "https://dho.stanford.edu/wp-content/uploads/CDLE.pdf",
+      "kind": "primary"
+    }
+  ]
+}

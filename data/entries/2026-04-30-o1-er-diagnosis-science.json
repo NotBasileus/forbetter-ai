@@ -1,0 +1,44 @@
+{
+  "id": "2026-04-30-o1-er-diagnosis-science",
+  "date": "2026-04-30",
+  "added": "2026-12-18",
+  "title": "Peer review confirms AI model out-diagnosed doctors on past ER cases: Harvard study",
+  "project": "o1-er-diagnosis-study",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a preprint result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at Harvard Medical School and Beth Israel Deaconess Medical Center, testing OpenAI's o1-preview model.",
+  "in_short": "The study that found an AI model diagnosed past emergency cases more accurately than doctors has passed peer review in Science. The published version uses 76 cases rather than 79, with similar results.",
+  "impact": "In the published study of 76 Beth Israel emergency cases, o1 gave the exact or a very close diagnosis at initial triage in 67% of cases, against 55% and 50% for two physicians. The preprint had reported 65.8%, 54.4% and 48.1% on 79 cases (TechCrunch, Smithsonian, on the Science paper).",
+  "caveats": "Still past records scored from sparse written notes, with no effect on patient care and two comparison physicians. Figures are taken from news reports of the paper, which give the triage stage only. The team says clinical trials are next.",
+  "in_detail": "The Science version keeps the design of the preprint: differential diagnoses from o1-preview and attending physicians at triage, first physician contact and admission, scored for exact or near-exact matches. The gap was largest at triage, when the least information was available. Other experiments covered case reports and management reasoning.",
+  "sources": [
+    {
+      "title": "In Harvard study, AI offered more accurate diagnoses than emergency room doctors (TechCrunch)",
+      "url": "https://techcrunch.com/2026/05/03/in-harvard-study-ai-offered-more-accurate-diagnoses-than-emergency-room-doctors",
+      "kind": "independent"
+    },
+    {
+      "title": "AI outperformed doctors at diagnosing real-world ER patients in a new study (Smithsonian)",
+      "url": "https://www.smithsonianmag.com/smart-news/ai-outperformed-doctors-at-diagnosing-real-world-er-patients-in-a-new-study-that-doesnt-mean-computers-will-replace-clinicians-180988660/",
+      "kind": "independent"
+    },
+    {
+      "title": "AI outperforms doctors in emergency room tasks, new Harvard study shows (Harvard Magazine)",
+      "url": "https://www.harvardmagazine.com/ai/ai-outperforms-doctors-harvard-study",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2025-05-19-o1-er-diagnosis-preprint"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2024-09-19-epcor-fido-acoustic-leaks",
+  "date": "2024-09-19",
+  "added": "2026-12-19",
+  "title": "Acoustic AI sensors help an Arizona utility find over 250 leaks in a year: EPCOR and FIDO",
+  "project": "epcor-fido-leak-detection",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "A count of leaks found, with no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "EPCOR, Arizona's largest private water utility, using FIDO Tech's acoustic AI, funded in part by Microsoft.",
+  "in_short": "An Arizona water utility using AI that listens for leaks in its pipes found more than 250 leaks in one area in a year. Its water losses also fell, partly thanks to the tool.",
+  "impact": "Per Microsoft, EPCOR identified more than 250 leaks in San Tan Valley in one year, with 4,554 sensors across a 160 square mile area. Non-revenue water fell from 27% to about 10%, which the article credits in part to FIDO.",
+  "caveats": "Figures come from the utility and from Microsoft, which funds FIDO's work. The fall in water losses has no stated period, and the AI's share of it is not separated from other work. No volume of water saved was given.",
+  "in_detail": "FIDO's sensors record pipe sounds, and its AI flags those that indicate leaks for crews to find and fix. The figures are counts and a before-and-after loss rate, with no comparison area. The article also names deployments in Querétaro, Mexico, and with Thames Water.",
+  "sources": [
+    {
+      "title": "AI tool uses sound to pinpoint leaky pipes, saving precious drinking water (Microsoft)",
+      "url": "https://news.microsoft.com/source/features/sustainability/ai-tool-uses-sound-to-pinpoint-leaky-pipes-saving-precious-drinking-water/",
+      "kind": "primary"
+    }
+  ]
+}

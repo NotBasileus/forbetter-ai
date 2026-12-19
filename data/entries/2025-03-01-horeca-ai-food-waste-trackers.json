@@ -1,0 +1,34 @@
+{
+  "id": "2025-03-01-horeca-ai-food-waste-trackers",
+  "date": "2025-03-01",
+  "added": "2026-12-19",
+  "title": "AI waste trackers cut food waste in four of five kitchens: Harokopio University study",
+  "project": "horeca-ai-food-waste-trackers",
+  "category": "food-water",
+  "regions": [
+    "Germany",
+    "Switzerland",
+    "Greece"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Food waste down 23 to 51% at four sites; up 13% at one",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "mixed",
+  "who": "Harokopio University in Athens and Münster University of Applied Sciences.",
+  "in_short": "At five hotels, a restaurant and a caterer, AI devices that track what food is thrown away helped four of them cut food waste by roughly a quarter to a half. At one hotel waste went up.",
+  "impact": "Per the Waste Management paper, food waste fell 23 to 51% from baseline at four sites and rose 13% at a hotel in Switzerland. The cost of wasted food per meal fell by up to 39%. Baseline waste ran from 76.2 to 151.9 grams per meal.",
+  "caveats": "Five sites, each compared with its own baseline and no comparison sites. The abstract does not give the study period. The 39% cost figure is a best case. Results varied widely between sites.",
+  "in_detail": "The study installed AI-based waste-tracking devices in kitchens in Germany, Switzerland and Greece and measured waste per meal before and during use. Between 45% and 73% of waste was found to be avoidable, mostly overproduction and leftovers. Published in Waste Management.",
+  "sources": [
+    {
+      "title": "Reducing food waste in the HORECA sector using AI-based waste-tracking devices (Waste Management)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40024032/",
+      "kind": "primary"
+    }
+  ]
+}

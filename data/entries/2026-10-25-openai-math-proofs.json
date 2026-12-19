@@ -1,0 +1,48 @@
+{
+  "id": "2026-10-25-openai-math-proofs",
+  "date": "2026-10-25",
+  "added": "2026-12-18",
+  "title": "AI model releases claimed proofs of long-open math problems: OpenAI",
+  "project": "openai-math-release",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Claimed resolutions of problems open for decades; outside checks pending",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "OpenAI, with outside mathematicians and computer scientists invited to check the results.",
+  "in_short": "OpenAI released hundreds of math manuscripts written by an internal AI model, including claimed proofs of long-open problems. Some are checked by proof software; outside experts are still checking the headline results.",
+  "impact": "The release holds 721 manuscripts in 373 families, drawn from about 4,000 problems posed to the model, with about three hours of model reasoning per result; about 42% of top-line results have a formal proof in the Lean proof checker (OpenAI repository). Headline claims include the local smoothing conjecture in every dimension, previously proved only in lower dimensions, with a Lean proof, and a disproof of the Exponential Time Hypothesis in computer science (Quanta).",
+  "caveats": "OpenAI calls the manuscripts raw research data, not finished papers, and warns that some unformalized results may have errors. At release, outside review of the complexity result was promised but not done, and a physics manuscript was withheld. The model is unnamed and undescribed. Anthropic released its own version of the complexity result hours later, which this entry does not cover.",
+  "in_detail": "An unreleased internal model was run through one automated procedure on roughly 4,000 posed problems; outputs were grouped into families and filtered by a significance threshold, and some write-ups were human-edited. Formal verification in Lean covers a minority of results, including the local smoothing proof. Verification paths differ by field: proof checking for mathematics, named expert reviewers for complexity theory, and a physicists' working group for the withheld field-theory manuscript.",
+  "sources": [
+    {
+      "title": "openai/math repository (OpenAI, GitHub)",
+      "url": "https://github.com/openai/math",
+      "kind": "primary"
+    },
+    {
+      "title": "OpenAI releases three landmark results in math, physics and computer science (Quanta Magazine)",
+      "url": "https://www.quantamagazine.org/updates/transformation/openai-releases-three-landmark-results-in-math-physics-and-computer-science/",
+      "kind": "independent"
+    },
+    {
+      "title": "AI makes discoveries in mathematics, computer science, physics, OpenAI says (Al Jazeera)",
+      "url": "https://www.aljazeera.com/news/2026/10/27/ai-makes-discoveries-in-mathematics-computer-science-physics-openai-says",
+      "kind": "independent"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Significance changed from major to moderate under the revised rule: a claimed solution to a long-open problem counts as newly possible only once someone other than its authors has checked it, and none had at this date."
+    }
+  ]
+}

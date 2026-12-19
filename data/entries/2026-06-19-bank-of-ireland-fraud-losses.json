@@ -1,0 +1,32 @@
+{
+  "id": "2026-06-19-bank-of-ireland-fraud-losses",
+  "date": "2026-06-19",
+  "added": "2026-12-18",
+  "title": "AI payment screening cut customer fraud losses by a quarter, bank says: Bank of Ireland",
+  "project": "bank-of-ireland-featurespace",
+  "category": "safety",
+  "regions": [
+    "Ireland"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Customer fraud losses down 25% since adoption; no period given",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Bank of Ireland, using the Featurespace platform owned by Visa.",
+  "in_short": "Bank of Ireland says that since it began screening payments with AI in 2024, attempted payment fraud has fallen by almost a third and its customers are losing a quarter less money to fraud.",
+  "impact": "Since the system was introduced in 2024, attempted payment fraud fell 30% and customer losses linked to fraud fell 25% (Bank of Ireland, reported by ThinkBusiness).",
+  "caveats": "The bank's own figures, with no end date, baseline amounts or comparison group. Fraud trends and other bank measures over the same period could explain part of the fall.",
+  "in_detail": "The platform scores transactions with machine learning and flags suspicious ones before they complete. The figures are a before-and-after comparison from the 2024 rollout to an unstated date in 2026.",
+  "sources": [
+    {
+      "title": "Bank of Ireland AI payment fraud losses drop (ThinkBusiness)",
+      "url": "https://www.thinkbusiness.ie/articles/bank-of-ireland-ai-payment-fraud-losses-drop-featurespace/",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2024-12-12-eef-chatgpt-lesson-planning-trial",
+  "date": "2024-12-12",
+  "added": "2026-12-19",
+  "title": "ChatGPT cut teachers' lesson planning time 31% in randomized trial: EEF",
+  "project": "eef-chatgpt-lesson-planning",
+  "category": "education",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Planning time down 31%, a modest time saving",
+  "evidence": "independent",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "The Education Endowment Foundation, with an independent evaluation by the National Foundation for Educational Research.",
+  "in_short": "Science teachers in England who used ChatGPT with a short guide spent about a third less time planning lessons, and an expert panel saw no drop in the quality of what they produced.",
+  "impact": "Teachers using ChatGPT spent 56.2 minutes a week planning Year 7 and 8 science lessons, against 81.5 minutes for teachers not using it, an average saving of 25.3 minutes or 31%. A panel review of a limited sample found no noticeable difference in quality (EEF).",
+  "caveats": "The time saving is for teachers, not a measured gain for pupils. The quality check covered only a limited sample, so it should be treated with caution, as the funder says. One subject and two year groups in England.",
+  "in_detail": "A randomized controlled trial of 259 teachers in 68 English secondary schools; 129 teachers in 34 schools were assigned to use ChatGPT with a guide, while the comparison group was asked not to use generative AI. NFER ran the independent evaluation.",
+  "sources": [
+    {
+      "title": "Teachers using ChatGPT alongside a guide can cut lesson planning time by over 30 per cent (EEF)",
+      "url": "https://educationendowmentfoundation.org.uk/news/teachers-using-chatgpt-alongside-a-guide-to-support-them-to-use-it-effectively-can-cut-lesson-planning-time-by-over-30-per-cent",
+      "kind": "primary"
+    }
+  ]
+}

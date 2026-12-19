@@ -1,0 +1,34 @@
+{
+  "id": "2026-07-09-hmrc-copilot-randomized-trial",
+  "date": "2026-07-09",
+  "added": "2026-12-19",
+  "title": "Tax staff given Copilot at random report saving about an hour a week: HMRC",
+  "project": "uk-government-m365-copilot",
+  "updates": "2026-01-29-dwp-copilot-evaluation",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "About 60 minutes a week, 2-3% of working time",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "HM Revenue & Customs, the UK tax authority, using Microsoft 365 Copilot.",
+  "in_short": "Staff at the UK tax authority who were given an AI office assistant at random said it saved them about an hour a week. They used it most for drafting and meetings. Effects on taxpayers were not measured.",
+  "impact": "HMRC allocated 3,000 Copilot licences at random to staff in office-based roles from September to December 2024, and 83% used their licence. Surveyed users reported saving 2-3% of the working week, about 60 minutes a week per full-time worker, after HMRC cut the raw figures by roughly 20% to allow for non-users and response bias.",
+  "caveats": "Time savings are self-reported in a survey answered by 45% of licence holders, with no measured comparison against staff without licences; HMRC calls the figure a baseline estimate. No effect on taxpayers, call handling or processing times was measured, so the saved time may not have reached the public.",
+  "in_detail": "This third phase followed two smaller self-selected phases in 2024 and added 500 volunteer licences, including for staff needing reasonable adjustments. Evidence came from a survey of 1,364 users, usage statistics, focus groups and a task exercise with 49 people. Randomization decided who got a licence, but the time saving is users' own estimate rather than a comparison with non-users.",
+  "sources": [
+    {
+      "title": "Evaluating the impact of Microsoft Copilot in HMRC: evaluation report, phase 3 trial (GOV.UK)",
+      "url": "https://www.gov.uk/government/publications/evaluation-report-phase-3-trial-of-microsoft-copilot/evaluating-the-impact-of-microsoft-copilot-in-hmrc",
+      "kind": "primary"
+    }
+  ]
+}

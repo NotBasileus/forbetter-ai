@@ -1,0 +1,39 @@
+{
+  "id": "2026-02-03-odi-citizenquery-chatbots",
+  "date": "2026-02-03",
+  "added": "2026-12-19",
+  "title": "Chatbots mostly matched GOV.UK facts but gave a long tail of wrong answers: ODI",
+  "project": "general-chatbots-government-information",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "nonprofit",
+    "university",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No usable comparison; errors in a long tail of answers",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "The Open Data Institute with researchers from NASA, the University of Alabama in Huntsville, Georgia Tech, King's College London and the University of Oxford.",
+  "in_short": "In benchmark tests on thousands of questions about UK public services, AI chatbots mostly gave answers that matched official guidance. But every model gave some badly wrong answers, and they almost never said when they did not know.",
+  "impact": "On the arXiv paper, 11 models answered 7,355 questions built from GOV.UK pages. Without examples, mean factual scores (F1@K) included 0.87 for Claude 4.5 Haiku, which was also the most verbose, and 0.75 for Kimi-K2. Models declined to answer at most 1.37% of the time, or 1.58% with examples. Adding examples generally lowered factual scores.",
+  "caveats": "A benchmark on synthetic questions, not real users, and scores measure overlap with GOV.UK facts rather than harm to people. There is no comparison with people or with GOV.UK's own search. Rated mixed rather than a setback because most answers matched official facts while a measured minority were wrong.",
+  "in_detail": "CitizenQuery-UK pairs 22,066 synthetic questions with answers drawn from 2,781 GOV.UK pages. The authors scored answers with an adapted FActScore pipeline for factuality, abstention and verbosity, with and without three worked examples. They report high variance within every model and call for systems that admit uncertainty.",
+  "sources": [
+    {
+      "title": "The CitizenQuery Benchmark: A Novel Dataset and Evaluation Pipeline for Measuring LLM Performance in Citizen Query Tasks (arXiv)",
+      "url": "https://arxiv.org/pdf/2602.04064",
+      "kind": "primary"
+    },
+    {
+      "title": "New research questions the trustworthiness of AI chatbots for government information (Open Data Institute)",
+      "url": "https://theodi.org/news-and-events/news/new-research-questions-the-trustworthiness-of-ai-chatbots-for-government-information/",
+      "kind": "primary"
+    }
+  ]
+}

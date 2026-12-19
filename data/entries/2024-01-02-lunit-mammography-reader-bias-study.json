@@ -1,0 +1,38 @@
+{
+  "id": "2024-01-02-lunit-mammography-reader-bias-study",
+  "date": "2024-01-02",
+  "added": "2026-12-19",
+  "title": "With AI support, radiologists caught fewer cancers but cut false alarms: Lunit INSIGHT MMG",
+  "project": "lunit-insight-mmg",
+  "category": "health",
+  "regions": [
+    "Sweden"
+  ],
+  "org_types": [
+    "hospital",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Fewer false alarms but lower cancer detection; readings 38% faster",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Radiologists at Mälarsjukhuset Eskilstuna and Karolinska University Hospital in Sweden, using Lunit software.",
+  "in_short": "On past screening mammograms, radiologists who read with AI support raised fewer false alarms and read faster, but missed more cancers than they did without it.",
+  "impact": "Per the European Radiology paper, sensitivity fell from 81% (307 of 379) without AI to 75% (284 of 379) with it. Specificity rose from 67% to 86%. Reading time fell from 21 to 13 seconds per exam, a 38% cut.",
+  "caveats": "A reader study on a set of 758 women in which half had cancer, far more than in real screening, which can change how readers behave. Mammograms date from 2010 to 2013. One author reports ties to Lunit. Rated minor because the outcomes point different ways; the lower reading.",
+  "in_detail": "Readers assessed a cancer-enriched case-control set from Karolinska first without and then with AI decision support, six weeks apart, with consensus discussion. The study looked at how cancer prevalence and AI advice bias reader decisions. Published in European Radiology.",
+  "sources": [
+    {
+      "title": "Reader bias in breast cancer screening related to cancer prevalence and artificial intelligence decision support: a reader study (European Radiology)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11255031",
+      "kind": "primary"
+    },
+    {
+      "title": "AI improves breast cancer detection but requires careful monitoring (AJMC)",
+      "url": "https://www.ajmc.com/view/ai-improves-breast-cancer-detection-but-requires-careful-monitoring",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2026-09-30-synthid-bio-protein-watermark",
+  "date": "2026-09-30",
+  "added": "2026-12-19",
+  "title": "Watermarked AI-designed proteins still worked in the lab: SynthID Bio",
+  "project": "synthid-bio",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "significance_reason": "Marked proteins matched unmarked ones; no detection figures given",
+  "who": "Google DeepMind, in a release and an accompanying Nature paper.",
+  "in_short": "Google DeepMind can hide a signature in proteins designed by AI, so a laboratory can later tell that a machine designed them. In tests the marked proteins worked as well as unmarked ones.",
+  "impact": "On three targets, a cancer-related protein, a SARS-CoV-2 spike region and an immune checkpoint protein, watermarked binders matched unwatermarked ones on how often designs worked, how tightly they bound and how varied they were, per Google DeepMind's release and coverage of its paper. The release gives a binding strength of 0.344 micromolar for one example and calls detection of watermarked predicted structures near-perfect, without giving a rate.",
+  "caveats": "No detection accuracy figures appear on the pages opened, so how reliably the watermark can be read is not shown here. Google DeepMind designed, tested and reported the work, and the accompanying Nature paper was not opened. No screening service or laboratory is yet reported to be checking designs for the watermark, so nothing is known about use.",
+  "in_detail": "SynthID Bio embeds a signature in AI-generated protein sequences and predicted three-dimensional structures, intended to let biosecurity screeners and journals recognise machine-designed material. The laboratory comparison set watermarked designs against unwatermarked ones for the same targets and measured hit rate, binding affinity and sequence diversity. The benefit claimed is traceability rather than a health or safety outcome, and nothing has yet been measured about misuse prevented.",
+  "sources": [
+    {
+      "title": "SynthID Bio (Google DeepMind announcement)",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synthid-bio/",
+      "kind": "primary"
+    },
+    {
+      "title": "Google DeepMind's watermarked AI proteins still work in the lab (TNW)",
+      "url": "https://thenextweb.com/news/google-deepmind-synthid-bio-watermark-ai-designed-proteins",
+      "kind": "independent"
+    }
+  ]
+}

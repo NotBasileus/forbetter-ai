@@ -1,0 +1,245 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2025-energy-1",
+   "query": "NBER w34709 \"AI in Charge\" electric vehicle charging field experiment",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-energy-2",
+   "query": "Metcalfe Schein Simpson Sun Octopus Intelligent Octopus Go AI charging 42% peak Centre for Net Zero",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-energy-3",
+   "query": "Centre for Net Zero \"AI in charge\" report September 2025 Octopus Energy Group research institute",
+   "results": 19
+  },
+  {
+   "id": "bf-2025-energy-4",
+   "query": "Portland General Electric GridCARE 80 MW data center capacity AI October 2025",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-energy-5",
+   "query": "AI grid utility November 2025 results reduced outages or energy savings measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-energy-6",
+   "query": "AI grid OR battery OR solar August 2025 results utility measured savings pilot",
+   "results": 18
+  },
+  {
+   "id": "bf-2025-energy-7",
+   "query": "AI energy efficiency July 2025 data center OR buildings measured savings verified",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-energy-8",
+   "query": "AI electricity bills OR grid outages September 2025 utility customers results",
+   "results": 17
+  },
+  {
+   "id": "bf-2025-energy-9",
+   "query": "AI grid forecasting utility results 2025 May measured savings outages",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-energy-10",
+   "query": "AI data center cooling or building energy savings verified results June 2025",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-energy-11",
+   "query": "machine learning solar or wind power forecast deployment results April 2025 grid operator",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-energy-12",
+   "query": "AI energy savings verified building OR industrial results January 2025 percent measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-energy-13",
+   "query": "utility AI virtual power plant OR demand response results February 2025 megawatts peak reduced",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-energy-14",
+   "query": "AI power grid fault OR wildfire risk utility results March 2025 outages avoided",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "AI-managed EV charging could save £650 on bills (Transport + Energy); AI in Charge (NBER w34709)",
+   "url": "https://www.nber.org/papers/w34709",
+   "date": "2025-09-17",
+   "outcome": "entry",
+   "entry_id": "2025-09-17-ai-managed-ev-charging-peak-cut",
+   "found_by": [
+    "bf-2025-energy-1",
+    "bf-2025-energy-2"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Portland General Electric and GridCARE free 80 MW for data center connections (Utility Dive)",
+   "url": "https://www.utilitydive.com/news/gridcare-portland-general-pge-data-centers/803097/",
+   "date": "2025-10-08",
+   "outcome": "skipped",
+   "reason": "Capacity identified for data center customers; connections are expected next year and no benefit in a category is described.",
+   "found_by": [
+    "bf-2025-energy-4"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "California grid gets a record power assist from a 100k home battery fleet (Electrek)",
+   "url": "https://electrek.co/2025/08/04/california-grid-gets-a-record-power-assist-from-a-100k-home-battery-fleet/",
+   "date": "2025-08-04",
+   "outcome": "skipped",
+   "reason": "Not opened; a battery dispatch event with no AI role named in the listing.",
+   "found_by": [
+    "bf-2025-energy-6"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Uplight powers record summer of load flexibility (press release)",
+   "url": "https://www.utilitydive.com/press-release/20251103-uplight-powers-record-summer-of-load-flexibility-increasing-customer-parti/",
+   "date": "2025-11-03",
+   "outcome": "lead",
+   "reason": "Q4 2025 vendor release, not opened; check whether AI is named and for measured figures.",
+   "found_by": [
+    "bf-2025-energy-6"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Avista, PG&E, Ameren AI demonstrations (Utility Dive via Yahoo)",
+   "url": "https://www.yahoo.com/news/avista-pg-e-ameren-ai-091844645.html",
+   "date": "2025-03-07",
+   "outcome": "lead",
+   "reason": "For the Q1 2025 window.",
+   "found_by": [
+    "bf-2025-energy-6"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "AI to reduce building energy use: pilot update (MIT)",
+   "url": "https://sustainability.mit.edu/article/ai-reduce-building-energy-use-pilot-program-update-and-next-steps",
+   "date": "2026-03-12",
+   "outcome": "entry",
+   "entry_id": "2026-03-12-mit-ai-building-energy-pilot",
+   "found_by": [
+    "bf-2025-climate-10"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Utilidata's AI Platform Demonstrates Breakthrough in Real-Time DER Management",
+   "url": "https://www.globenewswire.com/de/news-release/2025/05/15/3082212/0/en/Utilidata-s-AI-Platform-Demonstrates-Breakthrough-in-Real-Time-DER-Management.html",
+   "date": "2025-05-15",
+   "outcome": "entry",
+   "entry_id": "2025-05-15-utilidata-karman-der-simulation",
+   "found_by": [
+    "bf-2025-energy-9"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "NextEra, Santee Cooper point to real dollar savings (POWER)",
+   "url": "https://www.powermag.com/nextera-santee-cooper-point-to-real-dollar-savings-from-ai-deployments/",
+   "date": "2026-09-03",
+   "outcome": "on-site",
+   "reason": "NextEra result already on the site; Santee Cooper figures are only projections.",
+   "found_by": [
+    "bf-2025-energy-9"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "New software could cut cooling energy use 25% in data centers (Penn State)",
+   "url": "https://www.psu.edu/news/research/story/new-software-could-cut-cooling-energy-use-25-data-centers",
+   "date": "2026-04-06",
+   "outcome": "entry",
+   "entry_id": "2026-04-06-penn-state-data-center-cooling-simulation",
+   "found_by": [
+    "bf-2025-energy-10"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Avista, PG&E, Ameren AI demonstrations (Yahoo/Utility Dive)",
+   "url": "https://www.yahoo.com/news/avista-pg-e-ameren-ai-091844645.html",
+   "date": "2025-03-07",
+   "outcome": "lead",
+   "reason": "Q1 lead; handle in the Q1 window.",
+   "found_by": [
+    "bf-2025-energy-9"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Avista, PG&E, Ameren AI demonstrations (Utility Dive, via Yahoo)",
+   "url": "https://www.yahoo.com/news/avista-pg-e-ameren-ai-091844645.html",
+   "date": "2025-03-07",
+   "outcome": "entry",
+   "entry_id": "2025-03-07-avista-bidgely-high-bill-calls",
+   "found_by": [
+    "lead"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Hitachi Energy Nostradamus AI price forecasting (Utility Dive, via Yahoo)",
+   "url": "https://www.yahoo.com/news/avista-pg-e-ameren-ai-091844645.html",
+   "date": "2025-03-07",
+   "outcome": "skipped",
+   "reason": "Price forecasting accuracy for traders, with no benefit in a category described.",
+   "found_by": [
+    "lead"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Adding AI to building management systems can cut energy use by 22% (Schneider, Facilities Dive)",
+   "url": "https://www.facilitiesdive.com/news/adding-ai-to-building-management-systems-can-cut-energy-use-by-22-schneid/831621/",
+   "date": "2026-09",
+   "outcome": "on-site",
+   "reason": "Schneider AI BMS simulation already on the site as 2026-09-23-schneider-ai-bms-simulation.",
+   "found_by": [
+    "bf-2025-energy-12"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "New AI-enhanced tools detect electrical arcing, reduce wildfires (ORNL)",
+   "url": "https://www.ornl.gov/news/new-ai-enhanced-tools-detect-electrical-arcing-reduce-wildfires",
+   "date": "2026-06-17",
+   "outcome": "skipped",
+   "reason": "Only a signal-strength gain and an unquantified correlation; no detection accuracy or field result yet.",
+   "found_by": [
+    "bf-2025-energy-14"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "AI could snuff out wildfires one power line at a time (NREL)",
+   "url": "https://www.nrel.gov/grid/news/program/2025/ai-could-snuff-out-wildfires-one-power-line-at-a-time",
+   "date": "2025-08-27",
+   "outcome": "skipped",
+   "reason": "No measured figures given.",
+   "found_by": [
+    "bf-2025-energy-14"
+   ],
+   "category": "energy"
+  }
+ ]
+}

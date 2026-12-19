@@ -1,0 +1,415 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "searches": [
+  {
+   "id": "bf-2026-education-1",
+   "query": "AI tutor students test scores study results October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-2",
+   "query": "students using ChatGPT learned less OR more study 2026 September October",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-3",
+   "query": "school district AI teachers time saved results 2026 October",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-education-4",
+   "query": "AI reading OR math learning app children low-income countries randomized trial 2026 results",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-5",
+   "query": "\"October 2026\" study AI chatbot students learning outcomes randomized working paper",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-6",
+   "query": "AI tutoring program results announced university OR state October 2026 pass rates",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-education-7",
+   "query": "AI grading OR feedback essays teachers study accuracy published 2026 October",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-8",
+   "query": "Hechinger proof points AI October 2026",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-education-9",
+   "query": "AI tutor study results students learning gains September 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-10",
+   "query": "randomized trial generative AI education working paper 2026 test scores NBER OR SSRN September",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-11",
+   "query": "\"Effects of Teacher-Facing Generative AI\" Campos Chyn Singleton",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-12",
+   "query": "AI reading OR math app school evaluation results released late August September 2026 district",
+   "results": 15
+  },
+  {
+   "id": "bf-2026-education-13",
+   "query": "Bocconi OpenAI ChatGPT critical-thinking training RCT (lead from earlier window)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-education-14",
+   "query": "AI education study results August 2026 students OR teachers randomized OR pilot",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-15",
+   "query": "\"August 2026\" AI tutoring OR chatbot school district evaluation scores",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-education-16",
+   "query": "AI education study July 2026 students results randomized OR evaluation tutor",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-17",
+   "query": "\"July 2026\" AI school OR university OR teachers study results learning scores published",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-18",
+   "query": "Leads for June: Gemini Sierra Leone RCT, ALEKS study",
+   "results": 2
+  },
+  {
+   "id": "bf-2026-education-19",
+   "query": "AI education OR accessibility study results June 2026 students OR blind OR deaf",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-20",
+   "query": "May 2026 lead recheck: ChatGPT and student learning studies (query text not kept)",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-21",
+   "query": "AI tutoring study results May 2026 students learning gains",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-22",
+   "query": "AI tutor randomized trial results April 2026 students",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-23",
+   "query": "AI chatbot students study learning outcomes published April 2026 university experiment",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-24",
+   "query": "AI tutoring or chatbot students randomized trial results March 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-25",
+   "query": "AI students learning study published March 2026 effect test scores",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-education-26",
+   "query": "AI tutor students study results January OR February 2026 learning",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Course-integrated AI tutor lowered grades 0.37 SD in a randomized university trial (IZA DP 18989)",
+   "url": "https://www.iza.org/publications/dp/18989",
+   "date": "2026-10-01",
+   "found_by": [
+    "bf-2026-education-5"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-10-01-umd-ai-tutor-lower-grades",
+   "category": "education"
+  },
+  {
+   "title": "UMD AI tutoring study coverage (WINS Solutions)",
+   "url": "https://www.winssolutions.org/ai-tutoring-college-grades-maryland-study/",
+   "date": "2026-10-07",
+   "found_by": [
+    "bf-2026-education-6"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-10-01-umd-ai-tutor-lower-grades",
+   "category": "education"
+  },
+  {
+   "title": "Making AI Tutoring Work for Poorer Schools (IZA DP 19025): reviews Rori Ghana, Copilot Nigeria, Gemini Sierra Leone and a null rural China trial",
+   "url": "https://docs.iza.org/dp19025.pdf",
+   "date": "2026-10-01",
+   "found_by": [
+    "bf-2026-education-4",
+    "bf-2026-education-5"
+   ],
+   "outcome": "lead",
+   "reason": "A review essay, not a result itself (Review articles are leads). Trials it names not on the site: Rori in Ghana (0.36 SD), Microsoft Copilot in Nigeria (0.31 SD) and an AI personalization trial in rural China (-0.04 SD, a setback); find each original paper and enter it by its own date.",
+   "category": "education"
+  },
+  {
+   "title": "From Cheap Answers to Lasting Learning (IZA DP 19072)",
+   "url": "https://docs.iza.org/dp19072.pdf",
+   "date": "2026-11-01",
+   "found_by": [
+    "bf-2026-education-4"
+   ],
+   "outcome": "skipped",
+   "reason": "Perspective and review paper with no new result (Review articles are leads, sourced to the results themselves)",
+   "category": "education"
+  },
+  {
+   "title": "Faster Completion, Less Learning: ALEKS word-problem accuracy fell after ChatGPT (UC Irvine, McGraw Hill)",
+   "url": "https://hechingerreport.org/proof-points-ai-eroding-math-skills/",
+   "date": "2026-06-01",
+   "found_by": [
+    "bf-2026-education-2"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies as a setback for a kind of tool students use (observational, independent preprint), but dated June 2026 (arXiv 2605.21629), before this window; for the 2026 education backfill.",
+   "category": "education"
+  },
+  {
+   "title": "Bocconi and OpenAI randomized experiment: ChatGPT and causal-reasoning training on business case writing",
+   "url": "https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training/",
+   "date": "2026-08-27",
+   "found_by": [
+    "bf-2026-education-5"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (randomized, self-reported), but dated 2026-08-27, before this window; open the working paper for effect sizes.",
+   "category": "education"
+  },
+  {
+   "title": "GED and Me AI tutor linked to higher math retake pass rates (PR Newswire)",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261201dc09887/new-data-shows-ai-tutor-is-helping-adult-learners-improve-ged-outcomes",
+   "date": "2026-12-01",
+   "found_by": [
+    "bf-2026-education-6"
+   ],
+   "outcome": "lead",
+   "reason": "Not opened; dated 2026-12-01, after this window and inside the earlier sweep range, not on the site. Open and check for a measured comparison.",
+   "category": "education"
+  },
+  {
+   "title": "Five things to know about a new AI tutor study (The 74)",
+   "url": "https://www.the74million.org/article/five-things-you-should-know-about-new-ai-tutor-study/",
+   "date": "2026-12-09",
+   "found_by": [
+    "bf-2026-education-1"
+   ],
+   "outcome": "lead",
+   "reason": "Not opened; December 2026, after this window. Identify the study and check whether it is on the site.",
+   "category": "education"
+  },
+  {
+   "title": "Harvard AI tutor study eleven months later (ETC Journal)",
+   "url": "https://etcjournal.com/2026/10/17/the-harvard-ai-tutor-study-eleven-months-later/",
+   "date": "2026-10-17",
+   "found_by": [
+    "bf-2026-education-6"
+   ],
+   "outcome": "skipped",
+   "reason": "Commentary written with AI assistance about an older study (opinion; machine-assisted coverage is not a source)",
+   "category": "education"
+  },
+  {
+   "title": "Teachers save time with AI surveys (Gallup, EdSource)",
+   "url": "https://edsource.org/updates/artificial-intelligence-tools-help-teachers-save-time-new-survey-finds",
+   "date": "2026-06-01",
+   "found_by": [
+    "bf-2026-education-3"
+   ],
+   "outcome": "skipped",
+   "reason": "Survey of teachers' own estimates of time saved, outside this window; not a measured result for students",
+   "category": "education"
+  },
+  {
+   "title": "AI tutors not yet a replacement for humans (The 74)",
+   "url": "https://www.the74million.org/article/ai-tutors-not-yet-a-replacement-for-humans/",
+   "date": "2026-09-01",
+   "found_by": [
+    "bf-2026-education-9"
+   ],
+   "outcome": "skipped",
+   "reason": "Re-reports the Khanmigo trial already on the site and earlier studies; no new result.",
+   "category": "education"
+  },
+  {
+   "title": "One Click Away: AI Tutoring with Khanmigo in a Two-Year School Experiment (NBER w35620)",
+   "url": "https://www.nber.org/papers/w35620",
+   "date": "2026-08-18",
+   "found_by": [
+    "bf-2026-education-10"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-08-18-khanmigo-tennessee-rct",
+   "category": "education"
+  },
+  {
+   "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence (NBER w36146)",
+   "url": "https://www.nber.org/papers/w36146",
+   "date": "2026-12-14",
+   "found_by": [
+    "bf-2026-education-10",
+    "bf-2026-education-11"
+   ],
+   "outcome": "lead",
+   "reason": "Released 2026-12-14 (Hechinger/KQED), after this window and not yet on the site; 0.066 SD gain two years after adoption across 4,243 schools. For the nightly run.",
+   "category": "education"
+  },
+  {
+   "title": "New project identifies strengths and weaknesses of a collection of AI learning tools (Education Week)",
+   "url": "https://www.edweek.org/technology/new-project-identifies-strengths-and-weaknesses-of-a-collection-of-ai-learning-tools/2026/09",
+   "date": "2026-09-14",
+   "found_by": [
+    "bf-2026-education-12"
+   ],
+   "outcome": "skipped",
+   "reason": "Qualitative profiles by Instruction Partners that it says are not ratings; no result tied to a named tool.",
+   "category": "education"
+  },
+  {
+   "title": "What students gain from ChatGPT and critical-thinking training (OpenAI, Bocconi; CEPR DP 21882)",
+   "url": "https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training/",
+   "date": "2026-08-27",
+   "found_by": [
+    "bf-2026-education-13"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-08-27-bocconi-chatgpt-business-case-rct",
+   "category": "education"
+  },
+  {
+   "title": "Chicago Public Schools shifts 2026 AI rollout (Axios)",
+   "url": "https://www.axios.com/local/chicago/2026/08/24/chicago-public-schools-scrap-google-gemini-roll-out-in-2026?stream=top",
+   "date": "2026-08-24",
+   "found_by": [
+    "bf-2026-education-15"
+   ],
+   "outcome": "skipped",
+   "reason": "A planned rollout was cancelled before use; no result from the three-school pilot was reported.",
+   "category": "education"
+  },
+  {
+   "title": "From cheap answers to lasting learning: AI tutoring and educational inequality (IZA DP 19072)",
+   "url": "https://docs.iza.org/dp19072.pdf",
+   "date": "2026-11-01",
+   "found_by": [
+    "bf-2026-education-14"
+   ],
+   "outcome": "skipped",
+   "reason": "Policy review of about 20 earlier trials; re-reports results, no new trial.",
+   "category": "education"
+  },
+  {
+   "title": "When does AI help most with tutoring? What emerging research says (Education Week)",
+   "url": "https://www.edweek.org/technology/when-does-ai-help-most-with-tutoring-what-emerging-research-says/2026/08",
+   "date": "2026-08-01",
+   "found_by": [
+    "bf-2026-education-15"
+   ],
+   "outcome": "skipped",
+   "reason": "Research roundup; not opened, re-reports studies.",
+   "category": "education"
+  },
+  {
+   "title": "Making AI tutoring productive: evidence from a mastery-based math practice experiment (NBER w35621)",
+   "url": "https://www.nber.org/papers/w35621",
+   "date": "2026-08-01",
+   "found_by": [
+    "bf-2026-education-16"
+   ],
+   "outcome": "lead",
+   "reason": "NBER 2026 (issue date not shown; numbering suggests August, next to w35620 of 2026-08-18). RCT with 6,000+ students; abstract gives no effect sizes. Likely mixed. Open the paper and date it.",
+   "category": "education"
+  },
+  {
+   "title": "Measuring the impact of learning with AI in Sierra Leone and beyond (Google DeepMind)",
+   "url": "https://deepmind.google/blog/measuring-the-impact-of-learning-with-ai-in-sierra-leone-and-beyond/",
+   "date": "2026-06-09",
+   "found_by": [
+    "bf-2026-education-18"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-06-09-gemini-guided-learning-sierra-leone-rct",
+   "category": "education"
+  },
+  {
+   "title": "Faster completion, less learning: ALEKS word-problem accuracy fell after ChatGPT (arXiv 2605.21629)",
+   "url": "https://hechingerreport.org/proof-points-ai-eroding-math-skills/",
+   "date": "2026-05-01",
+   "found_by": [
+    "bf-2026-education-18"
+   ],
+   "outcome": "lead",
+   "reason": "arXiv id 2605 means first posted in May 2026; Hechinger (2026-07-06) calls it a June working paper. Proctored word-problem accuracy fell from about 80% to 60%. Setback; for the May window, with the arXiv date.",
+   "category": "education"
+  },
+  {
+   "title": "Faster completion, less learning (arXiv 2605.21629)",
+   "url": "https://arxiv.org/abs/2605.21629",
+   "date": "2026-05-20",
+   "found_by": [
+    "bf-2026-education-20"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-05-20-aleks-chatgpt-less-learning",
+   "category": "education"
+  },
+  {
+   "title": "Making AI Tutoring Productive (NBER w35621)",
+   "url": "https://www.nber.org/papers/w35621",
+   "found_by": [
+    "bf-2026-education-21"
+   ],
+   "outcome": "skipped",
+   "reason": "Outside this window; for the nightly runs or a later recheck, not May.",
+   "category": "education"
+  },
+  {
+   "title": "What students gain from ChatGPT and critical-thinking training (OpenAI)",
+   "url": "https://openai.com/index/what-students-gain-from-chatgpt-critical-thinking-training/",
+   "date": "2026-08-27",
+   "found_by": [
+    "bf-2026-education-23"
+   ],
+   "outcome": "on-site",
+   "reason": "The Bocconi experiment; its project is already on the site.",
+   "category": "education"
+  },
+  {
+   "title": "Understanding AI and learning outcomes (OpenAI)",
+   "url": "https://openai.com/index/understanding-ai-and-learning-outcomes/",
+   "date": "2026-03-04",
+   "found_by": [
+    "bf-2026-education-25"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-03-04-chatgpt-study-mode-exam-trial",
+   "category": "education"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "2026-04-29-ai-weather-extremes-science-advances",
+  "date": "2026-04-29",
+  "added": "2026-12-18",
+  "title": "Peer review confirms physics model beats AI on record weather extremes: KIT study",
+  "project": "ai-weather-record-extremes-test",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a preprint result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "Researchers at the Karlsruhe Institute of Technology, ETH Zurich and the University of Geneva.",
+  "in_short": "The study that found AI weather models forecast record-breaking heat, cold and wind worse than a physics-based model has been published in Science Advances. The finding held.",
+  "impact": "The published study again finds ECMWF's HRES beat GraphCast, Pangu-Weather and Fuxi on record events, with the gap widest at shorter lead times. For 2020 alone it counted about 160,000 heat, 33,000 cold and 53,000 wind records (Carbon Brief).",
+  "caveats": "Past records only, against one physics model. Error sizes are shown only in charts. The journal publication day is not confirmed; this is dated to Carbon Brief's report of the published paper.",
+  "in_detail": "The Science Advances version keeps the preprint design: record events defined against ERA5 reanalysis for 1979 to 2017, with forecast errors of each AI model compared with HRES at matched lead times. AI models underestimated both how often and how far records were broken.",
+  "sources": [
+    {
+      "title": "Physics-based weather models more reliable than AI for extreme events (KIT press release 040/2026)",
+      "url": "https://www.kit.edu/kit/english/pi_2026_040_physics-based-weather-models-more-reliable-than-ai-for-extreme-events.php",
+      "kind": "primary"
+    },
+    {
+      "title": "Traditional models still 'outperform AI' for extreme weather forecasts (Carbon Brief)",
+      "url": "https://carbonbrief.org/traditional-models-still-outperform-ai-for-extreme-weather-forecasts",
+      "kind": "independent"
+    },
+    {
+      "title": "Physics-based models still beat AI for predicting extreme weather events (Physics World)",
+      "url": "https://physicsworld.com/a/physics-based-models-still-beat-ai-for-predicting-extreme-weather-events/",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2025-08-21-ai-weather-models-miss-record-extremes"
+}

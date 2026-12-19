@@ -1,0 +1,32 @@
+{
+  "id": "2025-07-17-dwp-uc-advances-model-fairness",
+  "date": "2025-07-17",
+  "added": "2026-12-19",
+  "title": "Fraud model finds about 3 times more risky advances, but over-flags some groups: DWP",
+  "project": "dwp-universal-credit-advances-model",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Hit rate 2.9 times a random sample; uneven across groups",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "The UK Department for Work and Pensions (DWP).",
+  "in_short": "The UK benefits department's AI model for spotting fraud in advance payments found risky requests about three times as well as random checks. But it flagged older claimants and non-UK nationals more often without being right more often. The department said it would retrain it.",
+  "impact": "For advances requested from April 2024 to March 2025, DWP reports the model was 2.9 times as effective at identifying high-risk advances as a random control sample. Non-UK nationals were referred 2.27 times as often as UK nationals, with no significant difference in correct referrals (0.97). Claimants aged 55-65 were referred 2.80 times as often as those aged 35-44, but correctly referred at 0.58 times the rate.",
+  "caveats": "DWP's own analysis, which it calls experimental. Disability could not be analysed because too few claimants answered equality questions. DWP judged the concerns minimal, since a human makes every final decision, but committed to retrain the model. No savings in pounds are given; a £4.4 million figure reported elsewhere could not be checked.",
+  "in_detail": "The model risk-scores requests for advance payments and refers high-risk ones to a caseworker for a fraud check; it makes no automated decisions. About 1.4 million advances worth about £0.8bn were requested in the year. The assessment compares referral and correct-referral rates across groups as relative likelihoods, and measures effectiveness against a randomly sampled control group.",
+  "sources": [
+    {
+      "title": "Universal Credit Advances Model: Fairness Assessment, 1 April 2024 to 31 March 2025 (DWP, GOV.UK)",
+      "url": "https://www.gov.uk/government/publications/fairness-assessment-including-statistical-analysis-of-the-universal-credit-advances-machine-learning-model-1-april-2024-to-31-march-2025/universal-credit-advances-model-fairness-assessment",
+      "kind": "primary"
+    }
+  ]
+}

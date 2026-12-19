@@ -1,0 +1,37 @@
+{
+  "id": "2024-10-03-astar-generative-solar-acceptors",
+  "date": "2024-10-03",
+  "added": "2026-12-19",
+  "title": "AI-designed solar cell molecules made and tested in the lab: A*STAR",
+  "project": "astar-generative-nfa-design",
+  "category": "energy",
+  "regions": [
+    "Singapore"
+  ],
+  "org_types": [
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Seven molecules made; no comparison with conventional design",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at Singapore's Agency for Science, Technology and Research (A*STAR).",
+  "in_short": "Machine learning models proposed new light-absorbing molecules for flexible organic solar panels. In lab tests, all seven that were made performed close to what the models predicted.",
+  "impact": "The team synthesised seven AI-proposed non-fullerene acceptor candidates, each in three or fewer steps. Power conversion efficiencies calculated from their measured energy levels ranged from 6.7% to 11.8%, and A*STAR reports they closely matched the models' predictions.",
+  "caveats": "Lab stage only; the efficiencies are calculated from measured molecular energy levels, not taken from finished solar cells. No comparison with molecules designed the usual way or with leading acceptors is given. The work is the developers' own, though peer-reviewed.",
+  "in_detail": "Generative models trained on a dataset of more than 51,000 acceptor molecules proposed new candidates without explicit design rules. Seven were made and their frontier orbital energies measured, from which a model-based efficiency was derived and compared with the predictions. The paper appeared in ACS Energy Letters.",
+  "sources": [
+    {
+      "title": "Generative design and experimental validation of non-fullerene acceptors for photovoltaics (ACS Energy Letters, A*STAR repository)",
+      "url": "https://oar.a-star.edu.sg/communities-collections/articles/21152",
+      "kind": "primary"
+    },
+    {
+      "title": "Man-machine team-up boosts solar materials search (A*STAR Research)",
+      "url": "https://research.a-star.edu.sg/articles/highlights/man-machine-team-up-boosts-solar-materials-search/",
+      "kind": "primary"
+    }
+  ]
+}

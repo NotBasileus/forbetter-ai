@@ -1,0 +1,294 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2025-health-1",
+   "query": "AI randomized trial results October 2025 patients outcomes published",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-health-2",
+   "query": "AI screening study November 2025 cancer detection rate increase hospital",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-health-3",
+   "query": "AI tool hospital December 2025 study results reduced deaths or readmissions",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-health-4",
+   "query": "\"December 2025\" AI study patients Lancet OR NEJM AI OR Nature Medicine results primary care Africa India",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-health-5",
+   "query": "AI study patients results July 2025 hospital trial published outcomes improved",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-health-6",
+   "query": "AI diagnosis tool August 2025 study accuracy doctors compared randomized",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-health-7",
+   "query": "AI health September 2025 rollout results NHS OR clinic patients waiting times cut",
+   "results": 15
+  },
+  {
+   "id": "bf-2025-health-8",
+   "query": "AI randomized trial results published May 2025 patients outcomes clinical",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-health-9",
+   "query": "AI mammography screening study results 2025 April cancer detection rate",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-health-10",
+   "query": "AI tuberculosis OR diabetic retinopathy screening deployment results June 2025 low-income country",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-health-11",
+   "query": "Cleland Tanzania artificial intelligence diabetic retinopathy screening randomised trial referral attendance preprint",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-health-12",
+   "query": "AI clinical trial results January 2025 published Lancet OR NEJM OR JAMA artificial intelligence patients",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-health-13",
+   "query": "AI sepsis OR deterioration alert hospital results February 2025 mortality",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-health-14",
+   "query": "AI chest x-ray OR TB OR stroke detection deployment evaluation results March 2025",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-health-15",
+   "query": "CONCERN early warning system cluster randomized trial nursing medRxiv preprint Rossetti mortality",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "AI-powered diabetes prevention program shows similar benefits to those led by people (Johns Hopkins)",
+   "url": "https://hopkinsmedicine.org/news/newsroom/news-releases/2025/10/ai-powered-diabetes-prevention-program-shows-similar-benefits-to-those-led-by-people",
+   "date": "2025-10-27",
+   "outcome": "entry",
+   "entry_id": "2025-10-27-ai-diabetes-prevention-trial",
+   "found_by": [
+    "bf-2025-health-1"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Nature Health study of DeepHealth AI breast cancer detection workflow (RadNet)",
+   "url": "https://www.radnet.com/about-radnet/news/nature-health-study-deephealth-ai-breast-cancer-detection",
+   "date": "2025-11-17",
+   "outcome": "entry",
+   "entry_id": "2025-11-17-deephealth-assure-breast-screening",
+   "found_by": [
+    "bf-2025-health-2"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "RWJBarnabas Epic Deterioration Index and hospital deaths (NEJM AI)",
+   "url": "https://www.rutgers.edu/news/rwjbarnabas-health-and-rutgers-researchers-find-ai-tool-helps-detect-patients-risk-earlier",
+   "date": "2026-07-28",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-07-28-rwjbarnabas-deterioration-alerts-mortality.",
+   "found_by": [
+    "bf-2025-health-3"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Glasgow and Aberdeen study: AI increases cancer detection by more than 10 percent",
+   "url": "https://www.gla.ac.uk/news/headline_1254128_en.html",
+   "date": "2026-03",
+   "outcome": "skipped",
+   "reason": "Result from March 2026, outside this window; for the 2026 health cell, which a later run can recheck.",
+   "found_by": [
+    "bf-2025-health-2"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Toronto ChartWatch cuts unexpected hospital deaths 26%",
+   "url": "https://www.utoronto.ca/news/ai-tool-reduces-risk-unexpected-hospital-deaths-26-cent-study",
+   "date": "2024-09",
+   "outcome": "lead",
+   "reason": "Seen in results; dated 2024, not opened. For the 2024 health cell.",
+   "found_by": [
+    "bf-2025-health-3"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Pioneering an AI clinical copilot with Penda Health (OpenAI)",
+   "url": "https://openai.com/index/ai-clinical-copilot-penda-health",
+   "date": "2025-07-22",
+   "outcome": "entry",
+   "entry_id": "2025-07-22-penda-ai-consult-errors",
+   "found_by": [
+    "bf-2025-health-5"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "GOSH-led trial of AI scribe technology (Great Ormond Street Hospital)",
+   "url": "https://www.gosh.nhs.uk/news/researchgosh-led-trial-of-ai-scribe-technology-shows-transformative-benefits-for-patients-and-clinicians-across-london/",
+   "date": "2025-09-04",
+   "outcome": "entry",
+   "entry_id": "2025-09-04-tortus-ai-scribe-london-trial",
+   "found_by": [
+    "bf-2025-health-7"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Major NHS AI scribe trial shows transformative patient benefits (Digital Health)",
+   "url": "https://www.digitalhealth.net/2025/09/major-nhs-ai-scribe-trial-shows-transformative-patient-benefits/",
+   "date": "2025-09",
+   "outcome": "on-site",
+   "reason": "Same result as 2025-09-04-tortus-ai-scribe-london-trial; page would not open.",
+   "found_by": [
+    "bf-2025-health-7"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "More patients seen quicker for eye care with AI (NHS South East)",
+   "url": "https://www.england.nhs.uk/south-east/2025/10/09/more-patients-seen-quicker-for-eye-care-as-region-harnesses-power-of-ai-to-cut-waiting-times/",
+   "date": "2025-10-09",
+   "outcome": "lead",
+   "reason": "Q4 2025 result not opened in the Q4 run; open for figures.",
+   "found_by": [
+    "bf-2025-health-7"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Major NHS AI trial delivers time and cost savings (GOV.UK, Copilot)",
+   "url": "https://www.gov.uk/government/news/major-nhs-ai-trial-delivers-unprecedented-time-and-cost-savings",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; check date, measured versus projected figures, and whether a benefit to patients is described.",
+   "found_by": [
+    "bf-2025-health-7"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "UCLA study: AI and early detection of breast cancers (UCLA Newsroom)",
+   "url": "https://newsroom.ucla.edu/releases/ai-early-detection-breast-cancers-ucla-study",
+   "date": "2025-05-05",
+   "outcome": "entry",
+   "entry_id": "2025-05-05-transpara-ucla-interval-cancers",
+   "found_by": [
+    "bf-2025-health-9"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Implementing an AI system into a diabetic eye screening programme in Tanzania (editorial)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12138883/",
+   "date": "2024-12-16",
+   "outcome": "skipped",
+   "reason": "Implementation editorial with no results; cited on the 2026 trial entry.",
+   "found_by": [
+    "bf-2025-health-10"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI screening helps more people with diabetes access sight-saving eye care (LSHTM)",
+   "url": "https://www.lshtm.ac.uk/newsevents/news/2026/ai-screening-helps-more-people-diabetes-access-sight-saving-eye-care",
+   "date": "2026-10-13",
+   "outcome": "entry",
+   "entry_id": "2026-10-13-tanzania-ai-eye-screening-trial",
+   "found_by": [
+    "bf-2025-health-10",
+    "bf-2025-health-11"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "UCLA study finds AI scribes may reduce documentation time",
+   "url": "https://www.uclahealth.org/news/release/ucla-study-finds-ai-scribes-may-reduce-documentation-time",
+   "date": "2025-11-26",
+   "outcome": "entry",
+   "found_by": [
+    "bf-2025-health-8"
+   ],
+   "category": "health",
+   "entry_id": "2025-11-26-ucla-ai-scribes-randomized-trial"
+  },
+  {
+   "title": "AI clinical support tool improved clinician decisions in primary care trial (Birmingham)",
+   "url": "https://www.birmingham.ac.uk/news/2026/ai-clinical-support-tool-improved-clinician-decisions-in-real-world-primary-care-trial",
+   "date": "2026-06-26",
+   "outcome": "on-site",
+   "reason": "Kenya AI Consult trial, already on the site as 2026-06-26-ai-consult-kenya-trial.",
+   "found_by": [
+    "bf-2025-health-8"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Nurses and AI collaborate to save lives (Columbia, Nature Medicine)",
+   "url": "https://www.cuimc.columbia.edu/news/nurses-and-ai-collaborate-save-lives",
+   "date": "2025-04-02",
+   "outcome": "entry",
+   "entry_id": "2025-04-02-concern-ews-nature-medicine",
+   "found_by": [
+    "bf-2025-health-13"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Multisite Pragmatic Cluster-Randomized Controlled Trial of the CONCERN Early Warning System (medRxiv)",
+   "url": "https://pesquisa.bvsalud.org/portal/resource/es/mdl-38883706",
+   "date": "2024-06-04",
+   "outcome": "entry",
+   "entry_id": "2024-06-04-concern-ews-trial-preprint",
+   "found_by": [
+    "bf-2025-health-15"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Bringing foundational models to the front lines of TB screening (Google Research)",
+   "url": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening",
+   "date": "2026-10-23",
+   "outcome": "entry",
+   "found_by": [
+    "bf-2025-health-14"
+   ],
+   "category": "health",
+   "entry_id": "2026-10-23-nexus-ai-tb-xray-africa"
+  },
+  {
+   "title": "Birmingham AI clinical support tool trial",
+   "url": "https://www.birmingham.ac.uk/news/2026/ai-clinical-support-tool-improved-clinician-decisions-in-real-world-primary-care-trial",
+   "date": "2026-06-26",
+   "outcome": "on-site",
+   "reason": "Kenya AI Consult trial already on the site.",
+   "found_by": [
+    "bf-2025-health-12"
+   ],
+   "category": "health"
+  }
+ ]
+}

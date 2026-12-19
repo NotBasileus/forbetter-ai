@@ -1,0 +1,38 @@
+{
+  "id": "2026-05-27-eccc-geml-operational",
+  "date": "2026-05-27",
+  "added": "2026-12-19",
+  "title": "Canada's weather service puts AI-guided global forecasts into daily use: ECCC GEML",
+  "project": "eccc-geml-hybrid",
+  "category": "weather",
+  "regions": [
+    "Canada"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Status change: earlier tested method now operational; no new figures",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Environment and Climate Change Canada, with an AI model built on Google DeepMind's open GraphCast.",
+  "in_short": "Canada's national weather service now runs its hybrid forecast system every day, after testing it on past weather. The AI model guides large-scale patterns while the physics model handles storms and heavy rain.",
+  "impact": "ECCC says the hybrid system was compared systematically with the current operational system before launch, and that GEML is better at large-scale patterns, especially at longer lead times. The release gives no figures. The agency's 2024 preprint reported 5-10% lower 500 hPa error and 12-18 hours of extra predictability on past cases.",
+  "caveats": "No verification figures for the operational version are published, so its gain in live use is not shown. The only figures are the agency's own, from 2022 test cases. GEML forecasts only a few variables, so it cannot replace the physics model on its own.",
+  "in_detail": "GEML, the Global Environmental eMuLator, is an in-house model based on GraphCast and trained on ERA5 and ECMWF analyses. Through spectral nudging it steers the physics-based global system toward its large-scale state, while smaller scales evolve under the physics. The launch moves the method from research tests into ECCC's operational forecasting.",
+  "sources": [
+    {
+      "title": "Environment and Climate Change Canada launches AI weather model to strengthen forecasting for severe weather (Government of Canada)",
+      "url": "https://www.canada.ca/en/environment-climate-change/news/2026/05/environment-and-climate-change-canada-launches-ai-weather-model-to-strengthen-forecasting-for-severe-weather.html",
+      "kind": "primary"
+    },
+    {
+      "title": "Bridging physics and machine learning to enhance weather forecasting at ECCC (EGU26 abstract)",
+      "url": "https://meetingorganizer.copernicus.org/EGU26/EGU26-7801.html",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2024-07-08-eccc-spectral-nudging-preprint"
+}

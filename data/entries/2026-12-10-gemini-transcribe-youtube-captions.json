@@ -14,13 +14,13 @@
   "maturity": "at-scale",
   "significance": "moderate",
   "significance_reason": "35% fewer live caption errors than the model it replaces",
-  "evidence": "self-reported",
+  "evidence": "independent",
   "method": "controlled",
   "outcome": "advance",
   "who": "Google, which now uses the models for YouTube's automatic captions.",
   "in_short": "YouTube's automatic captions now come from new Google speech models that make fewer mistakes, on every video including Shorts. Captions help deaf and hard-of-hearing viewers, and anyone watching without sound.",
-  "impact": "On Artificial Analysis benchmarks cited by Google, word errors on recorded audio fell to 2.2% from 2.6% for its previous model, and on live audio to 2.6% from 4.0%. The models now write captions for all YouTube videos.",
-  "caveats": "Google's own announcement. It does not report caption quality for deaf viewers or how YouTube's captions changed in practice, and benchmark audio is not the same as everyday video.",
+  "impact": "On Artificial Analysis benchmarks cited by Google, word errors on recorded audio fell to 2.2% from 2.6% for its previous model, and on live audio to 2.6% from 4.0%. Artificial Analysis, which runs its own tests, lists recorded-audio error rates of 2.14% for the new model and 2.54% for the previous one. The models now write captions for all YouTube videos.",
+  "caveats": "The figures were measured by Artificial Analysis, a separate benchmarking firm, on its own test sets; the live-audio figures were confirmed only on Google's page. Google does not report caption quality for deaf viewers or how YouTube's captions changed in practice, and benchmark audio is not the same as everyday video.",
   "in_detail": "Gemini Transcribe 1 handles recordings up to eight hours in 93 languages; Transcribe Live 1 streams in 88. Both detect the language automatically and give word-level timestamps for tighter caption timing. On the FLEURS test, 19 of 25 major languages scored under 5% error. The models also run in the Gemini app, with Chrome next.",
   "sources": [
     {
@@ -34,9 +34,25 @@
       "kind": "primary"
     },
     {
+      "title": "Speech to Text leaderboard (Artificial Analysis)",
+      "url": "https://artificialanalysis.ai/speech-to-text/non-streaming",
+      "kind": "independent"
+    },
+    {
+      "title": "Speech to Text benchmarking methodology (Artificial Analysis)",
+      "url": "https://artificialanalysis.ai/speech-to-text/methodology",
+      "kind": "independent"
+    },
+    {
       "title": "Google has new speech-to-text models; they're already writing YouTube captions (iPhone in Canada)",
       "url": "https://www.iphoneincanada.ca/2026/12/11/gemini-transcribe-1-youtube-captions/",
       "kind": "independent"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Evidence changed from self-reported to independent: the error rates were measured by Artificial Analysis, a separate benchmarking firm. Added its leaderboard figures as a source."
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "2025-01-21-tucson-ai-signals-delay",
+  "date": "2025-01-21",
+  "added": "2026-12-18",
+  "title": "AI traffic signals cut delay 23% on one Tucson corridor, vendor data shows: NoTraffic",
+  "project": "tucson-ai-signals",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Red-light running down 80%, with no baseline or period",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The City of Tucson, using signal systems from NoTraffic and InSync; figures from NoTraffic, first published on NVIDIA's blog and later reported by KGUN 9.",
+  "in_short": "Tucson runs AI-managed traffic signals at dozens of intersections. On one main road, average delays fell by about a quarter, and the company reports far less red-light running.",
+  "impact": "Tucson has the technology at 92 intersections (KGUN 9; NVIDIA's earlier post said more than 80). NoTraffic data show an average 23% delay reduction on West Ajo Way and red-light running reduced by nearly 80%, with no time frame or baseline. Other company figures, such as rush-hour delays cut by up to 46%, are estimates or best cases (NVIDIA blog, January 2025; KGUN 9).",
+  "caveats": "All figures come from the vendor, with no baselines, periods or independent check. The red-light figure has no starting count, so chance or other changes could explain it. No crash figures were given.",
+  "in_detail": "The city uses NoTraffic's AI Mobility platform on several corridors and InSync's system on Park and Campbell. The first deployment was on West Ajo Way, later extended to stretches of Campbell and Broadway. The city engineer described how it works but gave no figures.",
+  "sources": [
+    {
+      "title": "NoTraffic reduces road delays and carbon emissions with AI (NVIDIA blog)",
+      "url": "https://blogs.nvidia.com/blog/notraffic-reduces-road-delays-carbon-emissions",
+      "kind": "primary"
+    },
+    {
+      "title": "AI on the road: new data shows AI saves Tucson drivers time and money (KGUN 9)",
+      "url": "https://www.kgun9.com/news/community-inspired-journalism/midtown-news/ai-on-the-road-new-data-shows-ai-saves-tucson-drivers-time-and-money",
+      "kind": "independent"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-19",
+      "note": "Date moved from 2025-02-20 to 2025-01-21, and the id from 2025-02-20-tucson-ai-signals-delay: the 23% delay and nearly 80% red-light figures were already public in an NVIDIA blog post of 21 January 2025, now added as a source. Ratings unchanged."
+    }
+  ]
+}

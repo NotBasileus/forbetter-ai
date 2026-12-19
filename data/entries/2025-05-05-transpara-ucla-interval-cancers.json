@@ -1,0 +1,33 @@
+{
+  "id": "2025-05-05-transpara-ucla-interval-cancers",
+  "date": "2025-05-05",
+  "added": "2026-12-19",
+  "title": "AI flags three in four missed breast cancers on earlier mammograms: Transpara at UCLA",
+  "project": "transpara",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Flag rates on missed cancers only; false alarms not measured",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at UCLA Health, testing ScreenPoint Medical's Transpara software.",
+  "in_short": "On past mammograms of women whose breast cancer was found between screenings, AI flagged most of the earlier scans that doctors had read as normal. It was a look back at old records, not use in screening.",
+  "impact": "Of 148 cancers found between screenings, the AI gave a high-risk score to 76% of the earlier mammograms that had been read as normal, 90% of those missed through reading errors, and about half of true interval cancers, which arose after the earlier screen (UCLA, Journal of the National Cancer Institute).",
+  "caveats": "Past records from one US health system. Only women who later had cancer were studied, so how often the AI would flag healthy women was not measured. Flagging is not the same as finding the cancer earlier in practice. The journal paper may have appeared before this date.",
+  "in_detail": "A retrospective study drew on nearly 185,000 mammograms from 2010 to 2019, both 2D and 3D tomosynthesis. Radiologists classified why each interval cancer was missed, then the AI scored the prior screening exams; a score of 8 or more out of 10 counted as flagged.",
+  "sources": [
+    {
+      "title": "UCLA study on AI and early detection of breast cancers (UCLA Newsroom)",
+      "url": "https://newsroom.ucla.edu/releases/ai-early-detection-breast-cancers-ucla-study",
+      "kind": "primary"
+    }
+  ]
+}

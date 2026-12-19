@@ -1,0 +1,32 @@
+{
+  "id": "2026-02-18-feedbackwriter-randomized-trial",
+  "date": "2026-02-18",
+  "added": "2026-12-19",
+  "title": "AI-suggested feedback improved essay revisions, not test scores: FeedbackWriter",
+  "project": "feedbackwriter",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Revisions up 0.50 SD; no gain on the later knowledge test",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Researchers at the University of Michigan, in an introductory economics course.",
+  "in_short": "In a university trial, teaching assistants who built their essay comments from AI suggestions gave feedback that led to better revisions. Students did not do better on a later knowledge test.",
+  "impact": "In a randomized trial with 354 students and 1,366 graded essays, revisions after AI-assisted feedback scored higher, an effect size of d = 0.50. Mean post-test scores were 0.59 with the tool and 0.56 without, a difference the paper reports as not significant (p = 0.31). Teaching assistants spent about the same time grading in both conditions (arXiv paper).",
+  "caveats": "The builders' own preprint. Revision quality was scored by a GPT-4o rubric scorer, which matched an expert on 84.6% of 60 checked essays; the post-test was graded by hand. One course at one university, over two essay assignments. Time saved for teaching assistants was not shown.",
+  "in_detail": "Students wrote drafts, then received either handwritten feedback from teaching assistants or feedback the assistants built from AI suggestions they could adopt, edit or dismiss, with conditions switched on the second assignment. Revision gains grew as assistants adopted more suggestions. The learning measure was a hand-graded post-test, on which the conditions did not differ.",
+  "sources": [
+    {
+      "title": "AI-Mediated Feedback Improves Student Revisions: A Randomized Trial with FeedbackWriter in a Large Undergraduate Course (arXiv)",
+      "url": "https://arxiv.org/abs/2602.16820",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "searches": [
+  {
+   "id": "bf-2026-energy-1",
+   "query": "AI power grid results utility October 2026",
+   "results": 20
+  },
+  {
+   "id": "bf-2026-energy-2",
+   "query": "AI helped utility customers save energy bills results 2026 October",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-energy-3",
+   "query": "AI fusion OR solar OR wind forecasting improvement study published October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-energy-4",
+   "query": "AI data center cooling OR building energy use cut percent results September October 2026",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-energy-5",
+   "query": "\"October 2026\" AI grid operator OR transmission OR battery storage results announced percent",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-energy-6",
+   "query": "AI interconnection study faster utility results October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-energy-7",
+   "query": "AI energy news week of October 12 2026 canary media OR utility dive",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-energy-8",
+   "query": "virtual power plant AI demand response results megawatts October 2026",
+   "results": 20
+  },
+  {
+   "id": "bf-2026-energy-9",
+   "query": "AI helped homes OR factories use less electricity study 2026 September October findings",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-energy-10",
+   "query": "AI wind turbine OR solar farm maintenance output increase reported 2026 October",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-energy-11",
+   "query": "AI grid utility results September 2026 savings OR outages OR interconnection",
+   "results": 19
+  },
+  {
+   "id": "bf-2026-energy-12",
+   "query": "AI helped households OR buildings cut energy use study results September 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-energy-13",
+   "query": "AI wind solar battery forecasting OR fusion result announced September 2026 measured",
+   "results": 19
+  },
+  {
+   "id": "bf-2026-energy-14",
+   "query": "utility AI wildfire OR outage prediction results reported September 2026 PG&E OR Xcel",
+   "results": 15
+  },
+  {
+   "id": "bf-2026-energy-15",
+   "query": "AI grid OR power plant OR battery optimization results August 2026 utility reduced",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-energy-16",
+   "query": "AI building energy savings OR data center cooling OR wind solar forecast study August 2026 percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-energy-17",
+   "query": "AI energy result announced August 2026 nuclear OR transmission OR heat pump OR EV charging trial measured",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-energy-18",
+   "query": "AI energy grid OR buildings OR renewables results July 2026 measured savings utility",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-energy-19",
+   "query": "AI power grid OR data center OR battery OR wind farm optimization result reported July 2026 percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-energy-20",
+   "query": "AI climate OR energy results June 2026 emissions OR grid OR methane measured study (energy finds)",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-energy-21",
+   "query": "AI energy savings OR grid OR solar OR battery result announced June 2026 utility percent",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-energy-22",
+   "query": "AI grid energy savings results announced May 2026",
+   "results": 20
+  },
+  {
+   "id": "bf-2026-energy-23",
+   "query": "AI emissions or energy efficiency results April 2026 buildings data centre utility cut percent",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-energy-24",
+   "query": "UK-first trial of AI grid technology, National Grid and Emerald AI (lead recheck)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-energy-25",
+   "query": "AI in Charge NBER w34709 (lead recheck)",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-energy-26",
+   "query": "State of AI for Decarbonisation 2025, Energy Systems Catapult (lead recheck)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-energy-27",
+   "query": "AI energy grid or buildings results January 2026 announced savings measured",
+   "results": 15
+  }
+ ],
+ "items": [
+  {
+   "title": "NextEra Grid Composer: over $20 million in customer savings this year (FPL)",
+   "url": "https://www.powermag.com/nextera-santee-cooper-point-to-real-dollar-savings-from-ai-deployments/",
+   "date": "2026-09-02",
+   "found_by": [
+    "bf-2026-energy-2"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (use with a reported saving, method not-stated, self-reported), but dated 2026-09-02, before this window; Santee Cooper figures in the same article are projections and stay out.",
+   "category": "energy"
+  },
+  {
+   "title": "Schneider Electric study: AI building management cuts HVAC energy 15-27% in simulation",
+   "url": "https://www.achrnews.com/articles/166716-study-ai-enabled-bms-cuts-hvac-energy-use-by-up-to-27",
+   "date": "2026-09-23",
+   "found_by": [
+    "bf-2026-energy-4",
+    "bf-2026-energy-9"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies as a simulation result (early, self-reported), but dated 2026-09-23, five days before this window; rate on the 7.2-12.7% added saving over a traditional BMS, not the up-to figure.",
+   "category": "energy"
+  },
+  {
+   "title": "Portland General Electric and GridCARE unlock 80 MW for data centers",
+   "url": "https://www.energycentral.com/intelligent-utility/post/news-portland-general-electric-invests-in-ai-powered-flexibility-to-ytyCkFKmNBXD6dt",
+   "date": "2025-10-20",
+   "found_by": [
+    "bf-2026-energy-7"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (count of capacity unlocked, method none), but dated 2025-10-20; for the 2025 energy backfill.",
+   "category": "energy"
+  },
+  {
+   "title": "AI in Charge: AI-controlled EV charging cuts peak household demand 42% in a randomized field experiment (NBER w34709)",
+   "url": "https://www.nber.org/papers/w34709",
+   "date": "2026-01-01",
+   "found_by": [
+    "bf-2026-energy-9"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (randomized, independent working paper), but the opened page gives only the year 2026; confirm the exact date for the 2026 energy backfill.",
+   "category": "energy"
+  },
+  {
+   "title": "Oracle Opower 1 GW peak demand reduction",
+   "url": "https://www.unite.ai/da/oracle-opower-ai-helps-utilities-cut-peak-demand-by-1-gw/",
+   "date": "2026-11-11",
+   "found_by": [
+    "bf-2026-energy-2",
+    "bf-2026-energy-8"
+   ],
+   "outcome": "skipped",
+   "category": "energy",
+   "reason": "Withdrawn 2026-12-18: the demand cuts come from messaging programs that predate the AI, whose part is not described, under the revised program-credit rule."
+  },
+  {
+   "title": "CPower, Bentaus and Supermicro flex AI compute load for demand response",
+   "url": "https://www.barchart.com/story/news/415314/cpower-bentaus-and-supermicro-successfully-flex-ai-compute-load-for-demand-response",
+   "date": "2026-01-01",
+   "found_by": [
+    "bf-2026-energy-8"
+   ],
+   "outcome": "skipped",
+   "reason": "Source page would not open (Skip results whose sources no longer open); title suggests AI is the load, not the tool",
+   "category": "energy"
+  },
+  {
+   "title": "NextEra Grid Composer: over $20 million customer savings (Power Magazine)",
+   "url": "https://www.powermag.com/nextera-santee-cooper-point-to-real-dollar-savings-from-ai-deployments/",
+   "date": "2026-09-02",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-02-nextera-grid-composer-savings",
+   "category": "energy"
+  },
+  {
+   "title": "Schneider Electric AI BMS simulation study",
+   "url": "https://www.achrnews.com/articles/166716-study-ai-enabled-bms-cuts-hvac-energy-use-by-up-to-27",
+   "date": "2026-09-23",
+   "found_by": [
+    "lead",
+    "bf-2026-energy-12"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-23-schneider-ai-bms-simulation",
+   "category": "energy"
+  },
+  {
+   "title": "Duke Energy and AWS cut interconnection data prep from two weeks to hours (Canary Media)",
+   "url": "https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid",
+   "date": "2026-12-02",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead",
+   "reason": "The opened article is dated 2026-12-02 and gives only an AWS-reported figure; find the AWS or Duke release to date the result (still in data/leads.json).",
+   "category": "energy"
+  },
+  {
+   "title": "National Grid 2026 utility innovation survey",
+   "url": "https://www.placera.se/pressmeddelanden/national-grid-2026-utility-innovation-survey-industry-leaders-turning-more-to-ai-as-data-center-boom-reshapes-grid-planning-20260918",
+   "date": "2026-09-18",
+   "found_by": [
+    "bf-2026-energy-11"
+   ],
+   "outcome": "skipped",
+   "reason": "Not opened; title describes a survey of industry leaders (opinions, not results)",
+   "category": "energy"
+  },
+  {
+   "title": "PG&E PSPS post-event report, 2026-09-12 event",
+   "url": "https://www.pge.com/assets/pge/docs/outages-and-safety/outage-preparedness-and-support/09-12-2026-psps-post-event-report.pdf",
+   "date": "2026-09-28",
+   "found_by": [
+    "bf-2026-energy-14"
+   ],
+   "outcome": "skipped",
+   "reason": "Not opened; regulatory shutoff report, with no sign that AI results are reported",
+   "category": "energy"
+  },
+  {
+   "title": "Oracle Opower AI helps utilities cut peak demand by 1 GW",
+   "url": "https://www.unite.ai/?p=513082",
+   "date": "2026-11-11",
+   "found_by": [
+    "bf-2026-energy-15"
+   ],
+   "outcome": "skipped",
+   "category": "energy",
+   "reason": "Withdrawn 2026-12-18: the demand cuts come from messaging programs that predate the AI, whose part is not described, under the revised program-credit rule."
+  },
+  {
+   "title": "Avista, PG&E, Ameren AI demonstrations (Utility Dive via Yahoo)",
+   "url": "https://www.yahoo.com/news/avista-pg-e-ameren-ai-091844645.html",
+   "date": "2025-03-07",
+   "found_by": [
+    "bf-2026-energy-15"
+   ],
+   "outcome": "lead",
+   "reason": "2025 coverage; Avista/Bidgely 27% fewer high-bill calls and Hitachi price forecasting 20% better; for the 2025 backfill.",
+   "category": "energy"
+  },
+  {
+   "title": "UK-first trial of AI grid technology: data centre power flexibility (National Grid, Emerald AI)",
+   "url": "https://www.nationalgrid.com/uk-first-trial-ai-grid-technology-successfully-demonstrates-ability-data-centres-adjust-power-needs",
+   "date": "2026-03-02",
+   "found_by": [
+    "bf-2026-energy-17"
+   ],
+   "outcome": "lead",
+   "reason": "Released 2026-03-02; for the March window. Simulated grid events, up to 40% demand cut.",
+   "category": "energy"
+  },
+  {
+   "title": "State of AI for Decarbonisation 2025 (Energy Systems Catapult)",
+   "url": "https://es.catapult.org.uk/news/new-report-tracks-ais-role-in-delivering-decarbonisation/",
+   "date": "2026-01-13",
+   "found_by": [
+    "bf-2026-energy-17"
+   ],
+   "outcome": "lead",
+   "reason": "Report of 2026-01-13 listing several UK results (NESO solar forecasting, AI-managed EV charging RCT); each needs its own primary source. For the January window.",
+   "category": "energy"
+  },
+  {
+   "title": "ORNL develops faster method to optimize power generation",
+   "url": "https://www.ornl.gov/news/ornl-develops-faster-method-optimize-power-generation",
+   "date": "2026-09-16",
+   "found_by": [
+    "bf-2026-energy-19"
+   ],
+   "outcome": "skipped",
+   "reason": "Optimization method with no AI or machine learning named.",
+   "category": "energy"
+  },
+  {
+   "title": "ACEEE Summer Study 2026 proceedings (buildings)",
+   "url": "https://www.aceee.org/sites/default/files/proceedings/ssb26/pdfs/088_0959_1434_000936.pdf",
+   "date": "2026-08-01",
+   "found_by": [
+    "bf-2026-energy-18"
+   ],
+   "outcome": "lead",
+   "reason": "Listing of 1,288 papers, not one paper; may hold measured AI building-control results. Worth a dedicated search.",
+   "category": "energy"
+  },
+  {
+   "title": "UK-first trial of AI grid technology (National Grid, Emerald AI)",
+   "url": "https://www.nationalgrid.com/uk-first-trial-ai-grid-technology-successfully-demonstrates-ability-data-centres-adjust-power-needs",
+   "date": "2026-03-02",
+   "found_by": [
+    "bf-2026-energy-22"
+   ],
+   "outcome": "skipped",
+   "reason": "Released 2026-03-02, before this window; already in the energy cell log.",
+   "category": "energy"
+  },
+  {
+   "title": "UK-first trial of AI grid technology (National Grid)",
+   "url": "https://www.nationalgrid.com/uk-first-trial-ai-grid-technology-successfully-demonstrates-ability-data-centres-adjust-power-needs",
+   "date": "2026-03-02",
+   "found_by": [
+    "bf-2026-energy-24"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-03-02-emerald-ai-london-grid-trial",
+   "category": "energy"
+  },
+  {
+   "title": "AI in Charge: Large-Scale Experimental Evidence on Electric Vehicle Charging Demand (NBER w34709)",
+   "url": "https://www.nber.org/papers/w34709",
+   "date": "2025-11-13",
+   "found_by": [
+    "bf-2026-energy-25"
+   ],
+   "outcome": "lead",
+   "reason": "Abstract with the 42% peak cut was public at a Becker Friedman Institute talk on 2025-11-13, before the January 2026 NBER paper. For the 2025 energy backfill; check the authors' ties to the tariff provider for the evidence rating.",
+   "category": "energy"
+  },
+  {
+   "title": "New report tracks AI's role in delivering decarbonisation (Energy Systems Catapult)",
+   "url": "https://es.catapult.org.uk/news/new-report-tracks-ais-role-in-delivering-decarbonisation/",
+   "date": "2026-01-13",
+   "found_by": [
+    "bf-2026-energy-26"
+   ],
+   "outcome": "skipped",
+   "reason": "A review that re-reports others' results; its EV charging trial is the AI in Charge lead.",
+   "category": "energy"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2024-03-14-gpt4-diagnostic-reasoning-preprint",
+  "date": "2024-03-14",
+  "added": "2026-12-19",
+  "title": "Doctors given GPT-4 did not reason better on diagnostic cases in trial: Stanford",
+  "project": "stanford-llm-diagnostic-reasoning-trial",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No gain for doctors; a null result on a tool not yet relied on",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "setback",
+  "who": "Researchers from Stanford, Beth Israel Deaconess, the University of Virginia, the University of Minnesota, Kaiser Permanente and Microsoft.",
+  "in_short": "In a randomized trial, doctors who could use GPT-4 while working through diagnostic case studies did no better than doctors using usual resources. The chatbot alone scored higher than both groups.",
+  "impact": "Fifty physicians were randomized to GPT-4 or conventional resources on up to six clinical vignettes. Median diagnostic reasoning scores were 76% with GPT-4 and 74% without, a non-significant 2-point difference; GPT-4 alone scored a median 92% in exploratory runs (JAMA Network Open, describing the March 2024 medRxiv preprint).",
+  "caveats": "Figures are from the later peer-reviewed paper, which reports this trial first posted as a preprint; the preprint's own figures were not checked. Written case studies, not real patients. One author is from Microsoft, so rated self-reported, the lower reading.",
+  "in_detail": "A single-blind randomized clinical trial in late 2023, stratified by career stage, with 26 attending physicians and 24 residents, mostly in internal medicine. The primary outcome was a structured diagnostic reasoning score per case; time per case was a secondary outcome.",
+  "sources": [
+    {
+      "title": "Large Language Model Influence on Diagnostic Reasoning: A Randomized Clinical Trial (JAMA Network Open, citing the medRxiv preprint)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11519755/",
+      "kind": "primary"
+    }
+  ]
+}

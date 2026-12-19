@@ -1,0 +1,268 @@
+{
+ "date": "2026-12-19",
+ "model": "claude-opus-5-5",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2024-accessibility-1",
+   "query": "AI accessibility blind OR deaf users study results October November 2024",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-2",
+   "query": "AI speech or sign language tool for disabled people evaluation December 2024 results",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-3",
+   "query": "Be My Eyes OR Seeing AI OR Project Relate OR Voiceitt results 2024 users study",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-4",
+   "query": "AI accessibility blind OR deaf users study results August 2024 app tested measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-5",
+   "query": "AI captioning OR sign language OR screen reader evaluation September 2024 accuracy people with disabilities",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-6",
+   "query": "personalized speech recognition people with speech disabilities study 2024 word error rate",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-7",
+   "query": "AI accessibility tool study results May 2024 OR June 2024 blind OR deaf OR disability users measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-8",
+   "query": "Be My AI OR Seeing AI OR GPT-4o accessibility evaluation 2024 blind people tasks accuracy study",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-9",
+   "query": "AI sign language OR augmentative communication OR hearing aid results April 2024 study",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-10",
+   "query": "AccessWorld Fall 2024 issue McDonnall \"Be My AI\" remote sighted assistance workplace study",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-11",
+   "query": "AI accessibility study results January OR February OR March 2024 blind OR deaf users measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-12",
+   "query": "AI speech recognition OR captions for people with disabilities evaluation early 2024 results",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-13",
+   "query": "AI glasses OR navigation app visually impaired trial 2024 results participants tasks",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-14",
+   "query": "AI vision assistant blind users study 2024 Be My AI OR Seeing AI evaluation participants accuracy rated",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Performance on ADL and user experience using AI by individuals with vision impairment (TVST)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11721483/",
+   "date": "2025-01-08",
+   "outcome": "entry",
+   "entry_id": "2025-01-08-ai-vision-aids-daily-tasks",
+   "found_by": [
+    "bf-2024-accessibility-3"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Remote sighted assistance app use and thoughts about AI assistance (AFB AccessWorld, Fall 2024)",
+   "url": "https://afb.org/aw/fall2024/ai-usage-research",
+   "date": "2024",
+   "outcome": "lead",
+   "reason": "Blind users rated Be My AI positively (75 of 76); issue has no date. Find a dated version before writing.",
+   "found_by": [
+    "bf-2024-accessibility-3"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Turning gestures into speech for people with limited communication (Penn State)",
+   "url": "https://www.psu.edu/news/health-and-human-development/story/turning-gestures-speech-people-limited-communication",
+   "date": "2025-07-30",
+   "outcome": "skipped",
+   "reason": "Three-person prototype test with no figures.",
+   "found_by": [
+    "bf-2024-accessibility-2"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Automatic speech recognition of conversational speech in individuals with disordered speech (JSLHR)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12379580/",
+   "date": "2024-07-04",
+   "outcome": "entry",
+   "entry_id": "2024-07-04-personalized-asr-disordered-speech",
+   "found_by": [
+    "lead",
+    "bf-2024-accessibility-6"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Accessibility evaluation of major assistive mobile applications for the visually impaired (arXiv)",
+   "url": "https://arxiv.org/pdf/2407.17496",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Audits how accessible the apps are, not a result from AI.",
+   "found_by": [
+    "bf-2024-accessibility-4"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "AI apps for blind users: UMD study (Digital Trends)",
+   "url": "https://digitaltrends.com/cool-tech/ai-apps-blind-users-umd-study",
+   "date": "2026-10-23",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-02-18-say-it-my-way-blind-vqa-study.",
+   "found_by": [
+    "bf-2024-accessibility-4"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Measuring the accuracy of automatic speech recognition solutions (arXiv)",
+   "url": "https://arxiv.org/abs/2408.16287v1",
+   "date": "2024-08-29",
+   "outcome": "skipped",
+   "reason": "Abstract gives no figures; accuracy varies by vendor, with no measured result to record.",
+   "found_by": [
+    "bf-2024-accessibility-5"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "AI is getting a little closer to revolutionizing closed captioning (Stacker)",
+   "url": "https://stacker.com/health/ai-getting-little-closer-revolutionizing-closed-captioning-those-disabilities",
+   "date": "2024-06-11",
+   "outcome": "skipped",
+   "reason": "Feature article re-reporting general progress; no new result.",
+   "found_by": [
+    "bf-2024-accessibility-5"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "AI usage research (AccessWorld, AFB)",
+   "url": "https://afb.org/aw/fall2024/ai-usage-research",
+   "date": "2024-09-01",
+   "outcome": "entry",
+   "entry_id": "2024-09-01-be-my-ai-workplace-survey",
+   "found_by": [
+    "lead",
+    "bf-2024-accessibility-10"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Emerging practices for LMM assistance for people with visual impairments (arXiv)",
+   "url": "https://arxiv.org/html/2407.08882v1",
+   "date": "2024-07-11",
+   "outcome": "skipped",
+   "reason": "Opened: qualitative interviews with 14 users; counts of uses only, no measured result.",
+   "found_by": [
+    "bf-2024-accessibility-8"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Misfitting with AI: how blind people verify and contest AI errors (arXiv)",
+   "url": "https://arxiv.org/pdf/2408.06546",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Qualitative study of how users handle errors; not opened, no result in the snippet.",
+   "found_by": [
+    "bf-2024-accessibility-8"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Study uses AI to interpret American Sign Language in real time (FAU)",
+   "url": "https://www.fau.edu/newsdesk/articles/artificial-intelligence-sign-language-study",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; date unclear. Left as a lead.",
+   "found_by": [
+    "bf-2024-accessibility-9"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "The AI quagmire executive summary (AFB)",
+   "url": "https://www.afb.org/research-and-initiatives/ai-series/ai-quagmire/executive-summary",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Policy report from 2026; not a new measured result in this window.",
+   "found_by": [
+    "bf-2024-accessibility-11"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "The state of automatic speech recognition (3Play Media)",
+   "url": "https://3playmedia.com/access/2024-hub/state-of-asr",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; vendor report on captioning accuracy. Left as a lead.",
+   "found_by": [
+    "bf-2024-accessibility-12"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "AI tools demonstrate effectiveness at helping people with vision loss complete tasks (Healio)",
+   "url": "https://cm.healio.com/news/optometry/20250325/ai-tools-demonstrate-effectiveness-at-helping-people-with-vision-loss-complete-tasks",
+   "date": "2025-03-25",
+   "outcome": "lead",
+   "reason": "Page would not open (restricted). Left as a lead.",
+   "found_by": [
+    "bf-2024-accessibility-13"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Smartphone navigation app for people with blindness and low vision (Harvard SEAS)",
+   "url": "https://seas.harvard.edu/news/smartphone-navigation-app-people-blindness-and-low-vision",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; date unclear. Left as a lead.",
+   "found_by": [
+    "bf-2024-accessibility-13"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Investigating use cases of AI-powered scene description applications for blind and low vision people (arXiv)",
+   "url": "https://arxiv.org/abs/2403.15604v1",
+   "date": "2024-03-22",
+   "outcome": "entry",
+   "entry_id": "2024-03-22-ai-scene-description-diary-study",
+   "found_by": [
+    "bf-2024-accessibility-14"
+   ],
+   "category": "accessibility"
+  }
+ ]
+}

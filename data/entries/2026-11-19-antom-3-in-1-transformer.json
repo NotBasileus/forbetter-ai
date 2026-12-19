@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-19-antom-3-in-1-transformer",
+  "date": "2026-11-19",
+  "added": "2026-12-19",
+  "title": "Payment losses fall 38% in a live randomized test: Antom 3-in-1 Transformer",
+  "project": "antom-3-in-1-transformer",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Loss rate 24% to 38% below two production models",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Ant International, with researchers from East China Normal University, Shanghai Jiao Tong University and Tongji University.",
+  "in_short": "Ant International tried a new AI model for spotting risky payments on part of its live traffic. Payments it screened lost about a third less money to chargebacks than those screened by an older model.",
+  "impact": "In a randomized online experiment on 30% of platform transactions (June 8 to October 14, 2026), the overall loss rate was 37.88% lower than with the XGB-Online production model and 24.07% lower than with a SAINT-style production model. Loss rate counts realized losses after chargeback recoveries, as a share of successful transaction value. Figures from the authors' preprint.",
+  "caveats": "Self-reported in the company's own preprint, with university co-authors; not peer reviewed. The paper does not name the businesses or markets tested, give absolute loss rates, or report how many genuine payments were wrongly stopped. All arms shared the same policies and a 0.5% intervention budget. The paper says the model has run in production since June 2026, when the test began, so routine use beyond the experiment is not confirmed.",
+  "in_detail": "The model has about 7 billion parameters, about 1.7 billion active per task, and combines transaction sequences, tabular features and graph links. It was pretrained mainly on Ant International's own payment data. Transactions were randomly split between it and two production models, with scores only from June 8 to August 2 and live decisions from August 3. In the score-only stage, 29.79% of bad transactions fell in its top 0.5% of risk scores, against 16.52% and 7.39% for the two production models. Offline, pretraining gave a 34.5% gain over training from scratch when moved to a new business.",
+  "sources": [
+    {
+      "title": "Antom 3-in-1 Transformer: A Payment Foundation Model (arXiv preprint)",
+      "url": "https://arxiv.org/pdf/2611.25403",
+      "kind": "primary"
+    }
+  ]
+}

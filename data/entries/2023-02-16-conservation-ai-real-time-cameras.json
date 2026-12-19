@@ -1,0 +1,36 @@
+{
+  "id": "2023-02-16-conservation-ai-real-time-cameras",
+  "date": "2023-02-16",
+  "added": "2026-12-19",
+  "title": "AI cameras send wildlife threat alerts in seconds across 70+ sites: Conservation AI",
+  "project": "conservation-ai",
+  "category": "nature",
+  "regions": [
+    "Global",
+    "United Kingdom",
+    "South Africa"
+  ],
+  "org_types": [
+    "nonprofit",
+    "university",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use counts only; no measured conservation outcome",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Conservation AI, founded by Liverpool John Moores University researchers, with NVIDIA hardware.",
+  "in_short": "A nonprofit's AI cameras spot species of interest and possible threats such as poachers and alert conservationists within seconds. It reports use across many sites, but not what the alerts changed.",
+  "impact": "Per the NVIDIA blog, Conservation AI had deployed more than 70 AI-enabled cameras in a year and a half, worked with 150 organizations, and processed over 2 million images, about half in the previous three months. The platform analyses footage and sends an alert in about four seconds.",
+  "caveats": "Figures come from Conservation AI and its hardware supplier. They show use, not benefit: no count of threats stopped, arrests or animals protected is given. A claimed fourfold speed-up over the group's earlier methods has no figures behind it and is not rated.",
+  "in_detail": "Camera traps with mobile connections send images to models running on NVIDIA Jetson hardware and the Triton inference server, which identify species and humans and push alerts to rangers and researchers. Deployments include Chester Zoo projects and sites in South Africa's Limpopo province.",
+  "sources": [
+    {
+      "title": "UK's Conservation AI makes huge leap detecting threats to endangered species across the globe (NVIDIA blog)",
+      "url": "https://blogs.nvidia.com/blog/2023/02/16/conservation-ai-detects-threats-to-endangered-species/",
+      "kind": "primary"
+    }
+  ]
+}

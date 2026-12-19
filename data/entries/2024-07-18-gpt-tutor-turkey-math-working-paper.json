@@ -1,0 +1,37 @@
+{
+  "id": "2024-07-18-gpt-tutor-turkey-math-working-paper",
+  "date": "2024-07-18",
+  "added": "2026-12-19",
+  "title": "Open GPT-4 access cut later math exam scores 17%; guarded tutor did no harm: Turkey",
+  "project": "gpt-tutor-turkey-math-trial",
+  "category": "education",
+  "regions": [
+    "Turkey"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No exam gain from either tool; open access did harm",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "setback",
+  "who": "Researchers at the University of Pennsylvania's Wharton School and colleagues, at a high school in Turkey.",
+  "in_short": "High school students who practised math with open access to GPT-4 did better during practice but worse on a later exam without it. A tutor version with guardrails avoided the harm but did not improve exam results.",
+  "impact": "With AI during practice, grades rose 48% with open GPT-4 and 127% with the guarded GPT Tutor. On the later exam without AI, open-access students scored 17% lower than students who never had access, while GPT Tutor students did about the same (SSRN working paper; PsyPost).",
+  "caveats": "One school and nearly a thousand students; the researchers designed the guarded tutor, so self-reported at this stage. Practice grades were helped by the AI itself; the exam is the measure of learning, and no version improved it.",
+  "in_detail": "A field experiment randomized about fifty classrooms in grades 9 to 11 to open GPT-4, a GPT-4 tutor with safeguards meant to promote reasoning, or no AI during practice sessions. Learning was then measured on an unassisted exam.",
+  "sources": [
+    {
+      "title": "Generative AI Without Guardrails Can Harm Learning: Evidence from High School Mathematics (SSRN)",
+      "url": "https://papers.ssrn.com/abstract=4895486",
+      "kind": "primary"
+    },
+    {
+      "title": "Unrestricted generative AI harms high school math learning by acting as a crutch (PsyPost)",
+      "url": "https://www.psypost.org/unrestricted-generative-ai-harms-high-school-math-learning-by-acting-as-a-crutch/",
+      "kind": "independent"
+    }
+  ]
+}

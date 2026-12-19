@@ -1,0 +1,34 @@
+{
+  "id": "2024-04-30-thor-27500-asteroid-candidates",
+  "date": "2024-04-30",
+  "added": "2026-12-19",
+  "title": "AI finds 27,500 asteroid candidates in old telescope images: Asteroid Institute THOR",
+  "project": "asteroid-institute-thor",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "nonprofit",
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Unconfirmed candidates; no like-for-like comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Asteroid Institute of the B612 Foundation and the University of Washington, with computing from Google Cloud.",
+  "in_short": "A machine learning method that links faint dots across old telescope images turned up about 27,500 possible new asteroids, including about 100 that pass near Earth.",
+  "impact": "Per Smithsonian Magazine, the search found about 27,500 new asteroid candidates, around 100 of them near-Earth asteroids, in more than 400,000 archival images holding over 1.7 billion points of light. The article notes that all other observatories had found about 2,300 asteroids that year. None was on a collision course with Earth.",
+  "caveats": "The finds are candidates; the article does not say they were confirmed by the Minor Planet Center. The comparison with other observatories covers a different period and method, so it is not used for the rating. Figures come from the institute's announcement.",
+  "in_detail": "THOR links detections across images taken at different times to test whether they show the same object. It ran on the ADAM platform over NOIRLab's NSC DR2 archive, taking about five weeks of computing, per the New York Times as cited.",
+  "sources": [
+    {
+      "title": "Scientists discover 27,500 asteroids in old telescope images using AI (Smithsonian Magazine)",
+      "url": "https://www.smithsonianmag.com/smart-news/scientists-discover-27500-asteroids-in-old-telescope-images-using-ai-180984277/",
+      "kind": "independent"
+    }
+  ]
+}

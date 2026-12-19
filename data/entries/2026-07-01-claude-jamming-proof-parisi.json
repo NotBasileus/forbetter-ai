@@ -1,0 +1,43 @@
+{
+  "id": "2026-07-01-claude-jamming-proof-parisi",
+  "date": "2026-07-01",
+  "added": "2026-12-18",
+  "title": "AI supplied core idea for proof of decade-old jamming puzzle: Parisi group and Claude",
+  "project": "parisi-jamming-claude-proof",
+  "category": "science",
+  "regions": [
+    "Italy"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "major",
+  "significance_reason": "Proved a relation seen since 2014 but never explained",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Nobel laureate Giorgio Parisi, Francesco Zamponi of Sapienza University of Rome and colleagues, using Anthropic's Claude.",
+  "in_short": "Physicists who had seen a pattern in how particles pack tightly, but could not explain it for over a decade, used the Claude AI model to find the key idea for a proof. Its first attempt had errors that the researchers fixed.",
+  "impact": "Claude first reproduced the group's 2014 calculations, then within about 40 prompts produced the core idea for proving that two quantities at the jamming point always sum to one. The finished proof, published in the Journal of Statistical Mechanics, links two separate theories of jamming (VnExpress, Physics World, Gizmodo).",
+  "caveats": "Claude's initial proof had many errors and needed several rounds of checking and revision by the authors. Checks beyond the authors and journal review are not described. A single result in theoretical physics.",
+  "in_detail": "The researchers report that the AI's core intuition showed the answer was simpler than expected; they then built a rigorous argument connecting their infinite-dimensional theory with an alternative framework. The full conversation with the model was published alongside the paper.",
+  "sources": [
+    {
+      "title": "Claude's solution to decades-long math mystery is essentially correct, physicists say (Gizmodo)",
+      "url": "https://gizmodo.com/claudes-solution-to-decades-long-math-mystery-is-essentially-correct-physicists-say-2000780104",
+      "kind": "independent"
+    },
+    {
+      "title": "AI model helps physics Nobel laureate out of a decade-old mathematical jam (Physics World)",
+      "url": "https://physicsworld.com/a/ai-model-helps-physics-nobel-laureate-out-of-a-decade-old-mathematical-jam/",
+      "kind": "independent"
+    },
+    {
+      "title": "Nobel Prize-winning physicist uses Claude AI to solve decade-old physics math puzzle (VnExpress)",
+      "url": "https://e.vnexpress.net/news/tech/tech-news/nobel-prize-winning-physicist-uses-claude-ai-to-solve-decade-old-physics-math-puzzle-5100294.html",
+      "kind": "independent"
+    }
+  ]
+}

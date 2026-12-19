@@ -1,0 +1,758 @@
+{
+  "date": "2026-12-18",
+  "model": "claude-opus-5-5 (build chat sweep, partly claude-opus-5); migrated from data/skipped.json, plus one interactive judgement; light-category recheck (nature, food-water, public-services, education) by claude-opus-5-5; re-run under the widened inclusion rules (same day, claude-opus-5-5)",
+  "searches": [
+    {
+      "id": "nature-words",
+      "query": "AI camera traps OR acoustic monitoring OR poaching detections results November 2026",
+      "results": 10
+    },
+    {
+      "id": "nature-src",
+      "query": "AI wildlife OR forest results December 2026 [mongabay.com, conservationevidence.com, globalfishingwatch.org, wcs.org, worldwildlife.org]",
+      "results": 10
+    },
+    {
+      "id": "nature-deep-alerts",
+      "query": "machine learning deforestation OR illegal fishing alerts enforcement results 2026",
+      "results": 9
+    },
+    {
+      "id": "nature-deep-study",
+      "query": "AI wildlife monitoring study accuracy ecology journal November 2026",
+      "results": 10
+    },
+    {
+      "id": "sweep-nature-1",
+      "query": "AI conservation study published December 2026 results species detected",
+      "results": 9
+    },
+    {
+      "id": "sweep-nature-2",
+      "query": "Global Fishing Watch AI vessels detected study November 2026",
+      "results": 10
+    },
+    {
+      "id": "sweep-nature-3",
+      "query": "bioacoustics AI rangers poaching arrests chainsaw detections 2026 results",
+      "results": 10
+    },
+    {
+      "id": "sweep-nature-4",
+      "query": "AI whale ship strike OR coral reef OR seabird detection results announced November 2026",
+      "results": 10
+    },
+    {
+      "id": "sweep-nature-5",
+      "query": "\"machine learning\" deforestation alerts reduced deforestation study 2026 peer-reviewed",
+      "results": 10
+    },
+    {
+      "id": "food-words",
+      "query": "AI farmers yields OR advisory results November 2026",
+      "results": 10
+    },
+    {
+      "id": "water-words",
+      "query": "water utility machine learning leaks OR main breaks OR lost water reduced December 2026",
+      "results": 10
+    },
+    {
+      "id": "foodwater-src",
+      "query": "AI farmers OR water results December 2026 [devex.com, cgiar.org, fao.org, agfundernews.com, waterworld.com, smartwatermagazine.com]",
+      "results": 10
+    },
+    {
+      "id": "food-deep-eval",
+      "query": "digital agriculture advisory AI randomized evaluation 2026",
+      "results": 9
+    },
+    {
+      "id": "food-deep-field",
+      "query": "AI crop disease OR fisheries detection field trial 2026",
+      "results": 10
+    },
+    {
+      "id": "sweep-food-1",
+      "query": "Farmer.Chat OR \"Kisan e-Mitra\" OR \"AI chatbot\" farmers evaluation results 2026 November December",
+      "results": 20
+    },
+    {
+      "id": "sweep-food-2",
+      "query": "utility AI leak detection saved gallons water loss reduced 2026 city announces",
+      "results": 10
+    },
+    {
+      "id": "sweep-food-3",
+      "query": "inteligencia artificial agricultores resultados rendimiento piloto noviembre 2026",
+      "results": 18
+    },
+    {
+      "id": "sweep-food-4",
+      "query": "AI food security OR fisheries OR irrigation study results \"2026\" Nature Food OR PNAS November",
+      "results": 10
+    },
+    {
+      "id": "gov-words",
+      "query": "government AI processing time OR backlog reduced results November 2026",
+      "results": 18
+    },
+    {
+      "id": "aid-words",
+      "query": "humanitarian AI pilot results evaluation December 2026",
+      "results": 19
+    },
+    {
+      "id": "gov-src",
+      "query": "AI pilot results December 2026 [govtech.com, route-fifty.com, apolitical.co, reliefweb.int, devex.com, thenewhumanitarian.org]",
+      "results": 10
+    },
+    {
+      "id": "gov-deep-audit",
+      "query": "audit office report artificial intelligence government results 2026",
+      "results": 10
+    },
+    {
+      "id": "gov-deep-services",
+      "query": "AI legal aid OR benefits OR caseworkers evaluation 2026",
+      "results": 9
+    },
+    {
+      "id": "sweep-gov-1",
+      "query": "UK government AI tool evaluation results civil servants time saved November 2026",
+      "results": 20
+    },
+    {
+      "id": "sweep-gov-2",
+      "query": "AI chatbot government services citizens study randomized OR evaluation results published December 2026",
+      "results": 10
+    },
+    {
+      "id": "pt-gov",
+      "query": "prefeitura inteligência artificial reduziu tempo atendimento resultados novembro 2026",
+      "results": 18
+    },
+    {
+      "id": "es-gov",
+      "query": "inteligencia artificial redujo tiempo de espera gobierno trámites resultados diciembre 2026",
+      "results": 17
+    },
+    {
+      "id": "edu-words",
+      "query": "AI tutoring OR AI teacher tool study learning gains November 2026",
+      "results": 10
+    },
+    {
+      "id": "edu-src",
+      "query": "AI study students results December 2026 [the74million.org, edweek.org, edsurge.com, chalkbeat.org, educationendowmentfoundation.org.uk, povertyactionlab.org]",
+      "results": 10
+    },
+    {
+      "id": "edu-deep-rct",
+      "query": "randomized trial AI education students 2026 results",
+      "results": 9
+    },
+    {
+      "id": "edu-deep-teacher",
+      "query": "AI feedback OR grading teachers time saved evaluation 2026",
+      "results": 10
+    },
+    {
+      "id": "open-nature-1",
+      "query": "AI helps protect animals OR forests OR oceans December 2026",
+      "results": 10
+    },
+    {
+      "id": "open-nature-2",
+      "query": "rangers OR conservationists using AI November 2026",
+      "results": 18
+    },
+    {
+      "id": "open-food-water-1",
+      "query": "AI helped farmers OR fishers November 2026",
+      "results": 10
+    },
+    {
+      "id": "open-food-water-2",
+      "query": "using AI to find water leaks OR save water OR clean water November 2026",
+      "results": 10
+    },
+    {
+      "id": "open-public-services-1",
+      "query": "AI helped residents get benefits OR services faster December 2026",
+      "results": 17
+    },
+    {
+      "id": "open-public-services-2",
+      "query": "court OR agency OR caseworkers using AI backlog OR wait November 2026",
+      "results": 19
+    },
+    {
+      "id": "open-education-2",
+      "query": "teachers using AI what changed December 2026",
+      "results": 18
+    },
+    {
+      "id": "open-education-1",
+      "query": "students using AI tutor test scores November 2026",
+      "results": 10
+    },
+    {
+      "id": "free-cities-1",
+      "query": "Miovision Escambia County traffic signal complaints AI Studio case study",
+      "results": 17
+    },
+    {
+      "id": "free-education-1",
+      "query": "Accelerate Goblins Deer Valley Unified study AI math tutor results October 2026",
+      "results": 10
+    }
+  ],
+  "items": [
+    {
+      "title": "UNEP MARS confirms five more methane sources mitigated",
+      "url": "https://www.unep.org/en/news-and-stories/press-release/unep-nations-show-real-progress-reducing-methane-emissions",
+      "date": "2026-11-12",
+      "category": "climate",
+      "found_by": [
+        "interactive"
+      ],
+      "outcome": "skipped",
+      "reason": "Incremental count for a project already on the site; not a material new result"
+    },
+    {
+      "title": "Escambia County cuts traffic signal complaint analysis to 5 minutes (Miovision)",
+      "url": "https://unite.ai/miovision-ai-studio-escambia-traffic-signal-complaints",
+      "date": "2026-11-23",
+      "category": "cities",
+      "found_by": [
+        "interactive"
+      ],
+      "outcome": "skipped",
+      "reason": "Re-judged under widened rules: still out. Only source is machine-written coverage; Miovision's own results release could not be found"
+    },
+    {
+      "title": "Corona, Calif., AI permit plan review up to 97% faster (Blitz Permits)",
+      "url": "https://www.govtech.com/digital-cities-2026-125-000-to-249-999-population-category",
+      "date": "2026-11-17",
+      "category": "cities",
+      "found_by": [
+        "interactive"
+      ],
+      "outcome": "skipped",
+      "reason": "Re-judged under widened rules: still out. The only figure is a capability claim ('can reduce ... by as much as 97%'), not a reported outcome"
+    },
+    {
+      "title": "Roseville, Calif., AI signal timing cuts intersection waits 18%",
+      "url": "https://www.govtech.com/digital-cities-2026-125-000-to-249-999-population-category",
+      "date": "2026-11-17",
+      "category": "cities",
+      "found_by": [
+        "interactive"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-11-17-roseville-ai-signals"
+    },
+    {
+      "title": "Midland, Texas, fleet collisions down 86% with tracking, cameras and AI coaching",
+      "url": "https://www.govtech.com/digital-cities-2026-125-000-to-249-999-population-category",
+      "date": "2026-11-17",
+      "category": "safety",
+      "found_by": [
+        "interactive"
+      ],
+      "outcome": "skipped",
+      "reason": "Withdrawn 2026-12-18: the AI was one part of a tracking, camera and coaching program, so the result is not credited to the AI under the revised rule."
+    },
+    {
+      "title": "Bogotá Línea 195 AI voice agent cuts missed calls 81%",
+      "url": "https://impactotic.co/eventos-tic/ia-en-atencion-ciudadana-casos-colombia/",
+      "date": "2026-11-25",
+      "category": "public-services",
+      "found_by": [
+        "interactive"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-11-25-bogota-linea-195-missed-calls"
+    },
+    {
+      "title": "IRC SignpostChat pilot suggests 92% faster responses",
+      "url": "https://www.developmentaid.org/news-stream/post/214703/irc-deploys-ai-tools-to-expand-humanitarian-reach-in-crisis-zones",
+      "date": "2026-11-11",
+      "category": "public-services",
+      "found_by": [
+        "interactive"
+      ],
+      "outcome": "skipped",
+      "reason": "Withdrawn 2026-12-18: the pilot figure was a hedged claim (\"suggests ... can\"), not a measured result, under the revised bar."
+    },
+    {
+      "title": "Nebraska DMV AI assistant cuts call volume up to 20%",
+      "url": "https://www.route-fifty.com/sponsors/2026/12/trustworthy-ai-depends-strong-ongoing-governance/417514/",
+      "date": "2026-12-03",
+      "category": "public-services",
+      "found_by": [
+        "interactive"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-12-02-nebraska-dmv-ai-assistant"
+    },
+    {
+      "title": "Puerto Varas pilot to halve complaint handling time with AI",
+      "url": "https://ecosistemastartup.com/?p=135872",
+      "date": "2026-11-16",
+      "category": "cities",
+      "found_by": [
+        "interactive"
+      ],
+      "outcome": "skipped",
+      "reason": "Pilot launch with a target only; nothing measured yet"
+    },
+    {
+      "title": "Stanford AI Hub review of 52 studies of generative AI in education",
+      "url": "https://www.edweek.org/technology/is-ai-good-or-bad-for-learning-the-answer-isnt-so-simple/2026/11",
+      "date": "2026-11-13",
+      "category": "education",
+      "found_by": [
+        "interactive"
+      ],
+      "outcome": "skipped",
+      "reason": "Review of many studies, not a result from one tool or program"
+    },
+    {
+      "title": "Treefera AI yield forecasts beat USDA reports",
+      "url": "https://www.farmprogress.com/marketing/satellite-data-can-give-farmers-an-early-market-edge",
+      "date": "2026-12-02",
+      "category": "food-water",
+      "found_by": [
+        "interactive"
+      ],
+      "outcome": "skipped",
+      "reason": "Vendor claim with no figures; benefit is market timing"
+    },
+    {
+      "title": "MaiWater AI river basin modeling platform launched",
+      "url": "https://www.cgiar.org/news-events/news/maiwater-ai-launched-2026-un-water-conference",
+      "date": "2026-12-08",
+      "category": "food-water",
+      "found_by": [
+        "interactive"
+      ],
+      "outcome": "skipped",
+      "reason": "Launch announcement with no measured result"
+    },
+    {
+      "title": "SukhaRakshak AI drought advisories in Marathwada",
+      "url": "https://www.downtoearth.org.in/climate-change/when-el-ni%C3%B1o-stops-being-a-probabilitya-field-journey-into-marathwada-with-sukharakshak-ai",
+      "date": "2026-12-01",
+      "category": "food-water",
+      "found_by": [
+        "interactive"
+      ],
+      "outcome": "skipped",
+      "reason": "Re-judged under widened rules: still out. Farmer accounts describe planned crop switches, not outcomes; dated 2026-07-18"
+    },
+    {
+      "title": "AI photo-ID speeds humpback whale identification off Rio",
+      "url": "https://www.karmactive.com/humpback-whales-surge-rio-de-janeiro-tail-photo-id-brazil/",
+      "date": "2026-12-03",
+      "category": "nature",
+      "found_by": [
+        "interactive"
+      ],
+      "outcome": "skipped",
+      "reason": "Re-judged under widened rules: still out. No reported figure for what changed with AI matching; the delay figures in coverage conflict"
+    },
+    {
+      "title": "North Gyeongsang AI evacuation system in 47 pilot villages",
+      "url": "https://www.preventionweb.net/collections/artificial-intelligence-ai-disaster-risk-reduction",
+      "date": "2026-11-20",
+      "category": "weather",
+      "found_by": [
+        "interactive"
+      ],
+      "outcome": "skipped",
+      "reason": "Launch with nothing measured yet"
+    },
+    {
+      "title": "Investigators deploy AI and covert teams against wildlife syndicates in Brazil (Mongabay)",
+      "url": "https://news.mongabay.com/2026/12/investigators-deploy-ai-and-covert-teams-to-outsmart-wildlife-syndicates-in-brazil/",
+      "date": "2026-12-11",
+      "category": "nature",
+      "found_by": [
+        "interactive"
+      ],
+      "outcome": "skipped",
+      "reason": "Only AI use is a 2025 study predicting likely trafficking airports; no measured result"
+    },
+    {
+      "title": "Quechua community camera-trap project records 10 Andean bears (Mongabay)",
+      "url": "https://news.mongabay.com/2026/11/quechua-community-in-peru-builds-up-andean-bear-camera-trap-project-on-their-own-reserve/",
+      "date": "2026-11-28",
+      "category": "nature",
+      "found_by": [
+        "interactive"
+      ],
+      "outcome": "skipped",
+      "reason": "No AI involved; bears identified by camera traps and facial markings"
+    },
+    {
+      "title": "EcoFarm AI decision support for smallholder fish ponds in Mandla, India (CGIAR)",
+      "url": "https://www.cgiar.org/news-events/news/ecofarm-ai-powered-precision-agroecology-every-pond-helps-smallholders-optimize",
+      "date": "2026-11-25",
+      "category": "food-water",
+      "found_by": [
+        "interactive"
+      ],
+      "outcome": "skipped",
+      "reason": "Calls itself field-tested but gives no figures; impact evaluation with comparison groups is planned for a later phase"
+    },
+    {
+      "title": "Claude Conjectures: open catalog of 270 AI-generated biology conjectures with grants to test them (Anthropic)",
+      "url": "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants/",
+      "date": "2026-12-17",
+      "category": "science",
+      "found_by": [
+        "interactive"
+      ],
+      "outcome": "skipped",
+      "reason": "Catalog of untested hypotheses plus grant funding; the only result, preliminary support for 4 of 270, comes with nothing measured"
+    },
+    {
+      "title": "SpeciesNet camera-trap labels give occupancy models similar to expert review (J. Applied Ecology)",
+      "url": "https://www.eurekalert.org/news-releases/1127123",
+      "date": "2026-05-07",
+      "category": "nature",
+      "found_by": [
+        "sweep-nature-1",
+        "nature-deep-study"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-05-07-speciesnet-occupancy-models"
+    },
+    {
+      "title": "SpeciesNet accuracy figures (WWF story)",
+      "url": "https://www.worldwildlife.org/news/stories/using-the-power-of-ai-to-identify-and-track-species/",
+      "date": "2025-03-03",
+      "category": "nature",
+      "found_by": [
+        "nature-src"
+      ],
+      "outcome": "skipped",
+      "reason": "Model release figures from 2025 with no baseline or measured time saving; the 2026 field result is entered instead"
+    },
+    {
+      "title": "GPT-5.2 identifies 9.5% of Colombian wildlife photos correctly (Biodiversity Data Journal)",
+      "url": "https://www.eurekalert.org/news-releases/1151763",
+      "date": "2026-11-05",
+      "category": "nature",
+      "found_by": [
+        "nature-deep-study",
+        "sweep-nature-1"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-11-05-gpt-wildlife-id-colombia"
+    },
+    {
+      "title": "Canopy chemistry maps reveal gaps in Peruvian bird protection (Nature Communications)",
+      "url": "https://news.mongabay.com/2026/12/scanning-forest-canopy-offers-insights-into-gaps-in-peruvian-bird-conservation/",
+      "date": "2026-12-09",
+      "category": "nature",
+      "found_by": [
+        "nature-src"
+      ],
+      "outcome": "skipped",
+      "reason": "No AI or machine learning named in the work"
+    },
+    {
+      "title": "Forest Foresight predicts illegal deforestation; Gabon reports 34 actions in six months (WUR, WWF)",
+      "url": "https://www.wur.nl/en/news/ai-system-predicts-illegal-deforestation-already-prevented-clearing-30-hectares-near-gold-mine",
+      "date": "2025-09-10",
+      "category": "nature",
+      "found_by": [
+        "sweep-nature-5"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "ForestCast deforestation-risk benchmark released (Google Research)",
+      "url": "https://research.google/blog/forecasting-the-future-of-forests-with-ai-from-counting-losses-to-predicting-risk/",
+      "date": "2025-11-05",
+      "category": "nature",
+      "found_by": [
+        "sweep-nature-5"
+      ],
+      "outcome": "skipped",
+      "reason": "No figures on the page: says it can match or exceed earlier methods without numbers (no usable result)"
+    },
+    {
+      "title": "AI advisory for smallholder rice farmers: randomized trial in the Philippines and India (SSRN)",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7572761",
+      "date": "2026-10-07",
+      "category": "food-water",
+      "found_by": [
+        "food-deep-eval"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-10-07-ai-rice-advisor-rct"
+    },
+    {
+      "title": "SmartBerry AI strawberry farming in Nigeria: yield up 40% (Nottingham Trent University)",
+      "url": "https://www.ntu.ac.uk/about-us/news/news-articles/2026/10/ai-helping-farmers",
+      "date": "2026-11-06",
+      "category": "food-water",
+      "found_by": [
+        "food-deep-field"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-11-06-smartberry-strawberry-nigeria"
+    },
+    {
+      "title": "Saudi smart irrigation demonstration farms cut water use (FAO)",
+      "url": "https://www.fao.org/neareast/news/stories/details/the-kingdom-confronts-water-scarcity-with-smart-irrigation--from-challenge-to-sustainability/en",
+      "date": "2026-02-24",
+      "category": "food-water",
+      "found_by": [
+        "foodwater-src"
+      ],
+      "outcome": "skipped",
+      "reason": "No AI involved; remote-controlled irrigation and sensors"
+    },
+    {
+      "title": "Growers find no meaningful benefit from farm AI (survey)",
+      "url": "https://agfundernews.com/many-growers-still-find-no-meaningful-benefit-from-ai-use-on-the-farm-survey",
+      "date": "2026-12-01",
+      "category": "food-water",
+      "found_by": [
+        "foodwater-src"
+      ],
+      "outcome": "skipped",
+      "reason": "Industry survey of opinions, not a measured result"
+    },
+    {
+      "title": "CGIAR: evaluating AI agricultural advisory systems in the field",
+      "url": "https://www.cgiar.org/news-events/news/beyond-model-evaluating-ai-agricultural-advisory-systems-so-they-work-field",
+      "date": "2026-05-18",
+      "category": "food-water",
+      "found_by": [
+        "sweep-food-1"
+      ],
+      "outcome": "skipped",
+      "reason": "Webinar write-up with no tool named and nothing measured"
+    },
+    {
+      "title": "TennCare NoticesIQ AI reviews all Medicaid notices instead of 5% (KFF Health News)",
+      "url": "https://www.route-fifty.com/artificial-intelligence/2026/12/inside-deloittes-wizard-oz-playbook-deploy-ai-tennessee-medicaid/417884/",
+      "date": "2026-12-18",
+      "category": "public-services",
+      "found_by": [
+        "gov-src"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-12-18-tenncare-noticesiq"
+    },
+    {
+      "title": "Santa Cruz Regional 911 pilots AI for nonemergency calls",
+      "url": "https://insider.govtech.com/california/news/santa-cruz-regional-911-tests-ai-as-part-of-call-modernization-effort",
+      "date": "2026-12-17",
+      "category": "public-services",
+      "found_by": [
+        "gov-src"
+      ],
+      "outcome": "skipped",
+      "reason": "Pilot launch with nothing measured yet"
+    },
+    {
+      "title": "Ontario Auditor General audit of AI use in government",
+      "url": "https://www.auditor.on.ca/en/content/specialreports/specialreports/en26/2026_AI_EN.pdf",
+      "date": "2026-05-12",
+      "category": "public-services",
+      "found_by": [
+        "gov-deep-audit"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "WFP deduplication service prevented $431,000 in duplicate aid in Mali pilot",
+      "url": "https://www.wfp.org/stories/every-meal-counts-how-wfp-using-ai-reach-more-people-faster",
+      "date": "2026-05-19",
+      "category": "public-services",
+      "found_by": [
+        "aid-words"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "MIDAS AI groups court orders: clerks 37.6% more productive in Fortaleza pilot (IDB)",
+      "url": "https://publications.iadb.org/publications/spanish/document/IA-y-productividad-Judicial-El-impacto-de-MIDAS-en-las-Cortes-de-Fortaleza-Brasil.pdf",
+      "date": "2026-06-01",
+      "category": "public-services",
+      "found_by": [
+        "es-gov"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Chile IPS model finds unclaimed pension payments; unclaimed sum down 87% (in Spanish)",
+      "url": "https://www.hacienda.cl/noticias-y-eventos/noticias/mejoras-en-educacion-salud-y-pensiones-a-partir-de-ia-los-casos-de-exito",
+      "date": "2025-07-25",
+      "category": "public-services",
+      "found_by": [
+        "es-gov"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Porto Alegre launches AI on its 156 citizen line (in Portuguese)",
+      "url": "https://www.jornaldocomercio.com/colunas/mercado-digital/2026/11/1269921-porto-alegre-lanca-ia-para-atendimento-no-156.html",
+      "date": "2026-11-01",
+      "category": "public-services",
+      "found_by": [
+        "pt-gov"
+      ],
+      "outcome": "skipped",
+      "reason": "Launch with usage counts only"
+    },
+    {
+      "title": "Khan Academy with Khanmigo: two-year randomized trial in Tennessee (NBER w35620)",
+      "url": "https://www.nber.org/papers/w35620",
+      "date": "2026-08-18",
+      "category": "education",
+      "found_by": [
+        "lead",
+        "edu-words"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-08-18-khanmigo-tennessee-rct"
+    },
+    {
+      "title": "University of Maryland course AI assistant lowered grades in a randomized trial (EdWorkingPaper 26-1598)",
+      "url": "https://edworkingpapers.com/ai26-1598",
+      "date": "2026-10-01",
+      "category": "education",
+      "found_by": [
+        "edu-deep-rct"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-10-01-umd-ai-tutor-lower-grades"
+    },
+    {
+      "title": "Instructor-designed AI raised exam scores 0.32 SD in a trial across 19 universities (arXiv)",
+      "url": "https://arxiv.org/abs/2611.19099",
+      "date": "2026-11-14",
+      "category": "education",
+      "found_by": [
+        "edu-deep-rct"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-11-14-instructor-ai-19-universities"
+    },
+    {
+      "title": "Gemini Guided Learning randomized trial in Sierra Leone schools (Google DeepMind)",
+      "url": "https://deepmind.google/blog/measuring-the-impact-of-learning-with-ai-in-sierra-leone-and-beyond/",
+      "date": "2026-06-09",
+      "category": "education",
+      "found_by": [
+        "edu-deep-rct"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Goblins AI math practice linked to higher scores in Deer Valley, Arizona (Accelerate)",
+      "url": "https://hechingerreport.org/proof-points-ai-tutor-results/",
+      "date": "2026-10-01",
+      "category": "education",
+      "found_by": [
+        "edu-deep-rct"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-11-02-goblins-deer-valley"
+    },
+    {
+      "title": "Eedi and Google AI tutor trial coverage",
+      "url": "https://www.the74million.org/article/five-things-you-should-know-about-new-ai-tutor-study/",
+      "date": "2026-10-29",
+      "category": "education",
+      "found_by": [
+        "edu-src",
+        "edu-words"
+      ],
+      "outcome": "on-site",
+      "entry_id": "2026-10-29-eedi-ai-tutor-rct"
+    },
+    {
+      "title": "NYC schools AI literacy classes study",
+      "url": "https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/",
+      "date": "2026-12-17",
+      "category": "education",
+      "found_by": [
+        "edu-src"
+      ],
+      "outcome": "skipped",
+      "reason": "Survey of AI use and training gaps; no AI tool result"
+    },
+    {
+      "title": "Colombia Victims Unit: caseworkers handle 2.3 times as many cases with AI (in Spanish)",
+      "url": "https://impactotic.co/eventos-tic/ia-en-atencion-ciudadana-casos-colombia/",
+      "date": "2026-11-25",
+      "category": "public-services",
+      "found_by": [
+        "followed"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-11-25-colombia-victims-unit-ai"
+    },
+    {
+      "title": "Orchard AI Canary apple harvest estimates about 95% accurate, growers say",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/12/farmers-are-struggling-could-ai-be-part-of-the-solution",
+      "date": "2026-12-12",
+      "category": "food-water",
+      "found_by": [
+        "open-food-water-1"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-12-12-orchard-canary-apple-yield"
+    },
+    {
+      "title": "Bett/YouGov: teachers' AI use up, but only 35% of users work fewer hours",
+      "url": "https://www.tes.com/magazine/news/general/teacher-use-ai-soars-little-impact-working-hours",
+      "date": "2026-08-27",
+      "category": "education",
+      "found_by": [
+        "open-education-2"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Ulangizi AI chatbot helps Malawi farmers (AP)",
+      "url": "https://www.yahoo.com/news/articles/malawi-taking-ai-technology-small-044111059.html",
+      "date": "2025-09-12",
+      "category": "food-water",
+      "found_by": [
+        "open-food-water-1"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "GSMA tests AI tools with smallholder farmers in Indonesia",
+      "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/ai-for-smallholder-farmers-in-indonesia/",
+      "date": "2026-01-02",
+      "category": "food-water",
+      "found_by": [
+        "open-food-water-1"
+      ],
+      "outcome": "skipped",
+      "reason": "Qualitative field observations only; no reported result"
+    },
+    {
+      "title": "Belo Horizonte 'Bel' AI assistant answers 57,000 chats in three months (in Portuguese)",
+      "url": "https://prefeitura.pbh.gov.br/noticias/ferramenta-bel-completa-tres-meses-com-mais-de-57-mil-chats-atendidos",
+      "date": "2026-03-27",
+      "category": "public-services",
+      "found_by": [
+        "pt-gov"
+      ],
+      "outcome": "lead"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2025-01-07-praim-ai-mammography-germany",
+  "date": "2025-01-07",
+  "added": "2026-12-19",
+  "title": "AI-supported screening found 17.6% more breast cancers: PRAIM in Germany",
+  "project": "vara-germany-mammography-screening",
+  "category": "health",
+  "regions": [
+    "Germany"
+  ],
+  "org_types": [
+    "university",
+    "hospital",
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "moderate",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "significance_reason": "17.6% more cancers found than standard double reading",
+  "who": "Researchers at the University of Lubeck and University Medical Center Schleswig-Holstein with Vara, the Berlin company that built the AI, across 12 German screening sites.",
+  "in_short": "In Germany's national breast screening program, radiologists reading mammograms with AI help found about one extra cancer for every 1,000 women screened. Women were not called back for extra tests any more often.",
+  "impact": "Among more than 460,000 women screened between 2021 and 2023, the AI-supported path detected 6.7 cancers per 1,000 women against 5.7 per 1,000 for standard double reading, about 17.6% higher. Recall for further testing was 37.4 per 1,000 with AI and 38.3 per 1,000 without, on the Nature Medicine paper as reported in the study release and in Science News.",
+  "caveats": "Observational, not randomized: radiologists chose which reading path to use, so the two groups of women may differ. Vara, which built the AI, took part in the study. Interval cancers, treatment and deaths were not measured, so it is not yet known whether the extra cancers found change how women fare.",
+  "in_detail": "PRAIM was a real-world cohort study across 12 sites in Germany's population mammography screening program, comparing AI-supported reading with the program's standard double reading over the same period. Radiologists kept the final decision, and about half of the mammograms went through each path. A simulation in the paper suggested that not reviewing scans the AI called normal would still leave detection 16.7% higher while cutting unnecessary recalls by about 15%, but that was not what the study measured.",
+  "sources": [
+    {
+      "title": "AI improves breast cancer detection in Germany's screening program (PRAIM study release)",
+      "url": "https://www.eurekalert.org/news-releases/1069807",
+      "kind": "primary"
+    },
+    {
+      "title": "AI helps doctors detect more breast cancer in the largest real-world study (Science News)",
+      "url": "https://www.sciencenews.org/article/ai-breast-cancer-screening",
+      "kind": "independent"
+    }
+  ]
+}

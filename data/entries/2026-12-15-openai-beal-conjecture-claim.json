@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-15-openai-beal-conjecture-claim",
+  "date": "2026-12-15",
+  "added": "2026-12-19",
+  "title": "AI model posts claimed proof of Beal's conjecture, open since 1993: OpenAI",
+  "project": "openai-math-release",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Claimed proof of a 1993 prize problem; outside review pending",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-12-12-openai-abc-extended-riemann-claims",
+  "who": "OpenAI, with an independent check of the formal proof files by MIT mathematician Andrew Sutherland.",
+  "in_short": "OpenAI posted an AI-written proof of Beal's conjecture, a number theory problem with a $1 million prize. A computer-checked version passed an outside mathematician's tests, but experts have not yet confirmed it proves what the paper claims.",
+  "impact": "A manuscript dated December 14 was made public on December 15, 2026 in OpenAI's math repository, with a Lean proof that follows a different route (Berliner Zeitung, in German). Sutherland re-ran the Lean files and they passed all his tests; he found the formal result also covers Fermat's Last Theorem (Berliner Zeitung). The American Mathematical Society administers the $1 million prize (AFP).",
+  "caveats": "Sutherland checked only the formal statements in the files, and says whether they match the paper is not settled by his checks. AFP reported that independent researchers had not verified the claim. The prize requires publication in a peer-reviewed journal, which has not happened.",
+  "in_detail": "The release added four manuscripts to the repository, with Beal's conjecture as the first main theorem. The conjecture, posed by Andrew Beal in 1993, says that sums of powers of this kind can only hold when the bases share a prime factor. The formal proof was replayed independently; human review of the manuscript is pending.",
+  "sources": [
+    {
+      "title": "OpenAI KI-Beweis der Beal-Vermutung (Berliner Zeitung, in German)",
+      "url": "https://www.berliner-zeitung.de/article/openai-ki-beweis-beal-vermutung-10706806",
+      "kind": "independent"
+    },
+    {
+      "title": "OpenAI says it has solved another million-dollar math problem (AFP, via Dawn)",
+      "url": "https://www.dawn.com/news/2051649",
+      "kind": "independent"
+    }
+  ]
+}

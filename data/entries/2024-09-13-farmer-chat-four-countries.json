@@ -1,0 +1,36 @@
+{
+  "id": "2024-09-13-farmer-chat-four-countries",
+  "date": "2024-09-13",
+  "added": "2026-12-19",
+  "title": "AI farm chatbot answers 300,000 questions from 15,000 farmers: Farmer.Chat",
+  "project": "digital-green-farmerchat",
+  "category": "food-water",
+  "regions": [
+    "Kenya",
+    "India",
+    "Ethiopia",
+    "Nigeria"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use counts and answer rate; no farm outcome measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Digital Green, with researchers including Microsoft Research.",
+  "in_short": "A chatbot built by the nonprofit Digital Green answers farmers' questions in local languages. In its first year it answered hundreds of thousands of questions in four countries, but effects on harvests were not measured.",
+  "impact": "Over 15,000 farmers in Kenya, India, Ethiopia and Nigeria asked more than 300,000 questions, and the chatbot answered close to 75% of them; users reported high satisfaction with answer quality, without a single figure (arXiv preprint).",
+  "caveats": "A preprint by the builders. Counts show use, not benefit: changes in yields, income or practices were not measured. About a quarter of questions went unanswered.",
+  "in_detail": "Farmer.Chat is a generative AI chatbot first deployed in Kenya in October 2023 and then in India, Ethiopia and Nigeria. The paper reports usage figures and user feedback studies from 2024.",
+  "sources": [
+    {
+      "title": "Farmer.Chat: Scaling AI-Powered Agricultural Services for Smallholder Farmers (arXiv 2409.08916)",
+      "url": "https://arxiv.org/abs/2409.08916v2",
+      "kind": "primary"
+    }
+  ]
+}

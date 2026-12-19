@@ -1,0 +1,32 @@
+{
+  "id": "2024-12-16-fau-asl-alphabet-recognition",
+  "date": "2024-12-16",
+  "added": "2026-12-19",
+  "title": "AI recognizes American Sign Language alphabet with 98% accuracy in tests: FAU",
+  "project": "fau-asl-alphabet-recognition",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy on its own image set; no baseline reported",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Engineers at Florida Atlantic University.",
+  "in_short": "In lab tests on a set of photos, a Florida Atlantic University system recognized American Sign Language alphabet hand signs almost every time. It has not yet been tested with deaf signers in daily use.",
+  "impact": "On FAU's release, the system scored 98% accuracy, 98% recall, an F1 score of 99% and a mean average precision of 98%. The test used a custom dataset of 29,820 still images of ASL hand gestures.",
+  "caveats": "Tested on still images of single alphabet letters from the builders' own dataset, not on continuous signing or with deaf users. No comparison with other methods was reported. The release does not say how many people signed in the dataset. The journal paper may have appeared online before the release.",
+  "in_detail": "MediaPipe tracks 21 hand landmarks in each image, and a YOLOv8 model trained on those annotations detects and classifies the gestures. Published in the Elsevier journal Franklin Open; the authors plan to grow the dataset and run the model on small devices.",
+  "sources": [
+    {
+      "title": "Study Uses AI to Interpret American Sign Language in Real-time (Florida Atlantic University)",
+      "url": "https://www.fau.edu/newsdesk/articles/artificial-intelligence-sign-language-study",
+      "kind": "primary"
+    }
+  ]
+}

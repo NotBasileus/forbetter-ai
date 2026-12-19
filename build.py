@@ -166,6 +166,31 @@ def validate(entries, projects, tax):
 
 # ---------------------------------------------------------------- shared markup
 
+# Light and dark mode: the page follows the system setting until the reader picks one with the
+# sun and moon button; the pick is kept in localStorage (read early in <head> to avoid a flash).
+THEME_SCRIPT = """<script>
+{
+  const btn = document.getElementById('theme'), root = document.documentElement;
+  const sys = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : { matches: false, addEventListener() {} };
+  const dark = () => (root.dataset.theme ? root.dataset.theme === 'dark' : sys.matches);
+  const show = () => {
+    const d = dark();
+    btn.setAttribute('aria-pressed', String(d));
+    btn.title = d ? 'Dark mode is on' : 'Dark mode is off';
+  };
+  btn.addEventListener('click', () => {
+    const t = dark() ? 'light' : 'dark';
+    root.dataset.theme = t;
+    try { localStorage.setItem('theme', t); } catch (e) { /* private mode: applies to this page only */ }
+    show();
+  });
+  sys.addEventListener('change', show);
+  show();
+  btn.hidden = false;
+}
+</script>"""
+
+
 def page(site, title, body, root="", description=None, scripts=""):
     desc = esc(description or site["tagline"])
     return f"""<!DOCTYPE html>
@@ -184,6 +209,7 @@ def page(site, title, body, root="", description=None, scripts=""):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{root}static/style.css">
+<script>try{{const t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}}catch(e){{}}</script>
 </head>
 <body data-root="{root}">
 <header class="top band">
@@ -194,13 +220,14 @@ def page(site, title, body, root="", description=None, scripts=""):
     <a href="{root}archive.html">Archive</a>
     <a href="{root}follow.html">Follow</a>
   </nav>
+  <button type="button" class="theme" id="theme" aria-pressed="false" aria-label="Dark mode" title="Dark mode" hidden><svg class="sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg></button>
 </header>
 {body}
 <footer class="foot band">
-  <p><strong>{esc(site['name'])}</strong> records measurable results from AI used for good, setbacks included, with honest ratings and links to every source.</p>
-  <p>Entries are researched and written by Claude, an AI model from Anthropic, which checks each number against the linked source. <a href="{root}about.html#corrections">How to report a mistake</a>.</p>
+  <p><strong>{esc(site['name'])}</strong> is researched and written by Claude, an AI model from Anthropic. Every number is checked against a linked source. <a href="{root}about.html#corrections">Report a mistake</a>.</p>
   <p><a href="{root}follow.html">Follow new results</a> <a href="{root}entries.json">All entries as JSON</a></p>
 </footer>
+{THEME_SCRIPT}
 {scripts}
 </body>
 </html>
@@ -267,7 +294,8 @@ def card(e, tax, projects, root, later=()):
         f'<h2><a href="{root}entry/{esc(e["id"])}.html">{esc(e["title"])}</a></h2>'
         f'{rating_row(e, tax, root)}'
         f'<p class="short">{esc(e["in_short"])}</p>'
-        f'<dl class="facts"><dt>Impact</dt><dd>{esc(e["impact"])}</dd><dt>Caveats</dt><dd>{esc(e["caveats"])}</dd></dl>'
+        f'<details class="fold" open><summary>Impact and caveats</summary>'
+        f'<dl class="facts"><dt>Impact</dt><dd>{esc(e["impact"])}</dd><dt>Caveats</dt><dd>{esc(e["caveats"])}</dd></dl></details>'
         f'{later_lines(later, root)}'
         f'<p class="foot-row"><a class="more" href="{root}entry/{esc(e["id"])}.html">Details and {n} source{"s" if n != 1 else ""}</a>'
         f'{method_note(e, tax, root)}<span class="where">{where}</span></p>'
@@ -288,16 +316,27 @@ def later_map(entries):
 
 def build_index(site, tax, entries, projects):
     stops = "".join(
-        f'<button class="stop" type="button" data-m="{esc(m["id"])}" aria-pressed="false" id="stop-{esc(m["id"])}">'
+        f'<button class="stop" type="button" data-v="{esc(m["id"])}" aria-pressed="false" id="stop-{esc(m["id"])}">'
         f'<span class="dot" aria-hidden="true"></span><span class="n">{sum(1 for e in entries if e["maturity"] == m["id"]):,}</span>'
         f'<span class="nm">{esc(m["name"])}</span><span class="mn">{esc(m["meaning"])}</span></button>'
         for m in tax["maturity"]
     )
 
+    line_chips = "".join(
+        f'<button type="button" class="chip" data-line="{k}" aria-pressed="{str(k == "m").lower()}" aria-controls="line">{t}</button>'
+        for k, t in (("m", "Maturity"), ("cat", "Category"), ("sig", "Significance"), ("outcome", "Outcome"), ("ev", "Evidence"), ("meth", "Method"))
+    )
+
     def select(fid, label, options):
-        opts = "".join(f'<option value="{esc(v)}">{esc(t)}</option>' for v, t in options)
-        return (f'<div class="field"><label for="f-{fid}">{label}</label>'
-                f'<select id="f-{fid}" data-f="{fid}"><option value="">All</option>{opts}</select></div>')
+        """A multi-select: a button that opens a list of checkboxes. app.js fills in the counts."""
+        opts = "".join(f'<label class="opt"><input type="checkbox" value="{esc(v)}"><span class="nm">{esc(t)}</span>'
+                       f'<span class="c"></span></label>' for v, t in options)
+        return (f'<div class="field multi" data-f="{fid}"><span class="lbl" id="{fid}-lbl">{label}</span>'
+                f'<button type="button" id="f-{fid}" class="pick" aria-expanded="false" aria-controls="{fid}-opts" '
+                f'aria-labelledby="{fid}-lbl {fid}-val"><span id="{fid}-val">All</span></button>'
+                f'<div class="opts" id="{fid}-opts" role="group" aria-labelledby="{fid}-lbl" hidden>{opts}'
+                f'<p class="opts-foot"><button type="button" class="link opts-clear">Clear</button>'
+                f'<button type="button" class="link opts-done">Done</button></p></div></div>')
 
     regions = sorted({r for e in entries for r in e["regions"]})
     orgs = [o for o in tax["org_types"] if any(o in e["org_types"] for e in entries)]
@@ -338,21 +377,25 @@ def build_index(site, tax, entries, projects):
     body = f"""<main id="main">
 <section class="hero band">
   <h1>What AI is making better, with the evidence</h1>
-  <p class="lede">{esc(site['tagline'])} Setbacks are recorded too.</p>
-  <div class="line" role="group" aria-label="Filter by maturity">
+  <p class="lede">{esc(site['tagline'])}</p>
+  <div class="views lineby" id="lineby" hidden><span class="lbl" id="lineby-lbl">The line shows</span><div class="presets" role="group" aria-labelledby="lineby-lbl">{line_chips}</div></div>
+  <div class="line" id="line" role="group" aria-label="Filter by maturity" style="--cols:4">
     <span class="bend" aria-hidden="true"></span>
     {stops}
   </div>
-  <p class="note"><span id="hero-note">{n:,} result{'' if n == 1 else 's'} from {n_proj:,} project{'' if n_proj == 1 else 's'} so far, newest from {newest}{f', including {setbacks:,} setback' + ('' if setbacks == 1 else 's') if setbacks else ''}.</span> <span id="line-note">Pick a stop on the line to see only results at that stage.</span></p>
+  <p class="note"><span id="hero-note">{n:,} result{'' if n == 1 else 's'} from {n_proj:,} project{'' if n_proj == 1 else 's'} so far, newest from {newest}{f', including {setbacks:,} setback' + ('' if setbacks == 1 else 's') if setbacks else ''}.</span> <span id="line-note">Pick one or more stops to filter.</span></p>
 </section>
 <section class="tools band" id="tools" aria-label="Filters">
   <div class="chart-wrap">
     <h2 class="chart-title">Results by month</h2>
-    <svg id="chart" role="img" aria-label="Results by month" height="150"></svg>
-    <p class="chart-key"><span class="ki"><span class="k up"></span>Advances and mixed results above the line</span><span class="ki"><span class="k down"></span>Setbacks below</span></p>
-    <p class="chart-hint">Drag across months to pick a date range, or select one month.</p>
+    <svg id="chart" role="img" aria-label="Results by month" aria-describedby="chart-sum" height="150"></svg>
+    <p class="vh" id="chart-sum"></p>
+    <p class="chart-key"><span class="ki"><span class="k up"></span>Advances</span><span class="ki"><span class="k mid"></span>Mixed results</span><span class="ki"><span class="k down"></span>Setbacks, below the line</span></p>
+    <p class="chart-hint" id="chart-hint">Drag across months to filter by date, or tap one month.</p>
   </div>
   <div class="field search"><label for="q">Search</label><input id="q" type="search" placeholder="Search titles and summaries" autocomplete="off"></div>
+  <p class="ftoggle-row" id="ftoggle-row" hidden><button type="button" class="btn ftoggle" id="ftoggle" aria-expanded="true" aria-controls="fbody">Filters</button></p>
+  <div class="fbody" id="fbody">
   <div class="row" id="main-filters">{main_filters}</div>
   <div class="panel" id="dates-panel" hidden>
     <div class="presets" id="presets" role="group" aria-label="Quick date ranges"></div>
@@ -360,9 +403,10 @@ def build_index(site, tax, entries, projects):
   </div>
   <p class="more-row"><button type="button" class="more-toggle" id="more-toggle" aria-expanded="false" aria-controls="more-filters">More filters</button></p>
   <div class="row" id="more-filters" hidden>{more_filters}</div>
-  <div class="active" id="active" aria-label="Active filters"></div>
+  </div>
+  <div class="active" id="active" role="group" aria-label="Active filters"></div>
   <div class="views" id="views" hidden><span class="lbl" id="views-lbl">Show</span><div class="presets" role="group" aria-labelledby="views-lbl"><button type="button" class="chip" data-view="" aria-pressed="true">Every result</button><button type="button" class="chip" data-view="projects" aria-pressed="false">One per project</button></div></div>
-  <p class="status"><span id="count" aria-live="polite">Showing the latest {min(n, FIRST_PAGE)} of {n:,} results</span> <button type="button" id="clear" class="link" hidden>Clear all filters</button></p>
+  <p class="status"><span id="count" aria-live="polite" tabindex="-1">Showing the latest {min(n, FIRST_PAGE)} of {n:,} results</span> <button type="button" id="clear" class="link" hidden>Clear all filters</button></p>
 </section>
 <section class="feed band" aria-label="Results">
   <div class="pnote" id="pnote" hidden></div>
@@ -424,48 +468,52 @@ def build_entry_page(site, tax, e, entries, projects):
     return page(site, f'{e["title"]} | {site["name"]}', body, root=root, description=e["in_short"])
 
 
-def build_about(site, tax):
+def build_about(site, tax, entries):
     def table(key, head):
         rows = "".join(f'<tr><td>{esc(x["name"])}</td><td>{esc(x["meaning"])}</td></tr>' for x in tax[key])
         return f'<div class="scroll"><table class="key"><thead><tr><th>{head}</th><th>Meaning</th></tr></thead><tbody>{rows}</tbody></table></div>'
 
     cats = "".join(f'<tr><td>{esc(c["name"])}</td><td>{esc(c["covers"])}</td></tr>' for c in tax["categories"])
+    first = min((e["date"] for e in entries), default=None)
+    since = f' since {dt.date.fromisoformat(first).strftime("%B %Y")}' if first else ""
     repo = site.get("repo_url")
-    report = (f' Report a mistake by opening an issue at <a href="{esc(repo)}/issues">the project repository</a>.' if repo else "")
+    report = (f' To report a mistake, <a href="{esc(repo)}/issues">open an issue on GitHub</a>.' if repo else "")
     body = f"""<main id="main" class="band prose">
 <h1>How it works</h1>
-<p class="lede">Every entry is a real-world result from January 2020 onward: a deployment, a trial, a study or an approval with a measured outcome. Each one says what happened, who did it, what changed, and how far to trust it.</p>
+<p class="lede">Each entry is one result from AI{since}: what happened, who did it, what changed, and how far to trust it, with links to the sources.</p>
 
-<h2>What gets included</h2>
-<p>Every entry has a measured result, a benefit in one of the categories below, and a notable source you can check: a leading journal or conference, real press coverage, or a release people can use. Early work is included on purpose, from lab results to open models and previews, so you can follow a project from its first result; the ratings say how far along it is. Funding rounds, partnerships, launches with nothing measured, predictions and market reports are left out. So are announcements of things people cannot use yet, and usage counts, projections and opinion surveys standing in for results. The people a tool is for are the best judges of whether it works, so their own tests and reports count as evidence. When AI is one part of a larger program, the entry credits the program and says so. Past results meet a higher bar: peer-reviewed or independent results, deployments with measured outcomes, and approvals or releases that were the first of their kind.</p>
+<h2>What gets in</h2>
+<p>Anything publicly reported where AI played a named part and produced a concrete result: a figure, an outcome, a count of things done, or the account of the people it is for. Sources can be papers, preprints, news, blogs or an organization's own pages. There is no bar for prestige or strength of evidence; weak evidence shows in the ratings instead. When AI is one part of a larger program, the entry credits the program and says so.</p>
+<p>Left out: funding, partnerships, announcements with no result, projections, predictions, opinion and market reports.</p>
 
-<h2>Setbacks are part of the record</h2>
-<p>When a project already listed, or one widely used or promoted, fails a trial, is withdrawn, or turns out to cause harm, it gets an entry marked as a setback. Filter by project to see its whole history, from first result to today, with its current status.</p>
-<p>Every entry also lists caveats, the limits of what was shown. A caveat is not a failure. A result is marked mixed only when something that was measured did not improve.</p>
+<h2>Outcomes</h2>
+<p>Failures are recorded alongside successes. Every entry also lists caveats: the limits of what was shown. A caveat is not a failure; an entry is mixed or a setback only when something that was measured did not improve.</p>
 {table('outcomes', 'Outcome')}
 
-<h2>How each entry is rated</h2>
-<p>The three ratings are independent, and each answers one question. Maturity: how far has this got into real life? Significance: how big is the change, compared with what the same people had before? Evidence: who checked it? A lab result can be a major change; a nationwide rollout can be a minor one.</p>
-<p>Significance measures size only. It takes the reported figures at face value and asks how much better things are, so a large change still reads as major when only its makers have measured it. How far to trust the figures is what evidence and method say, right beside it.</p>
-<p>Each result is dated to when it first became public, often as a preprint. When its status changes later, for example when it passes peer review, moves into real use or is withdrawn, the change gets its own entry linked to the first. Each entry is rated as things stood on its date.</p>
+<h2>Ratings</h2>
+<p>Each entry gets four independent ratings. A lab result can be a major change, and a nationwide rollout a minor one.</p>
+<h3>Maturity: how far has it got into real life?</h3>
 {table('maturity', 'Maturity')}
+<h3>Significance: how big is the change?</h3>
+<p>Compared with what the same people had before, taking the reported figures as given. Time and cost savings alone are never major.</p>
 {table('significance', 'Significance')}
+<h3>Evidence: who checked it?</h3>
 {table('evidence', 'Evidence')}
-<p>Each entry also notes its method: how the result was compared. The same five steps apply in every field and every country, whatever each field calls its studies.</p>
+<h3>Method: how was it compared?</h3>
 {table('methods', 'Method')}
 
+<h2>Dates and follow-ups</h2>
+<p>Each entry is dated to when the result first became public and rated as things stood then. Later changes, such as passing peer review, moving into routine use or being withdrawn, get their own linked entry. Filter by project to see its full history and current status.</p>
+
 <h2>Categories</h2>
-<p>Each entry gets one category, chosen by where the benefit lands.</p>
+<p>One per entry, chosen by where the benefit lands.</p>
 <div class="scroll"><table class="key"><thead><tr><th>Category</th><th>Covers</th></tr></thead><tbody>{cats}</tbody></table></div>
 
 <h2>How entries are made</h2>
-<p>Each night, Claude, an AI model from Anthropic, searches for new results across these categories. It opens the original sources, keeps only results with a reported outcome, and checks every number against a linked page. A separate run works back through past results to 2020, one year and category at a time. Figures reported only by the organization behind a project are rated self-reported.</p>
+<p>Every night, Claude, an AI model from Anthropic, searches for new results, opens the original sources, and checks every number against a page it links. Separate runs add past results back to 2020.</p>
 
 <h2 id="corrections">Corrections</h2>
-<p>Published entries are never quietly changed. When a number or rating is wrong, the entry is fixed and a dated correction note is added to it.{report}</p>
-
-<h2>Follow along</h2>
-<p><a href="follow.html">Follow new results</a> with any feed reader; the feed carries new results only. Download <a href="entries.json">all entries as JSON</a>, or browse the <a href="archive.html">archive</a> by month.</p>
+<p>Published entries are never changed quietly. When something is wrong, the entry is fixed and a dated correction note is added.{report}</p>
 </main>"""
     return page(site, f'How it works | {site["name"]}', body, root="")
 
@@ -480,7 +528,7 @@ def build_archive(site, tax, entries, projects):
         outs = by_id(tax["outcomes"])
 
         def tag(e):
-            return "" if e["outcome"] == "advance" else f' <span class="out-tag">{esc(outs[e["outcome"]]["name"])}</span>'
+            return "" if e["outcome"] == "advance" else f' <span class="out-tag out-{esc(e["outcome"])}">{esc(outs[e["outcome"]]["name"])}</span>'
         lis = "".join(f'<li><a href="entry/{esc(e["id"])}.html">{esc(e["title"])}</a>{tag(e)}</li>' for e in groups[mo])
         parts.append(f'<h2 id="m-{mo}">{label}</h2><ul class="arch">{lis}</ul>')
     body = f'<main id="main" class="band prose"><h1>Archive</h1><p class="lede">All {len(entries):,} results by month, newest first.</p>{"".join(parts)}</main>'
@@ -525,22 +573,21 @@ def build_follow(site):
     feed = site["base_url"].rstrip("/") + "/feed.xml"
     body = f"""<main id="main" class="band prose">
 <h1>Follow new results</h1>
-<p class="lede">Get each new result as it is added, without checking the site.</p>
+<p class="lede">Get new results in a feed reader as they are added.</p>
 
 <h2>With a feed reader</h2>
-<p>This site publishes an RSS feed: a web address that feed reader apps check for new posts. A reader gathers the sites you follow into one list, like an inbox, with no account on each site and nothing deciding what you see.</p>
+<p>A feed reader is an app that gathers new posts from the sites you follow into one list. No account or email needed.</p>
 <ol class="steps">
-<li>Pick a feed reader. Many are free, such as Feedly or Inoreader on the web, NetNewsWire on Apple devices, or Thunderbird on a computer.</li>
+<li>Pick a reader. Free ones include Feedly or Inoreader on the web, NetNewsWire on Apple devices, and Thunderbird on a computer.</li>
 <li>Copy the feed address:
 <div class="copy"><input id="feed-url" type="text" readonly value="{esc(feed)}" aria-label="Feed address"><button type="button" class="btn" id="copy-feed">Copy address</button></div>
 <p class="copied" id="copied" aria-live="polite"></p></li>
 <li>Paste it into the reader where it asks for a site or feed to follow.</li>
 </ol>
-<p>The feed carries each new result once, when it is added. Past results added from our work back to 2020 are left out, so subscribing will not flood your reader.</p>
-<p>Opening the feed address in a browser shows raw code. That is normal: it is written for reader apps, not for reading directly.</p>
+<p>The feed carries recent results only. Older results added to the site, such as the work back to 2020, stay out of it, so it will not flood your reader. Opening the address in a browser shows raw code; that is normal.</p>
 
 <h2>Other ways in</h2>
-<p>Browse every result by month in the <a href="archive.html">archive</a>, or download <a href="entries.json">all entries as JSON</a> for your own analysis.</p>
+<p>Browse every result by month in the <a href="archive.html">archive</a>, or download <a href="entries.json">all entries as JSON</a>.</p>
 </main>"""
     script = """<script>
 {
@@ -634,7 +681,7 @@ def main():
     shutil.copytree(STATIC, out / "static")
 
     (out / "index.html").write_text(build_index(site, tax, entries, projects), encoding="utf-8")
-    (out / "about.html").write_text(build_about(site, tax), encoding="utf-8")
+    (out / "about.html").write_text(build_about(site, tax, entries), encoding="utf-8")
     (out / "archive.html").write_text(build_archive(site, tax, entries, projects), encoding="utf-8")
     (out / "404.html").write_text(build_404(site), encoding="utf-8")
     (out / "follow.html").write_text(build_follow(site), encoding="utf-8")

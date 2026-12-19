@@ -1,0 +1,33 @@
+{
+  "id": "2026-08-18-common-sense-teens-ai-schoolwork",
+  "date": "2026-08-18",
+  "added": "2026-12-19",
+  "title": "Teens say AI helps them understand schoolwork, but many feel they learn less: survey",
+  "project": "chatgpt-student-homework",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Teens' own views, with no comparison or measured learning",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Common Sense Media, a US nonprofit, surveying teenagers; reported by The 74.",
+  "in_short": "Most US teenagers use AI chatbots for schoolwork, and two in three users say it helps them understand it. But nearly four in ten feel they miss out on learning or have fewer ideas of their own.",
+  "impact": "In a nationally representative survey of 1,017 US teens aged 13 to 17 in April and May, 70% used AI for schoolwork. Of users, 66% said it helps them understand schoolwork, while 39% said they miss out on learning when they use it for assignments and 38% said it leads them to fewer original ideas (The 74).",
+  "caveats": "Teens' own views in a survey, not measured learning; no comparison with teens who do not use AI. Figures come from news coverage of the report, which gives some figures inconsistently. Tools are not named.",
+  "in_detail": "The survey asked teens how they use chatbots and what they think it does to their thinking. 63% said they go straight to a chatbot for answers; of those, a quarter use the output unchanged. Fewer than a third said a teacher had discussed using AI safely.",
+  "updates": "2026-05-20-aleks-chatgpt-less-learning",
+  "sources": [
+    {
+      "title": "Survey: 5 ways AI is cutting into students' ability to learn (The 74)",
+      "url": "https://www.the74million.org/article/survey-5-ways-ai-is-cutting-into-students-ability-to-learn/",
+      "kind": "independent"
+    }
+  ]
+}

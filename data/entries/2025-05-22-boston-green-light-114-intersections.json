@@ -13,7 +13,7 @@
     "public agency"
   ],
   "maturity": "in-use",
-  "significance": "moderate",
+  "significance": "minor",
   "significance_reason": "Delay down 13.5% against the previous signal timings",
   "evidence": "self-reported",
   "method": "before-after",
@@ -38,6 +38,13 @@
       "title": "Boston is notorious for traffic delays. Here's how Google has helped change that (Yahoo News)",
       "url": "https://www.yahoo.com/news/boston-notorious-traffic-delays-heres-165116556.html",
       "kind": "independent"
+    }
+  ],
+  "updates": "2024-08-08-boston-green-light-first-intersections",
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Significance changed from moderate to minor under the revised significance rules, which rate efficiency gains (time, cost, staff) separately from wellbeing gains and give a scale for effects in standard deviations."
     }
   ]
 }

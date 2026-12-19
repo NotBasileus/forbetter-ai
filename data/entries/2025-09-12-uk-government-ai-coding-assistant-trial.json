@@ -1,0 +1,38 @@
+{
+  "id": "2025-09-12-uk-government-ai-coding-assistant-trial",
+  "date": "2025-09-12",
+  "added": "2026-12-19",
+  "title": "Government developers report saving about an hour a day with AI coding tools: UK",
+  "project": "uk-government-ai-coding-assistants",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Self-reported minutes saved, with no comparison group or baseline",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Government Digital Service and the Department for Science, Innovation and Technology, with developers in about 50 departments using GitHub Copilot and Google Gemini Code Assist.",
+  "in_short": "In a trial across UK government, software developers using AI coding assistants said they saved close to an hour a day. Most of the AI-written code still needed editing.",
+  "impact": "Survey respondents (424 responses from 31 departments) reported saving an average of 56 minutes per working day, with 8% reporting no significant saving. Telemetry showed a 15.8% line acceptance rate for GitHub Copilot suggestions, and 39% of users said they had committed code the assistant suggested. Figures from the GDS findings report and the DSIT press release.",
+  "caveats": "Time saved was estimated by the developers themselves in a survey, with no comparison group and no measure of code quality; the report notes optimism bias may inflate the figure. The government department that ran the trial reported it. Saved staff time was not shown to change the services the public received. Telemetry for the trial's second month is missing.",
+  "in_detail": "A trial from November 2024 to February 2025 gave about 1,250 licences to public sector developers, mostly GitHub Copilot with some Gemini Code Assist. Time saved was collected through self-report surveys in 10-minute bands, while telemetry recorded use and acceptance of suggestions. There was no controlled comparison with developers working without the tools.",
+  "sources": [
+    {
+      "title": "AI coding assistant trial: UK public sector findings report (GOV.UK)",
+      "url": "https://www.gov.uk/government/publications/ai-coding-assistant-trial/ai-coding-assistant-trial-uk-public-sector-findings-report",
+      "kind": "primary"
+    },
+    {
+      "title": "Government coders using AI to each save 28 days a year and build more tech (GOV.UK press release)",
+      "url": "https://www.gov.uk/government/news/government-coders-using-ai-to-each-save-28-days-a-year-and-build-more-tech",
+      "kind": "primary"
+    }
+  ]
+}

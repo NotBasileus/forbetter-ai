@@ -1,0 +1,33 @@
+{
+  "id": "2024-07-08-eccc-spectral-nudging-preprint",
+  "date": "2024-07-08",
+  "added": "2026-12-19",
+  "title": "AI-guided physics model forecasts better on past weather: Canada's spectral nudging",
+  "project": "eccc-geml-hybrid",
+  "category": "weather",
+  "regions": [
+    "Canada",
+    "Global"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "500 hPa error 5-10% lower than the operational model",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Environment and Climate Change Canada's Meteorological Research Division, using Google DeepMind's open GraphCast model.",
+  "in_short": "Canada's weather service steered its physics forecast model toward the large-scale patterns predicted by an AI model. On past forecasts, this made medium-range forecasts more accurate than the model then in use.",
+  "impact": "On ECCC's preprint, the hybrid system cut the root-mean-square error of 500 hPa geopotential height by 5-10% compared with the operational global model. Overall predictability improved by 12-18 hours, with the largest gain at day 7 of a 10-day forecast. Tropical cyclone tracks improved; intensity showed little or no change.",
+  "caveats": "Tested on 60 winter and 62 summer past forecast cases from 2021-22, not in live use. Figures come from the agency's own researchers. Gains are for large-scale patterns; cyclone track figures are given only in a chart.",
+  "in_detail": "The method, large-scale spectral nudging, pulls the GEM-based Global Deterministic Prediction System toward GraphCast's large-scale fields while small-scale weather evolves under the physics model. It was compared with the operational control run over 60 winter cases (December 2021 to February 2022) and 62 summer cases (June to August 2022). A later version of the paper links to the journal Weather and Forecasting.",
+  "sources": [
+    {
+      "title": "Leveraging data-driven weather models for improving numerical weather prediction skill through large-scale spectral nudging (arXiv)",
+      "url": "https://arxiv.org/abs/2407.06100v3",
+      "kind": "primary"
+    }
+  ]
+}

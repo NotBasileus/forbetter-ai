@@ -1,0 +1,6 @@
+{
+  "id": "ai-weather-record-extremes-test",
+  "name": "Test of AI weather models on record-breaking extremes (KIT, ETH Zurich, Geneva)",
+  "description": "An independent comparison of leading AI weather models with ECMWF's physics-based forecast on record heat, cold and wind events.",
+  "status": "active"
+}

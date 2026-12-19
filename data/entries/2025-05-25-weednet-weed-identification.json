@@ -1,0 +1,33 @@
+{
+  "id": "2025-05-25-weednet-weed-identification",
+  "date": "2025-05-25",
+  "added": "2026-12-19",
+  "title": "AI identifies 1,593 weed species with 91% accuracy in tests: WeedNet",
+  "project": "weednet",
+  "category": "food-water",
+  "regions": [
+    "Global",
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy on test images, with no comparison to other methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers led by Iowa State University.",
+  "in_short": "Researchers built an AI that names weed species from photos, so farmers can target control to the weeds they actually have. In tests it identified most of nearly 1,600 species correctly, and a version tuned for Iowa did better still.",
+  "impact": "The global model reached 91.02% accuracy across 1,593 weed species, with 41% of species at 100%. A version fine-tuned for 84 Iowa weeds reached 97.38% (arXiv abstract).",
+  "caveats": "A preprint by the builders, tested on images rather than in fields. No comparison with other models or with people identifying weeds. Effects on herbicide use or yields were not measured.",
+  "in_detail": "WeedNet starts from a foundation model trained across many species and is then fine-tuned for a local region. The authors describe it as suited to real-time identification.",
+  "sources": [
+    {
+      "title": "WeedNet: a foundation model-based global-to-local AI approach for real-time weed species identification (arXiv 2505.18930)",
+      "url": "https://arxiv.org/abs/2505.18930",
+      "kind": "primary"
+    }
+  ]
+}

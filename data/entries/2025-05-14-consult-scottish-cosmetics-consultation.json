@@ -1,0 +1,32 @@
+{
+  "id": "2025-05-14-consult-scottish-cosmetics-consultation",
+  "date": "2025-05-14",
+  "added": "2026-12-19",
+  "title": "AI tool sorts 2,000 consultation responses in line with experts: UK Consult",
+  "project": "humphrey-consult",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Matched human theme sorting; no measured time saving",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The UK government's AI team in the Department for Science, Innovation and Technology, with the Scottish Government.",
+  "in_short": "On its first live use, a government AI tool sorted public answers to a Scottish consultation into themes. It mostly agreed with officials who read every answer themselves.",
+  "impact": "On over 2,000 responses to six open questions about non-surgical cosmetic procedures, Consult's theme assignments scored an F1 of 0.76 against the Scottish Government reviewer's, and differences had a negligible effect on theme rankings (GOV.UK). The savings of 75,000 days and £20 million a year are projections, not measured.",
+  "caveats": "Reported by the department that built the tool, with no time or cost measured for this consultation. The tool was still in trial. Agreement is with one set of human reviewers.",
+  "in_detail": "Consult, part of the Humphrey suite of tools, uses AI to group free-text responses into themes. Scottish Government experts also reviewed every response by hand, giving a direct comparison on the same cases.",
+  "sources": [
+    {
+      "title": "Government-built Humphrey AI tool reviews responses to consultation for first time in bid to save millions (GOV.UK)",
+      "url": "https://gov.uk/government/news/government-built-humphrey-ai-tool-reviews-responses-to-consultation-for-first-time-in-bid-to-save-millions",
+      "kind": "primary"
+    }
+  ]
+}

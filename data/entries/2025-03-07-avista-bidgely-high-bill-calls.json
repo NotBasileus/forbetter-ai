@@ -1,0 +1,32 @@
+{
+  "id": "2025-03-07-avista-bidgely-high-bill-calls",
+  "date": "2025-03-07",
+  "added": "2026-12-19",
+  "title": "AI bill analysis cuts high-bill complaint calls 27% in a year: Avista",
+  "project": "avista-bidgely-bill-analytics",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Complaint calls fell 27%, a modest efficiency gain",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Avista Utilities, using Bidgely's energy disaggregation software.",
+  "in_short": "An American utility uses AI to work out what is driving customers' high electricity bills. It says calls complaining about high bills fell by about a quarter within a year.",
+  "impact": "Service calls about high bills fell 27% within one year of introducing the software, according to an Avista manager (Utility Dive, via Yahoo). No starting count was given.",
+  "caveats": "A figure stated by the utility, with no baseline count or method published. Fewer calls may mean customers understood bills better or simply called less; energy savings were not measured.",
+  "in_detail": "Bidgely's software disaggregates customer usage data to identify the use behind high bills. The figure is a one-year before-and-after change in high-bill service calls.",
+  "sources": [
+    {
+      "title": "Avista, PG&E, Ameren AI demonstrations show great potential (Utility Dive, via Yahoo)",
+      "url": "https://www.yahoo.com/news/avista-pg-e-ameren-ai-091844645.html",
+      "kind": "independent"
+    }
+  ]
+}

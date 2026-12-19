@@ -1,0 +1,300 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2025-weather-1",
+   "query": "AI monsoon onset forecast farmers 38 million SMS India Ministry of Agriculture 2025 sowing decisions survey",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-weather-2",
+   "query": "AI weather forecast model November 2025 hurricane track accuracy season results",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-weather-3",
+   "query": "Google DeepMind hurricane model 2025 Atlantic season track error percent better than NHC official forecast McNoldy analysis figures",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-weather-4",
+   "query": "AI flood OR wildfire early warning October 2025 results people evacuated detected earlier",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-weather-5",
+   "query": "Google AI hurricane model Hurricane Erin first real-time test (lead recheck)",
+   "results": 1
+  },
+  {
+   "id": "bf-2025-weather-6",
+   "query": "AI flood OR wildfire OR earthquake forecast September 2025 results warnings accuracy deployed",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-weather-7",
+   "query": "AI weather model July 2025 forecast skill evaluation ECMWF OR NOAA operational results",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-weather-8",
+   "query": "AI weather forecast model operational results April 2025 accuracy improvement national meteorological service",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-weather-9",
+   "query": "AI flood or extreme heat early warning results June 2025 people warned evaluation",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-weather-10",
+   "query": "AI nowcasting rainfall or monsoon forecast results May 2025 farmers India OR Africa",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-weather-11",
+   "query": "AI weather model hurricane OR typhoon forecast verified 2025 season results Met Office OR JMA OR CMA AI model",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-weather-12",
+   "query": "AI weather model operational January 2025 OR February 2025 forecast skill results agency",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-weather-13",
+   "query": "AI flood forecasting results March 2025 warnings lead time evaluation Flood Hub OR national",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-weather-14",
+   "query": "Aardvark Weather end-to-end AI forecasting Nature March 2025 results",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "How AI is helping 38 million farmers with advance weather predictions (Google; University of Chicago)",
+   "url": "https://climate.uchicago.edu/news/artificial-intelligence-is-helping-indian-farmers-adapt-to-climate-change-forecast-accurately-predicting-an-unusual-monsoon-season-reached-38-million/",
+   "date": "2025-09-15",
+   "outcome": "entry",
+   "entry_id": "2025-09-15-india-ai-monsoon-forecasts-38-million",
+   "found_by": [
+    "bf-2025-weather-1"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "AI initiatives in agriculture, Rajya Sabha reply (PIB)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2199569",
+   "date": "2025-12-05",
+   "outcome": "entry",
+   "entry_id": "2025-12-05-india-monsoon-forecasts-farmer-survey",
+   "found_by": [
+    "bf-2025-weather-1"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Google's AI weather model is outperforming US supercomputer forecasts this hurricane season (TechSpot)",
+   "url": "https://www.techspot.com/news/110152-google-ai-weather-model-outperforming-us-supercomputer-forecasts.html",
+   "date": "2025-11-07",
+   "outcome": "entry",
+   "entry_id": "2025-11-07-deepmind-hurricane-2025-season-mcnoldy",
+   "found_by": [
+    "bf-2025-weather-2",
+    "bf-2025-weather-3"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "The best hurricane forecasts of 2025 came from an AI model (CNN via ABC17)",
+   "url": "https://abc17news.com/cnn-other/2025/12/03/the-best-hurricane-forecasts-of-2025-came-from-an-ai-model/",
+   "date": "2025-12-03",
+   "outcome": "skipped",
+   "reason": "Page blocked automated reading; same result as the entry, from other sources.",
+   "found_by": [
+    "bf-2025-weather-2"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Protecting cities with AI-driven flash flood forecasting (Google Research)",
+   "url": "https://research.google/blog/protecting-cities-with-ai-driven-flash-flood-forecasting/",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; check date and measured skill.",
+   "found_by": [
+    "bf-2025-weather-4"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Google's AI hurricane model impresses in first real-time test with Hurricane Erin (CBS Miami)",
+   "url": "https://www.cbsnews.com/miami/news/google-ai-hurricane-forecast-model-hurricane-erin-performance",
+   "date": "2025-08-27",
+   "outcome": "skipped",
+   "reason": "Only a former official's words, with no error figures: a bare assertion under the rules.",
+   "found_by": [
+    "bf-2025-weather-5"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "AI improves accuracy, reliability and economic value of continental-scale flood forecasting (PNNL; AGU)",
+   "url": "https://www.pnnl.gov/publications/ai-improves-accuracy-reliability-and-economic-value-continental-scale-flood",
+   "date": "2025-07-02",
+   "outcome": "entry",
+   "entry_id": "2025-07-02-errorcastnet-flood-forecasts",
+   "found_by": [
+    "bf-2025-weather-6"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "ECMWF forecast performance 2025 (Newsletter 187)",
+   "url": "https://www.ecmwf.int/en/newsletter/187/news/forecast-performance-2025",
+   "date": "2026",
+   "outcome": "lead",
+   "reason": "Not opened; may report AIFS skill figures. For the 2026 weather cell.",
+   "found_by": [
+    "bf-2025-weather-7"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "AIFS ENS debuts at number 1 in skill scores for US regions days 6 to 10 (Climate Impact Company)",
+   "url": "https://climateimpactcompany.com/ai-research-aifs-ens-debuts-at-number-1-with-skill-scores-for-u-s-regions-in-the-6-10-day-period-2",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; outside analyst verification of AIFS ENS; check date and figures.",
+   "found_by": [
+    "bf-2025-weather-7"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Weather Lab: cyclone predictions with AI (Google DeepMind)",
+   "url": "https://deepmind.google/discover/blog/weather-lab-cyclone-predictions-with-ai/",
+   "date": "2025-06-12",
+   "outcome": "entry",
+   "entry_id": "2025-06-12-weather-lab-cyclone-model-launch",
+   "found_by": [
+    "lead"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "NOAA deploys new generation of AI-driven global weather models (WMO)",
+   "url": "https://wmo.int/media/news-from-members/noaa-deploys-new-generation-of-ai-driven-global-weather-models",
+   "date": "2025-12-17",
+   "outcome": "skipped",
+   "reason": "Operational launch with no skill or compute figures.",
+   "found_by": [
+    "bf-2025-weather-8"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "ECMWF AI forecasts become operational",
+   "url": "https://www.ecmwf.int/en/about/media-centre/news/2025/ecmwfs-ai-forecasts-become-operational",
+   "date": "2025-02-25",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-02-25-ecmwf-aifs-operational.",
+   "found_by": [
+    "bf-2025-weather-8"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Extreme weather: AI-assisted early warning (Max Planck)",
+   "url": "https://www.mpg.de/24966451/extreme-weather-early-warning?c=152899",
+   "date": "2025-06-27",
+   "outcome": "skipped",
+   "reason": "Proposed system with no accuracy or performance figures.",
+   "found_by": [
+    "bf-2025-weather-9"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "How AI is helping 38 million farmers with advance weather predictions (Google)",
+   "url": "https://blog.google/technology/research/indian-farmers-monsoon-prediction/",
+   "date": "2025-09-15",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-09-15-india-ai-monsoon-forecasts-38-million.",
+   "found_by": [
+    "bf-2025-weather-10"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "This AI weather model helped predict 2025 huge hurricanes (Weather Network)",
+   "url": "https://www.theweathernetwork.com/en/news/weather/severe/this-ai-weather-model-helped-forecasters-predict-2025s-huge-hurricanes",
+   "date": "",
+   "outcome": "on-site",
+   "reason": "DeepMind cyclone model 2025 season results already on the site.",
+   "found_by": [
+    "bf-2025-weather-11"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Fully AI-driven weather prediction system (Cambridge, Nature)",
+   "url": "https://www.cam.ac.uk/research/news/fully-ai-driven-weather-prediction-system-could-start-revolution-in-forecasting",
+   "date": "2025-03-20",
+   "outcome": "entry",
+   "entry_id": "2025-03-20-aardvark-weather-nature",
+   "found_by": [
+    "bf-2025-weather-14"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Aardvark weather preprint (arXiv 2404.00411v1)",
+   "url": "https://arxiv.org/abs/2404.00411v1",
+   "date": "2024-03-30",
+   "outcome": "skipped",
+   "reason": "Preprint abstract says it beats an operational baseline but gives no figures: a bare assertion. Cited on the Nature entry.",
+   "found_by": [
+    "bf-2025-weather-14"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "ECMWF AI forecasts become operational",
+   "url": "https://www.ecmwf.int/en/about/media-centre/news/2025/ecmwfs-ai-forecasts-become-operational",
+   "date": "2025-02-25",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-02-25-ecmwf-aifs-operational.",
+   "found_by": [
+    "bf-2025-weather-12"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "AI improves accuracy of continental-scale flood forecasts (PNNL)",
+   "url": "https://www.pnnl.gov/publications/ai-improves-accuracy-reliability-and-economic-value-continental-scale-flood",
+   "date": "2025-07-02",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-07-02-errorcastnet-flood-forecasts.",
+   "found_by": [
+    "bf-2025-weather-13"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Global models, local rivers: flood forecasting pilot with the WMO (Google)",
+   "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+   "date": "2026-12",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-12-08-google-wmo-flood-pilot.",
+   "found_by": [
+    "bf-2025-weather-13"
+   ],
+   "category": "weather"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2025-02-11-australian-treasury-copilot-evaluation",
+  "date": "2025-02-11",
+  "added": "2026-12-19",
+  "title": "Copilot helped with admin but fell short of staff hopes in trial: Australian Treasury",
+  "project": "australian-treasury-copilot-trial",
+  "category": "public-services",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Self-reported help on basic tasks; no time saving measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Australia's Department of the Treasury, evaluated by its Australian Centre for Evaluation.",
+  "in_short": "Treasury staff in Australia who tried Microsoft's Copilot found it useful for basic admin such as summaries and minutes. But most said it gave little or no help with their wider work, short of what they had hoped.",
+  "impact": "Of 218 trial staff, 62% said they saved time on basic administrative work by the end. Before the trial 75% thought it could support up to half their tasks; afterwards 59% said it gave little to no help (iTnews). The evaluation found no clear evidence of better work quality and did not measure time saved (Treasury).",
+  "caveats": "Survey and focus group findings from staff and managers; the evaluator sits within Treasury, so self-reported. One department of 218 people for 14 weeks, with security limits on what the tool could do. Effects on the public were not in scope.",
+  "in_detail": "A mixed-methods evaluation of a 14-week trial from May to August 2024, using surveys of participants and managers, focus groups, case studies and an issues log. It estimated that about 13 minutes a week of redirected time would offset an APS6 licence, but did not measure whether that happened.",
+  "sources": [
+    {
+      "title": "Evaluation of a trial of generative AI (Copilot) in the Treasury: summary (Australian Centre for Evaluation)",
+      "url": "https://evaluation.treasury.gov.au/sites/evaluation.treasury.gov.au/files/2025-02/evaluation-generative-artificial-intelligence-summary.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Treasury M365 Copilot review estimates 13-minute efficiency gain needed to justify licence cost (iTnews)",
+      "url": "https://www.itnews.com.au/news/treasury-m365-copilot-review-estimates-13-minute-efficiency-gain-needed-to-justify-licence-cost-614905",
+      "kind": "independent"
+    }
+  ]
+}

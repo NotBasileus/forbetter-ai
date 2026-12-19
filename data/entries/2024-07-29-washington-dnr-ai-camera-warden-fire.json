@@ -1,0 +1,33 @@
+{
+  "id": "2024-07-29-washington-dnr-ai-camera-warden-fire",
+  "date": "2024-07-29",
+  "added": "2026-12-19",
+  "title": "AI cameras spot a wildfire before anyone calls it in: Washington DNR and Pano AI",
+  "project": "washington-dnr-pano-ai-cameras",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "One fire caught first, with no timing comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Washington State's Department of Natural Resources, using cameras and alerts from Pano AI.",
+  "in_short": "During a pilot in Washington State, AI cameras spotted smoke from a fire that no one had reported, and crews put it out within hours.",
+  "impact": "Per GeekWire, two AI cameras in a 21-camera pilot flagged smoke from the Warden fire in Mason County in June 2024. Their coordinates guided firefighters to within 100 feet of where it started. The fire burned just under 20 acres and was out within hours, and no one called 911.",
+  "caveats": "A single fire described by the agency and reporter, with no figures on how much earlier it was found than by lookouts or callers. The pilot's overall detection record is not reported. The agency said the cameras also caught a fire near Yakima first, but gave no figures.",
+  "in_detail": "The department piloted 21 Pano AI cameras on vantage points, with the company confirming detections and passing alerts to the agency. The account rests on one incident, with triangulated location used for dispatch. The pilot contract was extended through 2029.",
+  "sources": [
+    {
+      "title": "AI-trained cameras beat the naked eye at spotting first sign of wildfires (GeekWire)",
+      "url": "https://www.geekwire.com/2024/ai-trained-cameras-beat-the-naked-eye-at-spotting-first-sign-of-wildfires/",
+      "kind": "independent"
+    }
+  ]
+}

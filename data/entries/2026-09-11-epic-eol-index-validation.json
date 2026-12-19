@@ -1,0 +1,34 @@
+{
+  "id": "2026-09-11-epic-eol-index-validation",
+  "date": "2026-09-11",
+  "added": "2026-12-18",
+  "title": "Outside check finds Epic death-risk score ranks well but overstates risk: JAMA study",
+  "project": "epic-end-of-life-care-index",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy measured with no comparison to another method",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Researchers from the University of Pennsylvania, Duke, Kaiser Permanente Southern California and Trinity Health.",
+  "in_short": "On past records from 39 hospitals, Epic's end-of-life risk score was good at ranking which patients were sicker, but it overstated how likely patients were to die within a year, and did worse for the oldest patients.",
+  "impact": "Across 154,063 Trinity Health and 133,043 Kaiser Permanente Southern California hospital stays from 2022, the index had C statistics of 0.76 and 0.81. Calibration was poor at both systems, overestimating mortality; the scaled Brier score was about -0.01 at Trinity and 0.18 at Kaiser (JAMA Network Open).",
+  "caveats": "A retrospective study of how well the score predicts, not of whether using it changed care. No comparison with clinicians' judgment or other scores. Performance was worse in the oldest patients and some diagnosis groups. The opened page does not state the authors' financial ties, if any, to Epic.",
+  "in_detail": "An external prognostic validation in 24 Trinity Health and 15 Kaiser hospitals, covering adults admitted for at least 36 hours, with vital status followed through 2023. Discrimination was moderate to high, but predicted risks ran above observed deaths. Equity was assessed across demographic and diagnostic groups.",
+  "sources": [
+    {
+      "title": "Accuracy and Equity of the End-of-Life Care Index in Predicting 1-Year Mortality (JAMA Network Open)",
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2853919",
+      "kind": "independent"
+    }
+  ]
+}

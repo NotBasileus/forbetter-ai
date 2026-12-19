@@ -1,0 +1,33 @@
+{
+  "id": "2026-03-05-bto-wild-neroche-acoustic-survey",
+  "date": "2026-03-05",
+  "added": "2026-12-19",
+  "title": "AI sound survey confirms 13 bat species and dormice across a forest: BTO",
+  "project": "bto-acoustic-pipeline",
+  "category": "nature",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "nonprofit",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Survey counts with no earlier survey to compare",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The British Trust for Ornithology with Forestry England, using BirdNET and the BTO Acoustic Pipeline.",
+  "in_short": "Researchers used AI to sort hundreds of thousands of sound recordings from an English forest area. With human checks, they confirmed dozens of bird, bat and other species, giving a baseline to track change.",
+  "impact": "Across 10 sites in 2025, AI classifiers sorted 125,143 one-minute audible recordings and 393,391 ultrasonic recordings. After human checks, the survey confirmed 72 bird species, 13 bats, 3 small mammals, 4 bush-crickets and 2 moths, and logged 4,418 hazel dormouse detections across six sites (BTO Research Report 804).",
+  "caveats": "The AI's accuracy was not quantified, and humans verified detections. This is a first baseline survey, so no change over time is measured yet.",
+  "in_detail": "BirdNET classified audible bird calls and the BTO Acoustic Pipeline classified ultrasonic calls, keeping detections at a confidence of 0.5 or more. Verifiers checked the top 100 bird detections per species per site and bat detections, with spectrogram review.",
+  "sources": [
+    {
+      "title": "Wild Neroche: a multi-taxa, baseline passive acoustic monitoring survey, 2025 (BTO Research Report 804)",
+      "url": "https://www.bto.org/sites/default/files/rr-804-thorley-et-al-2026.pdf",
+      "kind": "primary"
+    }
+  ]
+}

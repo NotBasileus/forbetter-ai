@@ -1,0 +1,37 @@
+{
+  "id": "2025-06-20-agwise-rwanda-yields",
+  "date": "2025-06-20",
+  "added": "2026-12-19",
+  "title": "AI farm advice linked to higher rice and potato yields in Rwanda, CGIAR says: AgWise",
+  "project": "cgiar-agwise",
+  "category": "food-water",
+  "regions": [
+    "Rwanda",
+    "Malawi",
+    "Zambia",
+    "Ethiopia",
+    "Kenya",
+    "Nigeria"
+  ],
+  "org_types": [
+    "research institute"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Rwanda rice yields and profits up 60%; method not stated",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "CGIAR's Alliance of Bioversity International and CIAT and IITA, with partners in each country.",
+  "in_short": "AgWise uses AI to tailor fertilizer and planting advice to each farm. CGIAR says Rwandan rice and potato farmers who followed it got clearly bigger harvests, and its sowing advice has reached about a million farmers in Malawi and Zambia.",
+  "impact": "In Rwanda, applying AgWise fertilizer advice was followed by a 60% rise in rice yields and profits and a 69% potato yield gain; 84% of rice farmers saw gains. Sowing-date advice reached over 950,000 farmers in Malawi and over 100,000 in Zambia (CGIAR). A one-third closing of yield gaps is a projection, not measured.",
+  "caveats": "Figures come from CGIAR, which built the platform, with no sample sizes, comparison groups or method given. The Malawi and Zambia numbers show reach, not harvest effects. Pilot results may not hold across countries.",
+  "in_detail": "AgWise combines soil, weather and cropping-system data to produce location-specific recommendations, delivered by government extension staff, NGOs and companies through websites and chatbots. It has been piloted in Ethiopia, Kenya, Nigeria and Rwanda.",
+  "sources": [
+    {
+      "title": "Raising productivity and profits: how AgWise is closing yield gaps through AI (CGIAR)",
+      "url": "https://www.cgiar.org/news-events/news/raising-productivity-and-profits-how-agwise-is-closing-yield-gaps-through-ai",
+      "kind": "primary"
+    }
+  ]
+}

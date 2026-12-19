@@ -1,0 +1,33 @@
+{
+  "id": "2026-04-21-pano-ai-bushfires-australia",
+  "date": "2026-04-21",
+  "added": "2026-12-18",
+  "title": "AI cameras detect 1,132 bushfires over an Australian summer: Pano AI",
+  "project": "pano-ai-australia",
+  "category": "weather",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "moderate",
+  "significance_reason": "Time to request aircraft cut from 30 to 5 minutes, per the company",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Pano AI, with users including Forestry Corporation NSW, the NSW Rural Fire Service and the Country Fire Authority.",
+  "in_short": "AI-watched cameras across three Australian states spotted more than a thousand fires over the summer, including at night when lookout towers are empty. The company says crews could call in aircraft much faster.",
+  "impact": "Pano AI's cameras detected 1,132 unplanned fires over summer, 667 of them in New South Wales from 19 cameras. The company's operating chief said the time to request aerial support fell from 30 minutes to 5 (AAP).",
+  "caveats": "The time figure is the company's own claim, with no stated method or comparison period. No figure for fires found before emergency calls, and no comparison with human spotters. The page gives no exact date, so it is dated from its images and may be a day off.",
+  "in_detail": "More than 100 cameras in New South Wales, Victoria and South Australia feed AI smoke detection used by more than 150 government agencies. Users said the cameras matter most at night, when fire towers are unstaffed.",
+  "sources": [
+    {
+      "title": "AI cameras spotted more than 1000 bushfires over summer (AAP)",
+      "url": "https://aapnews.aap.com.au/news/ai-cameras-spotted-more-than-1000-bushfires-over-summer",
+      "kind": "independent"
+    }
+  ]
+}

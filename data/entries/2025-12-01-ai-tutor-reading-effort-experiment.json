@@ -1,0 +1,34 @@
+{
+  "id": "2025-12-01-ai-tutor-reading-effort-experiment",
+  "date": "2025-12-01",
+  "added": "2026-12-19",
+  "title": "Students given an AI tutor score higher in a randomized lab test: acemate study",
+  "project": "acemate-ai-tutor-berlin-experiment",
+  "category": "education",
+  "regions": [
+    "Germany"
+  ],
+  "org_types": [
+    "university",
+    "research institute",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Test scores 0.23 SD higher than textbook-only students",
+  "evidence": "independent",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Economists at WZB and IZA, the University of Göttingen and WHU, with the acemate learning platform.",
+  "in_short": "In a lab experiment, university students who could ask an AI tutor about textbook passages scored higher on a test than those with the textbook alone, without reading less.",
+  "impact": "Per the IZA discussion paper, access to the AI tutor raised test scores by 0.23 standard deviations across 334 students. Students with access for the whole 25 minutes gained 0.34 SD; those given access only after 10 minutes of reading gained 0.13 SD, which was not significant.",
+  "caveats": "A single 25-minute lab session in Berlin, not a course. Gains were larger for students with lower starting scores, but those subgroup results were not adjusted for multiple tests. The platform co-founder collaborated on the study, though not as an author. Not yet peer reviewed. The paper gives only December 2025 as its date.",
+  "in_detail": "The pre-registered experiment randomized students into a textbook-only control, unrestricted AI access, and AI access after 10 minutes, ahead of an incentivized 25-item exam on economics excerpts. The tutor was a GPT-4 chatbot using retrieval over the course material. Sessions ran in February 2025 at the Technical University of Berlin.",
+  "sources": [
+    {
+      "title": "AI tutoring enhances student learning without crowding out reading effort (IZA Discussion Paper 18338)",
+      "url": "https://docs.iza.org/dp18338.pdf",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2024-01-23-composer-sepsis-mortality",
+  "date": "2024-01-23",
+  "added": "2026-12-19",
+  "title": "Sepsis deaths fell 17% after an AI warning system went live: COMPOSER",
+  "project": "composer-sepsis-ucsd",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "advance",
+  "significance_reason": "17% fewer sepsis deaths after launch, no comparison group",
+  "who": "UC San Diego Health and the University of California San Diego, reporting on their own emergency departments in npj Digital Medicine.",
+  "in_short": "At two San Diego hospitals, an AI system watches emergency patients' records and warns nurses about possible sepsis. Sepsis deaths were 17% lower after it went live.",
+  "impact": "Across more than 6,000 patient admissions at UC San Diego Medical Center in Hillcrest and Jacobs Medical Center in La Jolla, sepsis mortality was 17% lower after COMPOSER was switched on in December 2022 than before, on the npj Digital Medicine paper as described in UC San Diego Health's release. The system reads more than 150 items from the patient record.",
+  "caveats": "A before-and-after comparison at the same two hospitals with no comparison group, so other changes in sepsis care over the same period could explain part of the fall. The hospitals that built and ran the system reported the result, though the paper was peer reviewed. Only two hospitals in one health system.",
+  "in_detail": "COMPOSER was built at UC San Diego and deployed in the emergency departments of two of its hospitals, where it prompts nurses to start a sepsis workup. The study compared patient admissions before and after deployment rather than randomising patients or units, so it is a quasi-experimental evaluation of routine use rather than a trial.",
+  "sources": [
+    {
+      "title": "Study: AI surveillance tool successfully helps to predict sepsis, saves lives (UC San Diego Health)",
+      "url": "https://health.ucsd.edu/news/press-releases/2024-01-23-study-ai-surveillance-tool-successfully-helps-to-predict-sepsis-saves-lives/",
+      "kind": "primary"
+    }
+  ]
+}

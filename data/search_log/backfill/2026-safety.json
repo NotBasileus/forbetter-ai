@@ -1,0 +1,369 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "searches": [
+  {
+   "id": "bf-2026-safety-1",
+   "query": "AI stopped scams OR fraud results bank October 2026",
+   "results": 13
+  },
+  {
+   "id": "bf-2026-safety-2",
+   "query": "AI found software vulnerabilities fixed security results October 2026",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-safety-3",
+   "query": "SynthID Bio watermark AI-designed proteins Nature DeepMind",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-safety-4",
+   "query": "AI child safety OR road safety OR crash reduction results announced October 2026",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-safety-5",
+   "query": "AI scam detection phone calls OR messages blocked results announced October 2026",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-safety-6",
+   "query": "AI cybersecurity agent defenders results study published October 2026 vulnerabilities patched open source",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-safety-7",
+   "query": "AI deepfake OR child abuse content detection results report October 2026",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-safety-8",
+   "query": "AI road safety OR wildfire camera OR gunshot detection results September 2026 crashes reduced",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-safety-9",
+   "query": "AI fraud scam detection OR child safety OR workplace safety results reported September 2026 percent fewer",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-safety-10",
+   "query": "AI safety results August 2026 crashes OR wildfire OR drowning OR fraud OR gunshot detection reduced study",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-safety-11",
+   "query": "\"August 2026\" AI camera OR detection police OR road safety OR scam prevented report numbers",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-safety-12",
+   "query": "CNET Flock cameras Roseville license plates 71% failed August 2026",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-safety-13",
+   "query": "Business Insider Flock camera misread license plate Roseville police July 2026",
+   "results": 15
+  },
+  {
+   "id": "bf-2026-safety-14",
+   "query": "AI safety results July 2026 road crashes OR wildfire detection OR scam calls blocked OR drowning reduced report",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-safety-15",
+   "query": "Leads for June: Victorian audit, Bank of Ireland fraud",
+   "results": 2
+  },
+  {
+   "id": "bf-2026-safety-16",
+   "query": "AI government services OR legal aid OR road safety OR fraud results June 2026 evaluation (safety finds)",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-safety-17",
+   "query": "Vision Zero South West AI cameras road deaths Devon Cornwall (lead recheck)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-safety-18",
+   "query": "Vision Zero South West 2025 casualties lowest 49 killed 495 seriously injured AI cameras",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-safety-19",
+   "query": "AI scam fraud detection bank results April 2026 losses prevented",
+   "results": 13
+  },
+  {
+   "id": "bf-2026-safety-20",
+   "query": "Virgin Media O2 AI flags 1 billion suspected scam calls (lead recheck)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-safety-21",
+   "query": "AI road safety cameras or cyber scam prevention results March 2026 figures",
+   "results": 20
+  },
+  {
+   "id": "bf-2026-safety-22",
+   "query": "AI crackdown on Highway 7 (lead recheck)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-safety-23",
+   "query": "FOX 9 Highway 7 AI camera trailer distracted drivers zero fatalities 2025 South Lake Minnetonka",
+   "results": 20
+  }
+ ],
+ "items": [
+  {
+   "title": "Google DeepMind SynthID Bio watermarking for AI-designed proteins (Nature)",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synthid-bio/",
+   "date": "2026-09-30",
+   "found_by": [
+    "bf-2026-safety-3"
+   ],
+   "outcome": "lead",
+   "reason": "In window and likely qualifies (lab result, release to researchers), but not written in this run; flagged for the owner to decide how biology-design entries should be handled before entering it.",
+   "category": "safety"
+  },
+  {
+   "title": "Does AI Help Cyber Attackers or Defenders? (XOR, Protego, CISPA; arXiv 2610.06584)",
+   "url": "https://arxiv.org/pdf/2610.06584",
+   "date": "2026-10-01",
+   "found_by": [
+    "bf-2026-safety-6"
+   ],
+   "outcome": "lead",
+   "reason": "Likely qualifies (independent preprint, mixed: repair beat attack in two of five environments; attacker won 115 of 117 follow-up rounds), but the exact October date is not on the opened page; confirm it on the arXiv abstract page and enter it.",
+   "category": "safety"
+  },
+  {
+   "title": "Samsara Safety Report: 73% crash-rate reduction for fleets on its full AI package",
+   "url": "https://www.freightwaves.com/news/ai-safety-solutions-see-73-reduction-in-crash-rates-samsara-report",
+   "date": "2025-11-04",
+   "found_by": [
+    "bf-2026-safety-4"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (self-reported, controlled against fleets overall), dated 2025-11-04; for the 2025 safety backfill. Check whether Midland fleet entry overlaps.",
+   "category": "safety"
+  },
+  {
+   "title": "Vision Zero South West AI seatbelt and phone cameras (GB News)",
+   "url": "https://www.gbnews.com/lifestyle/cars/ai-road-cameras-impact-road-deaths-devon-cornwall",
+   "date": "2026-05-29",
+   "found_by": [
+    "bf-2026-safety-4"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (offences halved in camera data; casualty drop credited to several initiatives), dated May 2026 with results from 2024; for the 2024 or 2026 safety backfill.",
+   "category": "safety"
+  },
+  {
+   "title": "Virgin Media O2 AI flags 1 billion suspected scam and spam calls",
+   "url": "https://news.virginmediao2.co.uk/ai-helps-virgin-media-o2-detect-and-flag-1-billion-suspected-scam-and-spam-calls-to-customers/",
+   "date": "2026-03-06",
+   "found_by": [
+    "bf-2026-safety-5"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies as a use count (method none, minor), dated March 2026; for the 2026 safety backfill.",
+   "category": "safety"
+  },
+  {
+   "title": "Bank of Ireland payment fraud losses down 25% (Featurespace)",
+   "url": "https://www.thinkbusiness.ie/articles/bank-of-ireland-ai-payment-fraud-losses-drop-featurespace/",
+   "date": "2026-06-19",
+   "found_by": [
+    "bf-2026-safety-1"
+   ],
+   "outcome": "skipped",
+   "reason": "Already in data/leads.json; outside this window",
+   "category": "safety"
+  },
+  {
+   "title": "IWF 2026 report on AI-generated child sexual abuse material",
+   "url": "https://www.iwf.org.uk/aireport",
+   "date": "2026-03-24",
+   "found_by": [
+    "bf-2026-safety-7"
+   ],
+   "outcome": "skipped",
+   "reason": "Not opened; title describes a report on harm made with AI, not a result of an AI tool used for safety",
+   "category": "safety"
+  },
+  {
+   "title": "AI traffic enforcement minimizes crashes without shifting risk (INFORMS, Management Science)",
+   "url": "https://www.eurekalert.org/news-releases/1084606",
+   "date": "2025-05-20",
+   "found_by": [
+    "bf-2026-safety-8"
+   ],
+   "outcome": "lead",
+   "reason": "2025 result; for the 2025 backfill. Release gives modeled prevented-crash counts; open the paper for measured figures.",
+   "category": "safety"
+  },
+  {
+   "title": "AI partnership with Nev. law enforcement reduces crashes, data shows (Police1, Waycare)",
+   "url": "https://www.police1.com/traffic-patrol/articles/ai-partnership-with-nev-law-enforcement-reduces-crashes-data-shows-6z3BT30DzoTWGUJ8",
+   "date": "2021-06-14",
+   "found_by": [
+    "bf-2026-safety-8"
+   ],
+   "outcome": "lead",
+   "reason": "2021 result; for the 2021 backfill (18% fewer primary crashes, baseline not stated).",
+   "category": "safety"
+  },
+  {
+   "title": "AI crackdown on Highway 7 helps cut deadly crashes to zero (South Lake Minnetonka police)",
+   "url": "https://www.aol.com/news/ai-crackdown-highway-7-helps-042546763.html",
+   "date": "2026-01-01",
+   "found_by": [
+    "bf-2026-safety-8"
+   ],
+   "outcome": "lead",
+   "reason": "Publication date not shown; reports 2025 figures, so likely early 2026, before this window. Small counts; find the original report and date.",
+   "category": "safety"
+  },
+  {
+   "title": "Reducing the harm caused by distracted drivers (Victorian Auditor-General)",
+   "url": "https://www.audit.vic.gov.au/node/35432",
+   "date": "2026-06-10",
+   "found_by": [
+    "bf-2026-safety-11"
+   ],
+   "outcome": "lead",
+   "reason": "Independent audit tabled 2026-06-10 of AI phone and seatbelt cameras: 188,493 fines, but no clear road-safety effect and survey phone use unchanged. Likely mixed or setback. For the June window.",
+   "category": "safety"
+  },
+  {
+   "title": "Flock cameras misread 71% of Roseville felony-vehicle alerts (Business Insider; Gizmodo 2026-07-31)",
+   "url": "https://gizmodo.com/flock-cameras-got-the-wrong-license-plate-71-of-the-time-in-california-city-2000793483",
+   "date": "2026-07-31",
+   "found_by": [
+    "bf-2026-safety-11",
+    "bf-2026-safety-12"
+   ],
+   "outcome": "lead",
+   "reason": "First public in Business Insider in late July 2026 (slug 2026-7), before this window; setback in use (1,427 alerts, 2023 to 2024). Open the Business Insider article for the day; for the July window.",
+   "category": "safety"
+  },
+  {
+   "title": "AI safety solutions see 73% reduction in crash rates, Samsara report (FreightWaves)",
+   "url": "https://www.freightwaves.com/news/ai-safety-solutions-see-73-reduction-in-crash-rates-samsara-report",
+   "date": "2025-11-04",
+   "found_by": [
+    "bf-2026-safety-10"
+   ],
+   "outcome": "lead",
+   "reason": "2025 company report; for the 2025 backfill.",
+   "category": "safety"
+  },
+  {
+   "title": "Flock cameras got the wrong license plate 71% of the time in California city (Gizmodo)",
+   "url": "https://gizmodo.com/flock-cameras-got-the-wrong-license-plate-71-of-the-time-in-california-city-2000793483",
+   "date": "2026-07-31",
+   "found_by": [
+    "bf-2026-safety-13"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-07-31-flock-roseville-misread-alerts",
+   "category": "safety"
+  },
+  {
+   "title": "Reducing the harm caused by distracted drivers (Victorian Auditor-General)",
+   "url": "https://www.audit.vic.gov.au/node/35432",
+   "date": "2026-06-10",
+   "found_by": [
+    "bf-2026-safety-15"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-06-10-vago-phone-seatbelt-cameras-audit",
+   "category": "safety"
+  },
+  {
+   "title": "Bank of Ireland AI payment fraud losses drop (ThinkBusiness)",
+   "url": "https://www.thinkbusiness.ie/articles/bank-of-ireland-ai-payment-fraud-losses-drop-featurespace/",
+   "date": "2026-06-19",
+   "found_by": [
+    "bf-2026-safety-15"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-06-19-bank-of-ireland-fraud-losses",
+   "category": "safety"
+  },
+  {
+   "title": "Fatal and serious collisions hit lowest levels in recent history (Devon County Council)",
+   "url": "https://www.devon.gov.uk/news/fatal-serious-collisions-hit-lowest-levels-recent-history/",
+   "date": "2026-05-28",
+   "found_by": [
+    "bf-2026-safety-17",
+    "bf-2026-safety-18"
+   ],
+   "outcome": "skipped",
+   "category": "safety",
+   "reason": "Withdrawn 2026-12-18: the AI cameras were a small piece of a region-wide casualty fall, which the revised program-credit rule does not credit to the AI."
+  },
+  {
+   "title": "AI road cameras that can see inside cars have 'measurable effect' (GB News)",
+   "url": "https://www.gbnews.com/lifestyle/cars/ai-road-cameras-impact-road-deaths-devon-cornwall",
+   "date": "2026-05-29",
+   "found_by": [
+    "bf-2026-safety-17"
+   ],
+   "outcome": "lead",
+   "reason": "Published 2026-05-29. Its camera figures (seatbelt detections down 50%, phone use down 33%) date from August 2024 data; for the 2024 backfill, find the first public release. Cited as the independent source for the 2026-05-28 entry.",
+   "category": "safety"
+  },
+  {
+   "title": "CommBank develops AI agent that spots new fraud and helps build defences (CommBank)",
+   "url": "https://www.commbank.com.au/articles/newsroom/2026/04/ai-agent-spots-fraud-in-real-time.html",
+   "date": "2026-04-24",
+   "found_by": [
+    "bf-2026-safety-19"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-04-24-commbank-fraud-agent",
+   "category": "safety"
+  },
+  {
+   "title": "AI helps Virgin Media O2 detect and flag 1 billion suspected scam and spam calls (Virgin Media O2)",
+   "url": "https://news.virginmediao2.co.uk/ai-helps-virgin-media-o2-detect-and-flag-1-billion-suspected-scam-and-spam-calls-to-customers/",
+   "date": "2026-03-06",
+   "found_by": [
+    "bf-2026-safety-20"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-03-06-o2-call-defence-billion-calls",
+   "category": "safety"
+  },
+  {
+   "title": "AI cameras catch 19,000 potential offences in just two weeks (RAC)",
+   "url": "https://www.rac.co.uk/drive/news/motoring-news/ai-cameras-catch-19000-potential-offences/",
+   "date": "2026-11-16",
+   "found_by": [
+    "bf-2026-safety-21"
+   ],
+   "outcome": "skipped",
+   "reason": "West Midlands camera trial ran in March but was first reported in November, after the window; counts of potential offences only, with no enforcement. Covered by the November sweeps if anywhere.",
+   "category": "safety"
+  },
+  {
+   "title": "AI crackdown on Highway 7 helps cut deadly crashes to zero: police (FOX 9)",
+   "url": "https://www.fox9.com/news/ai-crackdown-highway-7-helps-cut-deadly-crashes-zero-police",
+   "date": "2026-02-04",
+   "found_by": [
+    "bf-2026-safety-22",
+    "bf-2026-safety-23"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-02-04-highway-7-ai-camera-crashes",
+   "category": "safety"
+  }
+ ]
+}

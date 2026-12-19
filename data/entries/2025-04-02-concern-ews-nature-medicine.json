@@ -1,0 +1,34 @@
+{
+  "id": "2025-04-02-concern-ews-nature-medicine",
+  "date": "2025-04-02",
+  "added": "2026-12-19",
+  "title": "Peer review confirms nurse-data AI warning system cut deaths in trial: CONCERN",
+  "project": "concern-early-warning",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Columbia University-led researchers, published in Nature Medicine.",
+  "in_short": "The randomized trial of the CONCERN early warning system passed peer review. Patients on units using it had a lower risk of death and shorter hospital stays.",
+  "impact": "The published trial of more than 60,000 patients reports a risk of death reduced by over 35%, deterioration spotted nearly two days earlier than traditional methods, stays shortened by more than half a day, and sepsis risk 7.5% lower (Columbia University Irving Medical Center).",
+  "caveats": "Same trial and builders as the preprint. ICU transfers rose about 25%. Results are from two US health systems.",
+  "in_detail": "The Nature Medicine paper reports the year-long pragmatic cluster-randomized trial first posted as a preprint in June 2024. Co-authors came from Columbia, Brigham and Women's Hospital, Newton-Wellesley Hospital, the University of Pennsylvania and Siena College.",
+  "sources": [
+    {
+      "title": "Nurses and AI collaborate to save lives (Columbia University Irving Medical Center)",
+      "url": "https://www.cuimc.columbia.edu/news/nurses-and-ai-collaborate-save-lives",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2024-06-04-concern-ews-trial-preprint"
+}

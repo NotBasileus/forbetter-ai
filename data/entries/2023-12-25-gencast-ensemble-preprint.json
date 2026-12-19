@@ -1,0 +1,32 @@
+{
+  "id": "2023-12-25-gencast-ensemble-preprint",
+  "date": "2023-12-25",
+  "added": "2026-12-19",
+  "title": "AI ensemble forecasts beat the leading physics ensemble on past weather: GenCast",
+  "project": "google-deepmind-gencast",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Beat ECMWF ensemble on most targets in minutes instead of hours",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google DeepMind.",
+  "in_short": "In tests on past weather, an AI model produced sets of 15-day global forecasts that were more accurate than the leading physics-based system on almost all measures, in minutes on one chip.",
+  "impact": "Per the authors' preprint, GenCast beat ENS, the European Centre's operational ensemble, on 97.4% of 1,320 targets evaluated. It produced a 15-day global ensemble forecast at 0.25 degree resolution with about 8 minutes of compute. The authors also reported better forecasts of extreme weather, tropical cyclones and wind power than ENS.",
+  "caveats": "A preprint by the builder, tested on past weather rather than live forecasts. The model relies on physics-based analyses for its starting conditions. The comparison of compute time is against a different kind of system and hardware.",
+  "in_detail": "GenCast is a diffusion model that generates ensemble members as possible weather trajectories at 12-hour steps for more than 80 variables. It was trained on reanalysis data and scored against ENS on held-out years using standard probabilistic skill measures. The preprint was posted to arXiv.",
+  "sources": [
+    {
+      "title": "GenCast: Diffusion-based ensemble forecasting for medium-range weather (arXiv)",
+      "url": "https://arxiv.org/abs/2312.15796v1",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2026-07-23-iihs-waymo-crash-rates",
+  "date": "2026-07-23",
+  "added": "2026-12-18",
+  "title": "Driverless robotaxis had 68% fewer reportable crashes than people: Waymo, IIHS study",
+  "project": "waymo-driverless",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "major",
+  "significance_reason": "Police-reportable crash rate about a third of human drivers'",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The Insurance Institute for Highway Safety studied Waymo's driverless robotaxis using federal crash reports; Waymo supplied mileage.",
+  "in_short": "An insurance-industry safety institute found that Waymo's driverless robotaxis had about a third as many police-reportable crashes per mile as human drivers in the same cities, and far fewer injury crashes.",
+  "impact": "Over about 50 million driverless miles from 2021 to 2024, Waymo's police-reportable crash rate per mile was 68% lower than human drivers' in the same places, with 81% fewer injury crashes and 85% fewer single-vehicle crashes. By city: 76% lower in Phoenix, 71% in Los Angeles, 35% in San Francisco, and 4% higher in Austin (IIHS).",
+  "caveats": "Which crashes count as police-reportable was a researcher judgment, and human crash reporting is incomplete, requiring adjustment. Austin's sample was small. Waymo provided its own mileage. Four cities only; other robotaxi firms could not be compared.",
+  "in_detail": "IIHS researchers cleaned NHTSA Standing General Order crash reports, keeping 736 crashes with automation engaged on public roads, and estimated which were police-reportable. Rates were compared with human drivers' 222 billion miles in the same periods and locations. IIHS is funded by auto insurers.",
+  "sources": [
+    {
+      "title": "Waymo's driverless cars crash less often than people (IIHS)",
+      "url": "https://www.iihs.org/news/detail/waymos-driverless-cars-crash-less-often-than-people",
+      "kind": "independent"
+    }
+  ]
+}

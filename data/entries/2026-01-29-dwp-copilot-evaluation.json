@@ -1,0 +1,33 @@
+{
+  "id": "2026-01-29-dwp-copilot-evaluation",
+  "date": "2026-01-29",
+  "added": "2026-12-19",
+  "title": "Copilot users save about 19 minutes a day against non-users, DWP finds: UK government",
+  "project": "uk-government-m365-copilot",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "About 19 minutes a day saved on routine tasks",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Analysts at the UK Department for Work and Pensions, evaluating the department's own Microsoft 365 Copilot trial.",
+  "in_short": "The UK benefits department compared staff who had Copilot with a sample of staff who did not. Users reported saving about 19 minutes a day on routine office tasks and rated their work and job satisfaction higher.",
+  "impact": "Compared with a stratified random sample of non-users, licence holders saved about 19 minutes a day across eight routine tasks (95% interval 17 to 22), with the most on searching for information and writing email. Job satisfaction rose 0.56 and self-rated work quality 0.49 points on 7-point scales (DWP).",
+  "caveats": "Users chose or were picked for licences, and all measures come from surveys, so selection and self-report bias are possible, as the authors note. Central office staff only; response rates were 48% and 27%. Effects on claimants were not measured.",
+  "in_detail": "The October 2024 to March 2025 trial issued 3,549 licences. The evaluation surveyed users and a comparison sample of non-users and estimated differences with seemingly unrelated regression and OLS checks, plus 19 interviews. It is not a randomized trial and has no pre-trial baseline.",
+  "sources": [
+    {
+      "title": "An Evaluation of DWP's Microsoft 365 Copilot Trial (GOV.UK)",
+      "url": "https://www.gov.uk/government/publications/an-evaluation-of-dwps-microsoft-copilot-365-trial/an-evaluation-of-dwps-microsoft-365-copilot-trial",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2025-06-02-uk-civil-service-copilot-experiment"
+}

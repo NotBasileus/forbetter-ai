@@ -1,0 +1,32 @@
+{
+  "id": "2023-04-11-coscientist-preprint",
+  "date": "2023-04-11",
+  "added": "2026-12-19",
+  "title": "AI agent plans and runs chemistry experiments on lab robots: Coscientist preprint",
+  "project": "coscientist",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Lab demonstrations with no comparison or success rate",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Chemists at Carnegie Mellon University.",
+  "in_short": "In lab tests, an AI system built on language models designed, planned and ran chemistry experiments. Its most complex task, a set of catalysed reactions, worked as intended.",
+  "impact": "On the arXiv preprint, the agent designed, planned and carried out experiments in three demonstrations. The most complex was a set of catalysed cross-coupling reactions, which it performed successfully. The abstract gives no success rates or yields.",
+  "caveats": "A few lab demonstrations by the system's builders, with no success rate or comparison reported. Not yet peer reviewed at this stage. The authors also discuss how such systems could be misused and propose safeguards.",
+  "in_detail": "Coscientist links several large language models into one agent that designs, plans and carries out experiments. The preprint presents worked examples rather than a test against human chemists or other lab automation.",
+  "sources": [
+    {
+      "title": "Emergent autonomous scientific research capabilities of large language models (arXiv)",
+      "url": "https://arxiv.org/abs/2304.05332v1",
+      "kind": "primary"
+    }
+  ]
+}

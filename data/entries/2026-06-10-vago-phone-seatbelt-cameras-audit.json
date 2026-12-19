@@ -1,0 +1,33 @@
+{
+  "id": "2026-06-10-vago-phone-seatbelt-cameras-audit",
+  "date": "2026-06-10",
+  "added": "2026-12-18",
+  "title": "Audit finds AI phone cameras catch offences but road safety gain unclear: Victoria",
+  "project": "victoria-phone-seatbelt-cameras",
+  "category": "safety",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Camera offence rate fell, but surveyed phone use did not",
+  "evidence": "independent",
+  "method": "before-after",
+  "outcome": "mixed",
+  "who": "The Victorian Auditor-General's Office audited the state program, run with camera vendor Jenoptik Australia.",
+  "in_short": "Victoria's auditor found that AI-assisted cameras catch large numbers of drivers using phones or not belted, and the rate caught fell over two years. But surveys showed no drop in phone use, and it is not clear the program has made roads safer.",
+  "impact": "From July 2023 to September 2025, cameras at 308 sites photographed 31.4 million vehicles and led to 188,493 fines. The share of passing drivers caught fell from 0.69% to 0.47%, but surveyed phone use stayed at about 52% from 2022 to 2024 and improper seatbelt use rose (Victorian Auditor-General).",
+  "caveats": "The department has no baseline or method to link the program to crashes, and no longer counts crash savings as a benefit. Some vendor-reported data is unverified, records of AI software versions are missing, and images were kept beyond the legal limit.",
+  "in_detail": "Image recognition screens every photographed vehicle; about 147 per 1,000 go to human review, and 6 per 1,000 become fines. A phase 1 evaluation found the cameras catch offences at scale but change individual behavior less than police or court action. A phase 2 evaluation is due in May 2027.",
+  "sources": [
+    {
+      "title": "Reducing the harm caused by distracted drivers (Victorian Auditor-General's Office)",
+      "url": "https://www.audit.vic.gov.au/node/35432",
+      "kind": "independent"
+    }
+  ]
+}

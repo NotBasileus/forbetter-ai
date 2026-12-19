@@ -1,0 +1,47 @@
+{
+  "id": "2026-07-02-plaisir-ai-phone-missed-calls",
+  "date": "2026-07-02",
+  "added": "2026-12-19",
+  "title": "AI phone assistant cut missed calls at a French town hall from 55% to 8%: Plaisir",
+  "project": "plaisir-optimus-callbot",
+  "category": "public-services",
+  "regions": [
+    "France"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Missed calls cut from 55% to 8%, about a seventh",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The town of Plaisir in the Yvelines, France, as reported by the French inspectorates of finance, social affairs and administration.",
+  "in_short": "Since the town hall of Plaisir, in France, began using an AI phone assistant, far fewer callers hang up without getting through.",
+  "impact": "The inspectorates' report says lost calls at Plaisir fell to 8%, from 55% before the assistant. L'Essentiel de l'éco gives the earlier rate as 60% to 65%, and Europe 1 reported in 2023 that 70% of calls were lost before. The town receives about 400 calls a day, per Europe 1.",
+  "caveats": "No source says who measured the rates or over what periods, and the inspectorates name no source. Starting rates differ across reports, so the rating uses the lowest. The assistant has run since 2022, so the result may have been public earlier. Whether callers' requests were resolved is not reported.",
+  "in_detail": "The town hall's switchboard callbot, called Optimus, has answered calls since 2022 and handles several hundred a day. The inspectorates' April 2026 report, made public on 2 July 2026, cites it as an example of municipal AI agents cutting lost calls. The comparison is before and after launch, with no comparison town.",
+  "sources": [
+    {
+      "title": "Le déploiement de l'intelligence artificielle dans les administrations publiques, synthèse et recommandations (IGF, IGAS and IGA, in French)",
+      "url": "https://www.igas.gouv.fr/sites/igas/files/2026-07/Rapport%20IGF-IGAS-IGA%20D%C3%A9ploiement%20IA%20dans%20AP%20%28synth%C3%A8se%20et%20recommandations%29_0.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Ces mairies qui confient leur accueil à des robots (L'Essentiel de l'éco, in French)",
+      "url": "https://lessentieldeleco.fr/7833-ces-mairies-qui-confient-leur-accueil-a-des-robots/",
+      "kind": "independent"
+    },
+    {
+      "title": "Report on Plaisir town hall's AI phone assistant Optimus (Europe 1, in French)",
+      "url": "https://www.europe1.fr/node/54855",
+      "kind": "independent"
+    },
+    {
+      "title": "Comment l'IA permet d'améliorer l'expérience des citoyens ? (Lefebvre Dalloz, in French)",
+      "url": "https://formation.lefebvre-dalloz.fr/actualite/comment-lia-permet-dameliorer-lexperience-des-citoyens",
+      "kind": "independent"
+    }
+  ]
+}

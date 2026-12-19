@@ -1,0 +1,423 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "searches": [
+  {
+   "id": "bf-2026-weather-1",
+   "query": "AI hurricane forecast track accuracy 2026 season Melissa OR October storm",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-weather-2",
+   "query": "AI flood warning people evacuated results October 2026",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-weather-3",
+   "query": "AI wildfire detection cameras caught fires early results 2026 fall",
+   "results": 14
+  },
+  {
+   "id": "bf-2026-weather-4",
+   "query": "AI weather model forecast study outperformed published October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-5",
+   "query": "AI earthquake OR landslide OR drought early warning results announced October 2026",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-weather-6",
+   "query": "AI disaster response damage assessment used after storm October 2026 Jamaica OR Philippines OR typhoon",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-7",
+   "query": "forecasters used AI model 2026 hurricane season verification results National Hurricane Center",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-8",
+   "query": "AI weather forecasting Africa OR India farmers monsoon forecast results 2026 October",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-9",
+   "query": "AI flood OR wildfire OR storm warning results September 2026 people alerted",
+   "results": 6
+  },
+  {
+   "id": "bf-2026-weather-10",
+   "query": "AI weather model forecast study published September 2026 outperforms ECMWF OR NOAA",
+   "results": 8
+  },
+  {
+   "id": "bf-2026-weather-11",
+   "query": "Google DeepMind hurricane model 2026 season verification NHC",
+   "results": 14
+  },
+  {
+   "id": "bf-2026-weather-12",
+   "query": "AI weather forecast OR flood warning OR wildfire detection results August 2026",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-weather-13",
+   "query": "AI hurricane OR typhoon OR monsoon forecast performed August 2026 Erin OR storm verification",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-14",
+   "query": "DeepMind cyclone model preprint arXiv 2025 \"Functional Generative Network\" tropical cyclone track intensity Weather Lab",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-15",
+   "query": "\"July 2026\" AI wildfire smoke OR deforestation OR emissions monitoring satellite launched results climate (weather finds)",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-16",
+   "query": "AI weather forecast OR flood warning OR hurricane model results July 2026",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-weather-17",
+   "query": "AI disaster OR flood OR heat early warning people alerted study July 2026 Texas floods OR monsoon",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-18",
+   "query": "AI weather forecast OR flood OR wildfire model results June 2026 study outperforms",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-19",
+   "query": "Science Advances 2026 AI weather models extreme events physics-based outperform record-breaking",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-20",
+   "query": "AI flood wildfire early warning results May 2026 forecast accuracy deployed",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-21",
+   "query": "AI weather model operational launch May 2026 forecast skill national meteorological service",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-22",
+   "query": "Numerical models outperform AI weather forecasts of record-breaking extremes (lead recheck)",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-23",
+   "query": "\"sciadv.aec1433\"",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-24",
+   "query": "AI weather flood forecast operational results April 2026 lead time improvement agency",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-25",
+   "query": "ECMWF AIFL streamflow machine learning model April 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-26",
+   "query": "AI weather forecast or flood warning results March 2026 operational accuracy",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-weather-27",
+   "query": "ECMWF AIFL streamflow preprint arXiv 2602.16579 (lead recheck)",
+   "results": 1
+  }
+ ],
+ "items": [
+  {
+   "title": "ALERTCalifornia: 51% of California wildfires first spotted through AI (NYT)",
+   "url": "https://www.inquirer.com/news/nation-world/remote-cameras-ai-spot-wildfires-crew-satellite-wifi-california-20261015.html",
+   "date": "2026-10-15",
+   "found_by": [
+    "bf-2026-weather-3"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-10-15-alertcalifornia-ai-first-spotted",
+   "category": "weather"
+  },
+  {
+   "title": "Google DeepMind cyclone model on Hurricane Isaias: better track, weaker intensity (NPR)",
+   "url": "https://www.kuow.org/npr-news/2026-10-26/how-ai-is-transforming-hurricane-forecasts",
+   "date": "2026-10-26",
+   "found_by": [
+    "bf-2026-weather-7"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-10-26-deepmind-cyclone-model-isaias",
+   "category": "weather"
+  },
+  {
+   "title": "Google crisis resilience post: flood, cyclone and wildfire coverage figures",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/crisis-resilience-white-paper/",
+   "date": "2026-10-15",
+   "found_by": [
+    "bf-2026-weather-5"
+   ],
+   "outcome": "skipped",
+   "reason": "Coverage and use counts for projects already on the site, with no new measured result (A project already on the site gets a new entry only for a material new result)",
+   "category": "weather"
+  },
+  {
+   "title": "ORNL rapid population updates after disasters using Microsoft AI damage data",
+   "url": "https://www.ornl.gov/publications/rapid-population-updates-after-disasters-using-open-data/",
+   "date": "2026-10-01",
+   "found_by": [
+    "bf-2026-weather-6"
+   ],
+   "outcome": "skipped",
+   "reason": "Abstract only, no figures, and AI's part is not described (needs a concrete reported result)",
+   "category": "weather"
+  },
+  {
+   "title": "AI monsoon onset forecast sent to 38 million Indian farmers (University of Chicago)",
+   "url": "https://climate.uchicago.edu/news/artificial-intelligence-is-helping-indian-farmers-adapt-to-climate-change-forecast-accurately-predicting-an-unusual-monsoon-season-reached-38-million/",
+   "date": "2025-09-15",
+   "found_by": [
+    "bf-2026-weather-8"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies as a use count (38 million farmers reached, minor), but dated 2025-09-15; for the 2025 weather backfill. Check for an earlier Google or ministry release.",
+   "category": "weather"
+  },
+  {
+   "title": "The AI hurricane model that continues to blow away the competition (Local 10)",
+   "url": "https://www.local10.com/weather/hurricane/2026/09/10/the-ai-hurricane-model-that-continues-to-blow-away-the-competition/",
+   "date": "2026-09-10",
+   "found_by": [
+    "bf-2026-weather-1",
+    "bf-2026-weather-7"
+   ],
+   "outcome": "lead",
+   "reason": "Not opened; dated 2026-09-10, before this window. May hold verification figures for the DeepMind cyclone model; open it in the next window.",
+   "category": "weather"
+  },
+  {
+   "title": "NWS item on AI hurricane forecasting (weather.gov, 2026-11-02)",
+   "url": "https://www.weather.gov/news/261102-AI-Hurricane-Forecasting",
+   "date": "2026-11-02",
+   "found_by": [
+    "bf-2026-weather-7"
+   ],
+   "outcome": "lead",
+   "reason": "Not opened; dated 2026-11-02, after this window. May hold official verification of AI cyclone guidance; open it and update the DeepMind cyclone project if it has figures.",
+   "category": "weather"
+  },
+  {
+   "title": "The AI hurricane model that continues to blow away the competition",
+   "url": "https://www.local10.com/weather/hurricane/2026/09/10/the-ai-hurricane-model-that-continues-to-blow-away-the-competition/",
+   "date": "2026-09-10",
+   "category": "weather",
+   "found_by": [
+    "bf-2026-weather-11"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-10-deepmind-cyclone-season-verification"
+  },
+  {
+   "title": "WeatherNext AI model achieves breakthrough in forecasting cyclones (Google DeepMind, Nature)",
+   "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
+   "date": "2026-08-06",
+   "found_by": [
+    "bf-2026-weather-12",
+    "bf-2026-weather-13"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-08-06-weathernext-cyclones-nature",
+   "category": "weather"
+  },
+  {
+   "title": "Possible earlier preprint of the DeepMind cyclone model (2025)",
+   "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
+   "date": "2025-06-01",
+   "found_by": [
+    "bf-2026-weather-14"
+   ],
+   "outcome": "lead",
+   "reason": "Search did not confirm a preprint; if one exists from the 2025 Weather Lab launch, add it in the 2025 backfill and treat the Nature paper as its status change.",
+   "category": "weather"
+  },
+  {
+   "title": "Solving societal challenges through AI-powered weather forecasting (Weathernews)",
+   "url": "https://global.weathernews.com/blog/article-20260080701/",
+   "date": "2026-08-07",
+   "found_by": [
+    "bf-2026-weather-12"
+   ],
+   "outcome": "entry",
+   "category": "weather",
+   "entry_id": "2026-08-07-weathernews-wildfire-detection"
+  },
+  {
+   "title": "Google's AI hurricane model impresses in first real-time test with Hurricane Erin (CBS Miami)",
+   "url": "https://www.cbsnews.com/miami/news/google-ai-hurricane-forecast-model-hurricane-erin-performance",
+   "date": "2025-08-26",
+   "found_by": [
+    "bf-2026-weather-13"
+   ],
+   "outcome": "lead",
+   "reason": "2025 result; for the 2025 backfill.",
+   "category": "weather"
+  },
+  {
+   "title": "FireSat satellites launch (Google)",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/firesat-satellites/",
+   "date": "2026-07-07",
+   "found_by": [
+    "bf-2026-weather-15"
+   ],
+   "outcome": "skipped",
+   "reason": "Launch of three satellites with no results yet. The 2025 pilot satellite detected fires as small as 5x5 meters; that is a lead for the 2025 backfill.",
+   "category": "weather"
+  },
+  {
+   "title": "Identifying severe weather hazards further in the future with AI (NCAR)",
+   "url": "https://news.ucar.edu/133068/identifying-severe-weather-hazards-further-future-ai",
+   "date": "2026-05-04",
+   "found_by": [
+    "bf-2026-weather-16"
+   ],
+   "outcome": "lead",
+   "reason": "May 2026; no skill scores on the page. Open the AIES paper; for the May window.",
+   "category": "weather"
+  },
+  {
+   "title": "Texas Hill Country floods test new warning systems (PBS NewsHour)",
+   "url": "https://www.pbs.org/newshour/nation/texas-hill-country-floods-test-new-warning-systems-after-last-years-deadly-disaster",
+   "date": "2026-07-18",
+   "found_by": [
+    "bf-2026-weather-17"
+   ],
+   "outcome": "skipped",
+   "reason": "Sirens and alert systems; no AI role named in the results.",
+   "category": "weather"
+  },
+  {
+   "title": "Physics-based models still beat AI for predicting extreme weather events (Physics World; Science Advances)",
+   "url": "https://physicsworld.com/?p=128590",
+   "date": "2026-05-18",
+   "found_by": [
+    "bf-2026-weather-18"
+   ],
+   "outcome": "lead",
+   "reason": "Covered by Carbon Brief on 2026-05-18, before this window: ECMWF HRES beat GraphCast, Pangu-Weather and Fuxi on record-breaking extremes. Setback for AI weather models; date the Science Advances paper; for the May window.",
+   "category": "weather"
+  },
+  {
+   "title": "AI weather startup outperforms official forecasts (Semafor, WindBorne)",
+   "url": "https://www.semafor.com/article/06/02/2026/ai-weather-startup-outperforms-official-forecasts",
+   "date": "2026-06-02",
+   "found_by": [
+    "bf-2026-weather-18"
+   ],
+   "outcome": "skipped",
+   "reason": "No figures, comparison systems or measurer named; reported claim only.",
+   "category": "weather"
+  },
+  {
+   "title": "Numerical models outperform AI weather forecasts of record-breaking extremes (arXiv 2508.15724)",
+   "url": "https://arxiv.org/abs/2508.15724",
+   "date": "2025-08-21",
+   "found_by": [
+    "bf-2026-weather-19"
+   ],
+   "outcome": "lead",
+   "reason": "Preprint first public 2025-08-21; Science Advances version covered by Carbon Brief on 2026-04-29, before this window. Add the 2025 preprint (backfill 2025) and the April 2026 peer review as an update, both setbacks for AI weather models.",
+   "category": "weather"
+  },
+  {
+   "title": "Protecting cities with AI-driven flash flood forecasting (Google Research)",
+   "url": "https://research.google/blog/protecting-cities-with-ai-driven-flash-flood-forecasting/",
+   "date": "2026-03-12",
+   "found_by": [
+    "bf-2026-weather-20"
+   ],
+   "outcome": "on-site",
+   "reason": "Already entered as 2026-03-09-flood-hub-urban-flash-floods.",
+   "category": "weather"
+  },
+  {
+   "title": "ECCC launches AI weather model to strengthen forecasting for severe weather",
+   "url": "https://www.canada.ca/en/environment-climate-change/news/2026/05/environment-and-climate-change-canada-launches-ai-weather-model-to-strengthen-forecasting-for-severe-weather.html",
+   "date": "2026-05-27",
+   "found_by": [
+    "bf-2026-weather-21"
+   ],
+   "outcome": "lead",
+   "reason": "GEML hybrid made operational 2026-05-27, but the release gives no skill figures. Find an ECCC technical note or evaluation with measured results before entering.",
+   "category": "weather"
+  },
+  {
+   "title": "Numerical models outperform AI weather forecasts of record-breaking extremes (arXiv 2508.15724)",
+   "url": "https://arxiv.org/abs/2508.15724",
+   "date": "2025-08-21",
+   "found_by": [
+    "bf-2026-weather-22"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-08-21-ai-weather-models-miss-record-extremes",
+   "category": "weather"
+  },
+  {
+   "title": "Traditional models still 'outperform AI' for extreme weather forecasts (Carbon Brief)",
+   "url": "https://carbonbrief.org/traditional-models-still-outperform-ai-for-extreme-weather-forecasts",
+   "date": "2026-04-29",
+   "found_by": [
+    "bf-2026-weather-22",
+    "bf-2026-weather-23"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-04-29-ai-weather-extremes-science-advances",
+   "category": "weather"
+  },
+  {
+   "title": "AIFL: advancing global streamflow prediction with operational machine learning (ECMWF)",
+   "url": "https://www.ecmwf.int/en/about/media-centre/aifs-blog/2026/aifl-global-streamflow-prediction",
+   "date": "2026-04-17",
+   "found_by": [
+    "bf-2026-weather-24",
+    "bf-2026-weather-25"
+   ],
+   "outcome": "lead",
+   "reason": "Blog first posted 2026-04-17, but the AIFL preprint (arXiv 2602.16579) is from February 2026. Benchmarked against Google's model, matching or beating it at 43% of shared stations. For the February window, as a likely mixed result.",
+   "category": "weather"
+  },
+  {
+   "title": "Protecting cities with AI-driven flash flood forecasting (Google Research)",
+   "url": "https://research.google/blog/protecting-cities-with-ai-driven-flash-flood-forecasting/",
+   "date": "2026-03-12",
+   "found_by": [
+    "bf-2026-weather-26"
+   ],
+   "outcome": "on-site",
+   "reason": "Already entered as 2026-03-09-flood-hub-urban-flash-floods.",
+   "category": "weather"
+  },
+  {
+   "title": "AIFL: a global daily streamflow forecasting model (arXiv 2602.16579)",
+   "url": "https://arxiv.org/abs/2602.16579",
+   "date": "2026-02-18",
+   "found_by": [
+    "bf-2026-weather-27"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-02-18-ecmwf-aifl-streamflow-preprint",
+   "category": "weather"
+  }
+ ]
+}

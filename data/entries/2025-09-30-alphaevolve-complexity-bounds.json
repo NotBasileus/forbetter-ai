@@ -1,0 +1,33 @@
+{
+  "id": "2025-09-30-alphaevolve-complexity-bounds",
+  "date": "2025-09-30",
+  "added": "2026-12-18",
+  "title": "AI coding agent finds slightly tighter hardness bounds in computer science: AlphaEvolve",
+  "project": "alphaevolve",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Hardness bound moved from 0.9883 to 0.987, a small step",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google researchers using Google DeepMind's AlphaEvolve coding agent.",
+  "in_short": "Researchers used an AI coding agent to search for mathematical building blocks that prove some computing problems are hard to solve even approximately. It improved two known limits by small amounts.",
+  "impact": "For MAX-4-CUT, AlphaEvolve found a 19-variable gadget that moved the best known inapproximability bound from 0.9883 to 0.987. For average-case hardness on sparse random graphs, it found graphs with larger cuts on up to 163 nodes, where earlier work had reached 10. Verifying the structures ran about 10,000 times faster (Google Research).",
+  "caveats": "Reported by Google, the builder; the gadgets were checked with the original brute-force method, but no outside review is described. The gains are small steps on bounds, not solutions to open problems.",
+  "in_detail": "AlphaEvolve evolves programs that construct candidate gadgets and graphs, scored by an automated evaluator. The researchers then checked final gadgets with the standard brute-force verifier. Combined with separate algorithmic work, upper and lower bounds for the random-graph problems now match to about the third decimal place.",
+  "sources": [
+    {
+      "title": "AI as a research partner: advancing theoretical computer science with AlphaEvolve (Google Research)",
+      "url": "https://research.google/blog/ai-as-a-research-partner-advancing-theoretical-computer-science-with-alphaevolve/",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2025-05-14-alphaevolve-launch-algorithms"
+}

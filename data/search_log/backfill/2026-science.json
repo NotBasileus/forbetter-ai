@@ -1,0 +1,559 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "searches": [
+  {
+   "id": "bf-2026-science-1",
+   "query": "AI helped scientists discover results October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-2",
+   "query": "AI discovers new material OR mathematics proof OR physics result Nature October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-3",
+   "query": "AI scientist agent lab automation results published early October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-4",
+   "query": "OpenAI local smoothing conjecture exponential time hypothesis proof October 2026 verified mathematicians",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-5",
+   "query": "AI found new materials OR catalyst OR battery lab confirmed October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-6",
+   "query": "machine learning archaeology OR astronomy discovery announced October 2026",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-science-7",
+   "query": "researchers used AI to find something new study published October 2026 university news",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-8",
+   "query": "AlphaFold OR AlphaEvolve OR \"AI co-scientist\" new result October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-9",
+   "query": "Anthropic Claude science discovery result September October 2026",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-science-10",
+   "query": "Linköping AI MXene 33 overlooked materials",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-11",
+   "query": "Gemini agents AlphaFold CASP17 accuracy DeepMind",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-12",
+   "query": "AI discovery mathematics physics chemistry result announced September 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-13",
+   "query": "scientists used AI to find new results study university news September 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-14",
+   "query": "AI materials OR astronomy OR archaeology discovery confirmed published late August September 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-15",
+   "query": "Axios AI is changing math September 2026 Anthropic Google Erdos problems",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-science-16",
+   "query": "Why the Erdős problems are falling to AI (lead from earlier window)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-science-17",
+   "query": "OpenAI Astra model August 1 2026 math results Erdős problems",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-science-18",
+   "query": "openai.com Astra ten results mathematics theoretical computer science Lean certificates github",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-science-19",
+   "query": "AI scientific discovery result announced August 2026 materials OR physics OR astronomy new found",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-science-20",
+   "query": "machine learning discovers August 2026 study Nature OR Science researchers used AI to find",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-21",
+   "query": "AI science discovery result July 2026 announced mathematics OR materials OR physics OR astronomy",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-science-22",
+   "query": "AI research agent OR model discovers July 2026 paper Nature Science result verified",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-23",
+   "query": "Parisi Zamponi Claude jamming proof arXiv 2026 Journal of Statistical Mechanics",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-24",
+   "query": "AI science result June 2026 discovered OR proof OR materials OR protein model published Nature",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-25",
+   "query": "\"June 2026\" AI mathematicians OR astronomers OR physicists used AI to solve OR discover",
+   "results": 14
+  },
+  {
+   "id": "bf-2026-science-26",
+   "query": "May 2026 lead recheck: AI math results, Erdos problems, formal proofs (query text not kept)",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-27",
+   "query": "AI discovered new materials or proteins published May 2026 Nature results experimentally validated",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-28",
+   "query": "AI model proves solves open math problem April 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-29",
+   "query": "AI accelerates scientific discovery result April 2026 materials physics experiment confirmed",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-30",
+   "query": "AI math proof or scientific discovery announced March 2026 verified result",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-31",
+   "query": "DeepMet new mammalian metabolites (lead recheck)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-science-32",
+   "query": "\"Language model-guided anticipation and discovery of mammalian metabolites\" bioRxiv",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-science-33",
+   "query": "arXiv frustrated Potts model next-nearest-neighbor one dimension AI bootstrapping Weiguo Yin",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "OpenAI releases 721 AI-written math manuscripts, local smoothing proof and ETH disproof",
+   "url": "https://github.com/openai/math",
+   "date": "2026-10-25",
+   "found_by": [
+    "bf-2026-science-1",
+    "bf-2026-science-2",
+    "bf-2026-science-4"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-10-25-openai-math-proofs",
+   "category": "science"
+  },
+  {
+   "title": "Anthropic's version of the Exponential Time Hypothesis disproof",
+   "url": "https://www.quantamagazine.org/updates/transformation/openai-releases-three-landmark-results-in-math-physics-and-computer-science/",
+   "date": "2026-10-26",
+   "found_by": [
+    "bf-2026-science-4"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (released the same day as the OpenAI result); the paper at hexagonmath.org was not opened in this run. Open it and enter it separately.",
+   "category": "science"
+  },
+  {
+   "title": "Anthropic ART enzyme system found by about 950 Claude agents",
+   "url": "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system",
+   "date": "2026-09-23",
+   "found_by": [
+    "bf-2026-science-9"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies, but first public 2026-09-23, five days before this window; enter in the next window. ThePrint reports a dispute over prior credit; read it before rating.",
+   "category": "science"
+  },
+  {
+   "title": "Wolf-Rayet stars confirmed from machine-learning-selected Gaia candidates (13 of 30)",
+   "url": "https://arxiv.org/abs/2609.28640",
+   "date": "2026-09-23",
+   "found_by": [
+    "followed"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (lab result with a count), preprint 2026-09-23, just before this window; open the preprint and enter in the next window.",
+   "category": "science"
+  },
+  {
+   "title": "StriMap screens 13 million bacterial peptides for immune-receptor lookalikes (Nature Communications)",
+   "url": "https://www.nature.com/articles/s41467-026-78063-1",
+   "date": "2026-09-25",
+   "found_by": [
+    "followed"
+   ],
+   "outcome": "lead",
+   "reason": "Possibly qualifies (health, lab stage), dated 2026-09-25, just before this window; open the paper for a measured result.",
+   "category": "science"
+  },
+  {
+   "title": "Brookhaven physicist and OpenAI o3-mini-high solve the 1D frustrated Potts model (Physical Review B)",
+   "url": "https://www.bnl.gov/newsroom/news.php?a=122742",
+   "date": "2026-01-05",
+   "found_by": [
+    "bf-2026-science-1",
+    "bf-2026-science-2"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (AI named in a peer-reviewed exact solution), dated January 2026, outside this window; for the 2026 science backfill.",
+   "category": "science"
+  },
+  {
+   "title": "Linköping researchers use AI to find 33 overlooked MXene materials",
+   "url": "https://liu.se/en/news-item/gomda-och-glomda-2d-material-upptacks-med-ai",
+   "date": "2026-10-29",
+   "found_by": [
+    "bf-2026-science-7",
+    "bf-2026-science-10"
+   ],
+   "outcome": "lead",
+   "reason": "Dated 2026-10-29, after this window and inside the earlier sweep range, but not on the site; open the LiU release and enter it.",
+   "category": "science"
+  },
+  {
+   "title": "Gemini 4 agents raise AlphaFold accuracy 27% on hard CASP17 targets (Google)",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "date": "2026-12-01",
+   "found_by": [
+    "bf-2026-science-8",
+    "bf-2026-science-11"
+   ],
+   "outcome": "lead",
+   "reason": "December 2026, after this window; not on the site. Open the Google post and enter it.",
+   "category": "science"
+  },
+  {
+   "title": "MIT Technology Review: when can we say AI made a scientific discovery",
+   "url": "https://www.technologyreview.com/2026/09/28/1145230/when-can-we-say-ai-made-a-scientific-discovery",
+   "date": "2026-09-28",
+   "found_by": [
+    "bf-2026-science-1",
+    "bf-2026-science-9"
+   ],
+   "outcome": "skipped",
+   "reason": "Opinion and analysis piece, not a result (What qualifies)",
+   "category": "science"
+  },
+  {
+   "title": "OpenAI Navier-Stokes blow-up proof (NPR, HPCwire)",
+   "url": "https://www.npr.org/2026/09/22/nx-s1-5968588/openai-navier-stokes-problem-mathematicians-learn-little",
+   "date": "2026-09-08",
+   "found_by": [
+    "bf-2026-science-12"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-08-openai-navier-stokes-blowup",
+   "category": "science"
+  },
+  {
+   "title": "Wolf-Rayet stars confirmed with SPHEREx (arXiv 2609.28640)",
+   "url": "https://arxiv.org/abs/2609.28640",
+   "date": "2026-09-23",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "The abstract does not describe machine learning in this study; it is suggested only for future searches (What qualifies: AI must play a named part)",
+   "category": "science"
+  },
+  {
+   "title": "Anthropic ART enzyme system found by Claude agents",
+   "url": "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system",
+   "date": "2026-09-23",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead",
+   "reason": "In this window and likely qualifies, but held with other biology lab results until the owner decides how backfill runs handle biology design and discovery material (NOTES.md open question).",
+   "category": "science"
+  },
+  {
+   "title": "StriMap screens bacterial peptides for immune-receptor lookalikes (Nature Communications)",
+   "url": "https://www.nature.com/articles/s41467-026-78063-1",
+   "date": "2026-09-25",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead",
+   "reason": "Held with other biology lab results pending the owner's decision (NOTES.md open question).",
+   "category": "science"
+  },
+  {
+   "title": "Why the Erdős problems are falling to AI (Quanta)",
+   "url": "https://quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803",
+   "date": "2026-08-03",
+   "found_by": [
+    "bf-2026-science-15"
+   ],
+   "outcome": "lead",
+   "reason": "Not opened; dated 2026-08-03, before this window. Likely describes AI solutions to Erdős problems; find the original results for the next window.",
+   "category": "science"
+  },
+  {
+   "title": "MIT Technology Review on AI and math (2026-09-08)",
+   "url": "https://www.technologyreview.com/2026/09/08/1143747/",
+   "date": "2026-09-08",
+   "found_by": [
+    "bf-2026-science-15"
+   ],
+   "outcome": "skipped",
+   "reason": "Not opened; coverage of the same Navier-Stokes result already entered",
+   "category": "science"
+  },
+  {
+   "title": "Ten advances in mathematics and theoretical computer science (OpenAI Astra)",
+   "url": "https://openai.com/index/ten-advances-in-mathematics/",
+   "date": "2026-08-01",
+   "found_by": [
+    "bf-2026-science-16",
+    "bf-2026-science-17",
+    "bf-2026-science-18"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-08-01-openai-astra-ten-math-results",
+   "category": "science"
+  },
+  {
+   "title": "Why the legendary Erdős problems are falling to AI (Quanta)",
+   "url": "https://quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803",
+   "date": "2026-08-03",
+   "found_by": [
+    "bf-2026-science-16"
+   ],
+   "outcome": "skipped",
+   "reason": "Survey of earlier results; used as a source for the Astra entry. Its other results (DeepMind Jan and May 2026 preprints, Erdős 728 and 1196, OpenAI unit-distance counterexample of 2026-05-20) predate this window and are leads for later windows.",
+   "category": "science"
+  },
+  {
+   "title": "DeepMind agent resolves 9 of 353 open Erdős problems (arXiv 2605.22763)",
+   "url": "https://quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803",
+   "date": "2026-05-01",
+   "found_by": [
+    "bf-2026-science-16"
+   ],
+   "outcome": "lead",
+   "reason": "May 2026 preprint; date to the day not confirmed. For the May window.",
+   "category": "science"
+  },
+  {
+   "title": "OpenAI counterexample to the Erdős unit distance conjecture",
+   "url": "https://quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803",
+   "date": "2026-05-20",
+   "found_by": [
+    "bf-2026-science-16"
+   ],
+   "outcome": "lead",
+   "reason": "Announced 2026-05-20 with a companion paper by nine mathematicians; for the May window.",
+   "category": "science"
+  },
+  {
+   "title": "ML-guided discovery of kagome superconductors YRu3B2 and LuRu3B2 (Physical Review Research)",
+   "url": "https://aimi.cornell.edu/?p=1955",
+   "date": "2026-06-01",
+   "found_by": [
+    "bf-2026-science-19",
+    "bf-2026-science-20"
+   ],
+   "outcome": "lead",
+   "reason": "Published June 2026, before this window; exact date not confirmed.",
+   "category": "science"
+  },
+  {
+   "title": "DeepMet reveals 36 new mammalian metabolites (Nature)",
+   "url": "https://www.amii.ca/updates-insights/exploring-the-dark-matter-of-human-chemistry-new-nature-paper-shows-how-ai-can-reveal-new-metabolites",
+   "date": "2026-01-14",
+   "found_by": [
+    "bf-2026-science-20"
+   ],
+   "outcome": "lead",
+   "reason": "Published 2026-01-14; for the January window.",
+   "category": "science"
+  },
+  {
+   "title": "AI solves Jacobian conjecture (Fortune; Smithsonian; VnExpress)",
+   "url": "https://www.fortune.com/2026/07/21/ai-solves-jacobian-conjecture-levant-alpoge-claude-fable-5/",
+   "date": "2026-07-19",
+   "found_by": [
+    "bf-2026-science-21"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-07-19-claude-jacobian-conjecture-counterexample",
+   "category": "science"
+  },
+  {
+   "title": "Nobel Prize-winning physicist uses Claude AI to solve decade-old physics math puzzle",
+   "url": "https://gizmodo.com/claudes-solution-to-decades-long-math-mystery-is-essentially-correct-physicists-say-2000780104",
+   "date": "2026-07-01",
+   "found_by": [
+    "bf-2026-science-21",
+    "bf-2026-science-23"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-07-01-claude-jamming-proof-parisi",
+   "category": "science"
+  },
+  {
+   "title": "OpenAI refuted Exponential Time Hypothesis (R&D World)",
+   "url": "https://www.rdworldonline.com/openai-ai-refuted-exponential-time-hypothesis-math-physics-proofs",
+   "date": "2026-10-25",
+   "found_by": [
+    "bf-2026-science-21"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-10-25-openai-math-proofs",
+   "category": "science"
+  },
+  {
+   "title": "ML-guided kagome superconductor discovery (AI-MI Cornell)",
+   "url": "https://aimi.cornell.edu/?p=1955",
+   "date": "2026-06-01",
+   "found_by": [
+    "bf-2026-science-21"
+   ],
+   "outcome": "lead",
+   "reason": "Physical Review Research, June 2026; already a lead for the June window.",
+   "category": "science"
+  },
+  {
+   "title": "Brookhaven physicist teams with AI to solve a decades-old physics maze",
+   "url": "https://www.bnl.gov/newsroom/news.php?a=122742",
+   "date": "2026-01-05",
+   "found_by": [
+    "bf-2026-science-25"
+   ],
+   "outcome": "lead",
+   "reason": "January 2026; OpenAI o3-mini-high helped solve the frustrated Potts model (Physical Review B). For the January window.",
+   "category": "science"
+  },
+  {
+   "title": "AI solves open math problems (CMU, Gemini Deep Think)",
+   "url": "https://www.cs.cmu.edu/news/2026/ai-solves-open-math-problems",
+   "date": "2026-07-09",
+   "found_by": [
+    "bf-2026-science-25"
+   ],
+   "outcome": "lead",
+   "reason": "CMU story of 2026-07-09 on a larger Google-led study; no count of problems. Find the underlying preprint and its date.",
+   "category": "science"
+  },
+  {
+   "title": "An AI solution to an 80-year-old problem has shocked mathematicians (AIhub)",
+   "url": "https://aihub.org/2026/06/02/an-ai-solution-to-an-80-year-old-problem-has-shocked-mathematicians/",
+   "date": "2026-05-20",
+   "found_by": [
+    "bf-2026-science-25"
+   ],
+   "outcome": "lead",
+   "reason": "Re-reports OpenAI's unit distance counterexample (announced 2026-05-20); already a lead for the May window.",
+   "category": "science"
+  },
+  {
+   "title": "Model disproves discrete geometry conjecture (OpenAI)",
+   "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+   "date": "2026-05-20",
+   "found_by": [
+    "bf-2026-science-26"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-05-20-openai-erdos-unit-distance-disproof",
+   "category": "science"
+  },
+  {
+   "title": "DeepMind agent proves Erdos problems in Lean (arXiv 2605.22763)",
+   "url": "https://arxiv.org/abs/2605.22763",
+   "date": "2026-05-21",
+   "found_by": [
+    "bf-2026-science-26"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-05-21-deepmind-agent-erdos-lean-proofs",
+   "category": "science"
+  },
+  {
+   "title": "Brookhaven physicist teams with AI to solve a decades-old physics maze (BNL)",
+   "url": "https://www.bnl.gov/newsroom/news.php?a=122742",
+   "date": "2026-01-05",
+   "found_by": [
+    "bf-2026-science-29"
+   ],
+   "outcome": "lead",
+   "reason": "Dated 2026-01-05: exact solution of the one-dimensional frustrated Potts model found with OpenAI o3-mini-high, published in Physical Review B. For the January window; check for an earlier preprint.",
+   "category": "science"
+  },
+  {
+   "title": "Language model-guided anticipation and discovery of unknown metabolites (bioRxiv)",
+   "url": "https://www.biorxiv.org/content/10.1101/2024.11.13.623458v1",
+   "date": "2024-11-13",
+   "found_by": [
+    "bf-2026-science-32"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-11-13-deepmet-metabolites-preprint",
+   "category": "science"
+  },
+  {
+   "title": "Exploring the dark matter of human chemistry (Amii)",
+   "url": "https://www.amii.ca/updates-insights/exploring-the-dark-matter-of-human-chemistry-new-nature-paper-shows-how-ai-can-reveal-new-metabolites",
+   "date": "2026-01-14",
+   "found_by": [
+    "bf-2026-science-31",
+    "bf-2026-science-32"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-01-14-deepmet-nature",
+   "category": "science"
+  },
+  {
+   "title": "Exact solution of the frustrated Potts model via AI bootstrapping (arXiv 2503.23758)",
+   "url": "https://arxiv.org/abs/2503.23758",
+   "date": "2025-03",
+   "found_by": [
+    "bf-2026-science-33"
+   ],
+   "outcome": "lead",
+   "reason": "The Brookhaven result was first public as a March 2025 preprint; the January 2026 BNL story follows its Physical Review B publication, whose date is not confirmed. For the 2025 science backfill: enter the preprint, and the journal version if it falls in 2026.",
+   "category": "science"
+  }
+ ]
+}

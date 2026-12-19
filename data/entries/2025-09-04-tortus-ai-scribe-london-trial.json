@@ -1,0 +1,33 @@
+{
+  "id": "2025-09-04-tortus-ai-scribe-london-trial",
+  "date": "2025-09-04",
+  "added": "2026-12-18",
+  "title": "AI scribe gives clinicians more face time and A&E sees 13% more patients: GOSH trial",
+  "project": "tortus-ai-scribe-london",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Appointments 8.2% shorter and 13.4% more A&E patients per shift",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Great Ormond Street Hospital's innovation team, leading a trial at nine London NHS sites of the TORTUS AI scribe.",
+  "in_short": "Across London hospitals, GP surgeries and ambulance teams, an AI tool that writes up consultations gave clinicians more time facing patients. In one emergency department, staff saw more patients per shift.",
+  "impact": "Over 17,000 patient encounters, direct patient interaction time rose 23.5%, appointments were 8.2% shorter and clinicians felt overwhelmed by notes 35% less. At St George's, A&E saw 13.4% more patients per shift and the first note took about half the time (GOSH release). National savings figures are modelled estimates, not results.",
+  "caveats": "Reported by a trial site's own team; the release does not say how figures were compared or whether there was a control group. Note accuracy and patient outcomes were not reported. Time saved may not reach patients outside A&E.",
+  "in_detail": "The AI scribe drafts clinical notes from consultations. Sites included hospitals, GP practices, mental health services and ambulance crews. Economic modelling by the York Health Economics Consortium projected national capacity gains, which are not counted here.",
+  "sources": [
+    {
+      "title": "GOSH-led trial of AI scribe technology shows benefits for patients and clinicians across London (Great Ormond Street Hospital)",
+      "url": "https://www.gosh.nhs.uk/news/researchgosh-led-trial-of-ai-scribe-technology-shows-transformative-benefits-for-patients-and-clinicians-across-london/",
+      "kind": "primary"
+    }
+  ]
+}

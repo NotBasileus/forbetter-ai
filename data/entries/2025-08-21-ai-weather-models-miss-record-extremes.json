@@ -1,0 +1,33 @@
+{
+  "id": "2025-08-21-ai-weather-models-miss-record-extremes",
+  "date": "2025-08-21",
+  "added": "2026-12-18",
+  "title": "AI weather models forecast record heat, cold and wind worse than physics model: KIT study",
+  "project": "ai-weather-record-extremes-test",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Errors larger than the physics model; size not given",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "Researchers at the Karlsruhe Institute of Technology, ETH Zurich and the University of Geneva.",
+  "in_short": "On past weather, leading AI forecast models did worse than a standard physics-based model at predicting record-breaking heat, cold and wind. They tended to underestimate how extreme the records were.",
+  "impact": "On record-breaking events, ECMWF's physics-based HRES model had smaller errors than GraphCast, Pangu-Weather, Fuxi and their operational versions at nearly all lead times. The AI models underpredicted heat records and overpredicted cold ones, more so for larger records (arXiv preprint).",
+  "caveats": "Tested on past records against one physics model. The abstract gives no error sizes, so the gap cannot be sized here. A preprint, not yet peer-reviewed. Newer AI models may do better.",
+  "in_detail": "Forecast errors of each AI model on record-breaking heat, cold and wind events were compared with HRES at matched lead times, on past data. The gap grew with the margin by which a record was broken. The authors conclude AI models need further checks before use in early warning and disaster management.",
+  "sources": [
+    {
+      "title": "Numerical models outperform AI weather forecasts of record-breaking extremes (arXiv 2508.15724)",
+      "url": "https://arxiv.org/abs/2508.15724",
+      "kind": "primary"
+    }
+  ]
+}

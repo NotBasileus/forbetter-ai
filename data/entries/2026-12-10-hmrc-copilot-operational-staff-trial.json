@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-10-hmrc-copilot-operational-staff-trial",
+  "date": "2026-12-10",
+  "added": "2026-12-19",
+  "title": "Operational tax staff report saving 85 minutes a week with Copilot: HMRC trial",
+  "project": "uk-government-m365-copilot",
+  "updates": "2026-07-09-hmrc-copilot-randomized-trial",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "About 85 minutes a week, 3-4% of working time",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "HM Revenue & Customs, the UK tax authority, using Microsoft 365 Copilot.",
+  "in_short": "In a second trial at the UK tax authority, operational staff were chosen at random to get an AI assistant. Users said it saved them about 85 minutes a week, a little more than in the first trial. About one in six trained staff never used it, and effects on taxpayers were not measured.",
+  "impact": "About 4,500 operational staff were selected at random for Copilot from February to April 2026, and usage data show 86% used it at least once in a 28-day period. In a survey with 2,170 responses, 67% of trained users reported some time saved, and the average was about 85 minutes a week per full-time worker, 3-4% of the working week. 16% of trained respondents did not use their licence.",
+  "caveats": "Time savings, quality and satisfaction are self-reported over three months, with no comparison group; HMRC calls the gains indicative rather than precise. About 14% did not complete training. No effect on taxpayers or service outcomes was measured. A £75 million a year figure is a modelled projection and is not rated.",
+  "in_detail": "Staff were selected in proportion to the size of each business group, and a 5-day diary exercise and 6 focus groups added qualitative evidence. The survey ran from 20 April to 8 May 2026. HMRC says the result is broadly in line with the 60 minutes a week reported in its 2024 trial of mostly corporate and support staff.",
+  "sources": [
+    {
+      "title": "Evaluating the impact of Microsoft Copilot in HMRC: evaluation report, phase 4 trial (GOV.UK)",
+      "url": "https://www.gov.uk/government/publications/evaluation-report-phase-4-trial-of-microsoft-copilot/evaluating-the-impact-of-microsoft-copilot-in-hmrc",
+      "kind": "primary"
+    }
+  ]
+}

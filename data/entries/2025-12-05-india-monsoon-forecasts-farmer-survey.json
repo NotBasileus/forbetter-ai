@@ -1,0 +1,34 @@
+{
+  "id": "2025-12-05-india-monsoon-forecasts-farmer-survey",
+  "date": "2025-12-05",
+  "added": "2026-12-18",
+  "title": "31 to 52% of surveyed farmers changed plans after AI monsoon forecasts: India",
+  "project": "india-ai-monsoon-onset-forecasts",
+  "category": "weather",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "public agency",
+    "research institute"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Share of farmers acting on forecasts, with no comparison group",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "India's Ministry of Agriculture and Farmers' Welfare and the Development Innovation Lab-India, reported to Parliament.",
+  "in_short": "After the monsoon forecast pilot, phone surveys found that about a third to a half of farmers asked had changed how or when they prepared land and sowed. This is the first measure of what farmers did with the forecasts.",
+  "impact": "The ministry reported that forecasts reached 3,88,45,214 farmers in 13 states in Kharif 2025. Telephone surveys through Kisan Call Centres in Madhya Pradesh and Bihar found 31 to 52% of farmers adjusted planting decisions, mainly land preparation and sowing timing, and also crop and input choice (on the ministry's release).",
+  "caveats": "Farmers' own reports from surveys in two states; the release gives no sample size or how the range was derived. Changed plans are a step from benefit: no yield, income or loss figures yet. Reported by the ministry running the pilot.",
+  "in_detail": "The ministry described the Kharif 2025 pilot in a written reply in the Rajya Sabha. The blended model used NeuralGCM, ECMWF's AIFS and 125 years of IMD rainfall data, with messages sent in Hindi, Odia, Marathi, Bangla and Punjabi through the M-Kisan portal.",
+  "sources": [
+    {
+      "title": "AI initiatives in agriculture, Rajya Sabha reply (Press Information Bureau, Ministry of Agriculture)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2199569",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2025-09-15-india-ai-monsoon-forecasts-38-million"
+}

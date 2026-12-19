@@ -1,0 +1,245 @@
+{
+ "date": "2026-12-19",
+ "model": "claude-opus-5-5",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2024-energy-1",
+   "query": "AI energy grid utility results October November 2024 measured savings",
+   "results": 15
+  },
+  {
+   "id": "bf-2024-energy-2",
+   "query": "AI building HVAC energy savings verified case study December 2024 percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-energy-3",
+   "query": "machine learning battery OR solar OR wind operations results 2024 Q4 output increased measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-energy-4",
+   "query": "AI grid OR building energy savings measured results July 2024 OR September 2024 utility pilot percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-energy-5",
+   "query": "AI wind OR solar forecasting OR battery dispatch results 2024 measured savings operator August 2024 announced percent improvement",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-energy-6",
+   "query": "AI data center cooling OR industrial energy savings verified results 2024 July case study percent reduction",
+   "results": 20
+  },
+  {
+   "id": "bf-2024-energy-7",
+   "query": "AI building energy OR HVAC savings measured 2024 May June results school OR office percent",
+   "results": 16
+  },
+  {
+   "id": "bf-2024-energy-8",
+   "query": "AI grid operator OR utility results April 2024 forecasting OR outage OR renewable integration measured savings",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-energy-9",
+   "query": "AI data center OR industrial energy use cut results 2024 spring measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-energy-10",
+   "query": "AI energy savings results January February March 2024 buildings OR grid OR industry measured",
+   "results": 16
+  },
+  {
+   "id": "bf-2024-energy-11",
+   "query": "AI wind farm OR solar OR battery optimization results early 2024 measured output increase operator",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-energy-12",
+   "query": "AI HVAC OR building controls energy savings case study February 2024 percent verified",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "AI-powered HVAC in educational buildings (Schneider Electric SRI)",
+   "url": "https://www.se.com/ww/en/insights/sustainability/sustainability-research-institute/ai-powered-hvac-in-educational-buildings",
+   "date": "2024-12-02",
+   "outcome": "entry",
+   "entry_id": "2024-12-02-ai-hvac-87-school-buildings",
+   "found_by": [
+    "bf-2024-energy-2"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Erna Fastigheter AI-powered HVAC optimization (Siemens)",
+   "url": "https://www.siemens.com/en-us/content/erna-fastigheter-ai-powered-hvac-optimization/",
+   "date": "",
+   "outcome": "skipped",
+   "reason": "Vendor case study with no date at all; 6.4% cost saving over eight months.",
+   "found_by": [
+    "bf-2024-energy-2"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Utility avoids 2K+ incident escalations with intelligent grid monitoring (C3 AI)",
+   "url": "https://c3.ai/customers/utility-avoids-2k-incident-escalations-with-intelligent-grid-monitoring",
+   "date": "2026",
+   "outcome": "lead",
+   "reason": "Vendor case study, likely April 2026 from the PDF name; 3.3 TWh voltage savings with no baseline. Confirm date before writing.",
+   "found_by": [
+    "bf-2024-energy-1"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "AI to reduce building energy use: pilot program update (MIT)",
+   "url": "https://sustainability.mit.edu/article/ai-reduce-building-energy-use-pilot-program-update-and-next-steps",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-03-12-mit-ai-building-energy-pilot.",
+   "found_by": [
+    "bf-2024-energy-4"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "NextEra, Santee Cooper point to real dollar savings from AI deployments (POWER)",
+   "url": "https://www.powermag.com/nextera-santee-cooper-point-to-real-dollar-savings-from-ai-deployments/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already considered; NextEra on the site as 2026-09-02-nextera-grid-composer-savings.",
+   "found_by": [
+    "bf-2024-energy-5"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Siemens saves Novva data centers over 2M kWh annually",
+   "url": "https://news.siemens.com/en-us/siemens-saves-novva-data-centers-over-2m-kwh-annually",
+   "date": "2024-07-22",
+   "outcome": "skipped",
+   "reason": "Opened: controller and sequence upgrades; the page does not say AI was used in the project.",
+   "found_by": [
+    "bf-2024-energy-6"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "AI-powered solar forecasting helps UK grid operator reduce balancing costs (pv magazine)",
+   "url": "https://www.pv-magazine.com/2025/11/07/ai-powered-solar-forecasting-helps-uk-grid-operator-reduce-balancing-costs/",
+   "date": "2025-11-07",
+   "outcome": "skipped",
+   "reason": "Outside this window (November 2025); not opened here.",
+   "found_by": [
+    "bf-2024-energy-5"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "BrainBox AI automated emissions reduction success in Loyola University building",
+   "url": "https://brainboxai.com/en/articles/brainbox-ai-automated-emissions-reduction-success-in-loyola-university-building-in-chicago",
+   "date": "2024-05-08",
+   "outcome": "entry",
+   "entry_id": "2024-05-08-brainbox-ai-loyola-hvac-emissions",
+   "found_by": [
+    "bf-2024-energy-7"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "AI-powered HVAC in educational buildings (Schneider Electric Sustainability Research Institute)",
+   "url": "https://www.se.com/ww/en/insights/sustainability/sustainability-research-institute/ai-powered-hvac-in-educational-buildings",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2024-12-02-ai-hvac-87-school-buildings.",
+   "found_by": [
+    "bf-2024-energy-7"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "AI and the future of the US electric grid (RAND)",
+   "url": "https://www.rand.org/pubs/articles/2025/ai-and-the-future-of-the-us-electric-grid.html",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Policy overview; no measured result.",
+   "found_by": [
+    "bf-2024-energy-8"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "DOE AI executive order report on the grid (April 2024)",
+   "url": "https://www.energy.gov/sites/default/files/2024-04/AI EO Report Section 5.2g%28i%29_043024.pdf",
+   "date": "2024-04-30",
+   "outcome": "skipped",
+   "reason": "Report on opportunities; no measured result.",
+   "found_by": [
+    "bf-2024-energy-8"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "US data center energy usage report (LBNL)",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2024-12/us_data_center_energy_usage_report_lbnl-2001637.pdf",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "About data centers' own energy demand, not a result from AI.",
+   "found_by": [
+    "bf-2024-energy-9"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "These startups are using AI to cut energy waste from buildings (Canary Media)",
+   "url": "https://canarymedia.com/articles/energy-efficiency/these-startups-are-using-ai-to-cut-energy-waste-from-buildings",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Overview article; not opened.",
+   "found_by": [
+    "bf-2024-energy-10"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "NREL artificial intelligence work reveals benefits to wind industry",
+   "url": "https://www.nrel.gov/news/program/2024/nrel-artificial-intelligence-work-reveals-benefits-to-wind-industry",
+   "date": "2024",
+   "outcome": "lead",
+   "reason": "Not opened. Left as a lead.",
+   "found_by": [
+    "bf-2024-energy-11"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "How companies are gaining up to 7% more output from renewable assets with AI (AVEVA)",
+   "url": "https://www.aveva.com/en/perspectives/blog/how-companies-are-gaining-more-output-from-their-renewable-assets-with-ai-powered-analytics/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Vendor blog with an 'up to' figure; not opened.",
+   "found_by": [
+    "bf-2024-energy-11"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Erna Fastigheter AI-powered HVAC optimization (Siemens)",
+   "url": "https://www.siemens.com/en-gb/content/erna-fastigheter-ai-powered-hvac-optimization/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Opened: 6.4% average monthly energy cost savings over eight months and comfort up from 53% to 81% of the time; page undated. Left as a lead until a date is found.",
+   "found_by": [
+    "bf-2024-energy-12"
+   ],
+   "category": "energy"
+  }
+ ]
+}

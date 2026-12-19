@@ -1,0 +1,6 @@
+{
+  "id": "dwp-universal-credit-advances-model",
+  "name": "DWP Universal Credit Advances model",
+  "description": "A machine learning model that scores requests for Universal Credit advance payments for fraud risk and sends high-risk ones to a human caseworker.",
+  "status": "active"
+}

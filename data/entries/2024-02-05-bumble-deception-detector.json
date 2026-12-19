@@ -1,0 +1,37 @@
+{
+  "id": "2024-02-05-bumble-deception-detector",
+  "date": "2024-02-05",
+  "added": "2026-12-19",
+  "title": "AI cut user reports of scam and fake accounts by 45% in testing: Bumble",
+  "project": "bumble-deception-detector",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "User reports of fake and scam accounts fell 45% in two months",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Bumble, the dating app company, which built and runs the Deception Detector model.",
+  "in_short": "Bumble added an AI tool that spots and blocks fake, spam and scam profiles. In its first two months of testing, members reported such accounts much less often.",
+  "impact": "Bumble says that in testing the tool automatically blocked 95% of accounts identified as spam or scam, and that user reports of spam, scams and fake accounts fell by 45% within the first two months, as reported by TechCrunch. Bumble's own page repeats the 95% figure.",
+  "caveats": "Bumble's own figures, with no published method, sample or starting level, and no comparison group; under two months of data, so chance or other changes could explain part of the fall. Fewer user reports is a step from the benefit: it was not shown how many members were actually spared scams or losses. The 95% figure counts blocked accounts among those already identified, with nothing to compare it with.",
+  "in_detail": "Deception Detector is a machine learning model that flags likely spam, scam and fake profiles, blocking most automatically and routing others to verification, with human moderators in support. The reported fall in member reports is a before-and-after comparison over the first two months of testing. No independent evaluation or methodology has been published.",
+  "sources": [
+    {
+      "title": "Bumble's AI-powered Deception Detector weeds out spam, scam, and fake profiles (Bumble)",
+      "url": "https://bumble.com/the-buzz/bumble-deception-detector",
+      "kind": "primary"
+    },
+    {
+      "title": "Bumble's new AI tool identifies and blocks scam accounts and fake profiles (TechCrunch)",
+      "url": "https://techcrunch.com/2024/02/05/bumbles-new-ai-tool-identifies-and-blocks-scam-accounts-and-fake-profiles",
+      "kind": "independent"
+    }
+  ]
+}

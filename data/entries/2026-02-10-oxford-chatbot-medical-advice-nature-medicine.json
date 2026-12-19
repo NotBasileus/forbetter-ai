@@ -1,0 +1,38 @@
+{
+  "id": "2026-02-10-oxford-chatbot-medical-advice-nature-medicine",
+  "date": "2026-02-10",
+  "added": "2026-12-18",
+  "title": "Peer review confirms chatbots did not improve public health decisions: Oxford study",
+  "project": "oxford-chatbot-medical-advice-trial",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a preprint result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "setback",
+  "who": "Researchers led by the Oxford Internet Institute at the University of Oxford, testing GPT-4o, Llama 3 and Command R+.",
+  "in_short": "The Oxford trial that found chatbots did not help members of the public make better medical decisions has been published in Nature Medicine, with the same figures.",
+  "impact": "The published trial of 1,298 people in Britain reports the same figures: the models alone identified conditions in 94.9% of cases, but people using them did so in under 34.5%, and chose the right next step in under 44.2%, no better than controls (Reuters, on the Nature Medicine paper).",
+  "caveats": "Doctor-written scenarios rather than real symptoms, and three models; newer ones may differ. The control group used its own choice of sources.",
+  "in_detail": "Published as \"Clinical knowledge in LLMs does not translate to human interactions\". The randomised design compared GPT-4o, Llama 3 and Command R+ with conventional sources across ten scenarios.",
+  "sources": [
+    {
+      "title": "New study warns of risks in AI chatbots giving medical advice (University of Oxford)",
+      "url": "https://www.ox.ac.uk/news/2026-02-10-new-study-warns-risks-ai-chatbots-giving-medical-advice",
+      "kind": "primary"
+    },
+    {
+      "title": "Oxford study shows AI no better than other methods for patients seeking medical advice (Reuters, via The Express Tribune)",
+      "url": "https://tribune.com.pk/story/2591745/oxford-study-shows-ai-no-better-than-other-methods-for-patients-seeking-medical-advice",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2025-04-26-oxford-chatbot-medical-advice-preprint"
+}

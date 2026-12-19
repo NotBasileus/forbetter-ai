@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-07-phase3-trial-outcome-forecast",
+  "date": "2026-12-07",
+  "added": "2026-12-19",
+  "title": "AI called 93% of past phase 3 drug trial results: Xuanwu and Pengcheng",
+  "project": "xuanwu-phase3-trial-forecast",
+  "category": "health",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "hospital",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "significance_reason": "93% accurate against 79% for always guessing success",
+  "who": "Clinicians at Xuanwu Hospital in Beijing with modellers at Pengcheng Laboratory, published in The Innovation.",
+  "in_short": "A system that reads a drug trial's plan and the evidence behind it guessed correctly in most cases whether the trial would work. It was tested on trials that had already finished, not on new ones.",
+  "impact": "On 150 phase 3 trials published after March 2024 in NEJM, The Lancet, JAMA and The BMJ, the system called the main result correctly 93.33% of the time, with recall 96.64% and specificity 80.65%. Always predicting success would have been right 79.33% of the time, since 119 of the 150 trials succeeded. On a public trial registry benchmark it ranked trials better than an earlier model but trailed it on one accuracy measure (F1 0.818 against 0.856).",
+  "caveats": "Tested only on trials that had already reported, so it was never used to forecast a live trial. The team that built it reported the figures, though the paper was peer reviewed. It beat a naive always-success guess but did not clearly beat the existing model on the public benchmark. The authors say it is for assessing risk before a trial starts, not for regulatory decisions or individual patients.",
+  "in_detail": "The system structures a trial protocol and the pre-publication evidence with a language model, then forecasts the primary endpoint using simulated patients and mechanism-based modelling. It was fitted on 350 trials published before 1 March 2024 and tested on the 150 published afterwards, with balanced accuracy 88.64% and a Matthews correlation of 0.79; a bootstrap put accuracy between 89.33% and 96.67%. The benefit claimed is avoiding trials likely to fail, which would spare patients from joining them, but that was not measured.",
+  "sources": [
+    {
+      "title": "An AI that reads a trial's protocol and prior evidence called 93% of phase 3 outcomes correctly (The Innovation, release)",
+      "url": "https://www.eurekalert.org/news-releases/1154945",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-23-ingolstadt-residence-permit-ai-test",
+  "date": "2026-11-23",
+  "added": "2026-12-19",
+  "title": "AI checks residence permit papers with 91.85% data accuracy in early test: Ingolstadt",
+  "project": "ingolstadt-residence-permit-ai",
+  "category": "public-services",
+  "regions": [
+    "Germany"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy given with no comparison",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The Office for Foreigners and Migration of the City of Ingolstadt, Germany, reported by Kommunal.",
+  "in_short": "Ingolstadt's immigration office tested an AI tool that checks residence permit applications for missing papers. In early tests it read most details correctly; a trial in daily work is only starting.",
+  "impact": "In tests, the tool recognised data with an accuracy of 91.85% and sorted documents into the right type 98% of the time, according to the city's IT and organisation official. Caseworkers estimate it could save about 20% of their checking time; this is an estimate, not a measurement.",
+  "caveats": "Figures come from the city, with no description of how many documents were tested or how accuracy was measured, and no comparison with manual checks. The practice trial was only beginning. Waiting times for applicants were not measured.",
+  "in_detail": "The tool checks applications for temporary residence titles for completeness before caseworkers review them. The supplier is not named. The reported figures are from initial testing, before use on live caseloads.",
+  "sources": [
+    {
+      "title": "Wenn KI zum Sachbearbeiter wird (Kommunal, in German)",
+      "url": "https://kommunal.de/wenn-ki-zum-sachbearbeiter-wird-kommunen",
+      "kind": "independent"
+    }
+  ]
+}

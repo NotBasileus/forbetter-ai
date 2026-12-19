@@ -1,0 +1,38 @@
+{
+  "id": "2026-04-16-feedbackwriter-chi-2026",
+  "date": "2026-04-16",
+  "added": "2026-12-19",
+  "title": "Peer review confirms AI feedback helped revisions, not test scores: FeedbackWriter",
+  "project": "feedbackwriter",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Researchers at the University of Michigan, presenting at the ACM CHI conference.",
+  "in_short": "The Michigan trial of AI-suggested essay feedback passed peer review and was presented at a major computing conference. Revisions improved, but the trial found no gain on a later knowledge test.",
+  "impact": "The university reports that revisions after AI-mediated feedback were of higher quality, roughly moving a student from the 50th to the 70th percentile. Teaching assistants agreed with about 88% of the AI's rubric judgments and edited the other 12% (Michigan Engineering news).",
+  "caveats": "Same trial of 354 students as the February preprint, by the tool's builders. The release does not mention the knowledge test, on which the paper found no difference between groups. Time saved for teaching assistants was not measured; the paper found grading took about as long.",
+  "in_detail": "Presented at the ACM Conference on Human Factors in Computing Systems (CHI 2026). Each student received both handwritten and AI-mediated feedback across two essay assignments in an introductory economics course with 11 teaching assistants.",
+  "updates": "2026-02-18-feedbackwriter-randomized-trial",
+  "sources": [
+    {
+      "title": "AI helps instructors give better feedback but can't replace them (Michigan Engineering News)",
+      "url": "https://news.engin.umich.edu/2026/04/ai-helps-instructors-give-better-feedback-but-cant-replace-them/",
+      "kind": "primary"
+    },
+    {
+      "title": "AI helps instructors give better feedback but can't replace them (Newswise)",
+      "url": "https://www.newswise.com/articles/ai-helps-instructors-give-better-feedback-but-can-t-replace-them",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2025-03-11-whoi-reef-fish-call-detection",
+  "date": "2025-03-11",
+  "added": "2026-12-19",
+  "title": "AI matches experts at spotting reef fish calls, over 25 times faster: WHOI",
+  "project": "whoi-reef-fish-call-detector",
+  "category": "nature",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Expert-level accuracy, more than 25 times faster than people",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at Woods Hole Oceanographic Institution.",
+  "in_short": "On coral reef recordings, an AI model found fish calls about as well as human experts and did it far faster.",
+  "impact": "Per the Woods Hole release on the JASA paper, the neural network matched the accuracy of human experts at identifying acoustic patterns on a reef and ran more than 25 times faster. The release gives no other performance figures.",
+  "caveats": "Tested on recordings already collected, not in routine monitoring. The release gives no accuracy figures or details of the reefs and sample size. Speed is rated as efficiency.",
+  "in_detail": "The team trained a convolutional neural network to detect fish calls in coral reef soundscape recordings without human review of the audio. Its output was compared with expert annotation. Published in the Journal of the Acoustical Society of America.",
+  "sources": [
+    {
+      "title": "Fishial recognition (Woods Hole Oceanographic Institution)",
+      "url": "https://www.whoi.edu/press-room/news-release/fishial-recognition",
+      "kind": "primary"
+    }
+  ]
+}

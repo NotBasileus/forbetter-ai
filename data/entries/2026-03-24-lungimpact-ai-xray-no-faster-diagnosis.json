@@ -1,0 +1,33 @@
+{
+  "id": "2026-03-24-lungimpact-ai-xray-no-faster-diagnosis",
+  "date": "2026-03-24",
+  "added": "2026-12-18",
+  "title": "AI flagging of chest X-rays did not speed lung cancer diagnosis: LungIMPACT trial",
+  "project": "lungimpact-trial",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "hospital",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "No change in time to diagnosis, which AI triage is used to shorten",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "setback",
+  "who": "University College London Hospitals, UCL and the University of Nottingham, with five NHS sites in England.",
+  "in_short": "In a large NHS trial, AI that flagged worrying chest X-rays got them reported faster, but people with lung cancer were not diagnosed any sooner, because later steps in the pathway did not change.",
+  "impact": "Across 93,326 chest X-rays and 558 lung cancer diagnoses, median time from X-ray to diagnosis was 44 days with AI prioritisation and 46 days without, not a significant difference. Median time to a radiologist report fell from 47 to 34 hours. Time to CT was 53 days in both groups (UCLH, on the Nature Medicine paper).",
+  "caveats": "The trial tested prioritisation only, without changing the rest of the care pathway, so faster CT or clinic slots might change the result. The AI tool is not named in the release. Five sites in England.",
+  "in_detail": "A randomised trial in which AI flagged abnormal chest X-rays for priority radiologist review. Referral rates, treatment start times and cancer stage were similar between groups. Only 477 CT scans happened within the national 72-hour optimal pathway window, pointing to bottlenecks after reporting.",
+  "sources": [
+    {
+      "title": "AI-driven technology does not speed lung cancer diagnosis (UCLH)",
+      "url": "https://www.uclh.nhs.uk/news/ai-driven-technology-does-not-speed-lung-cancer-diagnosis",
+      "kind": "primary"
+    }
+  ]
+}

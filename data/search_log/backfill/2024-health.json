@@ -1,0 +1,312 @@
+{
+ "date": "2026-12-19",
+ "model": "claude-opus-5-5",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2024-health-1",
+   "query": "AI randomized trial results October 2024 patients published diagnosis OR screening",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-2",
+   "query": "GPT-4 diagnostic reasoning randomized trial physicians JAMA Network Open October 2024",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-3",
+   "query": "AI health deployment results December 2024 hospital OR NHS measured patients faster",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-4",
+   "query": "AI mammography OR cancer screening study results August 2024 detection rate real-world",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-5",
+   "query": "AI clinical deployment results September 2024 hospital mortality OR sepsis OR deterioration study",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-6",
+   "query": "AI tuberculosis OR malaria OR eye screening low-income results July 2024 study detection",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-7",
+   "query": "\"Reader bias in breast cancer screening related to cancer prevalence and artificial intelligence decision support\" European Radiology",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-8",
+   "query": "AI health study results May 2024 randomized trial OR real-world deployment patients outcomes",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-9",
+   "query": "AI scribe OR ambient documentation study results June 2024 clinicians time saved burnout",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-10",
+   "query": "AI screening cancer OR diabetic retinopathy OR tuberculosis results April 2024 study detection rate",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-11",
+   "query": "AI-enabled electrocardiography alert all-cause mortality pragmatic randomized trial Nature Medicine Tri-Service General Hospital 31%",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-12",
+   "query": "AI health study results January OR February OR March 2024 randomized OR deployment patients outcomes published",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-13",
+   "query": "AI mammography OR screening study results published March 2024 cancer detection rate increase",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-14",
+   "query": "AI tool hospital study February 2024 reduced time OR deaths OR readmissions results journal",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Large Language Model Influence on Diagnostic Reasoning: RCT (JAMA Network Open)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11519755/",
+   "date": "2024-10-28",
+   "outcome": "entry",
+   "entry_id": "2024-10-28-gpt4-diagnostic-reasoning-jama",
+   "found_by": [
+    "bf-2024-health-2"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Influence of a Large Language Model on Diagnostic Reasoning (medRxiv preprint, cited in the JAMA paper)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11519755/",
+   "date": "2024-03-14",
+   "outcome": "entry",
+   "entry_id": "2024-03-14-gpt4-diagnostic-reasoning-preprint",
+   "found_by": [
+    "bf-2024-health-2"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI-driven technology does not speed lung cancer diagnosis (UCLH)",
+   "url": "https://www.uclh.nhs.uk/news/ai-driven-technology-does-not-speed-lung-cancer-diagnosis",
+   "date": "2026-03-24",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-03-24-lungimpact-ai-xray-no-faster-diagnosis.",
+   "found_by": [
+    "bf-2024-health-1"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "GOSH-led trial of AI scribe technology (TORTUS)",
+   "url": "https://www.gosh.nhs.uk/news/researchgosh-led-trial-of-ai-scribe-technology-shows-transformative-benefits-for-patients-and-clinicians-across-london/",
+   "date": "2025-09-04",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-09-04-tortus-ai-scribe-london-trial.",
+   "found_by": [
+    "bf-2024-health-3"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI improves breast cancer detection but requires careful monitoring (AJMC)",
+   "url": "https://www.ajmc.com/view/ai-improves-breast-cancer-detection-but-requires-careful-monitoring",
+   "date": "2024-01-02",
+   "outcome": "entry",
+   "entry_id": "2024-01-02-lunit-mammography-reader-bias-study",
+   "found_by": [
+    "bf-2024-health-4",
+    "bf-2024-health-7"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "CHARTWatch AI tool reduces risk of unanticipated death by 26% (Unity Health Toronto)",
+   "url": "https://unityhealth.to/2024/09/ai-tool-study/",
+   "date": "2024-09-16",
+   "outcome": "entry",
+   "entry_id": "2024-09-16-chartwatch-unanticipated-deaths",
+   "found_by": [
+    "bf-2024-health-5"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI helps doctors detect more breast cancer in the largest real-world study (Science News)",
+   "url": "https://www.sciencenews.org/article/ai-breast-cancer-screening",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; likely the PRAIM study from January 2025. Left as a lead for checking against the site.",
+   "found_by": [
+    "bf-2024-health-4"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Study: AI surveillance tool helps predict sepsis, saves lives (UC San Diego)",
+   "url": "https://today.ucsd.edu/story/study-ai-surveillance-tool-successfully-helps-to-predict-sepsis-saves-lives",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; a January 2024 result, left for the Q1 2024 window.",
+   "found_by": [
+    "bf-2024-health-5"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Prospective multi-site validation of AI to detect tuberculosis (Google Research)",
+   "url": "https://research.google/pubs/prospective-multi-site-validation-of-ai-to-detect-tuberculosis-and-chest-x-ray-abnormalities/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; date unclear. Left as a lead.",
+   "found_by": [
+    "bf-2024-health-6"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Randomised controlled trials evaluating AI in clinical practice: a scoping review (Lancet Digital Health)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11068159/",
+   "date": "2024-05-03",
+   "outcome": "skipped",
+   "reason": "Opened: a review of earlier trials, not a new result.",
+   "found_by": [
+    "bf-2024-health-8"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Can EKGs read by AI save lives? (American Heart Association News)",
+   "url": "https://heart.org/en/news/2023/11/06/can-ekgs-read-by-ai-save-lives-its-possible-researchers-say",
+   "date": "2023-11-06",
+   "outcome": "entry",
+   "entry_id": "2023-11-06-ai-ecg-alert-trial-aha",
+   "found_by": [
+    "bf-2024-health-11"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI-enabled ECG system significantly reduces hospital mortality rates (News-Medical)",
+   "url": "https://www.news-medical.net/news/20240430/AI-enabled-ECG-system-significantly-reduces-hospital-mortality-rates-by-identifying-at-risk-patients.aspx",
+   "date": "2024-04-30",
+   "outcome": "entry",
+   "entry_id": "2024-04-30-ai-ecg-alert-trial-nature-medicine",
+   "found_by": [
+    "bf-2024-health-8",
+    "bf-2024-health-11"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Ambient AI scribes: physician burnout and perspectives on usability (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39657021/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened (PubMed often blocks); likely late 2024. Left as a lead.",
+   "found_by": [
+    "bf-2024-health-9"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Evaluation of an ambient AI documentation platform for clinicians (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40314951/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; likely 2025. Left as a lead.",
+   "found_by": [
+    "bf-2024-health-9"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI chest X-ray screening can outperform human readers in the Philippines (Qure.ai)",
+   "url": "https://qure.ai/evidence/AI%20chest%20X-ray%20screening%20can%20outperform%20human%20readers%20in%20the%20Philippines",
+   "date": "2024-02-01",
+   "outcome": "entry",
+   "entry_id": "2024-02-01-qure-ai-tb-screening-philippines",
+   "found_by": [
+    "bf-2024-health-10"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "How AI supports early disease detection in India (Google)",
+   "url": "https://blog.google/technology/health/google-ai-india-early-disease-detection/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; date unclear. Left as a lead.",
+   "found_by": [
+    "bf-2024-health-10"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "GPT-4 advice and physician chest-pain decisions (medRxiv preprint; Stanford HAI coverage)",
+   "url": "https://www.medrxiv.org/content/10.1101/2023.11.24.23298844v1",
+   "date": "2023-11-27",
+   "outcome": "skipped",
+   "reason": "Opened the HAI article and medRxiv abstract: 'significant improvement' with no figures; bare claim.",
+   "found_by": [
+    "bf-2024-health-12"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI successfully helps detecting more breast cancers around Danish capital",
+   "url": "https://di.ku.dk/english/news/2024/ai-successfully-helps-detecting-more-breast-cancers-around-danish-capital",
+   "date": "2024-06-04",
+   "outcome": "entry",
+   "entry_id": "2024-06-04-denmark-ai-breast-screening-radiology",
+   "found_by": [
+    "bf-2024-health-13"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "ChartWatch AI tool reduces unanticipated deaths",
+   "url": "https://www.utoronto.ca/news/ai-tool-reduces-risk-unexpected-hospital-deaths-26-cent-study",
+   "date": "2024-09-16",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2024-09-16-chartwatch-unanticipated-deaths.",
+   "found_by": [
+    "bf-2024-health-14"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Nurses and AI collaborate to save lives (CONCERN)",
+   "url": "https://www.cuimc.columbia.edu/news/nurses-and-ai-collaborate-save-lives",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2024-06-04-concern-ews-trial-preprint and its Nature Medicine follow-up.",
+   "found_by": [
+    "bf-2024-health-14"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "RWJBarnabas and Rutgers AI tool detects patients at risk earlier",
+   "url": "https://www.rutgers.edu/news/rwjbarnabas-health-and-rutgers-researchers-find-ai-tool-helps-detect-patients-risk-earlier",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-07-28-rwjbarnabas-deterioration-alerts-mortality.",
+   "found_by": [
+    "bf-2024-health-14"
+   ],
+   "category": "health"
+  }
+ ]
+}

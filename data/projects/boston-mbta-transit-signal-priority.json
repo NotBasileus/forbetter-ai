@@ -1,0 +1,6 @@
+{
+  "id": "boston-mbta-transit-signal-priority",
+  "name": "MBTA and Boston transit signal priority",
+  "description": "Signal priority for MBTA buses on Boston streets, using machine-learning predictions of bus arrivals to hold green lights.",
+  "status": "active"
+}

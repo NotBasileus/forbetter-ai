@@ -1,0 +1,371 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2025-public-services-1",
+   "query": "AI government service December 2025 evaluation results benefits claims processing time citizens",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-public-services-2",
+   "query": "AI public sector chatbot November 2025 results calls handled wait times council OR ministry",
+   "results": 16
+  },
+  {
+   "id": "bf-2025-public-services-3",
+   "query": "AI tax OR welfare agency October 2025 audit report results errors fraud detected public",
+   "results": 19
+  },
+  {
+   "id": "bf-2025-public-services-4",
+   "query": "government AI tool September 2025 results caseworkers OR benefits OR courts time saved evaluation",
+   "results": 19
+  },
+  {
+   "id": "bf-2025-public-services-5",
+   "query": "AI public services July 2025 council OR agency chatbot results calls OR backlog reduced",
+   "results": 19
+  },
+  {
+   "id": "bf-2025-public-services-6",
+   "query": "AI helped people get benefits or court cases faster August 2025 results",
+   "results": 17
+  },
+  {
+   "id": "bf-2025-public-services-7",
+   "query": "government AI chatbot or assistant results 2025 May caseworkers time saved evaluation",
+   "results": 17
+  },
+  {
+   "id": "bf-2025-public-services-8",
+   "query": "AI benefits or tax agency pilot results June 2025 processing time reduced",
+   "results": 18
+  },
+  {
+   "id": "bf-2025-public-services-9",
+   "query": "UK civil service AI tool trial results 2025 April Humphrey OR Copilot OR Consult",
+   "results": 19
+  },
+  {
+   "id": "bf-2025-public-services-10",
+   "query": "government AI chatbot public service results January 2025 citizens questions answered evaluation",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-public-services-11",
+   "query": "AI court OR legal aid OR immigration processing results February 2025 backlog reduced",
+   "results": 17
+  },
+  {
+   "id": "bf-2025-public-services-12",
+   "query": "AI social services OR benefits fraud OR eligibility tool audit findings March 2025",
+   "results": 19
+  }
+ ],
+ "items": [
+  {
+   "title": "Mejoras en educación, salud y pensiones a partir de IA: los casos de éxito (Hacienda)",
+   "url": "https://www.hacienda.cl/noticias-y-eventos/noticias/mejoras-en-educacion-salud-y-pensiones-a-partir-de-ia-los-casos-de-exito",
+   "date": "2025-07-25",
+   "outcome": "entry",
+   "entry_id": "2025-07-25-chile-ips-unclaimed-pensions",
+   "found_by": [
+    "lead"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Coelemu school conflict prediction model (same Hacienda page)",
+   "url": "https://www.hacienda.cl/noticias-y-eventos/noticias/mejoras-en-educacion-salud-y-pensiones-a-partir-de-ia-los-casos-de-exito",
+   "date": "2025-07-25",
+   "outcome": "skipped",
+   "reason": "A one-line seminar claim of 60% fewer major conflicts, with no counts or period, and accuracy resting on four conflicts; treated as a bare assertion.",
+   "found_by": [
+    "lead"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Temuco municipal AI phone line (same Hacienda page)",
+   "url": "https://www.hacienda.cl/noticias-y-eventos/noticias/mejoras-en-educacion-salud-y-pensiones-a-partir-de-ia-los-casos-de-exito",
+   "date": "2025-07-25",
+   "outcome": "skipped",
+   "reason": "Only an expected call volume; no result.",
+   "found_by": [
+    "lead"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Evaluating Generative AI in Benefits Administration: A Demonstration Project (Stanford, CDLE)",
+   "url": "https://tobin.yale.edu/sites/default/files/2026-01/CDLE_AI_Jan13_2026.pdf",
+   "date": "2026-01-13",
+   "outcome": "entry",
+   "entry_id": "2026-01-13-colorado-ui-ai-questions-trial",
+   "found_by": [
+    "bf-2025-public-services-1"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "AI Answers: an enterprise-scale trial for Canada.ca (Canadian Digital Service)",
+   "url": "https://digital.canada.ca/2025/12/17/ai-answers-enterprise-scale-trial-for-canada.ca/",
+   "date": "2025-12-17",
+   "outcome": "entry",
+   "entry_id": "2025-12-17-canada-ai-answers-trial",
+   "found_by": [
+    "bf-2025-public-services-2"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Deloitte to partially refund Australian government after AI errors in a report (Fortune)",
+   "url": "https://fortune.com/2025/10/07/deloitte-ai-australia-government-report-hallucinations-technology-290000-refund/",
+   "date": "2025-10-07",
+   "outcome": "skipped",
+   "reason": "Not opened; errors in a consultancy report, not a result of an AI tool meant to help the public.",
+   "found_by": [
+    "bf-2025-public-services-3"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "NAO: Tackling benefit overpayments due to fraud and error",
+   "url": "https://www.nao.org.uk/reports/tackling-benefit-overpayments-due-to-fraud-and-error/",
+   "date": "2025-10-22",
+   "outcome": "skipped",
+   "reason": "Mentions data analytics with no figures for any AI tool. The linked July 2025 NAO report on data analytics is a lead for the Q3 2025 cell.",
+   "found_by": [
+    "bf-2025-public-services-3"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Westminster City Council AI resident service (Microsoft UK Stories)",
+   "url": "https://ukstories.microsoft.com/features/how-ai-is-helping-westminster-city-council-offer-better-service-to-residents/",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; vendor story. Check date and figures.",
+   "found_by": [
+    "bf-2025-public-services-2"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Ground-breaking use of AI saves taxpayers money (GOV.UK, Consult)",
+   "url": "https://www.gov.uk/government/news/ground-breaking-use-of-ai-saves-taxpayers-money-and-delivers-greater-government-efficiency",
+   "date": "2025-10-16",
+   "outcome": "entry",
+   "entry_id": "2025-10-16-consult-water-commission-responses",
+   "found_by": [
+    "bf-2025-public-services-4"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Council's digital helper Darcie gets next-generation upgrade (Derby City Council)",
+   "url": "https://derby.gov.uk/news/2025/may/councils-digital-helper-darcie-gets-next-generation-upgrade-for-phone-calls",
+   "date": "2025-05-22",
+   "outcome": "entry",
+   "entry_id": "2025-05-22-derby-darcie-phone-upgrade",
+   "found_by": [
+    "bf-2025-public-services-5"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "AI experiments see Humphrey help town halls (GOV.UK, Minute)",
+   "url": "https://www.gov.uk/government/news/ai-experiments-see-humphrey-help-townhalls-cut-costs-and-improve-services",
+   "date": "2025-05-23",
+   "outcome": "entry",
+   "entry_id": "2025-05-23-humphrey-minute-council-trial",
+   "found_by": [
+    "bf-2025-public-services-5",
+    "lead"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Cross-government Copilot trial and DWP Copilot evaluation (GOV.UK)",
+   "url": "https://www.gov.uk/government/news/landmark-government-trial-shows-ai-could-save-civil-servants-nearly-2-weeks-a-year",
+   "date": "2025",
+   "outcome": "skipped",
+   "reason": "General business tools; the sources describe staff time only, not a benefit to the public.",
+   "found_by": [
+    "bf-2025-public-services-4"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Bradford Council AI digital assistants at the adult social care front door (LGA)",
+   "url": "https://www.local.gov.uk/case-studies/bradford-council-supporting-asc-front-door-ai-digital-assistants",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; check date and figures.",
+   "found_by": [
+    "bf-2025-public-services-5"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "AI and VA disability claims (The War Horse)",
+   "url": "https://thewarhorse.org/ai-veterans-affairs-disability-claims/",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; check date and measured claim-processing figures and errors.",
+   "found_by": [
+    "bf-2025-public-services-6"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "AI helping VA speed claims processing (GovExec)",
+   "url": "https://www.govexec.com/technology/2026/04/ai-helping-va-speed-claims-processing-dems-worry-about-errors/412916/",
+   "date": "2026-04",
+   "outcome": "lead",
+   "reason": "Not opened; 2026. Check figures for the 2026 public-services cell.",
+   "found_by": [
+    "bf-2025-public-services-6"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Thomson Reuters AI for Justice program year 1 impact report",
+   "url": "https://www.thomsonreuters.com/content/dam/ewp-m/documents/legal/en/pdf/other/thomsonreuters-ai-for-justice-program-year-1-impact-report.pdf",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; check date and measured results for legal aid clients.",
+   "found_by": [
+    "bf-2025-public-services-6"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Landmark government trial shows AI could save civil servants nearly 2 weeks a year (GOV.UK)",
+   "url": "https://www.gov.uk/government/news/landmark-government-trial-shows-ai-could-save-civil-servants-nearly-2-weeks-a-year",
+   "date": "2025-06-02",
+   "outcome": "entry",
+   "entry_id": "2025-06-02-uk-civil-service-copilot-experiment",
+   "found_by": [
+    "bf-2025-public-services-7",
+    "bf-2025-public-services-8",
+    "bf-2025-public-services-9"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "An Evaluation of DWP's Microsoft 365 Copilot Trial (GOV.UK)",
+   "url": "https://www.gov.uk/government/publications/an-evaluation-of-dwps-microsoft-copilot-365-trial/an-evaluation-of-dwps-microsoft-365-copilot-trial",
+   "date": "2026-01-29",
+   "outcome": "entry",
+   "entry_id": "2026-01-29-dwp-copilot-evaluation",
+   "found_by": [
+    "bf-2025-public-services-7",
+    "bf-2025-public-services-9"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Canada AI Answers enterprise-scale trial",
+   "url": "https://digital.canada.ca/2025/12/17/ai-answers-enterprise-scale-trial-for-canada.ca/",
+   "date": "2025-12-17",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-12-17-canada-ai-answers-trial.",
+   "found_by": [
+    "bf-2025-public-services-7"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "5 things we learned testing GOV.UK Chat",
+   "url": "https://insidegovuk.blog.gov.uk/2026/03/16/5-things-we-learned-testing-gov-uk-chat-an-ai-assistant-for-government",
+   "date": "2026-03-16",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-03-16-govuk-chat-pilot-findings.",
+   "found_by": [
+    "bf-2025-public-services-7"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Evaluating the impact of Microsoft Copilot in HMRC (GOV.UK)",
+   "url": "https://www.gov.uk/government/publications/evaluation-report-phase-3-trial-of-microsoft-copilot/evaluating-the-impact-of-microsoft-copilot-in-hmrc",
+   "date": "",
+   "outcome": "lead",
+   "reason": "Already in leads.json as the HMRC randomized Copilot trial (2026-07-09).",
+   "found_by": [
+    "bf-2025-public-services-8",
+    "bf-2025-public-services-9"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Australian Treasury Copilot trial evaluation",
+   "url": "https://evaluation.treasury.gov.au/sites/evaluation.treasury.gov.au/files/2025-02/evaluation-generative-artificial-intelligence-summary.pdf",
+   "date": "2025-02",
+   "outcome": "lead",
+   "reason": "Q1 2025 window; handle in the Q1 run.",
+   "found_by": [
+    "bf-2025-public-services-8"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Government-built Humphrey AI tool reviews responses to consultation (GOV.UK)",
+   "url": "https://gov.uk/government/news/government-built-humphrey-ai-tool-reviews-responses-to-consultation-for-first-time-in-bid-to-save-millions",
+   "date": "2025-05-14",
+   "outcome": "entry",
+   "found_by": [
+    "bf-2025-public-services-9"
+   ],
+   "category": "public-services",
+   "entry_id": "2025-05-14-consult-scottish-cosmetics-consultation"
+  },
+  {
+   "title": "Treasury M365 Copilot review (iTnews) and ACE evaluation summary",
+   "url": "https://evaluation.treasury.gov.au/sites/evaluation.treasury.gov.au/files/2025-02/evaluation-generative-artificial-intelligence-summary.pdf",
+   "date": "2025-02-11",
+   "outcome": "entry",
+   "entry_id": "2025-02-11-australian-treasury-copilot-evaluation",
+   "found_by": [
+    "lead"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Monthly evaluation of the generative AI chatbot (Consorci AOC)",
+   "url": "https://www.aoc.cat/en/blog/2025/avaluacio-mensual-del-xatbot-amb-ia-generativa/",
+   "date": "2025-04-25",
+   "outcome": "entry",
+   "entry_id": "2025-04-25-aoc-chatbot-monthly-evaluation",
+   "found_by": [
+    "bf-2025-public-services-10"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Using data analytics to tackle fraud and error (NAO summary)",
+   "url": "https://www.nao.org.uk/wp-content/uploads/2025/07/using-data-analytics-to-tackle-fraud-and-error-summary.pdf",
+   "date": "2025-07-09",
+   "outcome": "skipped",
+   "reason": "No named AI tool with a measured result; analytics returns not tied to machine learning.",
+   "found_by": [
+    "bf-2025-public-services-12"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Machine learning saves £4.4M in DWP fraud detection (The Register)",
+   "url": "https://www.theregister.com/2025/10/27/dwp_machine_learning_savings/",
+   "date": "2025-10-27",
+   "outcome": "lead",
+   "reason": "Page blocked; find the DWP source (annual report or fairness analysis) for the figure and date.",
+   "found_by": [
+    "bf-2025-public-services-12"
+   ],
+   "category": "public-services"
+  }
+ ]
+}

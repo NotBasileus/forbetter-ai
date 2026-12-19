@@ -1,0 +1,32 @@
+{
+  "id": "2025-12-17-canada-ai-answers-trial",
+  "date": "2025-12-17",
+  "added": "2026-12-18",
+  "title": "Government AI answer service rated 95% accurate by experts in a trial: Canada.ca",
+  "project": "canada-ai-answers",
+  "category": "public-services",
+  "regions": [
+    "Canada"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Accuracy and feedback only, with no comparison to search or phone lines",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Canadian Digital Service, with 32 federal departments.",
+  "in_short": "Canada tested an AI service that answers people's questions about government services in plain language, using only official pages. Experts judged nearly all answers correct, and about a fifth of users who gave feedback said they no longer needed to call or visit an office.",
+  "impact": "Over 19 days and 1,227 sessions, expert review of 800 questions rated answers 95% accurate in English and 94% in French. 88% of feedback was positive; 22% of respondents said they no longer needed to call or visit, and 52% said they saved time (Canadian Digital Service).",
+  "caveats": "Reported by the team that built and runs the service. Feedback came only from users who chose to respond, and the savings are their own reports, not measured call volumes. Accuracy was lower in the 19 other languages used. A short trial on one page.",
+  "in_detail": "The trial ran on the Canada.ca sign-in page in June and July 2025, with prompts tuned for 10 institutions. Answers draw only on Canada.ca, gc.ca and approved federal pages, link to next steps, and questions containing personal information are blocked. Reviewers found no harmful responses.",
+  "sources": [
+    {
+      "title": "AI Answers: an enterprise-scale trial for Canada.ca (Canadian Digital Service)",
+      "url": "https://digital.canada.ca/2025/12/17/ai-answers-enterprise-scale-trial-for-canada.ca/",
+      "kind": "primary"
+    }
+  ]
+}

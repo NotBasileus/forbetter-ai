@@ -1,0 +1,44 @@
+{
+  "id": "2026-11-21-lean-fro-certifies-riemann-proof",
+  "date": "2026-11-21",
+  "added": "2026-12-19",
+  "title": "Outside checkers confirm Claude-aided Riemann hypothesis proof: Lean FRO, Mathlib",
+  "project": "alpoge-claude-riemann-hypothesis",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "nonprofit",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "major",
+  "significance_reason": "Problem open since 1859 now has an outside-checked proof",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-11-20-alpoge-claude-riemann-lean-proof",
+  "who": "The Lean FRO and the Mathlib Initiative, with independent checks by mathematicians at MIT and elsewhere.",
+  "in_short": "A day after release, the groups behind the Lean proof checker said the Claude-aided proof of the Riemann hypothesis is correct. Several independent programs accepted it, though no person yet understands the argument.",
+  "impact": "In a joint statement on November 21, 2026 the Lean FRO and the Mathlib Initiative said they had full confidence the proof is correct: the theorem matches Mathlib's standard statement of the Riemann hypothesis, the library compiles, and it passes several independent proof checkers (TNW). MIT's Andrew Sutherland recorded all 175,187 modules compiling with zero errors and a byte-identical rebuild (TNW).",
+  "caveats": "The check is of the formal code; no one has read or explained the argument, and a distributed human audit begun in December had approved none of its 803 units by December 4. Reports differ on whether the statement also covers the generalized hypothesis for Dirichlet L-functions. No journal has reviewed it.",
+  "in_detail": "Verification covered compilation, statement matching against Mathlib's RiemannHypothesis definition, and replay by checkers written in different languages, two of which come with formal proofs of their own soundness. A separate independent build in Geneva also compiled the archive and confirmed its headline theorem has Mathlib's type and standard axioms, while flagging an unexplained trivial predicate on the proof route.",
+  "sources": [
+    {
+      "title": "Lean and Mathlib certify Alpöge's Claude-assisted Riemann hypothesis proof (TNW)",
+      "url": "https://thenextweb.com/news/lean-mathlib-certify-riemann-hypothesis-proof-alpoge-claude",
+      "kind": "independent"
+    },
+    {
+      "title": "An independent build and dependency audit of the Alpöge Lean archive for the Riemann hypothesis (arXiv 2611.37492)",
+      "url": "https://arxiv.org/abs/2611.37492",
+      "kind": "independent"
+    },
+    {
+      "title": "The Riemann Proof Atlas: organising a distributed human audit (arXiv 2612.08225)",
+      "url": "https://arxiv.org/abs/2612.08225",
+      "kind": "independent"
+    }
+  ]
+}

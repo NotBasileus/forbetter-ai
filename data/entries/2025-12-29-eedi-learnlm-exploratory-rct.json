@@ -1,0 +1,32 @@
+{
+  "id": "2025-12-29-eedi-learnlm-exploratory-rct",
+  "date": "2025-12-29",
+  "added": "2026-12-18",
+  "title": "AI tutor drafts checked by experts help pupils as much as human tutors: Eedi",
+  "project": "eedi-ai-tutor",
+  "category": "education",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "66.2% versus 60.7% success on new problems, under a tenth better",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Google's LearnLM team and Eedi, a UK maths learning platform, in five secondary schools.",
+  "in_short": "In a small classroom trial, pupils tutored in maths chats by an AI whose messages expert tutors checked did at least as well as pupils with human tutors alone. Tutors sent most AI drafts with little or no change.",
+  "impact": "Among 165 students in five UK secondary schools, students guided by LearnLM did at least as well as those with human tutors on each measured outcome. On new problems in later topics they succeeded 66.2% of the time versus 60.7%. Tutors approved 76.4% of drafts with no or minimal edits (on the arXiv preprint abstract).",
+  "caveats": "An exploratory trial of 165 students by the AI's makers, not peer reviewed. The abstract gives no confidence intervals. Expert tutors checked every message, so this is not unsupervised AI. Tutor time saved was not reported, and standardised test results were not measured here.",
+  "in_detail": "This exploratory randomized trial compared chat-based maths tutoring on Eedi in which expert tutors supervised and edited drafts from LearnLM, a model fine-tuned for teaching, with tutoring by humans alone. Tutors said in interviews that it drafted Socratic questions well. A larger trial followed in 2026.",
+  "sources": [
+    {
+      "title": "AI tutoring can safely and effectively support students: an exploratory RCT in UK classrooms (arXiv 2512.23633)",
+      "url": "https://arxiv.org/abs/2512.23633v1",
+      "kind": "primary"
+    }
+  ]
+}

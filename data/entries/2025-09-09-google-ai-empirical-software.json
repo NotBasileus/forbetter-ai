@@ -1,0 +1,32 @@
+{
+  "id": "2025-09-09-google-ai-empirical-software",
+  "date": "2025-09-09",
+  "added": "2026-12-18",
+  "title": "AI system writes research code that edges past expert methods on benchmarks: Google",
+  "project": "google-era-empirical-software",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "One task 14% above the best method; others only slightly better",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google Research.",
+  "in_short": "Google built an AI system that writes and tests thousands of versions of scientific software to find the best. In benchmark tests across several fields, its programs matched or slightly beat the best methods people had built.",
+  "impact": "On a single-cell data integration benchmark, it found 40 methods that beat top expert methods, the best by 14% overall over ComBat. It produced 14 models that beat the official CovidHub ensemble for US COVID-19 hospitalisations, and solved 17 of 19 integrals where a standard method failed; remote sensing results were slightly better than the state of the art (Google Research).",
+  "caveats": "Benchmark tests reported by the builder, not peer reviewed in the source. Most gains are small or given without figures. Better benchmark scores have not yet been shown to change research or public health decisions.",
+  "in_detail": "The system, later named Empirical Research Assistance, uses Gemini to propose ideas, write them as code and refine thousands of candidates with tree search guided by benchmark scores. Tasks included OpenProblems single-cell integration, CovidHub forecasting, DLRSD segmentation, ZAPBench neural activity and GIFT-Eval time series.",
+  "sources": [
+    {
+      "title": "Accelerating scientific discovery with AI-powered empirical software (Google Research)",
+      "url": "https://www.research.google/blog/accelerating-scientific-discovery-with-ai-powered-empirical-software",
+      "kind": "primary"
+    }
+  ]
+}

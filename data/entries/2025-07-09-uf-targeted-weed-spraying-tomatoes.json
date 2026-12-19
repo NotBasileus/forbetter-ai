@@ -1,0 +1,38 @@
+{
+  "id": "2025-07-09-uf-targeted-weed-spraying-tomatoes",
+  "date": "2025-07-09",
+  "added": "2026-12-19",
+  "title": "AI-targeted weed spraying uses 71% less herbicide on Florida tomatoes: UF/IFAS",
+  "project": "uf-ifas-plasticulture-smart-sprayer",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Herbicide cut to under a third of whole-area spraying",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2024-12-24-uf-punch-hole-smart-sprayer",
+  "who": "University of Florida IFAS Gulf Coast Research and Education Center, with partial USDA funding.",
+  "in_short": "In field trials at a Florida research centre, a sprayer used machine vision to spray only weeds and planting holes on tomato beds. It controlled weeds as well as spraying everything, with far less herbicide.",
+  "impact": "Per UF/IFAS, targeted spraying used 71% less herbicide than standard whole-area spraying and cut weed management input costs by 75%, with weed control as good as the traditional method. Trials ran at three locations at the Gulf Coast Research and Education Center.",
+  "caveats": "Trials at a university research centre, by the team that built the system; yields and fruit quality are not reported. The release links the journal paper but gives no further figures.",
+  "in_detail": "The team tested three targeted uses: spraying weeds in bare soil between raised plastic beds, spraying only into transplant holes, and treating nutsedge that pierces the plastic. Each was compared with broadcast application over the whole area. Machine vision locates the targets and triggers individual nozzles.",
+  "sources": [
+    {
+      "title": "UF/IFAS scientist uses AI to target weeds, not nearby tomatoes, saving 70% of herbicide (UF/IFAS)",
+      "url": "https://blogs.ifas.ufl.edu/news/2025/07/09/uf-ifas-scientist-uses-ai-to-target-weeds-not-nearby-tomatoes-saving-70-of-herbicide/",
+      "kind": "primary"
+    },
+    {
+      "title": "AI spraying cuts tomato herbicide use by 71% (FreshPlaza)",
+      "url": "https://www.freshplaza.com/north-america/article/9749491/ai-spraying-cuts-tomato-herbicide-use-by-71/",
+      "kind": "independent"
+    }
+  ]
+}

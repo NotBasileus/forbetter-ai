@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-23-stuttgart-wohni-housing-benefit",
+  "date": "2026-11-23",
+  "added": "2026-12-19",
+  "title": "AI assistant takes in 2,700 housing benefit cases; time saved not yet measured: Stuttgart",
+  "project": "stuttgart-wohni",
+  "category": "public-services",
+  "regions": [
+    "Germany"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Usage count only; no baseline",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The housing benefit office of the City of Stuttgart, reported by the municipal news site Kommunal.",
+  "in_short": "Stuttgart's housing benefit office uses an AI assistant to read applicants' documents and draft letters asking for missing proof. Staff still decide every case, and the city cannot yet say how much time it saves.",
+  "impact": "About 2,700 cases have been entered into the system. The article states these applications have not thereby been processed, and the team leader says the time saved cannot yet be quantified.",
+  "caveats": "A count of use only, from the city; no processing times, backlog figures or error rates are reported. The supplier and start date are not named. Whether applicants get decisions sooner is not shown.",
+  "in_detail": "The assistant, called wohni, extracts data from submitted documents, cross-checks the stated details and proposes request letters when evidence is missing, with caseworkers making all decisions. It runs as a web service on servers in the EU. The city hopes it will help reduce the office's backlog.",
+  "sources": [
+    {
+      "title": "Wenn KI zum Sachbearbeiter wird (Kommunal, in German)",
+      "url": "https://kommunal.de/wenn-ki-zum-sachbearbeiter-wird-kommunen",
+      "kind": "independent"
+    }
+  ]
+}

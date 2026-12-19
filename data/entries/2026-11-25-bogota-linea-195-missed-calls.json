@@ -1,0 +1,39 @@
+{
+  "id": "2026-11-25-bogota-linea-195-missed-calls",
+  "date": "2026-11-25",
+  "added": "2026-12-18",
+  "title": "AI voice agent cut missed calls on Bogotá's citizen line from 2,400 to 400 a month",
+  "project": "bogota-linea-195-ai",
+  "category": "public-services",
+  "regions": [
+    "Colombia"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Missed calls cut to about a sixth; a convenience gain",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Bogotá's citizen service system with Outsourcing S.A.S., using technology from SoundHound AI's DipDig.",
+  "in_short": "Since an AI voice agent started answering Bogotá's city information line, far fewer callers hang up without getting through, the city says.",
+  "impact": "Missed calls fell from about 2,400 to about 400 a month, an 81% drop, per the city's citizen service director. The agent handles about a quarter of the line's roughly 52,000 monthly calls and 49% of procedure queries. A lookup that took a human agent 2-3 minutes now takes 10-15 seconds.",
+  "caveats": "Figures from the city and its vendor, in an article written with the operator's support under a commercial agreement (in Spanish). The months compared are not stated, and call volumes may have changed. Whether answers were correct is not reported beyond the vendor's effectiveness figure.",
+  "in_detail": "The agent has run around the clock since April, searching four databases of procedures. Its effectiveness rose from 75-78% to over 95% after about three months of adjustment, per the operator. The missed-call comparison is before and after launch, with no comparison line.",
+  "sources": [
+    {
+      "title": "Así funciona la IA en atención ciudadana en Colombia (Impacto TIC, in Spanish)",
+      "url": "https://impactotic.co/eventos-tic/ia-en-atencion-ciudadana-casos-colombia/",
+      "kind": "primary"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Significance changed from major to moderate under the revised significance rules, which rate efficiency gains (time, cost, staff) separately from wellbeing gains and give a scale for effects in standard deviations."
+    }
+  ]
+}

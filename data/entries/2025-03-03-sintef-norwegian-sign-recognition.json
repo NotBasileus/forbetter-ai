@@ -1,0 +1,38 @@
+{
+  "id": "2025-03-03-sintef-norwegian-sign-recognition",
+  "date": "2025-03-03",
+  "added": "2026-12-19",
+  "title": "AI recognises Norwegian number signs with 95% accuracy in tests: SINTEF",
+  "project": "sintef-norwegian-sign-language",
+  "category": "accessibility",
+  "regions": [
+    "Norway"
+  ],
+  "org_types": [
+    "research institute",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Benchmark accuracy against other models, not against current tools",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "SINTEF Digital and Statped, Norway's special education support service, funded by Stiftelsen Dam.",
+  "in_short": "Researchers in Norway built an AI system that reads Norwegian Sign Language from video, starting with the signs for numbers 0 to 10. In lab tests it recognised 95% of signs correctly.",
+  "impact": "On test videos of 11 number signs, the model reached 95% accuracy, against 93% to 94% for other model types tried (Multimodal Technologies and Interaction). Processing took about 950 ms per test video on an ordinary computer. SINTEF later reported a real-time test with 12 sign language users, without results.",
+  "caveats": "Only 11 signs, from 1,059 short videos by five signers; signs 3 and 8 were often confused. The comparison is with other AI models, not with what deaf people use now. No result from use by sign language users is reported.",
+  "in_detail": "Hand, face and mouth key points are extracted with Google's MediaPipe and classified over time by an LSTM network. The data came from Statped's educational video platform. The work is a peer-reviewed brief report from the project's first phase.",
+  "sources": [
+    {
+      "title": "Real-Time Norwegian Sign Language Recognition Using MediaPipe and LSTM (Multimodal Technologies and Interaction)",
+      "url": "https://www.mdpi.com/2414-4088/9/3/23",
+      "kind": "primary"
+    },
+    {
+      "title": "Real-time sign language translation using AI (SINTEF)",
+      "url": "https://www.sintef.no/en/latest-news/2025/real-time-sign-language-translation-using-ai/",
+      "kind": "primary"
+    }
+  ]
+}

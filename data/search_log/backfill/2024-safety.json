@@ -1,0 +1,316 @@
+{
+ "date": "2026-12-19",
+ "model": "claude-opus-5-5",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2024-safety-1",
+   "query": "AI road safety camera results 2024 crashes reduced study OR evaluation November 2024",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-safety-2",
+   "query": "AI wildfire detection cameras results 2024 fires detected first alert before 911 calls",
+   "results": 18
+  },
+  {
+   "id": "bf-2024-safety-3",
+   "query": "AI workplace OR mining OR drowning safety system results December 2024 incidents reduced",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-safety-4",
+   "query": "AI flood OR earthquake OR disaster early warning results 2024 August September people alerted evacuated measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-safety-5",
+   "query": "AI traffic camera OR driver monitoring safety results July 2024 crashes fatalities reduced fleet study",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-safety-6",
+   "query": "AI gunshot OR emergency dispatch OR 911 triage results 2024 response time evaluation",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-safety-7",
+   "query": "AI safety results May 2024 OR June 2024 crashes OR drowning OR fire detection measured deployment",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-safety-8",
+   "query": "AI road safety OR pedestrian detection city results 2024 April May near misses crashes reduced",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-safety-9",
+   "query": "AI earthquake OR wildfire early detection results June 2024 alerts measured agency",
+   "results": 15
+  },
+  {
+   "id": "bf-2024-safety-10",
+   "query": "AI road safety OR crash reduction results 2024 January February March camera OR detection measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-safety-11",
+   "query": "AI wildfire OR earthquake OR disaster detection deployment early 2024 results fires detected faster",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-safety-12",
+   "query": "AI fraud OR scam OR child safety detection study 2024 results measured reduction published February",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-safety-13",
+   "query": "Bumble Deception Detector launch February 2024 45% reports spam scam fake profiles press release",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "AI traffic enforcement minimizes crashes without shifting risk (INFORMS)",
+   "url": "https://www.informs.org/News-Room/INFORMS-Releases/News-Releases/AI-Traffic-Enforcement-Minimizes-Crashes-Without-Shifting-Risk-Study-Finds",
+   "date": "2025-05-20",
+   "outcome": "skipped",
+   "reason": "Already considered in the 2025 backfill: modelled estimates only.",
+   "found_by": [
+    "bf-2024-safety-1"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "No deaths, injuries down since AI camera added on Highway 7 (CBS Minnesota)",
+   "url": "https://www.cbsnews.com/minnesota/news/no-deaths-injuries-down-ai-camera-highway-7",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-02-04-highway-7-ai-camera-crashes.",
+   "found_by": [
+    "bf-2024-safety-1"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Kuwait AI-powered traffic cameras detect 40,000 violations in 20 days",
+   "url": "https://www.zawya.com/en/world/middle-east/kuwait-ai-powered-traffic-cameras-detect-40-000-violations-in-20-days-y7dwd674",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Violation counts only; detecting offences is not a safety result.",
+   "found_by": [
+    "bf-2024-safety-1"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI-trained cameras beat the naked eye at spotting first sign of wildfires (GeekWire)",
+   "url": "https://www.geekwire.com/2024/ai-trained-cameras-beat-the-naked-eye-at-spotting-first-sign-of-wildfires/",
+   "date": "2024-07-29",
+   "outcome": "entry",
+   "entry_id": "2024-07-29-washington-dnr-ai-camera-warden-fire",
+   "found_by": [
+    "bf-2024-safety-2"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Cal Fire scores successes using AI to spot wildfires (CBS Sacramento)",
+   "url": "https://www.cbsnews.com/sacramento/news/cal-fire-scores-successes-using-ai-spot-wildfires",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "ALERTCalifornia already on the site (2025-09-19 and 2026-10-15 entries).",
+   "found_by": [
+    "bf-2024-safety-2"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Harnessing AI to make mining safer (McKinsey)",
+   "url": "https://www.mckinsey.com/industries/metals-and-mining/our-insights/harnessing-ai-to-make-mining-safer",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Consultancy overview; no specific measured result.",
+   "found_by": [
+    "bf-2024-safety-3"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI enhances flood warnings but cannot erase risk of disaster (Jakarta Post)",
+   "url": "https://www.thejakartapost.com/culture/2024/10/15/ai-enhances-flood-warnings-but-cannot-erase-risk-of-disaster.html",
+   "date": "2024-10-15",
+   "outcome": "skipped",
+   "reason": "Commentary piece; no new measured result in the snippet. Not opened.",
+   "found_by": [
+    "bf-2024-safety-4"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "How governments and organizations are leveraging Google's AI for crisis resilience",
+   "url": "https://blog.google/innovation-and-ai/technology/research/technology-global-crisis-resilience/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Roundup of earlier results.",
+   "found_by": [
+    "bf-2024-safety-4"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI safety solutions see 73% reduction in crash rates, Samsara report (FreightWaves)",
+   "url": "https://www.freightwaves.com/news/ai-safety-solutions-see-73-reduction-in-crash-rates-samsara-report",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-10-28-samsara-fleet-crash-rates.",
+   "found_by": [
+    "bf-2024-safety-5"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Firearm shootings and police response: examining the impact of gunshot detection (NIJ)",
+   "url": "https://nij.ojp.gov/index%2ephp/library/publications/firearm-shootings-and-police-response-examining-impact-gunshot-detection",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; whether the system uses AI and the date are unclear. Left as a lead.",
+   "found_by": [
+    "bf-2024-safety-6"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "EENA AI special project final report",
+   "url": "https://eena.org/knowledge-hub/documents/ai-special-project-final-report",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; date unclear. Left as a lead.",
+   "found_by": [
+    "bf-2024-safety-6"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI system supports lifeguards in German swimming pools (OECD AI incidents)",
+   "url": "https://oecd.ai/en/incidents/2026-06-29-9d49",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Database summary of news, not a source; outside this window.",
+   "found_by": [
+    "bf-2024-safety-7"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Safety incidents raise concerns over Cruise and Waymo robotaxis (OECD AI incidents)",
+   "url": "https://oecd.ai/en/incidents/2024-06-05-36e6",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Database summary of incidents, not a measured result.",
+   "found_by": [
+    "bf-2024-safety-7"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Junction sees huge cut in near misses thanks to AI-powered safety technology (WMCA)",
+   "url": "https://www.wmca.org.uk/news/junction-sees-huge-cut-in-near-misses-thanks-to-ai-powered-safety-technology",
+   "date": "2025-11-18",
+   "outcome": "entry",
+   "entry_id": "2025-11-18-coventry-junction-near-misses",
+   "found_by": [
+    "bf-2024-safety-8"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Artificial intelligence for pedestrian and bicyclist safety: using AI to detect near-miss collisions (Mineta Transportation Institute)",
+   "url": "https://scholarworks.sjsu.edu/mti_publications/517",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; date unclear. Left as a lead.",
+   "found_by": [
+    "bf-2024-safety-8"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Los Alamos AI takes a big step forward in predicting earthquakes (LANL)",
+   "url": "https://discover.lanl.gov/news/0625-ai-earthquakes",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Lab earthquake research, likely 2025; not opened here.",
+   "found_by": [
+    "bf-2024-safety-9"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "What California has learned from an AI-enabled early wildfire detection system (Route Fifty)",
+   "url": "https://www.route-fifty.com/public-safety/2026/07/what-california-has-learned-ai-enabled-early-wildfire-detection-system/414566/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "ALERTCalifornia already on the site.",
+   "found_by": [
+    "bf-2024-safety-9"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI traffic enforcement minimizes crashes without shifting risk (INFORMS)",
+   "url": "https://www.informs.org/News-Room/INFORMS-Releases/News-Releases/AI-Traffic-Enforcement-Minimizes-Crashes-Without-Shifting-Risk-Study-Finds",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Considered in earlier 2024 logs: modelled estimates only.",
+   "found_by": [
+    "bf-2024-safety-10"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI safety solutions see 73% reduction in crash rates (Samsara report)",
+   "url": "https://www.freightwaves.com/news/ai-safety-solutions-see-73-reduction-in-crash-rates-samsara-report",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Samsara fleet safety already on the site (2025-10-28-samsara-fleet-crash-rates).",
+   "found_by": [
+    "bf-2024-safety-10"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Bumble deploys AI Deception Detector (OECD AI incidents)",
+   "url": "https://oecd.ai/en/incidents/2024-02-06-79ea",
+   "date": "2024-02-05",
+   "outcome": "entry",
+   "found_by": [
+    "bf-2024-safety-12"
+   ],
+   "category": "safety",
+   "entry_id": "2024-02-05-bumble-deception-detector"
+  },
+  {
+   "title": "Bumble's new AI tool identifies and blocks scam accounts and fake profiles (TechCrunch)",
+   "url": "https://techcrunch.com/2024/02/05/bumbles-new-ai-tool-identifies-and-blocks-scam-accounts-and-fake-profiles",
+   "date": "2024-02-05",
+   "outcome": "entry",
+   "entry_id": "2024-02-05-bumble-deception-detector",
+   "found_by": [
+    "bf-2024-safety-13"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Our 2024 Ads Safety Report (Google)",
+   "url": "https://blog.google/intl/en-africa/company-news/our-2024-ads-safety-report-shows-how-we-use-ai-to-safeguard-consumers/",
+   "date": "2025-04-16",
+   "outcome": "skipped",
+   "reason": "Only AI figure is 'billions' of ads blocked; the 90% drop in impersonation-scam reports follows a wider program (policy change, expert team, suspensions) and the AI's part is not separated.",
+   "found_by": [
+    "bf-2024-safety-12"
+   ],
+   "category": "safety"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+  "id": "openai-astra-cryoem",
+  "name": "OpenAI Astra cryo-EM agent",
+  "description": "An AI agent built on OpenAI's GPT-6.2 Astra model that turns raw cryo-electron microscope data into 3D protein maps and models.",
+  "status": "active"
+}

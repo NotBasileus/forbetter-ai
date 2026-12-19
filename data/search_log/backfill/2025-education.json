@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2025-education-1",
+   "query": "AI tutor study results December 2025 students learning gains randomized",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-education-2",
+   "query": "AI teachers schools study October 2025 results workload OR student outcomes chatbot",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-education-3",
+   "query": "AI learning app low-income countries November 2025 evaluation results literacy numeracy students",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-education-4",
+   "query": "AI tutor OR chatbot students study July 2025 results learning randomized school",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-education-5",
+   "query": "AI students OR teachers August 2025 study results learning gains OR time saved evaluation",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-education-6",
+   "query": "AI helped students learn September 2025 school pilot results scores",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-education-7",
+   "query": "AI tutor randomized trial results students learning gains 2025 May June",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-education-8",
+   "query": "World Bank AI tutoring Nigeria OR Ghana OR Kenya results 2025 study",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-education-9",
+   "query": "AI teaching assistant study teachers time saved or grading randomized 2025 working paper April",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-education-10",
+   "query": "Kestin \"AI Tutoring Outperforms Active Learning\" preprint Research Square 2024",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-education-11",
+   "query": "AI tutor OR chatbot education study results February 2025 students randomized",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-education-12",
+   "query": "generative AI harms learning study 2025 students performance worse without AI access",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-education-13",
+   "query": "AI reading OR math app low-income countries learning outcomes evaluation March 2025",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "AI tutoring can safely and effectively support students: an exploratory RCT in UK classrooms (arXiv 2512.23633)",
+   "url": "https://arxiv.org/abs/2512.23633v1",
+   "date": "2025-12-29",
+   "outcome": "entry",
+   "entry_id": "2025-12-29-eedi-learnlm-exploratory-rct",
+   "found_by": [
+    "bf-2025-education-1"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence (NBER w36146)",
+   "url": "https://www.nber.org/papers/w36146",
+   "date": "2026-12-14",
+   "outcome": "entry",
+   "entry_id": "2026-12-14-nber-teacher-ai-test-scores",
+   "found_by": [
+    "bf-2025-education-2",
+    "lead"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Generative AI Can Harm Teaching (Sungu et al., Penn; FutureEd coverage)",
+   "url": "https://www.future-ed.org/when-teachers-rely-on-ai-student-engagement-drops-study-finds/",
+   "date": "2026-06",
+   "outcome": "lead",
+   "reason": "Randomized trial of 193 teachers in Turkey: achievement flat, engagement lower, lower-achieving students worse. Coverage gives no figures; open the June 2026 draft. For the 2026 education cell; likely a setback or mixed.",
+   "found_by": [
+    "bf-2025-education-2"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Making AI Tutoring Work for Poorer Schools (IZA DP 19025)",
+   "url": "https://docs.iza.org/dp19025.pdf",
+   "date": "2026-10",
+   "outcome": "skipped",
+   "reason": "An essay reviewing earlier trials, not a new result. Its trials not on the site (Rori in Ghana, Copilot in Nigeria, a 2021 Sichuan null result) are leads for their own year cells.",
+   "found_by": [
+    "bf-2025-education-3"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Transforming Maths Learning in Lao PDR (UNICEF)",
+   "url": "https://www.unicef.org/laos/reports/transforming-maths-learning-lao-pdr",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; check whether AI is named and for a date and figures.",
+   "found_by": [
+    "bf-2025-education-3"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Pearson: Connections Academy students using AI study tools get higher grades",
+   "url": "https://www.barchart.com/story/news/34274564/new-pearson-data-shows-connections-academy-high-school-students-using-ai-study-tools-achieve-higher-grades-and-pass-rates",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Page would not load; find Pearson's own release for date and figures.",
+   "found_by": [
+    "bf-2025-education-6"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "From chalkboards to chatbots: transforming learning in Nigeria (World Bank)",
+   "url": "https://blogs.worldbank.org/en/education/From-chalkboards-to-chatbots-Transforming-learning-in-Nigeria",
+   "date": "2025-01",
+   "outcome": "lead",
+   "reason": "For the Q1 2025 window.",
+   "found_by": [
+    "bf-2025-education-6"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "AI tutoring outperforms in-class active learning (Scientific Reports)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/",
+   "date": "2025-06-03",
+   "outcome": "entry",
+   "entry_id": "2025-06-03-harvard-ai-tutor-scientific-reports",
+   "found_by": [
+    "bf-2025-education-7"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "AI Tutoring Outperforms Active Learning (Research Square preprint)",
+   "url": "https://www.researchsquare.com/article/rs-4243877/v1",
+   "date": "2024-05-14",
+   "outcome": "entry",
+   "entry_id": "2024-05-14-harvard-ai-tutor-physics-preprint",
+   "found_by": [
+    "bf-2025-education-10"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "From chalkboards to chatbots (World Bank)",
+   "url": "https://blogs.worldbank.org/en/education/From-chalkboards-to-chatbots-Transforming-learning-in-Nigeria",
+   "date": "2025-01-09",
+   "outcome": "entry",
+   "entry_id": "2025-01-09-edo-nigeria-ai-tutor-trial",
+   "found_by": [
+    "bf-2025-education-8",
+    "lead"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "From Chalkboards to Chatbots, Policy Research Working Paper 11125",
+   "url": "https://openknowledge.worldbank.org/entities/publication/15e1ff08-15ae-4f7a-b2a8-d146e6c113ee/full",
+   "date": "2025-05-20",
+   "outcome": "on-site",
+   "reason": "Full working paper of the blog result; same evidence and ratings, so cited on 2025-01-09-edo-nigeria-ai-tutor-trial rather than a new entry.",
+   "found_by": [
+    "bf-2025-education-8"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "AI Assistance for Discretionary Work: feedback provision in higher education (arXiv)",
+   "url": "https://arxiv.org/html/2606.03095v1",
+   "date": "2026-06",
+   "outcome": "lead",
+   "reason": "June 2026 preprint, outside 2025; for the 2026 runs.",
+   "found_by": [
+    "bf-2025-education-9"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Generative AI without guardrails can harm learning (PNAS)",
+   "url": "https://ideas.repec.org/a/nas/journl/v122y2025pe2422633122.html",
+   "date": "2025-06-25",
+   "outcome": "entry",
+   "entry_id": "2025-06-25-gpt-tutor-turkey-math-pnas",
+   "found_by": [
+    "bf-2025-education-12"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Generative AI Without Guardrails Can Harm Learning (SSRN working paper)",
+   "url": "https://papers.ssrn.com/abstract=4895486",
+   "date": "2024-07-18",
+   "outcome": "entry",
+   "entry_id": "2024-07-18-gpt-tutor-turkey-math-working-paper",
+   "found_by": [
+    "bf-2025-education-12"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "AI, implementation and academic outcomes in low-resource settings: Ghana (J-PAL)",
+   "url": "https://www.povertyactionlab.org/node/8136022",
+   "date": "",
+   "outcome": "skipped",
+   "reason": "Proposed study with no results yet.",
+   "found_by": [
+    "bf-2025-education-13"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "From chalkboards to chatbots (World Bank)",
+   "url": "https://blogs.worldbank.org/en/education/From-chalkboards-to-chatbots-Transforming-learning-in-Nigeria",
+   "date": "2025-01-09",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-01-09-edo-nigeria-ai-tutor-trial.",
+   "found_by": [
+    "bf-2025-education-13"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Five things you should know about new AI tutor study (The 74)",
+   "url": "https://www.the74million.org/article/five-things-you-should-know-about-new-ai-tutor-study/",
+   "date": "",
+   "outcome": "on-site",
+   "reason": "Eedi and Google AI tutor study already on the site.",
+   "found_by": [
+    "bf-2025-education-11"
+   ],
+   "category": "education"
+  }
+ ]
+}

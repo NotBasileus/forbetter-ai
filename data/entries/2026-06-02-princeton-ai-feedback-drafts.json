@@ -1,0 +1,32 @@
+{
+  "id": "2026-06-02-princeton-ai-feedback-drafts",
+  "date": "2026-06-02",
+  "added": "2026-12-19",
+  "title": "AI drafts led teaching assistants to give written feedback more often: Princeton trial",
+  "project": "princeton-ai-feedback-drafts",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Feedback given on 32.5% of submissions, up from 21.7%",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Researchers at Princeton University, in an upper-level machine learning course.",
+  "in_short": "When teaching assistants were shown AI-drafted comments after grading, they gave students written feedback more often and wrote longer comments. Students rated the feedback as useful as before.",
+  "impact": "Across 1,418 submissions without AI drafts and 1,410 with them, from 88 students graded by 11 teaching assistants, written feedback was given on 21.72% and 32.48%, a rise of 10.8 percentage points. Average feedback length rose from 25.10 to 65.04 characters. Student usefulness ratings were 3.47 and 3.48. Total time in the feedback stage rose by 10.55 seconds with drafts (arXiv paper).",
+  "caveats": "The builders' own preprint, in one course. The measured change is how often staff gave feedback, a step from learning; student learning was not measured. Usefulness was rated only where feedback was given. Teaching assistants did not save time.",
+  "in_detail": "A pre-registered field experiment randomized submissions to receive an AI feedback draft (from a Gradescope browser extension using OpenAI's o4-mini) or none, with interviews alongside. The authors read the result as AI lowering the barrier to optional work rather than cutting effort. A second version was posted in October 2026.",
+  "sources": [
+    {
+      "title": "AI Assistance for Discretionary Work: Increasing Feedback Provision in Higher Education (arXiv)",
+      "url": "https://arxiv.org/html/2606.03095v1",
+      "kind": "primary"
+    }
+  ]
+}

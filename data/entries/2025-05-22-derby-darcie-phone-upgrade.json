@@ -1,0 +1,32 @@
+{
+  "id": "2025-05-22-derby-darcie-phone-upgrade",
+  "date": "2025-05-22",
+  "added": "2026-12-18",
+  "title": "Council AI phone helper cuts peak switchboard calls 84% after upgrade: Derby Darcie",
+  "project": "derby-darcie",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Peak switchboard calls down 84% since the upgrade",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Derby City Council, which runs the Darcie and Ali digital helpers.",
+  "in_short": "Derby's council upgraded its AI phone helper to answer more complex questions in natural conversation. Far fewer callers needed the switchboard at busy times, the council says.",
+  "impact": "Since the generative AI phone upgrade on 20 May 2025, peak-time switchboard calls fell 84% and Darcie answered 57% of queries directly. Since 2023, Darcie and Ali have handled over 2 million enquiries, resolving 44% without staff (council release).",
+  "caveats": "Council figures, published two days after the upgrade, so the 84% covers a very short period and chance alone could explain it. No figures on wait times, answer accuracy or whether residents got what they needed.",
+  "in_detail": "The upgrade added generative AI to the phone line so it can handle adult social care queries and give fuller answers on bins, planning, fostering and registration, in nine languages besides English. Residents can still reach a person during office hours.",
+  "sources": [
+    {
+      "title": "Council's digital helper Darcie gets next-generation upgrade for phone calls (Derby City Council)",
+      "url": "https://derby.gov.uk/news/2025/may/councils-digital-helper-darcie-gets-next-generation-upgrade-for-phone-calls",
+      "kind": "primary"
+    }
+  ]
+}

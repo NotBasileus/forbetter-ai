@@ -1,0 +1,34 @@
+{
+  "id": "2026-09-10-crisp-nature-medicine",
+  "date": "2026-09-10",
+  "added": "2026-12-19",
+  "title": "Peer review confirms surgery pathology AI, with fewer false alarms: CRISP",
+  "project": "crisp-intraoperative-pathology",
+  "category": "health",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "who": "Hong Kong University of Science and Technology and Sun Yat-sen University Cancer Center, published in Nature Medicine.",
+  "in_short": "The frozen-section AI has now passed peer review. The published version also shows it raises fewer false alarms than a leading pathology model at the same sensitivity.",
+  "impact": "Across three hospitals the model scored 0.975, 0.966 and 0.984 on a standard accuracy measure. At Sun Yat-sen University Cancer Center, holding sensitivity at 95%, its specificity was 80.9% against 49.5% for the benchmark model Virchow2. It identified 7 of 8 small lymph node spreads and 40 of 41 obvious ones, and classed 723 of 2,071 cases as definite, which the release estimates would cut pathologist review by 34.9%. It ranked first on 92 of 98 retrospective tasks.",
+  "caveats": "Same model and team as the preprint. The release gives the journal article date as 10 September 2026 but was issued on 9 December 2026, so the exact publication day may differ. Prospective validation covered 2,071, 516 and 477 patients at three Chinese cancer centres. Code and weights remain for academic research only, so this is not yet routine clinical use.",
+  "in_detail": "The published version adds side-by-side comparison against other pathology foundation models on the same slides, which the preprint abstract did not report, and keeps the prospective validation at three cancer centres. The 34.9% workload figure is an estimate from how many cases the model could class as definite, not a measured change in pathologists' hours.",
+  "sources": [
+    {
+      "title": "A clinically oriented foundation model for intraoperative pathology (Nature Medicine, release)",
+      "url": "https://www.eurekalert.org/news-releases/1155213",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2025-10-06-crisp-intraoperative-pathology"
+}

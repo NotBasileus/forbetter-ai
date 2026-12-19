@@ -1,0 +1,33 @@
+{
+  "id": "2024-08-22-see-and-spray-iowa-state-demo",
+  "date": "2024-08-22",
+  "added": "2026-12-19",
+  "title": "AI sprayer uses 76% less herbicide on Iowa soybean fields: John Deere See & Spray",
+  "project": "john-deere-see-and-spray",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Herbicide use cut to about a quarter of spraying whole fields",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Iowa State University Extension, testing John Deere's See & Spray Ultimate sprayer.",
+  "in_short": "In a field test on five Iowa soybean fields, a sprayer that uses cameras and AI to find weeds used about a quarter of the herbicide that spraying the whole field would.",
+  "impact": "Per Iowa State University Extension, across five fields totalling 415 acres, herbicide savings averaged 76%, worth nearly $6,500 or $15.7 an acre, with about 4,700 gallons of tank mix saved. Savings ranged from 43.9% on the weediest field to 90.6%.",
+  "caveats": "One season on five conventionally tilled soybean fields in two counties. Savings depended on weed pressure and fell sharply where earlier weed control was poor. Savings are worked out from as-applied coverage maps against spraying the whole field; weed control and yields were not compared.",
+  "in_detail": "The extension team ran a field-scale demonstration in Boone and Story counties, using as-applied maps to compute savings against full broadcast application. Drone imagery and scouting after spraying were used to confirm weed presence and spray accuracy. Savings are reported field by field.",
+  "sources": [
+    {
+      "title": "Precision spraying technology (Iowa State University Extension and Outreach)",
+      "url": "https://crops.extension.iastate.edu/cropnews/2024/08/precision-spraying-technology",
+      "kind": "primary"
+    }
+  ]
+}

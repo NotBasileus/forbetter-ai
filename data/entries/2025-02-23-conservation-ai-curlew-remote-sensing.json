@@ -1,0 +1,39 @@
+{
+  "id": "2025-02-23-conservation-ai-curlew-remote-sensing",
+  "date": "2025-02-23",
+  "added": "2026-12-19",
+  "title": "Peer review confirms AI curlew detection on Welsh nesting sites: Conservation AI",
+  "project": "conservation-ai",
+  "category": "nature",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university",
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of preprint figures",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2024-11-22-conservation-ai-curlew-preprint",
+  "who": "Liverpool John Moores University's Conservation AI team, published in Remote Sensing.",
+  "in_short": "The curlew-spotting camera study passed peer review with the same accuracy figures as its preprint, confirming the field trial result.",
+  "impact": "In Remote Sensing, the field trial from 20 May to 30 June 2024 analysed 1,072 images from 11 sites. Adult curlews were detected with 90.56% sensitivity and 100% specificity, and chicks with 92.35% sensitivity and 100% specificity, unchanged from the preprint.",
+  "caveats": "One season at 11 sites. Accuracy is measured against human labels; the paper describes better monitoring efficiency but does not measure time saved or effects on nesting success.",
+  "in_detail": "The peer-reviewed version reports an overall inference accuracy of 91.23% on the trial images and a training mAP of 0.976 at IoU 0.5. Images came from 3G and 4G camera traps processed in real time on the Conservation AI platform.",
+  "sources": [
+    {
+      "title": "AI-driven real-time monitoring of ground-nesting birds: a case study on curlew detection using YOLOv10 (Remote Sensing)",
+      "url": "https://mdpi.com/2072-4292/17/5/769",
+      "kind": "primary"
+    },
+    {
+      "title": "New AI system is transforming curlew monitoring (Game & Wildlife Conservation Trust)",
+      "url": "https://www.gwct.org.uk/news/news/2025/july/new-ai-system-is-transforming-curlew-monitoring/",
+      "kind": "independent"
+    }
+  ]
+}

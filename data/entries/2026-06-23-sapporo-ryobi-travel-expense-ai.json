@@ -1,0 +1,33 @@
+{
+  "id": "2026-06-23-sapporo-ryobi-travel-expense-ai",
+  "date": "2026-06-23",
+  "added": "2026-12-19",
+  "title": "AI cut city staff's travel-expense processing time 27% in a trial: Sapporo",
+  "project": "sapporo-ryobi-travel-expense-ai",
+  "category": "public-services",
+  "regions": [
+    "Japan"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Processing time down 27.2%, well short of a third",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Ryobi Systems, a Japanese software company, with the City of Sapporo.",
+  "in_short": "In a four-month trial, city staff in Sapporo used AI to plan business trips and work out expenses. On average the paperwork took about a quarter less time, though short tasks sometimes took longer.",
+  "impact": "From December 2025 to March 2026, average processing time fell by 15.4 minutes, a 27.2% reduction. Savings were largest on longer tasks, such as for staff new to business travel; tasks of 25 minutes or less sometimes took longer. On rules that could be checked routinely, 98.1% of evaluated items matched the city's travel regulations (Impress Cloud Watch, in Japanese).",
+  "caveats": "Figures come from the vendor's announcement, and how times were measured is not described. Only clear-cut rules were checked for compliance. The time saved is internal staff time; no change to public services was measured. One city's rules.",
+  "in_detail": "Generative AI and AI agents were built into Ryobi's municipal administration software to draft itineraries from trip details, calculate costs and support review. The trial came through Sapporo's public-private proposal window. Ryobi plans to test the approach against other municipalities' rules before adding it to the product.",
+  "sources": [
+    {
+      "title": "Ryobi Systems and Sapporo trial generative AI for travel-expense processing (Impress Cloud Watch, in Japanese)",
+      "url": "https://cloud.watch.impress.co.jp/docs/news/2119270.html",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-04-24-commbank-fraud-agent",
+  "date": "2026-04-24",
+  "added": "2026-12-18",
+  "title": "Bank fraud losses fell a fifth as AI agent drafted detection rules: CommBank",
+  "project": "commbank-fraud-rule-agent",
+  "category": "safety",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Fraud losses down over 20% year on year; AI share unknown",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Commonwealth Bank of Australia (CommBank), whose in-house teams built the agent.",
+  "in_short": "Australia's Commonwealth Bank uses an AI agent that watches payments for new kinds of fraud and suggests rules to stop them, which analysts approve. The bank's fraud losses fell by more than a fifth, with the agent one of several tools.",
+  "impact": "CommBank says fraud losses fell by more than 20% in the first half of its 2026 financial year against the same period a year earlier, and that the agent helped write or update three quarters of its card fraud rules (CommBank release).",
+  "caveats": "The bank credits its fraud technology in general, not the agent alone, so the agent's share is unknown. Reported by the bank only, with no detection or false alarm rates. One half-year against the one before, with no comparison group.",
+  "in_detail": "The agent scans transaction and payment data around the clock, rates the severity of emerging patterns and drafts new detection rules, which the fraud analytics team reviews before use. It was built in three months. The comparison is a simple year-on-year change in reported fraud losses.",
+  "sources": [
+    {
+      "title": "CommBank develops AI agent that spots new fraud and helps build defences (CommBank)",
+      "url": "https://www.commbank.com.au/articles/newsroom/2026/04/ai-agent-spots-fraud-in-real-time.html",
+      "kind": "primary"
+    }
+  ]
+}

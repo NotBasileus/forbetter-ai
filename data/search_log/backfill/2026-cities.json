@@ -1,0 +1,368 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "searches": [
+  {
+   "id": "bf-2026-cities-1",
+   "query": "city used AI traffic signals OR transit results October 2026",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-cities-2",
+   "query": "AI potholes OR road maintenance OR building permits city results 2026 October",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-cities-3",
+   "query": "bus commute times faster AI study city 2026 September October",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-cities-4",
+   "query": "robotaxi OR autonomous vehicle safety crash study results published October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-cities-5",
+   "query": "AI building energy OR city street safety camera results reported October 2026 city council",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-cities-6",
+   "query": "AI parking OR congestion OR traffic deaths reduced city announcement figures fall 2026",
+   "results": 19
+  },
+  {
+   "id": "bf-2026-cities-7",
+   "query": "Atlanta AI pothole detection September 2026 results",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-cities-8",
+   "query": "city AI traffic signals OR transit OR potholes results reported September 2026 reduced",
+   "results": 15
+  },
+  {
+   "id": "bf-2026-cities-9",
+   "query": "\"2026\" AI city government pilot results \"September\" housing OR permits OR 311 OR waste reduced percent",
+   "results": 15
+  },
+  {
+   "id": "bf-2026-cities-10",
+   "query": "Cities turn to AI to speed housing permitting (lead from earlier window)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-cities-11",
+   "query": "city AI results August 2026 traffic OR transit OR potholes OR permits measured reduction",
+   "results": 19
+  },
+  {
+   "id": "bf-2026-cities-12",
+   "query": "govtech AI city pilot results August 2026",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-cities-13",
+   "query": "Leads for July: Waymo IIHS, Honolulu CivCheck, Atlanta potholes",
+   "results": 3
+  },
+  {
+   "id": "bf-2026-cities-14",
+   "query": "Atlanta Department of Transportation Cyvl downtown potholes 60% news release July 2026",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-cities-15",
+   "query": "city AI traffic OR transit OR 311 OR waste results July 2026 reduced percent pilot",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-cities-16",
+   "query": "Seattle CivCheck pilot (lead from earlier window)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-cities-17",
+   "query": "city AI traffic OR transit OR permits OR potholes results June 2026 reduced",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-cities-18",
+   "query": "APTA AI primer bus lane enforcement MTA results (lead recheck)",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-cities-19",
+   "query": "city AI pilot results May 2026 potholes traffic permits reduced",
+   "results": 19
+  },
+  {
+   "id": "bf-2026-cities-20",
+   "query": "city AI traffic signals transit results announced April 2026 percent reduction",
+   "results": 14
+  },
+  {
+   "id": "bf-2026-cities-21",
+   "query": "city AI pilot results March 2026 traffic transit buildings reduced percent",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-cities-22",
+   "query": "San José AI transit signal priority (lead recheck)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-cities-23",
+   "query": "Boston AI GPS school buses traffic signals 8% travel time Garces 2026",
+   "results": 16
+  }
+ ],
+ "items": [
+  {
+   "title": "Dallas changes AI trash-truck code cameras after NBC 5 investigation",
+   "url": "https://www.nbcdfw.com/investigations/dallas-makes-changes-to-ai-camera-code-enforcement-program-following-nbc-5-investigation/4093127/?noamp=mobile",
+   "date": "2026-10-19",
+   "found_by": [
+    "bf-2026-cities-5"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-10-19-dallas-ai-code-cameras-changes",
+   "category": "cities"
+  },
+  {
+   "title": "Dayton RTA AI tool finds rider transfer routes within five minutes (Cities Today, via Planetizen)",
+   "url": "https://www.planetizen.com/news/2026/10/138639-ohio-town-using-ai-speed-transit-analysis",
+   "date": "2026-10-08",
+   "found_by": [
+    "bf-2026-cities-1"
+   ],
+   "outcome": "lead",
+   "reason": "In window and may qualify (a test result with no baseline, minor), but the original Cities Today page would not open and the only figure is a time with no accuracy or comparison; open the original before writing.",
+   "category": "cities"
+  },
+  {
+   "title": "APTA AI in transit primer: NYC MTA bus lane cameras cut collisions 20% (ASCE report)",
+   "url": "https://www.asce.org/publications-and-news/civil-engineering-source/article/2026/10/21/transit-agencies-are-testing-ais-potential-report-finds-with-broader-adoption-likely",
+   "date": "2026-05-01",
+   "found_by": [
+    "bf-2026-cities-1"
+   ],
+   "outcome": "lead",
+   "reason": "Re-reports a May 2026 APTA primer; the MTA bus-lane camera results (5% faster, 20% fewer collisions) qualify for the 2026 cities or safety backfill from the primer or MTA source.",
+   "category": "cities"
+  },
+  {
+   "title": "Boston AI and GPS signal priority for buses cuts travel time 8%",
+   "url": "https://www.yahoo.com/news/articles/boston-testing-ai-manage-traffic-104139522.html",
+   "date": "2026-01-01",
+   "found_by": [
+    "bf-2026-cities-3"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (pilot with a measured cut), but the opened page gives no date; find the city release and date it.",
+   "category": "cities"
+  },
+  {
+   "title": "Waymo robotaxis crash less than people (IIHS)",
+   "url": "https://www.iihs.org/news/detail/waymos-driverless-cars-crash-less-often-than-people",
+   "date": "2026-07-23",
+   "found_by": [
+    "bf-2026-cities-4"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (independent evaluation, safety), but dated 2026-07-23, before this window; check the site for an existing Waymo entry first.",
+   "category": "cities"
+  },
+  {
+   "title": "San José buses 20% faster with AI signal priority",
+   "url": "https://www.planetizen.com/news/2026/02/136917-san-joses-buses-run-20-faster-thanks-ai",
+   "date": "2026-02-05",
+   "found_by": [
+    "bf-2026-cities-1",
+    "bf-2026-cities-3"
+   ],
+   "outcome": "skipped",
+   "reason": "Already in data/leads.json; outside this window",
+   "category": "cities"
+  },
+  {
+   "title": "Atlanta uses AI to find potholes before they form (Axios)",
+   "url": "https://www.axios.com/local/atlanta/2026/09/15/atlanta-potholes-cyvl-road-improvements",
+   "date": "2026-09-15",
+   "found_by": [
+    "bf-2026-cities-2"
+   ],
+   "outcome": "lead",
+   "reason": "Not opened; dated 2026-09-15, before this window. Check for a measured result.",
+   "category": "cities"
+  },
+  {
+   "title": "Atlanta uses AI to find potholes before they form (Axios)",
+   "url": "https://www.axios.com/local/atlanta/2026/09/15/atlanta-potholes-cyvl-road-improvements",
+   "date": "2026-07-18",
+   "found_by": [
+    "bf-2026-cities-7"
+   ],
+   "outcome": "lead",
+   "reason": "Result (60% fewer downtown potholes vs 2024, Cyvl data) first public by 2026-07-18 (FOX 5, from an ATLDOT release), before this window; Axios re-reports it.",
+   "category": "cities"
+  },
+  {
+   "title": "Cities turn to AI to speed housing permitting (Stateline)",
+   "url": "https://stateline.org/?p=18249",
+   "date": "2026-08-21",
+   "found_by": [
+    "bf-2026-cities-9"
+   ],
+   "outcome": "lead",
+   "reason": "Published 2026-08-21, just before this window; not opened.",
+   "category": "cities"
+  },
+  {
+   "title": "Cities turn to AI to speed housing permitting (Stateline)",
+   "url": "https://stateline.org/?p=18249",
+   "date": "2026-08-20",
+   "found_by": [
+    "bf-2026-cities-10"
+   ],
+   "outcome": "skipped",
+   "reason": "Re-reports earlier results (Honolulu CivCheck, already a lead dated 2026-07-01; Seattle pilot study of June 2026); Louisville figure is a projection.",
+   "category": "cities"
+  },
+  {
+   "title": "Seattle CivCheck permit screening pilot study (Seattle innovation hub)",
+   "url": "https://buildingconnections.seattle.gov/2026/06/17/can-ai-speed-construction-permitting-in-seattle-what-we-learned-from-testing-automated-application-screening/",
+   "date": "2026-06-17",
+   "found_by": [
+    "bf-2026-cities-10"
+   ],
+   "outcome": "lead",
+   "reason": "June 2026 city pilot: 87% and 92% accuracy, about 50% faster intake review; for the June window.",
+   "category": "cities"
+  },
+  {
+   "title": "Waymo's driverless cars crash less often than people (IIHS)",
+   "url": "https://www.iihs.org/news/detail/waymos-driverless-cars-crash-less-often-than-people",
+   "date": "2026-07-23",
+   "category": "safety",
+   "found_by": [
+    "bf-2026-cities-13"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-07-23-iihs-waymo-crash-rates"
+  },
+  {
+   "title": "Honolulu launches AI-assisted fast-track permit review (GovTech)",
+   "url": "https://www.govtech.com/artificial-intelligence/honolulu-launches-ai-assisted-fast-track-permit-review",
+   "date": "2026-07-02",
+   "found_by": [
+    "bf-2026-cities-13"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-07-02-honolulu-civcheck-permit-reviews",
+   "category": "cities"
+  },
+  {
+   "title": "Atlanta reports 60% fewer downtown potholes after World Cup infrastructure push (WSB-TV)",
+   "url": "https://www.wsbtv.com/news/local/atlanta-reports-60-fewer-downtown-potholes-after-world-cup-infrastructure-push/UP7GW2SRYRGDPP7W2WCZBSUZVY/",
+   "date": "2026-07-16",
+   "found_by": [
+    "bf-2026-cities-13",
+    "bf-2026-cities-14"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-07-16-atlanta-cyvl-downtown-potholes",
+   "category": "cities"
+  },
+  {
+   "title": "SEPTA AI camera program linked to sharp decline in bus lane violations (6abc)",
+   "url": "https://6abc.com/post/septa-ai-camera-program-linked-sharp-decline-bus-lane-violations/19557622/",
+   "date": "2026-07-22",
+   "found_by": [
+    "bf-2026-cities-15"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-07-22-septa-ai-bus-lane-cameras",
+   "category": "cities"
+  },
+  {
+   "title": "Seattle CivCheck permit screening pilot (via Stateline)",
+   "url": "https://stateline.org/?p=18249",
+   "date": "2026-06-17",
+   "found_by": [
+    "bf-2026-cities-16"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-06-17-seattle-civcheck-permit-pilot",
+   "category": "cities"
+  },
+  {
+   "title": "APTA releases new artificial intelligence primer and guidance briefs",
+   "url": "https://www.apta.com/press-release/apta-highlights-public-transit-industry-innovation-releases-new-artificial-intelligence-primer-and-guidance-briefs/",
+   "date": "2026-05-01",
+   "found_by": [
+    "bf-2026-cities-18"
+   ],
+   "outcome": "skipped",
+   "reason": "Re-reports older MTA bus lane camera results (2023 MTA statistics); no new result.",
+   "category": "cities"
+  },
+  {
+   "title": "Atlanta uses AI to find potholes before they form (Axios)",
+   "url": "https://www.axios.com/local/atlanta/2026/09/15/atlanta-potholes-cyvl-road-improvements",
+   "date": "2026-09-15",
+   "found_by": [
+    "bf-2026-cities-19"
+   ],
+   "outcome": "skipped",
+   "reason": "Outside this window; the September window searched cities.",
+   "category": "cities"
+  },
+  {
+   "title": "San José AI transit signal priority raises bus speeds 20% (Route Fifty)",
+   "url": "https://www.route-fifty.com/infrastructure/2026/02/california-city-taps-ai-improve-public-bus-service-and-increase-ridership/411264/",
+   "date": "2026-02",
+   "found_by": [
+    "bf-2026-cities-21"
+   ],
+   "outcome": "lead",
+   "reason": "February 2026, before this window; already in leads.json for the February window.",
+   "category": "cities"
+  },
+  {
+   "title": "City of San José announces 20% faster bus trips citywide using AI",
+   "url": "https://www.sjmayormatt.com/news-room/sj26-sponsors-3gzt8-7gw2z-9xlyk",
+   "date": "2026-02-06",
+   "found_by": [
+    "bf-2026-cities-22"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-02-06-san-jose-ai-bus-priority-citywide",
+   "category": "cities"
+  },
+  {
+   "title": "Boston testing AI to manage traffic lights and get buses to school on time (Boston 25 News)",
+   "url": "https://www.boston25news.com/news/local/boston-testing-ai-manage-traffic-lights-get-buses-school-time/WFJIUM6IZFENPHPXCSNTXHO62A/",
+   "date": "2026-03",
+   "found_by": [
+    "bf-2026-cities-23"
+   ],
+   "outcome": "lead",
+   "reason": "8% travel time cut in a pilot, but no publication date could be confirmed (image paths suggest March 2026) and the city page did not load its pilot section. Date it before entering.",
+   "category": "cities"
+  },
+  {
+   "title": "San José 2023 two-route signal priority pilot (red-light waits cut 50%)",
+   "url": "https://www.smartcitiesdive.com/news/san-jose-california-ai-transit-bus-priority/811479/",
+   "date": "2023",
+   "found_by": [
+    "bf-2026-cities-22"
+   ],
+   "outcome": "lead",
+   "reason": "Pilot result may have been public in 2023 or 2024; for those backfills, find the first report.",
+   "category": "cities"
+  }
+ ]
+}

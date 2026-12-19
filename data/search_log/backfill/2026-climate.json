@@ -1,0 +1,269 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "searches": [
+  {
+   "id": "bf-2026-climate-1",
+   "query": "AI cut emissions OR methane leaks results October 2026",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-climate-2",
+   "query": "AI air pollution OR satellite emissions detection study results October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-climate-3",
+   "query": "company used AI to reduce carbon footprint measured savings 2026 case study October",
+   "results": 19
+  },
+  {
+   "id": "bf-2026-climate-4",
+   "query": "Climate TRACE OR Carbon Mapper OR MethaneSAT AI results October 2026",
+   "results": 15
+  },
+  {
+   "id": "bf-2026-climate-5",
+   "query": "AI helped reduce food waste OR landfill emissions OR recycling results 2026 October",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-climate-6",
+   "query": "AI flight contrails OR shipping fuel emissions cut trial results September October 2026",
+   "results": 15
+  },
+  {
+   "id": "bf-2026-climate-7",
+   "query": "machine learning climate pollution enforcement study results published 2026-10",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-climate-8",
+   "query": "AI cement OR steel OR industrial plant emissions reduced percent 2026 announcement measured",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-climate-9",
+   "query": "MAPL-EMIT Google NASA methane plumes EMIT PNAS",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-climate-10",
+   "query": "AI cut emissions OR pollution results September 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-climate-11",
+   "query": "Climate Week 2026 AI emissions results measured company September",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-climate-12",
+   "query": "AI methane OR flaring OR landfill detection operators fixed leaks results September 2026",
+   "results": 19
+  },
+  {
+   "id": "bf-2026-climate-13",
+   "query": "AI air quality forecast OR pollution enforcement city results reported September 2026",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-climate-14",
+   "query": "AI methane OR emissions detection satellite results August 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-climate-15",
+   "query": "AI climate model OR carbon removal OR emissions cut study published August 2026 results",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-climate-16",
+   "query": "\"August 2026\" AI reduced emissions OR energy use measured company report tonnes",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-climate-17",
+   "query": "AI climate emissions methane OR carbon results July 2026 study detected reduced",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-climate-18",
+   "query": "\"July 2026\" AI wildfire smoke OR deforestation OR emissions monitoring satellite launched results climate",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-climate-19",
+   "query": "AI climate OR energy results June 2026 emissions OR grid OR methane measured study",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-climate-20",
+   "query": "AI methane emissions detection results May 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-climate-21",
+   "query": "AI climate pollution monitoring results April 2026 satellite detected leaks air quality",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-climate-22",
+   "query": "AI methane or emissions cut results announced March 2026 industrial",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-climate-23",
+   "query": "California's methane satellite helps stop 10 large leaks (CARB, lead recheck)",
+   "results": 15
+  }
+ ],
+ "items": [
+  {
+   "title": "Stanford blind test of satellite methane monitoring; 79% of false positives from AI methods on land scanners (Nature)",
+   "url": "https://news.stanford.edu/stories/2026/10/satellites-methane-emissions-test",
+   "date": "2026-10-14",
+   "found_by": [
+    "bf-2026-climate-4"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-10-14-stanford-methane-satellite-blind-test",
+   "category": "climate"
+  },
+  {
+   "title": "Google and NASA MAPL-EMIT finds about 50% more methane plumes than human analysts (PNAS)",
+   "url": "https://www.rdworldonline.com/google-ai-finds-more-methane-plumes-in-nasa-satellite-data/",
+   "date": "2026-09-01",
+   "found_by": [
+    "bf-2026-climate-1",
+    "bf-2026-climate-2"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (controlled comparison with analysts), but the PNAS paper is dated 2026-09-01, before this window; check for an earlier Google post and enter it.",
+   "category": "climate"
+  },
+  {
+   "title": "UNEP MARS AI methane alerts spark reductions",
+   "url": "https://www.unep.org/en/news-and-stories/press-release/ai-helping-un-detect-methane-emissions-and-spark-real-reductions",
+   "date": "2026-07-15",
+   "found_by": [
+    "bf-2026-climate-1"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-07-15-unep-mars-ai-methane",
+   "category": "climate"
+  },
+  {
+   "title": "Cathay Pacific and Google contrail avoidance trial",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/contrail-avoidance-ultra-long-haul-flights/",
+   "date": "2026-09-07",
+   "found_by": [
+    "bf-2026-climate-6"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-09-07-cathay-contrail-trial",
+   "category": "climate"
+  },
+  {
+   "title": "J-PAL proposed RCT on inspector adoption of ML predictions for Clean Air Act enforcement",
+   "url": "https://www.povertyactionlab.org/initiative-project/robot-made-me-do-it-experiment-inspector-adoption-ml-model-predictions-clean-air",
+   "date": "2026-01-01",
+   "found_by": [
+    "bf-2026-climate-7"
+   ],
+   "outcome": "skipped",
+   "reason": "Proposed study with no results; only figures are estimates (Measured, not projected)",
+   "category": "climate"
+  },
+  {
+   "title": "UNEP story on AI cutting food waste (Winnow, Too Good To Go, FoodCloud)",
+   "url": "https://www.unep.org/en/news-and-stories/story/reaping-digital-dividend-ai-solutions-helping-cut-food-waste-half",
+   "date": "2026-03-28",
+   "found_by": [
+    "bf-2026-climate-5"
+   ],
+   "outcome": "skipped",
+   "reason": "Re-reports older company results (Winnow Hilton figure is from 2023); article that only re-reports older results",
+   "category": "climate"
+  },
+  {
+   "title": "MAPL-EMIT preprint: 1.5 times as many plausible plumes as analysts (arXiv 2604.10094)",
+   "url": "https://arxiv.org/abs/2604.10094",
+   "date": "2026-04-11",
+   "found_by": [
+    "bf-2026-climate-9"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-04-11-mapl-emit-preprint",
+   "category": "climate"
+  },
+  {
+   "title": "MAPL-EMIT in PNAS and global plume database release (Google, R&D World)",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/mapping-global-methane-emissions-from-space/",
+   "date": "2026-09-01",
+   "found_by": [
+    "bf-2026-climate-9",
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-01-mapl-emit-pnas-release",
+   "category": "climate"
+  },
+  {
+   "title": "California's methane satellite helps stop 10 large leaks (CARB)",
+   "url": "https://arb.ca.gov/news/californias-methane-satellite-helps-stop-10-large-leaks",
+   "date": "2026-01-01",
+   "found_by": [
+    "bf-2026-climate-12"
+   ],
+   "outcome": "lead",
+   "reason": "Page would not open; date and AI role unknown. Open it and check whether AI plays a named part.",
+   "category": "climate"
+  },
+  {
+   "title": "Abu Dhabi AI tools track residents' air pollution exposure",
+   "url": "https://www.khaleejtimes.com/uae/transport/abu-dhabi-ai-tool-track-residents-exposure-air-pollution-real-time",
+   "date": "2026-01-01",
+   "found_by": [
+    "bf-2026-climate-13"
+   ],
+   "outcome": "skipped",
+   "reason": "Not opened; title describes a launch, with no sign of a reported result",
+   "category": "climate"
+  },
+  {
+   "title": "MIT Technology Review on AI at Climate Week",
+   "url": "https://technologyreview.com/2026/09/24/1145048/ai-climate-week",
+   "date": "2026-09-24",
+   "found_by": [
+    "bf-2026-climate-11"
+   ],
+   "outcome": "skipped",
+   "reason": "Not opened; title describes event coverage and analysis, not a result",
+   "category": "climate"
+  },
+  {
+   "title": "AI helping UN detect methane emissions and spark real reductions (UNEP)",
+   "url": "https://www.unep.org/en/news-and-stories/press-release/ai-helping-un-detect-methane-emissions-and-spark-real-reductions",
+   "date": "2026-07-15",
+   "found_by": [
+    "bf-2026-climate-17"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-07-15-unep-mars-ai-methane",
+   "category": "climate"
+  },
+  {
+   "title": "California's methane satellite helps stop 10 large leaks (CARB)",
+   "url": "https://ww2.arb.ca.gov/node/47306",
+   "date": "2025-11-13",
+   "found_by": [
+    "bf-2026-climate-23"
+   ],
+   "outcome": "lead",
+   "reason": "The page would not load; search results tie it to the governor's release of 2025-11-13. For the 2025 climate backfill: confirm the date and whether AI plays a named part.",
+   "category": "climate"
+  }
+ ]
+}

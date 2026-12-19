@@ -1,0 +1,39 @@
+{
+  "id": "2025-02-07-services-publics-plus-ai-routine",
+  "date": "2025-02-07",
+  "added": "2026-12-19",
+  "title": "AI reply suggestions cut average reply time to 3 days on France's Services Publics+",
+  "project": "services-publics-plus-ai",
+  "updates": "2023-12-12-services-publics-plus-ai-replies",
+  "category": "public-services",
+  "regions": [
+    "France"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Reply time 19 to 3 days; earlier figures gave other baselines",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "France's interministerial directorate for public transformation (DITP), which runs the Services Publics+ platform.",
+  "in_short": "After its trial, France built the AI reply assistant into its public feedback platform. The government says replies now come six times faster than before, and more people find replies written with AI useful.",
+  "impact": "Per DITP's February 2025 release, average reply time was divided by 6, from 19 to 3 days. 68% of users rated replies written with AI useful, against 57% without it. 75% of civil servants said the tool was a useful aid. A July 2026 report by three state inspectorates repeats the 19-to-3-day figure.",
+  "caveats": "Figures from the directorate that runs the platform, with no period, sample or method given; how replies with and without AI were compared is not stated. Its December 2023 figures gave starting reply times of 7 or 13 days, not 19, so the rating takes the lower reading. Accuracy of replies was not reported.",
+  "in_detail": "The generative AI tool has been part of Services Publics+ since late 2023 and suggests draft replies that civil servants can edit or delete before sending. The release reports platform-wide averages rather than a controlled comparison. The inspectorates' 2026 report cites the same figure without naming who measured it.",
+  "sources": [
+    {
+      "title": "Press release on AI in public services for the AI Action Summit, February 2025 (DITP, in French)",
+      "url": "https://www.modernisation.gouv.fr/files/2025-01/CP_IA_DITP_IA_SUMMIT.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Le déploiement de l'intelligence artificielle dans les administrations publiques, synthèse et recommandations (IGF, IGAS and IGA, in French)",
+      "url": "https://www.igas.gouv.fr/sites/igas/files/2026-07/Rapport%20IGF-IGAS-IGA%20D%C3%A9ploiement%20IA%20dans%20AP%20%28synth%C3%A8se%20et%20recommandations%29_0.pdf",
+      "kind": "independent"
+    }
+  ]
+}

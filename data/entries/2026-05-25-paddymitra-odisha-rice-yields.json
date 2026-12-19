@@ -1,0 +1,38 @@
+{
+  "id": "2026-05-25-paddymitra-odisha-rice-yields",
+  "date": "2026-05-25",
+  "added": "2026-12-18",
+  "title": "AI rice advice on WhatsApp lifts yields 7 to 12% in a field pilot: IRRI PaddyMitra",
+  "project": "irri-paddymitra",
+  "category": "food-water",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "research institute"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Yield 7.4 to 11.6% above usual practice; net return higher",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The International Rice Research Institute (IRRI), with rice farmers in Odisha, India.",
+  "in_short": "Rice farmers in India who followed fertiliser and crop advice from an AI chatbot on WhatsApp harvested more rice and earned more per hectare than with their usual practice, in a one-season pilot.",
+  "impact": "In the Kharif 2025 pilot with about 1,500 farmers, yields with PaddyMitra advice beat farmers' own fertiliser practice by 10.0% in Puri, 11.6% in Ganjam and 7.4% in Balasore. Net return was USD 561.4 versus 447.5 per hectare, at nearly identical cost (IRRI's Rice Today).",
+  "caveats": "One season, reported by the institute that built the tool. The comparison is farmers' usual practice, not other advice services. No accuracy or error checks of the chatbot's answers yet. Whether all farmers followed the advice is not stated.",
+  "in_detail": "Farmers send text or voice messages and get local advice drawn from IRRI's Rice Crop Manager, a site-specific nutrient management tool, and machine learning trained on its field data. Plots following the advice were compared with farmers' fertiliser practice across three districts. The chatbot launched in September 2025 and has reached about 7,500 farmers.",
+  "sources": [
+    {
+      "title": "Meet PaddyMitra, an AI extension agent (Rice Today, IRRI)",
+      "url": "https://ricetoday.irri.org/meet-paddymitra-an-ai-extension-agent/",
+      "kind": "primary"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-19",
+      "note": "Significance changed from moderate to minor: yield gains span the minor and moderate levels, and the rule now rates the lower level when outcomes that count point to different levels."
+    }
+  ]
+}

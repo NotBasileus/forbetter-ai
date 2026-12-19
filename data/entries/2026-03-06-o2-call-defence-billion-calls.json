@@ -1,0 +1,32 @@
+{
+  "id": "2026-03-06-o2-call-defence-billion-calls",
+  "date": "2026-03-06",
+  "added": "2026-12-18",
+  "title": "AI labelled over a billion suspected scam calls, fewer of them answered: Virgin Media O2",
+  "project": "o2-call-defence",
+  "category": "safety",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Flagged calls compared with other calls, not unlabelled scams",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Virgin Media O2, with call-screening company Hiya.",
+  "in_short": "A UK mobile network uses AI to warn customers when an incoming call looks like a scam. Calls carrying the warning are answered much less often.",
+  "impact": "Since November 2024 the service has labelled more than 1 billion suspected scam and spam calls, now around 70 million a month. Calls labelled as suspected scams are answered 42% less often and last 89% less time than unflagged calls (Virgin Media O2).",
+  "caveats": "Reported by the operator only. The comparison is with all other calls, not with scam calls that carried no label, so the label's effect is not isolated. No accuracy or false alarm figures, and no measure of money or harm prevented.",
+  "in_detail": "The service, called Call Defence, uses what the operator calls adaptive AI to label incoming calls as suspected scam or spam. The answer-rate and call-length figures compare labelled calls with unlabelled ones. The operator also reports more than 1 billion scam messages blocked.",
+  "sources": [
+    {
+      "title": "AI helps Virgin Media O2 detect and flag 1 billion suspected scam and spam calls to customers (Virgin Media O2)",
+      "url": "https://news.virginmediao2.co.uk/ai-helps-virgin-media-o2-detect-and-flag-1-billion-suspected-scam-and-spam-calls-to-customers/",
+      "kind": "primary"
+    }
+  ]
+}

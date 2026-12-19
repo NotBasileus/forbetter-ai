@@ -1,0 +1,32 @@
+{
+  "id": "2025-05-23-humphrey-minute-council-trial",
+  "date": "2025-05-23",
+  "added": "2026-12-18",
+  "title": "AI note-taker saved officials an hour of admin per meeting hour in tests: UK Minute",
+  "project": "humphrey-minute",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Hour saved per meeting hour, with no baseline admin time",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The UK government's AI incubator, which built Minute, with 25 councils in an early trial, including West Berkshire and Stockton-on-Tees.",
+  "in_short": "The UK government's AI meeting note-taker went to 25 councils for trial. In earlier tests in central government, officials saved about an hour of paperwork for each hour of meetings.",
+  "impact": "Early central government tests found officials were saved, on average, one hour of admin per one-hour meeting (GOV.UK). No measured results from the council trial were given.",
+  "caveats": "The saving comes from the builder's own early tests, with no stated method or baseline. It frees staff time; whether residents get better or faster services was not measured. The council trial had no results yet.",
+  "in_detail": "Minute records and summarises meetings so officials can produce notes faster. The council trial was at an early stage when announced. It is part of the Humphrey suite of government AI tools, which also includes Consult.",
+  "sources": [
+    {
+      "title": "AI experiments see Humphrey help town halls cut costs and improve services (GOV.UK)",
+      "url": "https://www.gov.uk/government/news/ai-experiments-see-humphrey-help-townhalls-cut-costs-and-improve-services",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "searches": [
+  {
+   "id": "bf-2026-nature-1",
+   "query": "AI helped protect wildlife OR forests results October 2026",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-nature-2",
+   "query": "AI camera traps OR bioacoustics species found study published October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-3",
+   "query": "AI illegal fishing OR deforestation alerts enforcement results 2026 Mongabay October",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-4",
+   "query": "machine learning coral reef OR whales OR poaching rangers results September October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-5",
+   "query": "\"October 2026\" AI conservation study endangered species detection accuracy Nature Ecology",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-6",
+   "query": "AI app identify plants animals citizen scientists new species records 2026 October",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-nature-7",
+   "query": "Global Fishing Watch OR Skylight OR Allen Institute AI ocean results 2026 fall",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-8",
+   "query": "drones AI counted animals OR trees survey faster results reported October 2026",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-nature-9",
+   "query": "AI wildlife conservation news results late September early October 2026 (extended)",
+   "results": 9
+  },
+  {
+   "id": "bf-2026-nature-10",
+   "query": "University of Michigan Heng-Xing Zou eBird comments large language models species interactions PNAS",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-11",
+   "query": "AI wildlife conservation results September 2026 species detected poaching acoustic monitoring",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-12",
+   "query": "machine learning biodiversity study published September 2026 deforestation ocean monitoring result",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-13",
+   "query": "\"September 2026\" AI camera traps OR drones conservation found endangered animals news",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-nature-14",
+   "query": "AI detects illegal fishing OR logging OR mining 2026 rangers results announced September",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-15",
+   "query": "AI coral reef OR whale OR bird migration study results September 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-16",
+   "query": "BombDetect bomb fishing Indonesia UCL (lead from earlier window)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-nature-17",
+   "query": "Thornton Washington State University SpeciesNet Journal of Applied Ecology 2026 fully automated camera trap",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-18",
+   "query": "AI conservation wildlife OR forest OR ocean results August 2026 detected protected",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-19",
+   "query": "mongabay August 2026 AI machine learning species OR deforestation study",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-20",
+   "query": "PICOGRAM coral photo analysis (lead from earlier window)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-nature-21",
+   "query": "AI wildlife OR biodiversity OR ocean conservation results July 2026 detected study",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-22",
+   "query": "Mongabay artificial intelligence topic page, July 2026 articles",
+   "results": 7
+  },
+  {
+   "id": "bf-2026-nature-23",
+   "query": "AI wildlife OR forest OR ocean conservation study results June 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-24",
+   "query": "Mongabay artificial intelligence topic page, June 2026 articles",
+   "results": 3
+  },
+  {
+   "id": "bf-2026-nature-25",
+   "query": "\"May 2026\" AI wildlife conservation results detected species",
+   "results": 19
+  },
+  {
+   "id": "bf-2026-nature-26",
+   "query": "AI deforestation illegal fishing poaching detection results 2026 May arrests hectares",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-27",
+   "query": "TNC launches edge AI reports (lead recheck)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-nature-28",
+   "query": "Tumon Bay coral habitat mapping Frontiers in Marine Science (lead recheck)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-nature-29",
+   "query": "AI wildlife poaching forest detection results April 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-30",
+   "query": "AI conservation wildlife detection results March 2026 study",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-nature-31",
+   "query": "AI conservation or climate results February 2026 study detected",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "LLMs mine eBird and GBIF comments for species interactions (University of Michigan, PNAS)",
+   "url": "https://www.eurekalert.org/news-releases/1147174",
+   "date": "2026-10-08",
+   "found_by": [
+    "bf-2026-nature-9",
+    "bf-2026-nature-10"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-10-08-umich-llm-species-interactions",
+   "category": "nature"
+  },
+  {
+   "title": "AI platforms offer promise in limiting the illegal wildlife trade (phys.org)",
+   "url": "https://phys.org/news/2026-10-ai-platforms-limiting-illegal-wildlife.html",
+   "date": "2026-10-01",
+   "found_by": [
+    "bf-2026-nature-9"
+   ],
+   "outcome": "lead",
+   "reason": "In window (October 2026) but the page would not open; find the study (a bioengineer.org summary says chatbots were tested) and check for a measured result.",
+   "category": "nature"
+  },
+  {
+   "title": "BombDetect hears 3,567 bomb-fishing blasts in Indonesia (UCL, ZSL)",
+   "url": "https://www.ucl.ac.uk/life-sciences/news/ai-powered-monitoring-reveals-widespread-bomb-fishing-indonesia",
+   "date": "2026-08-14",
+   "found_by": [
+    "bf-2026-nature-4"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (count of detections, method none, peer-reviewed), but dated 2026-08-14, before this window.",
+   "category": "nature"
+  },
+  {
+   "title": "TNC edge AI electronic monitoring: 6% catch count error against expert reviewers",
+   "url": "https://www.nature.org/en-us/newsroom/tnc-launches-edge-ai-reports/",
+   "date": "2026-04-27",
+   "found_by": [
+    "bf-2026-nature-3"
+   ],
+   "outcome": "lead",
+   "reason": "Possibly qualifies (accuracy against experts, self-reported), but dated 2026-04-27; for the 2026 nature backfill. The review-time claim is unmeasured.",
+   "category": "nature"
+  },
+  {
+   "title": "Kruger National Park starts drone AI wildlife survey",
+   "url": "https://www.natureworldnews.com/articles/74126/20261127/kruger-national-park-starts-what-may-worlds-largest-drone-ai-wildlife-survey.htm",
+   "date": "2026-11-27",
+   "found_by": [
+    "bf-2026-nature-8"
+   ],
+   "outcome": "skipped",
+   "reason": "Not opened; title describes a survey starting, an announcement with no result",
+   "category": "nature"
+  },
+  {
+   "title": "SpeciesNet camera-trap occupancy models",
+   "url": "https://research.google/pubs/identification-of-camera-trap-images-by-artificial-intelligence-and-human-experts-produces-similar-multi-species-occupancy-modelsf-camera-trap-images-by-experts-and-artificial-intelligence-yield-similar-multi-species-occupancy-models/",
+   "date": "2026-05-07",
+   "found_by": [
+    "bf-2026-nature-2"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-05-07-speciesnet-occupancy-models",
+   "category": "nature"
+  },
+  {
+   "title": "'Don't shoot. Listen': The AI-aided quest to understand Yellowstone's wolves",
+   "url": "https://news.mongabay.com/2026/09/dont-shoot-listen-the-ai-aided-quest-to-understand-yellowstones-wolves/",
+   "date": "2026-09-16",
+   "found_by": [
+    "bf-2026-nature-13"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-16-cry-wolf-yellowstone-howls",
+   "category": "nature"
+  },
+  {
+   "title": "AI system predicts illegal deforestation, already prevented clearing 30 hectares near gold mine (WUR, Forest Foresight)",
+   "url": "https://www.wur.nl/en/news/ai-system-predicts-illegal-deforestation-already-prevented-clearing-30-hectares-near-gold-mine",
+   "date": "2025-09-10",
+   "found_by": [
+    "bf-2026-nature-14"
+   ],
+   "outcome": "lead",
+   "reason": "2025 result (WWF Forest Foresight, 34 actions in Gabon); for the 2025 backfill.",
+   "category": "nature"
+  },
+  {
+   "title": "Tumon Bay coral habitat mapping with deep learning (Frontiers in Marine Science)",
+   "url": "https://news.miami.edu/rosenstiel/stories/2026/09/new-imaging-technologies-offer-a-clearer-view-of-coral-reef-change.html",
+   "date": "2026-04-23",
+   "found_by": [
+    "bf-2026-nature-15"
+   ],
+   "outcome": "lead",
+   "reason": "Paper published 2026-04-23, before this window; 88% classification accuracy.",
+   "category": "nature"
+  },
+  {
+   "title": "PICOGRAM coral photo analysis (Frontiers in Marine Science)",
+   "url": "https://news.miami.edu/rosenstiel/stories/2026/09/new-imaging-technologies-offer-a-clearer-view-of-coral-reef-change.html",
+   "date": "2026-07-14",
+   "found_by": [
+    "bf-2026-nature-15"
+   ],
+   "outcome": "lead",
+   "reason": "Paper published 2026-07-14, before this window; 87.5% overlap with experts.",
+   "category": "nature"
+  },
+  {
+   "title": "AI-powered monitoring reveals widespread bomb fishing in Indonesia (UCL)",
+   "url": "https://www.ucl.ac.uk/life-sciences/news/ai-powered-monitoring-reveals-widespread-bomb-fishing-indonesia",
+   "date": "2026-08-14",
+   "found_by": [
+    "bf-2026-nature-16"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-08-14-bombdetect-indonesia-blasts",
+   "category": "nature"
+  },
+  {
+   "title": "AI cuts wildlife tracking time from months to days (WSU, SpeciesNet)",
+   "url": "https://magazine.wsu.edu/2026/08/04/quick-spot-the-animals/",
+   "date": "2026-05-07",
+   "found_by": [
+    "bf-2026-nature-17"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-05-07-speciesnet-occupancy-models",
+   "category": "nature"
+  },
+  {
+   "title": "Nepal enlists AI to help fight against crop-raiding macaques (Mongabay)",
+   "url": "https://news.mongabay.com/short-article/2026/08/nepal-enlists-ai-to-help-fight-against-crop-raiding-macaques/",
+   "date": "2026-08-13",
+   "category": "food-water",
+   "found_by": [
+    "bf-2026-nature-21"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-07-13-nepal-macaque-detection-trials"
+  },
+  {
+   "title": "From radar blobs to bird species, AI helps transform migration tracking (Mongabay, BirdFlow)",
+   "url": "https://news.mongabay.com/2026/08/from-radar-blobs-to-bird-species-ai-helps-transform-migration-tracking/",
+   "date": "2026-08-06",
+   "found_by": [
+    "bf-2026-nature-21"
+   ],
+   "outcome": "lead",
+   "reason": "Two 2026 papers (Global Ecology and Biogeography; Movement Ecology) with no dates or accuracy figures on the page; open the papers.",
+   "category": "nature"
+  },
+  {
+   "title": "Blast fishing destroys reefs. Underwater microphones can help detect it (Mongabay)",
+   "url": "https://news.mongabay.com/2026/08/blast-fishing-destroys-reefs-underwater-microphones-can-help-detect-it/",
+   "date": "2026-08-26",
+   "found_by": [
+    "bf-2026-nature-21"
+   ],
+   "outcome": "skipped",
+   "reason": "Re-reports the BombDetect study entered this run.",
+   "category": "nature"
+  },
+  {
+   "title": "How AI helps gather remote biodiversity data: interview with Microsoft's Juan Lavista Ferres (Mongabay)",
+   "url": "https://news.mongabay.com/2026/08/how-ai-helps-gather-remote-biodiversity-data-interview-with-microsofts-juan-lavista-ferres/",
+   "date": "2026-08-14",
+   "found_by": [
+    "bf-2026-nature-21"
+   ],
+   "outcome": "skipped",
+   "reason": "Interview; no new result.",
+   "category": "nature"
+  },
+  {
+   "title": "PICOGRAM coral photo analysis (Frontiers in Marine Science)",
+   "url": "https://news.miami.edu/rosenstiel/stories/2026/09/new-imaging-technologies-offer-a-clearer-view-of-coral-reef-change.html",
+   "date": "2026-07-14",
+   "found_by": [
+    "bf-2026-nature-20"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-07-14-picogram-coral-photo-analysis",
+   "category": "nature"
+  },
+  {
+   "title": "Scientists use AI to produce first high-resolution map of global seagrass extent (Mongabay)",
+   "url": "https://news.mongabay.com/2026/07/scientists-use-ai-to-produce-first-high-resolution-map-of-global-seagrass-extent/",
+   "date": "2026-07-10",
+   "found_by": [
+    "bf-2026-nature-23"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-07-10-asu-ai-global-seagrass-map",
+   "category": "nature"
+  },
+  {
+   "title": "Monkey vs machine: Nepal tests AI to fight crop-raiding macaques (Mongabay)",
+   "url": "https://news.mongabay.com/2026/07/monkey-vs-machine-nepal-tests-ai-to-fight-crop-raiding-macaques/",
+   "date": "2026-07-13",
+   "category": "food-water",
+   "found_by": [
+    "bf-2026-nature-23"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-07-13-nepal-macaque-detection-trials"
+  },
+  {
+   "title": "Tech helps Vietnam rangers turn the tide on poaching (Mongabay)",
+   "url": "https://news.mongabay.com/short-article/2026/07/tech-helps-vietnam-rangers-turn-the-tide-on-poaching/",
+   "date": "2026-07-29",
+   "found_by": [
+    "bf-2026-nature-23"
+   ],
+   "outcome": "skipped",
+   "reason": "No AI in use (SMART software and cameras).",
+   "category": "nature"
+  },
+  {
+   "title": "AI could help endangered birds (UQ)",
+   "url": "https://news.uq.edu.au/2026-06-ai-could-help-endangered-birds",
+   "date": "2026-06-22",
+   "found_by": [
+    "bf-2026-nature-23"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-06-22-uq-drone-bird-detection",
+   "category": "nature"
+  },
+  {
+   "title": "Acoustic observatory tracks threatened species (JCU)",
+   "url": "https://www.jcu.edu.au/news/releases/2026/june/acoustic-observatory-tracks-threatened-species",
+   "date": "2026-06-19",
+   "found_by": [
+    "bf-2026-nature-23"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-06-19-acoustic-observatory-threatened-species",
+   "category": "nature"
+  },
+  {
+   "title": "'Thinking how traffickers think': Study uses AI to detect marine wildlife smuggling (Mongabay)",
+   "url": "https://news.mongabay.com/2026/06/thinking-how-traffickers-think-study-uses-ai-to-detect-marine-wildlife-smuggling/",
+   "date": "2026-06-16",
+   "found_by": [
+    "bf-2026-nature-24"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-06-16-ai-xray-marine-wildlife-smuggling",
+   "category": "nature"
+  },
+  {
+   "title": "National platform launches in Australia to turn wildlife imagery into action (Mongabay)",
+   "url": "https://news.mongabay.com/short-article/2026/06/national-platform-launches-in-australia-to-turn-wildlife-imagery-into-action/",
+   "date": "2026-06-02",
+   "found_by": [
+    "bf-2026-nature-24"
+   ],
+   "outcome": "skipped",
+   "category": "nature",
+   "reason": "Withdrawn 2026-12-18: the only figure was the director's unsupported \"10 times faster\", which the revised bar treats as a bare assertion."
+  },
+  {
+   "title": "Chewing sounds can help decode an animal's diet using AI (Mongabay)",
+   "url": "https://news.mongabay.com/2026/06/chewing-sounds-can-help-decode-an-animals-diet-using-ai-new-study-finds/",
+   "date": "2026-06-26",
+   "found_by": [
+    "bf-2026-nature-24"
+   ],
+   "outcome": "skipped",
+   "reason": "No figures on the page; open the Ecological Informatics paper.",
+   "category": "nature"
+  },
+  {
+   "title": "Artificial intelligence for environmental crime enforcement (GI-TOC)",
+   "url": "https://globalinitiative.net/analysis/artificial-intelligence-for-environmental-crime-enforcement/",
+   "date": "2026-05-28",
+   "found_by": [
+    "bf-2026-nature-26"
+   ],
+   "outcome": "skipped",
+   "reason": "A review of AI tools for enforcement that re-reports others' results; no new result of its own.",
+   "category": "nature"
+  },
+  {
+   "title": "TNC launches edge AI reports (The Nature Conservancy)",
+   "url": "https://www.nature.org/en-us/newsroom/tnc-launches-edge-ai-reports/",
+   "date": "2026-04-27",
+   "found_by": [
+    "bf-2026-nature-27"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-04-27-tnc-edge-ai-catch-monitoring",
+   "category": "nature"
+  },
+  {
+   "title": "New imaging technologies offer a clearer view of coral reef change (University of Miami)",
+   "url": "https://news.miami.edu/rosenstiel/stories/2026/09/new-imaging-technologies-offer-a-clearer-view-of-coral-reef-change.html",
+   "date": "2026-04-23",
+   "found_by": [
+    "bf-2026-nature-28"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-04-23-tumon-bay-reef-typhoon-map",
+   "category": "nature"
+  }
+ ]
+}

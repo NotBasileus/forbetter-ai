@@ -1,0 +1,35 @@
+{
+  "id": "2025-11-26-unep-mars-s2l-preprint",
+  "date": "2025-11-26",
+  "added": "2026-12-18",
+  "title": "AI methane alerts lead to six verified leak fixes in 20 countries: UNEP MARS-S2L",
+  "project": "unep-mars",
+  "category": "climate",
+  "regions": [
+    "Global",
+    "Libya"
+  ],
+  "org_types": [
+    "intergovernmental",
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "major",
+  "significance_reason": "Persistent emitters stopped that no one was acting on before",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The UN Environment Programme's International Methane Emissions Observatory, with researchers from the University of Toronto, Cambridge and Valencia's Polytechnic University.",
+  "in_short": "A UN satellite system uses AI to spot large methane leaks in free satellite images every two days and tells the people responsible. Its alerts led to six long-running leaks being permanently stopped, including one no one knew about.",
+  "impact": "The model found 78% of methane plumes with an 8% false-positive rate across 697 sites it had not seen. In operation it sent 1,015 notifications to stakeholders in 20 countries, which led to verified, permanent mitigation of six persistent emitters, including a previously unknown site in Libya (on the arXiv preprint abstract).",
+  "caveats": "Preprint by the team that runs the system, not yet peer reviewed. Six fixes from over a thousand alerts; the abstract does not say how much methane was stopped. Detection accuracy has no comparison with other methods in the abstract.",
+  "in_detail": "MARS-S2L is a machine-learning model that detects methane in publicly available multispectral satellite imagery, trained on over 80,000 manually curated images. It is deployed in UNEP's Methane Alert and Response System, which notifies governments and companies. Fixes were verified by later satellite checks showing no plume, feedback from focal points and operator statements.",
+  "sources": [
+    {
+      "title": "Artificial intelligence for methane detection: from continuous monitoring to verified mitigation (arXiv 2511.21777)",
+      "url": "https://arxiv.org/abs/2511.21777v1",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2024-08-08-unep-mars-s2l-first-preprint"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2026-06-09-gemini-guided-learning-sierra-leone-rct",
+  "date": "2026-06-09",
+  "added": "2026-12-18",
+  "title": "AI study mode raised math scores in Sierra Leone school trial: Google Gemini",
+  "project": "gemini-guided-learning",
+  "category": "education",
+  "regions": [
+    "Sierra Leone"
+  ],
+  "org_types": [
+    "company",
+    "nonprofit",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Math scores up 0.258 SD over the comparison group",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Google DeepMind with Fab AI, EducAid, Laterite and Oxford MeasurEd, supported by Sierra Leone's Ministry of Education.",
+  "in_short": "In an eight-week randomized trial in Sierra Leone, junior secondary students who used Gemini's guided study mode for math scored clearly higher than classmates who did not, though stronger students gained the most.",
+  "impact": "Across 1,763 junior secondary students in 12 Port Loko schools, those using Guided Learning gained 0.258 standard deviations in math compared with the control group; 69% of students met or exceeded usage targets (Google DeepMind).",
+  "caveats": "Reported by Google, which built the tool and funded the trial with the Gates Foundation; the page does not say who collected or analyzed the data. Eight weeks only, with no follow-up. Students who started stronger gained most.",
+  "in_detail": "A pre-registered randomized trial over eight weeks with teacher-led use in class. Google reports larger gains in classrooms where teachers used the tool in about half their lessons, and a rise in skill-building rather than answer-seeking queries over the trial. A technical report is linked from the post.",
+  "sources": [
+    {
+      "title": "Measuring the impact of learning with AI in Sierra Leone and beyond (Google DeepMind)",
+      "url": "https://deepmind.google/blog/measuring-the-impact-of-learning-with-ai-in-sierra-leone-and-beyond/",
+      "kind": "primary"
+    }
+  ]
+}

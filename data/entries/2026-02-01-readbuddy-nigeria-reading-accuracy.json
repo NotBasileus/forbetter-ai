@@ -1,0 +1,37 @@
+{
+  "id": "2026-02-01-readbuddy-nigeria-reading-accuracy",
+  "date": "2026-02-01",
+  "added": "2026-12-19",
+  "title": "Pupils' reading accuracy rose from about 58% to 83% in six weeks: ReadBuddy, Nigeria",
+  "project": "readbuddy-rhge",
+  "category": "education",
+  "regions": [
+    "Nigeria"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Reading accuracy up from about 58% to 83%, no comparison group",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Rising Hope Girls Educational Foundation, a Nigerian nonprofit, reported by ITU's AI for Good.",
+  "in_short": "A Nigerian nonprofit's AI app listens to children read aloud and points out mistakes, working offline. In its pilot, pupils read more accurately after six weeks than at the start.",
+  "impact": "The foundation reports that average reading accuracy rose from about 58% to 83% over six weeks of use (AI for Good). A Team4Tech case study gives the same pilot as a 25% improvement among 1,200 students within six weeks. Teachers reported better confidence and fluency, without figures.",
+  "caveats": "Figures come from the nonprofit that built the app, with no comparison group. With six weeks of data, chance or normal progress at school could explain much of the gain. How accuracy was measured is not described. The result first appeared in a Team4Tech case study whose file is dated only February 2026, so the date is the first of that month; the AI for Good article with the 58% to 83% figures is from December 2026.",
+  "in_detail": "ReadBuddy uses speech recognition to assess children reading English aloud and gives feedback on phones, tablets and computers without a connection. It was piloted in Nigerian public schools and underserved communities, including Byazhin. The results are pilot data without an independent learning assessment, which the organization says scaling will need.",
+  "sources": [
+    {
+      "title": "Inside the Impact: Supporting literacy with AI in low-resource classrooms (AI for Good, ITU)",
+      "url": "https://aiforgood.itu.int/inside-the-impact-supporting-literacy-with-ai-in-low-resource-classrooms/",
+      "kind": "primary"
+    },
+    {
+      "title": "Case study: Rising Hope Girls Educational Foundation (Team4Tech)",
+      "url": "https://team4tech.org/wp-content/uploads/2026/02/ECT-Case-Study-RHGE.pdf",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-12-openai-abc-extended-riemann-claims",
+  "date": "2026-12-12",
+  "added": "2026-12-19",
+  "title": "AI model posts claimed proofs of abc and extended Riemann conjectures: OpenAI",
+  "project": "openai-math-release",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Claimed proofs of decades-old conjectures; outside review not done",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-10-25-openai-math-proofs",
+  "who": "OpenAI, with an independent rebuild of some proof files by MIT mathematician Andrew Sutherland.",
+  "in_short": "OpenAI posted 12 new math manuscripts written by an unreleased AI model, claiming proofs of the abc conjecture and an extended Riemann hypothesis. Some come with computer-checkable proofs; mathematicians have not yet reviewed them.",
+  "impact": "On December 12, 2026 OpenAI added 12 manuscripts to its public math repository, including an 82-page abc conjecture proof with an explicit bound, Schanuel's conjecture, and a Riemann hypothesis extended to Dedekind zeta functions (ARY News, Quanta). The same day, Sutherland rebuilt the abc Lean files and three abc versions passed his checks; one related result failed a comparison tool on a technicality.",
+  "caveats": "None of the manuscripts is peer-reviewed, and OpenAI calls them raw research data. Sutherland says his checks do not settle whether the formal statements match what the papers claim. OpenAI has not named the model. Three manuscripts from its October batch were withdrawn.",
+  "in_detail": "The release continues OpenAI's public repository of model-written mathematics. Formal Lean proofs accompany some results; their independent rebuild confirms the code compiles with standard axioms but not that the encoded statements are the classical conjectures. Several results overlap with theorem statements an Anthropic mathematician posted days earlier without proofs.",
+  "sources": [
+    {
+      "title": "OpenAI posts 12 math manuscripts from unreleased model on GitHub (ARY News)",
+      "url": "https://arynews.tv/openai-posts-12-math-manuscripts-from-unreleased-model-on-github",
+      "kind": "independent"
+    },
+    {
+      "title": "The AI avalanche continues to sweep over math, with editor's note on OpenAI's December 12 postings (Quanta Magazine)",
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "kind": "independent"
+    }
+  ]
+}

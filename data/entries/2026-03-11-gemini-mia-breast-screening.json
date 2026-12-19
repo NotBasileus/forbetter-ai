@@ -1,0 +1,39 @@
+{
+  "id": "2026-03-11-gemini-mia-breast-screening",
+  "date": "2026-03-11",
+  "added": "2026-12-18",
+  "title": "AI reader found 10% more breast cancers in routine screening: NHS Grampian GEMINI study",
+  "project": "gemini-mia-grampian",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university",
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Cancer detection up 10.4% over double reading by radiologists",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The University of Aberdeen, NHS Grampian and Kheiron Medical Technologies (now part of DeepHealth), funded by an NHS AI in Health and Care Award.",
+  "in_short": "In routine breast screening in north-east Scotland, an AI tool that read every mammogram alongside the usual doctors helped find about one in ten more cancers. Most of the extra cancers were invasive and high grade.",
+  "impact": "Among 10,889 women screened, live AI reading found 11 extra cancers that double reading missed, a 10.4% rise in detection, or 1 per 1,000 women, while the recall rate fell 0.8%. Simulated workflows cut reading workload by up to 31% (ASCO Post, on the Nature Cancer paper).",
+  "caveats": "One region and one AI version. The workload savings come from simulations, not live use. Whether finding these cancers improves survival is not yet shown. The AI maker took part in the study.",
+  "in_detail": "A prospective evaluation in which Mia version 3 read each screen alongside the standard human readers, with disagreements sent for further human review. Seventeen ways of fitting AI into the workflow were then simulated. The best replaced one human reader with AI and added a second AI reader as a safeguard.",
+  "sources": [
+    {
+      "title": "Pioneering study finds AI increases cancer detection by more than 10 percent (University of Glasgow)",
+      "url": "https://www.gla.ac.uk/news/headline_1254128_en.html",
+      "kind": "primary"
+    },
+    {
+      "title": "AI integration in breast cancer screening increases detection rate, reduces work burden (The ASCO Post)",
+      "url": "https://ascopost.com/articles/2026/03-march/ai-integration-in-breast-cancer-screening-increases-detection-rate-reduces-work-burden/",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2025-03-10-see-and-spray-arkansas-trial",
+  "date": "2025-03-10",
+  "added": "2026-12-19",
+  "title": "AI sprayer cut herbicide, but its low setting let pigweed spread: Arkansas trial",
+  "project": "john-deere-see-and-spray",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Herbicide use 43-59% lower than broadcast spraying",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "updates": "2024-09-19-see-and-spray-million-acres",
+  "who": "University of Arkansas System Division of Agriculture researchers, testing a John Deere See & Spray research machine.",
+  "in_short": "In a three-year soybean trial, a sprayer that uses cameras and AI to find weeds used much less herbicide than spraying whole fields. At its least sensitive setting, though, it let a damaging weed spread fast.",
+  "impact": "Per the University of Arkansas, the lowest sensitivity setting used 43 to 59% less herbicide than broadcast spraying but increased the Palmer amaranth population by 280% each year; soybean yields rose slightly, about 4 bushels an acre. Targeted spraying was generally comparable to broadcast spraying for weed control. The high sensitivity setting saved $30.49 an acre over the season.",
+  "caveats": "Measured by university researchers in research plots with a scaled test machine supplied by John Deere's Blue River unit; funding is not stated. The study's own economic scenarios for the state are estimates and are not rated. Not yet published in a journal.",
+  "in_detail": "Arkansas Agricultural Experiment Station researchers compared targeted applications at the lowest and highest sensitivity settings with broadcast herbicide programs in soybeans from 2022, with an economic analysis of savings and break-even acreage. The weed result shows the trade-off between sensitivity and herbicide use.",
+  "sources": [
+    {
+      "title": "Precision agriculture research measures effectiveness of See & Spray technology (University of Arkansas System Division of Agriculture)",
+      "url": "https://uaex.uada.edu/media-resources/news/2025/march/03-10-2025-see-and-spray-research.aspx",
+      "kind": "independent"
+    }
+  ]
+}

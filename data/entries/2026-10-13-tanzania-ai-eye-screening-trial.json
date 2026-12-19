@@ -1,0 +1,39 @@
+{
+  "id": "2026-10-13-tanzania-ai-eye-screening-trial",
+  "date": "2026-10-13",
+  "added": "2026-12-19",
+  "title": "AI eye screening doubles specialist follow-up in randomized trial: Tanzania",
+  "project": "tanzania-ai-diabetic-eye-screening",
+  "category": "health",
+  "regions": [
+    "Tanzania"
+  ],
+  "org_types": [
+    "university",
+    "hospital",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Specialist attendance about doubled, 35.9% against 18.2%",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "The London School of Hygiene & Tropical Medicine and Kilimanjaro Christian Medical Centre, with Tanzania's Ministry of Health.",
+  "in_short": "In Tanzania, people with diabetes whose eye photos were checked by AI at screening were about twice as likely to reach a specialist for sight-threatening eye disease, and got there sooner.",
+  "impact": "Among people with eye disease needing referral, 35.9% screened with AI support attended a specialist clinic within eight weeks, against 18.2% with standard screening. Those who attended after AI screening went after 10.9 days on average, against 36.9 days (LSHTM, Lancet Global Health).",
+  "caveats": "One country's screening programme; still most referred people in both groups did not attend. Attendance is a step from saved sight, which was not reported. The AI system is not named in the trial news; an earlier editorial names SELENA+. An earlier preprint was not found.",
+  "in_detail": "A randomized controlled trial of 2,378 people attending diabetic eye screening across 24 hospitals, split evenly between AI-supported and standard screening. The reported comparison was attendance at specialist follow-up within eight weeks among those with referable diabetic retinopathy.",
+  "sources": [
+    {
+      "title": "AI screening helps more people with diabetes access sight-saving eye care (LSHTM)",
+      "url": "https://www.lshtm.ac.uk/newsevents/news/2026/ai-screening-helps-more-people-diabetes-access-sight-saving-eye-care",
+      "kind": "primary"
+    },
+    {
+      "title": "Implementing an artificial intelligence system into a diabetic eye screening programme in Tanzania (Trans R Soc Trop Med Hyg)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12138883/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-02-18-ecmwf-aifl-streamflow-preprint",
+  "date": "2026-02-18",
+  "added": "2026-12-18",
+  "title": "Global AI river-flow model about as accurate as leading systems on past data: ECMWF AIFL",
+  "project": "ecmwf-aifl",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "intergovernmental"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Compared only with unnamed leading systems",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The European Centre for Medium-Range Weather Forecasts (ECMWF).",
+  "in_short": "ECMWF built an AI model that forecasts daily river flows worldwide from its weather forecasts. On past data, it says the model was about as accurate as the leading global systems.",
+  "impact": "On 2021 to 2024 test data across 18,588 basins, AIFL reached a median KGE of 0.66 and a median NSE of 0.53, which the authors call comparable to state-of-the-art global systems (arXiv preprint).",
+  "caveats": "Past data only, and not yet in operational use. Reported by ECMWF itself. The systems it was compared with are not named, so the gap cannot be sized. Flood warning skill is not reported in the abstract.",
+  "in_detail": "A deterministic LSTM pre-trained on 40 years of ERA5-Land reanalysis (1980 to 2019) and fine-tuned on IFS forecasts from 2016 to 2019, covering basins curated from the Caravan dataset. Skill is measured with the Kling-Gupta and Nash-Sutcliffe efficiencies on a 2021 to 2024 test period.",
+  "sources": [
+    {
+      "title": "AIFL: a global daily streamflow forecasting model (arXiv 2602.16579)",
+      "url": "https://arxiv.org/abs/2602.16579",
+      "kind": "primary"
+    }
+  ]
+}

@@ -12,7 +12,7 @@
     "public agency"
   ],
   "maturity": "in-use",
-  "significance": "moderate",
+  "significance": "minor",
   "significance_reason": "19% more daily visits than the same period last year",
   "evidence": "self-reported",
   "method": "before-after",
@@ -27,6 +27,12 @@
       "title": "GAMA de Campinas amplia atendimentos com IA e dados (Correio da Manhã, in Portuguese)",
       "url": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/2026/12/343621-gama-de-campinas-amplia-atendimentos-com-ia-e-dados.html",
       "kind": "independent"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-18",
+      "note": "Significance changed from moderate to minor under the revised significance rules, which rate efficiency gains (time, cost, staff) separately from wellbeing gains and give a scale for effects in standard deviations."
     }
   ]
 }

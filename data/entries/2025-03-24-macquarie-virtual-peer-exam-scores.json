@@ -1,0 +1,33 @@
+{
+  "id": "2025-03-24-macquarie-virtual-peer-exam-scores",
+  "date": "2025-03-24",
+  "added": "2026-12-19",
+  "title": "Students using an AI course chatbot scored about 9% higher: Macquarie Virtual Peer",
+  "project": "macquarie-virtual-peer",
+  "category": "education",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Exam scores 9.45% higher than non-users, just under a tenth",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Macquarie University, using Microsoft Azure OpenAI.",
+  "in_short": "In a two-week pilot before a university psychology exam, students who used an AI study chatbot scored a little higher than those who did not, after allowing for their past grades.",
+  "impact": "Per Microsoft, reporting the university's analysis, students who used Virtual Peer in the two weeks before the exam scored nearly 5 marks higher on average, a 9.45% improvement, after controlling for past achievement. The 1,400 students enrolled sent over 20,800 messages, 80% outside normal hours. Tutors rated 84% of its answers to administrative questions as equal to or better than human answers.",
+  "caveats": "Students chose whether to use the chatbot, so keener students may explain part of the gap. One unit at one university, analysed by the university and reported by the technology supplier. Satisfaction figures come from a survey of users.",
+  "in_detail": "The pilot ran in October 2024 in a second-year psychology unit. The chatbot answers from a curated base of slides, transcripts and policies, cites its sources and generates practice questions. Users were compared with non-users, adjusting for prior academic achievement.",
+  "sources": [
+    {
+      "title": "Macquarie University students' exam scores up by nearly 10 per cent thanks to new AI-powered chatbot (Microsoft)",
+      "url": "https://news.microsoft.com/source/asia/2025/03/24/macquarie-university-students-exam-scores-up-by-nearly-10-per-cent-thanks-to-new-ai-powered-chatbot/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2024-03-22-ai-scene-description-diary-study",
+  "date": "2024-03-22",
+  "added": "2026-12-19",
+  "title": "Blind users rate AI scene descriptions low on satisfaction and trust: Cornell Tech study",
+  "project": "cornell-tech-scene-description-diary-study",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Users' own ratings, with no comparison",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Researchers at Cornell Tech and Google, with participants recruited through the National Federation of the Blind.",
+  "in_short": "Over two weeks, 16 blind and low-vision people used an AI app that describes photos for everyday tasks. They found real uses for it, but on average rated the descriptions low for satisfaction and trust.",
+  "impact": "Per the preprint, across 316 diary entries the mean satisfaction was 2.76 out of 5 and mean trust 2.43 out of 4. Researchers rated description accuracy at 1.95 on a 3-point scale. Participants used it most to identify a specific subject, and some used it to avoid contact with dangerous objects.",
+  "caveats": "Sixteen participants using one app built by the researchers on a general image description service, not a commercial assistant. Users' own ratings, with no comparison to other tools. The authors concluded the descriptions need major improvement.",
+  "in_detail": "A two-week diary study logged each photo, its AI description and the user's goal, place, satisfaction and trust, followed by interviews of 50 to 90 minutes. The app used Microsoft's Azure AI Vision image description API. The paper appeared at the CHI 2024 conference.",
+  "sources": [
+    {
+      "title": "Investigating use cases of AI-powered scene description applications for blind and low vision people (arXiv)",
+      "url": "https://arxiv.org/abs/2403.15604v1",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "searches": [
+  {
+   "id": "bf-2026-food-water-1",
+   "query": "AI helped farmers yields income results October 2026",
+   "results": 16
+  },
+  {
+   "id": "bf-2026-food-water-2",
+   "query": "AI water leaks utility detected saved water results 2026 October",
+   "results": 18
+  },
+  {
+   "id": "bf-2026-food-water-3",
+   "query": "WeedNet weed species classification Nature Communications 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-4",
+   "query": "AI crop disease OR pest detection app farmers study September October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-5",
+   "query": "\"October 2026\" AI irrigation OR water utility OR fisheries results percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-6",
+   "query": "smallholder farmers chatbot advice study results 2026 Kenya OR India OR Nigeria randomized",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-7",
+   "query": "AI food safety OR food bank OR hunger aid targeting results October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-8",
+   "query": "AI livestock OR dairy OR aquaculture farm results study published October 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-9",
+   "query": "FarmerChat Digital Green September 2026 farmers results",
+   "results": 17
+  },
+  {
+   "id": "bf-2026-food-water-10",
+   "query": "AI agriculture farmers yield OR water leak study results September 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-11",
+   "query": "utility AI water leak detection OR pipe failure results 2026 saved liters September",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-12",
+   "query": "AI crop disease OR pest app farmers trial income results published September 2026",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-13",
+   "query": "AI farming app farmers results August 2026 yield OR income study",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-14",
+   "query": "AI water utility OR irrigation OR food waste OR fisheries result August 2026 reduced percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-15",
+   "query": "FarmerChat V2 launch performance (lead from earlier window)",
+   "results": 1
+  },
+  {
+   "id": "bf-2026-food-water-16",
+   "query": "AI agriculture OR water OR food results July 2026 farmers study yield detected",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-17",
+   "query": "\"July 2026\" AI water leaks OR irrigation OR crop disease OR fisheries reported results utility farmers",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-18",
+   "query": "AI farming OR water OR food security results June 2026 farmers study",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-19",
+   "query": "AI farmers yields study results 2026 May smallholder advisory",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-20",
+   "query": "AI water leak detection utility results 2026 May litres saved",
+   "results": 12
+  },
+  {
+   "id": "bf-2026-food-water-21",
+   "query": "AI farmers crop advisory or irrigation results April 2026 study yields water saved",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-22",
+   "query": "AI agriculture water farmers results March 2026 study measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2026-food-water-23",
+   "query": "AI farmers or water utility results February 2026 pilot yields leaks",
+   "results": 14
+  }
+ ],
+ "items": [
+  {
+   "title": "WeedNet: 91% accuracy across 1,593 weed species (arXiv 2025-05-25; Nature Communications 2026-09-30)",
+   "url": "https://arxiv.org/abs/2505.18930",
+   "date": "2025-05-25",
+   "found_by": [
+    "bf-2026-food-water-3"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies as a benchmark result (early, method none). Preprint 2025-05-25 confirmed; the Nature Communications page (2026-09-30, inside this window) would not open, so the journal date and figures are unconfirmed. Open it and enter both, the journal version linked with updates.",
+   "category": "food-water"
+  },
+  {
+   "title": "FarmerChat (Digital Green) passes one million users; 60% of active users acted on advice",
+   "url": "https://thebetterindia.com/farming/farmerchat-ai-app-for-farmers-crop-disease-detection-agriculture-better-harvest-increased-income-12519075",
+   "date": "2026-09-14",
+   "found_by": [
+    "bf-2026-food-water-4"
+   ],
+   "outcome": "lead",
+   "reason": "Qualifies (use and user-reported results, minor), but dated 2026-09-14, before this window; find the 60 Decibels study and check the Kenya RCT registered as AEA 17035 for results.",
+   "category": "food-water"
+  },
+  {
+   "title": "Rice farmers AI advisor RCT (Philippines, India)",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7572761",
+   "date": "2026-10-07",
+   "found_by": [
+    "bf-2026-food-water-1",
+    "bf-2026-food-water-6"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-10-07-ai-rice-advisor-rct",
+   "category": "food-water"
+  },
+  {
+   "title": "WFP Enterprise Deduplication Service saves $431,000 in Mali pilot",
+   "url": "https://www.wfp.org/stories/every-meal-counts-how-wfp-using-ai-reach-more-people-faster",
+   "date": "2026-05-19",
+   "found_by": [
+    "bf-2026-food-water-7"
+   ],
+   "outcome": "skipped",
+   "reason": "Already in data/leads.json (public-services); outside this window",
+   "category": "food-water"
+  },
+  {
+   "title": "UMD SoyAI soybean disease diagnosis tool",
+   "url": "https://agnr.umd.edu/news/soyai-puts-instant-diagnostic-power-soybean-farmers-hands",
+   "date": "2026-08-05",
+   "found_by": [
+    "bf-2026-food-water-4"
+   ],
+   "outcome": "skipped",
+   "reason": "Launch with no measured accuracy or farmer result (announcement with no reported result)",
+   "category": "food-water"
+  },
+  {
+   "title": "Agentic AI and the water sector (Water Online)",
+   "url": "https://www.wateronline.com/doc/agentic-ai-takes-the-next-step-in-addressing-the-water-sector-s-challenges-0001",
+   "date": "2026-10-15",
+   "found_by": [
+    "bf-2026-food-water-5"
+   ],
+   "outcome": "skipped",
+   "reason": "Not opened; title describes an industry outlook piece, not a result (opinion)",
+   "category": "food-water"
+  },
+  {
+   "title": "FarmerChat V2 launch performance (Digital Green)",
+   "url": "https://www.digitalgreen.org/insights/v2-launch-performance",
+   "date": "2026-07-09",
+   "found_by": [
+    "bf-2026-food-water-9"
+   ],
+   "outcome": "lead",
+   "reason": "Published 2026-07-09, before this window. Engagement figures only (activation, questions per farmer); use counts, would be minor/none.",
+   "category": "food-water"
+  },
+  {
+   "title": "Nakuru farmers set to access extension services through digital platform (Kenya News Agency)",
+   "url": "https://www.kenyanews.go.ke/?p=180915",
+   "date": "2026-09-03",
+   "found_by": [
+    "bf-2026-food-water-9"
+   ],
+   "outcome": "skipped",
+   "reason": "Launch announcement with no reported result.",
+   "category": "food-water"
+  },
+  {
+   "title": "Digital tools bridge Kenya extension gap as farmers face climate shocks (Nation)",
+   "url": "https://nation.africa/kenya/climate/digital-tools-bridge-kenya-s-extension-gap-as-farmers-face-climate-shocks-5599768",
+   "date": "2026-09-14",
+   "found_by": [
+    "bf-2026-food-water-9"
+   ],
+   "outcome": "lead",
+   "reason": "Site blocks fetching; date and figures not confirmed.",
+   "category": "food-water"
+  },
+  {
+   "title": "India AI tools for farmers: monsoon onset forecasts, Kisan E-Mitra (Navbharat Live)",
+   "url": "https://navbharatlive.com/business/india-ai-tools-farmer-yield-improvement-1452500.html",
+   "date": "2025-12-06",
+   "found_by": [
+    "bf-2026-food-water-13"
+   ],
+   "outcome": "lead",
+   "reason": "2025 coverage; AI monsoon forecasts sent to 38.8 million farmers, 31 to 52% changed sowing plans (survey). For the 2025 backfill; find the primary source.",
+   "category": "food-water"
+  },
+  {
+   "title": "FarmerChat V2 launch performance (Digital Green)",
+   "url": "https://www.digitalgreen.org/insights/v2-launch-performance",
+   "date": "2026-07-09",
+   "found_by": [
+    "bf-2026-food-water-15"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-07-09-farmerchat-v2-engagement",
+   "category": "food-water"
+  },
+  {
+   "title": "AI helps corn farmers improve planting decisions and cut costs (University of Missouri; Farms.com)",
+   "url": "https://www.farms.com/news/ai-helps-corn-farmers-improve-planting-decisions-and-cut-costs-244290.aspx",
+   "date": "2026-07-09",
+   "found_by": [
+    "bf-2026-food-water-16"
+   ],
+   "outcome": "skipped",
+   "reason": "No figures on the page; the study is not named. Find the paper.",
+   "category": "food-water"
+  },
+  {
+   "title": "AI and digital tools drive gains in climate resilience in Philippine rice landscapes (IRRI, Palay+)",
+   "url": "https://www.irri.org/news-and-events/news/ai-and-digital-tools-drive-gains-climate-resilience-philippine-rice-landscapes",
+   "date": "2026-08-19",
+   "found_by": [
+    "bf-2026-food-water-16"
+   ],
+   "outcome": "lead",
+   "reason": "August window result missed by that run: ML-guided fertilizer advice gave +0.8 t/ha (Laguna) and +0.3 t/ha (Iloilo) over farmers' practice in first dry-season trials. Add next run.",
+   "category": "food-water"
+  },
+  {
+   "title": "Using satellites, AI and acoustic sensors to hunt down leaks (Water Industry Journal, Thames Water)",
+   "url": "https://www.waterindustryjournal.co.uk/using-satellites-ai-and-acoustic-sensors-to-hunt-down-leaks-as-south-east-drought-intensifies",
+   "date": "2026-09-07",
+   "found_by": [
+    "bf-2026-food-water-17"
+   ],
+   "outcome": "lead",
+   "reason": "September window result missed by that run: 800+ leaks found in a 19-week satellite AI trial. Check whether the trial was first reported earlier; add next run.",
+   "category": "food-water"
+  },
+  {
+   "title": "Global farmer insights 2026 (McKinsey)",
+   "url": "https://www.mckinsey.com/industries/agriculture/our-insights/global-farmer-insights",
+   "date": "2026-06-01",
+   "found_by": [
+    "bf-2026-food-water-18"
+   ],
+   "outcome": "skipped",
+   "reason": "Industry survey of farmer opinions; not a result.",
+   "category": "food-water"
+  },
+  {
+   "title": "AI-powered irrigation system offers opportunities (University of California)",
+   "url": "https://www.universityofcalifornia.edu/news/ai-powered-irrigation-system-offers-opportunities-communications-well-farming",
+   "date": "2025-09-25",
+   "found_by": [
+    "bf-2026-food-water-22"
+   ],
+   "outcome": "skipped",
+   "reason": "September 2025 and no results yet; the system was not running.",
+   "category": "food-water"
+  }
+ ]
+}

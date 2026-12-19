@@ -1,0 +1,33 @@
+{
+  "id": "2024-12-02-ai-hvac-87-school-buildings",
+  "date": "2024-12-02",
+  "added": "2026-12-19",
+  "title": "AI heating controls cut school electricity use about 9% across 87 buildings: study",
+  "project": "schneider-sri-ai-hvac-schools",
+  "category": "energy",
+  "regions": [
+    "Sweden",
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Electricity down 8.93% and heating 3.12%, small gains",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Schneider Electric's Sustainability Research Institute.",
+  "in_short": "Across 87 school buildings, AI control of heating and ventilation was followed by modest falls in electricity and district heating use.",
+  "impact": "Real-world data from 87 educational properties over 2019 to 2023 showed an 8.93% fall in electricity use and a 3.12% fall in district heating use, with average carbon savings of 64.8 tonnes CO2e a year (Schneider Electric Sustainability Research Institute).",
+  "caveats": "Reported by a research unit of Schneider Electric, an industry company; the buildings' owner and location, the AI product and the baseline method are not named. Other building changes over five years may have contributed. Rated self-reported, the lower reading.",
+  "in_detail": "The study drew on observed energy data from AI-controlled school buildings and compared Stockholm and Boston conditions to judge how results might transfer, with SISAB, Stockholm's school property company, as an intended user. It also estimated a carbon cost-benefit ratio of 1 to 60 a year.",
+  "sources": [
+    {
+      "title": "AI-powered HVAC in educational buildings (Schneider Electric Sustainability Research Institute)",
+      "url": "https://www.se.com/ww/en/insights/sustainability/sustainability-research-institute/ai-powered-hvac-in-educational-buildings",
+      "kind": "primary"
+    }
+  ]
+}

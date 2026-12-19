@@ -1,0 +1,39 @@
+{
+  "id": "2024-07-22-neuralgcm-nature",
+  "date": "2024-07-22",
+  "added": "2026-12-19",
+  "title": "Hybrid AI climate model matches physics models at a tiny share of the computing: NeuralGCM",
+  "project": "google-neuralgcm",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "intergovernmental",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Thousands of times faster; forecast gain against ENS not sized",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google Research with the European Centre for Medium-Range Weather Forecasts and MIT.",
+  "in_short": "In tests on past weather and climate, a model mixing physics with AI forecast as well as or better than leading systems, and ran climate simulations on one chip instead of a supercomputer.",
+  "impact": "Per Google Research on the Nature paper, the ensemble version beat ECMWF-ENS 95% of the time for 2 to 15 day forecasts. Its average error for 1980 to 2020 temperatures was 0.25 °C against 0.75 °C for atmosphere-only climate models. Against the X-SHiELD model, it had 15 to 50% less error on humidity and temperature and ran more than 3,500 times faster, simulating a year in 8 minutes instead of 20 days.",
+  "caveats": "Tested on past data, not in live forecasting. The page gives no size for the gain over ENS. The climate tests were atmosphere-only. A preprint appeared in November 2023, but its abstract gave no figures, so this entry is dated to the Nature paper. Rated moderate on speed, as the forecast gain could not be sized; the lower reading.",
+  "in_detail": "NeuralGCM couples a physics-based atmospheric solver with machine learning, at resolutions from 0.7 to 2.8 degrees. It was scored on deterministic and ensemble weather forecasts and on multi-decade climate runs with prescribed sea surface temperatures. Code and weights were released for non-commercial use.",
+  "sources": [
+    {
+      "title": "Fast, accurate climate modeling with NeuralGCM (Google Research)",
+      "url": "https://research.google/blog/fast-accurate-climate-modeling-with-neuralgcm/",
+      "kind": "primary"
+    },
+    {
+      "title": "Neural general circulation models (arXiv preprint)",
+      "url": "https://arxiv.org/abs/2311.07222v1",
+      "kind": "primary"
+    }
+  ]
+}

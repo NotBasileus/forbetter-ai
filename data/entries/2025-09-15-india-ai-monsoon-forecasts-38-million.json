@@ -1,0 +1,40 @@
+{
+  "id": "2025-09-15-india-ai-monsoon-forecasts-38-million",
+  "date": "2025-09-15",
+  "added": "2026-12-18",
+  "title": "AI monsoon onset forecasts sent to 38 million farmers: India agriculture ministry",
+  "project": "india-ai-monsoon-onset-forecasts",
+  "category": "weather",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "public agency",
+    "university",
+    "company",
+    "intergovernmental"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Reach only; no forecast skill or farm outcome reported",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "India's Ministry of Agriculture and Farmers' Welfare, with the University of Chicago's Human-Centered Weather Forecasts Initiative, Indian institutes, Google's NeuralGCM and ECMWF's AIFS.",
+  "in_short": "India sent about 38 million farmers local forecasts of when the monsoon would arrive, made with AI weather models, to help them time sowing. The forecast caught this year's unusual early start and stall, the team says.",
+  "impact": "About 38 million farmers received the forecasts by text message, and the Odisha government reached nearly 1 million more by voice message (on the University of Chicago page). No accuracy figures or farm outcomes were reported; an expected return per dollar was an estimate only.",
+  "caveats": "Reach only: no measure of whether farmers read the messages, changed plans or gained. The forecast's 2025 accuracy is described in words, not figures. Reported by the team that built and evaluated the forecasts.",
+  "in_detail": "The probabilistic forecasts of local monsoon onset, up to about 30 days ahead, blended NeuralGCM and AIFS with over a century of India Meteorological Department rainfall statistics and bias correction. The team says it compared seven models over nearly 60 past monsoons before choosing these. Messages went out in several regional languages.",
+  "sources": [
+    {
+      "title": "Artificial intelligence is helping Indian farmers adapt to climate change (University of Chicago)",
+      "url": "https://climate.uchicago.edu/news/artificial-intelligence-is-helping-indian-farmers-adapt-to-climate-change-forecast-accurately-predicting-an-unusual-monsoon-season-reached-38-million/",
+      "kind": "primary"
+    },
+    {
+      "title": "How AI is helping 38 million farmers with advance weather predictions (Google)",
+      "url": "https://blog.google/technology/research/indian-farmers-monsoon-prediction/",
+      "kind": "primary"
+    }
+  ]
+}

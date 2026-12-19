@@ -1,0 +1,39 @@
+{
+  "id": "2025-07-02-errorcastnet-flood-forecasts",
+  "date": "2025-07-02",
+  "added": "2026-12-18",
+  "title": "AI error-correction makes US flood forecasts more accurate on past floods: Errorcastnet",
+  "project": "errorcastnet-nwm",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "research institute",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy gain reported without a named measure, so it cannot be sized",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The University of Michigan with Pacific Northwest National Laboratory, NASA Goddard and other universities.",
+  "in_short": "Researchers trained an AI to learn the mistakes in the US national flood forecasting model and correct them. On past floods, the combined forecasts were several times more accurate than the model alone.",
+  "impact": "The hybrid was reported as four to six times more accurate than the National Water Model alone (AGU release), across lead times of 1 to 10 days, with an economic value gain of over 380% for large floods (journal abstract). Neither page names the accuracy measure.",
+  "caveats": "Tested on past records, not in live forecasting. The accuracy measure behind the four-to-six-times figure is not named, so the gain was rated as not sizeable (the lower reading). The economic value gain is modelled.",
+  "in_detail": "Errorcastnet, published in AGU Advances, learns the National Water Model's errors and separates those it can reduce from those it cannot, such as model limits or missing data. It was trained on historical observations and model simulations for the contiguous United States.",
+  "sources": [
+    {
+      "title": "AI improves accuracy, reliability and economic value of continental-scale flood forecasting (PNNL, AGU Advances)",
+      "url": "https://www.pnnl.gov/publications/ai-improves-accuracy-reliability-and-economic-value-continental-scale-flood",
+      "kind": "primary"
+    },
+    {
+      "title": "AI boosts National Water Model flood prediction accuracy sixfold (AGU)",
+      "url": "https://news.agu.org/press-release/ai-boosts-national-weather-model-flood-prediction-accuracy-sixfold/",
+      "kind": "primary"
+    }
+  ]
+}

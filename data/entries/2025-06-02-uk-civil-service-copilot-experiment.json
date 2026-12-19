@@ -1,0 +1,32 @@
+{
+  "id": "2025-06-02-uk-civil-service-copilot-experiment",
+  "date": "2025-06-02",
+  "added": "2026-12-19",
+  "title": "Civil servants report saving 26 minutes a day with AI tools in trial: UK government",
+  "project": "uk-government-m365-copilot",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Self-reported minutes saved, with no comparison group or baseline",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The UK Department for Science, Innovation and Technology, with civil servants across government departments.",
+  "in_short": "More than 20,000 UK civil servants used AI tools such as Microsoft 365 Copilot for three months to draft documents and summarise email. On average they said it saved them 26 minutes a day.",
+  "impact": "Participants reported saving an average of 26 minutes a day over the three-month trial, which the government equates to nearly two weeks a year per person (GOV.UK). The figures are participants' own daily estimates.",
+  "caveats": "Time savings were reported by the staff themselves, with no comparison group and no quality measures; the department running the trial reported it. Saved staff time was not shown to change the service the public received.",
+  "in_detail": "A cross-government experiment gave generative AI tools, mainly Microsoft 365 Copilot, to over 20,000 civil servants for three months. Participants logged daily time savings, which were averaged across the cohort.",
+  "sources": [
+    {
+      "title": "Landmark government trial shows AI could save civil servants nearly 2 weeks a year (GOV.UK)",
+      "url": "https://www.gov.uk/government/news/landmark-government-trial-shows-ai-could-save-civil-servants-nearly-2-weeks-a-year",
+      "kind": "primary"
+    }
+  ]
+}

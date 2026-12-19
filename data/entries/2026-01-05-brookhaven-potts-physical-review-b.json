@@ -1,0 +1,38 @@
+{
+  "id": "2026-01-05-brookhaven-potts-physical-review-b",
+  "date": "2026-01-05",
+  "added": "2026-12-18",
+  "title": "AI-assisted exact solution of a frustrated magnet model passes peer review: Brookhaven",
+  "project": "brookhaven-ai-potts-solution",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "major",
+  "significance_reason": "Long-standing problem solved, now checked by journal reviewers",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Weiguo Yin of Brookhaven National Laboratory, with OpenAI's o3-mini-high; published in Physical Review B.",
+  "in_short": "The AI-assisted solution of a long-studied magnet model, first posted as a preprint in March 2025, has now been published in a peer-reviewed physics journal. That is the first outside check of the claim.",
+  "impact": "Brookhaven reported that the study was published in Physical Review B. The AI solved the three-state case in about one day and found a mathematically equivalent, more elegant form of one equation; the physicist then gave a general proof for any number of spin states, including infinitely many (on Brookhaven's release).",
+  "caveats": "Peer review is the only outside check so far; no independent replication is reported. The journal's own publication date was not confirmed, so this entry is dated to Brookhaven's release and the paper may be earlier. The physicist says the AI often made mistakes he had to catch.",
+  "in_detail": "The one-dimensional frustrated Potts model generalises the Ising model for magnets with competing interactions. The published solution covers any number of spin orientations. Brookhaven describes the AI as deriving the mathematics for the three-state case under the physicist's direction.",
+  "sources": [
+    {
+      "title": "Brookhaven physicist teams with AI to solve a decades-old physics maze (Brookhaven National Laboratory)",
+      "url": "https://www.bnl.gov/newsroom/news.php?a=122742",
+      "kind": "primary"
+    },
+    {
+      "title": "Exact solution of the frustrated Potts model via AI bootstrapping (arXiv 2503.23758, journal DOI 10.1103/y5vc-3t6q)",
+      "url": "https://arxiv.org/abs/2503.23758",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2025-03-31-brookhaven-potts-ai-preprint"
+}

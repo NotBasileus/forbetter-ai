@@ -1,0 +1,32 @@
+{
+  "id": "2025-03-31-brookhaven-potts-ai-preprint",
+  "date": "2025-03-31",
+  "added": "2026-12-18",
+  "title": "AI reasoning model helps solve a frustrated magnet model exactly: Brookhaven",
+  "project": "brookhaven-ai-potts-solution",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Claimed exact solution to a long-standing problem, not yet checked by others",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Weiguo Yin, a physicist at Brookhaven National Laboratory, using OpenAI's o3-mini-high model.",
+  "in_short": "A physicist used an AI reasoning model to work out an exact solution to a long-studied model of magnets whose forces pull in competing directions. The AI solved the first case, and the physicist then generalised it, in a preprint.",
+  "impact": "The preprint reports an exact solution of the one-dimensional frustrated Potts model with next-nearest-neighbour interactions for any number of spin states. The method rests on using o3-mini-high to solve the three-state case exactly (on the arXiv abstract). Brookhaven later said the AI solved that case in about a day.",
+  "caveats": "A single-author preprint, not yet peer reviewed or checked by others at this date. The physicist says the AI often made mistakes he had to catch. The result is a theory result for a model system, a step from any practical use.",
+  "in_detail": "The solution block-diagonalises the model's transfer matrix and maps it onto a simpler effective Potts model, in which the next-nearest-neighbour coupling acts as the nearest-neighbour coupling and the other as an effective field. The AI derived the three-state case; the author found the pattern and proved the general case.",
+  "sources": [
+    {
+      "title": "Exact solution of the frustrated Potts model with next-nearest-neighbor interactions in one dimension via AI bootstrapping (arXiv 2503.23758)",
+      "url": "https://arxiv.org/abs/2503.23758",
+      "kind": "primary"
+    }
+  ]
+}

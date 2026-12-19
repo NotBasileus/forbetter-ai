@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-10-openai-astra-cryoem-benchmark",
+  "date": "2026-12-10",
+  "added": "2026-12-19",
+  "title": "AI agent matched expert cryo-EM protein maps in benchmark tests: OpenAI Astra",
+  "project": "openai-astra-cryoem",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Matched expert map quality; no typical time saving reported",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "OpenAI, with Ligo Biosciences, which co-built the benchmark.",
+  "in_short": "In benchmark tests, an OpenAI AI agent turned raw microscope data into 3D protein maps about as sharp as those made by experts. It has been tested on past datasets, mostly easier ones, not yet in working labs.",
+  "impact": "On three standard test specimens, the agent's map resolutions were within 0.1 Å of the deposited expert values, for example 1.76 Å for β-galactosidase (OpenAI). In over 80% of complexes its built protein backbone closely matched the deposited structure. OpenAI says some analyses finished in a few hours, where expert work can take weeks.",
+  "caveats": "All figures come from OpenAI on a benchmark it co-built; no outside group has checked them. OpenAI says the agent mainly reached expert level on easier complexes, and early mistakes sometimes spoiled later steps. The time comparison is not a measured typical figure, so it is not rated.",
+  "in_detail": "CryoAnalysisBench has 100 tasks across map reconstruction, model building, movie-to-model and local resolution, graded against expert-produced or deposited structures. In some runs the agent wrote its own motion-correction, classification and refinement code instead of using standard packages such as RELION.",
+  "sources": [
+    {
+      "title": "Reconstructing molecular structures with AI (OpenAI)",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "kind": "primary"
+    }
+  ]
+}

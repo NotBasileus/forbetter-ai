@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-19",
+ "model": "claude-opus-5-5",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2024-weather-1",
+   "query": "GenCast Nature December 2024 ensemble forecast results ECMWF ENS",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-weather-2",
+   "query": "AI weather forecast model operational results October November 2024 cyclone track accuracy national meteorological service",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-weather-3",
+   "query": "AI nowcasting OR flood forecast model results 2024 study precipitation improvement national weather service December 2024",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-weather-4",
+   "query": "AI weather model results July 2024 OR August 2024 hurricane forecast accuracy NeuralGCM OR Aurora OR FuXi",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-weather-5",
+   "query": "NeuralGCM Nature July 2024 climate weather model results accuracy compute",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-weather-6",
+   "query": "AI weather forecast operational trial results September 2024 meteorological service rainfall OR heatwave",
+   "results": 16
+  },
+  {
+   "id": "bf-2024-weather-7",
+   "query": "AI flood forecasting OR landslide warning results 2024 April study countries people warned",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-weather-8",
+   "query": "arXiv \"AI increases global access to reliable flood forecasts\" Nearing 2023 preprint",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-weather-9",
+   "query": "Aurora Microsoft foundation model atmosphere May 2024 results forecast accuracy compute",
+   "results": 18
+  },
+  {
+   "id": "bf-2024-weather-10",
+   "query": "AI weather forecast model results early 2024 January February March accuracy compared ECMWF operational",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-weather-11",
+   "query": "machine learning flood OR rainfall nowcasting 2024 study published results lead time improved national weather service",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-weather-12",
+   "query": "Google Flood Hub Nature March 2024 global flood forecasting ungauged watersheds results",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "GenCast: Diffusion-based ensemble forecasting for medium-range weather (arXiv)",
+   "url": "https://arxiv.org/abs/2312.15796v1",
+   "date": "2023-12-25",
+   "outcome": "entry",
+   "entry_id": "2023-12-25-gencast-ensemble-preprint",
+   "found_by": [
+    "bf-2024-weather-1"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "GenCast predicts weather and the risks of extreme conditions (Google DeepMind)",
+   "url": "https://deepmind.google/discover/blog/gencast-predicts-weather-and-the-risks-of-extreme-conditions-with-sota-accuracy/",
+   "date": "2024-12-04",
+   "outcome": "entry",
+   "entry_id": "2024-12-04-gencast-nature",
+   "found_by": [
+    "bf-2024-weather-1"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "ECMWF's AI forecasts become operational",
+   "url": "https://www.ecmwf.int/en/about/media-centre/news/2025/ecmwfs-ai-forecasts-become-operational",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-02-25-ecmwf-aifs-operational.",
+   "found_by": [
+    "bf-2024-weather-2"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Applications of artificial intelligence models in weather forecasting (Hong Kong Observatory)",
+   "url": "https://www.hko.gov.hk/en/education/weather/data-and-technology/00761-Applications-of-Artificial-Intelligence-Models-in-Weather-Forecasting.html",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Educational overview; no dated measured result.",
+   "found_by": [
+    "bf-2024-weather-2"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Hybrid physics-AI outperforms numerical weather prediction for extreme precipitation nowcasting (arXiv)",
+   "url": "https://arxiv.org/abs/2407.11317v1",
+   "date": "2024-07-16",
+   "outcome": "entry",
+   "entry_id": "2024-07-16-nowcastnet-extreme-rain-preprint",
+   "found_by": [
+    "bf-2024-weather-3"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Hybrid physics-AI outperforms NWP for extreme precipitation nowcasting (npj Climate and Atmospheric Science)",
+   "url": "https://rti.org/publication/hybrid-physics-ai-outperforms-numerical-weather-prediction-extreme-precipitation-nowcasting",
+   "date": "2024-11-18",
+   "outcome": "entry",
+   "entry_id": "2024-11-18-nowcastnet-extreme-rain-npj",
+   "found_by": [
+    "bf-2024-weather-3"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "AI boosts National Weather Model flood prediction accuracy sixfold (AGU)",
+   "url": "https://news.agu.org/press-release/ai-boosts-national-weather-model-flood-prediction-accuracy-sixfold/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-07-02-errorcastnet-flood-forecasts.",
+   "found_by": [
+    "bf-2024-weather-3"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "AI weather models have shown promise this hurricane season (Bloomberg via Insurance Journal)",
+   "url": "https://www.insurancejournal.com/news/national/2024/11/19/801655.htm",
+   "date": "2024-11-19",
+   "outcome": "skipped",
+   "reason": "Opened: figures come from a builder's conference talk with undefined measures; no checkable result.",
+   "found_by": [
+    "bf-2024-weather-4"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Fast, accurate climate modeling with NeuralGCM (Google Research)",
+   "url": "https://research.google/blog/fast-accurate-climate-modeling-with-neuralgcm/",
+   "date": "2024-07-22",
+   "outcome": "entry",
+   "entry_id": "2024-07-22-neuralgcm-nature",
+   "found_by": [
+    "bf-2024-weather-5"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Neural general circulation models (arXiv preprint)",
+   "url": "https://arxiv.org/abs/2311.07222v1",
+   "date": "2023-11-13",
+   "outcome": "skipped",
+   "reason": "Preprint abstract gave no figures, so the entry is dated to the Nature paper.",
+   "found_by": [
+    "bf-2024-weather-5"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Successful completion of the AI for EW4All pilot project in Malawi (MET Norway)",
+   "url": "https://www.met.no/en/archive/successful-completion-of-the-ai-for-ew4all-pilot-project-in-malawi",
+   "date": "2025-10-20",
+   "outcome": "skipped",
+   "reason": "Opened: no measured results; outside this window.",
+   "found_by": [
+    "bf-2024-weather-6"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "How we are using AI for reliable flood forecasting at a global scale (Google)",
+   "url": "https://blog.google/technology/ai/google-ai-global-flood-forecasting/",
+   "date": "2024-03-20",
+   "outcome": "entry",
+   "entry_id": "2024-03-20-flood-hub-global-forecasts-nature",
+   "found_by": [
+    "bf-2024-weather-7"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "AI increases global access to reliable flood forecasts (arXiv)",
+   "url": "https://arxiv.org/abs/2307.16104v3",
+   "date": "2023-07-30",
+   "outcome": "entry",
+   "entry_id": "2023-07-30-flood-hub-global-forecasts-preprint",
+   "found_by": [
+    "bf-2024-weather-8"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Introducing Aurora: the first large-scale foundation model of the atmosphere (Microsoft Research)",
+   "url": "https://www.microsoft.com/en-us/research/blog/introducing-aurora-the-first-large-scale-foundation-model-of-the-atmosphere/",
+   "date": "2024-06-03",
+   "outcome": "entry",
+   "entry_id": "2024-06-03-microsoft-aurora-air-quality",
+   "found_by": [
+    "bf-2024-weather-9"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Aurora: a foundation model of the atmosphere (arXiv)",
+   "url": "https://arxiv.org/abs/2405.13063v1",
+   "date": "2024-05-20",
+   "outcome": "skipped",
+   "reason": "Preprint abstract gave no figures, so the entry is dated to the June blog post with figures.",
+   "found_by": [
+    "bf-2024-weather-9"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Improving global weather and ocean wave forecast with large AI models (arXiv 2401.16669)",
+   "url": "https://arxiv.org/abs/2401.16669v2",
+   "date": "2024-01-30",
+   "outcome": "skipped",
+   "reason": "Abstract opened gives no figures; bare claim.",
+   "found_by": [
+    "bf-2024-weather-10"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Evaluation of tropical cyclone track and intensity forecasts from AI weather prediction models (arXiv 2409.06735)",
+   "url": "https://www.arxiv.org/abs/2409.06735",
+   "date": "2024-09-08",
+   "outcome": "lead",
+   "reason": "Independent evaluation; abstract gives no figures, full paper not opened. Added to leads.",
+   "found_by": [
+    "bf-2024-weather-10"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "AIFS: ECMWF's data-driven forecasting system (arXiv 2406.01465)",
+   "url": "https://arxiv.org/html/2406.01465v2",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "AIFS already on the site (2025-02-25-ecmwf-aifs-operational and later entries); considered in earlier logs.",
+   "found_by": [
+    "bf-2024-weather-10"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "An improved flood forecasting AI model, trained and evaluated globally (Google)",
+   "url": "https://research.google/blog/a-flood-forecasting-ai-model-trained-and-evaluated-globally/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Flood Hub global model already on the site.",
+   "found_by": [
+    "bf-2024-weather-11",
+    "bf-2024-weather-12"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "NowcastNet extreme precipitation nowcasting (arXiv 2407.11317)",
+   "url": "https://arxiv.org/abs/2407.11317v1",
+   "date": "2024-07-16",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2024-07-16-nowcastnet-extreme-rain-preprint.",
+   "found_by": [
+    "bf-2024-weather-11"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Using AI to expand global access to reliable flood forecasts (Google Research)",
+   "url": "https://research.google/blog/using-ai-to-expand-global-access-to-reliable-flood-forecasts/",
+   "date": "2024-03-20",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2024-03-20-flood-hub-global-forecasts-nature.",
+   "found_by": [
+    "bf-2024-weather-12"
+   ],
+   "category": "weather"
+  }
+ ]
+}

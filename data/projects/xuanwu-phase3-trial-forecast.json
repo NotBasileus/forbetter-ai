@@ -1,0 +1,6 @@
+{
+  "id": "xuanwu-phase3-trial-forecast",
+  "name": "Phase 3 trial outcome forecasting (Xuanwu Hospital and Pengcheng Laboratory)",
+  "description": "A system that reads a drug trial's protocol and earlier evidence and forecasts whether the trial will meet its main goal.",
+  "status": "active"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "2024-06-17-mta-ace-bus-lane-cameras",
+  "date": "2024-06-17",
+  "added": "2026-12-19",
+  "title": "AI bus-lane cameras linked to 5% faster buses, 20% fewer crashes: New York MTA",
+  "project": "mta-ace-bus-cameras",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Bus speeds up 5% on camera routes; no baseline period",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "New York's Metropolitan Transportation Authority with NYC DOT, using cameras from Hayden AI.",
+  "in_short": "New York puts AI-based cameras on buses to catch drivers blocking bus lanes. The transit agency says buses on camera routes run slightly faster and are in fewer collisions.",
+  "impact": "The MTA says that when enforcement cameras are switched on, bus-lane speeds rise 5% and collisions fall 20% on average, and only 9% of fined drivers commit another bus-lane violation (MTA release, June 2024). Its estimate of 5% to 10% lower emissions is modelled, not measured.",
+  "caveats": "The MTA's own before-and-after averages, with no baseline period or comparison routes given. Fines and camera coverage drive the change, not the AI alone, and New York used bus-lane cameras before this AI system, so the AI's own share is unknown. NPR reported about 800 tickets issued in error because of a Hayden AI programming fault. Rated on the 5% speed gain, the lower of the two main figures.",
+  "in_detail": "Bus-mounted cameras with AI-based detection flag vehicles in bus lanes, at stops and double-parked; NYC DOT staff review each case before a ticket. The June 2024 release extended enforcement to stop and double-parking violations. Later MTA board figures from March 2025 repeat the 5% and 20% averages, with larger gains on some corridors.",
+  "sources": [
+    {
+      "title": "MTA announces bus lane camera enforcement expanded to include new violations (MTA)",
+      "url": "https://www.mta.info/press-release/mta-announces-bus-lane-camera-enforcement-expanded-include-new-violations",
+      "kind": "primary"
+    },
+    {
+      "title": "Transit systems turn to AI-powered cameras to catch drivers who block bus lanes (NPR)",
+      "url": "https://www.npr.org/2024/12/31/nx-s1-5213674/transit-systems-ai-cameras-bus-lanes",
+      "kind": "independent"
+    },
+    {
+      "title": "Freeze frame: bus-mounted cameras are speeding up buses (Streetsblog NYC)",
+      "url": "https://nyc.streetsblog.org/2025/03/25/freeze-frame-bus-mounted-cameras-are-speeding-up-buses-in-and-out-of-bus-lanes",
+      "kind": "independent"
+    }
+  ]
+}

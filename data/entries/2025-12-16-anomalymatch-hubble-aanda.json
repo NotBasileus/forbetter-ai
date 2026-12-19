@@ -1,0 +1,38 @@
+{
+  "id": "2025-12-16-anomalymatch-hubble-aanda",
+  "date": "2025-12-16",
+  "added": "2026-12-19",
+  "title": "Peer review confirms AI search of Hubble archive; 811 objects had no prior record: ESA",
+  "project": "esa-anomalymatch-hubble",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "intergovernmental"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation; lens candidates revised down",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at the European Space Agency, published in Astronomy & Astrophysics.",
+  "in_short": "The ESA team's AI search of Hubble's archive passed peer review. The published paper counts more than 1,300 unusual objects, about two thirds of them never described in the scientific literature.",
+  "impact": "In Astronomy & Astrophysics, the team reports 1,339 anomalies, 811 of which (about 65%) have no literature reference. The abstract lists 86 candidate gravitational lenses, down from 138 in the first preprint, with 18 jellyfish galaxies and 417 merging or interacting galaxies. The search of about 100 million cutouts takes 2 to 3 days.",
+  "caveats": "Figures differ within the paper: its introduction cites 1,176 anomalies and its conclusion 140 lenses and 629 mergers. Objects were classified by the authors' visual inspection, and lens candidates still need confirmation. No measured comparison with manual searches. ESA's January 2026 release cites nearly 1,400 objects, more than 800 of them new.",
+  "in_detail": "The paper was received in May 2025 and accepted in October 2025. It ranks Hubble Legacy Archive cutouts with the AnomalyMatch network and classifies the top-ranked sources by eye, then checks each against the literature.",
+  "updates": "2025-05-06-anomalymatch-hubble-preprint",
+  "sources": [
+    {
+      "title": "Identifying astrophysical anomalies in 99.6 million source cutouts from the Hubble Legacy Archive using AnomalyMatch (Astronomy & Astrophysics)",
+      "url": "https://www.aanda.org/articles/aa/full_html/2025/12/aa55512-25/aa55512-25.html",
+      "kind": "primary"
+    },
+    {
+      "title": "1400 quirky objects found in Hubble's archive (ESA)",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/1400_quirky_objects_found_in_Hubble_s_archive",
+      "kind": "primary"
+    }
+  ]
+}

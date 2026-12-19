@@ -1,0 +1,33 @@
+{
+  "id": "2026-03-03-cleveland-clinic-ai-trial-screening",
+  "date": "2026-03-03",
+  "added": "2026-12-18",
+  "title": "AI chart review enrolled rare-disease trial patients far faster: Cleveland Clinic",
+  "project": "dyania-synapsis-trial-screening",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "7 enrolled in 6 days versus 10 in 90 days by usual screening",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Cleveland Clinic with Dyania Health, maker of the Synapsis AI system.",
+  "in_short": "Finding patients for clinical trials of rare diseases is slow. At Cleveland Clinic, AI that reads medical records found eligible heart patients for a drug trial much faster than the usual manual screening.",
+  "impact": "The AI reviewed 1,476 patients' records in one week and flagged 46 possible matches, answering 7,700 eligibility questions with 96.2% accuracy. AI-assisted screening enrolled 7 patients in six days, against 10 in 90 days by traditional screening (Cleveland Clinic, on the Journal of Cardiac Failure paper).",
+  "caveats": "Small enrolment numbers, so chance could explain part of the difference. One trial and one health system. Manual review accuracy was not measured for comparison. The AI maker took part. Enrolment stopped early once the site met its goal.",
+  "in_detail": "The system combined structured record data with language processing to pre-screen patients for a Phase 3 trial in transthyretin amyloid cardiomyopathy, across 25 hospitals and 250 outpatient centres. Clinicians reviewed its suggestions, which came with auditable justifications. It correctly excluded 198 of 200 ineligible patients.",
+  "sources": [
+    {
+      "title": "AI-driven chart review accurately identifies potential rare disease trial participants in new study (Cleveland Clinic)",
+      "url": "https://newsroom.clevelandclinic.org/2026/03/03/ai-driven-chart-review-accurately-identifies-potential-rare-disease-trial-participants-in-new-study",
+      "kind": "primary"
+    }
+  ]
+}

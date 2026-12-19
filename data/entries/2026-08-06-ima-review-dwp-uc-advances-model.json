@@ -1,0 +1,33 @@
+{
+  "id": "2026-08-06-ima-review-dwp-uc-advances-model",
+  "date": "2026-08-06",
+  "added": "2026-12-19",
+  "title": "Citizens' rights watchdog finds no added risk to EU nationals from fraud model: DWP",
+  "project": "dwp-universal-credit-advances-model",
+  "updates": "2026-07-09-dwp-uc-advances-model-second-year",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "An outside check with no figures; finds no added risk",
+  "evidence": "independent",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The Independent Monitoring Authority for the Citizens' Rights Agreements (IMA), reviewing the UK Department for Work and Pensions' model.",
+  "in_short": "Reports said the UK benefits department's fraud model for advance payments treated some nationalities unfairly. An independent watchdog reviewed it and found EU and EEA citizens were not put at greater risk. It published no figures.",
+  "impact": "The IMA reviewed data DWP shared and made an onsite visit. It concluded that nationality, or anything similar, is not a risk factor in the model, and that EU and EEA EFTA citizens with rights under the agreements are at no increased risk of disadvantage. It took no further action.",
+  "caveats": "No figures are published because DWP says the data are classified, and the review covers only citizens protected by the agreements. DWP's own July 2026 assessment found non-UK nationals referred 3.35 times as often as UK nationals without more correct referrals; the IMA's page does not address that figure.",
+  "in_detail": "The review followed reports to the IMA of possible discrimination against certain nationalities in advance claims handled with machine learning. It cited DWP's July 2025 fairness assessment and said it was assured DWP has effective safeguards against unnecessary bias. It is a qualitative compliance review, not a statistical evaluation.",
+  "sources": [
+    {
+      "title": "Inquiry into machine learning in Universal Credit Advance claims (Independent Monitoring Authority for the Citizens' Rights Agreements)",
+      "url": "https://ima-citizensrights.org.uk/?p=10832",
+      "kind": "primary"
+    }
+  ]
+}

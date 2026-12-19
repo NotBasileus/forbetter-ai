@@ -89,5 +89,26 @@
     "url": "https://www.future-ed.org/when-teachers-rely-on-ai-student-engagement-drops-study-finds/",
     "category": "education",
     "why": "Found 2026-12-18 in the Q4 2025 backfill. Coverage says average achievement did not change, students found classes less engaging, and students of lower-achieving classes did worse, but gives no figures. Open the June 2026 draft for effect sizes and its first public date; likely a setback or mixed."
+  },
+  {
+    "title": "Anthropic: Claude agents find a novel enzyme system (ART)",
+    "date": "2026-09-23",
+    "url": "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system",
+    "category": "science",
+    "why": "Held by the 2026 backfill under the old biology-design hold, released 2026-12-19 to normal handling. Start from the summary; check the first public date, what was measured in the lab, and the category (health if the benefit is downstream drug or medical use)."
+  },
+  {
+    "title": "StriMap screens bacterial peptides for immune-receptor lookalikes (Nature Communications)",
+    "date": "2026-09-25",
+    "url": "https://www.nature.com/articles/s41467-026-78063-1",
+    "category": "science",
+    "why": "Held by the 2026 backfill under the old biology-design hold, released 2026-12-19 to normal handling. Start from the abstract; check for an earlier preprint and what was confirmed in the lab."
+  },
+  {
+    "title": "Google DeepMind SynthID Bio watermarking for AI-designed proteins (Nature)",
+    "date": "2026-09-30",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synthid-bio/",
+    "category": "safety",
+    "why": "Held by the 2026 backfill under the old biology-design hold, released 2026-12-19 to normal handling. Start from the release; check for a measured detection result and whether it is available for use."
   }
 ]

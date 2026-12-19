@@ -1,0 +1,34 @@
+{
+  "id": "2025-08-07-perch-v2-bioacoustics",
+  "date": "2025-08-07",
+  "added": "2026-12-18",
+  "title": "Open AI sound model finds rare Hawaiian bird calls about 50 times faster: Google Perch",
+  "project": "google-perch",
+  "category": "nature",
+  "regions": [
+    "Global",
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Sound search nearly 50 times faster than usual methods, an efficiency gain",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Google DeepMind, with users including the University of Hawaiʻi's LOHE Bioacoustics Lab.",
+  "in_short": "Google DeepMind released a new version of its open AI model that picks out animal sounds in long field recordings, now including mammals, frogs and reef sounds. Researchers in Hawaiʻi say the earlier version found endangered honeycreeper calls far faster than before.",
+  "impact": "The University of Hawaiʻi's LOHE Lab found honeycreeper sounds nearly 50 times faster than with its usual methods, using the earlier Perch version. The first version was downloaded over 250,000 times; the new one is trained on nearly twice as much data (Google DeepMind). Benchmark gains were described without scores.",
+  "caveats": "Figures from the builder; the 50-times figure comes from the earlier version and its method is not described. Faster sound search is a step from protecting birds, which was not measured. No scores were given for the new model.",
+  "in_detail": "Perch's new open model, on Kaggle, is trained on sources such as Xeno-Canto and iNaturalist and covers birds, mammals, amphibians and human noise, with better transfer to underwater settings such as coral reefs. Users can build new classifiers in under an hour.",
+  "sources": [
+    {
+      "title": "How AI is helping advance the science of bioacoustics to save endangered species (Google DeepMind)",
+      "url": "https://deepmind.google/blog/how-ai-is-helping-advance-the-science-of-bioacoustics-to-save-endangered-species/",
+      "kind": "primary"
+    }
+  ]
+}

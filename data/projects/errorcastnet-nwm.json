@@ -1,0 +1,6 @@
+{
+  "id": "errorcastnet-nwm",
+  "name": "Errorcastnet for the US National Water Model",
+  "description": "A University of Michigan neural network that learns and corrects the errors in NOAA's National Water Model flood forecasts.",
+  "status": "active"
+}

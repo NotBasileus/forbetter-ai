@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-energy-1",
@@ -27,6 +27,21 @@
    "id": "bf-2025-energy-5",
    "query": "AI grid utility November 2025 results reduced outages or energy savings measured",
    "results": 10
+  },
+  {
+   "id": "bf-2025-energy-6",
+   "query": "AI grid OR battery OR solar August 2025 results utility measured savings pilot",
+   "results": 18
+  },
+  {
+   "id": "bf-2025-energy-7",
+   "query": "AI energy efficiency July 2025 data center OR buildings measured savings verified",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-energy-8",
+   "query": "AI electricity bills OR grid outages September 2025 utility customers results",
+   "results": 17
   }
  ],
  "items": [
@@ -50,6 +65,39 @@
    "reason": "Capacity identified for data center customers; connections are expected next year and no benefit in a category is described.",
    "found_by": [
     "bf-2025-energy-4"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "California grid gets a record power assist from a 100k home battery fleet (Electrek)",
+   "url": "https://electrek.co/2025/08/04/california-grid-gets-a-record-power-assist-from-a-100k-home-battery-fleet/",
+   "date": "2025-08-04",
+   "outcome": "skipped",
+   "reason": "Not opened; a battery dispatch event with no AI role named in the listing.",
+   "found_by": [
+    "bf-2025-energy-6"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Uplight powers record summer of load flexibility (press release)",
+   "url": "https://www.utilitydive.com/press-release/20251103-uplight-powers-record-summer-of-load-flexibility-increasing-customer-parti/",
+   "date": "2025-11-03",
+   "outcome": "lead",
+   "reason": "Q4 2025 vendor release, not opened; check whether AI is named and for measured figures.",
+   "found_by": [
+    "bf-2025-energy-6"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Avista, PG&E, Ameren AI demonstrations (Utility Dive via Yahoo)",
+   "url": "https://www.yahoo.com/news/avista-pg-e-ameren-ai-091844645.html",
+   "date": "2025-03-07",
+   "outcome": "lead",
+   "reason": "For the Q1 2025 window.",
+   "found_by": [
+    "bf-2025-energy-6"
    ],
    "category": "energy"
   }

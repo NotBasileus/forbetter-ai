@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-safety-1",
@@ -21,6 +21,21 @@
   {
    "id": "bf-2025-safety-4",
    "query": "AI fraud scam detection December 2025 results losses prevented bank",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-safety-5",
+   "query": "AI road safety OR fraud OR scam July 2025 results crashes OR losses fell measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-safety-6",
+   "query": "AI camera police OR fire detection August 2025 results incidents detected earlier percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-safety-7",
+   "query": "AI safety cameras OR emergency response September 2025 results lives OR response time measured",
    "results": 10
   }
  ],
@@ -56,6 +71,39 @@
    "reason": "Same result as 2025-10-28-samsara-fleet-crash-rates.",
    "found_by": [
     "bf-2025-safety-2"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Over 1,000 AI cameras help spot California wildfires before the first 911 call (FireRescue1)",
+   "url": "https://www.firerescue1.com/artificial-intelligence/over-1-000-ai-cameras-help-spot-calif-wildfires-before-the-first-911-call",
+   "date": "2025-09-19",
+   "outcome": "entry",
+   "entry_id": "2025-09-19-alertcalifornia-fires-before-911",
+   "found_by": [
+    "bf-2025-safety-6"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI cameras spotted more than 1000 bushfires over summer (AAP)",
+   "url": "https://aapnews.aap.com.au/news/ai-cameras-spotted-more-than-1000-bushfires-over-summer",
+   "date": "2026-04-21",
+   "outcome": "entry",
+   "entry_id": "2026-04-21-pano-ai-bushfires-australia",
+   "found_by": [
+    "bf-2025-safety-6"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI traffic enforcement minimizes crashes without shifting risk (INFORMS)",
+   "url": "https://www.eurekalert.org/news-releases/1084606",
+   "date": "2025-05-20",
+   "outcome": "lead",
+   "reason": "For the Q2 2025 window.",
+   "found_by": [
+    "bf-2025-safety-7"
    ],
    "category": "safety"
   }

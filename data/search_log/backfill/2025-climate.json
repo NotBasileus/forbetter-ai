@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-climate-1",
@@ -22,6 +22,21 @@
    "id": "bf-2025-climate-4",
    "query": "AI climate December 2025 deployed results tonnes CO2 avoided measured",
    "results": 10
+  },
+  {
+   "id": "bf-2025-climate-5",
+   "query": "AI emissions OR methane OR deforestation July 2025 results measured reduction satellite",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-climate-6",
+   "query": "AI carbon emissions cut company OR city September 2025 measured results report",
+   "results": 19
+  },
+  {
+   "id": "bf-2025-climate-7",
+   "query": "AI cut emissions OR methane leaks fixed August 2025 company results",
+   "results": 17
   }
  ],
  "items": [
@@ -66,6 +81,28 @@
    "reason": "Not opened; a report of where plumes were seen, with no AI result evident in the listing.",
    "found_by": [
     "bf-2025-climate-2"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "AI helping UN detect methane emissions (UNEP)",
+   "url": "https://www.unep.org/en/news-and-stories/press-release/ai-helping-un-detect-methane-emissions-and-spark-real-reductions",
+   "date": "2026-07-15",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-07-15-unep-mars-ai-methane.",
+   "found_by": [
+    "bf-2025-climate-5"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Google reports cut in energy per AI query (Carbon Pulse)",
+   "url": "https://carbon-pulse.com/428079/",
+   "date": "2025-08",
+   "outcome": "skipped",
+   "reason": "About the footprint of AI itself, not AI producing a benefit in a category.",
+   "found_by": [
+    "bf-2025-climate-6"
    ],
    "category": "climate"
   }

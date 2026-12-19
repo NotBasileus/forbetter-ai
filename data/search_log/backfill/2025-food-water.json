@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-food-water-1",
@@ -16,6 +16,21 @@
   {
    "id": "bf-2025-food-water-3",
    "query": "AI irrigation OR fisheries OR crop insurance December 2025 pilot results water saved farmers income",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-food-water-4",
+   "query": "AI water leak OR irrigation OR fisheries July 2025 results utility saved measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-food-water-5",
+   "query": "AI crop disease OR pest detection September 2025 farmers field results losses reduced",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-food-water-6",
+   "query": "AI farmers advice app August 2025 study yields income randomized India OR Africa",
    "results": 10
   }
  ],
@@ -72,6 +87,39 @@
    "reason": "Not opened; check date and results.",
    "found_by": [
     "bf-2025-food-water-2"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "New AI leak detection saves water utility (Oldcastle Infrastructure)",
+   "url": "https://oldcastleinfrastructure.com/study/new-ai-leak-detection-saves-water-utility/",
+   "date": "2025-06-13",
+   "outcome": "entry",
+   "entry_id": "2025-06-13-civilsense-midwest-main-break",
+   "found_by": [
+    "bf-2025-food-water-4"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Plantix insights on AI pest and disease detection (GSMA)",
+   "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/detecting-and-managing-crop-pests-and-diseases-with-ai-insights-from-plantix/",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; check date and farmer-reported results.",
+   "found_by": [
+    "bf-2025-food-water-5"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Farmer.Chat in Kenya trial registration (AEA registry)",
+   "url": "https://www.socialscienceregistry.org/trials/17035",
+   "date": "unknown",
+   "outcome": "skipped",
+   "reason": "A trial registration with no results.",
+   "found_by": [
+    "bf-2025-food-water-6"
    ],
    "category": "food-water"
   }

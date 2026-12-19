@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-health-1",
@@ -22,6 +22,21 @@
    "id": "bf-2025-health-4",
    "query": "\"December 2025\" AI study patients Lancet OR NEJM AI OR Nature Medicine results primary care Africa India",
    "results": 10
+  },
+  {
+   "id": "bf-2025-health-5",
+   "query": "AI study patients results July 2025 hospital trial published outcomes improved",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-health-6",
+   "query": "AI diagnosis tool August 2025 study accuracy doctors compared randomized",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-health-7",
+   "query": "AI health September 2025 rollout results NHS OR clinic patients waiting times cut",
+   "results": 15
   }
  ],
  "items": [
@@ -77,6 +92,61 @@
    "reason": "Seen in results; dated 2024, not opened. For the 2024 health cell.",
    "found_by": [
     "bf-2025-health-3"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Pioneering an AI clinical copilot with Penda Health (OpenAI)",
+   "url": "https://openai.com/index/ai-clinical-copilot-penda-health",
+   "date": "2025-07-22",
+   "outcome": "entry",
+   "entry_id": "2025-07-22-penda-ai-consult-errors",
+   "found_by": [
+    "bf-2025-health-5"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "GOSH-led trial of AI scribe technology (Great Ormond Street Hospital)",
+   "url": "https://www.gosh.nhs.uk/news/researchgosh-led-trial-of-ai-scribe-technology-shows-transformative-benefits-for-patients-and-clinicians-across-london/",
+   "date": "2025-09-04",
+   "outcome": "entry",
+   "entry_id": "2025-09-04-tortus-ai-scribe-london-trial",
+   "found_by": [
+    "bf-2025-health-7"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Major NHS AI scribe trial shows transformative patient benefits (Digital Health)",
+   "url": "https://www.digitalhealth.net/2025/09/major-nhs-ai-scribe-trial-shows-transformative-patient-benefits/",
+   "date": "2025-09",
+   "outcome": "on-site",
+   "reason": "Same result as 2025-09-04-tortus-ai-scribe-london-trial; page would not open.",
+   "found_by": [
+    "bf-2025-health-7"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "More patients seen quicker for eye care with AI (NHS South East)",
+   "url": "https://www.england.nhs.uk/south-east/2025/10/09/more-patients-seen-quicker-for-eye-care-as-region-harnesses-power-of-ai-to-cut-waiting-times/",
+   "date": "2025-10-09",
+   "outcome": "lead",
+   "reason": "Q4 2025 result not opened in the Q4 run; open for figures.",
+   "found_by": [
+    "bf-2025-health-7"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Major NHS AI trial delivers time and cost savings (GOV.UK, Copilot)",
+   "url": "https://www.gov.uk/government/news/major-nhs-ai-trial-delivers-unprecedented-time-and-cost-savings",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; check date, measured versus projected figures, and whether a benefit to patients is described.",
+   "found_by": [
+    "bf-2025-health-7"
    ],
    "category": "health"
   }

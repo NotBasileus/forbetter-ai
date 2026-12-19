@@ -35,4 +35,4 @@ Write or extend `data/search_log/backfill/<year>-<category>.json` in the same fo
 
 ## 6. Report
 
-Finish with a short message: the model you ran on, the cell worked on, how many searches ran, how many entries were added, how many setbacks among them, any entry rated differently from similar entries already on the site and why, and the cell's new status. If every cell is `done`, say that the backfill is complete and change nothing.
+Finish with a short message: the model you ran on, the cell worked on, how many searches ran, how many entries were added, how many setbacks among them, any entry rated differently from similar entries already on the site and why, and the cell's new status. Decide close calls yourself as `CLAUDE.md` "Consistency" says; list a question only when no rule covers the case, with the gap and the call you made. If every cell is `done`, say that the backfill is complete and change nothing.

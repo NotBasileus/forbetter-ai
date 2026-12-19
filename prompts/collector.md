@@ -51,4 +51,4 @@ Search results that are plainly off-topic need no record. Then run `python3 tool
 
 ## 7. Report
 
-Finish with a short message: the model you ran on, how many searches ran, how many entries were added, and for each its title, outcome and three ratings. Name any entry rated differently from similar entries already on the site, and why. Then list every result left out tonight, one line each: its title and the reason you logged. If none were added, say so in one line before that list.
+Finish with a short message: the model you ran on, how many searches ran, how many entries were added, and for each its title, outcome and three ratings. Name any entry rated differently from similar entries already on the site, and why. Then list every result left out tonight, one line each: its title and the reason you logged. Decide close calls yourself as `CLAUDE.md` "Consistency" says; list a question only when no rule covers the case, with the gap and the call you made. If none were added, say so in one line before that list.

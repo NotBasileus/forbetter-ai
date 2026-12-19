@@ -124,7 +124,7 @@ Date every result by when it first became public. Many results appear first as a
 
 When a result already recorded changes status on a rated field, the change is a separate entry, never an edit to the earlier one. Examples: a preprint passes peer review; an outside group checks it; a pilot moves into routine or real-time use; a regulator approves it; it is withdrawn. The new entry is dated to the change, sets `updates` to the earlier entry, and says in `in_short` what changed. Rate it for the change itself: a peer-reviewed confirmation with unchanged figures is `minor` significance; a withdrawal or failed check is a `setback`. If the published figures differ from the preprint's, give the new figures and say how they changed.
 
-If you find the status change first and the original result is not on the site, add both: the original dated to its first public appearance and rated as things stood then, and the status change linked to it with `updates`. The original may fall before the search window; the later status change is what qualifies it.
+If you find the status change first and the original result is not on the site, add both: the original dated to its first public appearance and rated as things stood then, and the status change linked to it with `updates`. The original may fall before the search window; the later status change is what qualifies it. When an earlier result is added after a later entry on the same project, set the later entry's empty `updates` to it; this changes no rating and needs no correction note.
 
 ## Verification and sourcing
 
@@ -136,7 +136,7 @@ If you find the status change first and the original result is not on the site, 
 - Sources in any language are fine. Translate carefully, keep every number exactly as published, and add the language to the source title, for example "(in Portuguese)".
 - Write everything in your own words. No quotations longer than a short phrase, and at most one per entry.
 - Do not copy images, charts or long passages from sources.
-- Existing entries are revisited only when a run finds a source that conflicts with what an entry records. Then fix the entry and add a dated correction note.
+- Existing entries are revisited only when a run finds a source that conflicts with what an entry records, or to add an `updates` link as described under Dates and status changes. For a conflict, fix the entry and add a dated correction note.
 - For biology and chemistry design results (proteins, antibodies, RNA, drugs, enzymes, delivery systems), take figures from the abstract, results summary or press release; do not read the methods or supplementary material. Record only what was achieved and measured, never sequences, structures, synthesis steps or protocols.
 
 ## Writing style
@@ -166,7 +166,7 @@ Stages can be skipped: a public release can go straight to `in-use`. Examples: D
 
 The four steps below are the test that decides each case.
 
-1. **Compare with what they had.** The baseline is what the same people actually had before: business as usual, the standard method, the tool already in use, or how well people do the task. Never compare against doing nothing; a maker's earlier version counts only if people use it. Rate the overall or typical figure, never a best case ("up to"), the best site or the best subgroup. Rate measured figures only: estimates and projections never count.
+1. **Compare with what they had.** The baseline is what the same people actually had before: business as usual, the standard method, the tool already in use, or how well people do the task. Never compare against doing nothing; a maker's earlier version counts only if people use it. Rate the overall or typical figure, never a best case ("up to"), the best site or the best subgroup. Rate measured figures only: estimates and projections never count. When the outcomes that count point to different levels, rate the lower.
 2. **Name what changed.** A *wellbeing* outcome is health or life, safety, learning, income or harvests, food and water, emissions or ecosystems, access someone lacked, or a lab or research result aimed at one of these. An *efficiency* outcome is time, waiting, delay, cost, staff, energy or throughput for the same result, including speed that makes a task practical for the first time.
 3. **Size the gap on one scale.** Compare the result with the baseline as a ratio; a reduction counts by what remains (cut to a third is three times better). Effects reported in standard deviations (SD) use the SD column.
 
@@ -176,7 +176,7 @@ The four steps below are the test that decides each case.
 | `moderate` | At least a tenth better, or 0.1 SD or more | Three times better or more |
 | `minor` | Anything smaller | Anything smaller |
 
-4. **No usable comparison is `minor`.** A comparison is usable when the source names what it compared against and gives enough to size the gap. A change reported since the AI started, without starting figures or a period, is usable but rates no higher than `moderate`. An unnamed comparison ("comparable models") is not usable. A confirmation, status change or local expansion of a result already on the site is `minor`. A setback is rated by what it overturns: `major` when that was widely relied on. A claimed solution to a long-open problem (a proof, a counterexample) counts as something that could not be done at all only once someone other than its authors has checked it; until then it rates no higher than `moderate`, and the outside check is its own entry, rated `major`.
+4. **No usable comparison is `minor`.** A comparison is usable when the source names what it compared against and gives enough to size the gap. A change reported since the AI started, without starting figures or a period, is usable but rates no higher than `moderate`. An unnamed comparison ("comparable models") is not usable. A confirmation, status change or local expansion of a result already on the site is `minor`. A setback is rated by what it overturns: `major` when that was widely relied on. A claimed solution to a long-open problem (a proof, a counterexample) counts as something that could not be done at all only once someone other than its authors has checked it (journal peer review counts); until then it rates no higher than `moderate`, and the outside check is its own entry, rated `major`.
 
 Rate the outcome that was measured, even when it is a step from the benefit (sign-ups rather than tests), and say so in `caveats`, as you do when the comparison is not the standard non-AI way of doing the job. Most entries are `moderate` or `minor`. Examples: UNEP's methane alerts got super-emitter leaks fixed that no one was acting on (`major`); ECMWF's AI sub-seasonal model matched its physics model at about 1/200 of the energy (`moderate`, efficiency); a city phone line cut missed calls to a sixth (`moderate`, efficiency).
 
@@ -209,6 +209,8 @@ Rate the outcome that was measured, even when it is a step from the benefit (sig
 ## Consistency
 
 Same evidence, same outcome and ratings. Judge only what the sources show, never the country, the organization, or how the result fits a story about AI, good or bad. Before finishing an entry, compare its outcome and ratings with one or two similar entries already on the site (same category and kind of result). If you rate it differently, the difference must come from the evidence, and the run's report names the case.
+
+Decide every close call yourself by these rules, taking the lower reading when two fit. Record the call in one line: in the entry's `caveats` when it matters to readers, otherwise in the search log item's `reason`. Raise a question in the run's report only when no rule covers the case, and name the gap and the call you made meanwhile.
 
 ## Categories
 

@@ -1,0 +1,38 @@
+{
+  "id": "2024-09-05-alphaproteo-binders",
+  "date": "2024-09-05",
+  "added": "2026-12-19",
+  "title": "Protein binders beat prior methods on seven targets, fail an eighth: AlphaProteo",
+  "project": "alphaproteo",
+  "category": "science",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "significance_reason": "About 10x stronger binding than best prior methods; failed one target",
+  "who": "Google DeepMind, with validation work by groups at the Francis Crick Institute in London.",
+  "in_short": "Google DeepMind's system designs small proteins that latch onto a chosen target protein, a step used in making drugs and research tools. In lab tests it bound seven targets more tightly than earlier design methods, and failed on an eighth.",
+  "impact": "Reported by DeepMind: across seven targets, designed binders bound 3 to 300 times more strongly than the best existing design methods, about 10 times more strongly on average. Success rates in the lab ranged from 9% to 88% of candidates tested, highest for the viral protein BHRF1. No binders were obtained for an eighth target, TNF-alpha.",
+  "caveats": "DeepMind's own figures, in a preprint that has not been peer reviewed. Binding is an early step: none of these proteins has been shown to work as a drug or research tool in animals or people. The system was not released for general use. Rated moderate rather than major because it failed on one of the eight targets tried.",
+  "in_detail": "Given a target structure and preferred binding site, the model generates candidate binders, which were then made and measured in DeepMind's own wet lab against published designs for the same targets. Groups at the Francis Crick Institute confirmed that some stronger binders for the SARS-CoV-2 spike receptor-binding domain and VEGF-A interacted as predicted, and some spike binders stopped the virus infecting cells in culture. DeepMind describes it as the first AI tool to design a working binder for VEGF-A.",
+  "sources": [
+    {
+      "title": "AlphaProteo generates novel proteins for biology and health research (Google DeepMind)",
+      "url": "https://deepmind.google/blog/alphaproteo-generates-novel-proteins-for-biology-and-health-research/",
+      "kind": "primary"
+    },
+    {
+      "title": "De novo design of high-affinity protein binders with AlphaProteo (preprint)",
+      "url": "https://arxiv.org/abs/2409.08022",
+      "kind": "primary"
+    }
+  ]
+}

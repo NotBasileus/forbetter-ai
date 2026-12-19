@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-02-pinal-nature-paper",
+  "date": "2026-11-02",
+  "added": "2026-12-19",
+  "title": "Peer-reviewed lab tests of proteins designed from text prompts: Pinal",
+  "project": "pinal",
+  "category": "science",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "significance_reason": "Best design gave 1.7 times the natural protein's pathway output",
+  "who": "A team at Westlake University in China.",
+  "in_short": "Pinal's work designing proteins from plain-language prompts is now published in Nature, with lab tests on four design tasks. One designed protein raised the output of a carbon-fixing enzyme pathway to 1.7 times that of the natural protein it replaced.",
+  "impact": "On the Nature paper, as reported in coverage: designs were made and tested for four functions. For a green-glowing protein, 29 of 50,000 generated sequences were tested and 1 glowed. For a shuttle protein, 5 of 20 candidates worked, and the best raised a multi-enzyme carbon dioxide fixation pathway's output to 1.7 times that of the natural version. Enzymes for breaking down PET plastic and for processing alcohol were also made and worked.",
+  "caveats": "Hit rates were low: one glowing protein from 29 tested. The authors note their screening may confine designs to a narrow part of the design space, and that checking designs still needs a well-equipped lab. Figures come from coverage, as the journal page would not open. Some lab tests first appeared in an earlier preprint, and the exact journal date could not be confirmed, so this may be earlier.",
+  "in_detail": "Peer review is the status change here, and the published paper adds lab results on four design tasks. Training used about 135 million protein sequences and roughly 1.7 billion protein-text pairs, with structures predicted by AlphaFold. The carbon dioxide fixation result compares the designed shuttle protein against the natural protein in the same multi-enzyme pathway. A web server and code are available from the authors.",
+  "updates": "2025-05-27-pinal-lab-tests",
+  "sources": [
+    {
+      "title": "Scientists can now ask AI to design proteins using plain language (Singularity Hub)",
+      "url": "https://singularityhub.com/2026/11/02/scientists-can-now-ask-ai-to-design-proteins-using-plain-language/",
+      "kind": "independent"
+    },
+    {
+      "title": "Model card for Pinal (Hugging Face)",
+      "url": "https://huggingface.co/westlake-repl/Pinal",
+      "kind": "primary"
+    }
+  ]
+}

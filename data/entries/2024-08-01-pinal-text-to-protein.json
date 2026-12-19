@@ -1,0 +1,32 @@
+{
+  "id": "2024-08-01-pinal-text-to-protein",
+  "date": "2024-08-01",
+  "added": "2026-12-19",
+  "title": "AI designs protein sequences from plain-language prompts: Pinal",
+  "project": "pinal",
+  "category": "science",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "significance_reason": "Benchmark proxies only; 13% of held-out designs matched intent",
+  "who": "A team at Westlake University in China.",
+  "in_short": "A model from Westlake University turns a written description of what a protein should do into candidate protein sequences. At this stage the designs were only assessed by computer, not made in a lab.",
+  "impact": "In the team's preprint, about 13% of designs from 100 held-out descriptions matched the intended structure on the paper's structural similarity measure, with average predicted confidence around 70 pLDDT. About half of its designs had predictable functions on a keyword recovery check, against about 10% for ESM3. It scored better than ProteinDT, Chroma, ProGen2 and ESM3 on the paper's text-match and foldability measures.",
+  "caveats": "Everything was computed; the preprint calls it a dry evaluation, with no proteins made or tested. The figures are the builders' own and were not peer reviewed at this point. Rated minor because the comparisons are design-quality proxies rather than a measured benefit, and the typical hit rate on unfamiliar descriptions was 13%.",
+  "in_detail": "The system works in two stages: a text encoder and structure decoder propose candidate backbones from the description, then a sequence model fills them in and the system ranks the combinations before returning its top designs. Evaluation used a text-protein match score, predicted foldability and keyword recovery against four text-to-protein baselines on held-out descriptions. The paper reports fifty candidates sampled per description, of which the top five were assessed.",
+  "sources": [
+    {
+      "title": "Toward De Novo Protein Design from Natural Language (preprint)",
+      "url": "https://www.biorxiv.org/content/10.1101/2024.08.01.606258v1",
+      "kind": "primary"
+    }
+  ]
+}

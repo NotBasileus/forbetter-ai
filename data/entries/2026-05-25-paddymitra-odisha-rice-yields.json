@@ -12,8 +12,8 @@
     "research institute"
   ],
   "maturity": "tested",
-  "significance": "moderate",
-  "significance_reason": "Net return per hectare about a quarter above farmers' usual practice",
+  "significance": "minor",
+  "significance_reason": "Yield 7.4 to 11.6% above usual practice; net return higher",
   "evidence": "self-reported",
   "method": "controlled",
   "outcome": "advance",
@@ -27,6 +27,12 @@
       "title": "Meet PaddyMitra, an AI extension agent (Rice Today, IRRI)",
       "url": "https://ricetoday.irri.org/meet-paddymitra-an-ai-extension-agent/",
       "kind": "primary"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-19",
+      "note": "Significance changed from moderate to minor: yield gains span the minor and moderate levels, and the rule now rates the lower level when outcomes that count point to different levels."
     }
   ]
 }

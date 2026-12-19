@@ -1,0 +1,32 @@
+{
+  "id": "2026-05-04-aps-ai-wildfire-cameras-arizona",
+  "date": "2026-05-04",
+  "added": "2026-12-19",
+  "title": "AI cameras alert crews about 45 minutes before first 911 call, utility says: APS",
+  "project": "aps-ai-wildfire-cameras",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Average head start stated by staff; no measured data given",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Arizona Public Service, an electric utility, working with state and federal fire agencies.",
+  "in_short": "An Arizona utility runs AI-watched cameras that spot wildfire smoke. It says alerts arrive about 45 minutes before the first emergency call, on average.",
+  "impact": "An APS meteorologist said the cameras notify crews about 45 minutes faster on average than the first 911 call. The utility had nearly 40 cameras running, with 71 planned. One fire spotted on a camera feed in March was contained before it passed 7 acres (Associated Press).",
+  "caveats": "The 45-minute figure is a staff member's stated average with no data or method published. One contained fire is an example, not a measured effect. Whether fires burned less area was not measured.",
+  "in_detail": "The cameras are monitored by AI for signs of smoke, and alerts go to fire agencies. The Associated Press report covered several Western states' AI detection networks; this entry records only the Arizona utility's stated timing.",
+  "sources": [
+    {
+      "title": "States across the wildfire-prone West use AI for early detection (Associated Press, via Albuquerque Journal)",
+      "url": "https://www.abqjournal.com/news/states-across-the-wildfire-prone-west-use-ai-for-early-detection/3035434",
+      "kind": "independent"
+    }
+  ]
+}

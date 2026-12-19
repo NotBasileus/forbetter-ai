@@ -1,0 +1,37 @@
+{
+  "id": "2025-01-09-edo-nigeria-ai-tutor-trial",
+  "date": "2025-01-09",
+  "added": "2026-12-19",
+  "title": "Six weeks of AI tutoring lifts English scores in randomized trial: Edo, Nigeria",
+  "project": "edo-ai-tutoring-pilot",
+  "category": "education",
+  "regions": [
+    "Nigeria"
+  ],
+  "org_types": [
+    "intergovernmental"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "About 0.3 SD gain against students without the program",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "The World Bank, evaluating an after-school pilot in Edo State, Nigeria, that used Microsoft Copilot.",
+  "in_short": "Secondary school students in Nigeria who joined a six-week after-school program with an AI tutor did better in English, AI knowledge and digital skills than similar students who did not join.",
+  "impact": "Students randomly offered the program outperformed others by about 0.3 standard deviations, and also did better on end-of-year exams (World Bank blog). The full working paper of May 20, 2025 gives 0.31 SD overall and 0.23 SD on English, the main outcome.",
+  "caveats": "Evaluated by World Bank staff in a World Bank-supported pilot, so rated self-reported, the lower reading; not yet peer reviewed. Six weeks in one state. The years-of-schooling comparisons are the authors' conversions, not measured.",
+  "in_detail": "A randomized evaluation of an after-school program for first-year senior secondary students, run June to July 2024. Students worked with GPT-4-based Microsoft Copilot as a virtual tutor, then sat a pen-and-paper test. Gains rose with days attended, and girls, who started behind, gained more.",
+  "sources": [
+    {
+      "title": "From chalkboards to chatbots: Transforming learning in Nigeria, one prompt at a time (World Bank Blogs)",
+      "url": "https://blogs.worldbank.org/en/education/From-chalkboards-to-chatbots-Transforming-learning-in-Nigeria",
+      "kind": "primary"
+    },
+    {
+      "title": "From Chalkboards to Chatbots: Evaluating the Impact of Generative AI on Learning Outcomes in Nigeria (World Bank Policy Research Working Paper 11125)",
+      "url": "https://openknowledge.worldbank.org/entities/publication/15e1ff08-15ae-4f7a-b2a8-d146e6c113ee/full",
+      "kind": "primary"
+    }
+  ]
+}

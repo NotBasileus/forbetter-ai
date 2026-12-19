@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-education-1",
@@ -31,6 +31,26 @@
   {
    "id": "bf-2025-education-6",
    "query": "AI helped students learn September 2025 school pilot results scores",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-education-7",
+   "query": "AI tutor randomized trial results students learning gains 2025 May June",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-education-8",
+   "query": "World Bank AI tutoring Nigeria OR Ghana OR Kenya results 2025 study",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-education-9",
+   "query": "AI teaching assistant study teachers time saved or grading randomized 2025 working paper April",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-education-10",
+   "query": "Kestin \"AI Tutoring Outperforms Active Learning\" preprint Research Square 2024",
    "results": 10
   }
  ],
@@ -110,6 +130,62 @@
    "reason": "For the Q1 2025 window.",
    "found_by": [
     "bf-2025-education-6"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "AI tutoring outperforms in-class active learning (Scientific Reports)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/",
+   "date": "2025-06-03",
+   "outcome": "entry",
+   "entry_id": "2025-06-03-harvard-ai-tutor-scientific-reports",
+   "found_by": [
+    "bf-2025-education-7"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "AI Tutoring Outperforms Active Learning (Research Square preprint)",
+   "url": "https://www.researchsquare.com/article/rs-4243877/v1",
+   "date": "2024-05-14",
+   "outcome": "entry",
+   "entry_id": "2024-05-14-harvard-ai-tutor-physics-preprint",
+   "found_by": [
+    "bf-2025-education-10"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "From chalkboards to chatbots (World Bank)",
+   "url": "https://blogs.worldbank.org/en/education/From-chalkboards-to-chatbots-Transforming-learning-in-Nigeria",
+   "date": "2025-01-09",
+   "outcome": "entry",
+   "entry_id": "2025-01-09-edo-nigeria-ai-tutor-trial",
+   "found_by": [
+    "bf-2025-education-8",
+    "lead"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "From Chalkboards to Chatbots, Policy Research Working Paper 11125",
+   "url": "https://openknowledge.worldbank.org/entities/publication/15e1ff08-15ae-4f7a-b2a8-d146e6c113ee/full",
+   "date": "2025-05-20",
+   "outcome": "on-site",
+   "reason": "Full working paper of the blog result; same evidence and ratings, so cited on 2025-01-09-edo-nigeria-ai-tutor-trial rather than a new entry.",
+   "found_by": [
+    "bf-2025-education-8"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "AI Assistance for Discretionary Work: feedback provision in higher education (arXiv)",
+   "url": "https://arxiv.org/html/2606.03095v1",
+   "date": "2026-06",
+   "outcome": "lead",
+   "reason": "June 2026 preprint, outside 2025; for the 2026 runs.",
+   "found_by": [
+    "bf-2025-education-9"
    ],
    "category": "education"
   }

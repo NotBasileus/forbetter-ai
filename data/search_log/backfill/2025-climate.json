@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-climate-1",
@@ -37,6 +37,26 @@
    "id": "bf-2025-climate-7",
    "query": "AI cut emissions OR methane leaks fixed August 2025 company results",
    "results": 17
+  },
+  {
+   "id": "bf-2025-climate-8",
+   "query": "AI methane detection satellite results 2025 May leaks found emissions",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-climate-9",
+   "query": "machine learning carbon emissions reduced measured study June 2025",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-climate-10",
+   "query": "AI deforestation monitoring results April 2025 alerts enforcement",
+   "results": 16
+  },
+  {
+   "id": "bf-2025-climate-11",
+   "query": "\"2025\" AI model emissions measured reduction pilot results cement OR steel OR building HVAC May 2025",
+   "results": 10
   }
  ],
  "items": [
@@ -103,6 +123,50 @@
    "reason": "About the footprint of AI itself, not AI producing a benefit in a category.",
    "found_by": [
     "bf-2025-climate-6"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "AI helping UN detect methane emissions (UNEP)",
+   "url": "https://www.unep.org/index%2Ephp/en/news-and-stories/press-release/ai-helping-un-detect-methane-emissions-and-spark-real-reductions",
+   "date": "",
+   "outcome": "on-site",
+   "reason": "UNEP MARS AI methane result already on the site.",
+   "found_by": [
+    "bf-2025-climate-8"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "AI system predicts illegal deforestation (WUR, Forest Foresight)",
+   "url": "https://www.wur.nl/en/news/ai-system-predicts-illegal-deforestation-already-prevented-clearing-30-hectares-near-gold-mine",
+   "date": "2025-09-10",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-09-10-forest-foresight-gabon-actions.",
+   "found_by": [
+    "bf-2025-climate-10"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "MAAP April 2025 posts",
+   "url": "https://maapprogram.org/2025/04",
+   "date": "2025-04-06",
+   "outcome": "skipped",
+   "reason": "No AI role in the April 2025 posts.",
+   "found_by": [
+    "bf-2025-climate-10"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Heidelberg Materials adopts Carbon Re AI (Cambridge Enterprise)",
+   "url": "https://www.enterprise.cam.ac.uk/news/heidelberg-materials-adopts-carbon-re-ai-and-abb-ability-for-improved-kiln-operations/",
+   "date": "2024-10-08",
+   "outcome": "entry",
+   "entry_id": "2024-10-08-carbon-re-mokra-cement-kiln",
+   "found_by": [
+    "bf-2025-climate-11"
    ],
    "category": "climate"
   }

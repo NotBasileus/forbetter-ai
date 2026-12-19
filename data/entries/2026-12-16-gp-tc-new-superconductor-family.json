@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-16-gp-tc-new-superconductor-family",
+  "date": "2026-12-16",
+  "added": "2026-12-19",
+  "title": "AI model points to a new family of superconductors, confirmed in the lab: Cornell",
+  "project": "cornell-gp-tc-superconductors",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "New low-temperature superconductors found; no comparison with other methods",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at Cornell, Princeton, the University of Pennsylvania and MIT, published in Nature Materials.",
+  "in_short": "A machine learning model trained on a century of experiments predicted that an untested compound would become a superconductor. Lab tests confirmed it, and three related compounds also turned out to be superconductors.",
+  "impact": "The model predicted the compound PtPb3Bi would superconduct at 2.93 K; Princeton chemists measured 2.98 K. Screening about 185,000 crystal structures flagged more than 1,000 unreported candidates predicted above 10 K, and three more superconductors were found in the same family (Cornell Chronicle).",
+  "caveats": "The new superconductors work only near absolute zero, far from practical use. The more than 1,000 candidates are predictions, not confirmed. No comparison with other prediction methods is given in the summary.",
+  "in_detail": "The model, GP-Tc, predicts transition temperatures with uncertainty estimates from descriptors of atomic neighbourhoods; four of 67 features gave nearly the same accuracy. It also predicted a nickel-oxide superconductor found after its training data was compiled. The follow-on compounds were reported in Chemistry of Materials.",
+  "sources": [
+    {
+      "title": "Chemical clue leads custom AI model to new family of superconductors (Cornell Chronicle)",
+      "url": "https://as.cornell.edu/news/chemical-clue-leads-custom-ai-model-new-family-superconductors",
+      "kind": "primary"
+    }
+  ]
+}

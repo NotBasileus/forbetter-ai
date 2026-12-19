@@ -1,0 +1,33 @@
+{
+  "id": "2026-03-12-mit-ai-building-energy-pilot",
+  "date": "2026-03-12",
+  "added": "2026-12-19",
+  "title": "AI building controls save energy in campus pilot, MIT reports: MIT",
+  "project": "mit-campus-ai-building-controls",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Summer savings from 10% to 70%; no baseline or method given",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "MIT's Office of Sustainability, Department of Facilities and research groups, with Schneider Electric.",
+  "in_short": "MIT tested machine learning that sets building heating, cooling and schedules from weather, occupancy and grid conditions. It reports summer energy savings in a pilot building.",
+  "impact": "In building NW23, building-level AI optimization saved 10% to 70% of summer energy, against 5% to 30% for smarter set points alone. Classrooms in building 66 saved up to 40% a year from scheduling combined with other control changes (MIT Office of Sustainability).",
+  "caveats": "Reported by MIT about its own campus, with no baseline or measurement method given; rated on the low end of the range. The classroom figure is a best case and mixes AI with other changes. Comfort and costs were not reported.",
+  "in_detail": "The pilot layered machine learning models over existing building controls, accounting for forecasts, occupancy, schedules and grid signals. Results are given as ranges of summer savings in one building, compared with a simpler set-point change in the same building.",
+  "sources": [
+    {
+      "title": "AI to reduce building energy use: pilot program update and next steps (MIT Office of Sustainability)",
+      "url": "https://sustainability.mit.edu/article/ai-reduce-building-energy-use-pilot-program-update-and-next-steps",
+      "kind": "primary"
+    }
+  ]
+}

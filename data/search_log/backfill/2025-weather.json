@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-weather-1",
@@ -36,6 +36,26 @@
   {
    "id": "bf-2025-weather-7",
    "query": "AI weather model July 2025 forecast skill evaluation ECMWF OR NOAA operational results",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-weather-8",
+   "query": "AI weather forecast model operational results April 2025 accuracy improvement national meteorological service",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-weather-9",
+   "query": "AI flood or extreme heat early warning results June 2025 people warned evaluation",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-weather-10",
+   "query": "AI nowcasting rainfall or monsoon forecast results May 2025 farmers India OR Africa",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-weather-11",
+   "query": "AI weather model hurricane OR typhoon forecast verified 2025 season results Met Office OR JMA OR CMA AI model",
    "results": 10
   }
  ],
@@ -137,6 +157,72 @@
    "reason": "Not opened; outside analyst verification of AIFS ENS; check date and figures.",
    "found_by": [
     "bf-2025-weather-7"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Weather Lab: cyclone predictions with AI (Google DeepMind)",
+   "url": "https://deepmind.google/discover/blog/weather-lab-cyclone-predictions-with-ai/",
+   "date": "2025-06-12",
+   "outcome": "entry",
+   "entry_id": "2025-06-12-weather-lab-cyclone-model-launch",
+   "found_by": [
+    "lead"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "NOAA deploys new generation of AI-driven global weather models (WMO)",
+   "url": "https://wmo.int/media/news-from-members/noaa-deploys-new-generation-of-ai-driven-global-weather-models",
+   "date": "2025-12-17",
+   "outcome": "skipped",
+   "reason": "Operational launch with no skill or compute figures.",
+   "found_by": [
+    "bf-2025-weather-8"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "ECMWF AI forecasts become operational",
+   "url": "https://www.ecmwf.int/en/about/media-centre/news/2025/ecmwfs-ai-forecasts-become-operational",
+   "date": "2025-02-25",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-02-25-ecmwf-aifs-operational.",
+   "found_by": [
+    "bf-2025-weather-8"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Extreme weather: AI-assisted early warning (Max Planck)",
+   "url": "https://www.mpg.de/24966451/extreme-weather-early-warning?c=152899",
+   "date": "2025-06-27",
+   "outcome": "skipped",
+   "reason": "Proposed system with no accuracy or performance figures.",
+   "found_by": [
+    "bf-2025-weather-9"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "How AI is helping 38 million farmers with advance weather predictions (Google)",
+   "url": "https://blog.google/technology/research/indian-farmers-monsoon-prediction/",
+   "date": "2025-09-15",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-09-15-india-ai-monsoon-forecasts-38-million.",
+   "found_by": [
+    "bf-2025-weather-10"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "This AI weather model helped predict 2025 huge hurricanes (Weather Network)",
+   "url": "https://www.theweathernetwork.com/en/news/weather/severe/this-ai-weather-model-helped-forecasters-predict-2025s-huge-hurricanes",
+   "date": "",
+   "outcome": "on-site",
+   "reason": "DeepMind cyclone model 2025 season results already on the site.",
+   "found_by": [
+    "bf-2025-weather-11"
    ],
    "category": "weather"
   }

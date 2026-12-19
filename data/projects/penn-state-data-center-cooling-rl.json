@@ -1,0 +1,6 @@
+{
+  "id": "penn-state-data-center-cooling-rl",
+  "name": "Penn State data center cooling agent",
+  "description": "A physics-informed reinforcement learning agent from Penn State researchers that recommends data center cooling settings.",
+  "status": "active"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2025-05-14-alphaevolve-launch-algorithms",
+  "date": "2025-05-14",
+  "added": "2026-12-19",
+  "title": "AI coding agent improves best known answers on a fifth of math problems: AlphaEvolve",
+  "project": "alphaevolve",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Small steps past best known results; 0.7% compute recovered",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google DeepMind, which built the AlphaEvolve coding agent on its Gemini models.",
+  "in_short": "Google DeepMind released results from an AI agent that writes and tests programs to find better algorithms. On open math problems it matched the best known answers in most cases and improved on them in about a fifth.",
+  "impact": "Across more than 50 open math problems, AlphaEvolve rediscovered the best known solutions in about 75% of cases and improved them in about 20%. It found a way to multiply 4x4 complex matrices with 48 scalar multiplications. Inside Google, a scheduling rule it found recovers on average 0.7% of worldwide compute, and a kernel change cut Gemini training time by 1% (Google DeepMind).",
+  "caveats": "Reported only by Google DeepMind, the builder, in an announcement with percentages rather than counts. The improvements are steps on known bounds, not solutions to open problems. The compute savings are inside Google's own systems. Rated as a research result in lab use, the lower of two readings.",
+  "in_detail": "AlphaEvolve pairs Gemini models that propose code changes with automated evaluators that score each program, keeping the best in an evolutionary loop. The math problems spanned analysis, geometry and combinatorics, compared against the best published constructions. The data center heuristic had run in production for over a year at the time of the announcement.",
+  "sources": [
+    {
+      "title": "AlphaEvolve: a Gemini-powered coding agent for designing advanced algorithms (Google DeepMind)",
+      "url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2025-02-07-plantix-crop-diagnosis-use",
+  "date": "2025-02-07",
+  "added": "2026-12-19",
+  "title": "Crop photo app serves nearly 10 million farmers a year, maker says: Plantix",
+  "project": "plantix",
+  "category": "food-water",
+  "regions": [
+    "India",
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Use counts and an unexplained accuracy claim; no benefit measured",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Plantix, the app's maker, as reported by the GSMA mobile industry association.",
+  "in_short": "Plantix lets farmers photograph a sick plant and get a likely cause and treatment. It is widely used, mostly in India, but no change in harvests or income has been reported.",
+  "impact": "Plantix has been downloaded 135 million times and serves nearly 10 million farmers a year, covering about 800 symptoms across 60 crops in 20 languages. Its co-founder says its accuracy exceeds 90%, against 60% to 70% for human experts, with no method given (GSMA).",
+  "caveats": "All figures come from the company; the accuracy comparison has no stated dataset or method. Downloads and users show use, not benefit: effects on harvests, pesticide use or income were not measured.",
+  "in_detail": "The app classifies photos with AI and draws on a database of over 120 million images and can process up to 250,000 images a day. India is its main market, with expansion into Africa and Southeast Asia planned.",
+  "sources": [
+    {
+      "title": "Detecting and managing crop pests and diseases with AI: Insights from Plantix (GSMA)",
+      "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/detecting-and-managing-crop-pests-and-diseases-with-ai-insights-from-plantix/",
+      "kind": "independent"
+    }
+  ]
+}

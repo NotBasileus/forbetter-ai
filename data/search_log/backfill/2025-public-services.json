@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-public-services-1",
@@ -32,6 +32,21 @@
    "id": "bf-2025-public-services-6",
    "query": "AI helped people get benefits or court cases faster August 2025 results",
    "results": 17
+  },
+  {
+   "id": "bf-2025-public-services-7",
+   "query": "government AI chatbot or assistant results 2025 May caseworkers time saved evaluation",
+   "results": 17
+  },
+  {
+   "id": "bf-2025-public-services-8",
+   "query": "AI benefits or tax agency pilot results June 2025 processing time reduced",
+   "results": 18
+  },
+  {
+   "id": "bf-2025-public-services-9",
+   "query": "UK civil service AI tool trial results 2025 April Humphrey OR Copilot OR Consult",
+   "results": 19
   }
  ],
  "items": [
@@ -211,6 +226,87 @@
     "bf-2025-public-services-6"
    ],
    "category": "public-services"
+  },
+  {
+   "title": "Landmark government trial shows AI could save civil servants nearly 2 weeks a year (GOV.UK)",
+   "url": "https://www.gov.uk/government/news/landmark-government-trial-shows-ai-could-save-civil-servants-nearly-2-weeks-a-year",
+   "date": "2025-06-02",
+   "outcome": "entry",
+   "entry_id": "2025-06-02-uk-civil-service-copilot-experiment",
+   "found_by": [
+    "bf-2025-public-services-7",
+    "bf-2025-public-services-8",
+    "bf-2025-public-services-9"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "An Evaluation of DWP's Microsoft 365 Copilot Trial (GOV.UK)",
+   "url": "https://www.gov.uk/government/publications/an-evaluation-of-dwps-microsoft-copilot-365-trial/an-evaluation-of-dwps-microsoft-365-copilot-trial",
+   "date": "2026-01-29",
+   "outcome": "entry",
+   "entry_id": "2026-01-29-dwp-copilot-evaluation",
+   "found_by": [
+    "bf-2025-public-services-7",
+    "bf-2025-public-services-9"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Canada AI Answers enterprise-scale trial",
+   "url": "https://digital.canada.ca/2025/12/17/ai-answers-enterprise-scale-trial-for-canada.ca/",
+   "date": "2025-12-17",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-12-17-canada-ai-answers-trial.",
+   "found_by": [
+    "bf-2025-public-services-7"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "5 things we learned testing GOV.UK Chat",
+   "url": "https://insidegovuk.blog.gov.uk/2026/03/16/5-things-we-learned-testing-gov-uk-chat-an-ai-assistant-for-government",
+   "date": "2026-03-16",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-03-16-govuk-chat-pilot-findings.",
+   "found_by": [
+    "bf-2025-public-services-7"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Evaluating the impact of Microsoft Copilot in HMRC (GOV.UK)",
+   "url": "https://www.gov.uk/government/publications/evaluation-report-phase-3-trial-of-microsoft-copilot/evaluating-the-impact-of-microsoft-copilot-in-hmrc",
+   "date": "",
+   "outcome": "lead",
+   "reason": "Already in leads.json as the HMRC randomized Copilot trial (2026-07-09).",
+   "found_by": [
+    "bf-2025-public-services-8",
+    "bf-2025-public-services-9"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Australian Treasury Copilot trial evaluation",
+   "url": "https://evaluation.treasury.gov.au/sites/evaluation.treasury.gov.au/files/2025-02/evaluation-generative-artificial-intelligence-summary.pdf",
+   "date": "2025-02",
+   "outcome": "lead",
+   "reason": "Q1 2025 window; handle in the Q1 run.",
+   "found_by": [
+    "bf-2025-public-services-8"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Government-built Humphrey AI tool reviews responses to consultation (GOV.UK)",
+   "url": "https://gov.uk/government/news/government-built-humphrey-ai-tool-reviews-responses-to-consultation-for-first-time-in-bid-to-save-millions",
+   "date": "2025-05-14",
+   "outcome": "entry",
+   "found_by": [
+    "bf-2025-public-services-9"
+   ],
+   "category": "public-services",
+   "entry_id": "2025-05-14-consult-scottish-cosmetics-consultation"
   }
  ]
 }

@@ -1,0 +1,6 @@
+{
+  "id": "cornell-gp-tc-superconductors",
+  "name": "Cornell GP-Tc superconductor model",
+  "description": "A machine learning model from Cornell researchers that predicts superconducting transition temperatures from crystal structures.",
+  "status": "active"
+}

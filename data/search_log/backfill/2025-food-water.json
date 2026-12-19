@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-food-water-1",
@@ -31,6 +31,21 @@
   {
    "id": "bf-2025-food-water-6",
    "query": "AI farmers advice app August 2025 study yields income randomized India OR Africa",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-food-water-7",
+   "query": "AI farmers advisory trial yields income results 2025 May June study",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-food-water-8",
+   "query": "AI water utility leak detection results 2025 April May liters saved",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-food-water-9",
+   "query": "AI crop disease detection app field evaluation farmers results June 2025",
    "results": 10
   }
  ],
@@ -120,6 +135,61 @@
    "reason": "A trial registration with no results.",
    "found_by": [
     "bf-2025-food-water-6"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "WeedNet: a foundation model-based global-to-local AI approach for weed identification (arXiv)",
+   "url": "https://arxiv.org/abs/2505.18930",
+   "date": "2025-05-25",
+   "outcome": "entry",
+   "entry_id": "2025-05-25-weednet-weed-identification",
+   "found_by": [
+    "lead"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Meet PaddyMitra, an AI extension agent (Rice Today)",
+   "url": "https://ricetoday.irri.org/meet-paddymitra-an-ai-extension-agent/",
+   "date": "",
+   "outcome": "on-site",
+   "reason": "PaddyMitra already on the site.",
+   "found_by": [
+    "bf-2025-food-water-7"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "New AI leak detection saves water utility (Oldcastle, CivilSense)",
+   "url": "https://oldcastleinfrastructure.com/study/new-ai-leak-detection-saves-water-utility/",
+   "date": "2025-06-13",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-06-13-civilsense-midwest-main-break.",
+   "found_by": [
+    "bf-2025-food-water-8"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "SoyAI puts instant diagnostic power in soybean farmers hands (UMD)",
+   "url": "https://agnr.umd.edu/news/soyai-puts-instant-diagnostic-power-soybean-farmers-hands",
+   "date": "2026-08-05",
+   "outcome": "skipped",
+   "reason": "No accuracy, field or farmer figures; field evaluation still planned.",
+   "found_by": [
+    "bf-2025-food-water-9"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Detecting and managing crop pests and diseases with AI: Insights from Plantix (GSMA)",
+   "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/detecting-and-managing-crop-pests-and-diseases-with-ai-insights-from-plantix/",
+   "date": "2025-02-07",
+   "outcome": "entry",
+   "entry_id": "2025-02-07-plantix-crop-diagnosis-use",
+   "found_by": [
+    "bf-2025-food-water-9"
    ],
    "category": "food-water"
   }

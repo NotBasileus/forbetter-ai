@@ -1,0 +1,32 @@
+{
+  "id": "2026-04-06-penn-state-data-center-cooling-simulation",
+  "date": "2026-04-06",
+  "added": "2026-12-19",
+  "title": "AI agent cuts simulated data center cooling energy 24%: Penn State",
+  "project": "penn-state-data-center-cooling-rl",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Simulated cooling savings against an unstated baseline",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Researchers at Penn State.",
+  "in_short": "In a simulation of a data center, an AI agent that recommends cooling settings used less cooling energy. It has not yet run in a real data center.",
+  "impact": "In a digital twin of a data center in Houston, Texas, the trained agent cut cooling energy use by more than 24% and raised Bitcoin mining profitability by more than 8% over the same period (Penn State). The baseline was not stated.",
+  "caveats": "Simulation only, reported by the university about its own work and not yet peer reviewed in a journal. The comparison point is not named, so rated minor. A real-world deployment was planned but no results were reported.",
+  "in_detail": "The researchers trained a physics-informed reinforcement learning agent on a digital twin of a cryptocurrency mining data center. The work was accepted for the IEEE ITherm conference.",
+  "sources": [
+    {
+      "title": "New software could cut cooling energy use 25% in data centers (Penn State News)",
+      "url": "https://www.psu.edu/news/research/story/new-software-could-cut-cooling-energy-use-25-data-centers",
+      "kind": "primary"
+    }
+  ]
+}

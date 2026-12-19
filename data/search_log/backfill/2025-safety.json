@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-safety-1",
@@ -37,6 +37,21 @@
    "id": "bf-2025-safety-7",
    "query": "AI safety cameras OR emergency response September 2025 results lives OR response time measured",
    "results": 10
+  },
+  {
+   "id": "bf-2025-safety-8",
+   "query": "AI road safety cameras results 2025 May fewer crashes OR offences detected study",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-safety-9",
+   "query": "AI fraud or scam detection bank results June 2025 losses reduced measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-safety-10",
+   "query": "AI wildfire smoke detection cameras results 2025 April fires detected first",
+   "results": 16
   }
  ],
  "items": [
@@ -104,6 +119,61 @@
    "reason": "For the Q2 2025 window.",
    "found_by": [
     "bf-2025-safety-7"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI-driven traffic enforcement study (INFORMS, EurekAlert)",
+   "url": "https://www.eurekalert.org/news-releases/1084606",
+   "date": "2025-05-20",
+   "outcome": "skipped",
+   "reason": "Figures are only modelled estimates of crashes citywide use could have prevented; nothing measured.",
+   "found_by": [
+    "lead"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI Traffic Enforcement Minimizes Crashes Without Shifting Risk (INFORMS)",
+   "url": "https://www.informs.org/News-Room/INFORMS-Releases/News-Releases/AI-Traffic-Enforcement-Minimizes-Crashes-Without-Shifting-Risk-Study-Finds",
+   "date": "2025-05-20",
+   "outcome": "skipped",
+   "reason": "Rechecked: only modelled estimates of crashes citywide use could have prevented; no measured reductions given.",
+   "found_by": [
+    "bf-2025-safety-8"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI road cameras catch 10,000 drivers (GB News, Devon and Cornwall)",
+   "url": "https://www.gbnews.com/lifestyle/cars/ai-road-cameras-driving-laws-devon-cornwall",
+   "date": "",
+   "outcome": "on-site",
+   "reason": "Devon and Cornwall AI camera result already on the site.",
+   "found_by": [
+    "bf-2025-safety-8"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Banks reduce AI scam losses with shared intelligence (DXC)",
+   "url": "https://dxc.com/insights/knowledge-base/article/banks-reduce-ai-scam-losses-with-shared-intelligence",
+   "date": "2026-09-16",
+   "outcome": "lead",
+   "reason": "NatWest AI cheque fraud figures from the vendor; find the original NatWest story and its date before writing.",
+   "found_by": [
+    "bf-2025-safety-9"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "States across the wildfire-prone West use AI for early detection (AP)",
+   "url": "https://www.abqjournal.com/news/states-across-the-wildfire-prone-west-use-ai-for-early-detection/3035434",
+   "date": "2026-05-04",
+   "outcome": "entry",
+   "entry_id": "2026-05-04-aps-ai-wildfire-cameras-arizona",
+   "found_by": [
+    "bf-2025-safety-10"
    ],
    "category": "safety"
   }

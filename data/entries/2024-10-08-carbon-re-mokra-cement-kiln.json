@@ -1,0 +1,32 @@
+{
+  "id": "2024-10-08-carbon-re-mokra-cement-kiln",
+  "date": "2024-10-08",
+  "added": "2026-12-19",
+  "title": "AI kiln control cuts fuel emissions 2% at a cement plant: Carbon Re",
+  "project": "carbon-re-cement-kilns",
+  "category": "climate",
+  "regions": [
+    "Czechia"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Fuel-derived emissions down 2% per tonne of clinker",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Carbon Re, a University of Cambridge spinout, with Heidelberg Materials and ABB at the Mokra plant.",
+  "in_short": "At a cement plant in Czechia, AI software that tunes the kiln cut the fuel burned and the carbon released per tonne of clinker by small amounts in a one-month trial.",
+  "impact": "In the first month of continuous operation, fuel-derived carbon emissions fell by 4.5 kg per tonne of clinker, a 2% cut, and a fuel cost index fell 4.1%. In a month-on, month-off validation test, specific heat consumption fell 2.2% after controlling for fuel mix and raw material quality (Cambridge Enterprise).",
+  "caveats": "Reported by the University of Cambridge's commercialization arm about its own spinout, so self-reported. One plant over about two months. Baselines for the first-month figures are not given. An earlier company announcement may exist.",
+  "in_detail": "Carbon Re's models sit on top of the plant's existing ABB Expert Optimizer advanced process control, recommending kiln settings. The heat consumption figure comes from an on/off switchback test, which compares operating months with and without the AI layer. Clinker quality variance also fell, by 33%.",
+  "sources": [
+    {
+      "title": "Heidelberg Materials adopts Carbon Re AI and ABB Ability for improved kiln operations (Cambridge Enterprise)",
+      "url": "https://www.enterprise.cam.ac.uk/news/heidelberg-materials-adopts-carbon-re-ai-and-abb-ability-for-improved-kiln-operations/",
+      "kind": "primary"
+    }
+  ]
+}

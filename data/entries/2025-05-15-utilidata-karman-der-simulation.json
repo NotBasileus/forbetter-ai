@@ -1,0 +1,33 @@
+{
+  "id": "2025-05-15-utilidata-karman-der-simulation",
+  "date": "2025-05-15",
+  "added": "2026-12-19",
+  "title": "Meter-level AI cuts a simulated home's peak demand 27%: Utilidata",
+  "project": "utilidata-karman",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Simulated savings against an unstated baseline",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Utilidata, with EPRI's Incubatenergy Labs and Southern California Edison.",
+  "in_short": "In a simulation, AI running on a device at the electric meter managed a home's solar panels and battery to lower its power bill and its peak demand on the grid.",
+  "impact": "For a simulated home, the platform cut electricity cost by 12.5% and peak demand by 27%, using net load data generated with EPRI's SPIDER software (Utilidata press release). No baseline was stated.",
+  "caveats": "A simulation reported by the company, not a field test; the baseline the savings are measured against is not given, so rated minor. Real homes and grid effects were not measured.",
+  "in_detail": "Utilidata's Karman platform forecast site load and solar output and computed dispatch for solar and battery systems on the meter itself, sending control signals wirelessly without cloud processing. The test was run through EPRI's Incubatenergy Labs with Southern California Edison.",
+  "sources": [
+    {
+      "title": "Utilidata's AI Platform Demonstrates Breakthrough in Real-Time DER Management (GlobeNewswire)",
+      "url": "https://www.globenewswire.com/de/news-release/2025/05/15/3082212/0/en/Utilidata-s-AI-Platform-Demonstrates-Breakthrough-in-Real-Time-DER-Management.html",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-public-services-1",
@@ -47,6 +47,21 @@
    "id": "bf-2024-public-services-9",
    "query": "AI social services OR child welfare OR benefits screening tool evaluation 2024 results caseworkers",
    "results": 10
+  },
+  {
+   "id": "bf-2024-public-services-10",
+   "query": "government AI chatbot OR tool results 2024 January February March citizens time saved evaluation published",
+   "results": 17
+  },
+  {
+   "id": "bf-2024-public-services-11",
+   "query": "AI public sector pilot evaluation report early 2024 caseworkers OR benefits OR courts measured results",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-public-services-12",
+   "query": "Copilot OR generative AI trial civil servants 2024 results minutes saved per day government study",
+   "results": 20
   }
  ],
  "items": [
@@ -246,6 +261,110 @@
    "reason": "Not opened. Left as a lead.",
    "found_by": [
     "bf-2024-public-services-9"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "The findings of our first generative AI experiment: GOV.UK Chat",
+   "url": "https://insidegovuk.blog.gov.uk/2024/01/18/the-findings-of-our-first-generative-ai-experiment-gov-uk-chat/",
+   "date": "2024-01-18",
+   "outcome": "entry",
+   "found_by": [
+    "lead",
+    "bf-2024-public-services-10"
+   ],
+   "category": "public-services",
+   "entry_id": "2024-01-18-govuk-chat-first-experiment"
+  },
+  {
+   "title": "The CITZ Research, Statistics and Records Division takes generative AI to work",
+   "url": "https://digital.gov.bc.ca/2025/03/20/rsrd-gen-ai-pilot/",
+   "date": "2025-03-20",
+   "outcome": "entry",
+   "entry_id": "2025-03-20-bc-statistics-division-chatgpt-pilot",
+   "found_by": [
+    "bf-2024-public-services-10"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "CDC chatbot sparks innovation and boosts efficiency",
+   "url": "https://cdc.gov/ai/ai-success-stories/chatbot-sparks-innovation.html",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Page opened shows no chatbot result or figures.",
+   "found_by": [
+    "bf-2024-public-services-10"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Ground-breaking use of AI saves taxpayers' money (Consult)",
+   "url": "https://www.gov.uk/government/news/ground-breaking-use-of-ai-saves-taxpayers-money-and-delivers-greater-government-efficiency",
+   "date": "2025-10-16",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-10-16-consult-water-commission-responses.",
+   "found_by": [
+    "bf-2024-public-services-10"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "AI coding assistant trial: UK public sector findings report",
+   "url": "https://www.gov.uk/government/publications/ai-coding-assistant-trial/ai-coding-assistant-trial-uk-public-sector-findings-report",
+   "date": "2025-09-12",
+   "outcome": "entry",
+   "entry_id": "2025-09-12-uk-government-ai-coding-assistant-trial",
+   "found_by": [
+    "bf-2024-public-services-10",
+    "bf-2024-public-services-11",
+    "bf-2024-public-services-12"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Australian whole-of-government Copilot trial evaluation",
+   "url": "https://www.dta.gov.au/blogs/evaluation-whole-government-trial-generative-ai-now-available",
+   "date": "2024-10-23",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2024-10-23-australian-government-copilot-trial.",
+   "found_by": [
+    "bf-2024-public-services-10",
+    "bf-2024-public-services-11"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "An evaluation of DWP's Microsoft 365 Copilot trial",
+   "url": "https://www.gov.uk/government/publications/an-evaluation-of-dwps-microsoft-copilot-365-trial/an-evaluation-of-dwps-microsoft-365-copilot-trial",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-01-29-dwp-copilot-evaluation.",
+   "found_by": [
+    "bf-2024-public-services-11",
+    "bf-2024-public-services-12"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Microsoft 365 Copilot experiment: cross-government findings report",
+   "url": "https://www.gov.uk/government/publications/microsoft-365-copilot-experiment-cross-government-findings-report/microsoft-365-copilot-experiment-cross-government-findings-report-html",
+   "date": "2025-06-02",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-06-02-uk-civil-service-copilot-experiment.",
+   "found_by": [
+    "bf-2024-public-services-12"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "AI Answers: enterprise-scale trial for Canada.ca",
+   "url": "https://digital.canada.ca/2025/12/17/ai-answers-enterprise-scale-trial-for-canada.ca/",
+   "date": "2025-12-17",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-12-17-canada-ai-answers-trial.",
+   "found_by": [
+    "bf-2024-public-services-10"
    ],
    "category": "public-services"
   }

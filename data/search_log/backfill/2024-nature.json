@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-nature-1",
@@ -51,6 +51,31 @@
   {
    "id": "bf-2024-nature-10",
    "query": "AI invasive species OR biodiversity survey results 2024 study faster than manual",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-nature-11",
+   "query": "AI wildlife conservation results 2024 January February March species detected poaching camera traps measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-nature-12",
+   "query": "machine learning deforestation OR ocean OR biodiversity monitoring study published early 2024 results accuracy rangers",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-nature-13",
+   "query": "AI acoustic monitoring bioacoustics study 2024 results birds OR whales OR bats species found",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-nature-14",
+   "query": "Sethi 2024 PNAS large-scale avian vocalization detection reliable global biodiversity insights",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-nature-15",
+   "query": "\"Large-scale avian vocalization detection delivers reliable global biodiversity insights\" bioRxiv OR arXiv preprint 2023",
    "results": 10
   }
  ],
@@ -231,6 +256,41 @@
    "found_by": [
     "bf-2024-nature-8",
     "bf-2024-nature-10"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "UK's Conservation AI makes huge leap detecting threats (NVIDIA)",
+   "url": "https://blogs.nvidia.com/blog/conservation-ai-detects-threats-to-endangered-species/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Conservation AI already on the site (2023-02-16-conservation-ai-real-time-cameras); this page was considered in an earlier 2024 nature log.",
+   "found_by": [
+    "bf-2024-nature-11"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "AI system predicts illegal deforestation, already prevented clearing 30 hectares (WUR)",
+   "url": "https://www.wur.nl/en/news/ai-system-predicts-illegal-deforestation-already-prevented-clearing-30-hectares-near-gold-mine",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "ForestForesight already on the site; this page was handled in earlier logs.",
+   "found_by": [
+    "bf-2024-nature-12"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Large-scale avian vocalization detection delivers reliable global biodiversity insights (PNAS)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11331061/",
+   "date": "2024-08-06",
+   "outcome": "lead",
+   "reason": "Opened PNAS paper and bioRxiv preprint; result first public as a September 2023 preprint whose posting day is not confirmed. Added to leads for the 2023 backfill.",
+   "found_by": [
+    "bf-2024-nature-13",
+    "bf-2024-nature-14",
+    "bf-2024-nature-15"
    ],
    "category": "nature"
   }

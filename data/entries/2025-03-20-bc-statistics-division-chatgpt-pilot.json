@@ -1,0 +1,32 @@
+{
+  "id": "2025-03-20-bc-statistics-division-chatgpt-pilot",
+  "date": "2025-03-20",
+  "added": "2026-12-19",
+  "title": "Statistics staff report saving 4.6 hours a week with ChatGPT pilot: British Columbia",
+  "project": "bc-citz-generative-ai-pilot",
+  "category": "public-services",
+  "regions": [
+    "Canada"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Self-reported hours saved, with no comparison group or baseline",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Research, Statistics and Records Division of British Columbia's Ministry of Citizens' Services, with 30 staff using ChatGPT team licences.",
+  "in_short": "In a six-month pilot, 30 British Columbia government statistics staff said ChatGPT saved them several hours a week. They also found it not reliable enough for basic research on unfamiliar topics.",
+  "impact": "At a midway check-in, participants estimated saving an average of 4.6 hours per week; 68% said it moderately to significantly improved the quality of their work and 69% said it increased their job satisfaction. Figures from the division's own blog post on the BC government digital site.",
+  "caveats": "All figures are the staff's own estimates from a midway check-in, with no comparison group, and the division running the pilot reported them. The pilot was not designed to evaluate products. Staff said answers were not reliable enough for research on unfamiliar topics and that answers drawn from uploaded documents had mixed success. Saved staff time was not shown to change the service the public received.",
+  "in_detail": "A pilot of about six months gave a paid ChatGPT team licence to 30 staff across roles in a provincial statistics and records division. Staff used it mainly for ideating, summarizing, writing, technical support, coding and data analysis help, and confidential material was removed before use. Results come from participant self-reports, with no controlled measurement.",
+  "sources": [
+    {
+      "title": "The CITZ Research, Statistics and Records Division takes generative AI to work (BC Gov Digital)",
+      "url": "https://digital.gov.bc.ca/2025/03/20/rsrd-gen-ai-pilot/",
+      "kind": "primary"
+    }
+  ]
+}

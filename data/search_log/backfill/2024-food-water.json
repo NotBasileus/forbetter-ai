@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-food-water-1",
@@ -46,6 +46,26 @@
   {
    "id": "bf-2024-food-water-9",
    "query": "AI food waste OR food safety OR fisheries results 2024 spring pilot measured reduction",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-food-water-10",
+   "query": "AI agriculture farmers results January February March 2024 yields OR water OR pests study measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-food-water-11",
+   "query": "AI water OR irrigation OR fisheries results 2024 January February study measured water saved",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-food-water-12",
+   "query": "AI crop disease detection app farmers trial results 2024 accuracy field smallholder published",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-food-water-13",
+   "query": "UC Merced AI irrigation trial almonds water use result 2024",
    "results": 10
   }
  ],
@@ -225,6 +245,51 @@
    "entry_id": "2025-03-01-horeca-ai-food-waste-trackers",
    "found_by": [
     "bf-2024-food-water-9"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "AI for agriculture in India: Saagu Baagu (World Economic Forum)",
+   "url": "https://www.weforum.org/stories/2024/01/ai-for-agriculture-in-india/",
+   "date": "2024-01-11",
+   "outcome": "lead",
+   "reason": "Opened: chili yields +21% for 7,000 farmers, but the page does not say what AI did and credits the whole programme. Left as a lead to find a source naming the AI's part.",
+   "found_by": [
+    "bf-2024-food-water-10"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "How farmers harvest new insights with generative AI (SAP)",
+   "url": "https://www.sap.com/blogs/how-farmers-harvest-new-insights-with-generative-ai",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Vendor blog; not opened.",
+   "found_by": [
+    "bf-2024-food-water-10"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Crop photo app serves nearly 10 million farmers a year, maker says: Plantix",
+   "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/detecting-and-managing-crop-pests-and-diseases-with-ai-insights-from-plantix/",
+   "date": "2025-02-07",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-02-07-plantix-crop-diagnosis-use.",
+   "found_by": [
+    "bf-2024-food-water-12"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "AI-powered irrigation system test beds: UC Merced",
+   "url": "https://www.universityofcalifornia.edu/news/ai-powered-irrigation-system-offers-opportunities-communications-well-farming",
+   "date": "2025-09-25",
+   "outcome": "skipped",
+   "reason": "Announcement only: system not yet operational, no measured result.",
+   "found_by": [
+    "bf-2024-food-water-11",
+    "bf-2024-food-water-13"
    ],
    "category": "food-water"
   }

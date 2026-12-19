@@ -1,0 +1,39 @@
+{
+  "id": "2024-02-05-vesuvius-challenge-scroll-passages",
+  "date": "2024-02-05",
+  "added": "2026-12-19",
+  "title": "Machine learning reads 15 columns of an unopened Herculaneum scroll: Vesuvius Challenge",
+  "project": "vesuvius-challenge",
+  "category": "science",
+  "regions": [
+    "Italy",
+    "Global"
+  ],
+  "org_types": [
+    "nonprofit",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "About 2,000 letters read from a scroll no one could open",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Three students, Luke Farritor, Youssef Nader and Julian Schilliger, winning the Vesuvius Challenge, with papyrologists including Richard Janko of the University of Michigan judging the readings.",
+  "in_short": "Scholars can now read part of a scroll carbonized in the eruption of Vesuvius without unrolling it. Machine learning found the ink in scans, revealing a lost Greek work on pleasure and the senses.",
+  "impact": "The winning team read about 2,000 letters across 15 columns at the end of one rolled scroll, from a previously unknown philosophical text, taking the $700,000 grand prize out of 18 entries. An international team of papyrologists assessed the entries and transcribed the text. Figures from NBC News; the result was announced on 5 February 2024 per the US National Endowment for the Humanities.",
+  "caveats": "Only a small part of one scroll was read; about 270 closed scrolls remain. Readings were judged by papyrologists, not checked against an opened original, which cannot exist for these scrolls. Rated moderate rather than major because reading lost texts is not one of the wellbeing outcomes the scale names; the lower reading was taken.",
+  "in_detail": "A CT scan of the rolled scroll gave a 3D image, which was split into segments. The winners trained machine learning models on the scans to detect the inked regions, making the letters readable. Papyrologists judging the contest assessed legibility and transcribed the passages.",
+  "sources": [
+    {
+      "title": "First passages of rolled-up Herculaneum scroll revealed (National Endowment for the Humanities)",
+      "url": "https://www.neh.gov/news/first-passages-rolled-herculaneum-scroll-revealed",
+      "kind": "independent"
+    },
+    {
+      "title": "Secrets of ancient Herculaneum scroll deciphered by AI (NBC News)",
+      "url": "https://www.nbcnews.com/news/world/secrets-ancient-herculaneum-scroll-deciphered-ai-rcna137960",
+      "kind": "independent"
+    }
+  ]
+}

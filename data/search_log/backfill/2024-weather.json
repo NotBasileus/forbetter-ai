@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-weather-1",
@@ -47,6 +47,21 @@
    "id": "bf-2024-weather-9",
    "query": "Aurora Microsoft foundation model atmosphere May 2024 results forecast accuracy compute",
    "results": 18
+  },
+  {
+   "id": "bf-2024-weather-10",
+   "query": "AI weather forecast model results early 2024 January February March accuracy compared ECMWF operational",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-weather-11",
+   "query": "machine learning flood OR rainfall nowcasting 2024 study published results lead time improved national weather service",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-weather-12",
+   "query": "Google Flood Hub Nature March 2024 global flood forecasting ungauged watersheds results",
+   "results": 10
   }
  ],
  "items": [
@@ -212,6 +227,73 @@
    "reason": "Preprint abstract gave no figures, so the entry is dated to the June blog post with figures.",
    "found_by": [
     "bf-2024-weather-9"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Improving global weather and ocean wave forecast with large AI models (arXiv 2401.16669)",
+   "url": "https://arxiv.org/abs/2401.16669v2",
+   "date": "2024-01-30",
+   "outcome": "skipped",
+   "reason": "Abstract opened gives no figures; bare claim.",
+   "found_by": [
+    "bf-2024-weather-10"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Evaluation of tropical cyclone track and intensity forecasts from AI weather prediction models (arXiv 2409.06735)",
+   "url": "https://www.arxiv.org/abs/2409.06735",
+   "date": "2024-09-08",
+   "outcome": "lead",
+   "reason": "Independent evaluation; abstract gives no figures, full paper not opened. Added to leads.",
+   "found_by": [
+    "bf-2024-weather-10"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "AIFS: ECMWF's data-driven forecasting system (arXiv 2406.01465)",
+   "url": "https://arxiv.org/html/2406.01465v2",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "AIFS already on the site (2025-02-25-ecmwf-aifs-operational and later entries); considered in earlier logs.",
+   "found_by": [
+    "bf-2024-weather-10"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "An improved flood forecasting AI model, trained and evaluated globally (Google)",
+   "url": "https://research.google/blog/a-flood-forecasting-ai-model-trained-and-evaluated-globally/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Flood Hub global model already on the site.",
+   "found_by": [
+    "bf-2024-weather-11",
+    "bf-2024-weather-12"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "NowcastNet extreme precipitation nowcasting (arXiv 2407.11317)",
+   "url": "https://arxiv.org/abs/2407.11317v1",
+   "date": "2024-07-16",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2024-07-16-nowcastnet-extreme-rain-preprint.",
+   "found_by": [
+    "bf-2024-weather-11"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Using AI to expand global access to reliable flood forecasts (Google Research)",
+   "url": "https://research.google/blog/using-ai-to-expand-global-access-to-reliable-flood-forecasts/",
+   "date": "2024-03-20",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2024-03-20-flood-hub-global-forecasts-nature.",
+   "found_by": [
+    "bf-2024-weather-12"
    ],
    "category": "weather"
   }

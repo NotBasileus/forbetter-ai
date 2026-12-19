@@ -1,0 +1,38 @@
+{
+  "id": "2024-06-04-denmark-ai-breast-screening-radiology",
+  "date": "2024-06-04",
+  "added": "2026-12-19",
+  "title": "AI-sorted screening found more breast cancers with fewer false alarms: Denmark",
+  "project": "capital-region-denmark-ai-breast-screening",
+  "category": "health",
+  "regions": [
+    "Denmark"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Cancer detection 0.82% vs 0.70% in the year before AI",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Researchers at the University of Copenhagen and Gentofte Hospital, studying breast screening in the Capital Region of Denmark with a commercially available AI system.",
+  "in_short": "After the Capital Region of Denmark began using AI to sort mammograms, screening found more cancers and gave fewer women false alarms. Radiologists also had about a third less reading to do.",
+  "impact": "Among women aged 50 to 69, 60,751 were screened before AI and 58,246 with AI. Cancer detection rose from 0.70% to 0.82%, false positives fell from 2.39% to 1.63%, recall fell 20.5% and radiologist reading workload fell 33.4%. Positive predictive value rose from 22.5% to 33.5%. Figures from the RSNA release on the Radiology paper.",
+  "caveats": "Retrospective comparison of two consecutive screening periods (October 2020 to November 2021 without AI, November 2021 to October 2022 with AI), with no group screened at the same time without AI, so other changes over time may explain part of the gain. Interval cancers and longer-term outcomes for women were not reported in the sources opened. The AI product is not named in the sources.",
+  "in_detail": "A retrospective before-and-after cohort study in a regional biennial screening program. With AI, the 66.9% of exams it judged likely normal were read by a single breast radiologist, and the rest were double read with AI-marked lesions as decision support. Detection, false-positive, recall and workload figures were compared with the year of standard double reading before AI was introduced.",
+  "sources": [
+    {
+      "title": "Denmark AI mammography screening study (RSNA press release)",
+      "url": "https://www.rsna.org/media/press/i/2513",
+      "kind": "primary"
+    },
+    {
+      "title": "AI successfully helps detecting more breast cancers around Danish capital (University of Copenhagen)",
+      "url": "https://di.ku.dk/english/news/2024/ai-successfully-helps-detecting-more-breast-cancers-around-danish-capital",
+      "kind": "primary"
+    }
+  ]
+}

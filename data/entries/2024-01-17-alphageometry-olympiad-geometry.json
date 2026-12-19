@@ -1,0 +1,37 @@
+{
+  "id": "2024-01-17-alphageometry-olympiad-geometry",
+  "date": "2024-01-17",
+  "added": "2026-12-19",
+  "title": "AI solves 25 of 30 Olympiad geometry problems, near gold-medal level: AlphaGeometry",
+  "project": "google-deepmind-alphageometry",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Benchmark score against earlier software and contestants; no research benefit measured",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google DeepMind, which built the system and published it in Nature.",
+  "in_short": "In benchmark tests, an AI system proved most of a set of past Olympiad geometry problems, close to what top human contestants manage. The code and model were released openly.",
+  "impact": "On 30 International Mathematical Olympiad geometry problems from 2000 onward, AlphaGeometry solved 25 within competition time limits. The previous best program, Wu's method, solved 10, the average gold medalist 25.9 and the average contestant 15.2; GPT-4 solved none. Figures from the DeepMind post on the Nature paper and Scientific American.",
+  "caveats": "A benchmark of past competition problems, covering geometry only, about a third of the Olympiad. Its proofs grew longer on harder problems. A competition result, not a measured benefit for research or teaching.",
+  "in_detail": "The system pairs a neural language model with a symbolic deduction engine, and the Nature paper describes learning to solve these problems without human demonstrations. It was evaluated on a fixed set of 30 Olympiad geometry problems and compared side by side with an established algebraic prover, a general language model and human contestant averages. The code and model were released openly.",
+  "sources": [
+    {
+      "title": "AlphaGeometry: An Olympiad-level AI system for geometry (Google DeepMind)",
+      "url": "https://deepmind.google/discover/blog/alphageometry-an-olympiad-level-ai-system-for-geometry/",
+      "kind": "primary"
+    },
+    {
+      "title": "AI matches the abilities of the best math Olympians (Scientific American)",
+      "url": "https://www.scientificamerican.com/article/ai-matches-the-abilities-of-the-best-math-olympians/",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-climate-1",
@@ -46,6 +46,21 @@
   {
    "id": "bf-2024-climate-9",
    "query": "machine learning satellite emissions monitoring 2024 April paper results power plants OR landfills detected",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-climate-10",
+   "query": "AI climate emissions results January 2024 OR February 2024 measured study deployment methane OR deforestation",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-climate-11",
+   "query": "AI carbon OR emissions reduction verified results March 2024 company OR city pilot measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-climate-12",
+   "query": "AI satellite monitoring forests OR peatlands OR emissions study published early 2024 accuracy alerts",
    "results": 10
   }
  ],
@@ -190,6 +205,61 @@
    "reason": "Not opened; title gives no measured benefit, and the snippet names no deployment.",
    "found_by": [
     "bf-2024-climate-9"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "AI and climate change (IEA)",
+   "url": "https://www.iea.org/reports/energy-and-ai/ai-and-climate-change",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Report on potential; no new measured result.",
+   "found_by": [
+    "bf-2024-climate-10"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Boosting the bottom line while reducing carbon emissions (BCG)",
+   "url": "https://bcg.com/publications/2024/boosting-bottom-line-reducing-carbon-emissions",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Survey of companies; opinions, not results.",
+   "found_by": [
+    "bf-2024-climate-11"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Case study: AI-powered carbon accounting MRV pilot (Sustainable Atlas)",
+   "url": "https://sustainableatlas.org/post/case-study-ai-powered-carbon-accounting-mrv-a-city-or-utility-pilot-and-the-resu-3480",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Generic, apparently machine-written case study with no named pilot; not a source.",
+   "found_by": [
+    "bf-2024-climate-11"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Towards AI-driven integrative emissions monitoring for nature-based climate solutions (arXiv)",
+   "url": "https://arxiv.org/html/2312.11566v1",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Position paper; no measured result.",
+   "found_by": [
+    "bf-2024-climate-12"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "AI, other new tools bolster tracking of deforestation (Axios)",
+   "url": "https://www.axios.com/2024/10/24/satellites-ai-deforestation-carbon-tracking",
+   "date": "2024-10-24",
+   "outcome": "skipped",
+   "reason": "Overview article; no specific new result. Not opened.",
+   "found_by": [
+    "bf-2024-climate-12"
    ],
    "category": "climate"
   }

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-science-1",
@@ -56,6 +56,21 @@
   {
    "id": "bf-2024-science-11",
    "query": "\"Scientific Production in the Era of Large Language Models\" arXiv OR SSRN preprint",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-science-12",
+   "query": "AI science discovery results January February March 2024 materials OR mathematics OR physics published Nature study found",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-science-13",
+   "query": "AlphaGeometry January 2024 olympiad geometry problems solved Nature",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-science-14",
+   "query": "machine learning astronomy OR archaeology discovery 2024 found new objects OR scrolls deciphered result",
    "results": 10
   }
  ],
@@ -234,6 +249,50 @@
    "reason": "A critique of the paper now on the site; not opened. Left as a lead.",
    "found_by": [
     "bf-2024-science-11"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "FunSearch: making new discoveries in mathematical sciences",
+   "url": "https://deepmind.google/discover/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models",
+   "date": "2023-12-14",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2023-12-14-funsearch-cap-sets-bin-packing.",
+   "found_by": [
+    "bf-2024-science-12"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Meet AI-Hilbert (IBM)",
+   "url": "https://researcher.watson.ibm.com/blog/ai-hilbert-algorithm-automating-scientific-discovery",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened this run.",
+   "found_by": [
+    "bf-2024-science-12"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "AlphaGeometry: an Olympiad-level AI system for geometry",
+   "url": "https://deepmind.google/discover/blog/alphageometry-an-olympiad-level-ai-system-for-geometry/",
+   "date": "2024-01-17",
+   "outcome": "entry",
+   "entry_id": "2024-01-17-alphageometry-olympiad-geometry",
+   "found_by": [
+    "bf-2024-science-13"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "First passages of rolled-up Herculaneum scroll revealed (NEH)",
+   "url": "https://www.neh.gov/news/first-passages-rolled-herculaneum-scroll-revealed",
+   "date": "2024-02-05",
+   "outcome": "entry",
+   "entry_id": "2024-02-05-vesuvius-challenge-scroll-passages",
+   "found_by": [
+    "bf-2024-science-14"
    ],
    "category": "science"
   }

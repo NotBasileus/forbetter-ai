@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-cities-1",
@@ -47,6 +47,21 @@
    "id": "bf-2024-cities-9",
    "query": "Hayden AI bus lane cameras MTA results buses faster collisions 2024",
    "results": 17
+  },
+  {
+   "id": "bf-2024-cities-10",
+   "query": "AI traffic signals OR transit city results January February March 2024 delays reduced pilot",
+   "results": 16
+  },
+  {
+   "id": "bf-2024-cities-11",
+   "query": "Hull City Council AI traffic signals journey times results 2024",
+   "results": 18
+  },
+  {
+   "id": "bf-2024-cities-12",
+   "query": "AI city services results early 2024 311 OR waste OR parking enforcement measured percent",
+   "results": 20
   }
  ],
  "items": [
@@ -194,6 +209,62 @@
    "reason": "Re-reports the MTA's earlier figures.",
    "found_by": [
     "bf-2024-cities-9"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Kingston upon Hull City Council alleviates traffic congestion with AI (Govlaunch)",
+   "url": "https://govlaunch.com/projects/kingston-upon-hull-city-council-gb-alleviates-traffic-congestion-with-ai",
+   "date": "2024-03-21",
+   "outcome": "entry",
+   "entry_id": "2024-03-21-hull-ai-traffic-signals",
+   "found_by": [
+    "bf-2024-cities-10",
+    "bf-2024-cities-11"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Green means go: Seattle's AI solution to reduce stoplight idling (Planning)",
+   "url": "https://planning.org/planning/2024/mar/green-means-go-seattles-ai-solution-to-reduce-stoplight-idling",
+   "date": "2024-03-14",
+   "outcome": "skipped",
+   "reason": "Opened: no Seattle results; only Google's general figures from other cities.",
+   "found_by": [
+    "bf-2024-cities-10"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "New traffic signal tech shows early gains in Nashville (AOL)",
+   "url": "https://www.aol.com/articles/traffic-signal-tech-shows-early-110323587.html",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; date unclear. Left as a lead.",
+   "found_by": [
+    "bf-2024-cities-10"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Kyle, Texas Agentforce city government (Salesforce)",
+   "url": "https://www.salesforce.com/news/stories/kyle-texas-agentforce-city-government/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Vendor story; not opened, likely 2025. Left as a lead.",
+   "found_by": [
+    "bf-2024-cities-12"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Norfolk AI non-emergency calls pass 40% (remio)",
+   "url": "https://www.remio.ai/post/norfolk-ai-non-emergency-calls-pass-40-but-humans-still-control-911",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; find a primary source. Left as a lead.",
+   "found_by": [
+    "bf-2024-cities-12"
    ],
    "category": "cities"
   }

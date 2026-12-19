@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-energy-1",
@@ -46,6 +46,21 @@
   {
    "id": "bf-2024-energy-9",
    "query": "AI data center OR industrial energy use cut results 2024 spring measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-energy-10",
+   "query": "AI energy savings results January February March 2024 buildings OR grid OR industry measured",
+   "results": 16
+  },
+  {
+   "id": "bf-2024-energy-11",
+   "query": "AI wind farm OR solar OR battery optimization results early 2024 measured output increase operator",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-energy-12",
+   "query": "AI HVAC OR building controls energy savings case study February 2024 percent verified",
    "results": 10
   }
  ],
@@ -179,6 +194,50 @@
    "reason": "About data centers' own energy demand, not a result from AI.",
    "found_by": [
     "bf-2024-energy-9"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "These startups are using AI to cut energy waste from buildings (Canary Media)",
+   "url": "https://canarymedia.com/articles/energy-efficiency/these-startups-are-using-ai-to-cut-energy-waste-from-buildings",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Overview article; not opened.",
+   "found_by": [
+    "bf-2024-energy-10"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "NREL artificial intelligence work reveals benefits to wind industry",
+   "url": "https://www.nrel.gov/news/program/2024/nrel-artificial-intelligence-work-reveals-benefits-to-wind-industry",
+   "date": "2024",
+   "outcome": "lead",
+   "reason": "Not opened. Left as a lead.",
+   "found_by": [
+    "bf-2024-energy-11"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "How companies are gaining up to 7% more output from renewable assets with AI (AVEVA)",
+   "url": "https://www.aveva.com/en/perspectives/blog/how-companies-are-gaining-more-output-from-their-renewable-assets-with-ai-powered-analytics/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Vendor blog with an 'up to' figure; not opened.",
+   "found_by": [
+    "bf-2024-energy-11"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Erna Fastigheter AI-powered HVAC optimization (Siemens)",
+   "url": "https://www.siemens.com/en-gb/content/erna-fastigheter-ai-powered-hvac-optimization/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Opened: 6.4% average monthly energy cost savings over eight months and comfort up from 53% to 81% of the time; page undated. Left as a lead until a date is found.",
+   "found_by": [
+    "bf-2024-energy-12"
    ],
    "category": "energy"
   }

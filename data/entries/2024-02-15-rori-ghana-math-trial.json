@@ -1,0 +1,34 @@
+{
+  "id": "2024-02-15-rori-ghana-math-trial",
+  "date": "2024-02-15",
+  "added": "2026-12-19",
+  "title": "WhatsApp AI math tutor raises scores in a Ghana school trial: Rori",
+  "project": "rising-academies-rori",
+  "category": "education",
+  "regions": [
+    "Ghana"
+  ],
+  "org_types": [
+    "nonprofit",
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Math growth 0.37 SD above schools without it",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Rising Academies, with researchers from the University of Oxford and J-PAL North America.",
+  "in_short": "Students in Ghana who used an AI math tutor over WhatsApp twice a week for eight months improved more in math than students at schools without it.",
+  "impact": "Per the preprint, students in treatment schools had substantially higher math growth scores than control schools, an effect size of 0.37. A later version of the paper gives 0.36, as Cohen's d. About 1,000 students in grades 3 to 9 across 11 schools took part; 477 completed both tests.",
+  "caveats": "One of the authors works for Rising Academies, which builds Rori, so the result is treated as self-reported. Only 11 schools were randomized, and fewer than half of students completed both tests. The authors note it covers only the first year.",
+  "in_detail": "Schools were randomly assigned, six to control and five to treatment, in a cluster trial. Treatment students used the tutor in two 30-minute sessions a week alongside normal lessons for 8 months. The effect size uses the pooled standard deviation across groups and time points.",
+  "sources": [
+    {
+      "title": "Effective and scalable math support: evidence on the impact of an AI tutor on math achievement in Ghana (arXiv)",
+      "url": "https://arxiv.org/abs/2402.09809v1",
+      "kind": "primary"
+    }
+  ]
+}

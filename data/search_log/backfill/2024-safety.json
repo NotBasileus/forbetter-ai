@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-safety-1",
@@ -47,6 +47,26 @@
    "id": "bf-2024-safety-9",
    "query": "AI earthquake OR wildfire early detection results June 2024 alerts measured agency",
    "results": 15
+  },
+  {
+   "id": "bf-2024-safety-10",
+   "query": "AI road safety OR crash reduction results 2024 January February March camera OR detection measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-safety-11",
+   "query": "AI wildfire OR earthquake OR disaster detection deployment early 2024 results fires detected faster",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-safety-12",
+   "query": "AI fraud OR scam OR child safety detection study 2024 results measured reduction published February",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-safety-13",
+   "query": "Bumble Deception Detector launch February 2024 45% reports spam scam fake profiles press release",
+   "results": 10
   }
  ],
  "items": [
@@ -234,6 +254,61 @@
    "reason": "ALERTCalifornia already on the site.",
    "found_by": [
     "bf-2024-safety-9"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI traffic enforcement minimizes crashes without shifting risk (INFORMS)",
+   "url": "https://www.informs.org/News-Room/INFORMS-Releases/News-Releases/AI-Traffic-Enforcement-Minimizes-Crashes-Without-Shifting-Risk-Study-Finds",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Considered in earlier 2024 logs: modelled estimates only.",
+   "found_by": [
+    "bf-2024-safety-10"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI safety solutions see 73% reduction in crash rates (Samsara report)",
+   "url": "https://www.freightwaves.com/news/ai-safety-solutions-see-73-reduction-in-crash-rates-samsara-report",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Samsara fleet safety already on the site (2025-10-28-samsara-fleet-crash-rates).",
+   "found_by": [
+    "bf-2024-safety-10"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Bumble deploys AI Deception Detector (OECD AI incidents)",
+   "url": "https://oecd.ai/en/incidents/2024-02-06-79ea",
+   "date": "2024-02-05",
+   "outcome": "entry",
+   "found_by": [
+    "bf-2024-safety-12"
+   ],
+   "category": "safety",
+   "entry_id": "2024-02-05-bumble-deception-detector"
+  },
+  {
+   "title": "Bumble's new AI tool identifies and blocks scam accounts and fake profiles (TechCrunch)",
+   "url": "https://techcrunch.com/2024/02/05/bumbles-new-ai-tool-identifies-and-blocks-scam-accounts-and-fake-profiles",
+   "date": "2024-02-05",
+   "outcome": "entry",
+   "entry_id": "2024-02-05-bumble-deception-detector",
+   "found_by": [
+    "bf-2024-safety-13"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Our 2024 Ads Safety Report (Google)",
+   "url": "https://blog.google/intl/en-africa/company-news/our-2024-ads-safety-report-shows-how-we-use-ai-to-safeguard-consumers/",
+   "date": "2025-04-16",
+   "outcome": "skipped",
+   "reason": "Only AI figure is 'billions' of ads blocked; the 90% drop in impersonation-scam reports follows a wider program (policy change, expert team, suspensions) and the AI's part is not separated.",
+   "found_by": [
+    "bf-2024-safety-12"
    ],
    "category": "safety"
   }

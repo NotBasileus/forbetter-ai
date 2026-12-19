@@ -134,10 +134,10 @@
   },
   {
     "title": "NYC MTA AI bus lane cameras (Hayden AI): buses 5% faster and 20% fewer collisions on enforced routes",
-    "date": "2024",
-    "url": "https://opb.org/article/2025/01/02/transit-systems-turn-to-ai-to-catch-drivers-who-block-bus-lanes",
+    "date": "2023-04-25",
+    "url": "https://nyc.streetsblog.org/2023/04/25/smile-bus-lane-cameras-reduce-collisions-speed-up-commutes-according-to-mta-stats",
     "category": "cities",
-    "why": "Found by the Q1 2025 backfill. Figures come from an MTA press release linked in the NPR story; open it, confirm figures and date, and note the ticketing errors."
+    "why": "Rechecked by the 2024 backfill: the MTA figures appear to date from April 2023 (Streetsblog), so this belongs to the 2023 cities backfill. Open the MTA release and check the AI part."
   },
   {
     "title": "ADT Baramati and Microsoft AI for sugarcane farming: yields 20% to 40% higher on trial plots",
@@ -168,13 +168,6 @@
     "why": "Found by the Q1 2025 backfill; a 2024 result. Open the ACS Energy Letters abstract for the date and any efficiency figures."
   },
   {
-    "title": "AFB AccessWorld: blind Be My Eyes users rate Be My AI (98.7% of 76 positive, 2023 survey)",
-    "date": "2024",
-    "url": "https://afb.org/aw/fall2024/ai-usage-research",
-    "category": "accessibility",
-    "why": "Found by the Q4 2024 backfill; the Fall 2024 issue has no date. Find a dated copy or report of the survey (NRTC Access Technology in the Workplace Study)."
-  },
-  {
     "title": "C3 AI grid monitoring at a New York utility: 3.3 TWh voltage savings, 2,000 escalations avoided",
     "date": "2026-04",
     "url": "https://c3.ai/customers/utility-avoids-2k-incident-escalations-with-intelligent-grid-monitoring",
@@ -183,10 +176,10 @@
   },
   {
     "title": "VA SYD (Malmö) SIWA Leak Finder AI: non-revenue water down from 10% to 8% (Siemens case study)",
-    "date": "2024",
+    "date": "2021-05",
     "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:0c97a0f3-8a1e-451b-a76a-27cbf58ab59e/PICS-00214-0624-AI-Saving-Water-in-Sweden.pdf",
     "category": "food-water",
-    "why": "Found by the Q4 2024 backfill. Undated vendor PDF; find a dated source (VA SYD or Siemens news) and check how much of the fall is credited to the AI."
+    "why": "Rechecked by the 2024 backfill: the Siemens page was first published in May 2021 and updated February 2024, so it belongs to the 2021 backfill. Confirm whether the 10% to 8% non-revenue water figure was in the 2021 version before dating it; vendor case study, so self-reported."
   },
   {
     "title": "Conservation AI real-time threat detection cameras (NVIDIA blog)",
@@ -208,13 +201,6 @@
     "url": "https://insidegovuk.blog.gov.uk/2024/01/18/the-findings-of-our-first-generative-ai-experiment-gov-uk-chat/",
     "category": "public-services",
     "why": "Found during the Q4 2024 search; for the Q1 2024 window. Project govuk-chat is on the site; this would be its earliest entry."
-  },
-  {
-    "title": "San Jose AI translation of public meetings",
-    "date": "2024-05",
-    "url": "https://planetizen.com/news/2024/05/129167-san-jose-tests-ai-translation-tool-improve-access-public-meetings",
-    "category": "public-services",
-    "why": "Found during the Q4 2024 search; for the Q2 2024 window. Check the city's release and the GovTech follow-up for measured figures."
   },
   {
     "title": "FunSearch: new discoveries in mathematical sciences using LLMs (Google DeepMind, Nature)",
@@ -308,13 +294,6 @@
     "why": "Found by the 2024 backfill; not opened. Find the date and the measured accuracy."
   },
   {
-    "title": "Google and UCL SurfPerch coral reef sound tool",
-    "date": "2024-06",
-    "url": "https://www.ucl.ac.uk/life-sciences/news/2024/jun/analysis-new-ai-tool-help-monitor-coral-reef-health",
-    "category": "nature",
-    "why": "Found by the 2024 backfill; for the Q2 2024 window."
-  },
-  {
     "title": "DWP AI setbacks reported (Yahoo News)",
     "date": "",
     "url": "https://www.yahoo.com/news/ai-welfare-system-doubt-scale-170440585.html",
@@ -355,5 +334,110 @@
     "url": "https://deepmind.google/blog/alphaproteo-generates-novel-proteins-for-biology-and-health-research/",
     "category": "science",
     "why": "Set aside by the 2024 backfill with the Pinal lead: protein-design results are left for a person to review rather than an automated run."
+  },
+  {
+    "title": "FAU real-time American Sign Language interpretation study",
+    "date": "",
+    "url": "https://www.fau.edu/newsdesk/articles/artificial-intelligence-sign-language-study",
+    "category": "accessibility",
+    "why": "Found by the 2024 backfill; not opened. Likely a lab benchmark; check date and figures."
+  },
+  {
+    "title": "KQED MindShift: students did not want Khanmigo's questions",
+    "date": "",
+    "url": "https://www.kqed.org/mindshift/66662/students-didnt-get-answers-from-khanmigo-they-didnt-want-its-questions-either",
+    "category": "education",
+    "why": "Found by the 2024 backfill; not opened. Possible setback on AI tutors; find the date and the study it reports."
+  },
+  {
+    "title": "Pacific Coast Food Waste Commitment AI grocery pilots (Afresh, Shelf Engine): 14.8% less food waste per store",
+    "date": "2022-12",
+    "url": "https://www.afresh.com/resources/using-artificial-intelligence-to-reduce-food-waste-in-grocery-retail-pcfwc-case-study/blog",
+    "category": "food-water",
+    "why": "Found by the 2024 backfill; undated page, PDF path suggests December 2022. Open the PCFWC case study for the date and method."
+  },
+  {
+    "title": "Ambient AI scribes: physician burnout and usability (PubMed 39657021)",
+    "date": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39657021/",
+    "category": "health",
+    "why": "Found by the 2024 backfill; not opened. Check against the site's AI scribe entries."
+  },
+  {
+    "title": "Evaluation of an ambient AI documentation platform for clinicians (PubMed 40314951)",
+    "date": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40314951/",
+    "category": "health",
+    "why": "Found by the 2024 backfill; not opened. Check against the site's AI scribe entries."
+  },
+  {
+    "title": "How AI supports early disease detection in India (Google blog)",
+    "date": "",
+    "url": "https://blog.google/technology/health/google-ai-india-early-disease-detection/",
+    "category": "health",
+    "why": "Found by the 2024 backfill; not opened. Check for measured results and date."
+  },
+  {
+    "title": "AI real-time curlew detection on Welsh farms (Remote Sensing 2025, LJMU)",
+    "date": "2025",
+    "url": "https://www.gwct.org.uk/research/paper-summaries/how-a-new-ai-system-is-transforming-conservation-monitoring-for-efficient-action",
+    "category": "nature",
+    "why": "Found by the 2024 backfill. Curlew detection right over 90% of the time in a May to June 2024 field trial at 11 sites. Find the paper's exact date (Remote Sensing 17(5)) and add."
+  },
+  {
+    "title": "Buckinghamshire Council early adoption of Microsoft Copilot (LGA case study)",
+    "date": "",
+    "url": "https://lb.local.gov.uk/node/8277197",
+    "category": "public-services",
+    "why": "Found by the 2024 backfill; not opened. Check for measured figures; compare with the Somerset entry."
+  },
+  {
+    "title": "Cochrane Evidence Summit 2024: can a generative AI chatbot answer citizens' questions",
+    "date": "2024",
+    "url": "https://abstracts.cochrane.org/2024-prague-global-evidence-summit/can-generative-ai-chatbot-answer-citizens-questions-behalf",
+    "category": "public-services",
+    "why": "Found by the 2024 backfill; not opened."
+  },
+  {
+    "title": "Ask Indiana chatbot feedback analysis",
+    "date": "",
+    "url": "https://www.in.gov/digital-state-survey/files/ask-indiana-feedback-analysis.pdf",
+    "category": "public-services",
+    "why": "Found by the 2024 backfill; not opened. Check the date and measured results."
+  },
+  {
+    "title": "Allegheny County evaluation findings on predictive risk models in child welfare",
+    "date": "",
+    "url": "https://analytics.alleghenycounty.us/?p=7338",
+    "category": "public-services",
+    "why": "Found by the 2024 backfill; not opened. Check the evaluator's independence and the dated findings."
+  },
+  {
+    "title": "Comment on 'Scientific production in the era of large language models' (arXiv 2605.17979)",
+    "date": "2026-05",
+    "url": "https://arxiv.org/pdf/2605.17979",
+    "category": "science",
+    "why": "Found by the 2024 backfill. A critique of the Science paper on the site as 2025-12-18-llm-scientific-production-science; open it and decide whether it is a setback or a correction."
+  },
+  {
+    "title": "Mineta Transportation Institute: AI to detect pedestrian and bicyclist near-miss collisions",
+    "date": "",
+    "url": "https://scholarworks.sjsu.edu/mti_publications/517",
+    "category": "safety",
+    "why": "Found by the 2024 backfill; not opened."
+  },
+  {
+    "title": "Brookhaven physicist teams with AI to solve a decades-old physics problem",
+    "date": "",
+    "url": "https://www.bnl.gov/newsroom/news.php?a=122742",
+    "category": "science",
+    "why": "Found by the 2024 backfill; not opened. Check the long-open-problem rule."
+  },
+  {
+    "title": "AI detects 1,300 unknown cosmic objects in Hubble images",
+    "date": "",
+    "url": "https://www.futura-sciences.com/en/an-eloquent-demonstration-an-ai-has-detected-1300-unknown-cosmic-objects-in-hubble-images_25182/",
+    "category": "science",
+    "why": "Found by the 2024 backfill; not opened. Find the primary paper (ESA or the authors) and its date."
   }
 ]

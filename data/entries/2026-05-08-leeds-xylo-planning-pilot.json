@@ -1,0 +1,33 @@
+{
+  "id": "2026-05-08-leeds-xylo-planning-pilot",
+  "date": "2026-05-08",
+  "added": "2026-12-19",
+  "title": "Planning officers handle 40% more small applications in AI pilot: Leeds and Xylo",
+  "project": "leeds-xylo-planning-ai",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "40% more applications per officer and half the research time",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Leeds City Council's planning team, using Xylo's AI workspace.",
+  "in_short": "In a pilot in Leeds, planning officers using an AI tool that pulls together the key facts from planning applications said they spent less time on research and got through more applications.",
+  "impact": "Per the Local Government Association case study, drawing on officer interviews and usage data, research time fell 50% and processing of consultation comments 83%. Householder and minor applications processed per officer each month rose by over 40%. 67% of officers said they saved more than two hours a day.",
+  "caveats": "Figures from a pilot of 8 to 20 officers, published by the LGA, with no stated baseline period or comparison group. Many figures are officer perceptions. Faster replies to applicants were reported by officers, not measured from applicants.",
+  "in_detail": "Officers review and approve every suggestion the system makes, and it keeps an audit trail. The tool covers work from validation to decision. The pilot began in mid-October with 8 officers and grew to 20.",
+  "sources": [
+    {
+      "title": "Leeds City Council and Xylo: transforming planning with AI (Local Government Association)",
+      "url": "https://www.local.gov.uk/case-studies/leeds-city-council-and-xylo-transforming-planning-ai",
+      "kind": "primary"
+    }
+  ]
+}

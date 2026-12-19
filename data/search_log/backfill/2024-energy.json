@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-energy-1",
@@ -32,6 +32,21 @@
    "id": "bf-2024-energy-6",
    "query": "AI data center cooling OR industrial energy savings verified results 2024 July case study percent reduction",
    "results": 20
+  },
+  {
+   "id": "bf-2024-energy-7",
+   "query": "AI building energy OR HVAC savings measured 2024 May June results school OR office percent",
+   "results": 16
+  },
+  {
+   "id": "bf-2024-energy-8",
+   "query": "AI grid operator OR utility results April 2024 forecasting OR outage OR renewable integration measured savings",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-energy-9",
+   "query": "AI data center OR industrial energy use cut results 2024 spring measured",
+   "results": 10
   }
  ],
  "items": [
@@ -109,6 +124,61 @@
    "reason": "Outside this window (November 2025); not opened here.",
    "found_by": [
     "bf-2024-energy-5"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "BrainBox AI automated emissions reduction success in Loyola University building",
+   "url": "https://brainboxai.com/en/articles/brainbox-ai-automated-emissions-reduction-success-in-loyola-university-building-in-chicago",
+   "date": "2024-05-08",
+   "outcome": "entry",
+   "entry_id": "2024-05-08-brainbox-ai-loyola-hvac-emissions",
+   "found_by": [
+    "bf-2024-energy-7"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "AI-powered HVAC in educational buildings (Schneider Electric Sustainability Research Institute)",
+   "url": "https://www.se.com/ww/en/insights/sustainability/sustainability-research-institute/ai-powered-hvac-in-educational-buildings",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2024-12-02-ai-hvac-87-school-buildings.",
+   "found_by": [
+    "bf-2024-energy-7"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "AI and the future of the US electric grid (RAND)",
+   "url": "https://www.rand.org/pubs/articles/2025/ai-and-the-future-of-the-us-electric-grid.html",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Policy overview; no measured result.",
+   "found_by": [
+    "bf-2024-energy-8"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "DOE AI executive order report on the grid (April 2024)",
+   "url": "https://www.energy.gov/sites/default/files/2024-04/AI EO Report Section 5.2g%28i%29_043024.pdf",
+   "date": "2024-04-30",
+   "outcome": "skipped",
+   "reason": "Report on opportunities; no measured result.",
+   "found_by": [
+    "bf-2024-energy-8"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "US data center energy usage report (LBNL)",
+   "url": "https://eta-publications.lbl.gov/sites/default/files/2024-12/us_data_center_energy_usage_report_lbnl-2001637.pdf",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "About data centers' own energy demand, not a result from AI.",
+   "found_by": [
+    "bf-2024-energy-9"
    ],
    "category": "energy"
   }

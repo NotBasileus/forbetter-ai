@@ -1,0 +1,33 @@
+{
+  "id": "2024-09-01-be-my-ai-workplace-survey",
+  "date": "2024-09-01",
+  "added": "2026-12-19",
+  "title": "Blind users rate AI image descriptions highly but still want human help: Be My AI",
+  "project": "be-my-ai",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Users' own ratings, with no comparison",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The National Research and Training Center on Blindness and Low Vision, reported by the American Foundation for the Blind.",
+  "in_short": "In a 2023 survey, nearly all blind and low-vision people who had used Be My AI's image descriptions spoke well of it. Most said whether they would rather have a person or the AI depends on the task.",
+  "impact": "Per AFB's AccessWorld, of 76 users who gave an opinion, 98.7% were positive and 53.9% enthusiastically so; 14.5% mentioned something negative, such as inconsistency. Of 325 respondents, 46.9% of Be My Eyes users had tried Be My AI. 69.2% said a preference for human or AI help depends on the task, 28.2% preferred humans and 2.6% preferred AI.",
+  "caveats": "Opinions from a 2023 survey, before the app moved to a newer model in May 2024. 7.9% said they cannot or will not use it for work, and three people said they do not trust its accuracy. The issue gives only \"Fall 2024\" as its date, so the 1st of September is used and the result may be later.",
+  "in_detail": "The 2023 Access Technology in the Workplace Study surveyed blind, legally blind and low-vision workers about remote sighted assistance apps and AI. Open-ended opinions on Be My AI were coded as positive, enthusiastic or negative. The results appeared in AccessWorld.",
+  "sources": [
+    {
+      "title": "AI usage research (AccessWorld, American Foundation for the Blind)",
+      "url": "https://afb.org/aw/fall2024/ai-usage-research",
+      "kind": "primary"
+    }
+  ]
+}

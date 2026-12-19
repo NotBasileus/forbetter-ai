@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-safety-1",
@@ -32,6 +32,21 @@
    "id": "bf-2024-safety-6",
    "query": "AI gunshot OR emergency dispatch OR 911 triage results 2024 response time evaluation",
    "results": 10
+  },
+  {
+   "id": "bf-2024-safety-7",
+   "query": "AI safety results May 2024 OR June 2024 crashes OR drowning OR fire detection measured deployment",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-safety-8",
+   "query": "AI road safety OR pedestrian detection city results 2024 April May near misses crashes reduced",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-safety-9",
+   "query": "AI earthquake OR wildfire early detection results June 2024 alerts measured agency",
+   "results": 15
   }
  ],
  "items": [
@@ -153,6 +168,72 @@
    "reason": "Not opened; date unclear. Left as a lead.",
    "found_by": [
     "bf-2024-safety-6"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI system supports lifeguards in German swimming pools (OECD AI incidents)",
+   "url": "https://oecd.ai/en/incidents/2026-06-29-9d49",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Database summary of news, not a source; outside this window.",
+   "found_by": [
+    "bf-2024-safety-7"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Safety incidents raise concerns over Cruise and Waymo robotaxis (OECD AI incidents)",
+   "url": "https://oecd.ai/en/incidents/2024-06-05-36e6",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Database summary of incidents, not a measured result.",
+   "found_by": [
+    "bf-2024-safety-7"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Junction sees huge cut in near misses thanks to AI-powered safety technology (WMCA)",
+   "url": "https://www.wmca.org.uk/news/junction-sees-huge-cut-in-near-misses-thanks-to-ai-powered-safety-technology",
+   "date": "2025-11-18",
+   "outcome": "entry",
+   "entry_id": "2025-11-18-coventry-junction-near-misses",
+   "found_by": [
+    "bf-2024-safety-8"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Artificial intelligence for pedestrian and bicyclist safety: using AI to detect near-miss collisions (Mineta Transportation Institute)",
+   "url": "https://scholarworks.sjsu.edu/mti_publications/517",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; date unclear. Left as a lead.",
+   "found_by": [
+    "bf-2024-safety-8"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Los Alamos AI takes a big step forward in predicting earthquakes (LANL)",
+   "url": "https://discover.lanl.gov/news/0625-ai-earthquakes",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Lab earthquake research, likely 2025; not opened here.",
+   "found_by": [
+    "bf-2024-safety-9"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "What California has learned from an AI-enabled early wildfire detection system (Route Fifty)",
+   "url": "https://www.route-fifty.com/public-safety/2026/07/what-california-has-learned-ai-enabled-early-wildfire-detection-system/414566/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "ALERTCalifornia already on the site.",
+   "found_by": [
+    "bf-2024-safety-9"
    ],
    "category": "safety"
   }

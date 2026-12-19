@@ -1,0 +1,32 @@
+{
+  "id": "2025-12-18-llm-scientific-production-science",
+  "date": "2025-12-18",
+  "added": "2026-12-19",
+  "title": "Scientists using AI writing tools post more papers, but polished ones fare worse: Cornell",
+  "project": "llm-scientific-production-study",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "About a third more papers, with weaker signs of quality",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "mixed",
+  "who": "Researchers at Cornell University.",
+  "in_short": "Across more than 2 million preprints, scientists who began using AI writing tools posted noticeably more papers, especially those who are not native English speakers. But polished AI-written papers were less likely to be accepted by journals.",
+  "impact": "Per Cornell, reporting the Science paper, researchers flagged as using large language models posted about a third more papers on arXiv and over 50% more on bioRxiv and SSRN. Researchers at Asian institutions posted 43.0% to 89.3% more. Among likely AI-written papers, high writing-complexity scores were linked to lower journal acceptance, unlike human-written ones.",
+  "caveats": "Observational: AI use was inferred with a detector, not reported by authors, and the authors plan a controlled experiment. More papers is output, not better science, and the acceptance results point the other way. A later comment on the paper questions its findings and has not been assessed here.",
+  "in_detail": "The team collected preprints posted from January 2018 to June 2024, built a detector to flag likely LLM-written text, and compared output before and after apparent adoption. It then tracked which papers were later accepted by journals. Published in Science.",
+  "sources": [
+    {
+      "title": "AI gives scientists a boost, but at the cost of too many mediocre papers (Cornell Chronicle)",
+      "url": "https://www.news.cornell.edu/stories/2025/12/ai-gives-scientists-boost-cost-too-many-mediocre-papers",
+      "kind": "primary"
+    }
+  ]
+}

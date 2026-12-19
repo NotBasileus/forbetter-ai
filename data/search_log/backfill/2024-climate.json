@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-climate-1",
@@ -31,6 +31,21 @@
   {
    "id": "bf-2024-climate-6",
    "query": "AI contrails OR aviation emissions OR shipping fuel results 2024 trial measured reduction",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-climate-7",
+   "query": "AI climate emissions results May 2024 measured methane OR deforestation OR carbon study deployment",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-climate-8",
+   "query": "AI wildfire smoke OR air quality OR carbon capture results June 2024 study measured improvement",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-climate-9",
+   "query": "machine learning satellite emissions monitoring 2024 April paper results power plants OR landfills detected",
    "results": 10
   }
  ],
@@ -131,6 +146,50 @@
    "reason": "Already on the site as 2023-08-08-google-aa-contrail-test and follow-ups.",
    "found_by": [
     "bf-2024-climate-6"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Study estimates magnitude of US data center pollution (AP)",
+   "url": "https://www.wsbtv.com/news/world/study-estimates/W3WVWHQS446EVHVEW7TPLFATMA/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "About AI's own pollution, not a benefit result.",
+   "found_by": [
+    "bf-2024-climate-7"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Using artificial intelligence, better pollution predictions are in the air (JHU APL)",
+   "url": "https://www.eurekalert.org/news-releases/1032882",
+   "date": "2024-01-30",
+   "outcome": "skipped",
+   "reason": "Opened: no figures or comparison with an operational model; a bare claim.",
+   "found_by": [
+    "bf-2024-climate-8"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Heightened health risks due to wildfire pollutants: results from an AI modeling study (NOAA)",
+   "url": "https://climate.gov/news-features/feed/heightened-health-risks-due-wildfire-pollutants-results-ai-modeling-study",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "A modelling study of risks, not a result from using AI to help. Not opened.",
+   "found_by": [
+    "bf-2024-climate-8"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Remote Sensing (April 2024) machine learning emissions paper",
+   "url": "https://doaj.org/article/56ddab1905344401a1423661dd048883",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Not opened; title gives no measured benefit, and the snippet names no deployment.",
+   "found_by": [
+    "bf-2024-climate-9"
    ],
    "category": "climate"
   }

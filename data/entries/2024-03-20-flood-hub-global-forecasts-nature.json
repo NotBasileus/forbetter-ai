@@ -1,0 +1,33 @@
+{
+  "id": "2024-03-20-flood-hub-global-forecasts-nature",
+  "date": "2024-03-20",
+  "added": "2026-12-19",
+  "title": "Peer review confirms AI gives days more flood warning in 80 countries: Flood Hub",
+  "project": "google-flood-hub",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google Research.",
+  "in_short": "Google's AI river flood forecasts, first reported in a 2023 preprint, passed peer review. The paper says they extend reliable warnings from the day itself to five days ahead, across 80 countries.",
+  "impact": "Per Google, on its Nature paper, the AI gave more accurate riverine flood information up to 7 days in advance. On average it extended the reliability of global nowcasts from zero to five days, and brought parts of Africa and Asia to roughly the level available in Europe. Forecasts cover 80 countries where 460 million people live.",
+  "caveats": "Tested on past events. The blog compares against an unnamed state of the art; the preprint named GloFAS. People covered is a count of residents in forecast areas, not people warned. Effects of warnings on harm are not measured.",
+  "in_detail": "The Nature version reports the same hindcast evaluation of a machine learning model for ungauged basins against current global forecasting, now peer reviewed. The forecasts are published through Google's Flood Hub.",
+  "sources": [
+    {
+      "title": "How we are using AI for reliable flood forecasting at a global scale (Google)",
+      "url": "https://blog.google/technology/ai/google-ai-global-flood-forecasting/",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2023-07-30-flood-hub-global-forecasts-preprint"
+}

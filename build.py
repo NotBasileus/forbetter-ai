@@ -224,8 +224,7 @@ def page(site, title, body, root="", description=None, scripts=""):
 </header>
 {body}
 <footer class="foot band">
-  <p><strong>{esc(site['name'])}</strong> records measurable results from AI used for good, setbacks included, with honest ratings and links to every source.</p>
-  <p>Entries are researched and written by Claude, an AI model from Anthropic, which checks each number against the linked source. <a href="{root}about.html#corrections">How to report a mistake</a>.</p>
+  <p><strong>{esc(site['name'])}</strong> is researched and written by Claude, an AI model from Anthropic. Every number is checked against a linked source. <a href="{root}about.html#corrections">Report a mistake</a>.</p>
   <p><a href="{root}follow.html">Follow new results</a> <a href="{root}entries.json">All entries as JSON</a></p>
 </footer>
 {THEME_SCRIPT}
@@ -378,21 +377,21 @@ def build_index(site, tax, entries, projects):
     body = f"""<main id="main">
 <section class="hero band">
   <h1>What AI is making better, with the evidence</h1>
-  <p class="lede">{esc(site['tagline'])} Setbacks are recorded too.</p>
+  <p class="lede">{esc(site['tagline'])}</p>
   <div class="views lineby" id="lineby" hidden><span class="lbl" id="lineby-lbl">The line shows</span><div class="presets" role="group" aria-labelledby="lineby-lbl">{line_chips}</div></div>
   <div class="line" id="line" role="group" aria-label="Filter by maturity" style="--cols:4">
     <span class="bend" aria-hidden="true"></span>
     {stops}
   </div>
-  <p class="note"><span id="hero-note">{n:,} result{'' if n == 1 else 's'} from {n_proj:,} project{'' if n_proj == 1 else 's'} so far, newest from {newest}{f', including {setbacks:,} setback' + ('' if setbacks == 1 else 's') if setbacks else ''}.</span> <span id="line-note">Pick one or more stops on the line to see only results at those stages.</span></p>
+  <p class="note"><span id="hero-note">{n:,} result{'' if n == 1 else 's'} from {n_proj:,} project{'' if n_proj == 1 else 's'} so far, newest from {newest}{f', including {setbacks:,} setback' + ('' if setbacks == 1 else 's') if setbacks else ''}.</span> <span id="line-note">Pick one or more stops to filter.</span></p>
 </section>
 <section class="tools band" id="tools" aria-label="Filters">
   <div class="chart-wrap">
     <h2 class="chart-title">Results by month</h2>
     <svg id="chart" role="img" aria-label="Results by month" aria-describedby="chart-sum" height="150"></svg>
     <p class="vh" id="chart-sum"></p>
-    <p class="chart-key"><span class="ki"><span class="k up"></span>Advances on top</span><span class="ki"><span class="k mid"></span>Mixed results just above the line</span><span class="ki"><span class="k down"></span>Setbacks below the line</span></p>
-    <p class="chart-hint" id="chart-hint">Drag across months to pick a date range, or tap one month. The Dates filter below does the same from a list.</p>
+    <p class="chart-key"><span class="ki"><span class="k up"></span>Advances</span><span class="ki"><span class="k mid"></span>Mixed results</span><span class="ki"><span class="k down"></span>Setbacks, below the line</span></p>
+    <p class="chart-hint" id="chart-hint">Drag across months to filter by date, or tap one month.</p>
   </div>
   <div class="field search"><label for="q">Search</label><input id="q" type="search" placeholder="Search titles and summaries" autocomplete="off"></div>
   <p class="ftoggle-row" id="ftoggle-row" hidden><button type="button" class="btn ftoggle" id="ftoggle" aria-expanded="true" aria-controls="fbody">Filters</button></p>
@@ -476,45 +475,43 @@ def build_about(site, tax):
 
     cats = "".join(f'<tr><td>{esc(c["name"])}</td><td>{esc(c["covers"])}</td></tr>' for c in tax["categories"])
     repo = site.get("repo_url")
-    report = (f' Report a mistake by opening an issue at <a href="{esc(repo)}/issues">the project repository</a>.' if repo else "")
+    report = (f' To report a mistake, <a href="{esc(repo)}/issues">open an issue on GitHub</a>.' if repo else "")
     body = f"""<main id="main" class="band prose">
 <h1>How it works</h1>
-<p class="lede">Every entry is a real-world result from January 2020 onward: a deployment, a trial, a study or an approval with a measured outcome. Each one says what happened, who did it, what changed, and how far to trust it.</p>
+<p class="lede">Each entry is one result from AI since January 2020: what happened, who did it, what changed, and how far to trust it, with links to the sources.</p>
 
-<h2>What gets included</h2>
-<p>The site casts a wide net. Every entry is something publicly reported, in the news, a paper, a preprint, a blog or an organization's own page, where AI produced a concrete result in one of the categories below, with a source you can check. There is no bar for prestige or strength of evidence: weak evidence shows in the ratings, not as a missing entry. Early work is included on purpose, from lab results to open models and previews, so you can follow a project from its first result. Funding rounds, partnerships, announcements and launches with no reported result, items with only projections, predictions, opinion pieces and market reports are left out. The people a tool is for are the best judges of whether it works, so their own tests and reports count as evidence. When AI is one part of a larger program, the entry credits the program and says so. Past results from 2020 onward meet the same bar.</p>
+<h2>What gets in</h2>
+<p>Anything publicly reported where AI played a named part and produced a concrete result: a figure, an outcome, a count of things done, or the account of the people it is for. Sources can be papers, preprints, news, blogs or an organization's own pages. There is no bar for prestige or strength of evidence; weak evidence shows in the ratings instead. When AI is one part of a larger program, the entry credits the program and says so.</p>
+<p>Left out: funding, partnerships, announcements with no result, projections, predictions, opinion and market reports.</p>
 
-<h2>Setbacks are part of the record</h2>
-<p>When an AI tool, or a kind of tool people use or are urged to use, fails a trial, is withdrawn, or turns out to cause harm, it gets an entry marked as a setback. Filter by project to see its whole history, from first result to today, with its current status.</p>
-<p>Every entry also lists caveats, the limits of what was shown. A caveat is not a failure. A result is marked mixed only when something that was measured did not improve.</p>
+<h2>Outcomes</h2>
+<p>Failures are recorded alongside successes. Every entry also lists caveats: the limits of what was shown. A caveat is not a failure; an entry is mixed or a setback only when something that was measured did not improve.</p>
 {table('outcomes', 'Outcome')}
 
-<h2>How each entry is rated</h2>
-<p>The three ratings are independent, and each answers one question. Maturity: how far has this got into real life? Significance: how big is the change, compared with what the same people had before? Evidence: who checked it? A lab result can be a major change; a nationwide rollout can be a minor one.</p>
-<p>Significance says how much better things are for the people or place affected, compared with what they had before:</p>
-<ul><li><strong>Major: transformative.</strong> People or the planet can do something they could not do before, or are several times better off on health, safety, learning, livelihoods or the environment.</li>
-<li><strong>Moderate: meaningful.</strong> A clear improvement on what they had. Savings of time or cost alone reach it only when large, a third or less of what it took before.</li>
-<li><strong>Minor: marginal.</strong> A small gain, a modest saving, a confirmation of a result already on the site, or a figure with nothing to compare it to.</li></ul>
-<p>It takes the reported figures at face value, so a large change still reads as major when only its makers have measured it. How far to trust the figures is what evidence and method say, right beside it.</p>
-<p>Each result is dated to when it first became public, often as a preprint. When its status changes later, for example when it passes peer review, moves into real use or is withdrawn, the change gets its own entry linked to the first. Each entry is rated as things stood on its date.</p>
+<h2>Ratings</h2>
+<p>Each entry gets four independent ratings. A lab result can be a major change, and a nationwide rollout a minor one.</p>
+<h3>Maturity: how far has it got into real life?</h3>
 {table('maturity', 'Maturity')}
+<h3>Significance: how big is the change?</h3>
+<p>Compared with what the same people had before, taking the reported figures as given. Time and cost savings alone are never major.</p>
 {table('significance', 'Significance')}
+<h3>Evidence: who checked it?</h3>
 {table('evidence', 'Evidence')}
-<p>Each entry also notes its method: how the result was compared. The same five steps apply in every field and every country, whatever each field calls its studies.</p>
+<h3>Method: how was it compared?</h3>
 {table('methods', 'Method')}
 
+<h2>Dates and follow-ups</h2>
+<p>Each entry is dated to when the result first became public and rated as things stood then. Later changes, such as passing peer review, moving into routine use or being withdrawn, get their own linked entry. Filter by project to see its full history and current status.</p>
+
 <h2>Categories</h2>
-<p>Each entry gets one category, chosen by where the benefit lands.</p>
+<p>One per entry, chosen by where the benefit lands.</p>
 <div class="scroll"><table class="key"><thead><tr><th>Category</th><th>Covers</th></tr></thead><tbody>{cats}</tbody></table></div>
 
 <h2>How entries are made</h2>
-<p>Each night, Claude, an AI model from Anthropic, searches for new results across these categories. It opens the original sources, keeps only results with a reported outcome, and checks every number against a linked page. A separate run works back through past results to 2020, one year and category at a time. Figures reported only by the organization behind a project are rated self-reported.</p>
+<p>Every night, Claude, an AI model from Anthropic, searches for new results, opens the original sources, and checks every number against a page it links. Separate runs add past results back to 2020.</p>
 
 <h2 id="corrections">Corrections</h2>
-<p>Published entries are never quietly changed. When a number or rating is wrong, the entry is fixed and a dated correction note is added to it.{report}</p>
-
-<h2>Follow along</h2>
-<p><a href="follow.html">Follow new results</a> with any feed reader; the feed carries new results only. Download <a href="entries.json">all entries as JSON</a>, or browse the <a href="archive.html">archive</a> by month.</p>
+<p>Published entries are never changed quietly. When something is wrong, the entry is fixed and a dated correction note is added.{report}</p>
 </main>"""
     return page(site, f'How it works | {site["name"]}', body, root="")
 
@@ -574,22 +571,21 @@ def build_follow(site):
     feed = site["base_url"].rstrip("/") + "/feed.xml"
     body = f"""<main id="main" class="band prose">
 <h1>Follow new results</h1>
-<p class="lede">Get each new result as it is added, without checking the site.</p>
+<p class="lede">Get new results in a feed reader as they are added.</p>
 
 <h2>With a feed reader</h2>
-<p>This site publishes an RSS feed: a web address that feed reader apps check for new posts. A reader gathers the sites you follow into one list, like an inbox, with no account on each site and nothing deciding what you see.</p>
+<p>A feed reader is an app that gathers new posts from the sites you follow into one list. No account or email needed.</p>
 <ol class="steps">
-<li>Pick a feed reader. Many are free, such as Feedly or Inoreader on the web, NetNewsWire on Apple devices, or Thunderbird on a computer.</li>
+<li>Pick a reader. Free ones include Feedly or Inoreader on the web, NetNewsWire on Apple devices, and Thunderbird on a computer.</li>
 <li>Copy the feed address:
 <div class="copy"><input id="feed-url" type="text" readonly value="{esc(feed)}" aria-label="Feed address"><button type="button" class="btn" id="copy-feed">Copy address</button></div>
 <p class="copied" id="copied" aria-live="polite"></p></li>
 <li>Paste it into the reader where it asks for a site or feed to follow.</li>
 </ol>
-<p>The feed carries each new result once, when it is added. Past results added from our work back to 2020 are left out, so subscribing will not flood your reader.</p>
-<p>Opening the feed address in a browser shows raw code. That is normal: it is written for reader apps, not for reading directly.</p>
+<p>The feed carries recent results only. Older results added to the site, such as the work back to 2020, stay out of it, so it will not flood your reader. Opening the address in a browser shows raw code; that is normal.</p>
 
 <h2>Other ways in</h2>
-<p>Browse every result by month in the <a href="archive.html">archive</a>, or download <a href="entries.json">all entries as JSON</a> for your own analysis.</p>
+<p>Browse every result by month in the <a href="archive.html">archive</a>, or download <a href="entries.json">all entries as JSON</a>.</p>
 </main>"""
     script = """<script>
 {

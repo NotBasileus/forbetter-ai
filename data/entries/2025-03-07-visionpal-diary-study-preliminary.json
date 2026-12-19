@@ -1,0 +1,32 @@
+{
+  "id": "2025-03-07-visionpal-diary-study-preliminary",
+  "date": "2025-03-07",
+  "added": "2026-12-19",
+  "title": "Blind users liked an AI describer app, but nearly a fifth of answers were wrong: VisionPal",
+  "project": "cornell-visionpal",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Accuracy and ratings with no comparison to other tools",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Researchers at Cornell University and Cornell Tech, with Oberlin College.",
+  "in_short": "Blind and low vision people used an AI app for two weeks to describe photos and answer questions about their surroundings. They rated it well, but it got nearly one in five questions wrong.",
+  "impact": "In a preliminary analysis of 6 of 20 participants, 60 sampled diary entries gave mean satisfaction of 4.15 and trust of 3.75 out of 5. Of 80 follow-up questions, 72.5% were answered correctly and 18.75% incorrectly (arXiv preprint).",
+  "caveats": "Early analysis of six people's entries; the researchers built the app. Wrong answers to people who cannot check them are a real risk, which is why the outcome is mixed. No comparison with commercial apps or human help.",
+  "in_detail": "A two-week diary study with interviews before and after, using a custom GPT-4o iPhone app modelled on tools such as Be My AI and Seeing AI. Each diary entry logged the photo, description, chat and a short survey; 553 entries were collected.",
+  "sources": [
+    {
+      "title": "Towards Understanding the Use of MLLM-Enabled Applications for Visual Interpretation by Blind and Low Vision People (arXiv 2503.05899)",
+      "url": "https://arxiv.org/abs/2503.05899",
+      "kind": "primary"
+    }
+  ]
+}

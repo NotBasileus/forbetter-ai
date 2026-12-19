@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-climate-1",
@@ -56,6 +56,21 @@
   {
    "id": "bf-2025-climate-11",
    "query": "\"2025\" AI model emissions measured reduction pilot results cement OR steel OR building HVAC May 2025",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-climate-12",
+   "query": "AI emissions reduction measured results January 2025 study OR pilot climate",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-climate-13",
+   "query": "AI contrail OR aviation fuel OR shipping emissions results February March 2025",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-climate-14",
+   "query": "satellite AI methane OR deforestation detection results published March 2025 action taken",
    "results": 10
   }
  ],
@@ -167,6 +182,39 @@
    "entry_id": "2024-10-08-carbon-re-mokra-cement-kiln",
    "found_by": [
     "bf-2025-climate-11"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "New study finds AI could reduce global emissions by 2035 (LSE Grantham)",
+   "url": "https://www.lse.ac.uk/granthaminstitute/news/new-study-finds-ai-could-reduce-global-emissions-annually-by-3-2-to-5-4-billion-tonnes-of-carbon-dioxide-equivalent-by-2035/",
+   "date": "",
+   "outcome": "skipped",
+   "reason": "Projections only.",
+   "found_by": [
+    "bf-2025-climate-12"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "American Airlines and Google contrail results",
+   "url": "https://www.pymnts.com/artificial-intelligence-2/2026/google-and-american-airlines-use-ai-to-reduce-contrails-62/",
+   "date": "2026",
+   "outcome": "on-site",
+   "reason": "Contrail results already on the site (2023 test, 2024 peer review, 2026 RCT).",
+   "found_by": [
+    "bf-2025-climate-13"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Satellites methane emissions blind test (Stanford)",
+   "url": "https://news.stanford.edu/stories/2026/10/satellites-methane-emissions-test",
+   "date": "2026-10-14",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-10-14-stanford-methane-satellite-blind-test.",
+   "found_by": [
+    "bf-2025-climate-14"
    ],
    "category": "climate"
   }

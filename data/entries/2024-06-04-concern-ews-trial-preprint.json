@@ -1,0 +1,33 @@
+{
+  "id": "2024-06-04-concern-ews-trial-preprint",
+  "date": "2024-06-04",
+  "added": "2026-12-19",
+  "title": "Nurse-data AI warning system cut hospital death risk 36% in randomized trial: CONCERN",
+  "project": "concern-early-warning",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Death risk 35.6% lower than usual care",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Columbia University-led researchers, testing the system in two large US health systems.",
+  "in_short": "Across two US health systems, hospital units that used an early warning system built on patterns in nurses' notes had fewer patient deaths and shorter stays than units with usual care.",
+  "impact": "Across 60,893 hospital encounters, patients on intervention units had a 35.6% lower risk of death (hazard ratio 0.644), an 11.2% shorter length of stay, and a 7.5% lower risk of sepsis. Unplanned ICU transfers were 24.9% more likely (medRxiv preprint).",
+  "caveats": "A preprint by the team that built the system. Two US health systems over one year. More ICU transfers may reflect earlier escalation of care, but this was not separately shown. Hospice and do-not-resuscitate patients were excluded.",
+  "in_detail": "A pragmatic cluster-randomized trial assigned acute and intensive care units to the CONCERN system or usual care for a year: 33,024 intervention and 27,869 usual-care encounters. The system turns patterns in nurses' documentation into a deterioration risk score shown to care teams.",
+  "sources": [
+    {
+      "title": "Multisite Pragmatic Cluster-Randomized Controlled Trial of the CONCERN Early Warning System (medRxiv, via MEDLINE)",
+      "url": "https://pesquisa.bvsalud.org/portal/resource/es/mdl-38883706",
+      "kind": "primary"
+    }
+  ]
+}

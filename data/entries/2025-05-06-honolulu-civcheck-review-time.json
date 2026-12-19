@@ -1,0 +1,33 @@
+{
+  "id": "2025-05-06-honolulu-civcheck-review-time",
+  "date": "2025-05-06",
+  "added": "2026-12-19",
+  "title": "AI plan checks cut reviewer time per plan to about a quarter: Honolulu",
+  "project": "honolulu-civcheck",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Review time per plan from 60-90 to 15-20 minutes",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Honolulu's Department of Planning and Permitting, using CivCheck's AI review tool.",
+  "in_short": "In a Honolulu pilot, an AI tool that flags code conflicts in building plans cut the time staff spent reviewing each plan to about a quarter. Reviewers still made the final call.",
+  "impact": "Reviewer time per plan fell from about 60 to 90 minutes to 15 to 20 minutes, a figure from CivCheck's case study (Route Fifty). A separate rule-based bot, not AI, cut completeness pre-checks from about six months in 2022 to a few days.",
+  "caveats": "The review-time figure comes from the vendor, with no method or sample given; rated on the less favourable end of the ranges. Saved staff time was not shown to shorten permit waits at this stage. The pre-check gain came from non-AI automation.",
+  "in_detail": "CivCheck guides applicants and flags zoning, building and fire code conflicts, showing reviewers the relevant rules with a suggested compliance call. It ran as a pilot from 2023 alongside a robotic process automation bot that rejects incomplete applications.",
+  "sources": [
+    {
+      "title": "How tech sped up Honolulu's housing permits (Route Fifty)",
+      "url": "https://www.route-fifty.com/artificial-intelligence/2025/05/how-tech-sped-honolulus-housing-permits/405065/",
+      "kind": "independent"
+    }
+  ]
+}

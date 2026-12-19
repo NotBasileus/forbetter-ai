@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-nature-1",
@@ -56,6 +56,21 @@
   {
    "id": "bf-2025-nature-11",
    "query": "AI acoustic monitoring rainforest illegal logging detected results 2025 rangers responded",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-nature-12",
+   "query": "AI conservation species monitoring results January 2025 study detected",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-nature-13",
+   "query": "AI illegal fishing OR wildlife trafficking detection results February 2025",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-nature-14",
+   "query": "machine learning bird OR insect OR bat monitoring results March 2025 biodiversity survey AI",
    "results": 10
   }
  ],
@@ -167,6 +182,50 @@
    "reason": "System still in development; no results reported.",
    "found_by": [
     "bf-2025-nature-11"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "AI model offers conservationists new tools to protect fisheries (NVIDIA, Ai2 Atlantes)",
+   "url": "https://developer.nvidia.com/blog/ai-model-offers-conservationists-new-tools-to-protect-fisheries-wildlife-at-scale",
+   "date": "2025-03-03",
+   "outcome": "entry",
+   "entry_id": "2025-03-03-skylight-atlantes-vessel-model",
+   "found_by": [
+    "bf-2025-nature-13"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Wild Neroche baseline passive acoustic monitoring survey (BTO Report 804)",
+   "url": "https://www.bto.org/sites/default/files/rr-804-thorley-et-al-2026.pdf",
+   "date": "2026-03-05",
+   "outcome": "entry",
+   "entry_id": "2026-03-05-bto-wild-neroche-acoustic-survey",
+   "found_by": [
+    "bf-2025-nature-14"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Thinking how traffickers think: AI to detect marine wildlife smuggling (Mongabay)",
+   "url": "https://news.mongabay.com/2026/06/thinking-how-traffickers-think-study-uses-ai-to-detect-marine-wildlife-smuggling/",
+   "date": "2026-06",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-06-16-ai-xray-marine-wildlife-smuggling.",
+   "found_by": [
+    "bf-2025-nature-13"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "AI cuts wildlife tracking time from months to days (WSU)",
+   "url": "https://news.wsu.edu/?p=260863",
+   "date": "",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-05-07-speciesnet-occupancy-models.",
+   "found_by": [
+    "bf-2025-nature-12"
    ],
    "category": "nature"
   }

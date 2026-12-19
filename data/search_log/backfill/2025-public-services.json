@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-public-services-1",
@@ -46,6 +46,21 @@
   {
    "id": "bf-2025-public-services-9",
    "query": "UK civil service AI tool trial results 2025 April Humphrey OR Copilot OR Consult",
+   "results": 19
+  },
+  {
+   "id": "bf-2025-public-services-10",
+   "query": "government AI chatbot public service results January 2025 citizens questions answered evaluation",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-public-services-11",
+   "query": "AI court OR legal aid OR immigration processing results February 2025 backlog reduced",
+   "results": 17
+  },
+  {
+   "id": "bf-2025-public-services-12",
+   "query": "AI social services OR benefits fraud OR eligibility tool audit findings March 2025",
    "results": 19
   }
  ],
@@ -307,6 +322,50 @@
    ],
    "category": "public-services",
    "entry_id": "2025-05-14-consult-scottish-cosmetics-consultation"
+  },
+  {
+   "title": "Treasury M365 Copilot review (iTnews) and ACE evaluation summary",
+   "url": "https://evaluation.treasury.gov.au/sites/evaluation.treasury.gov.au/files/2025-02/evaluation-generative-artificial-intelligence-summary.pdf",
+   "date": "2025-02-11",
+   "outcome": "entry",
+   "entry_id": "2025-02-11-australian-treasury-copilot-evaluation",
+   "found_by": [
+    "lead"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Monthly evaluation of the generative AI chatbot (Consorci AOC)",
+   "url": "https://www.aoc.cat/en/blog/2025/avaluacio-mensual-del-xatbot-amb-ia-generativa/",
+   "date": "2025-04-25",
+   "outcome": "entry",
+   "entry_id": "2025-04-25-aoc-chatbot-monthly-evaluation",
+   "found_by": [
+    "bf-2025-public-services-10"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Using data analytics to tackle fraud and error (NAO summary)",
+   "url": "https://www.nao.org.uk/wp-content/uploads/2025/07/using-data-analytics-to-tackle-fraud-and-error-summary.pdf",
+   "date": "2025-07-09",
+   "outcome": "skipped",
+   "reason": "No named AI tool with a measured result; analytics returns not tied to machine learning.",
+   "found_by": [
+    "bf-2025-public-services-12"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Machine learning saves £4.4M in DWP fraud detection (The Register)",
+   "url": "https://www.theregister.com/2025/10/27/dwp_machine_learning_savings/",
+   "date": "2025-10-27",
+   "outcome": "lead",
+   "reason": "Page blocked; find the DWP source (annual report or fairness analysis) for the figure and date.",
+   "found_by": [
+    "bf-2025-public-services-12"
+   ],
+   "category": "public-services"
   }
  ]
 }

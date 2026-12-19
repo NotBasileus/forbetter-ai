@@ -1,0 +1,32 @@
+{
+  "id": "2026-01-29-airtel-ai-spam-fraud-detection",
+  "date": "2026-01-29",
+  "added": "2026-12-19",
+  "title": "Network AI blocks over a million spammers a day, operator says: Airtel",
+  "project": "airtel-ai-spam-detection",
+  "category": "safety",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Use counts; loss figures lack a baseline and the AI's share",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Bharti Airtel, an Indian mobile operator, as reported in a GSMA case study written by Airtel staff.",
+  "in_short": "Airtel's AI checks calls and texts across its Indian network for spam and scam links and warns customers. The company says it blocks over a million spammers a day, and reports government data showing fraud losses on its network fell.",
+  "impact": "The system analyses over 1.5 billion messages and 2.4 billion calls a day and blocks 1.17 million spammers a day on average. It has blocked more than 187,154 fraudulent domains since launch. Airtel cites government cybercrime data showing financial losses on its network down 68.7% and cybercrime down 14.3%, with no baseline or period (GSMA).",
+  "caveats": "Written by Airtel staff; no accuracy or false-alarm rate is given. The loss and cybercrime falls have no stated period or starting figures, and other anti-fraud measures may have contributed, so the AI's share is unknown.",
+  "in_detail": "Launched in September 2024, the system scores callers and senders on usage patterns, frequency and call duration against known spam patterns, and checks links in messages against a central database of fraudulent sites.",
+  "sources": [
+    {
+      "title": "Bharti Airtel: Spam and Scam Prevention with AI (GSMA)",
+      "url": "https://www.gsma.com/solutions-and-impact/technologies/security/scams/general/bharti-airtel-spam-and-scam-prevention-with-ai/",
+      "kind": "primary"
+    }
+  ]
+}

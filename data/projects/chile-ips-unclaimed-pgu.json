@@ -1,0 +1,6 @@
+{
+  "id": "chile-ips-unclaimed-pgu",
+  "name": "Chile IPS unclaimed pension detection model",
+  "description": "A predictive model used by Chile's Instituto de Previsión Social to find people not collecting their universal guaranteed pension and reach out to them.",
+  "status": "active"
+}

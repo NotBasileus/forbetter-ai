@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule",
+ "searches": [
+  {
+   "id": "bf-2025-weather-1",
+   "query": "AI monsoon onset forecast farmers 38 million SMS India Ministry of Agriculture 2025 sowing decisions survey",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-weather-2",
+   "query": "AI weather forecast model November 2025 hurricane track accuracy season results",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-weather-3",
+   "query": "Google DeepMind hurricane model 2025 Atlantic season track error percent better than NHC official forecast McNoldy analysis figures",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-weather-4",
+   "query": "AI flood OR wildfire early warning October 2025 results people evacuated detected earlier",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "How AI is helping 38 million farmers with advance weather predictions (Google; University of Chicago)",
+   "url": "https://climate.uchicago.edu/news/artificial-intelligence-is-helping-indian-farmers-adapt-to-climate-change-forecast-accurately-predicting-an-unusual-monsoon-season-reached-38-million/",
+   "date": "2025-09-15",
+   "outcome": "entry",
+   "entry_id": "2025-09-15-india-ai-monsoon-forecasts-38-million",
+   "found_by": [
+    "bf-2025-weather-1"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "AI initiatives in agriculture, Rajya Sabha reply (PIB)",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2199569",
+   "date": "2025-12-05",
+   "outcome": "entry",
+   "entry_id": "2025-12-05-india-monsoon-forecasts-farmer-survey",
+   "found_by": [
+    "bf-2025-weather-1"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Google's AI weather model is outperforming US supercomputer forecasts this hurricane season (TechSpot)",
+   "url": "https://www.techspot.com/news/110152-google-ai-weather-model-outperforming-us-supercomputer-forecasts.html",
+   "date": "2025-11-07",
+   "outcome": "entry",
+   "entry_id": "2025-11-07-deepmind-hurricane-2025-season-mcnoldy",
+   "found_by": [
+    "bf-2025-weather-2",
+    "bf-2025-weather-3"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "The best hurricane forecasts of 2025 came from an AI model (CNN via ABC17)",
+   "url": "https://abc17news.com/cnn-other/2025/12/03/the-best-hurricane-forecasts-of-2025-came-from-an-ai-model/",
+   "date": "2025-12-03",
+   "outcome": "skipped",
+   "reason": "Page blocked automated reading; same result as the entry, from other sources.",
+   "found_by": [
+    "bf-2025-weather-2"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Protecting cities with AI-driven flash flood forecasting (Google Research)",
+   "url": "https://research.google/blog/protecting-cities-with-ai-driven-flash-flood-forecasting/",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; check date and measured skill.",
+   "found_by": [
+    "bf-2025-weather-4"
+   ],
+   "category": "weather"
+  }
+ ]
+}

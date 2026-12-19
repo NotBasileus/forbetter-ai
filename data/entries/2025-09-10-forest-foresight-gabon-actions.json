@@ -1,0 +1,35 @@
+{
+  "id": "2025-09-10-forest-foresight-gabon-actions",
+  "date": "2025-09-10",
+  "added": "2026-12-18",
+  "title": "AI deforestation forecasts lead to 34 ranger actions in six months: Forest Foresight",
+  "project": "forest-foresight",
+  "category": "nature",
+  "regions": [
+    "Gabon",
+    "Indonesia",
+    "Suriname"
+  ],
+  "org_types": [
+    "nonprofit",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Count of actions taken, with nothing to compare against",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "WWF, which built Forest Foresight, and Wageningen University & Research, which is improving it, with rangers and park managers.",
+  "in_short": "An AI system that predicts where forests are likely to be cleared illegally is guiding rangers to act before trees fall. In Gabon it led to dozens of actions, and an illegal gold mine was found in time.",
+  "impact": "Partners in Gabon reported 34 actions to stop deforestation in six months. An illegal gold mine was found in time to save 30 hectares, and several illegal gold traders were arrested (on Wageningen University's page). No accuracy figure was given.",
+  "caveats": "Counts reported by the builders and partners, with no accuracy rate and no comparison with clearing in similar areas. The 30 hectares is one case. Field tests in Suriname, Gabon and Kalimantan.",
+  "in_detail": "Forest Foresight maps the risk of illegal logging months ahead from satellite imagery and other data, with the radar-based RADD alerts from Sentinel-1 as its main input. Local rangers check high-risk areas on the ground. Wageningen researchers are working on the next version.",
+  "sources": [
+    {
+      "title": "AI system predicts illegal deforestation, already prevented clearing of 30 hectares near gold mine (Wageningen University & Research)",
+      "url": "https://www.wur.nl/en/news/ai-system-predicts-illegal-deforestation-already-prevented-clearing-30-hectares-near-gold-mine",
+      "kind": "primary"
+    }
+  ]
+}

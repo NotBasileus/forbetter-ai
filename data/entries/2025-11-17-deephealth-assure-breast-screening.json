@@ -1,0 +1,37 @@
+{
+  "id": "2025-11-17-deephealth-assure-breast-screening",
+  "date": "2025-11-17",
+  "added": "2026-12-18",
+  "title": "AI-supported mammography finds 21.6% more breast cancers: DeepHealth ASSURE study",
+  "project": "deephealth-breast-screening",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "moderate",
+  "significance_reason": "Cancer detection 5.6 versus 4.6 per 1,000 with 3D mammography alone",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "RadNet and its AI subsidiary DeepHealth, across community imaging centres in four US states.",
+  "in_short": "At community imaging centres, an AI-supported screening workflow found about a fifth more breast cancers than standard 3D mammography. Slightly more women were called back, but a larger share of call-backs turned out to be cancer.",
+  "impact": "Across more than 579,000 women at 109 sites, the AI workflow found 5.6 cancers per 1,000 women screened versus 4.6 with 3D mammography alone, a 21.6% relative increase (22.7% in dense breasts). Recall was 11.1% versus 10.6%, and positive predictive value 5% versus 4.4% (on the ASCO Post report of the Nature Health paper).",
+  "caveats": "Women were not randomized, so the two groups may differ. More cancers found does not yet show fewer deaths, and cancers found between screenings were not reported. The study comes from the company that sells the workflow. The AI and the extra expert review were tested together, so the AI share is not separated.",
+  "in_detail": "This real-world comparison, published in Nature Health, covered 208,891 tomosynthesis exams read with the AI-driven safeguard workflow and 370,692 read without it. Exams the FDA-cleared AI flagged as suspicious got a second review by a breast imaging specialist. Sites were in California, Delaware, Maryland and New York.",
+  "sources": [
+    {
+      "title": "Landmark Nature Health study demonstrates effectiveness of DeepHealth AI breast cancer detection workflow (RadNet)",
+      "url": "https://www.radnet.com/about-radnet/news/nature-health-study-deephealth-ai-breast-cancer-detection",
+      "kind": "primary"
+    },
+    {
+      "title": "Large AI breast cancer screening trial increases detection rate (The ASCO Post)",
+      "url": "https://ascopost.com/articles/2025/11-november/large-ai-breast-cancer-screening-trial-increases-detection-rate/",
+      "kind": "independent"
+    }
+  ]
+}

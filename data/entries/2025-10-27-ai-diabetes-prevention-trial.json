@@ -1,0 +1,38 @@
+{
+  "id": "2025-10-27-ai-diabetes-prevention-trial",
+  "date": "2025-10-27",
+  "added": "2026-12-18",
+  "title": "AI diabetes prevention app matches human-led programs in a trial: Johns Hopkins",
+  "project": "ai-dpp-sweetch",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Same share met risk goals as human-led programs; no cost measured",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Johns Hopkins researchers, with an app from Sweetch Health, funded by the US National Institutes of Health.",
+  "in_short": "In a year-long trial, adults with prediabetes who used an AI coaching app did as well at cutting their diabetes risk as those in programs run by people. More of the app users started and finished the program.",
+  "impact": "In a randomized trial of 368 adults with prediabetes, 31.7% of app users and 31.9% of human-led program participants met the CDC risk-reduction benchmark at 12 months. Program initiation was 93.4% versus 82.7%, and completion 63.9% versus 50.3% (on the Johns Hopkins release of the JAMA paper).",
+  "caveats": "One trial of 368 mostly female, middle-aged adults over 12 months. The goal was a risk benchmark, not diabetes cases prevented. Cost and staff time were not reported in the release. Sweetch Health was paid for its services, and the lead investigator receives royalties from another online program.",
+  "in_detail": "This phase III randomized trial, published in JAMA, compared a reinforcement-learning app that sent personalised push notifications with four remote, group-based, human-led programs. The composite benchmark was at least 5% weight loss, or 4% weight loss with 150 weekly minutes of activity, or an A1C drop of at least 0.2 points. Results were essentially equal between arms.",
+  "sources": [
+    {
+      "title": "AI-powered diabetes prevention program shows similar benefits to those led by people (Johns Hopkins Medicine)",
+      "url": "https://hopkinsmedicine.org/news/newsroom/news-releases/2025/10/ai-powered-diabetes-prevention-program-shows-similar-benefits-to-those-led-by-people",
+      "kind": "primary"
+    },
+    {
+      "title": "AI-powered app matches human-led programs in diabetes prevention (News-Medical)",
+      "url": "https://www.news-medical.net/news/20251027/AI-powered-app-matches-human-led-programs-in-diabetes-prevention.aspx",
+      "kind": "independent"
+    }
+  ]
+}

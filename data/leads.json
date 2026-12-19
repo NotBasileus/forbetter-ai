@@ -28,13 +28,6 @@
     "why": "Skipped on 2026-12-18 partly because it fell before that sweep's window, which no longer excludes results; re-judge under current rules. Reported cut in interconnection data preparation from two weeks to hours."
   },
   {
-    "title": "Forest Foresight: WWF and WUR AI predicts illegal deforestation; Gabon reports 34 actions in six months",
-    "date": "2025-09-10",
-    "url": "https://www.wur.nl/en/news/ai-system-predicts-illegal-deforestation-already-prevented-clearing-30-hectares-near-gold-mine",
-    "category": "nature",
-    "why": "Found in the 2026-12-18 light-category recheck. For the 2025 nature backfill cell. WUR page reports 34 actions in six months and an illegal gold mine found in time, saving 30 hectares; no accuracy or comparison (method none, self-reported). Look for WWF's own release for the first date."
-  },
-  {
     "title": "MIDAS: AI grouping of court orders makes clerks 37.6% more productive in a Fortaleza pilot (IDB working paper)",
     "date": "2026-06-01",
     "url": "https://publications.iadb.org/publications/spanish/document/IA-y-productividad-Judicial-El-impacto-de-MIDAS-en-las-Cortes-de-Fortaleza-Brasil.pdf",
@@ -42,32 +35,11 @@
     "why": "Found in the 2026-12-18 recheck (in Spanish). Pilot 30 June to 14 August 2025, 62 staff, randomization at the resolution level: about 10 more documents a day (+37.6%). Authors include a court official and the IDB co-financed, so likely self-reported. Backlog and quality not measured. Confirm the exact date first."
   },
   {
-    "title": "Chile IPS predictive model locates unclaimed pension payments; unclaimed sum down 87%",
-    "date": "2025-07-25",
-    "url": "https://www.hacienda.cl/noticias-y-eventos/noticias/mejoras-en-educacion-salud-y-pensiones-a-partir-de-ia-los-casos-de-exito",
-    "category": "public-services",
-    "why": "Found in the 2026-12-18 recheck (in Spanish). For the 2025 public-services backfill cell. Seminar write-up: 1.2 million payments recovered, unclaimed US$130 million to US$17 million. Find IPS's own report with the period and whether the model's share is separated from the outreach program."
-  },
-  {
     "title": "Bett/YouGov survey: UK teachers' weekly AI use doubles, but only 35% of users work fewer hours",
     "date": "2026-08-27",
     "url": "https://www.tes.com/magazine/news/general/teacher-use-ai-soars-little-impact-working-hours",
     "category": "education",
     "why": "Found 2026-12-18. Teachers' own reports on their workload (1,033 teachers, YouGov for Bett): 52% use AI weekly, up from 26%; among users 51% say it eased workload, 35% work fewer hours, 55% the same. Possibly mixed for AI as a teacher time-saver. Open Bett's report for the date and fieldwork, and decide the project (a kind of tool, not one product)."
-  },
-  {
-    "title": "Ulangizi WhatsApp AI chatbot advises Malawi farmers (Opportunity International, AP)",
-    "date": "2025-09-12",
-    "url": "https://www.yahoo.com/news/articles/malawi-taking-ai-technology-small-044111059.html",
-    "category": "food-water",
-    "why": "Found 2026-12-18, for the 2025 food-water backfill cell. AP story with a farmer's own account: chatbot suggested potatoes, which brought more than $800 in sales after Cyclone Freddy. Find the AP original date and any Opportunity International figures."
-  },
-  {
-    "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence (NBER w36146)",
-    "date": "2026-12-14",
-    "url": "https://www.kqed.org/mindshift/66818/ai-for-differentiation-districts-that-purchased-chatbots-for-teachers-show-increase-in-test-scores-according-to-study",
-    "category": "education",
-    "why": "Found by the backfill run; recent and not on the site. Staggered difference-in-differences across 4,243 schools in 36 states: adoption of six teacher-facing AI platforms raised math and reading about 0.066 SD two years on (0.136 SD in middle school), per the NBER abstract. Confirm the NBER release date and open the paper before writing."
   },
   {
     "title": "Opmed and Mayo Clinic AI halves cardiovascular case-length error vs human schedulers (ACC.26)",
@@ -110,5 +82,12 @@
     "url": "https://www.gov.uk/government/publications/evaluation-report-phase-3-trial-of-microsoft-copilot/evaluating-the-impact-of-microsoft-copilot-in-hmrc",
     "category": "public-services",
     "why": "Found 2026-12-18; missed by the July backfill window. Randomized licence allocation to 3,000 staff; time savings self-reported. Check whether the source describes a benefit to the public, as required for general business tools."
+  },
+  {
+    "title": "Generative AI Can Harm Teaching: randomized trial of a ChatGPT teaching assistant with 193 teachers in Turkey (Penn)",
+    "date": "2026-06",
+    "url": "https://www.future-ed.org/when-teachers-rely-on-ai-student-engagement-drops-study-finds/",
+    "category": "education",
+    "why": "Found 2026-12-18 in the Q4 2025 backfill. Coverage says average achievement did not change, students found classes less engaging, and students of lower-achieving classes did worse, but gives no figures. Open the June 2026 draft for effect sizes and its first public date; likely a setback or mixed."
   }
 ]

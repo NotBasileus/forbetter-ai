@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule",
+ "searches": [
+  {
+   "id": "bf-2025-cities-1",
+   "query": "AI traffic signals city results October 2025 travel time delays reduced",
+   "results": 17
+  },
+  {
+   "id": "bf-2025-cities-2",
+   "query": "city AI pothole OR waste OR transit November 2025 pilot results measured",
+   "results": 17
+  },
+  {
+   "id": "bf-2025-cities-3",
+   "query": "AI city housing OR permits OR 311 December 2025 results processing time cut",
+   "results": 17
+  }
+ ],
+ "items": [
+  {
+   "title": "San José AI road safety pilot data shows 97% accuracy (City of San José)",
+   "url": "https://www.sanjoseca.gov/Home/Components/News/News/6926/4699?npage=5",
+   "date": "2025-09-29",
+   "outcome": "entry",
+   "entry_id": "2025-09-29-san-jose-ai-pothole-detection",
+   "found_by": [
+    "bf-2025-cities-2"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "AI on the road: new data shows AI saves Tucson drivers time and money (KGUN 9)",
+   "url": "https://www.kgun9.com/news/community-inspired-journalism/midtown-news/ai-on-the-road-new-data-shows-ai-saves-tucson-drivers-time-and-money",
+   "date": "2025-02-20",
+   "outcome": "entry",
+   "entry_id": "2025-02-20-tucson-ai-signals-delay",
+   "found_by": [
+    "bf-2025-cities-1"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Honolulu CivCheck permit reviews",
+   "url": "https://www.housingwire.com/articles/how-honolulu-leveraged-ai-to-cut-permit-review-times-in-half/",
+   "date": "2026",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-07-02-honolulu-civcheck-permit-reviews.",
+   "found_by": [
+    "bf-2025-cities-3"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Dubai RTA AI signal upgrade boosts traffic flow (Gulf News)",
+   "url": "https://gulfnews.com/amp/story/uae/transport/easing-congestion-rtas-ai-signal-upgrade-boosts-traffic-flow-in-dubai-1.500256771",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; date unknown. Open for figures and date.",
+   "found_by": [
+    "bf-2025-cities-1"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Nashville new traffic signal tech shows early gains",
+   "url": "https://www.aol.com/articles/traffic-signal-tech-shows-early-110323587.html",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; date unknown. Check whether AI is named and for figures.",
+   "found_by": [
+    "bf-2025-cities-1"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Luján de Cuyo AI for proactive municipal maintenance (Bloomberg Cities)",
+   "url": "https://bloombergcities.jhu.edu/program/city-data-alliance/impact-stories/lujan-de-cuyo",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; date unknown.",
+   "found_by": [
+    "bf-2025-cities-2"
+   ],
+   "category": "cities"
+  }
+ ]
+}

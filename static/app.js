@@ -304,10 +304,10 @@
     $('#line').classList.toggle('filtered', st[f].length > 0);
     const what = LINE[f].what;
     $('#line-note').textContent = !byProject()
-      ? `Pick one or more stops on the line to see only results ${f === 'm' ? 'at' : 'with'} those ${what}.`
+      ? 'Pick one or more stops to filter.'
       : f === 'm'
-        ? 'The line counts each project once, at the furthest stage it has reached. Pick one or more stops to see only those projects.'
-        : `The line counts each project once for each of its ${what}, so a project can count more than once. Pick one or more stops to see only those projects.`;
+        ? 'Each project counts once, at its furthest stage. Pick one or more stops to filter.'
+        : `Each project counts once for each of its ${what}. Pick one or more stops to filter.`;
   };
 
   const updateViews = () => {

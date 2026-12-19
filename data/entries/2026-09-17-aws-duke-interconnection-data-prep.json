@@ -1,0 +1,42 @@
+{
+  "id": "2026-09-17-aws-duke-interconnection-data-prep",
+  "date": "2026-09-17",
+  "added": "2026-12-19",
+  "title": "AI agents cut grid study data prep from two weeks to hours: Duke Energy and AWS",
+  "project": "aws-agentic-grid-planning",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Data preparation in hours, versus about two weeks by hand",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Amazon Web Services and Duke Energy, a large US utility.",
+  "in_short": "Engineers at a large US utility used AI agents to prepare data for studies that decide how new power plants connect to the grid. A task that took about two weeks by hand took hours.",
+  "impact": "AWS reports that Duke Energy cut interconnection data preparation tasks from about two weeks of manual work to hours using the agents. No other figures are given.",
+  "caveats": "The only figure comes from AWS, the builder; no method, sample or error rate is published. Canary Media reports the work was mostly tested on data from past studies and had only just begun running in parallel with live studies. Data preparation is one step; no change in overall interconnection times is shown.",
+  "in_detail": "AWS launched the program in September 2026 for qualified utilities and grid operators. At Duke, engineers use the agents to automate portions of the interconnection study process, including data preparation that planners otherwise do by hand. The comparison is the utility's own manual effort for the same tasks.",
+  "sources": [
+    {
+      "title": "AWS launches agentic grid planning program to accelerate interconnection studies (Amazon)",
+      "url": "https://press.aboutamazon.com/aws/2026/9/aws-launches-agentic-grid-planning-program-to-accelerate-interconnection-studies",
+      "kind": "primary"
+    },
+    {
+      "title": "AWS, Duke Energy use AI agents to accelerate interconnection studies (T&D World)",
+      "url": "https://www.tdworld.com/smart-utility/news/55406294/aws-duke-energy-use-ai-agents-to-accelerate-interconnection-studies",
+      "kind": "independent"
+    },
+    {
+      "title": "AI tools are starting to speed up grid interconnection (Canary Media)",
+      "url": "https://www.canarymedia.com/articles/transmission/ai-tools-clean-power-grid",
+      "kind": "independent"
+    }
+  ]
+}

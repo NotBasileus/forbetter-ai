@@ -1,0 +1,6 @@
+{
+  "id": "crisp-intraoperative-pathology",
+  "name": "CRISP intraoperative pathology model",
+  "description": "A model from HKUST and Chinese cancer centres that reads frozen tissue sections during surgery to tell benign from malignant tissue and spot spread.",
+  "status": "active"
+}

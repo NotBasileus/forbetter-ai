@@ -1,0 +1,38 @@
+{
+  "id": "2025-01-27-mbta-brighton-ave-signal-priority",
+  "date": "2025-01-27",
+  "added": "2026-12-19",
+  "title": "Signal priority using machine learning made pilot buses 8% faster: MBTA and Boston",
+  "project": "boston-mbta-transit-signal-priority",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Bus travel times 8% faster at three pilot intersections",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The MBTA and the City of Boston, with signal vendor Control Technologies and traffic software company Lyt.",
+  "in_short": "In a year-long Boston pilot, traffic lights held green for approaching buses, guided by software that predicts where each bus is. Buses waited less at red lights and their trips got a little faster.",
+  "impact": "On two bus routes through three Brighton Avenue intersections, red-light delays fell 21% and bus travel times fell 8%, the MBTA and city said (on Smart Cities Dive's report of their announcement). A US DOT summary of the same release adds that buses caught green lights 5% more often and saved 16 seconds each, about 110 minutes a weekday in total.",
+  "caveats": "Figures come from the MBTA and the city; their release does not say how they were measured or over what period. The release itself could not be opened, so figures come from coverage of it. Machine learning predicts bus locations; the signal changes use the city's standard controller functions, so the AI's own share is unknown. Effects on riders and other traffic were not reported.",
+  "in_detail": "A transit signal priority pilot that began in July 2024 on MBTA routes 57 and 66 at Harvard, Linden and Allston streets. Machine learning tracks and predicts bus positions so the traffic management center can extend or bring forward green lights. The agencies announced a citywide expansion on the strength of the result; no independent evaluation is cited.",
+  "sources": [
+    {
+      "title": "Boston, MBTA plan citywide bus transit signal priority (Smart Cities Dive)",
+      "url": "https://www.smartcitiesdive.com/news/boston-mbta-citywide-bus-transit-signal-priority/738469/",
+      "kind": "independent"
+    },
+    {
+      "title": "Signal priority at the MBTA cut bus red-light waits 21% (US DOT ITS Deployment Evaluation)",
+      "url": "https://www.itskrs.its.dot.gov/2025-b01960",
+      "kind": "independent"
+    }
+  ]
+}

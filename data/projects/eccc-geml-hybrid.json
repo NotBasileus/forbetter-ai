@@ -1,0 +1,6 @@
+{
+  "id": "eccc-geml-hybrid",
+  "name": "ECCC GEML hybrid forecasts",
+  "description": "Environment and Climate Change Canada's global forecast system that steers its physics model toward the large-scale weather patterns predicted by GEML, an in-house AI model based on GraphCast.",
+  "status": "active"
+}

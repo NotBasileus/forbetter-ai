@@ -1,0 +1,43 @@
+{
+  "id": "2025-10-15-san-anselmo-ai-signals-hub",
+  "date": "2025-10-15",
+  "added": "2026-12-19",
+  "title": "AI-timed lights cut peak waits over 30% at a busy junction, firm says: San Anselmo",
+  "project": "san-anselmo-ai-signals",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Peak-hour waits down over 30%, company's initial analysis",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The Town of San Anselmo, California, with Roundabout Technologies, reported by CBS News Bay Area, Bay City News and Governing.",
+  "in_short": "A small California town handed its busiest traffic light to an AI system. The company's first analysis found drivers waited about a third less at peak times; the town is still checking.",
+  "impact": "Roundabout Technologies' initial analysis found peak-hour waits at the Hub fell by over 30% after the system went live in August 2025; CBS reported about 30% less time stuck in traffic and about 91 hours of driver time saved. The town's estimate of 90 hours saved a day is a calculation, not a measurement (CBS News Bay Area, Governing).",
+  "caveats": "Figures are the company's, from one to two months of data with no stated baseline period; town staff called the data imperfect and are redoing the traffic study, and a consultant is checking it. Only one intersection was measured. Safety and crashes were not reported.",
+  "in_detail": "Sensors feed software that tracks cars, bikes, buses and pedestrians in 3D and runs traffic simulations about 10 times a second to choose signal timing through the existing controller. The Hub carries about 65,000 vehicles a day. A $250,000 county transport grant is extending it to the town's other signals.",
+  "sources": [
+    {
+      "title": "San Anselmo using AI-controlled traffic lights at busy intersection (CBS News Bay Area)",
+      "url": "https://www.cbsnews.com/amp/sanfrancisco/news/san-anselmo-using-ai-controlled-traffic-lights-at-busy-intersection",
+      "kind": "independent"
+    },
+    {
+      "title": "Artificial intelligence reduces traffic wait times in San Anselmo's worst intersection (Local News Matters, Bay City News)",
+      "url": "https://localnewsmatters.org/2025/10/15/artificial-intelligence-reduces-traffic-wait-times-in-san-anselmos-worst-intersection/",
+      "kind": "independent"
+    },
+    {
+      "title": "Can artificial intelligence fix small-town traffic? A Bay Area town thinks so (Governing)",
+      "url": "https://www.governing.com/artificial-intelligence/can-artificial-intelligence-fix-small-town-traffic-a-bay-area-town-thinks-so",
+      "kind": "independent"
+    }
+  ]
+}

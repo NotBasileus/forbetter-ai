@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-07-trier-wastewater-ai-power-savings",
+  "date": "2026-12-07",
+  "added": "2026-12-19",
+  "title": "AI control saves about 300,000 kWh a year at a sewage works, utility says: Trier",
+  "project": "stadtwerke-trier-ai-energy-control",
+  "category": "energy",
+  "regions": [
+    "Germany"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Annual saving given without the plant's total use",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Stadtwerke Trier, the municipal utility of Trier, Germany, reported by the trade paper ZFK.",
+  "in_short": "Trier's utility says the AI that has run its main sewage works since 2017 saves about 300,000 kWh of electricity a year. It does not say how this was worked out.",
+  "impact": "The utility told ZFK that AI control at its main sewage treatment plant saves around 300,000 kWh of electricity a year. In June 2026 ZFK reported the plant used about four million kWh in 2012 and now produces about four million kWh of electricity a year, though that change also reflects other efficiency and generation work.",
+  "caveats": "A utility figure given to a trade paper, with no method, period or baseline for the saving. The AI's share of the plant's wider move to energy neutrality is not separated. The figure may have been published before December 2026.",
+  "in_detail": "An artificial neural network has controlled parts of the plant, starting with aeration, since September 2017. The saving is stated as an annual figure attributed to AI control; the plant's current consumption is not given, so the saving cannot be compared with its total use.",
+  "sources": [
+    {
+      "title": "KI-Bilanz 2026: Stadtwerke Trier, Pforzheim und weitere (ZFK, in German)",
+      "url": "https://www.zfk.de/ki/ki-bilanz-stadtwerke-trier-pforzheim-2026",
+      "kind": "independent"
+    },
+    {
+      "title": "Klär-Kraftwerk Trier: Abwasser, Energie und KI (ZFK, in German)",
+      "url": "https://www.zfk.de/wasser-abwasser/klaer-kraftwerk-trier-abwasser-energie-ki",
+      "kind": "independent"
+    }
+  ]
+}

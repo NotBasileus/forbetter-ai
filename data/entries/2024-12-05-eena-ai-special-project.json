@@ -1,0 +1,46 @@
+{
+  "id": "2024-12-05-eena-ai-special-project",
+  "date": "2024-12-05",
+  "added": "2026-12-19",
+  "title": "Emergency call centres find one AI translator ready, most AI tools not yet: EENA",
+  "project": "eena-ai-special-project",
+  "category": "safety",
+  "regions": [
+    "Germany",
+    "Italy",
+    "Czechia",
+    "Spain",
+    "Portugal",
+    "Finland",
+    "Sweden",
+    "North Macedonia"
+  ],
+  "org_types": [
+    "nonprofit",
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Call-taker judgments only; no comparison with usual call handling",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "The European Emergency Number Association (EENA), emergency call centres in eight countries, and four AI companies: Augmented Hearing, Gladia, Cestel and LiveReader.",
+  "in_short": "Emergency call centres in eight European countries tried AI tools for translating, transcribing and cleaning up calls. One translation tool worked well enough to keep using, but most transcription tools struggled with real emergency audio and less common languages.",
+  "impact": "In Ludwigshafen, Germany, LiveReader's ALTERNIS translated 80 test calls and 600 emergency calls; staff were highly satisfied and the centre said it would keep using it. In Trento, Italy, call takers rated Gladia's transcription of about 2,500 emergency calls poorly. In Czech fire service tests of Cestel's transcription, Czech got the lowest marks. Lisbon and Porto centres found a noise-cancelling box helped.",
+  "caveats": "Results are mostly the judgments of call takers and centres, with no accuracy scores or comparison with normal call handling. Many tests used test or simulated calls, some only a few dozen. No tool is reported as moving into full operational use. Recurring problems were poor audio, background noise, weaker results in less widely spoken languages and limits on sending call data to cloud systems.",
+  "in_detail": "Four companies worked with emergency answering points in Finland, Sweden, Germany, Czechia, Spain, Portugal, Italy and North Macedonia during 2024. Pilots ranged from about 10 simulated calls to thousands of live emergency calls, assessed through call-taker ratings, surveys and qualitative review. LiveReader's NOTITIA call-taker hints scored 4.1 out of 5 (4.3 for the AI hints) from 184 participants over 1,319 simulated cases, yet the Ludwigshafen centre judged the beta not ready. In the Portuguese test of Augmented Hearing's box, 400 of 11,322 calls (3.5%) had strong background noise. EENA published the findings on 5 December 2024.",
+  "sources": [
+    {
+      "title": "AI Special Project final report (EENA)",
+      "url": "https://eena.org/knowledge-hub/documents/ai-special-project-final-report",
+      "kind": "primary"
+    },
+    {
+      "title": "EENA AI Special Project report: key insights and recommendations (EENA press release)",
+      "url": "https://eena.org/press-releases/eenas-ai-special-project-report-ai-for-enhanced-public-safety-answering-point-services/",
+      "kind": "primary"
+    }
+  ]
+}

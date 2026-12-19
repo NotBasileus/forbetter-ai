@@ -1,0 +1,43 @@
+{
+  "id": "2021-06-14-waycare-nevada-patrol-crashes",
+  "date": "2021-06-14",
+  "added": "2026-12-19",
+  "title": "Troopers sent to AI-predicted risk spots cut highway crashes 18%: Waycare, Nevada",
+  "project": "waycare-southern-nevada-patrols",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Crashes 18% lower with patrols present than without",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Waycare, an AI traffic-management startup, with the Regional Transportation Commission of Southern Nevada, the Nevada Highway Patrol and the Nevada Department of Transportation.",
+  "in_short": "Around Las Vegas, an AI system predicted where and when highway crashes were most likely, and troopers and speed signs were sent there. Crashes on those stretches were about 18% lower when patrols were present.",
+  "impact": "The transport commission and Waycare reported an 18% reduction in primary crashes and a 43% drop in the share of speeding drivers on key corridors of I-15 and US 95. GovTech reports the study ran from October 2019 to December 2020, comparing crash rates on the same stretches with and without police present. Average speeds fell about 2 mph. The partners estimated more than $3 million in economic benefit (an estimate).",
+  "caveats": "Figures come from Waycare and the transport commission, via a white paper on Waycare's site; no outside evaluation was found. The comparison isolates the effect of patrols at the predicted spots, not of the AI's choice of spots over patrols placed the usual way, so the AI's share is unknown. Traffic fell sharply during COVID-19, which the authors tried to correct for. The program was funded by a National Safety Council Road to Zero grant.",
+  "in_detail": "Waycare's algorithms used local data to pick high-risk times and places on three corridors. The Highway Patrol stationed troopers there and dynamic message signs told drivers their speed was monitored. COVID-19 made a year-over-year comparison unusable, so crash rates on the same segments were compared with and without police present, adjusted for monthly swings. The partners also claimed a 16-fold return on investment. An earlier, narrower 2018 test had reported a 17% fall, complicated by construction and a hockey championship.",
+  "sources": [
+    {
+      "title": "Waycare reports 18% drop in crashes in Las Vegas road test (GovTech)",
+      "url": "https://govtech.com/biz/waycare-reports-18-drop-in-crashes-in-las-vegas-road-test",
+      "kind": "independent"
+    },
+    {
+      "title": "Southern Nevada collaboration leverages predictive AI to reduce speeds, crashes (Roads & Bridges)",
+      "url": "https://roadsbridges.com/traffic-management/news/10654072/southern-nevada-collaboration-leverages-predictive-ai-to-reduce-speeds-crashes",
+      "kind": "independent"
+    },
+    {
+      "title": "AI partnership with Nev. law enforcement reduces crashes, data shows (Police1)",
+      "url": "https://www.police1.com/traffic-patrol/articles/ai-partnership-with-nev-law-enforcement-reduces-crashes-data-shows-6z3BT30DzoTWGUJ8",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2026-05-18-llm-production-study-placebo-critique",
+  "date": "2026-05-18",
+  "added": "2026-12-19",
+  "title": "Placebo tests suggest AI-writing paper boost may be an artifact: Cornell study critique",
+  "project": "llm-scientific-production-study",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Challenges a minor productivity result already on the site",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "Three economists, one at Université Paris-Saclay, separate from the original study's authors.",
+  "in_short": "Economists re-ran a widely covered study of AI writing tools in science. They found its way of dating when authors began using AI produces a rise in papers even when AI plays no part. The reported productivity gain may not hold up.",
+  "impact": "On the arXiv comment, the authors replicated the study's event analysis and ran three placebo tests. They flagged papers at random, flagged neutral keywords, and used a window before ChatGPT existed. Each showed a similar rise in output after the flagged date. A simulation with no real effect also reproduced the rise.",
+  "caveats": "A comment posted as a preprint, not peer reviewed at this stage, and it gives no corrected estimate. It challenges how adoption was dated, not the accuracy of the AI-text detector, and does not address the study's separate finding on journal acceptance. The original authors replied in August 2026 that a smaller association survives.",
+  "in_detail": "The original study dated each author's adoption to the first month an abstract crossed an AI-detection threshold. The comment argues this rule picks out high-output months, since more submissions make a flag more likely. A stacked event study centred on that month then shows a rise by construction. Placebo flags and a no-effect simulation reproduce the pattern.",
+  "updates": "2025-12-18-llm-scientific-production-science",
+  "sources": [
+    {
+      "title": "Comment on Scientific production in the era of large language models (arXiv 2605.17979)",
+      "url": "https://arxiv.org/abs/2605.17979",
+      "kind": "independent"
+    }
+  ]
+}

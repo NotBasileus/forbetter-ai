@@ -1,0 +1,38 @@
+{
+  "id": "2021-05-01-va-syd-siwa-simulated-leaks",
+  "date": "2021-05-01",
+  "added": "2026-12-19",
+  "title": "AI leak finder caught simulated leaks of half a litre a second: VA SYD",
+  "project": "va-syd-siwa-leak-finder",
+  "category": "food-water",
+  "regions": [
+    "Sweden"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Detection test with no comparison to earlier methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Swedish water utility VA SYD, using Siemens' SIWA Leak Finder.",
+  "in_short": "A Swedish utility tested an AI system in part of its drinking water network. It spotted leaks created on purpose, down to half a litre a second.",
+  "impact": "Per Siemens, in 2020 tests in a pilot section serving 5,000 consumers, the AI found simulated leaks as small as 0.5 litres per second. VA SYD then put its water losses at 10%, against a Swedish average of 20%.",
+  "caveats": "Reported only by Siemens, the vendor, quoting a VA SYD engineer. The leaks were created on purpose; no real leaks found, water saved or comparison with earlier methods is given. The pages give only May 2021, so the date is the first of the month. A later Siemens case study credits the system with cutting lost water from 10% to under 8%, without saying whether that covers the pilot area or the whole network.",
+  "in_detail": "The system is trained on historical flow and pressure data to separate anomalies from normal operation and assign each a likely cause. VA SYD ran a proof of concept in a small district of a network with about 2,000 km of drinking-water pipes, then extended tests to virtual district metered areas to narrow where crews should search.",
+  "sources": [
+    {
+      "title": "VA SYD: AI saving water in Sweden (Siemens, May 2021, updated February 2024)",
+      "url": "https://www.siemens.com/global/en/company/stories/industry/2021/va-syd-water-artificial-intelligence-ai-cloud-sweden.html",
+      "kind": "primary"
+    },
+    {
+      "title": "VA Syd reportage, Siemens Automationsnytt no. 2, 2021 (in Swedish)",
+      "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:2a029e7e-ec7a-440a-aaef-3b25fe10cfd2/6812-an2-2021-sid6-9-reportage-vasyd-secure.pdf",
+      "kind": "primary"
+    }
+  ]
+}

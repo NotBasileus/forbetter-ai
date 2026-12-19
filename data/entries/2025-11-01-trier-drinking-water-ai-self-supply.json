@@ -1,0 +1,43 @@
+{
+  "id": "2025-11-01-trier-drinking-water-ai-self-supply",
+  "date": "2025-11-01",
+  "added": "2026-12-19",
+  "title": "AI pump scheduling lets a water utility use 90% of its own green power: Trier",
+  "project": "stadtwerke-trier-ai-energy-control",
+  "category": "energy",
+  "regions": [
+    "Germany"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Own-power share about 90%, up from about 60%",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Stadtwerke Trier, the municipal utility of Trier, Germany, with the water technology company Xylem.",
+  "in_short": "Trier's water utility uses AI to forecast water demand and run its pumps when its own hydro and solar power is available. It now uses most of that power directly instead of selling it and buying it back.",
+  "impact": "Xylem reports the utility now uses 90% of the green electricity it generates directly, an improvement of over 500,000 kWh of self-used energy, and saved around €100,000 in energy costs in 2023. Before, about 500,000 kWh a year was fed into the grid and later bought back. In December 2026 the utility told ZFK that own generation covers about 90% of demand at the same time, against about 60% without AI control.",
+  "caveats": "Figures come from the vendor and the utility; no outside check or method is published. The vendor case study is undated apart from an update in November 2025, so the result may be earlier. Emissions were not measured.",
+  "in_detail": "Xylem Vue uses artificial neural networks to forecast water demand by supply area 24 hours ahead in 15-minute steps, then schedules pumping and tank filling to times when the utility's pump-turbines and solar panels are generating. The network supplies about 10 to 11 million cubic metres of water a year and uses about 1.5 million kWh. The comparison is the utility's own operation before the system.",
+  "sources": [
+    {
+      "title": "Fallstudie Stadtwerke Trier: KI-gestützte Energieoptimierung (Xylem, in German)",
+      "url": "https://amp.xylem.com/m/26365beabe8726be/original/Case-study-2-pager-Stadtwerke-Trier-DW_DE.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Stadtwerke Trier: AI-aided energy optimization for daily energy balancing (Xylem)",
+      "url": "https://www.xylem.com/en-xk/resources/case-studies/stadtwerke-trier-ai-aided-energy-optimization-for-daily-energy-balancing/",
+      "kind": "primary"
+    },
+    {
+      "title": "KI-Bilanz 2026: Stadtwerke Trier, Pforzheim und weitere (ZFK, in German)",
+      "url": "https://www.zfk.de/ki/ki-bilanz-stadtwerke-trier-pforzheim-2026",
+      "kind": "independent"
+    }
+  ]
+}

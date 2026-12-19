@@ -1,0 +1,6 @@
+{
+  "id": "commbank-genai-fraud-alerts",
+  "name": "CommBank Gen AI suspicious transaction alerts",
+  "description": "Generative AI at Commonwealth Bank of Australia that flags suspicious payments and asks customers in the app to confirm them.",
+  "status": "active"
+}

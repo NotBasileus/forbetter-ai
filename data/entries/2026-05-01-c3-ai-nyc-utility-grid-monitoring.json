@@ -1,0 +1,37 @@
+{
+  "id": "2026-05-01-c3-ai-nyc-utility-grid-monitoring",
+  "date": "2026-05-01",
+  "added": "2026-12-19",
+  "title": "Smart-meter AI credited with 2,000 averted grid incidents, vendor says: C3 AI",
+  "project": "c3-ai-nyc-utility-grid-monitoring",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Counts and savings given with no baseline or method",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "C3 AI and an unnamed utility serving more than ten million people in the New York City area.",
+  "in_short": "A software company's AI tools watch data from over five million smart meters at a New York-area utility. The company says they stopped more than 2,000 problems from escalating, but not how this was counted.",
+  "impact": "C3 AI's case study credits AI-driven monitoring of more than 5 million meters with preventing more than 2,000 incident escalations. It reports 3.3 TWh of cumulative energy savings from optimized voltage over 2021 to 2025, and reported gas leak calls answered within 30 minutes rising from 97% to 99.5%.",
+  "caveats": "Vendor figures for an unnamed customer, with no method, baseline or period for the escalation count and no baseline for the energy savings. The case study does not separate the AI's share of the leak-response change. The page is undated; the file was posted in May 2026, so the result may be earlier.",
+  "in_detail": "Eight C3 AI applications run on data from the utility's smart meter program, begun in 2015, and the case study calls this an initial production deployment. The energy figure is a cumulative saving credited to voltage optimization across the network. No verification by the utility or an outside party is cited.",
+  "sources": [
+    {
+      "title": "Utility avoids 2K+ incident escalations with intelligent grid monitoring (C3 AI case study)",
+      "url": "https://c3.ai/customers/utility-avoids-2k-incident-escalations-with-intelligent-grid-monitoring",
+      "kind": "primary"
+    },
+    {
+      "title": "C3 AI case study: utility grid monitoring (PDF)",
+      "url": "https://c3.ai/wp-content/uploads/2026/05/26_0421_C3AI_CaseStudy_Utility_Grid_Monitoring.pdf",
+      "kind": "primary"
+    }
+  ]
+}

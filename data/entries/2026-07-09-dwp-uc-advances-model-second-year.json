@@ -1,0 +1,33 @@
+{
+  "id": "2026-07-09-dwp-uc-advances-model-second-year",
+  "date": "2026-07-09",
+  "added": "2026-12-19",
+  "title": "Fraud model's edge over random checks fell to 2.5 times; nationality gap grew: DWP",
+  "project": "dwp-universal-credit-advances-model",
+  "updates": "2025-07-17-dwp-uc-advances-model-fairness",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "2.5 times a random sample, down from 2.9; uneven by group",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "The UK Department for Work and Pensions (DWP).",
+  "in_short": "A year on, the UK benefits department's fraud model for advance payments was 2.5 times as good as random checks, down from about 3. Non-UK nationals were flagged more than three times as often as UK nationals without being right more often, a wider gap than before.",
+  "impact": "For April 2025 to March 2026, DWP reports the model was 2.5 times as effective at identifying fraudulent advances as a random control sample. Non-UK nationals were referred at 3.35 times the rate of UK nationals, with correct referrals at 1.04. Couples were referred at about the rate of single claimants (0.98) but correctly referred at 0.36 times the rate. Referred advances that were approved were paid after a median of one day, against zero days for others.",
+  "caveats": "DWP's own assessment; the two years' effectiveness figures may not be measured in exactly the same way. A retrained model exists but had not been deployed. Disability was not measured because too few claimants answered equality questions. DWP kept the model running, citing human final decisions.",
+  "in_detail": "The model scored about 1.3 million advances to new claimants, worth £700m, in the year, against estimated fraud and error of £20m-£90m. Group gaps are relative likelihoods against the largest group, with differences outside 0.80-1.25 treated as notable. DWP calls the nationality and couples results inconsistent, meaning the model is not working as well for those groups.",
+  "sources": [
+    {
+      "title": "Effectiveness Assessment of Universal Credit Advances Model, 1 April 2025 to 31 March 2026 (DWP, GOV.UK)",
+      "url": "https://www.gov.uk/government/publications/effectiveness-assessment-including-statistical-analysis-of-the-universal-credit-advances-machine-learning-model-1-april-2025-to-31-march-2026/effectiveness-assessment-of-universal-credit-advances-model",
+      "kind": "primary"
+    }
+  ]
+}

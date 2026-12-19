@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-30-harrison-rad-2-draft-reports",
+  "date": "2026-11-30",
+  "added": "2026-12-19",
+  "title": "Draft radiology reports cut reporting time 49% in a company study: Harrison.rad 2",
+  "project": "harrison-rad-2",
+  "category": "health",
+  "regions": [
+    "United States",
+    "Australia"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "significance_reason": "Reporting time 49% lower than unaided reading in company study",
+  "who": "Harrison.ai, announcing a US Food and Drug Administration breakthrough device designation, reported by Radiology Business.",
+  "in_short": "Software that writes a first draft of a radiology report roughly halved the time radiologists spent reporting in the company's own pilot. It is not yet approved for use on patients.",
+  "impact": "Harrison.ai says an earlier pilot reader study found the tool cut reporting times by 49% compared with unaided reading. The US Food and Drug Administration granted the software breakthrough device designation, which speeds review but is not a clearance, and the company says it remains for investigational use only.",
+  "caveats": "The company reports the figure and does not give the study's size, who ran it or how readers were assigned. Reporting time only: nothing is reported about report accuracy, missed findings or what patients experience. The software is not cleared or approved, so no radiologist is using it in routine care.",
+  "in_detail": "Harrison.rad 2 drafts a report from the current images together with prior scans, patient history and earlier studies, for a radiologist to check and sign. The 49% figure comes from a pilot reader study comparing drafting with unaided reading; the company also says internal validation put 63% of abnormalities that unaided readers missed into the draft. Figures come from the company's announcement as reported in trade coverage, because the company release itself could not be opened.",
+  "sources": [
+    {
+      "title": "FDA grants breakthrough device status to Harrison.ai foundation model for drafting radiology reports (Radiology Business)",
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/fda-grants-breakthrough-device-status-harrisonai-foundation-model-drafting-radiology-reports",
+      "kind": "independent"
+    }
+  ]
+}

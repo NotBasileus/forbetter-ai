@@ -1,0 +1,42 @@
+{
+  "id": "2026-09-23-anthropic-art-enzyme-system",
+  "date": "2026-09-23",
+  "added": "2026-12-19",
+  "title": "Claude agents flag an undescribed enzyme system in bacterial virus DNA: Anthropic",
+  "project": "anthropic-art-enzyme-discovery",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "One new candidate system; no comparison with expert search",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Anthropic's life sciences research group, with lab work by its own scientists.",
+  "in_short": "Searching a large DNA database on their own, many Claude agents flagged an undescribed enzyme system in viruses that infect bacteria. First lab tests showed part of it is active, but what it does is still unknown.",
+  "impact": "On Anthropic's page, roughly 950 agents searched for 21 hours and gathered over 200,000 reverse transcriptase enzymes. They picked out about 3,500 candidate systems and wrote reports on the 20 most compelling. One described a repeat array next to an unusual reverse transcriptase. Lab tests showed the array is expressed as a set of distinct short RNAs.",
+  "caveats": "Reported by Anthropic in its own preprint, not yet peer reviewed. The system's function is unknown. The Next Web notes the enzyme itself was already known; the array and a partner gene were new. Ten reruns of the same search all missed the array. A University of Copenhagen researcher says his team found it first in unpublished work, which Anthropic disputes. No expert-led search was run for comparison.",
+  "in_detail": "Agents mined a protein cluster database for reverse transcriptases and scored the gene families found next to them. They filed ranked written reports for human review. Human scientists did all lab work; first experiments detected the array's short RNAs. The result is one new candidate system, with no conventional search run alongside for comparison.",
+  "sources": [
+    {
+      "title": "Claude discovers a novel enzyme system (Anthropic)",
+      "url": "https://www.anthropic.com/research/claude-discovers-novel-enzyme-system",
+      "kind": "primary"
+    },
+    {
+      "title": "Anthropic says Claude found a new enzyme system with CRISPR-like repeats (The Next Web)",
+      "url": "https://thenextweb.com/news/anthropic-claude-enzyme-system-crispr-like-repeats",
+      "kind": "independent"
+    },
+    {
+      "title": "Was Anthropic's biology breakthrough borrowed from another scientist's work? (The Scientist)",
+      "url": "https://www.the-scientist.com/was-anthropic-s-biology-breakthrough-borrowed-from-another-scientist-s-work-75074",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2026-06-15-alphafold-follow-up-experiments-study",
+  "date": "2026-06-15",
+  "added": "2026-12-19",
+  "title": "More follow-up experiments, no more first structures: AlphaFold (Ottawa-Toronto study)",
+  "project": "alphafold",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Follow-up work rose; first-ever structures did not",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Economists at the University of Ottawa and the University of Toronto, studying Google DeepMind's AlphaFold2.",
+  "in_short": "After AlphaFold, labs ran more experiments on proteins with reliable predicted shapes, but mostly follow-up work on known proteins. First-ever experimental structures did not rise, suggesting predictions replaced some of those experiments.",
+  "impact": "On the June 2026 paper, total experimental deposits rose 41% for proteins fully covered by confident predictions. Follow-up deposits on already studied proteins rose 64%. First depositions for previously unsolved proteins did not rise. The study covers 530,495 proteins linked to the Protein Data Bank.",
+  "caveats": "A working paper by economists separate from Google DeepMind, not peer reviewed. More experiments measure research activity, not discoveries or health gains. The later NBER version reports fewer first-ever structures for proteins with no known relatives. The paper is dated June 15, 2026; an earlier version may exist.",
+  "in_detail": "The authors link proteins to the experiments run on them from 2017 to 2025. They compare changes after 2021 across proteins with more and less confident AlphaFold2 predictions, separating first structure determinations from follow-up experiments. A model of how labs choose experiments supports their reading.",
+  "updates": "2026-03-11-nber-alphafold-research-effects",
+  "sources": [
+    {
+      "title": "How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2 (June 2026 paper)",
+      "url": "https://conference.nber.org/conf_papers/f244488.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "How AI Impacts the Quest for Knowledge: Evidence from AlphaFold2 (NBER Working Paper 36045)",
+      "url": "https://www.nber.org/papers/w36045",
+      "kind": "primary"
+    }
+  ]
+}

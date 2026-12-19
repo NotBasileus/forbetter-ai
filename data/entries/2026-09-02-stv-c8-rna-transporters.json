@@ -1,0 +1,38 @@
+{
+  "id": "2026-09-02-stv-c8-rna-transporters",
+  "date": "2026-09-02",
+  "added": "2026-12-19",
+  "title": "AI-designed protein carriers moved RNA into cells better than fat bubbles: STV-C8",
+  "project": "helmholtz-stv-rna-transporters",
+  "category": "health",
+  "regions": [
+    "Germany"
+  ],
+  "org_types": [
+    "research institute",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "significance_reason": "Beat lipid nanoparticles in cells, but releases give no figures",
+  "who": "Helmholtz Munich and the Technical University of Munich, published in Nature.",
+  "in_short": "Researchers used AI to design protein shells that carry RNA into cells. In the laboratory they worked better than the fat bubbles used in RNA medicines today. The work is at the laboratory and animal stage.",
+  "impact": "In cell culture the designed carrier STV-C8 delivered RNA more efficiently than the lipid nanoparticles and virus-like particles tested, with more cells taking up the RNA and less RNA needed for comparable protein output. The releases give no figures for this. More than one hundred variants were tested. In mice, expression appeared mainly in the lungs, with no immune or toxic effects. In a pig, it delivered gene-editing components that removed a disease-linked part of the dystrophin gene.",
+  "caveats": "No numbers for the comparisons on the pages opened: the Nature paper could not be opened, and the releases report the gains only in words. Laboratory, mouse and single-pig work, with no people treated. Aiming the carrier at particular cell types is unresolved. The work first appeared as a Research Square preprint on 14 October 2024 whose text could not be opened, so that earlier version has no entry.",
+  "in_detail": "The team used generative protein design to build synthetic transfer vehicles that package RNA, then compared the lead candidate side by side in cell culture against lipid nanoparticles and virus-like particles, the vehicles used in RNA vaccines and gene therapy. Animal work tested where the cargo ended up in mice and whether gene-editing components stayed active in a pig model of Duchenne muscular dystrophy. The authors describe STV-C8 as experimental.",
+  "sources": [
+    {
+      "title": "AI-designed proteins enable a new generation of RNA transporters (Helmholtz Munich)",
+      "url": "https://www.helmholtz-munich.de/en/newsroom/news-all/artikel/ai-designed-proteins-enable-a-new-generation-of-rna-transporters",
+      "kind": "primary"
+    },
+    {
+      "title": "AI-designed proteins enable a new generation of RNA transporters (release on EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1142394",
+      "kind": "primary"
+    }
+  ]
+}

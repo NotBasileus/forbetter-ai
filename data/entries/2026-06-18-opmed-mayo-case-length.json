@@ -1,0 +1,33 @@
+{
+  "id": "2026-06-18-opmed-mayo-case-length",
+  "date": "2026-06-18",
+  "added": "2026-12-19",
+  "title": "AI halved errors in predicting heart procedure length: Opmed and Mayo Clinic",
+  "project": "opmed-mayo-or-scheduling",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "significance_reason": "Scheduling error halved against human schedulers on past cases",
+  "who": "Opmed with Mayo Clinic, presented at the American College of Cardiology meeting and reported by HIT Consultant.",
+  "in_short": "A model guessed how long heart procedures would take about twice as accurately as the staff who book operating rooms. It was tested on past cases, not used to run a real schedule.",
+  "impact": "On 643 advanced cardiovascular procedures carried out at Mayo Clinic between November 2025 and January 2026 and held back from training, the best model configuration was out by 0.564 hours per case on average, against 1.13 hours for the human scheduling baseline, with the error explaining 0.721 of the variation against 0.31 for the schedulers.",
+  "caveats": "A comparison on past records, not a change to real schedules: no measurement of operating room idle time, cancelled cases or waiting patients. The figures come from the company and the hospital that built and tested the model. The result was presented at the cardiology meeting in late March 2026 and no source gives the day, so the result may be earlier than the date here, which is the first dated report.",
+  "in_detail": "The model was trained on Mayo Clinic case records from 2022 to 2025 using clinical fields and free-text notes, then four configurations were measured against a held-out cohort of 643 cardiovascular procedures and against what the hospital's schedulers had booked for the same cases. All configurations stayed under 0.60 hours of mean absolute error. Claims about reclaimed operating room hours and the cost of idle rooms are the company's projections rather than measurements.",
+  "sources": [
+    {
+      "title": "Opmed and Mayo Clinic present AI for cardiovascular procedure scheduling (HIT Consultant)",
+      "url": "https://hitconsultant.net/2026/06/18/opmed-mayo-clinic-cardiovascular-ai-scheduling/",
+      "kind": "independent"
+    }
+  ]
+}

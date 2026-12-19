@@ -1,0 +1,32 @@
+{
+  "id": "2026-08-10-claude-zeta-zeros-bound",
+  "date": "2026-08-10",
+  "added": "2026-12-19",
+  "title": "AI raises proven share of zeta zeros obeying Riemann hypothesis: Anthropic Claude",
+  "project": "claude-zeta-zeros-bound",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Lower bound raised from 41.6% to 67.2%; outside checks not reported",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Anthropic's science team, using an unreleased research version of Claude.",
+  "in_short": "A research version of the Claude AI model proved that about two-thirds of the Riemann zeta function's zeros behave as the famous hypothesis predicts. The proven share was about two-fifths before. It does not prove the hypothesis itself.",
+  "impact": "Anthropic reports that Claude raised the proven lower bound on the fraction of Riemann zeta zeros satisfying the Riemann hypothesis from 41.6% to 67.2%. The work took two Claude Code sessions and about 31 million output tokens, and the proof has a Lean formalization that passes a comparator validation tool.",
+  "caveats": "The result is reported by Anthropic; two outside number theorists examined the paper on short notice, but the page gives no verdict from them. It arose as a side result of an unsuccessful attempt at the full hypothesis. The paper was revised on August 13 to give a clearer proof.",
+  "in_detail": "The bound builds on earlier work by Aryan, by Baluyot, Goldston, Suriajaya and Turnage-Butterbaugh, and on a 2000 paper by Bombieri. A second session of about a day and a half used roughly 60 subagents, thousands of numerical checks against known zeros, and a review of 54 arXiv papers to confirm the result was new.",
+  "sources": [
+    {
+      "title": "Claude improves a longstanding bound on Riemann zeta zeros (Anthropic)",
+      "url": "https://anthropic.com/research/riemann-zeta",
+      "kind": "primary"
+    }
+  ]
+}

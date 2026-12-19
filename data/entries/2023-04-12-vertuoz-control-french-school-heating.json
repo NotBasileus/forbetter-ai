@@ -1,0 +1,32 @@
+{
+  "id": "2023-04-12-vertuoz-control-french-school-heating",
+  "date": "2023-04-12",
+  "added": "2026-12-19",
+  "title": "Room-by-room AI heating cuts a French school's energy bill over 20%: Vertuoz Control",
+  "project": "vertuoz-control",
+  "category": "energy",
+  "regions": [
+    "France"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Energy bill down a fifth, a modest efficiency saving",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Vertuoz, a subsidiary of ENGIE, using Microsoft Azure, at Collège Pierre de Ronsard in Mer, Loir-et-Cher.",
+  "in_short": "A secondary school in central France heats each classroom only when it is in use, under control of an AI system. The school says its energy bill fell by more than a fifth a year.",
+  "impact": "The school saved more than 20% a year on its energy bill, according to a Microsoft feature quoting the school's director. Vertuoz's marketing director put the average saving across its installations at about 25%.",
+  "caveats": "Figures come from the school and the vendor in a feature published by Microsoft, the cloud provider; no baseline period, weather correction or outside check is given. The 25% average is a company claim. Effects on pupils' comfort are described, not measured.",
+  "in_detail": "Battery-free wireless sensors report temperature and occupancy in each room, and remote-controlled radiator valves let the cloud system lower heating in empty rooms and hold occupied classrooms at 19°C. Machine learning on Azure IoT runs the control. The system was installed in more than 350 French buildings at the time.",
+  "sources": [
+    {
+      "title": "In France, schools warm to systems with AI that increase comfort, reduce energy use (Microsoft Source EMEA)",
+      "url": "https://news.microsoft.com/source/emea/features/in-france-schools-warm-to-systems-with-ai-that-increase-comfort-reduce-energy-use/",
+      "kind": "primary"
+    }
+  ]
+}

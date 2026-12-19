@@ -1,0 +1,32 @@
+{
+  "id": "2025-05-06-anomalymatch-hubble-preprint",
+  "date": "2025-05-06",
+  "added": "2026-12-19",
+  "title": "AI finds over a thousand unusual objects in Hubble's archive in days: ESA AnomalyMatch",
+  "project": "esa-anomalymatch-hubble",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "intergovernmental"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Objects found; no measured comparison with manual search",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at the European Space Agency.",
+  "in_short": "On past Hubble images, an ESA neural network searched about 100 million image cutouts in a few days. It turned up more than a thousand unusual objects not noted before, such as merging galaxies and possible gravitational lenses.",
+  "impact": "On the arXiv preprint, AnomalyMatch searched about 100 million cutouts from the Hubble Legacy Archive in 2 to 3 days. The team reported 1,176 newly found anomalies across 19 classes, including 417 merging or interacting galaxies, 138 candidate gravitational lenses and 18 jellyfish galaxies.",
+  "caveats": "The builders' own preprint, not yet peer reviewed. Objects were classified by the authors looking at the images, not by follow-up observations, and lens candidates are unconfirmed. No measured comparison with manual or citizen-science searches.",
+  "in_detail": "AnomalyMatch is a neural network trained to rank image cutouts by how anomalous they look, run in an iterative search over the full archive. The authors inspected the top-ranked sources by eye to sort them into classes and identify those not previously known.",
+  "sources": [
+    {
+      "title": "Identifying Astrophysical Anomalies in 99.6 Million Source Cutouts from the Hubble Legacy Archive Using AnomalyMatch (arXiv)",
+      "url": "https://arxiv.org/abs/2505.03508",
+      "kind": "primary"
+    }
+  ]
+}

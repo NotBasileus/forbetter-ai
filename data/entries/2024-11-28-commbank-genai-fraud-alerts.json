@@ -1,0 +1,42 @@
+{
+  "id": "2024-11-28-commbank-genai-fraud-alerts",
+  "date": "2024-11-28",
+  "added": "2026-12-19",
+  "title": "Gen AI payment alerts help cut customer-reported fraud 30%: Commonwealth Bank",
+  "project": "commbank-genai-fraud-alerts",
+  "category": "safety",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Customer-reported fraud down 30%; no period or baseline given",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Commonwealth Bank of Australia.",
+  "in_short": "Commonwealth Bank of Australia uses generative AI to spot suspicious payments and ask customers in its app to confirm them. The bank says customer-reported fraud fell 30%, with these alerts playing a central role.",
+  "impact": "The bank says Gen AI-powered suspicious transaction alerts, about 20,000 a day drawn from more than 20 million daily payments, played a central role in a 30% fall in customer-reported fraud. It also reports customer scam losses down 50%, aided by AI-based safety features such as NameCheck, CallerCheck and CustomerCheck. No period or baseline is given for either figure.",
+  "caveats": "Figures come from the bank alone, with no period, baseline or outside check. The bank credits the fraud fall to several measures with the alerts central, and the scam-loss fall to a set of AI-based features, so the AI's exact share is unknown. False alarms and their burden on customers are not reported.",
+  "in_detail": "The alerts screen the bank's payment flow with generative AI and prompt retail customers in the app to confirm whether a flagged transaction is theirs, which also supports a fully digital dispute process. The bank planned to raise the alerts from about 20,000 to 35,000 a day. It announced the results with other generative AI uses, including app messaging and loan document pre-filling, on 28 November 2024.",
+  "sources": [
+    {
+      "title": "Customer safety, convenience and recognition boosted by early implementation of Gen AI (CommBank newsroom)",
+      "url": "https://www.commbank.com.au/articles/newsroom/2024/11/reimagining-banking-nov24.html",
+      "kind": "primary"
+    },
+    {
+      "title": "CBA continues building out generative AI capabilities (iTnews)",
+      "url": "https://www.itnews.com.au/news/cba-continues-building-out-generative-ai-capabilities-613476",
+      "kind": "independent"
+    },
+    {
+      "title": "AI cuts scam losses, speeds up home loans at top Australia bank (Bloomberg)",
+      "url": "https://www.bloomberg.com/news/articles/2024-11-28/ai-cuts-scam-losses-speeds-up-home-loans-at-top-australia-bank",
+      "kind": "independent"
+    }
+  ]
+}

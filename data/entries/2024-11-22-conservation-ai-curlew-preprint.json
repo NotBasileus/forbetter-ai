@@ -1,0 +1,34 @@
+{
+  "id": "2024-11-22-conservation-ai-curlew-preprint",
+  "date": "2024-11-22",
+  "added": "2026-12-19",
+  "title": "AI cameras spot nesting curlews and chicks over 90% of the time: Conservation AI",
+  "project": "conservation-ai",
+  "category": "nature",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university",
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Detection accuracy with no comparison to manual monitoring",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2023-02-16-conservation-ai-real-time-cameras",
+  "who": "Liverpool John Moores University's Conservation AI team with curlew conservation partners in Wales.",
+  "in_short": "In a field trial at 11 nesting sites in Wales, connected cameras with AI picked out curlews and their chicks in real time. Curlews are endangered ground-nesting birds, and the system made no false sightings.",
+  "impact": "On the authors' preprint, across 11 nesting sites the system detected adult curlews with 90.56% sensitivity and 100% specificity (F1 95.05%), and chicks with 92.35% sensitivity and 100% specificity (F1 96.03%).",
+  "caveats": "Reported by the team that built the system, in a preprint. One nesting season at 11 sites; accuracy is against human labels, and no time saved, nest protected or comparison with manual review was measured.",
+  "in_detail": "Mobile-connected camera traps sent images to the Conservation AI platform, where a YOLOv10 model classified curlews and chicks and returned results in real time, so field staff could follow nests without visiting them. Performance is reported as sensitivity, specificity and F1 on the trial images.",
+  "sources": [
+    {
+      "title": "AI-driven real-time monitoring of ground-nesting birds: a case study on curlew detection using YOLOv10 (arXiv)",
+      "url": "https://arxiv.org/abs/2411.15263",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2022-12-08-pcfwc-ai-grocery-food-waste",
+  "date": "2022-12-08",
+  "added": "2026-12-19",
+  "title": "AI ordering tools cut fresh food waste 14.8% per store in grocery pilots: PCFWC",
+  "project": "pcfwc-ai-grocery-pilots",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency",
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Food waste per store down 14.8% on average",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The Pacific Coast Food Waste Commitment with AI providers Afresh and Shelf Engine and two unnamed national grocery chains.",
+  "in_short": "Two large US grocery chains used AI to order fresh produce in more than 1,300 stores. They threw away less food, a West Coast food waste partnership reports.",
+  "impact": "Per the PCFWC case study, pilots in more than 1,300 stores from 2020 to 2022 cut food waste by 14.8% per store on average, and one pilot showed results within eight weeks. Shelf Engine's pilot stores raised sales by 3% to 63%. The partnership estimates about 26,700 tons of CO2e avoided.",
+  "caveats": "The analysis was built with the two AI providers and the retailers, who are not named; the case study does not say how waste was measured or what it was compared with. Results varied with each store's starting waste. The emissions figure is an estimate and is given as both 26,705 and 26,700 tons. Pilot lengths ranged from eight weeks to about 18 months.",
+  "in_detail": "The tools forecast demand and set fresh-department orders, mainly produce and, at one chain, deli. The case study reports average per-store waste reduction after the pilots, along with sales, labour efficiency up to 20% per store and profit that more than covered the cost of the tools.",
+  "sources": [
+    {
+      "title": "Using artificial intelligence to reduce food waste in grocery retail: case study (Pacific Coast Food Waste Commitment)",
+      "url": "https://pacificcoastcollaborative.org/wp-content/uploads/2022/12/PCFWC-Case-Study_AI_Final.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Pacific Coast Food Waste Commitment releases first three case studies (ReFED)",
+      "url": "https://refed.org/articles/pacific-coast-food-waste-commitment-releases-first-three-case-studies/",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2026-11-20-alpoge-claude-riemann-lean-proof",
+  "date": "2026-11-20",
+  "added": "2026-12-19",
+  "title": "Mathematician and Claude post computer-checked Riemann hypothesis proof: Alpöge",
+  "project": "alpoge-claude-riemann-hypothesis",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Claimed proof of an 1859 problem; outside checks not yet reported",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Levent Alpöge, a mathematician at Anthropic, working with Anthropic's Claude model.",
+  "in_short": "A mathematician at Anthropic, working with the Claude AI model, released a proof of the Riemann hypothesis, a famous prime-number problem open since 1859. It came as code for a proof-checking program, not a paper people can read.",
+  "impact": "On November 20, 2026 Alpöge posted a four-page note and about 17 million lines of Lean code that he says formally prove the generalized Riemann hypothesis, which includes the classical one (Quanta, TechCrunch). He says he obtained the result on November 16. The note itself was not opened; details come from coverage.",
+  "caveats": "At release the claim rested on Alpöge's own word and his code; Lean experts were still building it, and no human-readable proof existed. He describes repeated attempts with Claude guided by his own expertise, so the AI's share is not measured. A claimed proof of a long-open problem is rated moderate until someone else checks it; the outside check has its own entry.",
+  "in_detail": "The proof was released as a Lean 4 library targeting the Riemann hypothesis as stated in Mathlib, Lean's shared mathematics library, with a short covering note. Its claimed scope is the Riemann hypothesis for Dirichlet L-functions across all moduli and characters. A later expository paper notes that written proofs of its steps run to hundreds of pages, and that the Lean code was later rewritten in much shorter form.",
+  "sources": [
+    {
+      "title": "A claimed proof of the Riemann hypothesis (Quanta Magazine)",
+      "url": "https://www.quantamagazine.org/updates/transformation/a-claimed-proof-of-the-riemann-hypothesis/",
+      "kind": "independent"
+    },
+    {
+      "title": "AI claimed a solution to the 167-year-old Riemann hypothesis, and a human did too (TechCrunch)",
+      "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
+      "kind": "independent"
+    },
+    {
+      "title": "The Alpöge–Claude proof of the Riemann hypothesis, an expository account (arXiv 2612.09198)",
+      "url": "https://arxiv.org/abs/2612.09198",
+      "kind": "independent"
+    }
+  ]
+}

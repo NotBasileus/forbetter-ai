@@ -1,0 +1,37 @@
+{
+  "id": "2026-11-04-rosie-maternal-chatbot-trial",
+  "date": "2026-11-04",
+  "added": "2026-12-19",
+  "title": "AI chatbot left new mothers' anxiety and depression unchanged: Rosie trial",
+  "project": "rosie-maternal-chatbot",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "setback",
+  "significance_reason": "No change in anxiety or depression against an active control",
+  "who": "A US research team funded by the National Institutes of Health, publishing a randomized trial of the Rosie chatbot in JAMA Network Open.",
+  "in_short": "A chatbot that answered pregnancy and newborn questions did not leave mothers less anxious or depressed after a year than a monthly children's book club. The trial measured mental health, which did not improve.",
+  "impact": "In 400 pregnant women and new mothers randomly assigned to the chatbot or to a book club, the adjusted mean difference at 12 months was 0.10 on the GAD-7 anxiety scale (95% CI -0.77 to 0.96) and -0.23 on the PHQ-9 depression scale (95% CI -1.05 to 0.59). Moderate to severe anxiety and depression were no less common with the chatbot (prevalence ratios 1.06 and 1.28), on the JAMA Network Open paper as reported by AJMC.",
+  "caveats": "Figures come from coverage of the paper, which could not be opened directly. The comparison was an active control, a monthly mailed board book, not nothing at all. All participants were from racial or ethnic minority groups and were paid per question asked, so use may not reflect ordinary conditions. Whether the chatbot helped with information or confidence was not the outcome measured here.",
+  "in_detail": "The trial enrolled 400 participants across 49 US states and the District of Columbia between October 2023 and December 2024, randomised one to one, with follow-up completed in December 2025. Anxiety and depression at 12 months were the pre-specified outcomes, and neither the continuous scores nor the share of participants above clinical thresholds favoured the chatbot. The result tests a generative AI chatbot built with community involvement, a design often argued to work better than off-the-shelf tools for maternal health.",
+  "sources": [
+    {
+      "title": "Generative AI chatbot shows no postpartum mental health benefit (AJMC)",
+      "url": "https://www.ajmc.com/view/generative-ai-chatbot-shows-no-postpartum-mental-health-benefit",
+      "kind": "independent"
+    },
+    {
+      "title": "AI chatbot Rosie did not ease anxiety or depression in a yearlong trial (Medical Daily)",
+      "url": "https://www.medicaldaily.com/ai-chatbot-rosie-maternal-anxiety-depression-trial-480899",
+      "kind": "independent"
+    }
+  ]
+}

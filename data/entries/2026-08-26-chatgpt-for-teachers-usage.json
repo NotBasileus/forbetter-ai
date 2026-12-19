@@ -1,0 +1,32 @@
+{
+  "id": "2026-08-26-chatgpt-for-teachers-usage",
+  "date": "2026-08-26",
+  "added": "2026-12-19",
+  "title": "Teachers sent 1.9 million messages on routine work: ChatGPT for Teachers",
+  "project": "chatgpt-for-teachers",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Usage counts only; no baseline",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "OpenAI, with US school districts.",
+  "in_short": "OpenAI's free ChatGPT for school teachers is now used across US districts, mostly for report cards and lesson planning. No one has measured whether it saves teachers time or helps pupils.",
+  "impact": "OpenAI reports more than 300,000 educators and staff in over 100 school organizations in 30 states. From January 1 to July 16, educators sent over 1.9 million messages about time-saving tasks: about 900,000 on report cards and progress reports and about 800,000 on lesson planning (OpenAI).",
+  "caveats": "Counts of use only, from OpenAI's own analysis of messages. No measure of time saved, quality of work or effect on pupils. The usage analysis may have been published before this announcement.",
+  "in_detail": "The August 2026 announcement added 55 school systems in 20 states and a 16-state data-privacy agreement, with free access for verified K-12 educators through June 2028. The message counts come from a privacy-preserving classification of conversations by topic.",
+  "sources": [
+    {
+      "title": "Bringing ChatGPT for Teachers to more US school districts (OpenAI)",
+      "url": "https://openai.com/gu-IN/index/bringing-chatgpt-for-teachers-to-more-us-school-districts/",
+      "kind": "primary"
+    }
+  ]
+}

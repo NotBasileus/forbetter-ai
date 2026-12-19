@@ -1,0 +1,42 @@
+{
+  "id": "2026-08-27-bett-yougov-teacher-ai-hours",
+  "date": "2026-08-27",
+  "added": "2026-12-19",
+  "title": "AI eased half of UK teachers' workload, but most work the same hours: Bett survey",
+  "project": "uk-teachers-ai-tools",
+  "category": "education",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Teachers' own reports of change, with no measured baseline",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "YouGov, for the education technology show Bett, surveying UK teachers.",
+  "in_short": "Most UK teachers now use AI for school work, and about half of them say it has eased their workload. But most still work the same hours as before.",
+  "impact": "Of 1,033 UK teachers surveyed in June, 80% use AI for their work and 40% use it weekly, double the year before. Among users, 51% said it eased their workload, 40% said it stayed the same and 9% said it rose. 35% work fewer hours, 55% the same and 4% more (Schools Week).",
+  "caveats": "Teachers' own answers in a survey, not measured time; no comparison with teachers who do not use AI. The tools used are not named. The survey was commissioned by Bett, an education technology show, with Lenovo as report partner. Whether time saved reached pupils was not asked.",
+  "in_detail": "A weighted YouGov survey of 429 senior leaders and 604 classroom teachers across primary and secondary schools. Teachers mostly used AI to make lesson resources (76% of users), parent letters and pupil reports. The result is teachers' view of their own workload and hours, not measured time.",
+  "sources": [
+    {
+      "title": "The state of AI in education 2026 (Bett UK)",
+      "url": "https://uk.bettshow.com/reports-and-whitepapers/state-of-ai-in-education",
+      "kind": "primary"
+    },
+    {
+      "title": "AI use cuts teacher workload but not hours worked, study suggests (Schools Week)",
+      "url": "https://schoolsweek.co.uk/?p=250400",
+      "kind": "independent"
+    },
+    {
+      "title": "Third of teachers say AI has not reduced their hours (Government Technology)",
+      "url": "https://governmenttechnology.co.uk/node/9379",
+      "kind": "independent"
+    }
+  ]
+}

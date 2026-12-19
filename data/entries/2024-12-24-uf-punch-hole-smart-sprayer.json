@@ -1,0 +1,37 @@
+{
+  "id": "2024-12-24-uf-punch-hole-smart-sprayer",
+  "date": "2024-12-24",
+  "added": "2026-12-19",
+  "title": "AI sprayer targets tomato planting holes, cutting herbicide in field tests: UF/IFAS",
+  "project": "uf-ifas-plasticulture-smart-sprayer",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Up to 69% less herbicide; typical figure not given",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University of Florida's Gulf Coast and Citrus research centers, published in AgriEngineering.",
+  "in_short": "In field tests on a Florida tomato field, a camera-guided sprayer put herbicide only into the planting holes punched in plastic mulch. The usual method sprays the whole bed.",
+  "impact": "Per the AgriEngineering paper, field tests cut herbicide use by up to 69% compared with conventional broadcast spraying. The system recognised 86% of planting holes, targeting 842 of 978, with no false sprays; the misses came from plants hiding holes and changing light.",
+  "caveats": "Tests at a university research centre, not on commercial farms. The 69% is a best-case figure; weed control and crop yield were not compared in this paper. The sprayer was built and tested by the same team.",
+  "in_detail": "A YOLOv8x model trained on 3,378 images detects punch holes in plastic mulch and triggers nozzles; precision, recall and F1 all exceeded 0.90 in training, with a field F1 of 0.92. A conveyor-belt rig calibrated timing before field trials against broadcast application.",
+  "sources": [
+    {
+      "title": "Developing AI smart sprayer for punch-hole herbicide application in plasticulture production system (AgriEngineering)",
+      "url": "https://mdpi.com/2624-7402/7/1/2",
+      "kind": "primary"
+    },
+    {
+      "title": "AI technology uses less herbicide to kill weeds (UF/IFAS)",
+      "url": "https://blogs.ifas.ufl.edu/news/2025/02/18/ai-technology-uses-less-herbicide-to-kill-weeds/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2023-12-12-services-publics-plus-ai-replies",
+  "date": "2023-12-12",
+  "added": "2026-12-19",
+  "title": "AI helps civil servants reply to public feedback faster in a trial: Services Publics+",
+  "project": "services-publics-plus-ai",
+  "category": "public-services",
+  "regions": [
+    "France"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Reply times fell to 3 days; sources differ on the baseline",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The French government's Services Publics+ platform, run by the interministerial directorate for public transformation (DITP).",
+  "in_short": "In a French government trial, civil servants answering people's feedback on public services used AI-drafted replies, and people got answers sooner. Slightly more people found the replies useful.",
+  "impact": "About 1,000 volunteer civil servants took part, and half of replies were drafted with the tool's help, per figures the government gave in December 2023. Average reply time fell to 3 days: from 13 days according to Journal du Net, and from 7 days according to ActuIA. 74% of users found the reply useful, up 7 points.",
+  "caveats": "Government figures as reported in the press, with no period, method or comparison group. The two reports give different starting reply times, so the rating uses the smaller gain. Volunteer staff may differ from others. Accuracy of replies was not reported. ActuIA's page was updated in February 2025.",
+  "in_detail": "Services Publics+ collects people's feedback on public services and has civil servants reply. From September 2023, volunteer staff could use a generative AI tool, based on Anthropic's Claude according to Journal du Net, to draft replies. The figures compare reply times and user ratings on the platform before and after the tool.",
+  "sources": [
+    {
+      "title": "Intelligence artificielle : le gouvernement tire de premières conclusions et passe à la vitesse supérieure (Journal du Net, in French)",
+      "url": "https://www.journaldunet.com/intelligence-artificielle/1526937-intelligence-artificielle-le-gouvernement-tire-de-premieres-conclusions-et-passe-a-la-vitesse-superieure",
+      "kind": "independent"
+    },
+    {
+      "title": "Des 1ers retours concluants pour l'expérimentation de l'IA générative au sein de la fonction publique (ActuIA, in French)",
+      "url": "https://www.actuia.com/actualite/des-1ers-retours-concluants-pour-lexperimentation-de-lia-generative-au-sein-de-la-fonction-publique/",
+      "kind": "independent"
+    }
+  ]
+}

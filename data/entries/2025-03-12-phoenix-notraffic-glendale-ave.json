@@ -1,0 +1,38 @@
+{
+  "id": "2025-03-12-phoenix-notraffic-glendale-ave",
+  "date": "2025-03-12",
+  "added": "2026-12-19",
+  "title": "AI signals on a Phoenix corridor cut delay 10-13%, red-light running 70%: NoTraffic",
+  "project": "phoenix-notraffic-signals",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Control delay down 10%, morning delay 13%; no baseline period",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The City of Phoenix, using NoTraffic's AI signal platform; figures from a NoTraffic case study.",
+  "in_short": "Phoenix runs AI-timed traffic lights on Glendale Avenue. The company says delays on the corridor fell slightly and far fewer drivers ran red lights.",
+  "impact": "NoTraffic reports control delay down 10%, morning rush-hour delay down 13%, pedestrian delay down 17% and red-light running down 70% on the corridor. Its evening figure is a best case (up to 29%), and its emissions figure is an estimate (NoTraffic case study).",
+  "caveats": "All figures are the vendor's, with no baseline, period, method or outside check. Rated on the delay figures, the lower of the measures the company reports; the red-light figure has no starting count. Crashes were not reported.",
+  "in_detail": "NoTraffic's AI Mobility Platform replaces fixed signal plans with real-time timing from cameras and edge computers. Phoenix began with a pilot in 2020 and later extended the system; by August 2026 it had AI detection at about 50 to 60 intersections, local TV reported.",
+  "sources": [
+    {
+      "title": "Phoenix, AZ: a leap forward in traffic safety (NoTraffic)",
+      "url": "https://www.notraffic.com/?p=1668",
+      "kind": "primary"
+    },
+    {
+      "title": "Phoenix turns to AI to fight Chase Field game-day gridlock (Arizona's Family)",
+      "url": "https://www.azfamily.com/2026/08/20/phoenix-turns-ai-fight-chase-field-game-day-gridlock/",
+      "kind": "independent"
+    }
+  ]
+}

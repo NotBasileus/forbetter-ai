@@ -1,0 +1,43 @@
+{
+  "id": "2024-06-24-buckinghamshire-council-copilot",
+  "date": "2024-06-24",
+  "added": "2026-12-19",
+  "title": "Council contact centre staff spend less time per call with Copilot: Buckinghamshire",
+  "project": "buckinghamshire-council-copilot",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Call wrap-up about a third shorter; staff time only",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Buckinghamshire Council in England, using Microsoft 365 Copilot.",
+  "in_short": "An English council gave an AI office assistant to about 300 staff. In its contact centre, staff spend less time on each call, mostly on the notes afterwards. Whether residents got quicker help was not measured.",
+  "impact": "In June 2024 the council's head of customer experience said average call handling times had fallen by 30 seconds to two minutes a call, in a centre taking about 8,500 calls a week. The Local Government Association's January 2025 case study puts the saving at an average 2 minutes per call wrap-up, a 33% cut, and a 20% cut in task time for a monitored group of 6 executive assistants.",
+  "caveats": "Figures come from the council and Microsoft, with no stated method or comparison group. The time saved is staff time; effects on residents' waits or outcomes were not measured. Adult social care staff at first saw the tool invent patient details, which the council addressed with tailored prompts. Rated in-use because about 300 staff use it in routine work.",
+  "in_detail": "The council had early access to Copilot from October 2023 and gave licences to about 300 staff in departments chosen through internal pitches. Uses include call transcription and summaries, minutes, job adverts and a children's social care pilot condensing documents into care plans. The call figures compare times before and after the tool, as reported by managers.",
+  "sources": [
+    {
+      "title": "Buckinghamshire Council: Early adoption of Microsoft Copilot (Local Government Association)",
+      "url": "https://lb.local.gov.uk/node/8277197",
+      "kind": "primary"
+    },
+    {
+      "title": "Buckinghamshire Council Microsoft 365 Copilot customer story (Microsoft)",
+      "url": "https://www.microsoft.com/en/customers/story/18824-buckinghamshire-council-microsoft-365-copilot",
+      "kind": "primary"
+    },
+    {
+      "title": "Buckinghamshire Council drives efficiencies with Microsoft Copilot (Computer Weekly)",
+      "url": "https://www.computerweekly.com/news/366589560/Buckinghamshire-Council-drives-efficiencies-with-Microsoft-Copilot",
+      "kind": "independent"
+    }
+  ]
+}

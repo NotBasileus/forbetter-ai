@@ -1,0 +1,37 @@
+{
+  "id": "2026-09-16-natwest-cheque-image-fraud-detection",
+  "date": "2026-09-16",
+  "added": "2026-12-19",
+  "title": "AI cheque screening flags about 350 fraudulent cheques a month: NatWest Group",
+  "project": "natwest-cheque-image-fraud-detection",
+  "category": "safety",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Monthly count of frauds found; no comparison given",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "NatWest Group and DXC Technology, which runs its cheque clearing.",
+  "in_short": "NatWest Group's digital cheque clearing uses AI to check cheque images for fraud. Its technology partner says the system finds about 350 fraudulent cheques a month.",
+  "impact": "DXC Technology's customer story says the automated image fraud detection, based on machine learning and AI, identifies an average of 350 fraudulent cheques a month. DXC estimates more than £50 million a year saved in potential fraud losses; this is an estimate, not a measured loss figure. The same story reports clearing costs down 50% and clearance cycle time down 66%, but these come from moving the whole clearing process to images, not from the AI.",
+  "caveats": "All figures come from DXC, which runs the system; no period, baseline or false-alarm rate is given, and NatWest's own figures were not found. How many of the flagged cheques older checks or staff would have caught is unknown. The customer story is undated; the earliest dated page found is a DXC article of 16 September 2026, so the result may be earlier.",
+  "in_detail": "DXC moved NatWest Group's cheque clearing to image exchange, handling up to 300,000 cheques a day at peak, and added automated image fraud detection. The 350-a-month figure is a count of detections with no comparison period or method stated. It shows the system's output rather than a measured fall in fraud.",
+  "sources": [
+    {
+      "title": "NatWest Group digitizes check clearing processes (DXC Technology customer story)",
+      "url": "https://dxc.com/insights/customer-stories/natwest-group-digitizes-check-clearing-processes",
+      "kind": "primary"
+    },
+    {
+      "title": "Banks reduce AI scam losses with shared intelligence (DXC Technology, 16 September 2026)",
+      "url": "https://dxc.com/insights/knowledge-base/article/banks-reduce-ai-scam-losses-with-shared-intelligence",
+      "kind": "primary"
+    }
+  ]
+}

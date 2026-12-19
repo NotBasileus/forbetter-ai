@@ -1,0 +1,43 @@
+{
+  "id": "2026-07-13-turkey-chatgpt-teaching-assistant-trial",
+  "date": "2026-07-13",
+  "added": "2026-12-19",
+  "title": "AI teaching assistant made classes less engaging, with no gain in scores: Turkey trial",
+  "project": "turkey-chatgpt-teaching-assistant",
+  "category": "education",
+  "regions": [
+    "Turkey"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No achievement gain; motivation fell 0.11 SD against usual teaching",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "setback",
+  "who": "Researchers at the University of Pennsylvania, with a private school chain in Turkey.",
+  "in_short": "In a school trial in Turkey, giving teachers an AI assistant to prepare lessons and exams did not raise students' scores. Students found the classes less enjoyable and interesting.",
+  "impact": "In a 10-week randomized trial with 193 teachers and more than 2,800 middle and high school students, teacher access to the assistant lowered students' intrinsic motivation by 0.11 standard deviations (Stanford SCALE summary of the paper). Average achievement on externally set exams did not change; students of teachers whose classes had lower prior marks scored lower and lost confidence (Hechinger Report).",
+  "caveats": "A working paper, not peer reviewed; the SSRN page would not open, so figures come from a summary and coverage. Posted in June 2026 with no exact day, so dated by first coverage; it may be earlier. Who tailored the assistant is not stated, so treated as self-reported. Control teachers could use other AI tools. One school chain; harm in weaker classes is a subgroup finding. Teacher time saved was not reported.",
+  "in_detail": "Teachers were randomly assigned either a ChatGPT-based assistant tailored to the national curriculum or business as usual, in spring 2025. Most used it to draft lecture notes, assignments and exams. Outcomes were student motivation surveys and standardized exams; the motivation drop was larger where teachers were already heavy AI users.",
+  "sources": [
+    {
+      "title": "Generative AI Can Harm Teaching (SSRN working paper)",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7007339",
+      "kind": "primary"
+    },
+    {
+      "title": "Generative AI Can Harm Teaching (Stanford SCALE AI repository)",
+      "url": "https://scale.stanford.edu/ai/repository/generative-ai-can-harm-teaching",
+      "kind": "independent"
+    },
+    {
+      "title": "Teachers save time with AI. Their students may pay the price (The Hechinger Report)",
+      "url": "https://hechingerreport.org/proof-points-ai-in-teaching/",
+      "kind": "independent"
+    }
+  ]
+}

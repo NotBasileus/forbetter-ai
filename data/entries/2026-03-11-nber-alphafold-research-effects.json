@@ -1,0 +1,47 @@
+{
+  "id": "2026-03-11-nber-alphafold-research-effects",
+  "date": "2026-03-11",
+  "added": "2026-12-19",
+  "title": "More research on unmapped proteins, no rise in drug work yet: AlphaFold (NBER)",
+  "project": "alphafold",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Research up 15-40% on unmapped proteins; drug work unchanged",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Economists at Northwestern University's Kellogg School and the University of California, Berkeley, studying Google DeepMind's AlphaFold.",
+  "in_short": "After AlphaFold made predicted protein shapes freely available, researchers studied proteins with no known shape more than before, compared with proteins already mapped. Early drug development on those proteins has not risen so far.",
+  "impact": "On the NBER working paper, basic research on proteins with no known structure rose 15 to 40%, relative to proteins that had one. The comparison runs from July 2021, when AlphaFold's predictions became available. Experimental structure determination stayed almost unchanged. Early-stage drug development on the newly covered proteins showed no statistically significant rise.",
+  "caveats": "A working paper, not peer reviewed, by economists separate from Google DeepMind. Figures changed between versions: Berkeley Haas coverage in May 2026 gave a 23% to 32% rise. More papers measure research activity, not discoveries or health gains. Drug development often takes 10 to 15 years, so the authors say an effect may still come. The authors' first version is dated March 11, 2026; the NBER release is dated April 2026.",
+  "in_detail": "A difference-in-differences study of 2017 to 2024 data from the Protein Data Bank, the AlphaFold database, UniProt Swiss-Prot and ChEMBL. Proteins with an experimental structure before July 2021 form the comparison group for those without one, estimated with a Poisson pseudo-maximum likelihood specification.",
+  "sources": [
+    {
+      "title": "How Artificial Intelligence Shapes Science: Evidence from AlphaFold (NBER Working Paper 35143)",
+      "url": "https://www.nber.org/papers/w35143",
+      "kind": "primary"
+    },
+    {
+      "title": "How Artificial Intelligence Shapes Science (authors' version, first version March 11, 2026)",
+      "url": "https://carolynstein.github.io/files/papers/alphafold.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "AI Tools and Scientific Innovation (NBER Digest)",
+      "url": "https://www.nber.org/digest/202608/ai-tools-and-scientific-innovation",
+      "kind": "primary"
+    },
+    {
+      "title": "AI is expanding the boundaries of biological research. Will drug development follow? (Berkeley Haas)",
+      "url": "https://newsroom.haas.berkeley.edu/research/ai-is-expanding-the-boundaries-of-biological-research-will-drug-development-follow/",
+      "kind": "primary"
+    }
+  ]
+}

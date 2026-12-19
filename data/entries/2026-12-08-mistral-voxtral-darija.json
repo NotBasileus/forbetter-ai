@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-08-mistral-voxtral-darija",
+  "date": "2026-12-08",
+  "added": "2026-12-19",
+  "title": "Open AI model transcribes Moroccan Darija and Arabic speech live: Mistral Voxtral",
+  "project": "mistral-voxtral-arabic",
+  "category": "accessibility",
+  "regions": [
+    "Morocco",
+    "Middle East and North Africa"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Benchmark error rate given; comparison models not named",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Mistral AI with Morocco's Ministry of Artificial Intelligence, Digital Transformation and Administrative Reform.",
+  "in_short": "Mistral and Morocco's digital ministry released a free, open speech-to-text model for Moroccan Darija and other forms of Arabic. Its accuracy has been shown only in benchmark tests so far.",
+  "impact": "The model averaged an 8.82% character error rate across seven Arabic benchmarks, with about 480 ms of delay in live transcription (Middle East AI News). The report says this beats several open and proprietary offline models, without naming them; Mistral's own paid Arabic model scores 7.91%.",
+  "caveats": "Figures come from the developers and are benchmark results; the test sets and rival models are not named. No users or uses by Darija speakers are reported yet, and nothing is measured for people who rely on captions or transcription.",
+  "in_detail": "The 4.4-billion-parameter streaming model is fine-tuned from Voxtral Mini 4B Realtime and released under the Apache 2.0 licence on Hugging Face, with an in-browser version that runs on the device. It covers Darija, other Arabic dialects and Modern Standard Arabic.",
+  "sources": [
+    {
+      "title": "Mistral releases open Arabic speech model (Middle East AI News)",
+      "url": "https://www.middleeastainews.com/p/mistral-releases-open-arabic-speech",
+      "kind": "independent"
+    }
+  ]
+}

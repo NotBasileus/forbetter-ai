@@ -1,0 +1,38 @@
+{
+  "id": "2025-09-16-one-smart-spray-weed-science",
+  "date": "2025-09-16",
+  "added": "2026-12-19",
+  "title": "Camera sprayer matched broadcast weed control at lower cost: ONE SMART SPRAY",
+  "project": "one-smart-spray",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Herbicide cost about a third lower than broadcast spraying",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Kansas State University with the Universities of Nebraska and Wisconsin and BASF, published in Weed Science.",
+  "in_short": "In corn and soybean field trials in Kansas and Illinois, a sprayer used cameras to spray only where it saw weeds. At its recommended setting it controlled weeds about as well as spraying the whole field, at lower herbicide cost.",
+  "impact": "Per the Weed Science paper, at Seymour, Illinois, in 2023 corn herbicide costs were about US$188 per hectare for broadcast spraying against about US$128 to US$129 with the Efficacy and Savings settings. At Manhattan, Kansas, in 2023, savings averaged US$123 per hectare in soybean and US$43 in corn. Yields did not differ among programs or settings.",
+  "caveats": "Small-plot trials over 2022 and 2023 with a custom research unit using the commercial hardware. In one site-year two more aggressive settings left slightly more weedy area (4.43% and 5.47% against 1.75% for broadcast). BASF funded the work and one author is a BASF employee. Herbicide volume savings are not given as percentages.",
+  "in_detail": "Field experiments compared herbicide programs combining broadcast residual and spot-sprayed foliar herbicides across detection thresholds labelled Efficacy, Balanced and Savings, using a rear broadcast boom and front spot-spray boom on one machine. The Efficacy threshold generally did not differ from broadcast in weed control.",
+  "sources": [
+    {
+      "title": "Evaluating ONE SMART SPRAY for weed control in midwestern U.S. corn and soybean crops (Weed Science)",
+      "url": "https://www.cambridge.org/core/product/C0B0D75739107BFA439FB15465C69A27/core-reader",
+      "kind": "primary"
+    },
+    {
+      "title": "Smart sprayer study confirms AI's cost-cutting capabilities (Weed Science Society of America)",
+      "url": "https://wssa.net/2026/01/smart-sprayer-study-confirms-ais-cost-cutting-capabilities/",
+      "kind": "primary"
+    }
+  ]
+}

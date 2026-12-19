@@ -1,0 +1,38 @@
+{
+  "id": "2021-05-04-maricopa-notraffic-anthem-pilot",
+  "date": "2021-05-04",
+  "added": "2026-12-19",
+  "title": "AI signal control halved average delay at one Arizona intersection in a week: NoTraffic",
+  "project": "maricopa-county-notraffic-pilot",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Average delay cut from 29.5 to 13.65 seconds",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "NoTraffic, testing its system at a Maricopa County intersection near Anthem, Arizona, reported by Design News.",
+  "in_short": "In a one-week field test at one Arizona intersection, AI-controlled traffic lights cut drivers' average wait by about half. Pedestrians waited a little less.",
+  "impact": "In NoTraffic's validation study, average intersection delay fell from 29.50 to 13.65 seconds, cross-traffic delay from 26.83 to 12.38 seconds, and pedestrian waits from 42.21 to 33.06 seconds. The company estimated 322 hours of vehicle delay saved in the week; its countywide savings figures are projections (Design News).",
+  "caveats": "One intersection and one week of operation, measured by the company itself, so chance or unusual traffic could explain part of it. The countywide time, money and emissions figures are extrapolations, not measurements. Safety and crashes were not measured.",
+  "in_detail": "NoTraffic's AI optimization engine takes camera data at the intersection, adjusts timing through the existing signal controller and links to a central management system over LTE. The study compared delay before and after the system took over. A US DOT ITS summary in 2025 notes that methodology details were limited.",
+  "sources": [
+    {
+      "title": "Time wasted at traffic lights is astounding. You could get some of it back (Design News)",
+      "url": "https://www.designnews.com/automation/time-wasted-at-traffic-lights-is-astounding-you-could-get-some-of-it-back",
+      "kind": "independent"
+    },
+    {
+      "title": "AI-driven adaptive signal control pilot in Maricopa County cut vehicle delay (US DOT ITS Deployment Evaluation)",
+      "url": "https://www.itskrs.its.dot.gov/2025-b02021",
+      "kind": "independent"
+    }
+  ]
+}

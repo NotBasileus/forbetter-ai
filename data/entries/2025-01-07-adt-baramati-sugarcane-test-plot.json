@@ -1,0 +1,38 @@
+{
+  "id": "2025-01-07-adt-baramati-sugarcane-test-plot",
+  "date": "2025-01-07",
+  "added": "2026-12-19",
+  "title": "AI-guided sugarcane test plot grew heavier cane, trust says: ADT Baramati",
+  "project": "adt-baramati-ai-sugarcane",
+  "category": "food-water",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Stalks 30-40% heavier than conventional cane, trust reports",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The Agricultural Development Trust (ADT) Baramati in Maharashtra, India, with Microsoft.",
+  "in_short": "On a test plot in western India, sugarcane was grown with daily AI advice on water, fertiliser and pests. The farm trust says it gave heavier cane and more sugar, and it then began testing the advice with farmers.",
+  "impact": "Per Microsoft's January 2025 report, ADT Baramati's AI-guided test plot gave stalks weighing 30 to 40% more at harvest and 20% more sucrose, used less water and fertiliser, and finished in 12 months instead of 18. About 20,000 farmers signed up; 1,000 were chosen for a first trial and a cohort of 200 began planting one-acre plots in mid-2024.",
+  "caveats": "Figures come from the trust and Microsoft, which do not describe the comparison plot or how yields were measured, or quantify water and fertiliser savings. Local news in March 2025 and 2026 reports give higher figures, up to doubled yields; they conflict, so this entry uses the lowest. One plot; farmer cohort results were not yet reported. The project was unveiled in January 2024, so the result may have been public earlier.",
+  "in_detail": "The system combines weather stations, soil sensors, satellite and drone data through Microsoft's open-source FarmVibes.ai, and uses Azure OpenAI to turn the analysis into daily phone alerts and a chat feature, reviewed by agronomists before sending. Agronomists edited 10 to 20% of recommendations over six months. The reported gains are from a single demonstration plot against an unstated conventional baseline.",
+  "sources": [
+    {
+      "title": "Chasing peak sugar: India's sugar cane farmers use AI to predict weather, fight pests and optimize harvests (Microsoft Source Asia)",
+      "url": "https://news.microsoft.com/source/asia/features/chasing-peak-sugar-indias-sugar-cane-farmers-use-ai-to-predict-weather-fight-pests-and-optimize-harvests/",
+      "kind": "primary"
+    },
+    {
+      "title": "India's first AI-driven sugarcane farming experiment succeeds in Baramati (Punekar News)",
+      "url": "https://www.punekarnews.in/pune-indias-first-ai-driven-sugarcane-farming-experiment-succeeds-in-baramati/",
+      "kind": "independent"
+    }
+  ]
+}

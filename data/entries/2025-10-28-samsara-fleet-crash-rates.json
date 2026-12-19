@@ -1,0 +1,40 @@
+{
+  "id": "2025-10-28-samsara-fleet-crash-rates",
+  "date": "2025-10-28",
+  "added": "2026-12-18",
+  "title": "Fleets using AI dash cams report crash rates down 35 to 40%: Samsara",
+  "project": "samsara-ai-dash-cams",
+  "category": "safety",
+  "regions": [
+    "North America",
+    "United Kingdom",
+    "Europe",
+    "Mexico"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "moderate",
+  "significance_reason": "Typical customer crash rate down 35 to 40% over 30 months",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Samsara, a fleet technology company, analysing data from its own customer fleets.",
+  "in_short": "Commercial fleets using AI dash cameras that alert drivers to phone use, drowsiness and other risks saw crash rates fall over their first two and a half years, the company reports. Phone use at the wheel nearly disappeared in larger fleets.",
+  "impact": "Across more than 2,600 fleets, typical customers saw an aggregate crash reduction of 35 to 40% over 30 months; fleets with 175 or more vehicles using the full AI safety set saw 73%. In those larger fleets, harsh events fell 69% and mobile phone use 96% at 30 months (on Samsara's own release).",
+  "caveats": "Company figures from its own customers, with no comparison fleets; the release does not define the baseline or how crash rates were calculated. Fleets that stay customers for 30 months may differ from those that leave. Results varied by region. The AI, alerts and human coaching are counted together.",
+  "in_detail": "This benchmarking analysis tracked anonymised, aggregated data over customers' first 30 months on the platform in North America, the UK, Western Europe and Mexico. Dual-facing cameras detect in-cab behaviours and trigger alerts and coaching. Fleets with both inward and outward cameras saw crash-rate reductions about twice those with front-facing cameras alone.",
+  "sources": [
+    {
+      "title": "New Samsara Safety Report shows AI-enabled fleets reduce crash rates by nearly 75% over 30 months (Samsara)",
+      "url": "https://www.samsara.com/company/news/press-releases/fleet-safety-report",
+      "kind": "primary"
+    },
+    {
+      "title": "AI safety solutions see 73% reduction in crash rates, Samsara report (FreightWaves)",
+      "url": "https://www.freightwaves.com/?p=567390",
+      "kind": "independent"
+    }
+  ]
+}

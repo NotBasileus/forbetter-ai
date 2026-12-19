@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-14-nber-teacher-ai-test-scores",
+  "date": "2026-12-14",
+  "added": "2026-12-18",
+  "title": "Districts that bought AI tools for teachers saw small test score gains: NBER study",
+  "project": "teacher-ai-platforms-us",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "0.066 SD gain after two years, under the 0.1 SD mark",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Economists from the University of Chicago, the University of Texas at Austin and the University of Rochester, studying six commercial teacher AI platforms.",
+  "in_short": "US school districts that bought AI tools to help teachers prepare lessons saw a small rise in maths and reading scores two years later, compared with districts that did not. The tools cost a few dollars per student.",
+  "impact": "Across 4,243 schools in 36 states, adoption raised maths and reading achievement by 0.066 standard deviations two years on, and by 0.136 in middle schools (NBER abstract). Gains were as large in low-income, lower-achieving schools (Hechinger Report).",
+  "caveats": "Districts chose to buy, and adopters were wealthier and higher-achieving, so the study shows association adjusted by statistics, not a randomized effect. Training and other changes came with the tools and are not separated. The middle-school figure is a subgroup. Not yet peer reviewed.",
+  "in_detail": "The working paper links procurement records to school-level test results and uses a staggered difference-in-differences design across more than 350 adopting districts. A principal survey and platform logs show more teacher AI use and more differentiated or small-group instruction after adoption; schools with more of both gained more.",
+  "sources": [
+    {
+      "title": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence (NBER Working Paper 36146)",
+      "url": "https://www.nber.org/papers/w36146",
+      "kind": "primary"
+    },
+    {
+      "title": "Proof Points: AI chatbots for teachers (The Hechinger Report)",
+      "url": "https://hechingerreport.org/proof-points-ai-chatbots-teachers/",
+      "kind": "independent"
+    }
+  ]
+}

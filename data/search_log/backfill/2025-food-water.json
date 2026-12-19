@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule",
+ "searches": [
+  {
+   "id": "bf-2025-food-water-1",
+   "query": "AI agriculture farmers yields results October 2025 study pest disease advisory",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-food-water-2",
+   "query": "AI water utility leak detection November 2025 results litres saved",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-food-water-3",
+   "query": "AI irrigation OR fisheries OR crop insurance December 2025 pilot results water saved farmers income",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Malawi is taking AI technology to small-scale farmers (AP)",
+   "url": "https://www.yahoo.com/news/articles/malawi-taking-ai-technology-small-044111059.html",
+   "date": "2025-09-12",
+   "outcome": "entry",
+   "entry_id": "2025-09-12-ulangizi-malawi-farmer-chatbot",
+   "found_by": [
+    "lead"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Leak detection technology saves Hailey (Oldcastle Infrastructure)",
+   "url": "https://oldcastleinfrastructure.com/study/leak-detection-technology-saves-hailey/",
+   "date": "2025-11-18",
+   "outcome": "entry",
+   "entry_id": "2025-11-18-civilsense-hailey-leaks",
+   "found_by": [
+    "bf-2025-food-water-2"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Meet PaddyMitra, an AI extension agent (Rice Today, IRRI)",
+   "url": "https://ricetoday.irri.org/meet-paddymitra-an-ai-extension-agent/",
+   "date": "2026-05-25",
+   "outcome": "entry",
+   "entry_id": "2026-05-25-paddymitra-odisha-rice-yields",
+   "found_by": [
+    "bf-2025-food-water-1"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "IRRI: AI and digital tools drive gains in climate resilience in Philippine rice landscapes",
+   "url": "https://www.irri.org/news-and-events/news/ai-and-digital-tools-drive-gains-climate-resilience-philippine-rice-landscapes",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; check date and figures.",
+   "found_by": [
+    "bf-2025-food-water-3"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Northumbrian Water trials AI sensors that listen for underground leaks",
+   "url": "https://smartwatermagazine.com/news/smart-water-magazine/northumbrian-water-trials-ai-sensors-listen-underground-leaks",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; check date and results.",
+   "found_by": [
+    "bf-2025-food-water-2"
+   ],
+   "category": "food-water"
+  }
+ ]
+}

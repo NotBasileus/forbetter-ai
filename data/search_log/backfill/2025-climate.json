@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule",
+ "searches": [
+  {
+   "id": "bf-2025-climate-1",
+   "query": "CARB methane satellite program November 2025 leaks detected repaired Carbon Mapper AI",
+   "results": 18
+  },
+  {
+   "id": "bf-2025-climate-2",
+   "query": "AI methane OR emissions detection results November 2025 COP30 satellite leaks measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-climate-3",
+   "query": "AI building energy emissions cut study October 2025 results percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-climate-4",
+   "query": "AI climate December 2025 deployed results tonnes CO2 avoided measured",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "California's methane satellite helps stop 10 large leaks (CARB)",
+   "url": "https://content.govdelivery.com/accounts/CARB/bulletins/3fae5fc",
+   "date": "2025-11-13",
+   "outcome": "skipped",
+   "reason": "The release names satellite sensors and Carbon Mapper analysis but no AI or machine learning.",
+   "found_by": [
+    "bf-2025-climate-1"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Artificial intelligence for methane detection: from continuous monitoring to verified mitigation (arXiv 2511.21777)",
+   "url": "https://arxiv.org/abs/2511.21777v1",
+   "date": "2025-11-26",
+   "outcome": "entry",
+   "entry_id": "2025-11-26-unep-mars-s2l-preprint",
+   "found_by": [
+    "bf-2025-climate-2"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Schneider Electric: AI-enabled building management can cut energy use up to 22% (Facilities Dive)",
+   "url": "https://www.facilitiesdive.com/news/adding-ai-to-building-management-systems-can-cut-energy-use-by-22-schneid/831621/",
+   "date": "2026-09",
+   "outcome": "on-site",
+   "reason": "Modelled Schneider white paper from September 2026; already covered by 2026-09-23-schneider-ai-bms-simulation.",
+   "found_by": [
+    "bf-2025-climate-3"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Recent COP hosts Brazil and Azerbaijan linked to super-emitting methane plumes (Climate Home News)",
+   "url": "https://www.climatechangenews.com/2025/12/19/cop30-brazil-azerbaijan-methane-cop29-emissions-oil-gas-fossil-fuels/",
+   "date": "2025-12-19",
+   "outcome": "skipped",
+   "reason": "Not opened; a report of where plumes were seen, with no AI result evident in the listing.",
+   "found_by": [
+    "bf-2025-climate-2"
+   ],
+   "category": "climate"
+  }
+ ]
+}

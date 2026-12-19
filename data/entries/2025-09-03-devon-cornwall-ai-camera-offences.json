@@ -1,0 +1,43 @@
+{
+  "id": "2025-09-03-devon-cornwall-ai-camera-offences",
+  "date": "2025-09-03",
+  "added": "2026-12-18",
+  "title": "Seatbelt and phone offences fall at AI camera sites: Devon and Cornwall",
+  "project": "acusensus-devon-cornwall",
+  "category": "safety",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Detected offences at camera sites fell by a third to four fifths",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Acusensus, which makes the cameras, with Devon and Cornwall Police and the Vision Zero South West road safety partnership.",
+  "in_short": "At roadside sites watched by AI cameras that spot drivers on their phones or without seatbelts, far fewer such drivers were caught over time. The figures measure what the cameras detect, not crashes.",
+  "impact": "Acusensus data showed seatbelt detections down 50% and phone detections down 33% across three locations during August 2024 (Highways magazine). The company later reported 83% fewer seatbelt offences and 80% fewer phone offences across three sites since 2023. The cameras detected 10,000 offences in a year (Road Safety GB).",
+  "caveats": "Figures come from the camera maker, with no comparison sites and no published counts or method. Drivers may change behaviour only where cameras are known to be. An audit in Victoria, Australia found detection rates fell while surveyed phone use did not. No link to crashes was shown.",
+  "in_detail": "Acusensus Heads-Up cameras use AI to flag suspected offences in passing vehicles, and at least two human reviewers check each one before enforcement. The year-on-year comparison includes the A38 at Landrake, monitored in 2023, 2024 and 2025. The project was delivered with AECOM.",
+  "sources": [
+    {
+      "title": "Devon and Cornwall AI camera results (Acusensus)",
+      "url": "https://www.acusensus.com/?p=1771",
+      "kind": "primary"
+    },
+    {
+      "title": "AI cameras drive better behaviour, new data suggests (Highways magazine)",
+      "url": "https://www.highwaysmagazine.co.uk/AI-cameras-drive-better-behaviour-new-data-suggests/14773",
+      "kind": "independent"
+    },
+    {
+      "title": "AI cameras have positive effect on road safety in Devon and Cornwall (Road Safety GB)",
+      "url": "https://roadsafetygb.org.uk/news/ai-cameras-have-positive-effect-on-road-safety-in-devon-cornwall/",
+      "kind": "independent"
+    }
+  ]
+}

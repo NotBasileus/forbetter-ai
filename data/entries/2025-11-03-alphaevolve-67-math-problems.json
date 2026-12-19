@@ -1,0 +1,38 @@
+{
+  "id": "2025-11-03-alphaevolve-67-math-problems",
+  "date": "2025-11-03",
+  "added": "2026-12-18",
+  "title": "AI coding agent matches most known results on 67 math problems, beats several: AlphaEvolve",
+  "project": "alphaevolve",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Improvements on known results, with no count or size given",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google DeepMind researchers with mathematicians Terence Tao and Javier Gómez-Serrano.",
+  "in_short": "Mathematicians used Google DeepMind's AI coding agent to search for better constructions on 67 problems. It matched the best known answers in most and improved on them in several, in a preprint.",
+  "impact": "On 67 problems in analysis, combinatorics, geometry and number theory, AlphaEvolve rediscovered the best known solutions in most cases and improved on known results in several (arXiv abstract; no exact counts given). In some cases it turned results for finitely many inputs into a formula for all inputs.",
+  "caveats": "A preprint whose authors include the system's builders, so self-reported. The abstract gives no counts of improvements and coverage describes some as small refinements. Proof checks were done by other AI systems and the co-authors, not yet by outside reviewers.",
+  "in_detail": "AlphaEvolve runs an iterative loop in which a language model writes candidate programs and an automated evaluator scores the constructions they produce. The authors combined it with Gemini Deep Think and AlphaProof for proofs; one example, a new construction for the finite field Kakeya problem, was proved by Deep Think and formalised in Lean by AlphaProof (Decrypt).",
+  "sources": [
+    {
+      "title": "Mathematical exploration and discovery at scale (arXiv 2511.02864)",
+      "url": "https://arxiv.org/abs/2511.02864",
+      "kind": "primary"
+    },
+    {
+      "title": "Google DeepMind AlphaEvolve finds new paths on unsolved math problems (Decrypt)",
+      "url": "https://decrypt.co/347586/google-deepmind-alphaevolve-ai-new-paths-unsolved-math-problems",
+      "kind": "independent"
+    }
+  ]
+}

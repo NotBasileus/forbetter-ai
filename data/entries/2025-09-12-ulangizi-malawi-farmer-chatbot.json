@@ -1,0 +1,33 @@
+{
+  "id": "2025-09-12-ulangizi-malawi-farmer-chatbot",
+  "date": "2025-09-12",
+  "added": "2026-12-18",
+  "title": "Malawi farmers use a WhatsApp AI chatbot for crop advice: Ulangizi",
+  "project": "ulangizi",
+  "category": "food-water",
+  "regions": [
+    "Malawi"
+  ],
+  "org_types": [
+    "nonprofit",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "One farmer's account, with no figures to compare",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Opportunity International, a nonprofit, which built Ulangizi with investment from Malawi's government; reported by the Associated Press.",
+  "in_short": "Small farmers in Malawi ask a WhatsApp chatbot for farming advice by text, voice or photo, in their own language. One farmer who lost his maize to a cyclone says its advice to grow potatoes paid his children's school fees.",
+  "impact": "The AP spoke to farmers using the tool, which it says thousands use. One farmer, whose maize harvest fell from about 850 kg to 8 kg after Cyclone Freddy, said the chatbot suggested potatoes, which brought more than $800 in sales. No usage count or measured results were given.",
+  "caveats": "One farmer's account in a news report, not a study. A farmer support agent said poor connectivity can make answers slow to load, and few farmers have smartphones or can read. An expert warned that wrong advice could damage harvests. No accuracy checks were reported.",
+  "in_detail": "Ulangizi runs on WhatsApp and answers typed or spoken questions in Chichewa and English, with text or audio replies, and can identify crop diseases from photos. Its advice is set to match Malawi's agriculture ministry guidance. Farmer support agents use it with village groups.",
+  "sources": [
+    {
+      "title": "Malawi is taking AI technology to small-scale farmers (Associated Press, via Yahoo News)",
+      "url": "https://www.yahoo.com/news/articles/malawi-taking-ai-technology-small-044111059.html",
+      "kind": "independent"
+    }
+  ]
+}

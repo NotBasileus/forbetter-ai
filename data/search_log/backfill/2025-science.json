@@ -1,0 +1,114 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule",
+ "searches": [
+  {
+   "id": "bf-2025-science-1",
+   "query": "AI scientific discovery October 2025 results new materials OR mathematics OR physics verified",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-science-2",
+   "query": "AI materials discovery November 2025 synthesized new compound lab confirmed results",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-science-3",
+   "query": "AI scientist agent December 2025 discovery verified results paper Kosmos OR AlphaEvolve OR autonomous lab",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-science-4",
+   "query": "Kosmos AI scientist Edison Scientific FutureHouse launch November 2025",
+   "results": 19
+  },
+  {
+   "id": "bf-2025-science-5",
+   "query": "AlphaEvolve OR AI mathematics December 2025 new result verified by mathematicians",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Exact solution of the frustrated Potts model via AI bootstrapping (arXiv 2503.23758)",
+   "url": "https://arxiv.org/abs/2503.23758",
+   "date": "2025-03-31",
+   "outcome": "entry",
+   "entry_id": "2025-03-31-brookhaven-potts-ai-preprint",
+   "found_by": [
+    "bf-2025-science-1",
+    "lead"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Brookhaven physicist teams with AI to solve a decades-old physics maze (BNL)",
+   "url": "https://www.bnl.gov/newsroom/news.php?a=122742",
+   "date": "2026-01-05",
+   "outcome": "entry",
+   "entry_id": "2026-01-05-brookhaven-potts-physical-review-b",
+   "found_by": [
+    "bf-2025-science-1",
+    "lead"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Kosmos: An AI Scientist for Autonomous Discovery (arXiv 2511.02824)",
+   "url": "https://arxiv.org/abs/2511.02824",
+   "date": "2025-11-04",
+   "outcome": "entry",
+   "entry_id": "2025-11-04-kosmos-ai-scientist-preprint",
+   "found_by": [
+    "bf-2025-science-3",
+    "bf-2025-science-4"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Mathematical exploration and discovery at scale (arXiv 2511.02864)",
+   "url": "https://arxiv.org/abs/2511.02864",
+   "date": "2025-11-03",
+   "outcome": "entry",
+   "entry_id": "2025-11-03-alphaevolve-67-math-problems",
+   "found_by": [
+    "bf-2025-science-5"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "AI as a research partner: advancing theoretical computer science with AlphaEvolve (Google Research)",
+   "url": "https://research.google/blog/ai-as-a-research-partner-advancing-theoretical-computer-science-with-alphaevolve/",
+   "date": "2025",
+   "outcome": "lead",
+   "reason": "Not opened; check date and figures. Earlier AlphaEvolve results (May 2025) are also not on the site.",
+   "found_by": [
+    "bf-2025-science-5"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Cornell chemical clue leads custom AI model to new family of superconductors",
+   "url": "https://as.cornell.edu/news/chemical-clue-leads-custom-ai-model-new-family-superconductors",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; check date and whether the materials were made and measured.",
+   "found_by": [
+    "bf-2025-science-2"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "MIT tool makes generative AI models more likely to create breakthrough materials",
+   "url": "https://climate.mit.edu/posts/new-tool-makes-generative-ai-models-more-likely-create-breakthrough-materials",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; check date and lab results.",
+   "found_by": [
+    "bf-2025-science-2"
+   ],
+   "category": "science"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2025-07-25-chile-ips-unclaimed-pensions",
+  "date": "2025-07-25",
+  "added": "2026-12-18",
+  "title": "Unclaimed pensions cut from US$130M to US$17M with a predictive model: Chile IPS",
+  "project": "chile-ips-unclaimed-pgu",
+  "category": "public-services",
+  "regions": [
+    "Chile"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "moderate",
+  "significance_reason": "Unclaimed sum cut 87%, with no period given",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Chile's Instituto de Previsión Social (IPS), reported at a Finance Ministry seminar on AI in public services.",
+  "in_short": "Chile's pensions agency uses a predictive model to find older people not collecting their guaranteed pension and contact them. The amount left unclaimed fell to a small fraction of what it was.",
+  "impact": "IPS reported 1.2 million payments recovered and the unclaimed amount cut from US$130 million to US$17 million, an 87% fall. About 12,000 unclaimed payments are recovered a month on average (on the Finance Ministry page, in Spanish).",
+  "caveats": "Figures from the agency, given at a seminar, with no period for the totals. The model is part of a wider outreach process, and the AI's share of the gain is not separated. No independent check.",
+  "in_detail": "The IPS non-payment detection model predicts which beneficiaries of the Pensión Garantizada Universal are unlikely to collect, and the agency reaches out to them under its process for managing unclaimed payments. The figures were presented at a Finance Ministry event on AI success cases in the Chilean state.",
+  "sources": [
+    {
+      "title": "Mejoras en educación, salud y pensiones a partir de IA: los casos de éxito (Ministerio de Hacienda, in Spanish)",
+      "url": "https://www.hacienda.cl/noticias-y-eventos/noticias/mejoras-en-educacion-salud-y-pensiones-a-partir-de-ia-los-casos-de-exito",
+      "kind": "primary"
+    }
+  ]
+}

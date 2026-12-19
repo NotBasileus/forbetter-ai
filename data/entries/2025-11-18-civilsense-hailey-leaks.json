@@ -1,0 +1,33 @@
+{
+  "id": "2025-11-18-civilsense-hailey-leaks",
+  "date": "2025-11-18",
+  "added": "2026-12-18",
+  "title": "AI acoustic sensors find 22 hidden leaks in a small city water network: Hailey, Idaho",
+  "project": "civilsense-hailey",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Count of leaks found, with no measured water saving",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Oldcastle Infrastructure's CivilSense, with AI from FIDO Tech, for the City of Hailey, Idaho, advised by Clear Solutions Engineering.",
+  "in_short": "A small Idaho city that was losing over a quarter of its water used AI-analysed sound sensors to search its pipes. The survey found 22 leaks no one knew about and pinpointed five known ones.",
+  "impact": "Across 62 miles of pipes, the AI produced 220 possible leak sites and confirmed 22 new leaks (7 large, 6 medium, 4 small) plus 5 known leaks located and sized. Their losses were estimated at about 59.2 million gallons a year from standard values, not measured. The city's non-revenue water had been about 29% from 2019 to 2023 (vendor case study).",
+  "caveats": "A vendor case study. Water loss is an estimate from standard leak sizes, and no figure after repairs was given, so the saving is unmeasured. The page gives two different counts of survey sessions. The accuracy claim is not explained.",
+  "in_detail": "Sensors placed on the network recorded sound, which the AI compared with a library of over 2.3 million acoustic signatures to flag possible leaks. Redeployed sensors then gave correlation data that let it rule out false sites and locate and size the rest. An engineering adviser compared the service with two other leak detection offers before the city chose it.",
+  "sources": [
+    {
+      "title": "Leak detection technology saves Hailey (Oldcastle Infrastructure)",
+      "url": "https://oldcastleinfrastructure.com/study/leak-detection-technology-saves-hailey/",
+      "kind": "primary"
+    }
+  ]
+}

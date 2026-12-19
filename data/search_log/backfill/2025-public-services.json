@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule",
+ "searches": [
+  {
+   "id": "bf-2025-public-services-1",
+   "query": "AI government service December 2025 evaluation results benefits claims processing time citizens",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-public-services-2",
+   "query": "AI public sector chatbot November 2025 results calls handled wait times council OR ministry",
+   "results": 16
+  },
+  {
+   "id": "bf-2025-public-services-3",
+   "query": "AI tax OR welfare agency October 2025 audit report results errors fraud detected public",
+   "results": 19
+  }
+ ],
+ "items": [
+  {
+   "title": "Mejoras en educación, salud y pensiones a partir de IA: los casos de éxito (Hacienda)",
+   "url": "https://www.hacienda.cl/noticias-y-eventos/noticias/mejoras-en-educacion-salud-y-pensiones-a-partir-de-ia-los-casos-de-exito",
+   "date": "2025-07-25",
+   "outcome": "entry",
+   "entry_id": "2025-07-25-chile-ips-unclaimed-pensions",
+   "found_by": [
+    "lead"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Coelemu school conflict prediction model (same Hacienda page)",
+   "url": "https://www.hacienda.cl/noticias-y-eventos/noticias/mejoras-en-educacion-salud-y-pensiones-a-partir-de-ia-los-casos-de-exito",
+   "date": "2025-07-25",
+   "outcome": "skipped",
+   "reason": "A one-line seminar claim of 60% fewer major conflicts, with no counts or period, and accuracy resting on four conflicts; treated as a bare assertion.",
+   "found_by": [
+    "lead"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Temuco municipal AI phone line (same Hacienda page)",
+   "url": "https://www.hacienda.cl/noticias-y-eventos/noticias/mejoras-en-educacion-salud-y-pensiones-a-partir-de-ia-los-casos-de-exito",
+   "date": "2025-07-25",
+   "outcome": "skipped",
+   "reason": "Only an expected call volume; no result.",
+   "found_by": [
+    "lead"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Evaluating Generative AI in Benefits Administration: A Demonstration Project (Stanford, CDLE)",
+   "url": "https://tobin.yale.edu/sites/default/files/2026-01/CDLE_AI_Jan13_2026.pdf",
+   "date": "2026-01-13",
+   "outcome": "entry",
+   "entry_id": "2026-01-13-colorado-ui-ai-questions-trial",
+   "found_by": [
+    "bf-2025-public-services-1"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "AI Answers: an enterprise-scale trial for Canada.ca (Canadian Digital Service)",
+   "url": "https://digital.canada.ca/2025/12/17/ai-answers-enterprise-scale-trial-for-canada.ca/",
+   "date": "2025-12-17",
+   "outcome": "entry",
+   "entry_id": "2025-12-17-canada-ai-answers-trial",
+   "found_by": [
+    "bf-2025-public-services-2"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Deloitte to partially refund Australian government after AI errors in a report (Fortune)",
+   "url": "https://fortune.com/2025/10/07/deloitte-ai-australia-government-report-hallucinations-technology-290000-refund/",
+   "date": "2025-10-07",
+   "outcome": "skipped",
+   "reason": "Not opened; errors in a consultancy report, not a result of an AI tool meant to help the public.",
+   "found_by": [
+    "bf-2025-public-services-3"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "NAO: Tackling benefit overpayments due to fraud and error",
+   "url": "https://www.nao.org.uk/reports/tackling-benefit-overpayments-due-to-fraud-and-error/",
+   "date": "2025-10-22",
+   "outcome": "skipped",
+   "reason": "Mentions data analytics with no figures for any AI tool. The linked July 2025 NAO report on data analytics is a lead for the Q3 2025 cell.",
+   "found_by": [
+    "bf-2025-public-services-3"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Westminster City Council AI resident service (Microsoft UK Stories)",
+   "url": "https://ukstories.microsoft.com/features/how-ai-is-helping-westminster-city-council-offer-better-service-to-residents/",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; vendor story. Check date and figures.",
+   "found_by": [
+    "bf-2025-public-services-2"
+   ],
+   "category": "public-services"
+  }
+ ]
+}

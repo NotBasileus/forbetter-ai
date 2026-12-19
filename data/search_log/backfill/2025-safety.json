@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-18",
+ "model": "claude-opus-5-5",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule",
+ "searches": [
+  {
+   "id": "bf-2025-safety-1",
+   "query": "Samsara safety report November 2025 73% crash rate reduction AI dash cams",
+   "results": 17
+  },
+  {
+   "id": "bf-2025-safety-2",
+   "query": "AI road safety camera results October 2025 crashes fell drivers caught",
+   "results": 17
+  },
+  {
+   "id": "bf-2025-safety-3",
+   "query": "Devon and Cornwall Police AI camera seatbelt 83 a day 14 a day mobile phone 50 to 10 Acusensus 2025",
+   "results": 16
+  },
+  {
+   "id": "bf-2025-safety-4",
+   "query": "AI fraud scam detection December 2025 results losses prevented bank",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "New Samsara Safety Report shows AI-enabled fleets reduce crash rates by nearly 75% over 30 months",
+   "url": "https://www.samsara.com/company/news/press-releases/fleet-safety-report",
+   "date": "2025-10-28",
+   "outcome": "entry",
+   "entry_id": "2025-10-28-samsara-fleet-crash-rates",
+   "found_by": [
+    "bf-2025-safety-1"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI cameras drive better behaviour, new data suggests (Highways magazine); Acusensus results",
+   "url": "https://www.highwaysmagazine.co.uk/AI-cameras-drive-better-behaviour-new-data-suggests/14773",
+   "date": "2025-09-03",
+   "outcome": "entry",
+   "entry_id": "2025-09-03-devon-cornwall-ai-camera-offences",
+   "found_by": [
+    "bf-2025-safety-2",
+    "bf-2025-safety-3"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Samsara safety report coverage (diginomica)",
+   "url": "https://diginomica.com/ai-emerging-key-safety-driver-commercial-fleets-cut-crash-rates-73",
+   "date": "2025-10",
+   "outcome": "on-site",
+   "reason": "Same result as 2025-10-28-samsara-fleet-crash-rates.",
+   "found_by": [
+    "bf-2025-safety-2"
+   ],
+   "category": "safety"
+  }
+ ]
+}

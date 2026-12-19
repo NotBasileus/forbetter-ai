@@ -1,0 +1,33 @@
+{
+  "id": "2025-09-29-san-jose-ai-pothole-detection",
+  "date": "2025-09-29",
+  "added": "2026-12-18",
+  "title": "AI on city vehicles spots potholes with 97% accuracy in a pilot: San José",
+  "project": "san-jose-ai-street-hazards",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Accuracy only, with no comparison to earlier methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The City of San José's IT and Transportation departments, with San José State University; phase two funded by the Toyota Mobility Foundation.",
+  "in_short": "San José put AI cameras on city vehicles to find potholes and dumped rubbish as they drive, instead of waiting for complaints. In the pilot the AI identified potholes accurately; whether repairs got faster was not reported.",
+  "impact": "The city reported 97% accuracy for potholes and 88% for trash and debris in phase one (on the city's release). No counts of detections or repairs and no repair times were given.",
+  "caveats": "City-reported accuracy with no stated test set or method, and no comparison with resident reports or inspections. No measure of faster repairs or safer streets. Pilot stage.",
+  "in_detail": "Cameras on city vehicles feed AI models that flag parking violations, illegal dumping, potholes and lived-in vehicles in real time. San José State University helped build a model for construction signs and cones. Phase two, funded with a $260,000 grant, adds bike lanes, sidewalks and street sweepers.",
+  "sources": [
+    {
+      "title": "San José AI road safety pilot data shows 97% accuracy (City of San José)",
+      "url": "https://www.sanjoseca.gov/Home/Components/News/News/6926/4699?npage=5",
+      "kind": "primary"
+    }
+  ]
+}

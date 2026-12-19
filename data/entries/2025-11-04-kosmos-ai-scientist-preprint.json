@@ -1,0 +1,38 @@
+{
+  "id": "2025-11-04-kosmos-ai-scientist-preprint",
+  "date": "2025-11-04",
+  "added": "2026-12-18",
+  "title": "AI scientist agent writes reports judged 79% accurate by outside scientists: Kosmos",
+  "project": "kosmos-ai-scientist",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy of report statements, with no comparison to other methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Edison Scientific, a commercial spinout of the nonprofit FutureHouse, in a preprint with outside collaborators.",
+  "in_short": "An AI system that analyses data and reads research papers for hours at a time produced scientific reports that outside scientists judged mostly accurate. Its makers highlight seven findings, four of them new, in fields from metabolism to materials.",
+  "impact": "Independent scientists judged 79.4% of statements in Kosmos reports accurate. Each run averaged 42,000 lines of code and 1,500 papers read. Of seven highlighted discoveries, three reproduced findings the system had not seen and four were new contributions. Collaborators estimated one 20-cycle run equalled about six months of their own work (arXiv abstract).",
+  "caveats": "A preprint by the builders, not peer reviewed. About one in five statements was judged wrong. The four new findings have not been independently confirmed. The six-month figure is collaborators' estimate, not a measured comparison. Released for paid use the next day.",
+  "in_detail": "Kosmos runs for up to 12 hours, coordinating a data analysis agent and a literature search agent through a shared structured world model across about 200 agent rollouts. The number of findings judged valuable rose roughly in line with the number of cycles, tested up to 20. Fields covered include metabolomics, materials science, neuroscience and statistical genetics.",
+  "sources": [
+    {
+      "title": "Kosmos: An AI Scientist for Autonomous Discovery (arXiv 2511.02824)",
+      "url": "https://arxiv.org/abs/2511.02824",
+      "kind": "primary"
+    },
+    {
+      "title": "Announcing Kosmos (Edison Scientific)",
+      "url": "https://edisonscientific.com/news/announcing-kosmos",
+      "kind": "primary"
+    }
+  ]
+}

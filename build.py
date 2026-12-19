@@ -468,17 +468,19 @@ def build_entry_page(site, tax, e, entries, projects):
     return page(site, f'{e["title"]} | {site["name"]}', body, root=root, description=e["in_short"])
 
 
-def build_about(site, tax):
+def build_about(site, tax, entries):
     def table(key, head):
         rows = "".join(f'<tr><td>{esc(x["name"])}</td><td>{esc(x["meaning"])}</td></tr>' for x in tax[key])
         return f'<div class="scroll"><table class="key"><thead><tr><th>{head}</th><th>Meaning</th></tr></thead><tbody>{rows}</tbody></table></div>'
 
     cats = "".join(f'<tr><td>{esc(c["name"])}</td><td>{esc(c["covers"])}</td></tr>' for c in tax["categories"])
+    first = min((e["date"] for e in entries), default=None)
+    since = f' since {dt.date.fromisoformat(first).strftime("%B %Y")}' if first else ""
     repo = site.get("repo_url")
     report = (f' To report a mistake, <a href="{esc(repo)}/issues">open an issue on GitHub</a>.' if repo else "")
     body = f"""<main id="main" class="band prose">
 <h1>How it works</h1>
-<p class="lede">Each entry is one result from AI since January 2020: what happened, who did it, what changed, and how far to trust it, with links to the sources.</p>
+<p class="lede">Each entry is one result from AI{since}: what happened, who did it, what changed, and how far to trust it, with links to the sources.</p>
 
 <h2>What gets in</h2>
 <p>Anything publicly reported where AI played a named part and produced a concrete result: a figure, an outcome, a count of things done, or the account of the people it is for. Sources can be papers, preprints, news, blogs or an organization's own pages. There is no bar for prestige or strength of evidence; weak evidence shows in the ratings instead. When AI is one part of a larger program, the entry credits the program and says so.</p>
@@ -679,7 +681,7 @@ def main():
     shutil.copytree(STATIC, out / "static")
 
     (out / "index.html").write_text(build_index(site, tax, entries, projects), encoding="utf-8")
-    (out / "about.html").write_text(build_about(site, tax), encoding="utf-8")
+    (out / "about.html").write_text(build_about(site, tax, entries), encoding="utf-8")
     (out / "archive.html").write_text(build_archive(site, tax, entries, projects), encoding="utf-8")
     (out / "404.html").write_text(build_404(site), encoding="utf-8")
     (out / "follow.html").write_text(build_follow(site), encoding="utf-8")

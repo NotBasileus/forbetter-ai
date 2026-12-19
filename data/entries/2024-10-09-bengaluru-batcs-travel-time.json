@@ -1,0 +1,32 @@
+{
+  "id": "2024-10-09-bengaluru-batcs-travel-time",
+  "date": "2024-10-09",
+  "added": "2026-12-19",
+  "title": "AI-timed signals cut travel time a third at one junction, police say: Bengaluru",
+  "project": "bengaluru-adaptive-traffic-control",
+  "category": "cities",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "One junction's 33% cut, with no baseline or method",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Bengaluru Traffic Police, using an adaptive control system developed by C-DAC.",
+  "in_short": "Bengaluru has fitted 60 junctions with camera-fed signals that adjust their timing to traffic. Police say travel time through one busy junction fell by a third.",
+  "impact": "Travel time fell 33% after the new signals went in at Hudson Circle, according to a joint police commissioner. The system ran in automatic mode 90% of the time across 60 junctions (Deccan Herald).",
+  "caveats": "A single junction's figure from the police running the system, with no baseline or method; other junctions were not reported. The page calls the signals AI-based without describing the AI's role in detail.",
+  "in_detail": "The Bengaluru Adaptive Traffic Control System uses camera sensors to monitor traffic and C-DAC's Composite Signal Control Strategy to set signal phases. The city planned 165 junctions by January and 250 of its 500 signals by March 2025.",
+  "sources": [
+    {
+      "title": "AI traffic system cuts travel time by a third at key junctions in Bengaluru (Deccan Herald)",
+      "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fai-traffic-system-cuts-travel-time-by-a-third-at-key-junctions-in-bengaluru-2-3226394",
+      "kind": "independent"
+    }
+  ]
+}

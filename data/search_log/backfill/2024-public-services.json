@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-19",
+ "model": "claude-opus-5-5",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2024-public-services-1",
+   "query": "government AI tool evaluation results October 2024 public services time saved caseworkers",
+   "results": 19
+  },
+  {
+   "id": "bf-2024-public-services-2",
+   "query": "AI chatbot public service pilot results December 2024 citizens benefits applications measured",
+   "results": 17
+  },
+  {
+   "id": "bf-2024-public-services-3",
+   "query": "\"2024\" AI translation OR transcription court OR council OR 311 results pilot November 2024 accuracy minutes saved",
+   "results": 18
+  }
+ ],
+ "items": [
+  {
+   "title": "Evaluation of whole-of-government trial of generative AI now available (DTA)",
+   "url": "https://www.dta.gov.au/blogs/evaluation-whole-government-trial-generative-ai-now-available",
+   "date": "2024-10-23",
+   "outcome": "entry",
+   "entry_id": "2024-10-23-australian-government-copilot-trial",
+   "found_by": [
+    "bf-2024-public-services-1"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "An evaluation of DWP's Microsoft 365 Copilot trial",
+   "url": "https://www.gov.uk/government/publications/an-evaluation-of-dwps-microsoft-copilot-365-trial/an-evaluation-of-dwps-microsoft-365-copilot-trial",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-01-29-dwp-copilot-evaluation.",
+   "found_by": [
+    "bf-2024-public-services-1"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Microsoft 365 Copilot experiment: cross-government findings report",
+   "url": "https://www.gov.uk/government/publications/microsoft-365-copilot-experiment-cross-government-findings-report/microsoft-365-copilot-experiment-cross-government-findings-report-html",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-06-02-uk-civil-service-copilot-experiment.",
+   "found_by": [
+    "bf-2024-public-services-1"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "The findings of our first generative AI experiment: GOV.UK Chat",
+   "url": "https://insidegovuk.blog.gov.uk/2024/01/18/the-findings-of-our-first-generative-ai-experiment-gov-uk-chat/",
+   "date": "2024-01-18",
+   "outcome": "lead",
+   "reason": "January 2024; left for the Q1 2024 window.",
+   "found_by": [
+    "bf-2024-public-services-2"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "5 things we learned testing GOV.UK Chat",
+   "url": "https://insidegovuk.blog.gov.uk/2026/03/16/5-things-we-learned-testing-gov-uk-chat-an-ai-assistant-for-government",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-03-16-govuk-chat-pilot-findings.",
+   "found_by": [
+    "bf-2024-public-services-2"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "San Jose tests AI translation tool to improve access to public meetings",
+   "url": "https://planetizen.com/news/2024/05/129167-san-jose-tests-ai-translation-tool-improve-access-public-meetings",
+   "date": "2024-05-01",
+   "outcome": "lead",
+   "reason": "May 2024; left for the Q2 2024 window.",
+   "found_by": [
+    "bf-2024-public-services-3"
+   ],
+   "category": "public-services"
+  }
+ ]
+}

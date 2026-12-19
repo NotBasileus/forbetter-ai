@@ -1,0 +1,33 @@
+{
+  "id": "2024-10-23-australian-government-copilot-trial",
+  "date": "2024-10-23",
+  "added": "2026-12-19",
+  "title": "Public servants report an hour a day saved on admin: Australian Government Copilot trial",
+  "project": "australian-government-copilot-trial",
+  "category": "public-services",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Self-reported time saved, with no comparison group or baseline",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Australia's Digital Transformation Agency, with more than 60 government agencies using Microsoft 365 Copilot.",
+  "in_short": "In a six-month trial, Australian public servants given an AI assistant said it saved them time on notes and admin. Some said checking its output took extra time.",
+  "impact": "Per the Digital Transformation Agency, over 7,600 staff in more than 60 agencies used the tool from January to June 2024. Participants reported saving about an hour a day on note-taking and admin, and 69% felt tasks were finished faster. 61% felt it improved the quality of their work.",
+  "caveats": "All figures are staff perceptions from the agency coordinating the trial, with no comparison group and no timed measure. Some staff said reviewing generated content took extra time, and the agency said highly technical work needs tailored tools. No effect on the service the public received was measured.",
+  "in_detail": "A whole-of-government trial gave Microsoft 365 Copilot licences to staff across the Australian Public Service for six months. The evaluation drew on participant surveys and feedback, reporting satisfaction, perceived speed and quality, and estimated time saved. It reported that training breadth was linked to confidence in using the tool.",
+  "sources": [
+    {
+      "title": "Evaluation of whole-of-government trial of generative AI now available (Digital Transformation Agency)",
+      "url": "https://www.dta.gov.au/blogs/evaluation-whole-government-trial-generative-ai-now-available",
+      "kind": "primary"
+    }
+  ]
+}

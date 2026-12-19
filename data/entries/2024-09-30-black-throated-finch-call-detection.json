@@ -1,0 +1,37 @@
+{
+  "id": "2024-09-30-black-throated-finch-call-detection",
+  "date": "2024-09-30",
+  "added": "2026-12-19",
+  "title": "AI finds endangered finch calls in field recordings: JCU call recognisers",
+  "project": "jcu-finch-call-recognisers",
+  "category": "nature",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Matched ground surveys with about 250 times less listening",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "James Cook University researchers, using audio recorders in the Desert Uplands of Queensland.",
+  "in_short": "On past field recordings, an AI tool found an endangered finch where ground surveys had, so people checked a few hours of audio instead of listening to years of it.",
+  "impact": "Per the Wildlife Research paper, the black-throated finch recogniser confirmed both on-ground detections with little checking, and the double-barred finch recogniser confirmed all nine surveys with ground sightings plus four with none. On test data, the average area under the precision-recall curve was 0.82 and 0.87. Per the university, checking the top 200 detections per site over three years took about 8 hours, an almost 250-fold cut compared with listening to all the audio.",
+  "caveats": "Run on recordings already collected, not as live monitoring. The black-throated finch was found at only two locations, so the comparison rests on very few detections. Accuracy figures are for test data from the same area as the training data. The time saving is against listening to all the audio, not against ground surveys.",
+  "in_detail": "Convolutional neural network call recognisers for two finch species were trained and applied to three years of passive acoustic recordings. Detections were compared with on-ground surveys at the same sites, with human checks of top-ranked detections only. Published in Wildlife Research by the university team.",
+  "sources": [
+    {
+      "title": "Towards automated detection of the endangered southern black-throated finch (Wildlife Research)",
+      "url": "https://www.publish.csiro.au/wr/WR23151",
+      "kind": "primary"
+    },
+    {
+      "title": "AI helps track down elusive birds (James Cook University)",
+      "url": "https://jcu.edu.au/news/releases/2024/october/ai-helps-track-down-elusive-birds",
+      "kind": "primary"
+    }
+  ]
+}

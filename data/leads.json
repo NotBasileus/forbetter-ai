@@ -173,5 +173,75 @@
     "url": "https://research.a-star.edu.sg/articles/highlights/man-machine-team-up-boosts-solar-materials-search/",
     "category": "energy",
     "why": "Found by the Q1 2025 backfill; a 2024 result. Open the ACS Energy Letters abstract for the date and any efficiency figures."
+  },
+  {
+    "title": "AFB AccessWorld: blind Be My Eyes users rate Be My AI (98.7% of 76 positive, 2023 survey)",
+    "date": "2024",
+    "url": "https://afb.org/aw/fall2024/ai-usage-research",
+    "category": "accessibility",
+    "why": "Found by the Q4 2024 backfill; the Fall 2024 issue has no date. Find a dated copy or report of the survey (NRTC Access Technology in the Workplace Study)."
+  },
+  {
+    "title": "Boston Project Green Light first phase: stop-and-go traffic down over 50% at two intersections",
+    "date": "2024",
+    "url": "https://www.boston.gov/node/16218586",
+    "category": "cities",
+    "why": "Found by the Q4 2024 backfill; the city page is undated (partnership began February 2024, five months of analysis). Find the announcement date, add it, and set updates on 2025-05-22-boston-green-light-114-intersections."
+  },
+  {
+    "title": "C3 AI grid monitoring at a New York utility: 3.3 TWh voltage savings, 2,000 escalations avoided",
+    "date": "2026-04",
+    "url": "https://c3.ai/customers/utility-avoids-2k-incident-escalations-with-intelligent-grid-monitoring",
+    "category": "energy",
+    "why": "Found by the Q4 2024 backfill. Vendor case study with no date on the page; the PDF is named 26_0421. Confirm the date and whether the utility reports the figures."
+  },
+  {
+    "title": "VA SYD (Malmö) SIWA Leak Finder AI: non-revenue water down from 10% to 8% (Siemens case study)",
+    "date": "2024",
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:0c97a0f3-8a1e-451b-a76a-27cbf58ab59e/PICS-00214-0624-AI-Saving-Water-in-Sweden.pdf",
+    "category": "food-water",
+    "why": "Found by the Q4 2024 backfill. Undated vendor PDF; find a dated source (VA SYD or Siemens news) and check how much of the fall is credited to the AI."
+  },
+  {
+    "title": "Conservation AI real-time threat detection cameras (NVIDIA blog)",
+    "date": "2023-02-16",
+    "url": "https://blogs.nvidia.com/blog/conservation-ai-detects-threats-to-endangered-species/",
+    "category": "nature",
+    "why": "Found by the 2024 backfill outside its window. Reports 70+ cameras, 2 million images processed and a founder's claim of 4x faster inference than previous methods; check against the use-only and self-reported rules."
+  },
+  {
+    "title": "Global Fishing Watch AI map of hidden industrial activity at sea (Nature)",
+    "date": "2024-01-03",
+    "url": "https://globalfishingwatch.org/",
+    "category": "nature",
+    "why": "Found during Q4 2024 search; for the Q1 2024 window. Open the Nature paper or its press release."
+  },
+  {
+    "title": "GOV.UK Chat first generative AI experiment findings",
+    "date": "2024-01-18",
+    "url": "https://insidegovuk.blog.gov.uk/2024/01/18/the-findings-of-our-first-generative-ai-experiment-gov-uk-chat/",
+    "category": "public-services",
+    "why": "Found during the Q4 2024 search; for the Q1 2024 window. Project govuk-chat is on the site; this would be its earliest entry."
+  },
+  {
+    "title": "San Jose AI translation of public meetings",
+    "date": "2024-05",
+    "url": "https://planetizen.com/news/2024/05/129167-san-jose-tests-ai-translation-tool-improve-access-public-meetings",
+    "category": "public-services",
+    "why": "Found during the Q4 2024 search; for the Q2 2024 window. Check the city's release and the GovTech follow-up for measured figures."
+  },
+  {
+    "title": "FunSearch: new discoveries in mathematical sciences using LLMs (Google DeepMind, Nature)",
+    "date": "2023-12-14",
+    "url": "https://deepmind.google/discover/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models",
+    "category": "science",
+    "why": "Found by the 2024 backfill outside its window; for the 2023 science backfill. Check the long-open-problem rule (outside check needed for major)."
+  },
+  {
+    "title": "How artificial intelligence shapes science: evidence from AlphaFold (NBER working paper w35143)",
+    "date": "",
+    "url": "https://www.nber.org/papers/w35143",
+    "category": "science",
+    "why": "Found by the 2024 backfill; dated later than its window. Open the summary and check whether it measures AlphaFold's effect on research output."
   }
 ]

@@ -1,0 +1,33 @@
+{
+  "id": "2024-12-04-gencast-nature",
+  "date": "2024-12-04",
+  "added": "2026-12-19",
+  "title": "Peer review confirms AI ensemble beats physics ensemble on past weather: GenCast",
+  "project": "google-deepmind-gencast",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google DeepMind.",
+  "in_short": "The AI ensemble weather model reported in a 2023 preprint passed peer review, with almost the same lead over the leading physics-based forecasts. Its code and weights were released for others to use.",
+  "impact": "Per the Nature paper as described by Google DeepMind, GenCast trained on data to 2018 and tested on 2019 beat ENS on 97.2% of 1,320 targets, and on 99.8% at lead times beyond 36 hours. The preprint had given 97.4%. One 15-day ensemble took about 8 minutes on a single TPU v5, against hours on a supercomputer for ENS. It also did better on extreme heat, cold and high winds.",
+  "caveats": "Tested on one past year rather than in live forecasting. The page gives no figures for the tropical cyclone track gain. It still depends on physics-based models for training data and starting conditions. Not reported as used by any forecasting service.",
+  "in_detail": "The peer-reviewed version scores a 0.25 degree diffusion ensemble of 50 or more members against ECMWF ENS across 1,320 variable and lead-time combinations. It adds a proof-of-principle wind power test on aggregated wind farms and decision-value analyses. Published in Nature, with open code and weights.",
+  "sources": [
+    {
+      "title": "GenCast predicts weather and the risks of extreme conditions with state-of-the-art accuracy (Google DeepMind)",
+      "url": "https://deepmind.google/discover/blog/gencast-predicts-weather-and-the-risks-of-extreme-conditions-with-sota-accuracy/",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2023-12-25-gencast-ensemble-preprint"
+}

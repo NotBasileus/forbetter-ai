@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-19",
+ "model": "claude-opus-5-5",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2024-cities-1",
+   "query": "city AI traffic signals results October November 2024 delays reduced",
+   "results": 17
+  },
+  {
+   "id": "bf-2024-cities-2",
+   "query": "AI city services 311 OR permits OR waste collection results December 2024",
+   "results": 19
+  },
+  {
+   "id": "bf-2024-cities-3",
+   "query": "Google Project Green Light results 2024 cities stops reduced emissions intersections",
+   "results": 14
+  }
+ ],
+ "items": [
+  {
+   "title": "AI traffic system cuts travel time by a third at key junctions in Bengaluru (Deccan Herald)",
+   "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fai-traffic-system-cuts-travel-time-by-a-third-at-key-junctions-in-bengaluru-2-3226394",
+   "date": "2024-10-09",
+   "outcome": "entry",
+   "entry_id": "2024-10-09-bengaluru-batcs-travel-time",
+   "found_by": [
+    "bf-2024-cities-1"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "City of Boston partners with Google on traffic signal optimization",
+   "url": "https://www.boston.gov/node/16218586",
+   "date": "2024",
+   "outcome": "lead",
+   "reason": "First-phase Boston Green Light result (stop-and-go down over 50% at two intersections); page undated. Find the date, then add before the 2025-05-22 entry and link it with updates.",
+   "found_by": [
+    "bf-2024-cities-1",
+    "bf-2024-cities-3"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Kyle, Texas Agentforce city government (Salesforce)",
+   "url": "https://www.salesforce.com/news/stories/kyle-texas-agentforce-city-government/",
+   "date": "2025-08-25",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-08-25-kyle-texas-ai-service-requests.",
+   "found_by": [
+    "bf-2024-cities-2"
+   ],
+   "category": "cities"
+  }
+ ]
+}

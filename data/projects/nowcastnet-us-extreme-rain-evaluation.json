@@ -1,0 +1,6 @@
+{
+  "id": "nowcastnet-us-extreme-rain-evaluation",
+  "name": "NowcastNet US extreme rainfall evaluation",
+  "description": "A study testing the hybrid physics-AI NowcastNet model against the US HRRR weather model for short-range forecasts of extreme rain.",
+  "status": "active"
+}

@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-19",
+ "model": "claude-opus-5-5",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2024-education-1",
+   "query": "AI tutoring randomized trial results 2024 October November students learning",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-education-2",
+   "query": "Tutor CoPilot Stanford randomized trial results 2024 students mastery",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-education-3",
+   "query": "AI chatbot teachers lesson planning time saved study December 2024 OR EEF ChatGPT trial",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Tutor CoPilot: A Human-AI Approach for Scaling Real-Time Expertise (arXiv)",
+   "url": "https://arxiv.org/abs/2410.03017v1",
+   "date": "2024-10-03",
+   "outcome": "entry",
+   "entry_id": "2024-10-03-tutor-copilot-randomized-trial",
+   "found_by": [
+    "bf-2024-education-2"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Teachers using ChatGPT can cut lesson planning time by over 30 per cent (EEF)",
+   "url": "https://educationendowmentfoundation.org.uk/news/teachers-using-chatgpt-alongside-a-guide-to-support-them-to-use-it-effectively-can-cut-lesson-planning-time-by-over-30-per-cent",
+   "date": "2024-12-12",
+   "outcome": "entry",
+   "entry_id": "2024-12-12-eef-chatgpt-lesson-planning-trial",
+   "found_by": [
+    "bf-2024-education-3"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "AI tutoring can safely and effectively support students: exploratory RCT (arXiv 2512.23633)",
+   "url": "https://arxiv.org/pdf/2512.23633",
+   "date": "2025-12-29",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-12-29-eedi-learnlm-exploratory-rct.",
+   "found_by": [
+    "bf-2024-education-1"
+   ],
+   "category": "education"
+  }
+ ]
+}

@@ -129,6 +129,7 @@ If you find the status change first and the original result is not on the site, 
 ## Verification and sourcing
 
 - Open (fetch) the primary source and, when one exists, an independent report. A search snippet is not a source.
+- Start from the summary: the abstract, conclusions, results summary, press release or news article. Open the full paper or report only to find a figure, date or detail the entry needs and the summary lacks. This holds in every field.
 - Every number in `impact`, `in_detail` and `caveats` must appear on a page you opened. Drop any figure you cannot confirm.
 - If the only source for a figure is the organization that built or runs the project, `evidence` is `self-reported`.
 - When a result is published in more than one place, cite the earliest public date you can confirm to the day. If a source gives only a month, use the earliest exact date you confirmed elsewhere; failing that, the publication date of the article or page that reports it; only if no date at all can be found, the 1st of the month. Say in `caveats` and in the run's report that the result may be earlier.
@@ -137,7 +138,7 @@ If you find the status change first and the original result is not on the site, 
 - Write everything in your own words. No quotations longer than a short phrase, and at most one per entry.
 - Do not copy images, charts or long passages from sources.
 - Existing entries are revisited only when a run finds a source that conflicts with what an entry records, or to add an `updates` link as described under Dates and status changes. For a conflict, fix the entry and add a dated correction note.
-- For biology and chemistry design results (proteins, antibodies, RNA, drugs, enzymes, delivery systems), take figures from the abstract, results summary or press release; do not read the methods or supplementary material. Record only what was achieved and measured, never sequences, structures, synthesis steps or protocols.
+- Record only what was achieved and measured, never sequences, structures, synthesis steps or protocols.
 
 ## Writing style
 

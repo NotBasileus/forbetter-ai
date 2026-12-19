@@ -57,7 +57,7 @@ Decided 2026-12-18 after the 2026 backfill (now in `CLAUDE.md` and `prompts/back
 - Month windows: at least 3 searches per category plus lead rechecks.
 - Independence: any author from the builder or operator makes a result `self-reported`; the ALEKS entry was corrected to match.
 - Program credit: the AI must be central to the work measured; a small piece of a much larger result does not qualify (reworded "Credit the AI only with what the comparison isolates").
-- The four significance calls (Sanford cap, seagrass map, Xaira typical target, Ontario audit) stand. Biology design results stay as leads for now.
+- The four significance calls (Sanford cap, seagrass map, Xaira typical target, Ontario audit) stand. Biology design results stayed as leads until 2026-12-19 (see below).
 - Applied to existing entries: DeepMind Lean proofs, OpenAI Astra and OpenAI's October math release re-rated `major` to `moderate` with corrections. Entries that no longer qualify (WildObs, IRC SignpostChat, Vision Zero South West, Midland fleet, Oracle Opower) were deleted on the owner's instruction (the site is still being built; the never-delete rule applies once it is live). Their log items now read `skipped` with the reason.
 
 Decided 2026-12-19 after the Q4 2025 window (now in `CLAUDE.md` and the run prompts):
@@ -65,9 +65,13 @@ Decided 2026-12-19 after the Q4 2025 window (now in `CLAUDE.md` and the run prom
 - Journal peer review counts as the outside check for a claimed solution to a long-open problem.
 - When the outcomes that count point to different significance levels, rate the lower. PaddyMitra was corrected from `moderate` to `minor` on this basis.
 - When an earlier result is added after a later entry on the same project, the later entry's empty `updates` is set to it, with no correction note. Applied to UNEP MARS, DeepMind's cyclone Nature entry and Eedi's 2026 trial.
+- Sourcing is uniform across fields: start from abstracts, conclusions, summaries and articles, and open full papers or reports only for necessary missing data. The biology-specific rule was dropped; entries still never record sequences, structures, synthesis steps or protocols. Held biology leads (Anthropic's enzyme system, StriMap, SynthID Bio; Pinal and Helmholtz were already there) are in `data/leads.json` for normal handling.
 
 Rule gaps (cases no rule covers yet; each with the call made meanwhile):
-- **Biology and chemistry design results** stay as leads, not entries, until the owner decides how runs should handle them (risk of a model switch from reading such material).
+- None open.
+
+To revisit if safety filters trigger again:
+- **Biology and chemistry design material.** The model switch on 2026-12-18 most likely came from reading a lot of biology design material. If it happens again, consider a field-specific limit, such as abstracts and press releases only for protein, RNA, drug and enzyme design, or a separate run for those results.
 
 Questions for automating (raised 2026-12-18 while clearing the items above):
 - **Changing an id.** `CLAUDE.md` says never change an id, but `build.py` requires the id to start with the date, so a wrong date cannot be fixed without one. The owner decided (2026-12-18) that the id follows the corrected date, as it would in an automated run; Mollie Chopper's id was changed this way. `CLAUDE.md` now says so: when a correction changes `date`, the `id` changes with it and the correction names the old id.

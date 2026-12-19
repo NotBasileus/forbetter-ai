@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-nature-1",
@@ -21,6 +21,21 @@
   {
    "id": "bf-2024-nature-4",
    "query": "AI conservation study results published November 2024 accuracy camera traps OR acoustic monitoring species",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-nature-5",
+   "query": "AI wildlife monitoring results July 2024 study species identified bioacoustics OR drones conservation measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-nature-6",
+   "query": "AI illegal fishing OR poaching OR deforestation alerts results 2024 August rangers arrests reduced",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-nature-7",
+   "query": "AI coral reef OR ocean OR whale study results September 2024 machine learning detected",
    "results": 10
   }
  ],
@@ -78,6 +93,72 @@
    "reason": "Horizon scan of possible uses; no measured result.",
    "found_by": [
     "bf-2024-nature-4"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "AI-assisted wildlife surveillance is urgently needed, new paper shows (PBS)",
+   "url": "https://www.pbs.org/newshour/science/ai-assisted-wildlife-surveillance-is-urgently-needed-new-paper-shows",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Commentary on the need for AI surveillance; no measured result.",
+   "found_by": [
+    "bf-2024-nature-5"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "AI can turn the tide on organised environmental crime in Africa (ISS)",
+   "url": "https://issafrica.org/iss-today/ai-can-turn-the-tide-on-organised-environmental-crime-in-africa",
+   "date": "2024-08-07",
+   "outcome": "skipped",
+   "reason": "Opinion piece; no measured result.",
+   "found_by": [
+    "bf-2024-nature-6"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "AI system predicts illegal deforestation, already prevented clearing of 30 hectares (WUR)",
+   "url": "https://www.wur.nl/en/news/ai-system-predicts-illegal-deforestation-already-prevented-clearing-30-hectares-near-gold-mine",
+   "date": "2025-09-10",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-09-10-forest-foresight-gabon-actions.",
+   "found_by": [
+    "bf-2024-nature-6"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "How Google AI is helping scientists protect humpback whales in Australia",
+   "url": "https://blog.google/intl/en-au/company-news/technology/google-ai-whale-acoustics/",
+   "date": "2024-09-24",
+   "outcome": "skipped",
+   "reason": "Opened: describes the project but gives no measured figures.",
+   "found_by": [
+    "bf-2024-nature-7"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Fishial recognition (WHOI)",
+   "url": "https://www.whoi.edu/press-room/news-release/fishial-recognition",
+   "date": "2025-03-11",
+   "outcome": "entry",
+   "entry_id": "2025-03-11-whoi-reef-fish-call-detection",
+   "found_by": [
+    "bf-2024-nature-7"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "A new AI tool to help monitor coral reef health (Google)",
+   "url": "https://blog.google/outreach-initiatives/arts-culture/a-new-ai-tool-to-help-monitor-coral-reef-health/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "June 2024 (UCL news dated June 2024); left for the Q2 2024 window.",
+   "found_by": [
+    "bf-2024-nature-7"
    ],
    "category": "nature"
   }

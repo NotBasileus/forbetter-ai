@@ -1,0 +1,35 @@
+{
+  "id": "2024-07-04-personalized-asr-disordered-speech",
+  "date": "2024-07-04",
+  "added": "2026-12-19",
+  "title": "Personalized speech recognition cuts errors for people with speech disorders: Google",
+  "project": "google-personalized-asr-disordered-speech",
+  "category": "accessibility",
+  "regions": [
+    "United States",
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company",
+    "nonprofit",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "major",
+  "significance_reason": "Median word errors cut from 60.8% to 10.3%",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google, with the UK's MND Association, the MGH Institute of Health Professions and Harvard University.",
+  "in_short": "In tests on recordings from 27 people with speech disorders, speech recognition tuned to each person made about a sixth as many errors as a standard model. Everyday conversation was still harder than reading aloud.",
+  "impact": "Per the JSLHR paper, the median word error rate was 10.3% for personalized models and 60.8% for unadapted ones. Errors were higher for conversational speech than read speech, at a median of 36.1% against 14.6% across model types. In one example from the severe group, personalization cut conversational errors from 90% to 28%.",
+  "caveats": "Tested on recordings from 27 people in the US and UK, mostly with ALS or cerebral palsy, not in daily use. Most authors work for or consult for Google, though the paper is peer reviewed. Conversational speech, which matters most in daily life, stayed much harder to recognize.",
+  "in_detail": "Speech samples from participants with 13 causes of speech impairment were transcribed by personalized and unadapted recognition models. The study compared word error rates by model type and by read versus conversational speech, with significance testing. Published in the Journal of Speech, Language, and Hearing Research.",
+  "sources": [
+    {
+      "title": "Automatic speech recognition of conversational speech in individuals with disordered speech (JSLHR)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12379580/",
+      "kind": "primary"
+    }
+  ]
+}

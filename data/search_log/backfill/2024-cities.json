@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-cities-1",
@@ -17,6 +17,21 @@
    "id": "bf-2024-cities-3",
    "query": "Google Project Green Light results 2024 cities stops reduced emissions intersections",
    "results": 14
+  },
+  {
+   "id": "bf-2024-cities-4",
+   "query": "AI traffic signals city results July 2024 delays reduced OR emissions pilot",
+   "results": 15
+  },
+  {
+   "id": "bf-2024-cities-5",
+   "query": "AI pothole OR streetlight OR waste collection city results 2024 August September repairs faster",
+   "results": 15
+  },
+  {
+   "id": "bf-2024-cities-6",
+   "query": "Boston Project Green Light Google traffic signals \"50%\" stop-and-go Huntington Avenue Opera Place 2024",
+   "results": 19
   }
  ],
  "items": [
@@ -51,6 +66,63 @@
    "reason": "Already on the site as 2025-08-25-kyle-texas-ai-service-requests.",
    "found_by": [
     "bf-2024-cities-2"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "City of Boston partners with Google on traffic signal optimization",
+   "url": "https://boston.gov/node/16218586",
+   "date": "2024-08-08",
+   "outcome": "entry",
+   "entry_id": "2024-08-08-boston-green-light-first-intersections",
+   "found_by": [
+    "lead",
+    "bf-2024-cities-4",
+    "bf-2024-cities-6"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "How Luján de Cuyo is using AI to shift to proactive municipal maintenance (Bloomberg Cities)",
+   "url": "https://bloombergcities.jhu.edu/program/city-data-alliance/impact-stories/lujan-de-cuyo",
+   "date": "2026-02-01",
+   "outcome": "lead",
+   "reason": "Opened: preventive repairs up from about 10% to 40% on pilot routes; page appears to date from 2026, outside this window. Left for a 2026 recheck with a dated source.",
+   "found_by": [
+    "bf-2024-cities-5"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "NEWS RELEASE: San José AI road safety pilot data shows 97% accuracy",
+   "url": "https://www.sanjoseca.gov/Home/Components/News/News/6926/4699?npage=5",
+   "date": "2025-09-29",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-09-29-san-jose-ai-pothole-detection.",
+   "found_by": [
+    "bf-2024-cities-5"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Atlanta says AI is helping cut downtown potholes by 60% (WSB)",
+   "url": "https://wsbradio.com/news/local/atlanta-says-ai-is-helping-cut-downtown-potholes-by-60/RWAYDVTXFREVXOH2BVLV6ERMRY",
+   "date": null,
+   "outcome": "lead",
+   "reason": "2026 item outside this window; left for a 2026 recheck.",
+   "found_by": [
+    "bf-2024-cities-5"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "NoTraffic reduces road delays, carbon emissions with NVIDIA AI",
+   "url": "https://blogs.nvidia.com/blog/notraffic-reduces-road-delays-carbon-emissions",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Vendor blog, not opened; date unclear. Left as a lead.",
+   "found_by": [
+    "bf-2024-cities-4"
    ],
    "category": "cities"
   }

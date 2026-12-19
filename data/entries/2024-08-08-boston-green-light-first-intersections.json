@@ -1,0 +1,38 @@
+{
+  "id": "2024-08-08-boston-green-light-first-intersections",
+  "date": "2024-08-08",
+  "added": "2026-12-19",
+  "title": "AI signal timings halve stop-and-go traffic at two Boston junctions: Project Green Light",
+  "project": "google-green-light",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Stop-and-go traffic down over half at two intersections",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The City of Boston's Transportation Department and Google's Project Green Light.",
+  "in_short": "Boston changed signal timings at a few intersections on an AI system's advice, and stop-and-go traffic fell by more than half at two of them.",
+  "impact": "Per the city and NBC Boston, four AI timing recommendations were put in place in Fenway-Kenmore, Mission Hill and Jamaica Plain. Stop-and-go traffic fell by over 50% at Huntington Avenue and Opera Place, and at Amory Street and Green Street. Google measured the effect and shared it with the city.",
+  "caveats": "Figures come from Google's own measurement at the two best-reported intersections out of four, with no comparison sites and no period stated. Results for the other two changes were not given. The 10% emissions figure cited is a worldwide average for the program, not a Boston result.",
+  "in_detail": "The model analyzed traffic at hundreds of signalized intersections over five months and recommended timing changes. City traffic engineers reviewed each change for safety and feasibility before putting it in. Effects were measured afterwards by Google and passed to the city.",
+  "sources": [
+    {
+      "title": "City of Boston partners with Google on traffic signal optimization (City of Boston)",
+      "url": "https://boston.gov/node/16218586",
+      "kind": "primary"
+    },
+    {
+      "title": "Boston partners with Google to optimize traffic lights (NBC Boston)",
+      "url": "https://nbcboston.com/news/local/boston-partners-with-google-to-optimize-traffic-lights-reduce-congestion-on-city-streets/3454322",
+      "kind": "independent"
+    }
+  ]
+}

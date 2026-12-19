@@ -1,0 +1,32 @@
+{
+  "id": "2024-10-17-us-treasury-ai-fraud-recovery",
+  "date": "2024-10-17",
+  "added": "2026-12-19",
+  "title": "Treasury fraud program using AI reports $1 billion in check fraud recovered: US Treasury",
+  "project": "us-treasury-payment-integrity-ai",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "AI's share of the gain is not separated from other changes",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The US Department of the Treasury's Office of Payment Integrity.",
+  "in_short": "The US Treasury said its payment checks, which now use machine learning, stopped or recovered far more fraudulent and improper payments in 2024 than the year before. The AI's own share is clear only for check fraud.",
+  "impact": "Per Treasury, as reported by Government Executive, the office prevented and recovered over $4 billion in fraudulent and improper payments in fiscal 2024, up from $652.7 million the year before. Machine learning to detect check fraud accounted for $1 billion in recovery. Other parts included risk-based screening ($500 million) and prioritizing high-risk transactions ($2.5 billion).",
+  "caveats": "Treasury's own figures. The program combines AI with other screening and processing changes, and the AI's share is stated only for the $1 billion in check fraud. The parts reported do not add up to the total, and the article does not explain the gap.",
+  "in_detail": "Treasury's payment integrity office applies machine learning and risk-based screening to federal payments. The figures compare fiscal 2024 with fiscal 2023 totals, with no comparison group. Government Executive reported the announcement.",
+  "sources": [
+    {
+      "title": "AI tools helped Treasury recover billions in fraud and improper payments (Government Executive)",
+      "url": "https://www.govexec.com/technology/2024/10/ai-tools-helped-treasury-recover-billions-fraud-and-improper-payments/400382/",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2024-08-08-unep-mars-s2l-first-preprint",
+  "date": "2024-08-08",
+  "added": "2026-12-19",
+  "title": "AI methane plume detector in daily use at the UN finds 457 emissions: UNEP MARS-S2L",
+  "project": "unep-mars",
+  "category": "climate",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "intergovernmental",
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Detection counts in use; benchmark gain is against a research method",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The UN Environment Programme's International Methane Emissions Observatory, with researchers from the University of Toronto, Cambridge and Valencia's Polytechnic University.",
+  "in_short": "An AI model that spots methane plumes in satellite images was put into daily use at a UN observatory. In its first six months it found hundreds of emissions, and dozens led to formal notices to governments.",
+  "impact": "Per the preprint, the model scored a 216% improvement in mean average precision over a leading published detection method. In six months of operation it produced 457 near-real-time detections in 22 countries, and 62 were used for formal notifications to governments and other stakeholders.",
+  "caveats": "A preprint by the team behind the system, describing its own use. The accuracy gain is measured against another research method, not against what analysts did before. Notifications are actions, not cuts in emissions: no mitigation was reported here. False-alarm rates are not given in the abstract.",
+  "in_detail": "MARS-S2L is a detector for methane plumes in satellite imagery, deployed at the International Methane Emissions Observatory of the UN Environment Programme. The preprint benchmarks it against a prior state-of-the-art method and reports operational detection counts over six months.",
+  "sources": [
+    {
+      "title": "AI for operational methane emitter monitoring from space (arXiv)",
+      "url": "https://arxiv.org/abs/2408.04745v1",
+      "kind": "primary"
+    }
+  ]
+}

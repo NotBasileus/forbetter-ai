@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-nature-1",
@@ -21,6 +21,21 @@
   {
    "id": "bf-2025-nature-4",
    "query": "AI nature restoration OR invasive species OR coral reef results December 2025 measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-nature-5",
+   "query": "AI wildlife OR forest conservation July 2025 results rangers poaching detected measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-nature-6",
+   "query": "AI species monitoring August 2025 study results birds OR insects OR whales identified",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-nature-7",
+   "query": "AI helped farmers or forests or oceans August 2025 results reported nature conservation outcome",
    "results": 10
   }
  ],
@@ -66,6 +81,28 @@
    "reason": "From 2026; not opened. For the 2026 nature cell.",
    "found_by": [
     "bf-2025-nature-1"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "How AI is helping advance the science of bioacoustics (Google DeepMind)",
+   "url": "https://deepmind.google/blog/how-ai-is-helping-advance-the-science-of-bioacoustics-to-save-endangered-species/",
+   "date": "2025-08-07",
+   "outcome": "entry",
+   "entry_id": "2025-08-07-perch-v2-bioacoustics",
+   "found_by": [
+    "bf-2025-nature-6"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Tech alone won't stop poaching but it's changing how rangers work (Mongabay)",
+   "url": "https://news.mongabay.com/2025/12/tech-alone-wont-stop-poaching-but-its-changing-how-rangers-work/",
+   "date": "2025-12",
+   "outcome": "lead",
+   "reason": "Q4 2025 feature not opened; check for measured results of named AI tools.",
+   "found_by": [
+    "bf-2025-nature-5"
    ],
    "category": "nature"
   }

@@ -1,0 +1,32 @@
+{
+  "id": "2025-07-22-penda-ai-consult-errors",
+  "date": "2025-07-22",
+  "added": "2026-12-18",
+  "title": "AI safety-net for clinicians cuts diagnostic errors 16% in Kenyan clinics: AI Consult",
+  "project": "ai-consult-kenya",
+  "category": "health",
+  "regions": [
+    "Kenya"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Diagnostic errors down 16% and treatment errors 13% versus no AI",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Penda Health, a Kenyan primary care provider, and OpenAI.",
+  "in_short": "At Kenyan primary care clinics, clinicians who had an AI tool checking their work in the background made fewer mistakes in diagnosis and treatment than colleagues without it, doctors reviewing the visits found.",
+  "impact": "Across 39,849 visits at 15 clinics, with access given to a randomly selected half of clinicians, physician reviewers grading 5,666 visits found 16% fewer diagnostic errors and 13% fewer treatment errors with AI. History-taking errors fell 32% and investigation errors 10% (OpenAI's summary of the study).",
+  "caveats": "A quality improvement study by Penda and OpenAI, not peer reviewed at this date. Error grading is a step from patient health, which this study did not measure; a later trial found no clear change in treatment failure.",
+  "in_detail": "AI Consult checks clinicians' work during visits and flags possible problems. Penda gave access to a randomly selected half of its clinicians and compared their visits with the rest. Physician reviewers graded randomly sampled visits for errors in history, investigations, diagnosis and treatment.",
+  "sources": [
+    {
+      "title": "Pioneering an AI clinical copilot with Penda Health (OpenAI)",
+      "url": "https://openai.com/index/ai-clinical-copilot-penda-health",
+      "kind": "primary"
+    }
+  ]
+}

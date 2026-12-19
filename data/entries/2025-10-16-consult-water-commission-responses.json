@@ -1,0 +1,32 @@
+{
+  "id": "2025-10-16-consult-water-commission-responses",
+  "date": "2025-10-16",
+  "added": "2026-12-18",
+  "title": "AI sorts 50,000 consultation responses in two hours, matching experts: UK Consult",
+  "project": "humphrey-consult",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Matched expert agreement; manual time for the same job not measured",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The UK government's AI incubator team, using its Consult tool on the Independent Water Commission's call for evidence.",
+  "in_short": "The UK government used an AI tool to sort more than 50,000 public responses about the water industry into themes in a couple of hours. Its sorting agreed with experts at least as often as the experts agreed with each other.",
+  "impact": "Consult sorted over 50,000 responses in about 2 hours, at a cost of £240, and experts spent 22 hours checking. It agreed with one or both expert groups about 83% of the time, while the two groups agreed with each other 55% of the time; F1 scores were 0.79 and 0.82, against 0.74 between human reviewers (GOV.UK). Yearly savings given are projections.",
+  "caveats": "Reported by the government that built and runs the tool. The time a manual analysis of this consultation would have taken was not measured, so the saving cannot be sized. Expert agreement is a step from better policy decisions.",
+  "in_detail": "Consult, part of the Humphrey suite, groups free-text consultation responses into themes, which officials then review. The evaluation compared its theme assignments with two independent expert groups on the same responses. Stakeholder responses were also reviewed by hand.",
+  "sources": [
+    {
+      "title": "Ground-breaking use of AI saves taxpayers money and delivers greater government efficiency (GOV.UK)",
+      "url": "https://www.gov.uk/government/news/ground-breaking-use-of-ai-saves-taxpayers-money-and-delivers-greater-government-efficiency",
+      "kind": "primary"
+    }
+  ]
+}

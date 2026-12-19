@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-education-1",
@@ -16,6 +16,21 @@
   {
    "id": "bf-2025-education-3",
    "query": "AI learning app low-income countries November 2025 evaluation results literacy numeracy students",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-education-4",
+   "query": "AI tutor OR chatbot students study July 2025 results learning randomized school",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-education-5",
+   "query": "AI students OR teachers August 2025 study results learning gains OR time saved evaluation",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-education-6",
+   "query": "AI helped students learn September 2025 school pilot results scores",
    "results": 10
   }
  ],
@@ -73,6 +88,28 @@
    "reason": "Not opened; check whether AI is named and for a date and figures.",
    "found_by": [
     "bf-2025-education-3"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Pearson: Connections Academy students using AI study tools get higher grades",
+   "url": "https://www.barchart.com/story/news/34274564/new-pearson-data-shows-connections-academy-high-school-students-using-ai-study-tools-achieve-higher-grades-and-pass-rates",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Page would not load; find Pearson's own release for date and figures.",
+   "found_by": [
+    "bf-2025-education-6"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "From chalkboards to chatbots: transforming learning in Nigeria (World Bank)",
+   "url": "https://blogs.worldbank.org/en/education/From-chalkboards-to-chatbots-Transforming-learning-in-Nigeria",
+   "date": "2025-01",
+   "outcome": "lead",
+   "reason": "For the Q1 2025 window.",
+   "found_by": [
+    "bf-2025-education-6"
    ],
    "category": "education"
   }

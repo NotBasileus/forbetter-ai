@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-weather-1",
@@ -21,6 +21,21 @@
   {
    "id": "bf-2025-weather-4",
    "query": "AI flood OR wildfire early warning October 2025 results people evacuated detected earlier",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-weather-5",
+   "query": "Google AI hurricane model Hurricane Erin first real-time test (lead recheck)",
+   "results": 1
+  },
+  {
+   "id": "bf-2025-weather-6",
+   "query": "AI flood OR wildfire OR earthquake forecast September 2025 results warnings accuracy deployed",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-weather-7",
+   "query": "AI weather model July 2025 forecast skill evaluation ECMWF OR NOAA operational results",
    "results": 10
   }
  ],
@@ -78,6 +93,50 @@
    "reason": "Not opened; check date and measured skill.",
    "found_by": [
     "bf-2025-weather-4"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Google's AI hurricane model impresses in first real-time test with Hurricane Erin (CBS Miami)",
+   "url": "https://www.cbsnews.com/miami/news/google-ai-hurricane-forecast-model-hurricane-erin-performance",
+   "date": "2025-08-27",
+   "outcome": "skipped",
+   "reason": "Only a former official's words, with no error figures: a bare assertion under the rules.",
+   "found_by": [
+    "bf-2025-weather-5"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "AI improves accuracy, reliability and economic value of continental-scale flood forecasting (PNNL; AGU)",
+   "url": "https://www.pnnl.gov/publications/ai-improves-accuracy-reliability-and-economic-value-continental-scale-flood",
+   "date": "2025-07-02",
+   "outcome": "entry",
+   "entry_id": "2025-07-02-errorcastnet-flood-forecasts",
+   "found_by": [
+    "bf-2025-weather-6"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "ECMWF forecast performance 2025 (Newsletter 187)",
+   "url": "https://www.ecmwf.int/en/newsletter/187/news/forecast-performance-2025",
+   "date": "2026",
+   "outcome": "lead",
+   "reason": "Not opened; may report AIFS skill figures. For the 2026 weather cell.",
+   "found_by": [
+    "bf-2025-weather-7"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "AIFS ENS debuts at number 1 in skill scores for US regions days 6 to 10 (Climate Impact Company)",
+   "url": "https://climateimpactcompany.com/ai-research-aifs-ens-debuts-at-number-1-with-skill-scores-for-u-s-regions-in-the-6-10-day-period-2",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; outside analyst verification of AIFS ENS; check date and figures.",
+   "found_by": [
+    "bf-2025-weather-7"
    ],
    "category": "weather"
   }

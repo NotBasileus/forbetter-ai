@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-public-services-1",
@@ -17,6 +17,21 @@
    "id": "bf-2025-public-services-3",
    "query": "AI tax OR welfare agency October 2025 audit report results errors fraud detected public",
    "results": 19
+  },
+  {
+   "id": "bf-2025-public-services-4",
+   "query": "government AI tool September 2025 results caseworkers OR benefits OR courts time saved evaluation",
+   "results": 19
+  },
+  {
+   "id": "bf-2025-public-services-5",
+   "query": "AI public services July 2025 council OR agency chatbot results calls OR backlog reduced",
+   "results": 19
+  },
+  {
+   "id": "bf-2025-public-services-6",
+   "query": "AI helped people get benefits or court cases faster August 2025 results",
+   "results": 17
   }
  ],
  "items": [
@@ -105,6 +120,95 @@
    "reason": "Not opened; vendor story. Check date and figures.",
    "found_by": [
     "bf-2025-public-services-2"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Ground-breaking use of AI saves taxpayers money (GOV.UK, Consult)",
+   "url": "https://www.gov.uk/government/news/ground-breaking-use-of-ai-saves-taxpayers-money-and-delivers-greater-government-efficiency",
+   "date": "2025-10-16",
+   "outcome": "entry",
+   "entry_id": "2025-10-16-consult-water-commission-responses",
+   "found_by": [
+    "bf-2025-public-services-4"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Council's digital helper Darcie gets next-generation upgrade (Derby City Council)",
+   "url": "https://derby.gov.uk/news/2025/may/councils-digital-helper-darcie-gets-next-generation-upgrade-for-phone-calls",
+   "date": "2025-05-22",
+   "outcome": "entry",
+   "entry_id": "2025-05-22-derby-darcie-phone-upgrade",
+   "found_by": [
+    "bf-2025-public-services-5"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "AI experiments see Humphrey help town halls (GOV.UK, Minute)",
+   "url": "https://www.gov.uk/government/news/ai-experiments-see-humphrey-help-townhalls-cut-costs-and-improve-services",
+   "date": "2025-05-23",
+   "outcome": "entry",
+   "entry_id": "2025-05-23-humphrey-minute-council-trial",
+   "found_by": [
+    "bf-2025-public-services-5",
+    "lead"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Cross-government Copilot trial and DWP Copilot evaluation (GOV.UK)",
+   "url": "https://www.gov.uk/government/news/landmark-government-trial-shows-ai-could-save-civil-servants-nearly-2-weeks-a-year",
+   "date": "2025",
+   "outcome": "skipped",
+   "reason": "General business tools; the sources describe staff time only, not a benefit to the public.",
+   "found_by": [
+    "bf-2025-public-services-4"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Bradford Council AI digital assistants at the adult social care front door (LGA)",
+   "url": "https://www.local.gov.uk/case-studies/bradford-council-supporting-asc-front-door-ai-digital-assistants",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; check date and figures.",
+   "found_by": [
+    "bf-2025-public-services-5"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "AI and VA disability claims (The War Horse)",
+   "url": "https://thewarhorse.org/ai-veterans-affairs-disability-claims/",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; check date and measured claim-processing figures and errors.",
+   "found_by": [
+    "bf-2025-public-services-6"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "AI helping VA speed claims processing (GovExec)",
+   "url": "https://www.govexec.com/technology/2026/04/ai-helping-va-speed-claims-processing-dems-worry-about-errors/412916/",
+   "date": "2026-04",
+   "outcome": "lead",
+   "reason": "Not opened; 2026. Check figures for the 2026 public-services cell.",
+   "found_by": [
+    "bf-2025-public-services-6"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Thomson Reuters AI for Justice program year 1 impact report",
+   "url": "https://www.thomsonreuters.com/content/dam/ewp-m/documents/legal/en/pdf/other/thomsonreuters-ai-for-justice-program-year-1-impact-report.pdf",
+   "date": "unknown",
+   "outcome": "lead",
+   "reason": "Not opened; check date and measured results for legal aid clients.",
+   "found_by": [
+    "bf-2025-public-services-6"
    ],
    "category": "public-services"
   }

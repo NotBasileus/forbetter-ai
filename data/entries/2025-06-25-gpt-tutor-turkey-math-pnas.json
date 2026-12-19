@@ -1,0 +1,38 @@
+{
+  "id": "2025-06-25-gpt-tutor-turkey-math-pnas",
+  "date": "2025-06-25",
+  "added": "2026-12-19",
+  "title": "Peer review confirms open GPT-4 access harmed math learning in trial: Turkey",
+  "project": "gpt-tutor-turkey-math-trial",
+  "category": "education",
+  "regions": [
+    "Turkey"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "setback",
+  "who": "Wharton School researchers and colleagues, published in PNAS.",
+  "in_short": "A trial showing that open access to GPT-4 during math practice left Turkish high school students worse on later exams passed peer review. The guarded tutor version avoided the harm.",
+  "impact": "The PNAS paper reports the same figures: practice grades up 48% with open GPT-4 and 127% with GPT Tutor, and exam scores 17% lower for open-access students after AI was removed, with the guarded tutor largely avoiding that drop (PNAS abstract via IDEAS).",
+  "caveats": "Same single-school trial as the working paper. The guarded tutor avoided harm but did not raise exam scores. Long-term learning was not measured.",
+  "in_detail": "The peer-reviewed version of the randomized field experiment with nearly a thousand students. The authors conclude that design guardrails that push students to reason protect learning.",
+  "sources": [
+    {
+      "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics (PNAS, via IDEAS)",
+      "url": "https://ideas.repec.org/a/nas/journl/v122y2025pe2422633122.html",
+      "kind": "primary"
+    },
+    {
+      "title": "Publication record (Penn CHIBE)",
+      "url": "https://chibe.upenn.edu/publications/generative-ai-without-guardrails-can-harm-learning-evidence-from-high-school-mathematics",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2024-07-18-gpt-tutor-turkey-math-working-paper"
+}

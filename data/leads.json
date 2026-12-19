@@ -112,13 +112,6 @@
     "why": "Held by the 2026 backfill under the old biology-design hold, released 2026-12-19 to normal handling. Start from the release; check for a measured detection result and whether it is available for use."
   },
   {
-    "title": "SINTEF and Statped real-time Norwegian Sign Language recognition, 95% test accuracy with 12 users",
-    "date": "2025-02",
-    "url": "https://www.sintef.no/en/latest-news/2025/real-time-sign-language-translation-using-ai/",
-    "category": "accessibility",
-    "why": "Found by the Q2 2025 backfill. Page undated; find the publication date, then write with method none."
-  },
-  {
     "title": "Personalized speech recognition for conversational speech in people with speech disorders (JSLHR, Google and others)",
     "date": "2024-07-04",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12379580/",
@@ -133,13 +126,6 @@
     "why": "Found by the Q2 2025 backfill; 2026 result not yet on the site. Open the news page and abstract, check the earliest date."
   },
   {
-    "title": "Australian Treasury Microsoft Copilot trial evaluation: staff rated it less useful than expected",
-    "date": "2025-02",
-    "url": "https://evaluation.treasury.gov.au/sites/evaluation.treasury.gov.au/files/2025-02/evaluation-generative-artificial-intelligence-summary.pdf",
-    "category": "public-services",
-    "why": "Q1 2025 window; possible mixed or setback for the UK-style Copilot trials. Check the summary for measured figures and exact date."
-  },
-  {
     "title": "NatWest AI cheque fraud detection: 350 fraudulent cheques a month, clearing costs halved (DXC)",
     "date": "2026-09-16",
     "url": "https://dxc.com/insights/knowledge-base/article/banks-reduce-ai-scam-losses-with-shared-intelligence",
@@ -152,5 +138,40 @@
     "url": "https://news.illinois.edu/ai-predicts-enzyme-function-better-than-leading-tools/",
     "category": "health",
     "why": "2023 result; news page gives no figures. Check the Science abstract in the 2023 backfill."
+  },
+  {
+    "title": "NYC MTA AI bus lane cameras (Hayden AI): buses 5% faster and 20% fewer collisions on enforced routes",
+    "date": "2024",
+    "url": "https://opb.org/article/2025/01/02/transit-systems-turn-to-ai-to-catch-drivers-who-block-bus-lanes",
+    "category": "cities",
+    "why": "Found by the Q1 2025 backfill. Figures come from an MTA press release linked in the NPR story; open it, confirm figures and date, and note the ticketing errors."
+  },
+  {
+    "title": "ADT Baramati and Microsoft AI for sugarcane farming: yields 20% to 40% higher on trial plots",
+    "date": "2025",
+    "url": "https://yourstory.com/ai-story/ai-sugarcane-farming-maharashtra-yield-bar",
+    "category": "food-water",
+    "why": "Found by the Q1 2025 backfill. Figures conflict across sources; open Microsoft's own report for the date and the more than 20% figure, and rate on the lowest."
+  },
+  {
+    "title": "DWP machine learning for Universal Credit advances fraud: £4.4 million saved",
+    "date": "2025-10-27",
+    "url": "https://www.theregister.com/2025/10/27/dwp_machine_learning_savings/",
+    "category": "public-services",
+    "why": "Found by the Q1 2025 backfill; The Register page is blocked. Find DWP's own source and check for its fairness analysis findings, which may make it mixed."
+  },
+  {
+    "title": "Waycare AI with Nevada Highway Patrol: primary crashes down 18% in a year",
+    "date": "2021-06-14",
+    "url": "https://www.police1.com/traffic-patrol/articles/ai-partnership-with-nev-law-enforcement-reduces-crashes-data-shows-6z3BT30DzoTWGUJ8",
+    "category": "safety",
+    "why": "Found by the Q1 2025 backfill; a 2021 result for the 2021 backfill. Find the June 14, 2021 release and check the comparison basis."
+  },
+  {
+    "title": "A*STAR machine learning designs non-fullerene acceptors for organic solar cells; seven synthesised and tested (ACS Energy Letters 2024)",
+    "date": "2024",
+    "url": "https://research.a-star.edu.sg/articles/highlights/man-machine-team-up-boosts-solar-materials-search/",
+    "category": "energy",
+    "why": "Found by the Q1 2025 backfill; a 2024 result. Open the ACS Energy Letters abstract for the date and any efficiency figures."
   }
 ]

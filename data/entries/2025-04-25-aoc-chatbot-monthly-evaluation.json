@@ -1,0 +1,32 @@
+{
+  "id": "2025-04-25-aoc-chatbot-monthly-evaluation",
+  "date": "2025-04-25",
+  "added": "2026-12-19",
+  "title": "Government AI chatbot resolved 91% of sampled questions correctly: Catalonia's AOC",
+  "project": "aoc-generative-ai-chatbot",
+  "category": "public-services",
+  "regions": [
+    "Spain"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Accuracy check with no comparison to earlier help channels",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Catalonia's Open Administration Consortium (Consorci AOC), which runs the chatbot.",
+  "in_short": "A public agency in Catalonia checks a sample of its AI chatbot's conversations each month. In one month it correctly solved about nine in ten citizens' problems.",
+  "impact": "In a review of 150 randomly selected conversations from March 15 to April 14, 2025, the chatbot correctly resolved 137 and got 13 wrong, a success rate of 91.33%, matching its best earlier month. Most questions concerned the IdCAT Mobile and IdCAT digital certificate services (AOC, in Catalan and English).",
+  "caveats": "The agency reviews its own chatbot, so self-reported. A one-month sample of 150 conversations, with no comparison to phone or email help. About 1 in 11 answers was wrong. User numbers and satisfaction were not reported.",
+  "in_detail": "Each month AOC staff sample conversations across times of day and judge whether the citizen's problem was resolved. About 36% of sampled questions were about topics outside AOC services.",
+  "sources": [
+    {
+      "title": "Monthly evaluation of the generative AI chatbot (Consorci AOC blog)",
+      "url": "https://www.aoc.cat/en/blog/2025/avaluacio-mensual-del-xatbot-amb-ia-generativa/",
+      "kind": "primary"
+    }
+  ]
+}

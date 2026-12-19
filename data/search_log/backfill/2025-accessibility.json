@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-accessibility-1",
@@ -46,6 +46,31 @@
   {
    "id": "bf-2025-accessibility-9",
    "query": "AI speech recognition for people with speech disabilities results June 2025",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-accessibility-10",
+   "query": "SINTEF Statped tegnspråk AI sanntid oversettelse 2025",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-accessibility-11",
+   "query": "AI accessibility tool blind or low vision users study results January February 2025",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-accessibility-12",
+   "query": "AI captioning OR speech recognition deaf hard of hearing evaluation March 2025 results",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-accessibility-13",
+   "query": "AI assistive technology disability organization tested results 2025 Be My Eyes OR Envision OR Seeing AI",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-accessibility-14",
+   "query": "VisionPal GPT-4o blind low vision diary study arXiv 56.6% follow-up questions",
    "results": 10
   }
  ],
@@ -113,6 +138,75 @@
    "reason": "Qualifies but dated 2024; for the 2024 backfill.",
    "found_by": [
     "bf-2025-accessibility-9"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Real-Time Norwegian Sign Language Recognition Using MediaPipe and LSTM (MTI)",
+   "url": "https://www.mdpi.com/2414-4088/9/3/23",
+   "date": "2025-03-03",
+   "outcome": "entry",
+   "entry_id": "2025-03-03-sintef-norwegian-sign-recognition",
+   "found_by": [
+    "lead",
+    "bf-2025-accessibility-10"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Towards Understanding the Use of MLLM-Enabled Applications for Visual Interpretation by BLV People (arXiv)",
+   "url": "https://arxiv.org/abs/2503.05899",
+   "date": "2025-03-07",
+   "outcome": "entry",
+   "entry_id": "2025-03-07-visionpal-diary-study-preliminary",
+   "found_by": [
+    "bf-2025-accessibility-14"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "How MLLMs Support Access to Visual Information: A Diary Study (arXiv 2602.13469)",
+   "url": "https://arxiv.org/abs/2602.13469",
+   "date": "2026-02-13",
+   "outcome": "entry",
+   "entry_id": "2026-02-13-visionpal-diary-study-full",
+   "found_by": [
+    "bf-2025-accessibility-14"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "AI tools to help vision-impaired are good, but could be better (Cornell)",
+   "url": "https://news.cornell.edu/node/332835",
+   "date": "2026-04-16",
+   "outcome": "entry",
+   "entry_id": "2026-04-16-visionpal-chi-2026",
+   "found_by": [
+    "bf-2025-accessibility-11"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Beyond Visual Perception: visually impaired users with large multimodal models (arXiv 2502.16098)",
+   "url": "https://arxiv.org/html/2502.16098v1",
+   "date": "2025-02-22",
+   "outcome": "skipped",
+   "reason": "Qualitative interview study with no figures on results.",
+   "found_by": [
+    "bf-2025-accessibility-11",
+    "bf-2025-accessibility-13"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "AFB AI Quagmire report",
+   "url": "https://afb.org/research-and-initiatives/ai-series/ai-quagmire/executive-summary",
+   "date": "2026-03",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-03-23-afb-ai-quagmire-survey.",
+   "found_by": [
+    "bf-2025-accessibility-11",
+    "bf-2025-accessibility-13"
    ],
    "category": "accessibility"
   }

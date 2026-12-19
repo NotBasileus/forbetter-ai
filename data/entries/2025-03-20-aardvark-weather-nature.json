@@ -1,0 +1,40 @@
+{
+  "id": "2025-03-20-aardvark-weather-nature",
+  "date": "2025-03-20",
+  "added": "2026-12-19",
+  "title": "End-to-end AI forecast beats US GFS on many measures with a tenth of the data: Aardvark",
+  "project": "aardvark-weather",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "research institute",
+    "company",
+    "intergovernmental"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Skill about level with US forecasts; compute saving given only loosely",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The University of Cambridge, the Alan Turing Institute, Microsoft Research and ECMWF, published in Nature.",
+  "in_short": "A new AI system makes weather forecasts directly from satellite, station and other sensor readings, skipping the usual physics models. In tests it matched or beat US forecasts while using far less computing power.",
+  "impact": "Using about 10% of the input data of existing systems, Aardvark outperformed the US GFS on many variables and was competitive with US weather service forecasts. Forecasts take minutes on a desktop computer; the summary says it uses thousands of times less computing power, with no exact figure (University of Cambridge).",
+  "caveats": "Tested on past data, not in operational use. The comparisons are given qualitatively in the summary, and the compute saving has no exact figure, so it is rated on forecast skill, which is about level. Benefits for people were not measured.",
+  "in_detail": "Aardvark replaces the stages of a conventional forecasting pipeline with one end-to-end machine learning system that takes raw observations as input. It produces gridded global forecasts and local station forecasts. A preprint appeared in March 2024 without figures in its abstract.",
+  "sources": [
+    {
+      "title": "Fully AI-driven weather prediction system could start revolution in forecasting (University of Cambridge)",
+      "url": "https://www.cam.ac.uk/research/news/fully-ai-driven-weather-prediction-system-could-start-revolution-in-forecasting",
+      "kind": "primary"
+    },
+    {
+      "title": "Aardvark weather: end-to-end data-driven weather forecasting (arXiv 2404.00411)",
+      "url": "https://arxiv.org/abs/2404.00411v1",
+      "kind": "primary"
+    }
+  ]
+}

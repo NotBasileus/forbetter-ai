@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-safety-1",
@@ -52,6 +52,21 @@
    "id": "bf-2025-safety-10",
    "query": "AI wildfire smoke detection cameras results 2025 April fires detected first",
    "results": 16
+  },
+  {
+   "id": "bf-2025-safety-11",
+   "query": "AI road safety OR crash prediction results January 2025 city fewer crashes measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-safety-12",
+   "query": "AI scam call OR fraud detection telecom bank results February 2025 blocked measured",
+   "results": 18
+  },
+  {
+   "id": "bf-2025-safety-13",
+   "query": "AI child safety OR online harm detection OR wildfire detection results March 2025 evaluation",
+   "results": 10
   }
  ],
  "items": [
@@ -174,6 +189,50 @@
    "entry_id": "2026-05-04-aps-ai-wildfire-cameras-arizona",
    "found_by": [
     "bf-2025-safety-10"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Bharti Airtel: Spam and Scam Prevention with AI (GSMA)",
+   "url": "https://www.gsma.com/solutions-and-impact/technologies/security/scams/general/bharti-airtel-spam-and-scam-prevention-with-ai/",
+   "date": "2026-01-29",
+   "outcome": "entry",
+   "entry_id": "2026-01-29-airtel-ai-spam-fraud-detection",
+   "found_by": [
+    "bf-2025-safety-12"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI partnership with Nevada law enforcement reduces crashes (Police1, Waycare)",
+   "url": "https://www.police1.com/traffic-patrol/articles/ai-partnership-with-nev-law-enforcement-reduces-crashes-data-shows-6z3BT30DzoTWGUJ8",
+   "date": "2021-06-14",
+   "outcome": "lead",
+   "reason": "2021 result (primary crashes down 18%); for the 2021 backfill, find the June 14, 2021 release.",
+   "found_by": [
+    "bf-2025-safety-11"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Virgin Media O2 uses AI to block over 1 billion scam calls",
+   "url": "https://oecd.ai/en/incidents/2026-03-06-0b1e",
+   "date": "2026-03-06",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-03-06-o2-call-defence-billion-calls.",
+   "found_by": [
+    "bf-2025-safety-12"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI Traffic Enforcement Minimizes Crashes (INFORMS)",
+   "url": "https://www.informs.org/News-Room/INFORMS-Releases/News-Releases/AI-Traffic-Enforcement-Minimizes-Crashes-Without-Shifting-Risk-Study-Finds",
+   "date": "2025-05-20",
+   "outcome": "skipped",
+   "reason": "Already considered in Q2: modelled estimates only.",
+   "found_by": [
+    "bf-2025-safety-11"
    ],
    "category": "safety"
   }

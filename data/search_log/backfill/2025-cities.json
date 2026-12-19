@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-cities-1",
@@ -46,6 +46,21 @@
   {
    "id": "bf-2025-cities-9",
    "query": "municipal AI transit bus scheduling results April 2025 riders",
+   "results": 18
+  },
+  {
+   "id": "bf-2025-cities-10",
+   "query": "city AI pilot results February 2025 traffic OR parking OR waste measured reduction",
+   "results": 14
+  },
+  {
+   "id": "bf-2025-cities-11",
+   "query": "AI urban planning OR building permits city results March 2025 review time cut",
+   "results": 15
+  },
+  {
+   "id": "bf-2025-cities-12",
+   "query": "AI transit OR bus lane enforcement camera results January 2025 city",
    "results": 18
   }
  ],
@@ -179,6 +194,50 @@
    "reason": "Already on the site as 2026-02-06-san-jose-ai-bus-priority-citywide.",
    "found_by": [
     "bf-2025-cities-9"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Tucson cuts congestion by 46 percent with AI (Cities Today)",
+   "url": "https://cities-today.com/?p=70929",
+   "date": "2025-02-20",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-02-20-tucson-ai-signals-delay.",
+   "found_by": [
+    "bf-2025-cities-10"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "San José AI road safety pilot 97% accuracy",
+   "url": "https://www.sanjoseca.gov/Home/Components/News/News/6926/4699?npage=5",
+   "date": "2025-09-29",
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2025-cities-10"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "How tech sped up Honolulu's housing permits (Route Fifty)",
+   "url": "https://www.route-fifty.com/artificial-intelligence/2025/05/how-tech-sped-honolulus-housing-permits/405065/",
+   "date": "2025-05-06",
+   "outcome": "entry",
+   "entry_id": "2025-05-06-honolulu-civcheck-review-time",
+   "found_by": [
+    "bf-2025-cities-11"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Transit systems turn to AI-powered cameras to catch drivers who block bus lanes (NPR via OPB)",
+   "url": "https://opb.org/article/2025/01/02/transit-systems-turn-to-ai-to-catch-drivers-who-block-bus-lanes",
+   "date": "2025-01-02",
+   "outcome": "lead",
+   "reason": "MTA figures (buses 5% faster, 20% fewer collisions on camera routes) come from an earlier MTA release, likely 2024; find that release and its date for the 2024 backfill.",
+   "found_by": [
+    "bf-2025-cities-12"
    ],
    "category": "cities"
   }

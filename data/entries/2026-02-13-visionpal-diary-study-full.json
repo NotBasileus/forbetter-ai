@@ -1,0 +1,33 @@
+{
+  "id": "2026-02-13-visionpal-diary-study-full",
+  "date": "2026-02-13",
+  "added": "2026-12-19",
+  "title": "Full study: AI describer app gave wrong answers 22% of the time: VisionPal",
+  "project": "cornell-visionpal",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Accuracy and ratings for all 20 users; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Researchers at Cornell University and Cornell Tech.",
+  "in_short": "The full two-week study of an AI photo-describing app with 20 blind and low vision people found they were fairly satisfied and trusting, while about a fifth of its answers were wrong.",
+  "impact": "Across 20 participants, mean ratings were 4.13 out of 5 for satisfaction and 3.76 for trust; 22.2% of answers were incorrect and 10.8% were abstentions (arXiv preprint).",
+  "caveats": "Built and studied by the same team, with 20 people over two weeks. Users' fairly high trust alongside a 22% error rate is a risk the authors highlight. No comparison with other tools.",
+  "in_detail": "The full analysis of the VisionPal diary study covers all participants' entries, extending the six-person preliminary report. Participants used the GPT-4o app in daily life and rated each description and answer.",
+  "sources": [
+    {
+      "title": "How Multimodal Large Language Models Support Access to Visual Information: A Diary Study With Blind and Low Vision People (arXiv 2602.13469)",
+      "url": "https://arxiv.org/abs/2602.13469",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2025-03-07-visionpal-diary-study-preliminary"
+}

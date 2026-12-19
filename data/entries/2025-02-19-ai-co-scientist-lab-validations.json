@@ -1,0 +1,34 @@
+{
+  "id": "2025-02-19-ai-co-scientist-lab-validations",
+  "date": "2025-02-19",
+  "added": "2026-12-19",
+  "title": "AI co-scientist's ideas hold up in early cell and organoid tests: Google",
+  "project": "google-ai-co-scientist",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Lab hits with no comparison to scientists' own proposals",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Google Research and Google DeepMind, with Stanford University, Imperial College London, the Fleming Initiative and Houston Methodist.",
+  "in_short": "Google built an AI system that proposes research ideas. In early lab tests, some existing drugs it suggested slowed leukaemia cells, and its proposed targets showed activity in lab-grown liver tissue. It also arrived at a bacterial resistance mechanism a team had already found.",
+  "impact": "Drugs it proposed for repurposing inhibited tumour cell viability at clinically relevant concentrations in several acute myeloid leukaemia cell lines. Treatments aimed at its proposed liver fibrosis targets showed anti-fibrotic activity in human liver organoids (p below 0.01). On 11 research goals, experts preferred its outputs to other systems' (Google Research).",
+  "caveats": "Reported by Google with partners; the AML and liver results are early lab tests in cells and organoids, not in people. Most figures are only in charts. The expert comparison was small, and the AI was not compared with what scientists propose unaided.",
+  "in_detail": "The system uses multiple AI agents to generate and rank hypotheses, comparing them with Elo ratings. Fifteen open research goals curated by seven experts were used for evaluation. The antimicrobial resistance hypothesis matched a mechanism the Imperial College London team had already confirmed experimentally.",
+  "sources": [
+    {
+      "title": "Accelerating scientific breakthroughs with an AI co-scientist (Google Research)",
+      "url": "https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/",
+      "kind": "primary"
+    }
+  ]
+}

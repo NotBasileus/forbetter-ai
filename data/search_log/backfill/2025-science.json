@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-science-1",
@@ -56,6 +56,21 @@
   {
    "id": "bf-2025-science-11",
    "query": "AI astronomy OR particle physics discovery April 2025 machine learning found",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-science-12",
+   "query": "AI discovers new materials OR molecules experimentally validated January 2025 study",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-science-13",
+   "query": "AI co-scientist hypothesis validated lab February 2025 results",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-science-14",
+   "query": "AI mathematics OR physics result March 2025 machine learning proof OR discovery verified",
    "results": 10
   }
  ],
@@ -214,6 +229,39 @@
    "reason": "Rediscovery of known laws, no new result for people or the planet; outside the categories.",
    "found_by": [
     "bf-2025-science-11"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Accelerating scientific breakthroughs with an AI co-scientist (Google Research)",
+   "url": "https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/",
+   "date": "2025-02-19",
+   "outcome": "entry",
+   "entry_id": "2025-02-19-ai-co-scientist-lab-validations",
+   "found_by": [
+    "bf-2025-science-13"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Man-machine team-up boosts solar materials search (A*STAR)",
+   "url": "https://research.a-star.edu.sg/articles/highlights/man-machine-team-up-boosts-solar-materials-search/",
+   "date": "2024",
+   "outcome": "lead",
+   "reason": "2024 ACS Energy Letters result; seven AI-designed solar acceptor molecules made and tested. For the 2024 backfill: open the abstract for figures and date.",
+   "found_by": [
+    "bf-2025-science-12"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Brookhaven physicist teams with AI to solve a physics maze",
+   "url": "https://www.bnl.gov/newsroom/news.php?a=122742",
+   "date": "2025-03-31",
+   "outcome": "on-site",
+   "reason": "Already on the site (preprint and Physical Review B entries).",
+   "found_by": [
+    "bf-2025-science-14"
    ],
    "category": "science"
   }

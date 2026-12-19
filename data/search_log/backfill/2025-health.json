@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2025-health-1",
@@ -56,6 +56,26 @@
   {
    "id": "bf-2025-health-11",
    "query": "Cleland Tanzania artificial intelligence diabetic retinopathy screening randomised trial referral attendance preprint",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-health-12",
+   "query": "AI clinical trial results January 2025 published Lancet OR NEJM OR JAMA artificial intelligence patients",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-health-13",
+   "query": "AI sepsis OR deterioration alert hospital results February 2025 mortality",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-health-14",
+   "query": "AI chest x-ray OR TB OR stroke detection deployment evaluation results March 2025",
+   "results": 10
+  },
+  {
+   "id": "bf-2025-health-15",
+   "query": "CONCERN early warning system cluster randomized trial nursing medRxiv preprint Rossetti mortality",
    "results": 10
   }
  ],
@@ -223,6 +243,50 @@
    "reason": "Kenya AI Consult trial, already on the site as 2026-06-26-ai-consult-kenya-trial.",
    "found_by": [
     "bf-2025-health-8"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Nurses and AI collaborate to save lives (Columbia, Nature Medicine)",
+   "url": "https://www.cuimc.columbia.edu/news/nurses-and-ai-collaborate-save-lives",
+   "date": "2025-04-02",
+   "outcome": "entry",
+   "entry_id": "2025-04-02-concern-ews-nature-medicine",
+   "found_by": [
+    "bf-2025-health-13"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Multisite Pragmatic Cluster-Randomized Controlled Trial of the CONCERN Early Warning System (medRxiv)",
+   "url": "https://pesquisa.bvsalud.org/portal/resource/es/mdl-38883706",
+   "date": "2024-06-04",
+   "outcome": "entry",
+   "entry_id": "2024-06-04-concern-ews-trial-preprint",
+   "found_by": [
+    "bf-2025-health-15"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Bringing foundational models to the front lines of TB screening (Google Research)",
+   "url": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening",
+   "date": "2026-10-23",
+   "outcome": "entry",
+   "found_by": [
+    "bf-2025-health-14"
+   ],
+   "category": "health",
+   "entry_id": "2026-10-23-nexus-ai-tb-xray-africa"
+  },
+  {
+   "title": "Birmingham AI clinical support tool trial",
+   "url": "https://www.birmingham.ac.uk/news/2026/ai-clinical-support-tool-improved-clinician-decisions-in-real-world-primary-care-trial",
+   "date": "2026-06-26",
+   "outcome": "on-site",
+   "reason": "Kenya AI Consult trial already on the site.",
+   "found_by": [
+    "bf-2025-health-12"
    ],
    "category": "health"
   }

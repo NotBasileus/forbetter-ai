@@ -1,0 +1,34 @@
+{
+  "id": "2026-10-23-nexus-ai-tb-xray-africa",
+  "date": "2026-10-23",
+  "added": "2026-12-19",
+  "title": "AI chest X-ray tool for TB screening runs in about 40 African clinics: Nexus AI",
+  "project": "nexus-ai-tb-screening",
+  "category": "health",
+  "regions": [
+    "South Africa",
+    "Sierra Leone",
+    "Côte d'Ivoire"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Turnaround claim against a vague baseline; no health outcome",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Nexus AI, using chest X-ray models from Google Research.",
+  "in_short": "An AI tool that reads chest X-rays for signs of tuberculosis is in use at about 40 health facilities in Africa. Google says results now come back in under a minute rather than weeks.",
+  "impact": "Over 90 clinicians have evaluated more than 25,000 chest radiographs with the tool across about 40 facilities, and more than 3,000 free screenings have been delivered. Turnaround fell from weeks to under 45 seconds, with no method given (Google Research).",
+  "caveats": "Figures come from Google and its partner, not an outside check. Counts show use, not benefit: cases found, treatment started and accuracy in these clinics were not reported here. The turnaround comparison gives only weeks as a baseline, so it is rated minor, the lower reading.",
+  "in_detail": "The CE-certified tool builds on Google's chest X-ray models, earlier evaluated by the Stop TB Partnership and validated in a multi-site study. It runs in South Africa, Sierra Leone and Côte d'Ivoire, including underground at a gold mine, with expansion under way to more countries.",
+  "sources": [
+    {
+      "title": "Bringing foundational models to the front lines of TB screening (Google Research)",
+      "url": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2024-07-25-alphaproof-imo-silver",
+  "date": "2024-07-25",
+  "added": "2026-12-19",
+  "title": "AI solves four of six Olympiad problems, scoring at silver-medal level: AlphaProof",
+  "project": "google-deepmind-alphaproof",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Competition score against human contestants; no research benefit measured",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google DeepMind, with solutions graded by mathematicians Timothy Gowers and Joseph Myers.",
+  "in_short": "Two AI systems solved four of the six problems at the 2024 International Mathematical Olympiad, a score that would have earned a silver medal. Humans first had to turn the problems into formal maths language.",
+  "impact": "Per Google DeepMind, the systems scored 28 of 42 points, the top of the silver range; the gold threshold of 29 was reached by 58 of 609 contestants. AlphaProof solved two algebra problems and a number theory problem, including the hardest, which five contestants solved. AlphaGeometry 2 solved the geometry problem.",
+  "caveats": "Humans translated the problems into formal language first. One problem took minutes, but others took up to three days, against two sessions of 4.5 hours for contestants. Both combinatorics problems went unsolved. A competition result, not a measured benefit for research.",
+  "in_detail": "AlphaProof works on problems stated in a formal mathematical language, and AlphaGeometry 2 handles geometry. Solutions were scored under the official point rules by two former IMO gold medallists, one of whom chaired the 2024 problem selection committee.",
+  "sources": [
+    {
+      "title": "AI achieves silver-medal standard solving International Mathematical Olympiad problems (Google DeepMind)",
+      "url": "https://deepmind.google/discover/blog/ai-achieves-silver-medal-standard-solving-international-mathematical-olympiad-problems/",
+      "kind": "primary"
+    }
+  ]
+}

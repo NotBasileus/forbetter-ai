@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-food-water-1",
@@ -16,6 +16,21 @@
   {
    "id": "bf-2024-food-water-3",
    "query": "AI crop pest disease OR livestock OR fisheries results 2024 field trial measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-food-water-4",
+   "query": "AI farmers advisory OR crop disease app results 2024 July August yields income study",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-food-water-5",
+   "query": "AI water leak detection OR irrigation results 2024 September utility water saved measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-food-water-6",
+   "query": "AI precision agriculture OR weeding OR fertilizer trial results 2024 reduced herbicide percent farms",
    "results": 10
   }
  ],
@@ -50,6 +65,84 @@
    "reason": "Already on the site.",
    "found_by": [
     "bf-2024-food-water-2"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Farmer.Chat: scaling AI-powered agricultural services for smallholder farmers (arXiv)",
+   "url": "https://arxiv.org/html/2409.08916v2",
+   "date": "2024-09-13",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2024-09-13-farmer-chat-four-countries.",
+   "found_by": [
+    "bf-2024-food-water-4"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "VA SYD water artificial intelligence (Siemens)",
+   "url": "https://www.siemens.com/en-us/company/insights/va-syd-water-artificial-intelligence/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Existing lead; the case study PDF is coded June 2024, so it is left for the Q2 2024 window.",
+   "found_by": [
+    "lead",
+    "bf-2024-food-water-5"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "UF/IFAS scientist uses AI to target weeds, saving 70% of herbicide",
+   "url": "https://blogs.ifas.ufl.edu/news/2025/07/09/uf-ifas-scientist-uses-ai-to-target-weeds-not-nearby-tomatoes-saving-70-of-herbicide/",
+   "date": "2025-07-09",
+   "outcome": "lead",
+   "reason": "Outside this window (July 2025); not opened. Left as a lead.",
+   "found_by": [
+    "bf-2024-food-water-6"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Precision spraying technology (Iowa State University Extension)",
+   "url": "https://crops.extension.iastate.edu/cropnews/2024/08/precision-spraying-technology",
+   "date": "2024-08-22",
+   "outcome": "entry",
+   "entry_id": "2024-08-22-see-and-spray-iowa-state-demo",
+   "found_by": [
+    "bf-2024-food-water-6"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "See & Spray customers see 59% average herbicide savings in 2024 (Farms.com)",
+   "url": "https://www.farms.com/news/farm-equipment/see-spray-customers-see-59-average-herbicide-savings-in-2024-215613.aspx",
+   "date": "2024-09-19",
+   "outcome": "entry",
+   "entry_id": "2024-09-19-see-and-spray-million-acres",
+   "found_by": [
+    "bf-2024-food-water-6"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Smart sprayer study confirms AI's cost-cutting capabilities (WSSA)",
+   "url": "https://wssa.net/2026/01/smart-sprayer-study-confirms-ais-cost-cutting-capabilities/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "2026 item outside this window; may be a later See & Spray evaluation. Left as a lead.",
+   "found_by": [
+    "bf-2024-food-water-6"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Precision agriculture research measures effectiveness of See & Spray (University of Arkansas)",
+   "url": "https://uaex.uada.edu/media-resources/news/2025/march/03-10-2025-see-and-spray-research.aspx",
+   "date": "2025-03-10",
+   "outcome": "lead",
+   "reason": "Outside this window (March 2025); a later evaluation of the same project. Left as a lead.",
+   "found_by": [
+    "bf-2024-food-water-6"
    ],
    "category": "food-water"
   }

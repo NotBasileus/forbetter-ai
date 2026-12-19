@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-climate-1",
@@ -16,6 +16,21 @@
   {
    "id": "bf-2024-climate-3",
    "query": "AI wildfire OR forest carbon OR iceberg OR glacier monitoring results December 2024 study",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-climate-4",
+   "query": "AI methane OR emissions detection results 2024 July August satellite leaks found fixed",
+   "results": 16
+  },
+  {
+   "id": "bf-2024-climate-5",
+   "query": "AI deforestation OR carbon OR climate model study results September 2024 measured emissions reduction",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-climate-6",
+   "query": "AI contrails OR aviation emissions OR shipping fuel results 2024 trial measured reduction",
    "results": 10
   }
  ],
@@ -39,6 +54,83 @@
    "reason": "AI only sped up calculations; the result is a revised emissions estimate, with nothing measured about the AI or a benefit.",
    "found_by": [
     "bf-2024-climate-3"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "AI for operational methane emitter monitoring from space (arXiv)",
+   "url": "https://arxiv.org/abs/2408.04745v1",
+   "date": "2024-08-08",
+   "outcome": "entry",
+   "entry_id": "2024-08-08-unep-mars-s2l-first-preprint",
+   "found_by": [
+    "bf-2024-climate-4"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Artificial intelligence for methane detection: from continuous monitoring to verified mitigation (arXiv)",
+   "url": "https://arxiv.org/abs/2511.21777v1",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-11-26-unep-mars-s2l-preprint.",
+   "found_by": [
+    "bf-2024-climate-4"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "AI helping UN detect methane emissions and spark real reductions (UNEP)",
+   "url": "https://www.unep.org/en/news-and-stories/press-release/ai-helping-un-detect-methane-emissions-and-spark-real-reductions",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-07-15-unep-mars-ai-methane.",
+   "found_by": [
+    "bf-2024-climate-4"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Carbon Mapper achieves first Tanager-1 methane mitigation success",
+   "url": "https://prnewswire.com/news-releases/carbon-mapper-achieves-first-tanager-1-methane-mitigation-success-302307601.html",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; date and AI's part unclear. Left as a lead.",
+   "found_by": [
+    "bf-2024-climate-4"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "New study finds AI could reduce global emissions by 3.2 to 5.4 billion tonnes by 2035 (LSE Grantham)",
+   "url": "https://www.lse.ac.uk/granthaminstitute/news/new-study-finds-ai-could-reduce-global-emissions-annually-by-3-2-to-5-4-billion-tonnes-of-carbon-dioxide-equivalent-by-2035/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Projection only.",
+   "found_by": [
+    "bf-2024-climate-5"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Using AI and satellites to verify climate benefits of forests (Stanford)",
+   "url": "https://news.stanford.edu/stories/2025/11/ai-satellites-benefits-forests-ecosystems-climate-change",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "November 2025, outside this window; not opened here.",
+   "found_by": [
+    "bf-2024-climate-5"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "How AI is helping airlines mitigate the climate impact of contrails (Google)",
+   "url": "https://blog.google/technology/ai/ai-airlines-contrails-climate-change/",
+   "date": "2023-08-08",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2023-08-08-google-aa-contrail-test and follow-ups.",
+   "found_by": [
+    "bf-2024-climate-6"
    ],
    "category": "climate"
   }

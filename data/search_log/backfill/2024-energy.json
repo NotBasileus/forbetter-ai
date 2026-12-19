@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-energy-1",
@@ -17,6 +17,21 @@
    "id": "bf-2024-energy-3",
    "query": "machine learning battery OR solar OR wind operations results 2024 Q4 output increased measured",
    "results": 10
+  },
+  {
+   "id": "bf-2024-energy-4",
+   "query": "AI grid OR building energy savings measured results July 2024 OR September 2024 utility pilot percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-energy-5",
+   "query": "AI wind OR solar forecasting OR battery dispatch results 2024 measured savings operator August 2024 announced percent improvement",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-energy-6",
+   "query": "AI data center cooling OR industrial energy savings verified results 2024 July case study percent reduction",
+   "results": 20
   }
  ],
  "items": [
@@ -50,6 +65,50 @@
    "reason": "Vendor case study, likely April 2026 from the PDF name; 3.3 TWh voltage savings with no baseline. Confirm date before writing.",
    "found_by": [
     "bf-2024-energy-1"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "AI to reduce building energy use: pilot program update (MIT)",
+   "url": "https://sustainability.mit.edu/article/ai-reduce-building-energy-use-pilot-program-update-and-next-steps",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-03-12-mit-ai-building-energy-pilot.",
+   "found_by": [
+    "bf-2024-energy-4"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "NextEra, Santee Cooper point to real dollar savings from AI deployments (POWER)",
+   "url": "https://www.powermag.com/nextera-santee-cooper-point-to-real-dollar-savings-from-ai-deployments/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already considered; NextEra on the site as 2026-09-02-nextera-grid-composer-savings.",
+   "found_by": [
+    "bf-2024-energy-5"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Siemens saves Novva data centers over 2M kWh annually",
+   "url": "https://news.siemens.com/en-us/siemens-saves-novva-data-centers-over-2m-kwh-annually",
+   "date": "2024-07-22",
+   "outcome": "skipped",
+   "reason": "Opened: controller and sequence upgrades; the page does not say AI was used in the project.",
+   "found_by": [
+    "bf-2024-energy-6"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "AI-powered solar forecasting helps UK grid operator reduce balancing costs (pv magazine)",
+   "url": "https://www.pv-magazine.com/2025/11/07/ai-powered-solar-forecasting-helps-uk-grid-operator-reduce-balancing-costs/",
+   "date": "2025-11-07",
+   "outcome": "skipped",
+   "reason": "Outside this window (November 2025); not opened here.",
+   "found_by": [
+    "bf-2024-energy-5"
    ],
    "category": "energy"
   }

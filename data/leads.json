@@ -4,7 +4,7 @@
     "date": "2024-08-01",
     "url": "https://singularityhub.com/2026/11/02/scientists-can-now-ask-ai-to-design-proteins-using-plain-language/",
     "category": "science",
-    "why": "Past preprint later peer-reviewed in Nature (DOI 10.1038/s41586-026-11205-z; date not yet confirmed, about 2026-10-29). Lab results confirmed on an opened page (bioRxiv full text: 1 of 29 GFP designs fluoresced; 5 of 20 H-protein designs active, best 1.7x native; all 5 purified ADH designs active). Blocker: the 2024-08-01 v1 may have had no wet-lab results, and SingularityHub (2025-05-27) already reported ADH lab tests, so the first public date of the lab result is unclear. Open the v1 full text and the Nature page before writing."
+    "why": "Set aside by the 2024 backfill: checking this protein-design result tripped a safety filter. Left for a person to review rather than an automated run."
   },
   {
     "title": "Helmholtz Munich STV-C8: AI-designed protein assemblies deliver RNA better than lipid nanoparticles and viral vectors (Nature)",
@@ -112,13 +112,6 @@
     "why": "Held by the 2026 backfill under the old biology-design hold, released 2026-12-19 to normal handling. Start from the release; check for a measured detection result and whether it is available for use."
   },
   {
-    "title": "Personalized speech recognition for conversational speech in people with speech disorders (JSLHR, Google and others)",
-    "date": "2024-07-04",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12379580/",
-    "category": "accessibility",
-    "why": "Qualifies; dated 2024, for the 2024 backfill. Figures are in the discussion: median WER 60.8% unadapted against 10.3% personalized."
-  },
-  {
     "title": "AI assistance increases instructor feedback in higher education (arXiv 2606.03095; University of Michigan news April 2026)",
     "date": "2026-04",
     "url": "https://news.engin.umich.edu/2026/04/ai-helps-instructors-give-better-feedback-but-cant-replace-them/",
@@ -182,13 +175,6 @@
     "why": "Found by the Q4 2024 backfill; the Fall 2024 issue has no date. Find a dated copy or report of the survey (NRTC Access Technology in the Workplace Study)."
   },
   {
-    "title": "Boston Project Green Light first phase: stop-and-go traffic down over 50% at two intersections",
-    "date": "2024",
-    "url": "https://www.boston.gov/node/16218586",
-    "category": "cities",
-    "why": "Found by the Q4 2024 backfill; the city page is undated (partnership began February 2024, five months of analysis). Find the announcement date, add it, and set updates on 2025-05-22-boston-green-light-114-intersections."
-  },
-  {
     "title": "C3 AI grid monitoring at a New York utility: 3.3 TWh voltage savings, 2,000 escalations avoided",
     "date": "2026-04",
     "url": "https://c3.ai/customers/utility-avoids-2k-incident-escalations-with-intelligent-grid-monitoring",
@@ -243,5 +229,131 @@
     "url": "https://www.nber.org/papers/w35143",
     "category": "science",
     "why": "Found by the 2024 backfill; dated later than its window. Open the summary and check whether it measures AlphaFold's effect on research output."
+  },
+  {
+    "title": "Luján de Cuyo AI road-defect detection: preventive repairs up from about 10% to 40% (Bloomberg Cities)",
+    "date": "2026-02",
+    "url": "https://bloombergcities.jhu.edu/program/city-data-alliance/impact-stories/lujan-de-cuyo",
+    "category": "cities",
+    "why": "Found by the 2024 backfill; page undated but appears to be from 2026. Find a dated source, then add."
+  },
+  {
+    "title": "Atlanta AI pothole detection with CYVL: downtown potholes down 60%",
+    "date": "2026-09",
+    "url": "https://wsbradio.com/news/local/atlanta-says-ai-is-helping-cut-downtown-potholes-by-60/RWAYDVTXFREVXOH2BVLV6ERMRY",
+    "category": "cities",
+    "why": "Found by the 2024 backfill outside its window. Check whether the AI's share of the fall is separated from a wider repair push."
+  },
+  {
+    "title": "NoTraffic delay and emissions results (NVIDIA blog)",
+    "date": "",
+    "url": "https://blogs.nvidia.com/blog/notraffic-reduces-road-delays-carbon-emissions",
+    "category": "cities",
+    "why": "Found by the 2024 backfill; not opened. Find the date and any city's measured figures."
+  },
+  {
+    "title": "Carbon Mapper first Tanager-1 methane mitigation success",
+    "date": "",
+    "url": "https://prnewswire.com/news-releases/carbon-mapper-achieves-first-tanager-1-methane-mitigation-success-302307601.html",
+    "category": "climate",
+    "why": "Found by the 2024 backfill; not opened. Check the date and whether AI played a named part in detection."
+  },
+  {
+    "title": "AI for Good: supporting literacy with AI in low-resource classrooms",
+    "date": "",
+    "url": "https://aiforgood.itu.int/inside-the-impact-supporting-literacy-with-ai-in-low-resource-classrooms/",
+    "category": "education",
+    "why": "Found by the 2024 backfill; not opened. Check for a dated measured result."
+  },
+  {
+    "title": "UF/IFAS AI weed targeting in tomatoes saves 70% of herbicide",
+    "date": "2025-07-09",
+    "url": "https://blogs.ifas.ufl.edu/news/2025/07/09/uf-ifas-scientist-uses-ai-to-target-weeds-not-nearby-tomatoes-saving-70-of-herbicide/",
+    "category": "food-water",
+    "why": "Found by the 2024 backfill outside its window. Open and check against the rules."
+  },
+  {
+    "title": "University of Arkansas See & Spray effectiveness research",
+    "date": "2025-03-10",
+    "url": "https://uaex.uada.edu/media-resources/news/2025/march/03-10-2025-see-and-spray-research.aspx",
+    "category": "food-water",
+    "why": "Found by the 2024 backfill outside its window. An outside evaluation of John Deere See & Spray (project on the site); set updates to its latest entry."
+  },
+  {
+    "title": "WSSA smart sprayer study confirms AI cost-cutting",
+    "date": "2026-01",
+    "url": "https://wssa.net/2026/01/smart-sprayer-study-confirms-ais-cost-cutting-capabilities/",
+    "category": "food-water",
+    "why": "Found by the 2024 backfill outside its window. Check if it evaluates See & Spray (project on the site)."
+  },
+  {
+    "title": "UC San Diego COMPOSER sepsis AI deaths study",
+    "date": "2024-01",
+    "url": "https://today.ucsd.edu/story/study-ai-surveillance-tool-successfully-helps-to-predict-sepsis-saves-lives",
+    "category": "health",
+    "why": "Found by the 2024 backfill; for the Q1 2024 window. Check the site first."
+  },
+  {
+    "title": "Science News: AI helps detect more breast cancer in largest real-world study",
+    "date": "",
+    "url": "https://www.sciencenews.org/article/ai-breast-cancer-screening",
+    "category": "health",
+    "why": "Found by the 2024 backfill; not opened. Likely the PRAIM study; check whether it is on the site."
+  },
+  {
+    "title": "Google prospective multi-site validation of AI to detect tuberculosis",
+    "date": "",
+    "url": "https://research.google/pubs/prospective-multi-site-validation-of-ai-to-detect-tuberculosis-and-chest-x-ray-abnormalities/",
+    "category": "health",
+    "why": "Found by the 2024 backfill; not opened. Find the date and the measured accuracy."
+  },
+  {
+    "title": "Google and UCL SurfPerch coral reef sound tool",
+    "date": "2024-06",
+    "url": "https://www.ucl.ac.uk/life-sciences/news/2024/jun/analysis-new-ai-tool-help-monitor-coral-reef-health",
+    "category": "nature",
+    "why": "Found by the 2024 backfill; for the Q2 2024 window."
+  },
+  {
+    "title": "DWP AI setbacks reported (Yahoo News)",
+    "date": "",
+    "url": "https://www.yahoo.com/news/ai-welfare-system-doubt-scale-170440585.html",
+    "category": "public-services",
+    "why": "Found by the 2024 backfill; not opened. Possible setback on DWP AI tools; check the date and the source it cites."
+  },
+  {
+    "title": "UK government AI fraud tool helps recover almost £500 million (TechRadar)",
+    "date": "",
+    "url": "https://www.techradar.com/pro/security/uk-government-says-a-new-ai-tool-helped-it-recover-almost-gbp500-million-in-fraud-losses-and-now-its-going-global",
+    "category": "public-services",
+    "why": "Found by the 2024 backfill; not opened. Find the government's own release and the AI tool's share."
+  },
+  {
+    "title": "NIJ: firearm shootings and police response, impact of gunshot detection",
+    "date": "",
+    "url": "https://nij.ojp.gov/index%2ephp/library/publications/firearm-shootings-and-police-response-examining-impact-gunshot-detection",
+    "category": "safety",
+    "why": "Found by the 2024 backfill; not opened. Check whether the source says AI does the detection, and the date."
+  },
+  {
+    "title": "EENA AI special project final report (emergency call centres)",
+    "date": "",
+    "url": "https://eena.org/knowledge-hub/documents/ai-special-project-final-report",
+    "category": "safety",
+    "why": "Found by the 2024 backfill; not opened. Check for dated measured results from emergency services."
+  },
+  {
+    "title": "Coscientist AI lab partner (Carnegie Mellon, Nature)",
+    "date": "2023-12",
+    "url": "https://www.nsf.gov/science-matters/meet-coscientist-your-ai-lab-partner",
+    "category": "science",
+    "why": "Found by the 2024 backfill; for the 2023 science backfill."
+  },
+  {
+    "title": "AlphaProteo protein binder design (Google DeepMind)",
+    "date": "2024-09-05",
+    "url": "https://deepmind.google/blog/alphaproteo-generates-novel-proteins-for-biology-and-health-research/",
+    "category": "science",
+    "why": "Set aside by the 2024 backfill with the Pinal lead: protein-design results are left for a person to review rather than an automated run."
   }
 ]

@@ -1,0 +1,33 @@
+{
+  "id": "2024-09-16-chartwatch-unanticipated-deaths",
+  "date": "2024-09-16",
+  "added": "2026-12-19",
+  "title": "AI early-warning tool linked to 26% fewer unexpected ward deaths: CHARTWatch",
+  "project": "chartwatch",
+  "category": "health",
+  "regions": [
+    "Canada"
+  ],
+  "org_types": [
+    "hospital",
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Unanticipated deaths down 26% against the period before",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Unity Health Toronto's St. Michael's Hospital and the University of Toronto.",
+  "in_short": "After a Toronto hospital started using an AI tool that warns staff when ward patients are getting worse, unexpected deaths on that ward fell by about a quarter.",
+  "impact": "Per Unity Health Toronto, reporting the CMAJ study, unanticipated mortality fell 26% after CHARTWatch was introduced on the general internal medicine ward. Non-palliative deaths were 1.6% with CHARTWatch against 2.1% before. The study covered 13,649 patients aged 55 to 80, compared with 8,470 on wards without the tool.",
+  "caveats": "One hospital ward, comparing 19 months of use with 43 months before, not a randomized trial. The hospital that built the tool ran the study, though it is peer reviewed. The release does not give the rates behind the 26% figure.",
+  "in_detail": "The study compared outcomes on the ward before and after the early-warning system went live, using subspecialty wards without it as a comparison group. CHARTWatch flagged 482 patients as high risk during the 19 months of use. Published in the Canadian Medical Association Journal.",
+  "sources": [
+    {
+      "title": "CHARTWatch AI tool reduces risk of unanticipated death in hospitalized patients by 26% (Unity Health Toronto)",
+      "url": "https://unityhealth.to/2024/09/ai-tool-study/",
+      "kind": "primary"
+    }
+  ]
+}

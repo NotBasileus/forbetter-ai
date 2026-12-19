@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-safety-1",
@@ -16,6 +16,21 @@
   {
    "id": "bf-2024-safety-3",
    "query": "AI workplace OR mining OR drowning safety system results December 2024 incidents reduced",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-safety-4",
+   "query": "AI flood OR earthquake OR disaster early warning results 2024 August September people alerted evacuated measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-safety-5",
+   "query": "AI traffic camera OR driver monitoring safety results July 2024 crashes fatalities reduced fleet study",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-safety-6",
+   "query": "AI gunshot OR emergency dispatch OR 911 triage results 2024 response time evaluation",
    "results": 10
   }
  ],
@@ -83,6 +98,61 @@
    "reason": "Consultancy overview; no specific measured result.",
    "found_by": [
     "bf-2024-safety-3"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI enhances flood warnings but cannot erase risk of disaster (Jakarta Post)",
+   "url": "https://www.thejakartapost.com/culture/2024/10/15/ai-enhances-flood-warnings-but-cannot-erase-risk-of-disaster.html",
+   "date": "2024-10-15",
+   "outcome": "skipped",
+   "reason": "Commentary piece; no new measured result in the snippet. Not opened.",
+   "found_by": [
+    "bf-2024-safety-4"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "How governments and organizations are leveraging Google's AI for crisis resilience",
+   "url": "https://blog.google/innovation-and-ai/technology/research/technology-global-crisis-resilience/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Roundup of earlier results.",
+   "found_by": [
+    "bf-2024-safety-4"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI safety solutions see 73% reduction in crash rates, Samsara report (FreightWaves)",
+   "url": "https://www.freightwaves.com/news/ai-safety-solutions-see-73-reduction-in-crash-rates-samsara-report",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-10-28-samsara-fleet-crash-rates.",
+   "found_by": [
+    "bf-2024-safety-5"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Firearm shootings and police response: examining the impact of gunshot detection (NIJ)",
+   "url": "https://nij.ojp.gov/index%2ephp/library/publications/firearm-shootings-and-police-response-examining-impact-gunshot-detection",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; whether the system uses AI and the date are unclear. Left as a lead.",
+   "found_by": [
+    "bf-2024-safety-6"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "EENA AI special project final report",
+   "url": "https://eena.org/knowledge-hub/documents/ai-special-project-final-report",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; date unclear. Left as a lead.",
+   "found_by": [
+    "bf-2024-safety-6"
    ],
    "category": "safety"
   }

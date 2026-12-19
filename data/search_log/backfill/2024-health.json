@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-health-1",
@@ -16,6 +16,26 @@
   {
    "id": "bf-2024-health-3",
    "query": "AI health deployment results December 2024 hospital OR NHS measured patients faster",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-4",
+   "query": "AI mammography OR cancer screening study results August 2024 detection rate real-world",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-5",
+   "query": "AI clinical deployment results September 2024 hospital mortality OR sepsis OR deterioration study",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-6",
+   "query": "AI tuberculosis OR malaria OR eye screening low-income results July 2024 study detection",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-7",
+   "query": "\"Reader bias in breast cancer screening related to cancer prevalence and artificial intelligence decision support\" European Radiology",
    "results": 10
   }
  ],
@@ -61,6 +81,62 @@
    "reason": "Already on the site as 2025-09-04-tortus-ai-scribe-london-trial.",
    "found_by": [
     "bf-2024-health-3"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI improves breast cancer detection but requires careful monitoring (AJMC)",
+   "url": "https://www.ajmc.com/view/ai-improves-breast-cancer-detection-but-requires-careful-monitoring",
+   "date": "2024-01-02",
+   "outcome": "entry",
+   "entry_id": "2024-01-02-lunit-mammography-reader-bias-study",
+   "found_by": [
+    "bf-2024-health-4",
+    "bf-2024-health-7"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "CHARTWatch AI tool reduces risk of unanticipated death by 26% (Unity Health Toronto)",
+   "url": "https://unityhealth.to/2024/09/ai-tool-study/",
+   "date": "2024-09-16",
+   "outcome": "entry",
+   "entry_id": "2024-09-16-chartwatch-unanticipated-deaths",
+   "found_by": [
+    "bf-2024-health-5"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI helps doctors detect more breast cancer in the largest real-world study (Science News)",
+   "url": "https://www.sciencenews.org/article/ai-breast-cancer-screening",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; likely the PRAIM study from January 2025. Left as a lead for checking against the site.",
+   "found_by": [
+    "bf-2024-health-4"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Study: AI surveillance tool helps predict sepsis, saves lives (UC San Diego)",
+   "url": "https://today.ucsd.edu/story/study-ai-surveillance-tool-successfully-helps-to-predict-sepsis-saves-lives",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; a January 2024 result, left for the Q1 2024 window.",
+   "found_by": [
+    "bf-2024-health-5"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Prospective multi-site validation of AI to detect tuberculosis (Google Research)",
+   "url": "https://research.google/pubs/prospective-multi-site-validation-of-ai-to-detect-tuberculosis-and-chest-x-ray-abnormalities/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; date unclear. Left as a lead.",
+   "found_by": [
+    "bf-2024-health-6"
    ],
    "category": "health"
   }

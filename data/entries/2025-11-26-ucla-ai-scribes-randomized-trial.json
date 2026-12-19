@@ -1,0 +1,33 @@
+{
+  "id": "2025-11-26-ucla-ai-scribes-randomized-trial",
+  "date": "2025-11-26",
+  "added": "2026-12-19",
+  "title": "One AI scribe trims note time, the other shows no clear gain in trial: UCLA Health",
+  "project": "ucla-health-ai-scribes",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Note time cut about 10% more than usual care, for one tool",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "UCLA Health researchers, testing Microsoft DAX and Nabla, published in NEJM AI.",
+  "in_short": "In a randomized trial with UCLA doctors, one AI scribe cut the time spent writing notes slightly more than usual practice, while the other did not make a clear difference. Both brought small burnout gains.",
+  "impact": "With Nabla, average time per note fell from 4:30 to 3:49, against 4:22 to 4:04 for doctors without a scribe, a difference of about 9.5% that was statistically significant. DAX's smaller drop was not significant. Burnout scores improved about 7% against control in both AI arms (UCLA Health).",
+  "caveats": "Two months at one health system. Doctors reported occasional clinically significant errors in drafts and one mild patient safety event. The time saved is staff time; effects on patients were not measured. The authors say the burnout gains need confirming. An earlier preprint was not checked.",
+  "in_detail": "A randomized trial in routine care assigned 238 physicians across 14 specialties to one of two ambient AI scribes or usual documentation, from November 2024 to January 2025, covering about 72,000 encounters. Outcomes included time spent writing notes and validated burnout and workload measures.",
+  "sources": [
+    {
+      "title": "UCLA study finds AI scribes may reduce documentation time and improve physician well-being (UCLA Health)",
+      "url": "https://www.uclahealth.org/news/release/ucla-study-finds-ai-scribes-may-reduce-documentation-time",
+      "kind": "primary"
+    }
+  ]
+}

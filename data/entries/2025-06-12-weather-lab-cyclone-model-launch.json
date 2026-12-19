@@ -1,0 +1,39 @@
+{
+  "id": "2025-06-12-weather-lab-cyclone-model-launch",
+  "date": "2025-06-12",
+  "added": "2026-12-19",
+  "title": "AI cyclone model gains about 1.5 days on five-day track forecasts: Google DeepMind",
+  "project": "deepmind-weather-lab-cyclones",
+  "category": "weather",
+  "regions": [
+    "Global",
+    "Atlantic",
+    "Pacific"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Five-day tracks as good as ENS at 3.5 days, on past storms",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google DeepMind, which shared the model through its Weather Lab site and with the US National Hurricane Center.",
+  "in_short": "On past storms, Google DeepMind's AI cyclone model forecast where storms would go about a day and a half further ahead than Europe's leading ensemble model. The hurricane center began viewing its live forecasts that season.",
+  "impact": "On 2023 and 2024 North Atlantic and East Pacific storms checked against hurricane center observations, the model's five-day track forecasts were on average 140 km closer to the storm's actual position than ECMWF's ENS, matching ENS's 3.5-day accuracy. It also had a lower average intensity error than NOAA's HAFS model; no figure was given (Google DeepMind).",
+  "caveats": "Internal testing by the builder on past storms; live checks were still to come. Researchers at Colorado State University's CIRA reported comparable or better skill than top operational models, without figures. Weather Lab forecasts are not official warnings. Better tracks are a step from fewer losses, which were not measured.",
+  "in_detail": "The model is probabilistic: it adds random perturbations in a single prediction step and produces 50 possible outcomes for each storm. It was trained on general weather data plus records of nearly 5,000 cyclones. Track and intensity were compared with the ECMWF ensemble and NOAA's regional HAFS model on two recent seasons.",
+  "sources": [
+    {
+      "title": "Weather Lab: cyclone predictions with AI (Google DeepMind)",
+      "url": "https://deepmind.google/discover/blog/weather-lab-cyclone-predictions-with-ai/",
+      "kind": "primary"
+    },
+    {
+      "title": "How we're using AI to help track and predict cyclones (Google)",
+      "url": "https://blog.google/technology/google-deepmind/weather-lab-ai-cyclone-prediction-tracking/",
+      "kind": "primary"
+    }
+  ]
+}

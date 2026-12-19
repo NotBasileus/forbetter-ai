@@ -110,5 +110,47 @@
     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synthid-bio/",
     "category": "safety",
     "why": "Held by the 2026 backfill under the old biology-design hold, released 2026-12-19 to normal handling. Start from the release; check for a measured detection result and whether it is available for use."
+  },
+  {
+    "title": "SINTEF and Statped real-time Norwegian Sign Language recognition, 95% test accuracy with 12 users",
+    "date": "2025-02",
+    "url": "https://www.sintef.no/en/latest-news/2025/real-time-sign-language-translation-using-ai/",
+    "category": "accessibility",
+    "why": "Found by the Q2 2025 backfill. Page undated; find the publication date, then write with method none."
+  },
+  {
+    "title": "Personalized speech recognition for conversational speech in people with speech disorders (JSLHR, Google and others)",
+    "date": "2024-07-04",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12379580/",
+    "category": "accessibility",
+    "why": "Qualifies; dated 2024, for the 2024 backfill. Figures are in the discussion: median WER 60.8% unadapted against 10.3% personalized."
+  },
+  {
+    "title": "AI assistance increases instructor feedback in higher education (arXiv 2606.03095; University of Michigan news April 2026)",
+    "date": "2026-04",
+    "url": "https://news.engin.umich.edu/2026/04/ai-helps-instructors-give-better-feedback-but-cant-replace-them/",
+    "category": "education",
+    "why": "Found by the Q2 2025 backfill; 2026 result not yet on the site. Open the news page and abstract, check the earliest date."
+  },
+  {
+    "title": "Australian Treasury Microsoft Copilot trial evaluation: staff rated it less useful than expected",
+    "date": "2025-02",
+    "url": "https://evaluation.treasury.gov.au/sites/evaluation.treasury.gov.au/files/2025-02/evaluation-generative-artificial-intelligence-summary.pdf",
+    "category": "public-services",
+    "why": "Q1 2025 window; possible mixed or setback for the UK-style Copilot trials. Check the summary for measured figures and exact date."
+  },
+  {
+    "title": "NatWest AI cheque fraud detection: 350 fraudulent cheques a month, clearing costs halved (DXC)",
+    "date": "2026-09-16",
+    "url": "https://dxc.com/insights/knowledge-base/article/banks-reduce-ai-scam-losses-with-shared-intelligence",
+    "category": "safety",
+    "why": "Vendor figures; find NatWest's or DXC's original customer story and its date before writing."
+  },
+  {
+    "title": "CLEAN enzyme function prediction (Science, University of Illinois)",
+    "date": "2023-03-30",
+    "url": "https://news.illinois.edu/ai-predicts-enzyme-function-better-than-leading-tools/",
+    "category": "health",
+    "why": "2023 result; news page gives no figures. Check the Science abstract in the 2023 backfill."
   }
 ]

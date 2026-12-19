@@ -1,0 +1,37 @@
+{
+  "id": "2025-06-12-bangkok-ai-traffic-signals",
+  "date": "2025-06-12",
+  "added": "2026-12-19",
+  "title": "AI-timed traffic lights at 72 junctions cut delays 10 to 41%, city says: Bangkok",
+  "project": "bangkok-adaptive-traffic-signals",
+  "category": "cities",
+  "regions": [
+    "Thailand"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Delays cut 10% to 41%; the lower end is a small gain",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The Bangkok Metropolitan Administration, with results presented by Governor Chadchart Sittipunt.",
+  "in_short": "Bangkok replaced fixed-timer traffic lights at 72 busy junctions with cameras and AI that set the timing from live traffic. The city says delays at those junctions fell.",
+  "impact": "The governor reported that travel delays at the 72 intersections, running the system since March 2025, fell by an average of 10% to 41%. Early off-peak trials showed a 15% improvement in traffic flow (Nation Thailand).",
+  "caveats": "Figures come from the city that runs the system, with no method, baseline period or per-junction data given; rated on the lower end of the range. Peak-hour data were still being collected with police. Effects on emissions or safety were not measured.",
+  "in_detail": "Cameras count vehicles lane by lane in every direction, and a central system uses AI to adjust signal phases, switching when no cars are waiting. The 72 sites are among roughly 500 signalized intersections in the city. The figures were presented at a meeting of city executives about three months after activation.",
+  "sources": [
+    {
+      "title": "Bangkok reveals smart traffic signals reduce congestion by up to 41% (Nation Thailand)",
+      "url": "https://www.nationthailand.com/thailand/bangkok/40051153",
+      "kind": "independent"
+    },
+    {
+      "title": "Bangkok's new smart traffic signals cut waiting times by up to 41% (Time Out Bangkok)",
+      "url": "https://www.timeout.com/bangkok/news/bangkoks-new-smart-traffic-signals-cut-waiting-times-by-up-to-41-061825",
+      "kind": "independent"
+    }
+  ]
+}

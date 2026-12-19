@@ -1,0 +1,33 @@
+{
+  "id": "2025-06-03-harvard-ai-tutor-scientific-reports",
+  "date": "2025-06-03",
+  "added": "2026-12-19",
+  "title": "Peer review confirms AI tutor beat active-learning class in physics trial: Harvard",
+  "project": "harvard-physics-ai-tutor",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Physics instructors at Harvard University, publishing in Scientific Reports.",
+  "in_short": "The Harvard trial of an AI physics tutor passed peer review. Students again scored higher after AI lessons at home than after active-learning classes, in less time.",
+  "impact": "Median post-test scores were 4.5 with the AI tutor and 3.5 in class, from a pre-test median of 2.75; the regression effect size was 0.63. Median time with the tutor was 49 minutes, against about 60 minutes of class (Scientific Reports).",
+  "caveats": "Same single course and short crossover design as the preprint; authors are the tutor's builders. Ceiling effects on the test limit the size estimates. Exams later in the term were not the measured outcome.",
+  "in_detail": "The published crossover randomized trial covered 194 eligible students in an introductory physics course for life-science majors. Analyses used Mann-Whitney tests and linear and quantile regression with controls. AI-group students also reported higher engagement and motivation, while enjoyment and growth mindset did not differ.",
+  "sources": [
+    {
+      "title": "AI tutoring outperforms in-class active learning: an RCT (Scientific Reports)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2024-05-14-harvard-ai-tutor-physics-preprint"
+}

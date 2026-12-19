@@ -1,0 +1,33 @@
+{
+  "id": "2025-09-09-tma-ecuador-acoustic-ai-year-one",
+  "date": "2025-09-09",
+  "added": "2026-12-19",
+  "title": "AI sound monitoring documents seven threatened species in a reserve: Ecuador",
+  "project": "tma-jama-coaque-acoustic-monitoring",
+  "category": "nature",
+  "regions": [
+    "Ecuador"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Species counts with no earlier survey to compare",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Third Millennium Alliance, which runs the reserve, with Huawei Ecuador under its TECH4ALL program.",
+  "in_short": "In a 3,000-acre forest reserve in Ecuador, AI listening devices picked out chainsaw sounds for rangers and identified threatened animals from their calls. The first year documented seven threatened species.",
+  "impact": "Over 2023 to 2024, recordings from 30 offline audio devices were classified by a neural network, documenting seven internationally threatened species; the model classified six of them well and did worse on the Ecuadorian capuchin monkey. Seven satellite-linked devices sent sounds to an AI platform that flags chainsaws (Huawei blog by TMA).",
+  "caveats": "Reported by the reserve operator and its technology sponsor, with no accuracy figures, no count of chainsaw alerts or ranger responses, and no earlier survey to compare. Whether logging fell was not measured.",
+  "in_detail": "Canopy devices stream audio by satellite for near real-time chainsaw detection, while AudioMoth recorders collect audio for later species classification by a convolutional neural network. The survey targeted 25 bird species across four land-use types and found more species in native forest and agroforestry than elsewhere.",
+  "sources": [
+    {
+      "title": "Year 1 Findings: How Is Tech Protecting Biodiversity in Ecuador's Pacific Forest? (Huawei blog)",
+      "url": "https://blog.huawei.com/en/post/2025/9/9/tech4all-protecting-biodiversity-ecuador",
+      "kind": "primary"
+    }
+  ]
+}

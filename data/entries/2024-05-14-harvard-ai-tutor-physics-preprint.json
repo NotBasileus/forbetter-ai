@@ -1,0 +1,37 @@
+{
+  "id": "2024-05-14-harvard-ai-tutor-physics-preprint",
+  "date": "2024-05-14",
+  "added": "2026-12-19",
+  "title": "AI tutor doubles learning gains over active-learning class in trial: Harvard",
+  "project": "harvard-physics-ai-tutor",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Learning gains about double those of an active-learning class",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Physics instructors at Harvard University, who built the tutor and taught the course.",
+  "in_short": "In a Harvard physics course, students who learned a lesson from an AI tutor at home gained about twice as much as when they learned it in an active-learning class, in less time.",
+  "impact": "In a preliminary analysis of 194 students, learning gains with the AI tutor were about double those in class; mean post-test scores were 4.4 against 3.6 (Harvard Gazette). The preprint reports students learned more than twice as much in less time and felt more engaged and motivated.",
+  "caveats": "Built and tested by the course's own instructors, in one elite university course over two lessons; a preprint at this stage. Tests came right after each lesson, so lasting learning was not measured. Rated on the doubling, the lower of two readings of the gain.",
+  "in_detail": "A crossover randomized trial in fall 2023: students in small groups each took one lesson with the AI tutor and one in an active-learning lecture, with tests before and after each. The tutor was designed around research-based teaching practices used in the course.",
+  "sources": [
+    {
+      "title": "AI Tutoring Outperforms Active Learning (Research Square preprint)",
+      "url": "https://www.researchsquare.com/article/rs-4243877/v1",
+      "kind": "primary"
+    },
+    {
+      "title": "Professor tailored AI tutor to physics course. Engagement doubled. (Harvard Gazette)",
+      "url": "https://news.harvard.edu/gazette/story/2024/09/professor-tailored-ai-tutor-to-physics-course-engagement-doubled/",
+      "kind": "primary"
+    }
+  ]
+}

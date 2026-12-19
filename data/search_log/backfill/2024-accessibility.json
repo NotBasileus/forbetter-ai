@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-accessibility-1",
@@ -51,6 +51,26 @@
   {
    "id": "bf-2024-accessibility-10",
    "query": "AccessWorld Fall 2024 issue McDonnall \"Be My AI\" remote sighted assistance workplace study",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-11",
+   "query": "AI accessibility study results January OR February OR March 2024 blind OR deaf users measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-12",
+   "query": "AI speech recognition OR captions for people with disabilities evaluation early 2024 results",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-13",
+   "query": "AI glasses OR navigation app visually impaired trial 2024 results participants tasks",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-14",
+   "query": "AI vision assistant blind users study 2024 Be My AI OR Seeing AI evaluation participants accuracy rated",
    "results": 10
   }
  ],
@@ -186,6 +206,61 @@
    "reason": "Not opened; date unclear. Left as a lead.",
    "found_by": [
     "bf-2024-accessibility-9"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "The AI quagmire executive summary (AFB)",
+   "url": "https://www.afb.org/research-and-initiatives/ai-series/ai-quagmire/executive-summary",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Policy report from 2026; not a new measured result in this window.",
+   "found_by": [
+    "bf-2024-accessibility-11"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "The state of automatic speech recognition (3Play Media)",
+   "url": "https://3playmedia.com/access/2024-hub/state-of-asr",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; vendor report on captioning accuracy. Left as a lead.",
+   "found_by": [
+    "bf-2024-accessibility-12"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "AI tools demonstrate effectiveness at helping people with vision loss complete tasks (Healio)",
+   "url": "https://cm.healio.com/news/optometry/20250325/ai-tools-demonstrate-effectiveness-at-helping-people-with-vision-loss-complete-tasks",
+   "date": "2025-03-25",
+   "outcome": "lead",
+   "reason": "Page would not open (restricted). Left as a lead.",
+   "found_by": [
+    "bf-2024-accessibility-13"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Smartphone navigation app for people with blindness and low vision (Harvard SEAS)",
+   "url": "https://seas.harvard.edu/news/smartphone-navigation-app-people-blindness-and-low-vision",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; date unclear. Left as a lead.",
+   "found_by": [
+    "bf-2024-accessibility-13"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Investigating use cases of AI-powered scene description applications for blind and low vision people (arXiv)",
+   "url": "https://arxiv.org/abs/2403.15604v1",
+   "date": "2024-03-22",
+   "outcome": "entry",
+   "entry_id": "2024-03-22-ai-scene-description-diary-study",
+   "found_by": [
+    "bf-2024-accessibility-14"
    ],
    "category": "accessibility"
   }

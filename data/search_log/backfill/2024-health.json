@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-health-1",
@@ -56,6 +56,21 @@
   {
    "id": "bf-2024-health-11",
    "query": "AI-enabled electrocardiography alert all-cause mortality pragmatic randomized trial Nature Medicine Tri-Service General Hospital 31%",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-12",
+   "query": "AI health study results January OR February OR March 2024 randomized OR deployment patients outcomes published",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-13",
+   "query": "AI mammography OR screening study results published March 2024 cancer detection rate increase",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-14",
+   "query": "AI tool hospital study February 2024 reduced time OR deaths OR readmissions results journal",
    "results": 10
   }
  ],
@@ -235,6 +250,61 @@
    "reason": "Not opened; date unclear. Left as a lead.",
    "found_by": [
     "bf-2024-health-10"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "GPT-4 advice and physician chest-pain decisions (medRxiv preprint; Stanford HAI coverage)",
+   "url": "https://www.medrxiv.org/content/10.1101/2023.11.24.23298844v1",
+   "date": "2023-11-27",
+   "outcome": "skipped",
+   "reason": "Opened the HAI article and medRxiv abstract: 'significant improvement' with no figures; bare claim.",
+   "found_by": [
+    "bf-2024-health-12"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI successfully helps detecting more breast cancers around Danish capital",
+   "url": "https://di.ku.dk/english/news/2024/ai-successfully-helps-detecting-more-breast-cancers-around-danish-capital",
+   "date": "2024-06-04",
+   "outcome": "entry",
+   "entry_id": "2024-06-04-denmark-ai-breast-screening-radiology",
+   "found_by": [
+    "bf-2024-health-13"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "ChartWatch AI tool reduces unanticipated deaths",
+   "url": "https://www.utoronto.ca/news/ai-tool-reduces-risk-unexpected-hospital-deaths-26-cent-study",
+   "date": "2024-09-16",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2024-09-16-chartwatch-unanticipated-deaths.",
+   "found_by": [
+    "bf-2024-health-14"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Nurses and AI collaborate to save lives (CONCERN)",
+   "url": "https://www.cuimc.columbia.edu/news/nurses-and-ai-collaborate-save-lives",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2024-06-04-concern-ews-trial-preprint and its Nature Medicine follow-up.",
+   "found_by": [
+    "bf-2024-health-14"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "RWJBarnabas and Rutgers AI tool detects patients at risk earlier",
+   "url": "https://www.rutgers.edu/news/rwjbarnabas-health-and-rutgers-researchers-find-ai-tool-helps-detect-patients-risk-earlier",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-07-28-rwjbarnabas-deterioration-alerts-mortality.",
+   "found_by": [
+    "bf-2024-health-14"
    ],
    "category": "health"
   }

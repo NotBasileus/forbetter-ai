@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-education-1",
@@ -46,6 +46,21 @@
   {
    "id": "bf-2024-education-9",
    "query": "AI tutoring OR chatbot university course study results June 2024 exam scores",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-education-10",
+   "query": "AI tutor OR chatbot education study results January February March 2024 students learning randomized",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-education-11",
+   "query": "AI education results 2024 February school pilot teachers time saved OR students outcomes measured report",
+   "results": 18
+  },
+  {
+   "id": "bf-2024-education-12",
+   "query": "AI reading OR math app evaluation low-income countries 2024 results learning gains SD",
    "results": 10
   }
  ],
@@ -168,6 +183,83 @@
    "entry_id": "2025-03-24-macquarie-virtual-peer-exam-scores",
    "found_by": [
     "bf-2024-education-9"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "AI tutoring enhances student learning without crowding out reading effort (IZA DP 18338)",
+   "url": "https://docs.iza.org/dp18338.pdf",
+   "date": "2025-12-01",
+   "outcome": "entry",
+   "entry_id": "2025-12-01-ai-tutor-reading-effort-experiment",
+   "found_by": [
+    "bf-2024-education-10"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "An AI tutor helped Harvard students learn more physics in less time (KQED)",
+   "url": "https://kqed.org/mindshift/64694/an-ai-tutor-helped-harvard-students-learn-more-physics-in-less-time",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Harvard AI tutor already on the site.",
+   "found_by": [
+    "bf-2024-education-10"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "How AI is giving Northern Ireland teachers time back (Google)",
+   "url": "https://blog.google/technology/google-deepmind/ai-classroom-northern-ireland/",
+   "date": "2025-11-10",
+   "outcome": "entry",
+   "entry_id": "2025-11-10-northern-ireland-teachers-gemini-pilot",
+   "found_by": [
+    "bf-2024-education-11"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Teachers using ChatGPT alongside a guide can cut lesson planning time by over 30% (EEF)",
+   "url": "https://educationendowmentfoundation.org.uk/news/teachers-using-chatgpt-alongside-a-guide-to-support-them-to-use-it-effectively-can-cut-lesson-planning-time-by-over-30-per-cent",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2024-12-12-eef-chatgpt-lesson-planning-trial.",
+   "found_by": [
+    "bf-2024-education-11"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Connecticut AI pilot project report, October 2026 (CCERC)",
+   "url": "https://portal.ct.gov/ccerc/-/media/ccerc/reports/ai-pilot-project-october-2026.pdf",
+   "date": "2026-10",
+   "outcome": "lead",
+   "reason": "Not opened; 2026 report. Left as a lead.",
+   "found_by": [
+    "bf-2024-education-11"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Effective and scalable math support: evidence on the impact of an AI tutor in Ghana (arXiv)",
+   "url": "https://arxiv.org/abs/2402.09809v1",
+   "date": "2024-02-15",
+   "outcome": "entry",
+   "entry_id": "2024-02-15-rori-ghana-math-trial",
+   "found_by": [
+    "bf-2024-education-12"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Making AI tutoring work for poorer schools (IZA DP 19025)",
+   "url": "https://docs.iza.org/dp19025.pdf",
+   "date": "2026-10",
+   "outcome": "skipped",
+   "reason": "Review essay, already logged; its Rori trial is now on the site.",
+   "found_by": [
+    "bf-2024-education-12"
    ],
    "category": "education"
   }

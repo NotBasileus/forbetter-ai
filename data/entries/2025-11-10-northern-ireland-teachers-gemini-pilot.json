@@ -1,0 +1,33 @@
+{
+  "id": "2025-11-10-northern-ireland-teachers-gemini-pilot",
+  "date": "2025-11-10",
+  "added": "2026-12-19",
+  "title": "Teachers report 10 hours a week saved in an AI pilot: Northern Ireland C2k and Gemini",
+  "project": "c2k-gemini-teacher-pilot",
+  "category": "education",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Teachers' own estimates of time saved, with no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Education Authority's C2k service in Northern Ireland and Google for Education.",
+  "in_short": "About 100 teachers in Northern Ireland given AI tools for six months said the tools saved them an average of 10 hours a week.",
+  "impact": "Per Google, teachers in the six-month pilot reported saving an average of 10 hours per week with Gemini, and the pilot recorded more than 600 distinct uses.",
+  "caveats": "Teachers' own estimates, published by the company that supplied the tool, with no comparison group or measurement method stated. Google calls the results still early. Whether saved time changed teaching or pupils' learning was not measured.",
+  "in_detail": "Around 100 teachers received Gemini and Google Workspace tools, including NotebookLM, through C2k. The figures come from teacher reports during the pilot. No independent evaluation is named.",
+  "sources": [
+    {
+      "title": "How AI is giving Northern Ireland teachers time back (Google)",
+      "url": "https://blog.google/technology/google-deepmind/ai-classroom-northern-ireland/",
+      "kind": "primary"
+    }
+  ]
+}

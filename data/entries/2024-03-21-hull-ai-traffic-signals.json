@@ -1,0 +1,32 @@
+{
+  "id": "2024-03-21-hull-ai-traffic-signals",
+  "date": "2024-03-21",
+  "added": "2026-12-19",
+  "title": "AI signal timing trial reports shorter peak journeys: Hull City Council",
+  "project": "hull-ai-traffic-signals",
+  "category": "cities",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Only a best-case \"up to 16.9%\" figure was given",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Hull City Council, with funding from the Department for Transport.",
+  "in_short": "A trial in Hull of AI that changes traffic light timings using live traffic data was reported to cut peak-hour journey times.",
+  "impact": "Per Govlaunch, citing the council, the system reduced average journey times by up to 16.9% during peak hours in its initial trial.",
+  "caveats": "Only a best-case figure is given, with no baseline, period or method, so it is rated minor. The council's own claim, repeated by a project listing site; the council release could not be opened.",
+  "in_detail": "The initial trial adjusted signal timings from real-time traffic data, with the aim of expanding citywide. The page names no comparison method or measurement period.",
+  "sources": [
+    {
+      "title": "Kingston upon Hull City Council alleviates traffic congestion with AI (Govlaunch)",
+      "url": "https://govlaunch.com/projects/kingston-upon-hull-city-council-gb-alleviates-traffic-congestion-with-ai",
+      "kind": "independent"
+    }
+  ]
+}

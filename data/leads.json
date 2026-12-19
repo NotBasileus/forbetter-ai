@@ -14,13 +14,6 @@
     "why": "Not finished on 2026-12-19: two searches did not surface the Nature Communications page or an earlier preprint, and the run's web search budget ran out. Find the paper through a search result, then start from the abstract: earlier preprint, and what was confirmed in the lab."
   },
   {
-    "title": "GOV.UK Chat first generative AI experiment findings",
-    "date": "2024-01-18",
-    "url": "https://insidegovuk.blog.gov.uk/2024/01/18/the-findings-of-our-first-generative-ai-experiment-gov-uk-chat/",
-    "category": "public-services",
-    "why": "Not opened on 2026-12-19: the URL taken from this file was refused (a page must first appear in a search result), and the shared search budget ran out before a search could surface it. Search for the Inside GOV.UK post by title, then open it. Project govuk-chat is on the site; this would be its earliest entry (set the 2026-03-16 entry's updates to it)."
-  },
-  {
     "title": "Google prospective multi-site validation of AI to detect tuberculosis",
     "date": "",
     "url": "https://research.google/pubs/prospective-multi-site-validation-of-ai-to-detect-tuberculosis-and-chest-x-ray-abnormalities/",
@@ -306,5 +299,96 @@
     "url": "https://www.govtech.com/digital-cities-2026-500-000-or-more-population-category",
     "category": "public-services",
     "why": "First skipped on 2026-12-19 under the general-business-tools rule, while the same run entered HMRC and Buckinghamshire Copilot staff-time results following site precedent (2026-01-29-dwp-copilot-evaluation, 2025-06-02-uk-civil-service-copilot-experiment). Judge again on that precedent: find each city's own source with measured figures and a date; skip if the figures are only estimates."
+  },
+  {
+    "title": "3Play Media state of automatic speech recognition 2024",
+    "date": "",
+    "url": "https://3playmedia.com/access/2024-hub/state-of-asr",
+    "category": "accessibility",
+    "why": "Found by the Q1 2024 backfill; not opened. Find the date, a primary source and measured figures."
+  },
+  {
+    "title": "Healio: AI tools help people with vision loss complete tasks (study, March 2025)",
+    "date": "",
+    "url": "https://cm.healio.com/news/optometry/20250325/ai-tools-demonstrate-effectiveness-at-helping-people-with-vision-loss-complete-tasks",
+    "category": "accessibility",
+    "why": "Found by the Q1 2024 backfill; not opened. Find the date, a primary source and measured figures."
+  },
+  {
+    "title": "Harvard SEAS smartphone navigation app for people with blindness and low vision",
+    "date": "",
+    "url": "https://seas.harvard.edu/news/smartphone-navigation-app-people-blindness-and-low-vision",
+    "category": "accessibility",
+    "why": "Found by the Q1 2024 backfill; not opened. Find the date, a primary source and measured figures."
+  },
+  {
+    "title": "Nashville traffic signal technology early gains",
+    "date": "",
+    "url": "https://www.aol.com/articles/traffic-signal-tech-shows-early-110323587.html",
+    "category": "cities",
+    "why": "Found by the Q1 2024 backfill; not opened. Find the date, a primary source and measured figures."
+  },
+  {
+    "title": "Kyle, Texas AI agent for city services (Salesforce)",
+    "date": "",
+    "url": "https://www.salesforce.com/news/stories/kyle-texas-agentforce-city-government/",
+    "category": "cities",
+    "why": "Found by the Q1 2024 backfill; not opened. Find the date, a primary source and measured figures."
+  },
+  {
+    "title": "Norfolk AI handles over 40% of non-emergency calls",
+    "date": "",
+    "url": "https://www.remio.ai/post/norfolk-ai-non-emergency-calls-pass-40-but-humans-still-control-911",
+    "category": "public-services",
+    "why": "Found by the Q1 2024 backfill; not opened. Find the date, a primary source and measured figures."
+  },
+  {
+    "title": "Connecticut CCERC AI pilot project report (October 2026)",
+    "date": "2026-10",
+    "url": "https://portal.ct.gov/ccerc/-/media/ccerc/reports/ai-pilot-project-october-2026.pdf",
+    "category": "education",
+    "why": "Found by the Q1 2024 backfill; not opened. A state evaluation of school AI pilots; check for measured results."
+  },
+  {
+    "title": "Saagu Baagu chili farmers, Telangana: yields +21% (WEF, Digital Green)",
+    "date": "2024-01-11",
+    "url": "https://www.weforum.org/stories/2024/01/ai-for-agriculture-in-india/",
+    "category": "food-water",
+    "why": "Found by the Q1 2024 backfill. The WEF page does not say what the AI did; find a Digital Green or Telangana source that names the AI's part, and the first date of the phase-one results."
+  },
+  {
+    "title": "Erna Fastigheter Siemens Building X Comfort AI: 6.4% energy cost savings",
+    "date": "",
+    "url": "https://www.siemens.com/en-gb/content/erna-fastigheter-ai-powered-hvac-optimization/",
+    "category": "energy",
+    "why": "Found by the Q1 2024 backfill; undated vendor page. Find the date, then add as self-reported."
+  },
+  {
+    "title": "NREL AI work reveals benefits to the wind industry",
+    "date": "2024",
+    "url": "https://www.nrel.gov/news/program/2024/nrel-artificial-intelligence-work-reveals-benefits-to-wind-industry",
+    "category": "energy",
+    "why": "Found by the Q1 2024 backfill; not opened."
+  },
+  {
+    "title": "BirdNET precision across 152,376 hours of audio in four countries (Sethi et al.)",
+    "date": "2023-09",
+    "url": "https://www.biorxiv.org/content/10.1101/2023.09.14.557670v1",
+    "category": "nature",
+    "why": "Found by the Q1 2024 backfill. Independent evaluation of BirdNET; bioRxiv preprint (DOI dated 2023.09.14, posting day not confirmed) with figures, then PNAS 2024-08-06 (PMC11331061) with revised figures (over 90% precision for 109 of 136 species; some species failed in one dataset). Needs a preprint entry dated to its posting day and a minor peer-review follow-up; likely mixed."
+  },
+  {
+    "title": "Meet AI-Hilbert, a new algorithm for transforming scientific discovery (IBM)",
+    "date": "2024",
+    "url": "https://researcher.watson.ibm.com/blog/ai-hilbert-algorithm-automating-scientific-discovery",
+    "category": "science",
+    "why": "Found by the Q1 2024 backfill; not opened."
+  },
+  {
+    "title": "Evaluation of tropical cyclone track and intensity forecasts from AI weather prediction models (DeMaria et al.)",
+    "date": "2024-09-08",
+    "url": "https://www.arxiv.org/abs/2409.06735",
+    "category": "weather",
+    "why": "Found by the Q1 2024 backfill. Independent evaluation of AI weather models on tropical cyclones; abstract has no figures, so open the full paper for them."
   }
 ]

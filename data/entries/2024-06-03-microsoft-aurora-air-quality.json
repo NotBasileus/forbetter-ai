@@ -1,0 +1,37 @@
+{
+  "id": "2024-06-03-microsoft-aurora-air-quality",
+  "date": "2024-06-03",
+  "added": "2026-12-19",
+  "title": "AI atmosphere model beats operational air pollution forecasts on most measures: Aurora",
+  "project": "microsoft-aurora",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Better than CAMS on 74% of targets; gap not sized",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Microsoft Research.",
+  "in_short": "In tests on past data, an AI model of the atmosphere gave better five-day global air pollution forecasts than the operational European system on about three quarters of measures.",
+  "impact": "Per Microsoft Research, Aurora outperformed the operational CAMS system on 74% of targets for five-day global air pollution forecasts at 0.4 degree resolution. It matched or beat the GraphCast AI weather model on 94% of targets, by about 10 to 15% at short and long lead times.",
+  "caveats": "The builder's own figures on past data. The size of the gain over CAMS is not given, and Aurora did not beat CAMS on about a quarter of targets. The roughly 5,000 times speed-up over the European physics model is an estimate, so it is left out of the rating. A preprint posted on 20 May 2024 gave no figures in its abstract, so the entry is dated to this post.",
+  "in_detail": "Aurora is a 1.3 billion parameter model trained on more than a million hours of atmospheric data, then fine-tuned for specific tasks. Its air pollution version was scored against the Copernicus Atmosphere Monitoring Service forecasts. A higher-resolution weather version runs at 0.1 degrees.",
+  "sources": [
+    {
+      "title": "Introducing Aurora: the first large-scale foundation model of the atmosphere (Microsoft Research)",
+      "url": "https://www.microsoft.com/en-us/research/blog/introducing-aurora-the-first-large-scale-foundation-model-of-the-atmosphere/",
+      "kind": "primary"
+    },
+    {
+      "title": "Aurora: a foundation model of the atmosphere (arXiv)",
+      "url": "https://arxiv.org/abs/2405.13063v1",
+      "kind": "primary"
+    }
+  ]
+}

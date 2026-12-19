@@ -1,0 +1,38 @@
+{
+  "id": "2024-05-08-brainbox-ai-loyola-hvac-emissions",
+  "date": "2024-05-08",
+  "added": "2026-12-19",
+  "title": "AI HVAC control cuts building's HVAC costs and emissions 10%: BrainBox AI at Loyola",
+  "project": "brainbox-ai-loyola-schreiber-center",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "10% lower HVAC emissions against standard building control",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "BrainBox AI and WattTime, at Loyola University Chicago's Schreiber Center.",
+  "in_short": "In a year-long trial in a Chicago university building, AI control of heating and cooling, timed to cleaner hours on the grid, cut HVAC energy costs and emissions by about a tenth.",
+  "impact": "Per BrainBox AI, a year-long randomized trial of three building management modes found that pairing its HVAC optimization with an emissions-timing algorithm gave a consistent 10% annual cut in HVAC energy costs and emissions. HVAC emissions were up to 15% lower during periods of curtailed renewable power and the four hours after.",
+  "caveats": "The company's own figures; the page does not say who ran the trial or give the underlying numbers. One 150,000 square foot building. The 15% figure is a best case during specific grid periods.",
+  "in_detail": "The trial compared three building management system modes over a year. The best mode lowered the setpoint slightly to pre-cool the building when WattTime's marginal emissions signal showed cleaner power, using the building as a thermal battery. UC Berkeley's Center for the Built Environment recognized the project in 2023.",
+  "sources": [
+    {
+      "title": "BrainBox AI automated emissions reduction success in Loyola University building in Chicago (BrainBox AI)",
+      "url": "https://brainboxai.com/en/articles/brainbox-ai-automated-emissions-reduction-success-in-loyola-university-building-in-chicago",
+      "kind": "primary"
+    },
+    {
+      "title": "Loyola University cuts HVAC costs and emissions with AI algorithm (Facilities Dive)",
+      "url": "https://facilitiesdive.com/news/loyola-university-cuts-hvac-costs-and-emissions-ai-algorithm/715917",
+      "kind": "independent"
+    }
+  ]
+}

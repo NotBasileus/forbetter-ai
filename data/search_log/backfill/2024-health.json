@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-health-1",
@@ -36,6 +36,26 @@
   {
    "id": "bf-2024-health-7",
    "query": "\"Reader bias in breast cancer screening related to cancer prevalence and artificial intelligence decision support\" European Radiology",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-8",
+   "query": "AI health study results May 2024 randomized trial OR real-world deployment patients outcomes",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-9",
+   "query": "AI scribe OR ambient documentation study results June 2024 clinicians time saved burnout",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-10",
+   "query": "AI screening cancer OR diabetic retinopathy OR tuberculosis results April 2024 study detection rate",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-11",
+   "query": "AI-enabled electrocardiography alert all-cause mortality pragmatic randomized trial Nature Medicine Tri-Service General Hospital 31%",
    "results": 10
   }
  ],
@@ -137,6 +157,84 @@
    "reason": "Not opened; date unclear. Left as a lead.",
    "found_by": [
     "bf-2024-health-6"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Randomised controlled trials evaluating AI in clinical practice: a scoping review (Lancet Digital Health)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11068159/",
+   "date": "2024-05-03",
+   "outcome": "skipped",
+   "reason": "Opened: a review of earlier trials, not a new result.",
+   "found_by": [
+    "bf-2024-health-8"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Can EKGs read by AI save lives? (American Heart Association News)",
+   "url": "https://heart.org/en/news/2023/11/06/can-ekgs-read-by-ai-save-lives-its-possible-researchers-say",
+   "date": "2023-11-06",
+   "outcome": "entry",
+   "entry_id": "2023-11-06-ai-ecg-alert-trial-aha",
+   "found_by": [
+    "bf-2024-health-11"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI-enabled ECG system significantly reduces hospital mortality rates (News-Medical)",
+   "url": "https://www.news-medical.net/news/20240430/AI-enabled-ECG-system-significantly-reduces-hospital-mortality-rates-by-identifying-at-risk-patients.aspx",
+   "date": "2024-04-30",
+   "outcome": "entry",
+   "entry_id": "2024-04-30-ai-ecg-alert-trial-nature-medicine",
+   "found_by": [
+    "bf-2024-health-8",
+    "bf-2024-health-11"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Ambient AI scribes: physician burnout and perspectives on usability (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39657021/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened (PubMed often blocks); likely late 2024. Left as a lead.",
+   "found_by": [
+    "bf-2024-health-9"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Evaluation of an ambient AI documentation platform for clinicians (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40314951/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; likely 2025. Left as a lead.",
+   "found_by": [
+    "bf-2024-health-9"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI chest X-ray screening can outperform human readers in the Philippines (Qure.ai)",
+   "url": "https://qure.ai/evidence/AI%20chest%20X-ray%20screening%20can%20outperform%20human%20readers%20in%20the%20Philippines",
+   "date": "2024-02-01",
+   "outcome": "entry",
+   "entry_id": "2024-02-01-qure-ai-tb-screening-philippines",
+   "found_by": [
+    "bf-2024-health-10"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "How AI supports early disease detection in India (Google)",
+   "url": "https://blog.google/technology/health/google-ai-india-early-disease-detection/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; date unclear. Left as a lead.",
+   "found_by": [
+    "bf-2024-health-10"
    ],
    "category": "health"
   }

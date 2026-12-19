@@ -1,0 +1,33 @@
+{
+  "id": "2023-11-06-ai-ecg-alert-trial-aha",
+  "date": "2023-11-06",
+  "added": "2026-12-19",
+  "title": "AI alerts from heart tracings linked to fewer deaths in a randomized trial: TSGH AI-ECG",
+  "project": "tsgh-ai-ecg-alert",
+  "category": "health",
+  "regions": [
+    "Taiwan"
+  ],
+  "org_types": [
+    "hospital",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "90-day deaths 3.6% against 4.3% with usual care",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Researchers at the National Defense Medical Center and Tri-Service General Hospital in Taipei.",
+  "in_short": "In a randomized trial in Taipei hospitals, doctors who got AI alerts about patients whose heart tracings signalled high risk had fewer of those patients die within three months.",
+  "impact": "Per the American Heart Association, reporting the trial before its presentation at Scientific Sessions, 90-day deaths were 3.6% in the AI alert group and 4.3% in the control group among 15,965 adults. Among high-risk patients the cumulative death rate was 31% lower. Cardiac deaths were 0.2% against 2.4%. Low-risk patients fared similarly in both groups.",
+  "caveats": "Preliminary conference results, not yet peer reviewed, from researchers at the hospital system where it was used. Two hospitals in one city and 39 doctors. The page does not say how doctors changed care in response to alerts.",
+  "in_detail": "Patients who needed an ECG were randomized so that their doctors either received real-time text alerts when the AI flagged high mortality risk, or usual care. The primary outcome was death from any cause within 90 days. Results were presented at the American Heart Association Scientific Sessions in Philadelphia.",
+  "sources": [
+    {
+      "title": "Can EKGs read by AI save lives? It's possible, researchers say (American Heart Association News)",
+      "url": "https://heart.org/en/news/2023/11/06/can-ekgs-read-by-ai-save-lives-its-possible-researchers-say",
+      "kind": "independent"
+    }
+  ]
+}

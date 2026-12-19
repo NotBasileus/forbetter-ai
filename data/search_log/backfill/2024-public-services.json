@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-public-services-1",
@@ -32,6 +32,21 @@
    "id": "bf-2024-public-services-6",
    "query": "AI tax OR fraud detection government results 2024 July recovered measured audit office",
    "results": 16
+  },
+  {
+   "id": "bf-2024-public-services-7",
+   "query": "AI public sector results May 2024 OR June 2024 council OR agency evaluation time saved casework",
+   "results": 15
+  },
+  {
+   "id": "bf-2024-public-services-8",
+   "query": "AI government chatbot OR assistant results April 2024 citizens questions answered accuracy evaluation",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-public-services-9",
+   "query": "AI social services OR child welfare OR benefits screening tool evaluation 2024 results caseworkers",
+   "results": 10
   }
  ],
  "items": [
@@ -154,6 +169,83 @@
    "reason": "Not opened; likely 2025. Left as a lead.",
    "found_by": [
     "bf-2024-public-services-6"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Leeds City Council and Xylo: transforming planning with AI (LGA)",
+   "url": "https://www.local.gov.uk/case-studies/leeds-city-council-and-xylo-transforming-planning-ai",
+   "date": "2026-05-08",
+   "outcome": "entry",
+   "entry_id": "2026-05-08-leeds-xylo-planning-pilot",
+   "found_by": [
+    "bf-2024-public-services-7"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Somerset Council: using Microsoft Copilot to improve productivity (LGA)",
+   "url": "https://www.local.gov.uk/node/8277505",
+   "date": "2025-02-03",
+   "outcome": "entry",
+   "entry_id": "2025-02-03-somerset-council-copilot",
+   "found_by": [
+    "bf-2024-public-services-7"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Buckinghamshire Council: early adoption of Microsoft Copilot (LGA)",
+   "url": "https://lb.local.gov.uk/node/8277197",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Left as a lead.",
+   "found_by": [
+    "bf-2024-public-services-7"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Can a generative AI chatbot answer citizens' questions on behalf of... (Cochrane abstract)",
+   "url": "https://abstracts.cochrane.org/2024-prague-global-evidence-summit/can-generative-ai-chatbot-answer-citizens-questions-behalf",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; conference abstract, date unclear. Left as a lead.",
+   "found_by": [
+    "bf-2024-public-services-8"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Ask Indiana feedback analysis (State of Indiana)",
+   "url": "https://www.in.gov/digital-state-survey/files/ask-indiana-feedback-analysis.pdf",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; undated PDF. Left as a lead.",
+   "found_by": [
+    "bf-2024-public-services-8"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Better together? A field experiment on human-algorithm interaction in child protection (arXiv)",
+   "url": "https://arxiv.org/html/2502.08501v2",
+   "date": "2025-01-14",
+   "outcome": "entry",
+   "entry_id": "2025-01-14-child-protection-algorithm-field-experiment",
+   "found_by": [
+    "bf-2024-public-services-9"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Evaluation findings on the use of predictive risk models in child welfare (Allegheny County)",
+   "url": "https://analytics.alleghenycounty.us/?p=7338",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Left as a lead.",
+   "found_by": [
+    "bf-2024-public-services-9"
    ],
    "category": "public-services"
   }

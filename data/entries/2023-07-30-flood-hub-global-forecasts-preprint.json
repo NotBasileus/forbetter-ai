@@ -1,0 +1,32 @@
+{
+  "id": "2023-07-30-flood-hub-global-forecasts-preprint",
+  "date": "2023-07-30",
+  "added": "2026-12-19",
+  "title": "AI flood forecasts reliable five days ahead, matching same-day nowcasts: Flood Hub",
+  "project": "google-flood-hub",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "5-day forecasts as reliable as GloFAS same-day nowcasts",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google Research.",
+  "in_short": "On past floods, an AI model forecast extreme river floods in places without river gauges up to five days ahead, as reliably as the leading global system could on the day itself. Its forecasts are published free in over 80 countries.",
+  "impact": "Per the preprint, the model predicted extreme riverine events in ungauged watersheds up to 5 days ahead with reliability similar to or better than GloFAS nowcasts at zero lead time. Its accuracy for 5-year return period floods was similar to or better than current accuracy for 1-year events. It runs in an operational early warning system covering over 80 countries.",
+  "caveats": "A preprint by the builder, tested on past events. The abstract gives the comparison in words, without figures. Rated moderate rather than major, the lower reading, because the size of the gain is not given. How warnings change what people do is not measured.",
+  "in_detail": "The machine learning hydrology model forecasts floods in watersheds without river gauges and is scored against the Global Flood Awareness System using reliability measures across return periods. The comparison sets AI forecasts at several lead times against GloFAS at no lead time. The paper was posted to arXiv.",
+  "sources": [
+    {
+      "title": "AI increases global access to reliable flood forecasts (arXiv)",
+      "url": "https://arxiv.org/abs/2307.16104v3",
+      "kind": "primary"
+    }
+  ]
+}

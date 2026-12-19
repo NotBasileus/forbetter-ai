@@ -1,0 +1,33 @@
+{
+  "id": "2025-11-18-coventry-junction-near-misses",
+  "date": "2025-11-18",
+  "added": "2026-12-19",
+  "title": "AI sensors guide a junction fix that cut near misses 88%: Transport for West Midlands",
+  "project": "tfwm-vivacity-near-miss-sensors",
+  "category": "safety",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Near misses down 88%; no period or starting count given",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Transport for West Midlands and Coventry City Council, using VivaCity sensors.",
+  "in_short": "AI sensors that log close calls between vehicles and people on foot or bikes found a risky junction in Coventry. After a pedestrian island was added there, near misses fell by more than 88%.",
+  "impact": "Per the West Midlands Combined Authority, near misses at the Grange Road and Anderton Road junction in Longford fell by more than 88% after a pedestrian refuge was installed. Average vehicle speeds where near misses happened fell from 14 to 16 mph to 10.5 to 12.5 mph.",
+  "caveats": "The safety gain comes from the pedestrian island; the AI found the hotspot and measured the change, so its own share is not separable. One junction in a pilot, with no stated period or starting count, so chance could explain part of it. Near misses are a step from injuries, which were not reported. Rated no higher than moderate because no starting figures were given.",
+  "in_detail": "The sensors detect and record near misses, such as a vehicle passing close to a slower pedestrian or cyclist, so hotspots can be found before anyone is hurt. Transport for West Midlands analysed the data and the council installed the refuge. The same sensors measured the result afterwards.",
+  "sources": [
+    {
+      "title": "Junction sees huge cut in near misses thanks to AI-powered safety technology (West Midlands Combined Authority)",
+      "url": "https://www.wmca.org.uk/news/junction-sees-huge-cut-in-near-misses-thanks-to-ai-powered-safety-technology",
+      "kind": "primary"
+    }
+  ]
+}

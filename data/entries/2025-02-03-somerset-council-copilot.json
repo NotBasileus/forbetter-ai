@@ -1,0 +1,33 @@
+{
+  "id": "2025-02-03-somerset-council-copilot",
+  "date": "2025-02-03",
+  "added": "2026-12-19",
+  "title": "Council staff report hours saved each week with an AI assistant: Somerset Council Copilot",
+  "project": "somerset-council-copilot",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Self-reported time saved; one task cut from 72 to 17 minutes",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Somerset Council, using Microsoft Copilot.",
+  "in_short": "Somerset Council gave an AI assistant to 300 staff volunteers. They reported saving a few hours a week, and drafting meeting minutes took about a quarter of the time.",
+  "impact": "Per the Local Government Association case study, drafting meeting minutes and actions fell from 72 to 17 minutes. Users reported saving 2 to 4 hours a week on average. 75% reported better focus, and 88% of neurodiverse users reported productivity gains.",
+  "caveats": "Staff volunteers' own reports from surveys and interviews, published by the council through the LGA, with no comparison group. Microsoft's usage dashboards were said to be inaccurate. The council's return-on-investment figure is an estimate and is left out. No effect on services to residents was measured.",
+  "in_detail": "The council ran a discovery project from November 2023 with 300 licences, governance rules and a staff community. Reviews at three months used surveys, interviews and usage data. Somerset was one of 12 councils in Microsoft's early access programme.",
+  "sources": [
+    {
+      "title": "Somerset Council: using Microsoft Copilot to improve productivity (Local Government Association)",
+      "url": "https://www.local.gov.uk/node/8277505",
+      "kind": "primary"
+    }
+  ]
+}

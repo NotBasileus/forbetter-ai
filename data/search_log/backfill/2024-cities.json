@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-cities-1",
@@ -32,6 +32,21 @@
    "id": "bf-2024-cities-6",
    "query": "Boston Project Green Light Google traffic signals \"50%\" stop-and-go Huntington Avenue Opera Place 2024",
    "results": 19
+  },
+  {
+   "id": "bf-2024-cities-7",
+   "query": "AI city traffic OR transit results May 2024 June 2024 pilot delays reduced bus OR signals measured",
+   "results": 17
+  },
+  {
+   "id": "bf-2024-cities-8",
+   "query": "AI urban services results April 2024 city waste OR parking OR permits processing time cut",
+   "results": 12
+  },
+  {
+   "id": "bf-2024-cities-9",
+   "query": "Hayden AI bus lane cameras MTA results buses faster collisions 2024",
+   "results": 17
   }
  ],
  "items": [
@@ -123,6 +138,62 @@
    "reason": "Vendor blog, not opened; date unclear. Left as a lead.",
    "found_by": [
     "bf-2024-cities-4"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "San José AI-driven traffic signals make buses 20% faster (Apolitical)",
+   "url": "https://apolitical.co/en/navigator/case-studies/san-jose-using-ai-driven-traffic-signals-to-make-buses-20-faster-without-new-infrastructure",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "San José bus priority already on the site (2026-02-06-san-jose-ai-bus-priority-citywide).",
+   "found_by": [
+    "bf-2024-cities-7"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Cities, states use AI and GIS to make permitting less of a pain (Planetizen)",
+   "url": "https://planetizen.com/news/2024/07/130440-cities-states-use-ai-and-gis-make-permitting-less-pain",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Overview article; no specific measured result in the snippet. Not opened.",
+   "found_by": [
+    "bf-2024-cities-8"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "AI challenge accepted (City of Winnipeg)",
+   "url": "https://www.winnipeg.ca/news/2024-06-28-ai-challenge-accepted",
+   "date": "2024-06-28",
+   "outcome": "skipped",
+   "reason": "Announcement of an AI challenge; no result. Not opened.",
+   "found_by": [
+    "bf-2024-cities-8"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Smile: bus lane cameras reduce collisions, speed up commutes, per MTA stats (Streetsblog)",
+   "url": "https://nyc.streetsblog.org/2023/04/25/smile-bus-lane-cameras-reduce-collisions-speed-up-commutes-according-to-mta-stats",
+   "date": "2023-04-25",
+   "outcome": "lead",
+   "reason": "Existing MTA lead; the figures date from April 2023, so the lead is moved to the 2023 backfill.",
+   "found_by": [
+    "lead",
+    "bf-2024-cities-9"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Transit systems turn to AI-powered cameras to catch drivers who block bus lanes (NPR)",
+   "url": "https://www.npr.org/2024/12/31/nx-s1-5213674/transit-systems-ai-cameras-bus-lanes",
+   "date": "2024-12-31",
+   "outcome": "skipped",
+   "reason": "Re-reports the MTA's earlier figures.",
+   "found_by": [
+    "bf-2024-cities-9"
    ],
    "category": "cities"
   }

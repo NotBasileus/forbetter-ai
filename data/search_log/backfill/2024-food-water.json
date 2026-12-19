@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-food-water-1",
@@ -31,6 +31,21 @@
   {
    "id": "bf-2024-food-water-6",
    "query": "AI precision agriculture OR weeding OR fertilizer trial results 2024 reduced herbicide percent farms",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-food-water-7",
+   "query": "AI farmers OR agriculture results May 2024 study yields OR pests measured smallholder app",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-food-water-8",
+   "query": "AI water utility leak OR irrigation results April 2024 OR June 2024 water saved percent measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-food-water-9",
+   "query": "AI food waste OR food safety OR fisheries results 2024 spring pilot measured reduction",
    "results": 10
   }
  ],
@@ -143,6 +158,73 @@
    "reason": "Outside this window (March 2025); a later evaluation of the same project. Left as a lead.",
    "found_by": [
     "bf-2024-food-water-6"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "The AI revolution comes for farmers growing a third of our food (Bloomberg)",
+   "url": "https://www.bloomberg.com/news/articles/2024-06-14/ai-is-helping-the-world-s-poorest-farmers-improve-yields",
+   "date": "2024-06-14",
+   "outcome": "skipped",
+   "reason": "Paywalled feature; not opened. Overview of apps.",
+   "found_by": [
+    "bf-2024-food-water-7"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Getting real about AI for the bottom of the pyramid (Tufts Digital Planet)",
+   "url": "https://digitalplanet.tufts.edu/getting-real-about-ai-for-the-bottom-of-the-pyramid/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Analysis piece; no specific measured result in the snippet. Not opened.",
+   "found_by": [
+    "bf-2024-food-water-7"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "AI tool uses sound to pinpoint leaky pipes (Microsoft)",
+   "url": "https://news.microsoft.com/source/features/sustainability/ai-tool-uses-sound-to-pinpoint-leaky-pipes-saving-precious-drinking-water/",
+   "date": "2024-09-19",
+   "outcome": "entry",
+   "entry_id": "2024-09-19-epcor-fido-acoustic-leaks",
+   "found_by": [
+    "bf-2024-food-water-8"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "VA SYD AI saving water in Sweden (Siemens)",
+   "url": "https://www.siemens.com/en-us/company/insights/va-syd-water-artificial-intelligence/",
+   "date": "2021-05-01",
+   "outcome": "lead",
+   "reason": "Rechecked lead: first published May 2021, so moved to the 2021 backfill.",
+   "found_by": [
+    "lead",
+    "bf-2024-food-water-8"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Using AI to reduce food waste in grocery retail: PCFWC case study (Afresh)",
+   "url": "https://www.afresh.com/resources/using-artificial-intelligence-to-reduce-food-waste-in-grocery-retail-pcfwc-case-study/blog",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Opened: 14.8% average cut per store; undated, PDF path suggests December 2022. Left for the 2022 backfill.",
+   "found_by": [
+    "bf-2024-food-water-9"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Reducing food waste in the HORECA sector using AI-based waste-tracking devices (Waste Management)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40024032/",
+   "date": "2025-03-01",
+   "outcome": "entry",
+   "entry_id": "2025-03-01-horeca-ai-food-waste-trackers",
+   "found_by": [
+    "bf-2024-food-water-9"
    ],
    "category": "food-water"
   }

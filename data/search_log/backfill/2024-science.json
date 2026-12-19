@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-science-1",
@@ -36,6 +36,26 @@
   {
    "id": "bf-2024-science-7",
    "query": "AI protein OR materials OR chemistry discovery result August 2024 lab validated study",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-science-8",
+   "query": "AI scientific discovery result May 2024 OR June 2024 published new materials OR mathematics OR astronomy verified",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-science-9",
+   "query": "machine learning astronomy OR particle physics discovery 2024 April May found with AI new objects confirmed",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-science-10",
+   "query": "AI research tool scientists productivity study 2024 literature OR code measured result university",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-science-11",
+   "query": "\"Scientific Production in the Era of Large Language Models\" arXiv OR SSRN preprint",
    "results": 10
   }
  ],
@@ -158,6 +178,62 @@
    "reason": "Protein-design result; set aside for a person to review, as with the Pinal lead, rather than checked in an automated run.",
    "found_by": [
     "bf-2024-science-7"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Brookhaven physicist teams with AI to solve a decades-old physics maze (BNL)",
+   "url": "https://www.bnl.gov/newsroom/news.php?a=122742",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; date unclear. Left as a lead.",
+   "found_by": [
+    "bf-2024-science-8"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Scientists discover 27,500 asteroids in old telescope images using AI (Smithsonian)",
+   "url": "https://www.smithsonianmag.com/smart-news/scientists-discover-27500-asteroids-in-old-telescope-images-using-ai-180984277/",
+   "date": "2024-04-30",
+   "outcome": "entry",
+   "entry_id": "2024-04-30-thor-27500-asteroid-candidates",
+   "found_by": [
+    "bf-2024-science-9"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "An AI has detected 1,300 unknown cosmic objects in Hubble images (Futura)",
+   "url": "https://www.futura-sciences.com/en/an-eloquent-demonstration-an-ai-has-detected-1300-unknown-cosmic-objects-in-hubble-images_25182/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; likely 2025 or later. Left as a lead.",
+   "found_by": [
+    "bf-2024-science-9"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "AI gives scientists a boost, but at the cost of too many mediocre papers (Cornell)",
+   "url": "https://www.news.cornell.edu/stories/2025/12/ai-gives-scientists-boost-cost-too-many-mediocre-papers",
+   "date": "2025-12-18",
+   "outcome": "entry",
+   "entry_id": "2025-12-18-llm-scientific-production-science",
+   "found_by": [
+    "bf-2024-science-10",
+    "bf-2024-science-11"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Comment on Scientific production in the era of large language models (arXiv)",
+   "url": "https://arxiv.org/pdf/2605.17979",
+   "date": null,
+   "outcome": "lead",
+   "reason": "A critique of the paper now on the site; not opened. Left as a lead.",
+   "found_by": [
+    "bf-2024-science-11"
    ],
    "category": "science"
   }

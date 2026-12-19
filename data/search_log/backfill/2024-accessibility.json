@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks",
  "searches": [
   {
    "id": "bf-2024-accessibility-1",
@@ -31,6 +31,26 @@
   {
    "id": "bf-2024-accessibility-6",
    "query": "personalized speech recognition people with speech disabilities study 2024 word error rate",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-7",
+   "query": "AI accessibility tool study results May 2024 OR June 2024 blind OR deaf OR disability users measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-8",
+   "query": "Be My AI OR Seeing AI OR GPT-4o accessibility evaluation 2024 blind people tasks accuracy study",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-9",
+   "query": "AI sign language OR augmentative communication OR hearing aid results April 2024 study",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-accessibility-10",
+   "query": "AccessWorld Fall 2024 issue McDonnall \"Be My AI\" remote sighted assistance workplace study",
    "results": 10
   }
  ],
@@ -121,6 +141,51 @@
    "reason": "Feature article re-reporting general progress; no new result.",
    "found_by": [
     "bf-2024-accessibility-5"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "AI usage research (AccessWorld, AFB)",
+   "url": "https://afb.org/aw/fall2024/ai-usage-research",
+   "date": "2024-09-01",
+   "outcome": "entry",
+   "entry_id": "2024-09-01-be-my-ai-workplace-survey",
+   "found_by": [
+    "lead",
+    "bf-2024-accessibility-10"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Emerging practices for LMM assistance for people with visual impairments (arXiv)",
+   "url": "https://arxiv.org/html/2407.08882v1",
+   "date": "2024-07-11",
+   "outcome": "skipped",
+   "reason": "Opened: qualitative interviews with 14 users; counts of uses only, no measured result.",
+   "found_by": [
+    "bf-2024-accessibility-8"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Misfitting with AI: how blind people verify and contest AI errors (arXiv)",
+   "url": "https://arxiv.org/pdf/2408.06546",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Qualitative study of how users handle errors; not opened, no result in the snippet.",
+   "found_by": [
+    "bf-2024-accessibility-8"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Study uses AI to interpret American Sign Language in real time (FAU)",
+   "url": "https://www.fau.edu/newsdesk/articles/artificial-intelligence-sign-language-study",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; date unclear. Left as a lead.",
+   "found_by": [
+    "bf-2024-accessibility-9"
    ],
    "category": "accessibility"
   }

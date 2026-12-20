@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2019-health-1",
+   "query": "October 2019 OR November 2019 AI study results patients hospital deployed",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-health-2",
+   "query": "December 2019 deep learning diagnosis trial results published",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-health-3",
+   "query": "2019 AI sepsis OR deterioration alert hospital implementation mortality results",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Using artificial intelligence to read chest radiographs for tuberculosis detection: a multi-site evaluation of three deep learning systems (Scientific Reports)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6802077",
+   "date": "2019-10-18",
+   "outcome": "entry",
+   "entry_id": "2019-10-18-stop-tb-three-xray-ai-tb-evaluation",
+   "found_by": [
+    "lead"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Hindsight Analysis of the Chicago Food Inspection Forecasting Model (arXiv)",
+   "url": "https://arxiv.org/abs/1910.04906",
+   "date": "2019-10-10",
+   "outcome": "entry",
+   "entry_id": "2019-10-10-chicago-food-inspection-model-hindsight",
+   "found_by": [
+    "lead"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "American College of Surgeons release on machine learning triage of postoperative patients (EurekAlert)",
+   "url": "https://www.eurekalert.org/news-releases/708070",
+   "date": "2019-10-29",
+   "outcome": "entry",
+   "entry_id": "2019-10-29-nyu-postop-icu-triage-pilot",
+   "found_by": [
+    "bf-2019-health-1"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "A comparison of deep learning performance against health-care professionals in detecting diseases from medical imaging (UCL repository)",
+   "url": "https://discovery.ucl.ac.uk/id/eprint/10083316/8/Keane_A%20comparison%20of%20deep%20learning%20performance%20against%20health-care%20professionals%20in%20detecting%20diseases%20from%20medical%20imaging_VoR.pdf",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "A meta-analysis of many separate tools, not a result for one system.",
+   "found_by": [
+    "bf-2019-health-2"
+   ],
+   "category": "health"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{
+  "id": "nyu-postop-icu-triage-ml",
+  "name": "NYU Langone postoperative ICU triage model",
+  "description": "A machine learning model from NYU Langone that recommends whether patients leaving surgery go to intensive care, a step-down unit or a regular ward.",
+  "status": "active"
+}

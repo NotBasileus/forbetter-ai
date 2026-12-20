@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2019-nature-1",
+   "query": "late 2019 AI wildlife conservation OR poaching OR camera traps results",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-nature-2",
+   "query": "2019 machine learning whale OR coral reef OR illegal fishing detection results",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-nature-3",
+   "query": "December 2019 machine learning species identification OR bird OR acoustic monitoring results",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Elephants under attack have an unlikely ally: artificial intelligence (NPR)",
+   "url": "https://www.npr.org/2019/10/25/760487476/elephants-under-attack-have-an-unlikely-ally-artificial-intelligence",
+   "date": "2019-10-25",
+   "outcome": "skipped",
+   "reason": "The page would not open for automated reading, so no figures could be checked.",
+   "found_by": [
+    "bf-2019-nature-1"
+   ],
+   "category": "nature"
+  }
+ ]
+}

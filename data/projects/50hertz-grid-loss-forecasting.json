@@ -1,0 +1,6 @@
+{
+  "id": "50hertz-grid-loss-forecasting",
+  "name": "50Hertz grid loss forecasting",
+  "description": "A neural network that 50Hertz, a German transmission grid operator, uses to forecast next-day power losses on its grid so it can buy the energy to cover them.",
+  "status": "active"
+}

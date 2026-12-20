@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2019-public-services-1",
+   "query": "late 2019 government AI chatbot OR benefits processing OR fraud detection results",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-public-services-2",
+   "query": "2019 Code for America Clear My Record algorithm convictions cleared results",
+   "results": 18
+  },
+  {
+   "id": "bf-2019-public-services-3",
+   "query": "2019 AI caseworker OR court OR tax administration machine learning evaluation results government",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Record Clearance at Scale: How Clear My Record Helped Reduce or Dismiss 144,000 Convictions in California (Code for America)",
+   "url": "https://www.codeforamerica.org/news/record-clearance-at-scale-how-clear-my-record-helped-reduce-or-dismiss-144-000-convictions-in-california",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Not opened: the listing describes an algorithm for record clearance and names no AI part; not pursued.",
+   "found_by": [
+    "bf-2019-public-services-2"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "USAGov uses human-centered design to roll out AI chatbot (data.gov)",
+   "url": "https://strategy.data.gov/proof-points/2019/06/07/usagov-uses-human-centered-design-to-roll-out-ai-chatbot/",
+   "date": "2019-06-07",
+   "outcome": "lead",
+   "reason": "June 2019; check in the Q2 2019 window.",
+   "found_by": [
+    "bf-2019-public-services-1"
+   ],
+   "category": "public-services"
+  }
+ ]
+}

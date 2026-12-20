@@ -1,0 +1,33 @@
+{
+  "id": "2019-11-28-asu-peru-forest-carbon-map",
+  "date": "2019-11-28",
+  "added": "2026-12-20",
+  "title": "Satellite and machine learning map tracked forest carbon loss across Peru: ASU",
+  "project": "asu-peru-forest-carbon-mapping",
+  "category": "climate",
+  "regions": [
+    "Peru"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No comparison with earlier carbon maps given",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Arizona State University's Center for Global Discovery and Conservation Science, using satellite images from Planet.",
+  "in_short": "Researchers combined airborne laser scans and small-satellite images with machine learning to map the carbon in Peru's forests, and found the country's forests lost more carbon than they took up over five years.",
+  "impact": "The map put Peru's above-ground forest carbon at 6.9 billion metric tons, with 2.9 billion in protected areas. From 2012 to 2017 forests took up 80 million tons and emitted 96 million tons through logging, deforestation and other causes, a net loss. Per the university's release on the Scientific Reports paper.",
+  "caveats": "The release gives no accuracy figures or comparison with earlier carbon maps, so the gain over existing methods is not shown. These are model estimates of carbon, not on-the-ground counts. No use by Peruvian agencies or carbon programs is reported.",
+  "in_detail": "Airborne lidar canopy-height data covering millions of hectares were used to train machine learning models that estimate above-ground carbon from thousands of Planet Dove satellite images, giving national maps of carbon stocks and of change between 2012 and 2017.",
+  "sources": [
+    {
+      "title": "New satellite system can map tropical forest carbon emissions (ASU News)",
+      "url": "https://news.asu.edu/20191202-first-operational-mapping-system-high-resolution-tropical-forest-carbon-emissions-created",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2019-weather-1",
+   "query": "late 2019 machine learning weather forecast OR flood warning OR wildfire detection results",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-weather-2",
+   "query": "2019 Google flood forecasting India Patna alerts results",
+   "results": 17
+  },
+  {
+   "id": "bf-2019-weather-3",
+   "query": "October 2019 deep learning earthquake OR hurricane OR rainfall forecast study",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-weather-4",
+   "query": "Mignan Broccardo \"One neuron versus deep learning in aftershock prediction\" Nature 2019",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "One neuron is more informative than a deep neural network for aftershock pattern forecasting (arXiv)",
+   "url": "https://arxiv.org/abs/1904.01983",
+   "date": "2019-04",
+   "outcome": "lead",
+   "reason": "Preprint from April 2019 challenging a deep learning aftershock model; for the Q2 2019 window.",
+   "found_by": [
+    "bf-2019-weather-3",
+    "bf-2019-weather-4"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "AI can help us predict the size of the next forest wildfire (UC Irvine)",
+   "url": "https://ess.uci.edu/news/894",
+   "date": "2019-09-26",
+   "outcome": "lead",
+   "reason": "September 2019; check the PNAS paper in the Q3 2019 window.",
+   "found_by": [
+    "bf-2019-weather-1"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Tracking our progress on flood forecasting (Google)",
+   "url": "https://blog.google/technology/ai/tracking-our-progress-on-flood-forecasting/",
+   "date": "2019-09-19",
+   "outcome": "lead",
+   "reason": "September 2019 flood alert figures; for the Q3 2019 window.",
+   "found_by": [
+    "bf-2019-weather-2"
+   ],
+   "category": "weather"
+  }
+ ]
+}

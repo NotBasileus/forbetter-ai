@@ -1,0 +1,33 @@
+{
+  "id": "2023-07-12-google-med-palm-nature",
+  "date": "2023-07-12",
+  "added": "2026-12-20",
+  "title": "Medical language model answers rated near clinicians in Nature: Google Med-PaLM",
+  "project": "google-med-palm",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site.",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Google researchers, publishing in Nature.",
+  "in_short": "The Med-PaLM study passed peer review. A clinician panel rated its long answers about as often in line with medical consensus as clinicians' own answers, though the preprint had judged it inferior to clinicians overall.",
+  "impact": "On the Nature paper: Flan-PaLM reached 67.6% on MedQA, more than 17% above the prior state of the art. In clinician ratings, 92.6% of Med-PaLM answers aligned with scientific consensus against 92.9% for clinicians, and 5.9% were judged potentially harmful against 5.7% for clinicians. The untuned Flan-PaLM scored 61.9% and 29.7%.",
+  "caveats": "Benchmark questions and expert ratings, not use with patients. The figures here cover two of the rating axes; the earlier preprint described Med-PaLM as inferior to clinicians, so the outcome stays mixed.",
+  "in_detail": "The peer-reviewed version of the December 2022 preprint reports multiple-choice benchmark accuracy and a human evaluation framework in which clinicians rated long-form answers on consensus, harm and other axes.",
+  "sources": [
+    {
+      "title": "Large language models encode clinical knowledge (Nature, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10396962",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2022-12-26-google-med-palm-preprint"
+}

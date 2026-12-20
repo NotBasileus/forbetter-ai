@@ -1,0 +1,38 @@
+{
+  "id": "2023-09-08-screentrustcad-ai-mammography-stockholm",
+  "date": "2023-09-08",
+  "added": "2026-12-20",
+  "title": "One radiologist plus AI finds 4% more breast cancers: ScreenTrustCAD Stockholm",
+  "project": "screentrustcad-stockholm",
+  "category": "health",
+  "regions": [
+    "Sweden"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "4% more cancers than two radiologists; reading time halved.",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Karolinska Institutet and Capio St Göran's Hospital, with funding from the software developer Lunit.",
+  "in_short": "In routine breast screening in Stockholm, one radiologist working with AI found slightly more cancers than the usual two radiologists, with fewer false alarms and half the reading time.",
+  "impact": "On the Karolinska Institutet release of the Lancet Digital Health paper: among over 55,500 women screened, two radiologists found 250 cancers, one radiologist plus AI 261 (4% more), two radiologists plus AI 269, and AI alone 246, judged non-inferior. One radiologist plus AI cut false positives by 6% and reading time by half; AI alone cut false positives by 55%.",
+  "caveats": "One hospital in Stockholm, over about 14 months. The study was financed by Lunit, a software developer. Detection is a step before benefit; deaths were not measured. The cancer gain is small, so the rating rests mainly on halved reading time.",
+  "in_detail": "A prospective, population-based paired-reader trial ran from April 2021 to June 2022, with screening exams read by radiologists and AI in several combinations. It tested whether AI could replace one of the two standard readers without lowering detection.",
+  "sources": [
+    {
+      "title": "More cases of breast cancer detected with the help of AI (Karolinska Institutet, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1000672",
+      "kind": "primary"
+    },
+    {
+      "title": "More cases of breast cancer can be found with the help of AI (Karolinska Institutet news)",
+      "url": "https://news.ki.se/more-cases-of-breast-cancer-can-be-found-with-the-help-of-ai",
+      "kind": "primary"
+    }
+  ]
+}

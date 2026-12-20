@@ -1,0 +1,38 @@
+{
+  "id": "2022-03-28-unc-zambia-ai-gestational-age-blind-sweeps",
+  "date": "2022-03-28",
+  "added": "2026-12-20",
+  "title": "AI dates pregnancies from untrained ultrasound sweeps: UNC and University of Zambia",
+  "project": "unc-zambia-ai-gestational-age",
+  "category": "health",
+  "regions": [
+    "Zambia",
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Error 3.9 days against 4.7 for sonographer biometry.",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University of North Carolina at Chapel Hill and the University of Zambia, funded by the Gates Foundation.",
+  "in_short": "In a study in Zambia and North Carolina, an AI estimated how far along a pregnancy was from simple ultrasound sweeps slightly more accurately than trained sonographers measuring the baby. It also worked when nurse midwives with no ultrasound training did the sweeps on a low-cost device.",
+  "impact": "On the NEJM Evidence paper: the mean absolute error was 3.9 days for the model against 4.7 days for standard biometry by a trained sonographer in the main test set of 716 participants. In 249 participants scanned by eight untrained nurse midwives with a battery-powered Butterfly iQ probe, the error was 4.9 days against 5.4 days.",
+  "caveats": "Most sweeps in the main test were done by trained sonographers; the novice test set was smaller. Accuracy of dating is a step toward better pregnancy care, which was not measured. A preprint with matching figures appeared earlier on medRxiv; its posting date could not be confirmed, so the result may be earlier.",
+  "in_detail": "A prospective diagnostic study enrolled 4,695 pregnant volunteers in Lusaka and Chapel Hill between 2018 and 2021. A deep learning model read blind-sweep ultrasound videos and was compared with fetal biometry by a trained sonographer on a commercial machine.",
+  "sources": [
+    {
+      "title": "UNC and University of Zambia gestational age study (NEJM Evidence, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9980216",
+      "kind": "primary"
+    },
+    {
+      "title": "Gestational age from blind sweeps preprint (medRxiv)",
+      "url": "https://medrxiv.org/content/10.1101/2021.11.22.21265452v1",
+      "kind": "primary"
+    }
+  ]
+}

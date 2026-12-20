@@ -1,0 +1,38 @@
+{
+  "id": "2022-07-06-meta-nllb-200-release",
+  "date": "2022-07-06",
+  "added": "2026-12-20",
+  "title": "Open translation model covers 200 languages, used on Wikipedia: Meta NLLB-200",
+  "project": "meta-nllb-200",
+  "category": "accessibility",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Compared with unnamed earlier models, not with tools people used.",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Meta AI, with the Wikimedia Foundation using it in Wikipedia's translation tool.",
+  "in_short": "Meta released an open translation model for 200 languages, including 55 African languages. Wikipedia editors now use it to translate articles into more than 20 languages with few tools, 10 of which had no machine translation there before.",
+  "impact": "On Meta's post: across all directions of the FLORES-101 benchmark, translation quality as measured by BLEU improved by an average of 44% over the previous state of the art, and by more than 70% for some African and Indian languages. Wikipedia editors use it for more than 20 low-resource languages, 10 of which had no machine translation support on the platform before.",
+  "caveats": "Benchmark scores reported by Meta, compared with other research models rather than with tools people already used. No figures on how many Wikipedia articles were translated or how editors judged the output. The Register notes that not every language community may welcome its inclusion.",
+  "in_detail": "NLLB-200 is a single multilingual model evaluated on Meta's FLORES benchmarks. Meta released the models, evaluation data and training code openly. Wikipedia's Content Translation Tool uses it as a back end.",
+  "sources": [
+    {
+      "title": "NLLB-200 announcement (Meta AI blog)",
+      "url": "https://ai.meta.com/blog/nllb-200-high-quality-machine-translation/",
+      "kind": "primary"
+    },
+    {
+      "title": "Meta's AI translation breaks 200 language barrier (The Register)",
+      "url": "https://www.theregister.com/2022/07/06/facebooks_new_translation_ai_breaks/",
+      "kind": "independent"
+    }
+  ]
+}

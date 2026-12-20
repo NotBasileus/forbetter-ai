@@ -1,0 +1,33 @@
+{
+  "id": "2024-06-05-meta-nllb-200-nature",
+  "date": "2024-06-05",
+  "added": "2026-12-20",
+  "title": "200-language translation model passes peer review: Meta NLLB-200 in Nature",
+  "project": "meta-nllb-200",
+  "category": "accessibility",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site.",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Meta AI researchers, publishing in Nature.",
+  "in_short": "The Meta translation model for 200 languages, released in 2022, passed peer review with the same headline gain, and human raters judged most tested language pairs acceptable.",
+  "impact": "On the Nature paper: across more than 40,000 translation directions, the model averaged a 44% improvement in BLEU over previous state-of-the-art models. On a five-point human scale of meaning preservation, where 3 is acceptable, calibrated scores averaged 4.26 across 55 directions, with 38 of 55 above 4.0.",
+  "caveats": "The comparison is with other research models, not with tools people use. Human ratings cover a small share of the language pairs. Real-world benefit for speakers was not measured.",
+  "in_detail": "The peer-reviewed version describes the NLLB-200 model and its evaluation with automatic metrics and the XSTS human rating protocol. It confirms the figures first reported at the 2022 release.",
+  "sources": [
+    {
+      "title": "NLLB-200 paper (Nature, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11208141",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2022-07-06-meta-nllb-200-release"
+}

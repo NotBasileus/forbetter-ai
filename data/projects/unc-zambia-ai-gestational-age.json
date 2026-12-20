@@ -1,0 +1,6 @@
+{
+  "id": "unc-zambia-ai-gestational-age",
+  "name": "UNC and University of Zambia AI gestational age from blind sweeps",
+  "description": "A deep learning model that estimates a pregnancy's gestational age from simple ultrasound sweeps that need no sonography training.",
+  "status": "active"
+}

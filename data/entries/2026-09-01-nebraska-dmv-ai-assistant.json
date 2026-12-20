@@ -1,0 +1,44 @@
+{
+  "id": "2026-09-01-nebraska-dmv-ai-assistant",
+  "date": "2026-09-01",
+  "added": "2026-12-18",
+  "title": "AI assistant answered 38,000 drivers and cut calls by up to 20%: Nebraska DMV",
+  "project": "nebraska-dmv-ai-assistant",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Best-case call reduction only, with no baseline",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Nebraska's Department of Motor Vehicles, with Tyler Technologies.",
+  "in_short": "In a three-month pilot, Nebraska's DMV used an AI assistant to answer drivers' questions, and calls to its licensing office fell.",
+  "impact": "In the three-month pilot, the assistant had more than 38,000 users, 59% of DMV website visitors, who asked more than 88,000 questions, and it made more than 3,400 referrals to online services. Call volume at Driver and License Services fell by up to 20%. On GovTech and a Tyler Technologies sponsor article.",
+  "caveats": "Sponsored content by a vendor, Tyler Technologies. The 20% is a maximum, with no baseline or typical figure. Whether drivers got correct answers or faster service is not reported.",
+  "in_detail": "GovTech reported the pilot results on 1 September 2026 when the state announced a statewide expansion; a later Route Fifty sponsor article by Tyler Technologies repeats them. The assistant answered questions at any hour in many languages and referred users to online services.",
+  "sources": [
+    {
+      "title": "Trustworthy AI depends on strong, ongoing governance (Route Fifty sponsor content, Tyler Technologies)",
+      "url": "https://www.route-fifty.com/sponsors/2026/12/trustworthy-ai-depends-strong-ongoing-governance/417514/",
+      "kind": "primary"
+    },
+    {
+      "title": "Nebraska AI assistant going statewide after DMV pilot success (GovTech)",
+      "url": "https://www.govtech.com/artificial-intelligence/nebraska-ai-assistant-going-statewide-after-dmv-pilot-success",
+      "kind": "independent"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-20",
+      "note": "Date corrected from 2026-12-02 to 2026-09-01, when GovTech first reported the pilot results; id changed from 2026-12-02-nebraska-dmv-ai-assistant. Added the GovTech source, its use counts, and Tyler Technologies as confirmed vendor. Ratings unchanged."
+    }
+  ]
+}

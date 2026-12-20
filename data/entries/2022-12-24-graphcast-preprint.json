@@ -1,0 +1,32 @@
+{
+  "id": "2022-12-24-graphcast-preprint",
+  "date": "2022-12-24",
+  "added": "2026-12-20",
+  "title": "AI weather model beat top forecast system on 90% of targets: GraphCast preprint",
+  "project": "google-deepmind-graphcast",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Better on 90% of targets, but the size of gains is not given",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google DeepMind, which built GraphCast and posted the preprint.",
+  "in_short": "A machine learning model produced 10-day global weather forecasts in under a minute that were more accurate than the leading operational system on most measures, in tests on past weather.",
+  "impact": "On 1,380 verification targets, GraphCast significantly outperformed the most accurate operational deterministic systems on 90%, producing a forecast of over 10 days at 0.25-degree global resolution in under one minute. On the arXiv preprint abstract.",
+  "caveats": "Tested on past weather, not in live forecasting, and reported by the builder in a preprint. The abstract gives neither the size of the accuracy gains nor the run time of the system it beat, so the gap cannot be sized and the result is rated minor.",
+  "in_detail": "GraphCast is a graph neural network that rolls the global atmosphere forward in 6-hour steps. Its forecasts were scored against the most accurate operational deterministic systems on the same past dates across 1,380 verification targets.",
+  "sources": [
+    {
+      "title": "GraphCast: Learning skillful medium-range global weather forecasting (arXiv 2212.12794)",
+      "url": "https://arxiv.org/abs/2212.12794v1",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-01-23-tessera-senegal-crop-mapping-preprint",
+  "date": "2026-01-23",
+  "added": "2026-12-20",
+  "title": "Satellite AI embeddings mapped smallholder crops in Senegal on past data: TESSERA",
+  "project": "cambridge-tessera",
+  "category": "food-water",
+  "regions": [
+    "Senegal"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Only a best-case gain over other methods is given",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University of Cambridge researchers, who built the TESSERA model.",
+  "in_short": "Researchers used an AI model of satellite images to map which crops smallholder farmers grow in Senegal's groundnut basin. On past survey data it did better than other mapping methods in at least one test across years.",
+  "impact": "The preprint reports that TESSERA embeddings gave 28% higher accuracy than the next best method in one example of applying a map to a different year. It compared TESSERA with standard satellite crop mapping methods and Google DeepMind's AlphaEarth embeddings. On the arXiv abstract.",
+  "caveats": "A test on past survey data, not use by farmers or agencies. Only the best example's gain is given in the abstract, so the typical gain is not known. The team that built the model reported the results.",
+  "in_detail": "The study classified crop types in Senegal's groundnut basin from yearly satellite embeddings plus a small number of labelled ground points, and compared accuracy with baseline methods and another embedding model, including transfer between survey years. It was posted as an arXiv preprint in January 2026.",
+  "sources": [
+    {
+      "title": "Embedding-based Crop Type Classification in the Groundnut Basin of Senegal (arXiv 2601.16900)",
+      "url": "https://arxiv.org/abs/2601.16900v1",
+      "kind": "primary"
+    }
+  ]
+}

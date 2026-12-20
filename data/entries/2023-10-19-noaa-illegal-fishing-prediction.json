@@ -1,0 +1,37 @@
+{
+  "id": "2023-10-19-noaa-illegal-fishing-prediction",
+  "date": "2023-10-19",
+  "added": "2026-12-20",
+  "title": "Model flagged 500+ possible illegal fishing trips from catch records: NOAA West Coast",
+  "project": "noaa-west-coast-illegal-fishing-ml",
+  "category": "nature",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy on labelled trips, with no comparison to current checks",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "NOAA Fisheries scientists, published in PeerJ.",
+  "in_short": "Fisheries scientists trained a model to tell, from catch records alone, whether a boat fished in state or federal waters. Applied to past records with no observer on board, it flagged hundreds of trips for possible illegal fishing.",
+  "impact": "Trained on about 10,000 fishing trips with both landing and observer records, the model predicted whether vessels fished in state or federal waters with 97% accuracy. Run on about 60,000 unobserved landing records, it identified more than 500 possible instances of illegal fishing in federal waters. On the PeerJ abstract and NOAA Fisheries summary.",
+  "caveats": "The flagged trips are possible violations needing investigation, not confirmed cases, and no enforcement result is reported. Accuracy was measured on past labelled records, with no comparison to how violations are found now. NOAA scientists both built and reported it. Dated from the NOAA summary; the PeerJ paper is dated October 2023, so it may be a few days earlier.",
+  "in_detail": "A supervised classifier was trained on landing receipts matched with observer records to predict the jurisdiction of fishing, and then applied to landings without observer coverage. NOAA describes an automated system that reviews new unobserved landings and flags records for follow-up.",
+  "sources": [
+    {
+      "title": "Fishery catch records support machine learning-based prediction of illegal fishing off US West Coast (NOAA Fisheries)",
+      "url": "https://www.fisheries.noaa.gov/resource/peer-reviewed-research/fishery-catch-records-support-machine-learning-based-prediction",
+      "kind": "primary"
+    },
+    {
+      "title": "Fishery catch records support machine learning-based prediction of illegal fishing off US West Coast (PeerJ, DOAJ record)",
+      "url": "https://doaj.org/article/9c9b37914e8e4960bff846d4961b5a9c",
+      "kind": "primary"
+    }
+  ]
+}

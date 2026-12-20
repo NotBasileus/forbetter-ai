@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2023-cities-1",
+   "query": "city AI traffic OR transit OR potholes results October November December 2023 measured reduction",
+   "results": 16
+  },
+  {
+   "id": "bf-2023-cities-2",
+   "query": "Google Project Green Light results 2023 stops reduced emissions intersections cities",
+   "results": 18
+  },
+  {
+   "id": "bf-2023-cities-3",
+   "query": "municipal AI pilot 2023 results waste collection OR water leaks OR parking city council report",
+   "results": 19
+  }
+ ],
+ "items": [
+  {
+   "title": "Project Green Light's work to reduce urban emissions using AI (Google)",
+   "url": "https://blog.google/outreach-initiatives/sustainability/google-ai-reduce-greenhouse-emissions-project-greenlight/",
+   "date": "2023-10-10",
+   "outcome": "entry",
+   "entry_id": "2023-10-10-google-green-light-70-intersections",
+   "found_by": [
+    "bf-2023-cities-2"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Google's Project Green Light uses AI to improve traffic flow in Seattle (GeekWire)",
+   "url": "https://www.geekwire.com/2023/googles-project-green-light-uses-ai-to-improve-traffic-flow-cut-emissions-in-seattle-and-elsewhere/",
+   "date": "2023-11-06",
+   "outcome": "entry",
+   "entry_id": "2023-10-10-google-green-light-70-intersections",
+   "found_by": [
+    "bf-2023-cities-2"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "San José AI road safety pilot data shows 97% accuracy",
+   "url": "https://www.sanjoseca.gov/Home/Components/News/News/6926/4699?npage=5",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "San José pothole detection already on the site (2025-09-29-san-jose-ai-pothole-detection).",
+   "found_by": [
+    "bf-2023-cities-1"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Boston partners with Google on traffic signal optimization",
+   "url": "https://boston.gov/node/16218586",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Boston Green Light already on the site (2024-08-08 and 2025-05-22 entries).",
+   "found_by": [
+    "bf-2023-cities-1"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Artificial intelligence could help city maintain roads, save money (CBC)",
+   "url": "https://www.cbc.ca/lite/story/1.7003767",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; date and result unchecked.",
+   "found_by": [
+    "bf-2023-cities-1"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Westminster City Council (Google Cloud customer story)",
+   "url": "https://cloud.google.com/customers/westminster?hl=id",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Existing lead; not reopened.",
+   "found_by": [
+    "bf-2023-cities-3"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "AI challenge accepted (Winnipeg)",
+   "url": "https://www.winnipeg.ca/news/2024-06-28-ai-challenge-accepted",
+   "date": "2024-06-28",
+   "outcome": "skipped",
+   "reason": "Considered in the 2024 backfill: announcement, no result.",
+   "found_by": [
+    "bf-2023-cities-3"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Using AI in municipal waste management (Alberta Municipalities)",
+   "url": "https://www.abmunis.ca/news/using-ai-municipal-waste-management",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened.",
+   "found_by": [
+    "bf-2023-cities-3"
+   ],
+   "category": "cities"
+  }
+ ]
+}

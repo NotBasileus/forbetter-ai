@@ -1,0 +1,124 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2023-science-1",
+   "query": "AI scientific discovery results October November December 2023 Nature published found new",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-science-2",
+   "query": "FunSearch OR AlphaFold OR GraphCast 2023 new result peer review December",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-science-3",
+   "query": "machine learning astronomy OR particle physics OR archaeology discovery late 2023 result",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Scientific discovery in the age of artificial intelligence (Nature)",
+   "url": "https://www.nature.com/articles/s41586-023-06221-2",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Review article; not a result. Not opened.",
+   "found_by": [
+    "bf-2023-science-1"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Coscientist automates discovery (Carnegie Mellon)",
+   "url": "https://www.cmu.edu/chemistry/news/2023/1220_ai-coscientist-automates-discovery.html",
+   "date": "2023-12-20",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2023-12-20-coscientist-nature.",
+   "found_by": [
+    "bf-2023-science-1"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "FunSearch: making new discoveries in mathematical sciences (Google DeepMind)",
+   "url": "https://deepmind.google/discover/blog/funsearch-making-new-discoveries-in-mathematical-sciences-using-large-language-models",
+   "date": "2023-12-14",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2023-12-14-funsearch-cap-sets-bin-packing.",
+   "found_by": [
+    "bf-2023-science-1",
+    "bf-2023-science-2"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "DeepMind's AI finds solution to decades-old math problem (The Next Web)",
+   "url": "https://thenextweb.com/news/deepminds-ai-finds-solution-to-decades-old-math-problem",
+   "date": "2023-12-15",
+   "outcome": "on-site",
+   "reason": "FunSearch already on the site.",
+   "found_by": [
+    "bf-2023-science-2"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "First supernova detected, confirmed, classified and shared by AI (Northwestern)",
+   "url": "https://news.weinberg.northwestern.edu/2023/10/19/first-supernova-detected-confirmed-classified-and-shared-by-ai",
+   "date": "2023-10-19",
+   "outcome": "entry",
+   "entry_id": "2023-10-19-btsbot-first-ai-supernova",
+   "found_by": [
+    "bf-2023-science-3"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Astronomers used machine learning to mine MeerKAT telescope data (UWC)",
+   "url": "https://www.uwc.ac.za/news-and-announcements/news/science-astronomers-used-machine-learning-to-mine-data-from-south-africas-meerkat-telescope",
+   "date": "2023-04",
+   "outcome": "lead",
+   "reason": "April 2023; left for the Q2 2023 window.",
+   "found_by": [
+    "bf-2023-science-3"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Machine algorithms find anomalous needles in cosmic haystack (phys.org)",
+   "url": "https://phys.org/news/2023-09-machine-algorithms-anomalous-needles-cosmic.html",
+   "date": "2023-09",
+   "outcome": "lead",
+   "reason": "September 2023; left for the Q3 2023 window.",
+   "found_by": [
+    "bf-2023-science-3"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Machine learning could help reveal undiscovered particles in LHC data (Argonne)",
+   "url": "https://www.anl.gov/article/machine-learning-could-help-reveal-undiscovered-particles-within-data-from-the-large-hadron-collider",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Describes potential ('could help'); not opened.",
+   "found_by": [
+    "bf-2023-science-3"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "AI cracks archaeology secrets (Artnet)",
+   "url": "https://news.artnet.com/art-world/ai-cracks-archaeology-secrets-2637925",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; date unknown. Added to leads.",
+   "found_by": [
+    "bf-2023-science-3"
+   ],
+   "category": "science"
+  }
+ ]
+}

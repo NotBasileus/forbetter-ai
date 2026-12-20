@@ -1,0 +1,33 @@
+{
+  "id": "2024-05-02-aberdeen-ab1-chatbot-upgrade",
+  "date": "2024-05-02",
+  "added": "2026-12-20",
+  "title": "Upgraded council chatbot answered twice as many questions in early tests: Aberdeen",
+  "project": "aberdeen-city-council-chatbot",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Doubling of questions answered, with no figures or method",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Aberdeen City Council, with Microsoft.",
+  "in_short": "Aberdeen City Council upgraded its resident chatbot with generative AI. In early testing it could answer about twice as many kinds of question as before.",
+  "impact": "Early testing showed the upgraded AB-1 answering twice as many questions as the earlier version, according to a Microsoft UK story. The council said the original chatbot had reduced calls and emails, giving no figures.",
+  "caveats": "The vendor's story, with no totals, accuracy figures, period or method; early testing only. Whether residents got correct answers or contacted the council less was not measured for the upgrade.",
+  "in_detail": "The council replaced the engine behind its existing chatbot with Azure OpenAI and compared how many questions it could answer in early testing. The story gives the ratio only.",
+  "sources": [
+    {
+      "title": "How Aberdeen City Council's helpful chatbot can now answer twice as many queries (Microsoft UK Stories)",
+      "url": "https://ukstories.microsoft.com/features/how-aberdeen-city-councils-helpful-chatbot-can-now-answer-twice-as-many-queries/",
+      "kind": "primary"
+    }
+  ]
+}

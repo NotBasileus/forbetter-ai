@@ -1,0 +1,32 @@
+{
+  "id": "2023-11-15-be-my-ai-microsoft-disability-answer-desk",
+  "date": "2023-11-15",
+  "added": "2026-12-20",
+  "title": "AI image help resolved about 90% of blind callers' issues in beta: Be My AI at Microsoft",
+  "project": "be-my-ai",
+  "category": "accessibility",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "About 4 minutes per issue against about 12 with a live agent",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Be My Eyes, with its GPT-4-based Be My AI tool, in Microsoft's Disability Answer Desk for blind and low-vision customers.",
+  "in_short": "Blind and low-vision people calling Microsoft's disability help desk could get help from an AI that reads images of their screen or device. In early testing most had their problem solved without waiting for a person, in about a third of the time.",
+  "impact": "Be My Eyes reported that in initial beta testing about 90% of Microsoft customers who tried Be My AI had their issue resolved by it, with about 10% escalating to a human agent. Issues took about 4 minutes on average against about 12 minutes with a live agent, and interactions averaged 4.85 out of 5 stars. On the Be My Eyes press release.",
+  "caveats": "Figures come only from Be My Eyes, from early beta testing, with no stated period, sample or method. It is not shown that the AI and live-agent calls dealt with similar problems, and callers who chose the AI may have had simpler issues. Faster resolution was not checked against whether problems stayed fixed.",
+  "in_detail": "Be My AI, a visual assistant built on OpenAI's GPT-4 vision model, was added to Microsoft's Disability Answer Desk, letting callers share photos for support and hand off to a live agent when needed. Resolution, handling time and star ratings were reported from the initial beta, compared with the desk's live-agent average time. The release does not describe how the figures were gathered.",
+  "sources": [
+    {
+      "title": "Be My Eyes integrates Be My AI into its first contact center with stunning results (Business Wire)",
+      "url": "https://www.businesswire.com/news/home/20231115464013/en/5556006/Be-My-Eyes-Integrates-Be-My-AI%E2%84%A2-into-its-First-Contact-Center-with-Stunning-Results",
+      "kind": "primary"
+    }
+  ]
+}

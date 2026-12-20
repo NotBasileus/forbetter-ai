@@ -1,0 +1,211 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2023-health-1",
+   "query": "AI health study results October November December 2023 patients outcomes randomized OR deployment published",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-health-2",
+   "query": "AI ambient scribe OR documentation pilot 2023 results physicians time saved burnout measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-health-3",
+   "query": "AI tuberculosis OR diabetic retinopathy OR stroke screening deployment 2023 results detection rate time to treatment",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-health-4",
+   "query": "\"Implementing a chest X-ray artificial intelligence tool to enhance tuberculosis screening in India\" PLOS Digital Health",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-health-5",
+   "query": "JAMA December 2023 systematically biased AI models clinician diagnostic accuracy explanations Jabbour University of Michigan",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Randomized controlled trials of AI in clinical practice: review (medRxiv 2023.09.12.23295381)",
+   "url": "https://medrxiv.org/content/10.1101/2023.09.12.23295381v1",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Opened abstract: a systematic review of earlier trials, not a new result.",
+   "found_by": [
+    "bf-2023-health-1"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI in healthcare shows promise in trials but needs real-world testing (News-Medical)",
+   "url": "https://www.news-medical.net/news/20240425/AI-in-healthcare-shows-promise-in-trials-but-needs-real-world-testing-to-ensure-effectiveness.aspx",
+   "date": "2024-04-25",
+   "outcome": "skipped",
+   "reason": "Coverage of a review; not a new result. Not opened.",
+   "found_by": [
+    "bf-2023-health-1"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "JMIR 2023 e51603",
+   "url": "https://www.jmir.org/2023/1/e51603/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Page returned no text; title and result unknown. Added to leads.",
+   "found_by": [
+    "bf-2023-health-1"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI clinical copilot at Penda Health (OpenAI)",
+   "url": "https://openai.com/index/ai-clinical-copilot-penda-health",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-07-22-penda-ai-consult-errors.",
+   "found_by": [
+    "bf-2023-health-1"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Ambient AI scribes: physician burnout and perspectives (PubMed 39657021)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39657021/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Existing lead from the 2024 backfill; not reopened.",
+   "found_by": [
+    "bf-2023-health-2"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Evaluation of an ambient AI documentation platform for clinicians (PubMed 40314951)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40314951/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Existing lead from the 2024 backfill; not reopened.",
+   "found_by": [
+    "bf-2023-health-2"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI scribes save 15,000 hours and restore human side of medicine (AMA)",
+   "url": "https://ama-assn.org/practice-management/digital-health/ai-scribes-save-15000-hours-and-restore-human-side-medicine",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; likely 2025. Added to leads.",
+   "found_by": [
+    "bf-2023-health-2"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Physicians embrace AI note-taking technology (Harvard Gazette)",
+   "url": "https://news.harvard.edu/gazette/story/2025/08/physicians-embrace-ai-note-taking-technology/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; August 2025. Added to leads.",
+   "found_by": [
+    "bf-2023-health-2"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Use of ambient AI scribes to reduce administrative burden and burnout (PubMed 41037268)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41037268/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; likely 2025. Added to leads.",
+   "found_by": [
+    "bf-2023-health-2"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "JAMA Network Open 2839929 (ambient AI scribes)",
+   "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2839929",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-health-2"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Bringing foundational models to the front lines of TB screening (Google)",
+   "url": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-10-23-nexus-ai-tb-xray-africa.",
+   "found_by": [
+    "bf-2023-health-3"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI for TB (NPR, November 2025)",
+   "url": "https://www.npr.org/sections/goats-and-soda/2025/11/06/g-s1-96448/ai-artificial-intelligence-tb-tuberculosis",
+   "date": "2025-11-06",
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-health-3"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "How AI supports early disease detection in India (Google)",
+   "url": "https://blog.google/technology/health/google-ai-india-early-disease-detection/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Considered by an earlier run: programme description, no measured result.",
+   "found_by": [
+    "bf-2023-health-3"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Implementing a chest X-ray AI tool to enhance TB screening in India (PLOS Digital Health)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10703224",
+   "date": "2023-12-07",
+   "outcome": "entry",
+   "entry_id": "2023-12-07-qxr-tb-screening-nagpur",
+   "found_by": [
+    "bf-2023-health-3",
+    "bf-2023-health-4"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI-based chest X-ray screening among tribal population of Chhattisgarh (PMC12810203)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12810203/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-health-4"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Clinicians could be fooled by biased AI, despite explanations (UMich IHPI)",
+   "url": "https://ihpi.umich.edu/news-events/news/clinicians-could-be-fooled-biased-ai-despite-explanations",
+   "date": "2023-12-19",
+   "outcome": "entry",
+   "entry_id": "2023-12-19-biased-ai-clinician-accuracy-jama",
+   "found_by": [
+    "bf-2023-health-5"
+   ],
+   "category": "health"
+  }
+ ]
+}

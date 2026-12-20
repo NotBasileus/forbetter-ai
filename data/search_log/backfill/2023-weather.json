@@ -1,0 +1,150 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2023-weather-1",
+   "query": "GraphCast Science November 2023 weather forecast accuracy compared HRES 90% targets",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-weather-2",
+   "query": "AI weather model operational forecasters results late 2023 hurricane track OR ECMWF AIFS experimental October 2023",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-weather-3",
+   "query": "machine learning precipitation OR flood forecasting 2023 study results lead time skill improved national meteorological service December",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-weather-4",
+   "query": "GraphCast arXiv 2212.12794 learning skillful medium-range global weather forecasting December 2022",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "GraphCast: AI model for faster and more accurate global weather forecasting (Google DeepMind)",
+   "url": "https://deepmind.google/discover/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/",
+   "date": "2023-11-14",
+   "outcome": "entry",
+   "entry_id": "2023-11-14-graphcast-science",
+   "found_by": [
+    "bf-2023-weather-1"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "GraphCast: learning skillful medium-range global weather forecasting (arXiv 2212.12794)",
+   "url": "https://arxiv.org/abs/2212.12794v1",
+   "date": "2022-12-24",
+   "outcome": "entry",
+   "entry_id": "2022-12-24-graphcast-preprint",
+   "found_by": [
+    "bf-2023-weather-4"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "ECMWF unveils alpha version of new ML model (AIFS)",
+   "url": "https://www.ecmwf.int/node/28878",
+   "date": "2023-10-13",
+   "outcome": "skipped",
+   "reason": "Opened: alpha release with one error chart and no numeric skill figures; AIFS results are on the site from its operational launch.",
+   "found_by": [
+    "bf-2023-weather-2"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "AIFS: ECMWF's data-driven forecasting system (arXiv 2406.01465)",
+   "url": "https://arxiv.org/html/2406.01465v2",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "AIFS already on the site; considered in earlier logs.",
+   "found_by": [
+    "bf-2023-weather-2"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Evaluation of tropical cyclone forecasts from AI weather models (arXiv 2409.06735)",
+   "url": "https://www.arxiv.org/pdf/2409.06735",
+   "date": "2024-09-08",
+   "outcome": "lead",
+   "reason": "Existing lead from the Q1 2024 backfill.",
+   "found_by": [
+    "bf-2023-weather-2"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "arXiv 2312.02658 (AI weather forecasting)",
+   "url": "https://arxiv.org/pdf/2312.02658v1",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-weather-2"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "AIFS-TC: tropical cyclone intensity correction (arXiv 2608.09959)",
+   "url": "https://arxiv.org/pdf/2608.09959",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; August 2026. Added to leads.",
+   "found_by": [
+    "bf-2023-weather-2"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "WMO/Google flood forecasting pilot shows AI potential and limitation (WMO)",
+   "url": "https://wmo.int/ar/node/39381",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Pilot already on the site as 2026-12-08-google-wmo-flood-pilot.",
+   "found_by": [
+    "bf-2023-weather-3"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Global prediction of extreme floods in ungauged watersheds (Nature)",
+   "url": "https://www.nature.com/articles/s41586-024-07145-1.pdf",
+   "date": "2024-03-20",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2024-03-20-flood-hub-global-forecasts-nature.",
+   "found_by": [
+    "bf-2023-weather-3"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Flood Hub global model preprint (arXiv 2307.16104)",
+   "url": "https://arxiv.org/pdf/2307.16104.pdf",
+   "date": "2023-07-30",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2023-07-30-flood-hub-global-forecasts-preprint.",
+   "found_by": [
+    "bf-2023-weather-3"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Bridging short- and medium-range weather forecasting with machine learning (arXiv 2608.26822)",
+   "url": "https://arxiv.org/pdf/2608.26822",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; August 2026. Added to leads.",
+   "found_by": [
+    "bf-2023-weather-3"
+   ],
+   "category": "weather"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2023-10-19-btsbot-first-ai-supernova",
+  "date": "2023-10-19",
+  "added": "2026-12-20",
+  "title": "AI found, confirmed and reported a supernova with no human step: BTSbot",
+  "project": "btsbot-zwicky-supernovae",
+  "category": "science",
+  "regions": [
+    "United States",
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "A single case, with no measured comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "A Northwestern University-led collaboration with Caltech, the University of Minnesota, Liverpool John Moores University and Stockholm University.",
+  "in_short": "For the first time, an AI system spotted a new exploding star, ordered the follow-up observation and reported the classification with no person involved. Astronomers had spent thousands of hours doing these checks by hand.",
+  "impact": "BTSbot spotted SN2023tyk in Zwicky Transient Facility data on 5 October 2023, automatically requested a spectrum from Palomar Observatory's SED Machine, and the SNIascore tool classified it as a Type Ia supernova; the discovery was shared publicly on 7 October. People had spent about 2,200 hours over six years inspecting candidates by hand. On the Northwestern release.",
+  "caveats": "One supernova, reported by the team that built the system; no figures on accuracy in routine use, missed events or time actually saved were given. The hours figure describes past manual work, not a measured saving.",
+  "in_detail": "BTSbot is a machine learning model trained on more than 1.4 million images from nearly 16,000 sources in the Bright Transient Survey. It links candidate detection to robotic spectroscopy and an automated classifier, closing the loop from detection to public report without human review.",
+  "sources": [
+    {
+      "title": "First supernova detected, confirmed, classified and shared by AI (Northwestern University)",
+      "url": "https://news.weinberg.northwestern.edu/2023/10/19/first-supernova-detected-confirmed-classified-and-shared-by-ai",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2023-11-29-gnome-stable-crystals-nature",
+  "date": "2023-11-29",
+  "added": "2026-12-20",
+  "title": "AI predicts 380,000 stable new crystals, raising known count about ninefold: GNoME",
+  "project": "google-deepmind-gnome",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Stable materials known rose from about 48,000 to 421,000",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google DeepMind, published in Nature, with predictions added to the Materials Project database at Lawrence Berkeley National Laboratory.",
+  "in_short": "An AI system predicted hundreds of thousands of new crystal structures likely to be stable, far more than earlier computer searches had found. These are candidates for future materials, and only a small share have been made in labs.",
+  "impact": "GNoME produced 2.2 million crystal structures, of which about 380,000 are predicted to be the most stable, taking the count of known stable materials to 421,000 from about 48,000 with earlier computational methods. On the MatBench Discovery benchmark, its stability predictions were right about 80% of the time against about 50% before. External researchers had independently made 736 of the new structures. On the DeepMind post and Berkeley Lab release.",
+  "caveats": "Stability is predicted by computer, not shown by making the materials; only 736 had been made by others at the time, and whether the new materials are useful is not yet shown. Rated as an efficiency result for research, about nine times the stable materials known, so moderate. The figures are the builder's own, published in a peer-reviewed journal.",
+  "in_detail": "GNoME is a graph neural network trained on Materials Project data and improved through active learning. Its stability predictions were compared with earlier computational screening on the MatBench Discovery benchmark. The stable predictions were released openly and added to the Materials Project.",
+  "sources": [
+    {
+      "title": "Millions of new materials discovered with deep learning (Google DeepMind)",
+      "url": "https://deepmind.google/discover/blog/millions-of-new-materials-discovered-with-deep-learning/",
+      "kind": "primary"
+    },
+    {
+      "title": "Berkeley Lab news release on GNoME compounds and A-Lab (29 November 2023)",
+      "url": "https://newscenter.lbl.gov/2023/11/29/google-deepmind-new-compounds-materials-project/",
+      "kind": "primary"
+    }
+  ]
+}

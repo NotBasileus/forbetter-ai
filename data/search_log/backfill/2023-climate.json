@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2023-climate-1",
+   "query": "AI climate emissions methane OR contrails results October November December 2023 measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-climate-2",
+   "query": "machine learning carbon OR emissions monitoring study published late 2023 satellites results detected",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-climate-3",
+   "query": "COP28 AI tool results announced December 2023 measured climate",
+   "results": 18
+  }
+ ],
+ "items": [
+  {
+   "title": "How AI is helping airlines mitigate the climate impact of contrails (Google)",
+   "url": "https://blog.google/technology/ai/ai-airlines-contrails-climate-change/",
+   "date": "2023-08-08",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2023-08-08-google-aa-contrail-test and follow-ups.",
+   "found_by": [
+    "bf-2023-climate-1"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Two years of satellite-based CO2 emission quantification at the largest coal plants (ACP)",
+   "url": "https://acp.copernicus.org/articles/23/14577/2023/",
+   "date": "2023-11-24",
+   "outcome": "skipped",
+   "reason": "Opened: emissions quantified by plume methods; the only learned model is a logistic regression screening scenes, not central to the result.",
+   "found_by": [
+    "bf-2023-climate-2"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Enhancing carbon emission reduction strategies using OCO and ICOS data (arXiv 2410.04288)",
+   "url": "https://www.arxiv.org/abs/2410.04288",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Dated October 2024 by its id, outside this window; already past the 2024 climate search. Not opened.",
+   "found_by": [
+    "bf-2023-climate-2"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Crowdsourcing AI solutions for climate change: AI startup winners at COP28 (ITU)",
+   "url": "https://aiforgood.itu.int/crowdsourcing-ai-solutions-for-climate-change-ai-startup-winners-at-cop28/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Competition winners; no reported result. Not opened.",
+   "found_by": [
+    "bf-2023-climate-3"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Challenge launched at COP28 to harness AI for climate action (CTCN)",
+   "url": "https://www.ctc-n.org/whats-happening/news/challenge-launched-cop28-harness-artificial-intelligence-climate-action",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Announcement of a challenge; no result. Not opened.",
+   "found_by": [
+    "bf-2023-climate-3"
+   ],
+   "category": "climate"
+  }
+ ]
+}

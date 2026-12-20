@@ -1,0 +1,33 @@
+{
+  "id": "2026-09-29-tessera-senegal-crop-mapping-journal",
+  "date": "2026-09-29",
+  "added": "2026-12-20",
+  "title": "Peer-reviewed study confirms satellite AI crop mapping in Senegal, 84% accurate: TESSERA",
+  "project": "cambridge-tessera",
+  "category": "food-water",
+  "regions": [
+    "Senegal"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University of Cambridge researchers, published in Environmental Research: Food Systems.",
+  "in_short": "The Senegal crop mapping study from January's preprint passed peer review. The published version gives an overall accuracy of 84% and notes it used less computing and labelled data than other methods.",
+  "impact": "TESSERA was correct 84% of the time in tests, using a fraction of the computing power and pre-labelled data, and was 28% better than the next best model in one scenario. Accuracy fell between 2018 and 2021 data, which the authors link to ground survey quality. On the University of Cambridge release on the journal paper.",
+  "caveats": "Tests on past data from 2018, 2019 and 2021, not use by farmers or agencies; the UN World Food Programme says it is only exploring such tools with Senegalese partners. The accuracy of the comparison methods is not given in the release, so the size of the overall gain is not known.",
+  "in_detail": "The journal version compares TESSERA embeddings with two widely used satellite crop mapping methods and AlphaEarth embeddings across three survey years in Senegal's groundnut basin. A simple classifier calibrated with a few ground points turns the embeddings into crop maps.",
+  "sources": [
+    {
+      "title": "AI tool for mapping smallholder crops proves itself in Senegal (University of Cambridge)",
+      "url": "https://www.cam.ac.uk/research/news/ai-tool-for-mapping-smallholder-crops-proves-itself-in-senegal",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2026-01-23-tessera-senegal-crop-mapping-preprint"
+}

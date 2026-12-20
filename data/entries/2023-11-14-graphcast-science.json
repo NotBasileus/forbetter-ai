@@ -1,0 +1,33 @@
+{
+  "id": "2023-11-14-graphcast-science",
+  "date": "2023-11-14",
+  "added": "2026-12-20",
+  "title": "Peer review confirms AI weather model beat leading system on 90% of targets: GraphCast",
+  "project": "google-deepmind-graphcast",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google DeepMind, published in Science.",
+  "in_short": "The GraphCast weather model passed peer review with its main result unchanged. The published version adds better cyclone tracks than the leading operational forecast, and ECMWF began running it as a live experiment.",
+  "impact": "GraphCast was more accurate than ECMWF's HRES on more than 90% of 1,380 test variables and lead times, and on 99.7% of tropospheric variables. A 10-day forecast took under a minute on one Google TPU v4 machine, against hours on a supercomputer for HRES. It tracked cyclones more accurately, and forecast Hurricane Lee's Nova Scotia landfall about nine days ahead, against about six for traditional forecasts. On the DeepMind post on the Science paper.",
+  "caveats": "Tested on past weather; the Hurricane Lee comparison is one storm. The builder reported the results, now peer reviewed. ECMWF's live run was an experiment, not an operational forecast.",
+  "in_detail": "The Science paper scores GraphCast against HRES, ECMWF's high-resolution deterministic forecast, across variables, pressure levels and lead times up to 10 days. It also evaluates cyclone tracks, atmospheric rivers and extreme heat. The code was released openly.",
+  "sources": [
+    {
+      "title": "GraphCast: AI model for faster and more accurate global weather forecasting (Google DeepMind)",
+      "url": "https://deepmind.google/discover/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2022-12-24-graphcast-preprint"
+}

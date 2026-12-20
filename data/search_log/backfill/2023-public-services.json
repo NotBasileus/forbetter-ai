@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2023-public-services-1",
+   "query": "government AI tool results October November December 2023 public services time saved caseworkers citizens measured",
+   "results": 19
+  },
+  {
+   "id": "bf-2023-public-services-2",
+   "query": "AI chatbot city OR state government 2023 results questions answered call volume reduced evaluation",
+   "results": 20
+  },
+  {
+   "id": "bf-2023-public-services-3",
+   "query": "tax authority OR benefits agency machine learning 2023 results fraud detected OR processing time cut audit report",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Landmark government trial shows AI could save civil servants nearly 2 weeks a year",
+   "url": "https://www.gov.uk/government/news/landmark-government-trial-shows-ai-could-save-civil-servants-nearly-2-weeks-a-year",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-06-02-uk-civil-service-copilot-experiment.",
+   "found_by": [
+    "bf-2023-public-services-1"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Government coders using AI to each save 28 days a year",
+   "url": "https://www.gov.uk/government/news/government-coders-using-ai-to-each-save-28-days-a-year-and-build-more-tech",
+   "date": "2025-09-12",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-09-12-uk-government-ai-coding-assistant-trial.",
+   "found_by": [
+    "bf-2023-public-services-1"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Microsoft AI Copilot saves hour of work a day for public servants (Canberra Times)",
+   "url": "https://www.canberratimes.com.au/story/8800755/microsoft-ai-copilot-saves-hour-of-work-a-day-for-public-servants/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Australian government Copilot trial already on the site (2024-10-23-australian-government-copilot-trial).",
+   "found_by": [
+    "bf-2023-public-services-1"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "New records detail how AI helps government make quick, accurate decisions (GOV.UK)",
+   "url": "https://www.gov.uk/government/news/new-records-detail-how-ai-helps-government-make-quick-accurate-decisions-to-boost-trade-speed-up-responses-and-more",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-public-services-1"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "UK government says AI has been successful so far, but retires one tool (Neowin)",
+   "url": "https://www.neowin.net/amp/uk-government-says-ai-has-been-successful-so-far-but-retires-one-tool/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; a retired tool may be a setback. Added to leads.",
+   "found_by": [
+    "bf-2023-public-services-1"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Sullivan County debuts generative AI chatbot SAIGE (Google Cloud)",
+   "url": "https://cloud.google.com/blog/topics/public-sector/sullivan-county-debuts-generative-ai-chatbot-saige-to-answer-constituent-faqs",
+   "date": "2024-05-02",
+   "outcome": "entry",
+   "entry_id": "2024-05-02-sullivan-county-chatbot-call-volume",
+   "found_by": [
+    "bf-2023-public-services-2"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "How Aberdeen City Council's chatbot can now answer twice as many queries (Microsoft)",
+   "url": "https://ukstories.microsoft.com/features/how-aberdeen-city-councils-helpful-chatbot-can-now-answer-twice-as-many-queries/",
+   "date": "2024-05-02",
+   "outcome": "entry",
+   "entry_id": "2024-05-02-aberdeen-ab1-chatbot-upgrade",
+   "found_by": [
+    "bf-2023-public-services-2"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Nebraska AI assistant going statewide after DMV pilot success (GovTech)",
+   "url": "https://www.govtech.com/artificial-intelligence/nebraska-ai-assistant-going-statewide-after-dmv-pilot-success",
+   "date": "2026-09-01",
+   "outcome": "on-site",
+   "reason": "Same pilot already on the site, dated from a later sponsor article; corrected that entry's date to this report and renamed it 2026-09-01-nebraska-dmv-ai-assistant.",
+   "found_by": [
+    "bf-2023-public-services-2"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Meet Oak Parker: how one community is using AI (Granicus)",
+   "url": "https://granicus.com/blog/meet-oak-parker-how-one-community-is-using-ai-to-better-serve-its-residents/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-public-services-2"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Montgomery County Azure OpenAI chatbot (Microsoft customer story)",
+   "url": "https://www.microsoft.com/en/customers/story/23066-montgomery-county-azure-open-ai-service",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-public-services-2"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "ChatBot for municipalities guide (Rutgers Bloustein, October 2023)",
+   "url": "https://bloustein.rutgers.edu/wp-content/uploads/2023/10/ChatBot-for-Muni-10-23.pdf",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Guidance document; not a result. Not opened.",
+   "found_by": [
+    "bf-2023-public-services-2"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "How AI fights taxpayer fraud at Treasury (NBC News)",
+   "url": "https://www.nbcnews.com/business/consumer/how-ai-artificial-intelligence-fights-taxpayer-fraud-treasury-dept-rcna175916",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Page blocked automated reading. Find Treasury's own release on machine learning check fraud recovery in fiscal 2024. Added to leads.",
+   "found_by": [
+    "bf-2023-public-services-3"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Machine learning saves £4.4M in DWP fraud detection (The Register)",
+   "url": "https://www.theregister.com/2025/10/27/dwp_machine_learning_savings/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Existing lead; not reopened.",
+   "found_by": [
+    "bf-2023-public-services-3"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Using data analytics to tackle fraud and error (NAO)",
+   "url": "https://www.nao.org.uk/wp-content/uploads/2025/07/using-data-analytics-to-tackle-fraud-and-error-summary.pdf",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Considered in the 2025 backfill: no named AI tool with a measured result.",
+   "found_by": [
+    "bf-2023-public-services-3"
+   ],
+   "category": "public-services"
+  }
+ ]
+}

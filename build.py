@@ -119,8 +119,8 @@ def validate(entries, projects, tax):
         if DATE_RE.match(str(e.get("date", ""))):
             if eid[:10] != e.get("date"):
                 errors.append(f"{w}: id must start with the entry's date")
-            if e["date"] < "2020-01-01":
-                errors.append(f"{w}: the site covers results from 2020 onward")
+            if e["date"] < "2017-06-01":
+                errors.append(f"{w}: the site covers results from June 2017 onward")
         if e.get("project") not in pids:
             errors.append(f"{w}: project '{e.get('project')}' has no file in data/projects/")
         for key, allowed, label in (("category", cats, "category"), ("maturity", mats, "maturity"),
@@ -510,7 +510,7 @@ def build_about(site, tax, entries):
 <div class="scroll"><table class="key"><thead><tr><th>Category</th><th>Covers</th></tr></thead><tbody>{cats}</tbody></table></div>
 
 <h2>How entries are made</h2>
-<p>Every night, Claude, an AI model from Anthropic, searches for new results, opens the original sources, and checks every number against a page it links. Separate runs add past results back to 2020.</p>
+<p>Every night, Claude, an AI model from Anthropic, searches for new results, opens the original sources, and checks every number against a page it links. Separate runs add past results back to June 2017, when the transformer design behind most of today's AI was published.</p>
 
 <h2 id="corrections">Corrections</h2>
 <p>Published entries are never changed quietly. When something is wrong, the entry is fixed and a dated correction note is added.{report}</p>
@@ -584,7 +584,7 @@ def build_follow(site):
 <p class="copied" id="copied" aria-live="polite"></p></li>
 <li>Paste it into the reader where it asks for a site or feed to follow.</li>
 </ol>
-<p>The feed carries recent results only. Older results added to the site, such as the work back to 2020, stay out of it, so it will not flood your reader. Opening the address in a browser shows raw code; that is normal.</p>
+<p>The feed carries recent results only. Older results added to the site, such as the work back to 2017, stay out of it, so it will not flood your reader. Opening the address in a browser shows raw code; that is normal.</p>
 
 <h2>Other ways in</h2>
 <p>Browse every result by month in the <a href="archive.html">archive</a>, or download <a href="entries.json">all entries as JSON</a>.</p>

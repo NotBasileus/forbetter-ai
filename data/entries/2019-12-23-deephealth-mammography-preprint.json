@@ -1,0 +1,34 @@
+{
+  "id": "2019-12-23-deephealth-mammography-preprint",
+  "date": "2019-12-23",
+  "added": "2026-12-20",
+  "title": "Deep learning beat five breast radiologists on past mammograms in preprint: DeepHealth",
+  "project": "deephealth-breast-screening",
+  "category": "health",
+  "regions": [
+    "United States",
+    "United Kingdom",
+    "China"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Absolute sensitivity 14% higher on average than five radiologists",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "DeepHealth, a RadNet company.",
+  "in_short": "In a test on past breast screening scans, a deep learning model found more cancers than each of five specialist radiologists, in a preprint from the company that built it.",
+  "impact": "Per the arXiv preprint abstract, the model outperformed all five full-time breast imaging specialists, improving absolute sensitivity by an average of 14%. The abstract gives no specificity figure.",
+  "caveats": "A preprint by the company that built the model, tested on past exams in a reader study, not live screening. The reader study's size and the specificity comparison are not in the abstract. The peer-reviewed version followed in January 2021 (see the later entry).",
+  "in_detail": "The model was trained with an annotation-efficient approach on mammography and tomosynthesis data and compared with five breast imaging specialists on screening exams. The abstract reports results for both standard digital mammography and tomosynthesis.",
+  "sources": [
+    {
+      "title": "Robust breast cancer detection in mammography and digital breast tomosynthesis using annotation-efficient deep learning approach (arXiv)",
+      "url": "https://arxiv.org/abs/1912.11027v1",
+      "kind": "primary"
+    }
+  ]
+}

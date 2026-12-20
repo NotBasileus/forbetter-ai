@@ -376,5 +376,250 @@
     "url": "https://www.arxiv.org/abs/2409.06735",
     "category": "weather",
     "why": "Found by the Q1 2024 backfill. Independent evaluation of AI weather models on tropical cyclones; abstract has no figures, so open the full paper for them."
+  },
+  {
+    "title": "Be My Eyes app uses OpenAI GPT-4 to help visually impaired (The Next Web)",
+    "date": "2023-03-17",
+    "url": "https://thenextweb.com/news/be-my-eyes-app-uses-openai-gpt-4-help-visually-impaired",
+    "category": "accessibility",
+    "why": "Found by the Q4 2023 backfill. Be My AI beta launch; check for a reported result in the Q1 2023 window."
+  },
+  {
+    "title": "Insights from blind users' interaction with large multimodal models (arXiv 2402.07919)",
+    "date": "2024-02",
+    "url": "https://arxiv.org/abs/2402.07919",
+    "category": "accessibility",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "Speech recognition for atypical speech (JSLHR 2024)",
+    "date": "2024",
+    "url": "https://pubs.asha.org/doi/10.1044/2024_JSLHR-24-00045",
+    "category": "accessibility",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "Artificial intelligence could help city maintain roads, save money (CBC)",
+    "date": null,
+    "url": "https://www.cbc.ca/lite/story/1.7003767",
+    "category": "cities",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "Using AI in municipal waste management (Alberta Municipalities)",
+    "date": null,
+    "url": "https://www.abmunis.ca/news/using-ai-municipal-waste-management",
+    "category": "cities",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "The GPT Surprise: offering LLM chat in a massive coding class reduced engagement (Stanford, arXiv 2407.09975)",
+    "date": "2024",
+    "url": "https://arxiv.org/abs/2407.09975",
+    "category": "education",
+    "why": "Found by the Q4 2023 backfill. Randomized trial, 5,831 students: exam participation 44.1% vs 48.5%, no significant exam gain overall; likely a setback, self-reported. First public date unclear (submitted 2024-04-25 per abs page; July 2024 arXiv id); confirm before writing."
+  },
+  {
+    "title": "Khanmigo report for the Gates Foundation (Digital Promise / SRM)",
+    "date": "2024-09",
+    "url": "https://digitalpromise.org/wp-content/uploads/2024/09/SRM-Gates-Khanmigo-Report-Final.pdf",
+    "category": "education",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "AI model slashes HVAC energy costs while predicting them with precision (Johns Hopkins)",
+    "date": null,
+    "url": "https://engineering.jhu.edu/news/ai-model-slashes-hvac-energy-costs-while-predicting-them-with-precision/",
+    "category": "energy",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "Outside critiques of GNoME novelty and A-Lab synthesis claims",
+    "date": "2024",
+    "url": "https://deepmind.google/discover/blog/millions-of-new-materials-discovered-with-deep-learning/",
+    "category": "science",
+    "why": "Q4 2023 backfill added GNoME and A-Lab (2023-11-29). Search for published 2024 critiques by outside chemists questioning novelty and phase identification; if confirmed, each is a setback entry with updates set."
+  },
+  {
+    "title": "60 Decibels study of Farmer.Chat users in India (cited by CGAP)",
+    "date": "2024",
+    "url": "https://www.cgap.org/blog/beyond-chat-ai-powered-advice-for-women-farmers",
+    "category": "food-water",
+    "why": "Found by the Q4 2023 backfill. Independent user survey: 61% of women and 55% of men reported improved quality of life within 45 days. Find the 60 Decibels report itself and its date, then add as an independent evaluation on digital-green-farmerchat."
+  },
+  {
+    "title": "Rewriting smallholder finance: how AI is changing the game (Microsoft, eSusFarm)",
+    "date": null,
+    "url": "https://news.microsoft.com/source/emea/features/ai-smallholder-farmer-finance-esusfarm/",
+    "category": "food-water",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "JMIR 2023 e51603 (title unknown; page gave no text)",
+    "date": "2023",
+    "url": "https://www.jmir.org/2023/1/e51603/",
+    "category": "health",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "AI scribes save 15,000 hours and restore human side of medicine (AMA)",
+    "date": null,
+    "url": "https://ama-assn.org/practice-management/digital-health/ai-scribes-save-15000-hours-and-restore-human-side-medicine",
+    "category": "health",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "Physicians embrace AI note-taking technology (Harvard Gazette)",
+    "date": "2025-08",
+    "url": "https://news.harvard.edu/gazette/story/2025/08/physicians-embrace-ai-note-taking-technology/",
+    "category": "health",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "Use of ambient AI scribes to reduce administrative burden and burnout (PubMed 41037268)",
+    "date": null,
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41037268/",
+    "category": "health",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "JAMA Network Open 2839929 (ambient AI scribes)",
+    "date": null,
+    "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2839929",
+    "category": "health",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "AI for tuberculosis screening (NPR)",
+    "date": "2025-11-06",
+    "url": "https://www.npr.org/sections/goats-and-soda/2025/11/06/g-s1-96448/ai-artificial-intelligence-tb-tuberculosis",
+    "category": "health",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "AI chest X-ray TB screening among the tribal population of Chhattisgarh (PMC12810203)",
+    "date": null,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12810203/",
+    "category": "health",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "Machine learning helps researchers track illegal fishing (Eos)",
+    "date": null,
+    "url": "https://eos.org/articles/machine-learning-helps-researchers-track-illegal-fishing",
+    "category": "nature",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "Collaboration between DIU, Global Fishing Watch and partners (xView3)",
+    "date": null,
+    "url": "https://www.diu.mil/latest/a-collaboration-between-the-defense-innovation-unit-global-fishing-watch-and",
+    "category": "nature",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "Groundbreaking AI wildlife camera developed to improve conservation (University of Stirling)",
+    "date": "2023-01",
+    "url": "https://stir.ac.uk/news/2023/january-2023-news/groundbreaking-ai-wildlife-camera-developed-to-improve-conservation",
+    "category": "nature",
+    "why": "Found by the Q4 2023 backfill; for the Q1 2023 window."
+  },
+  {
+    "title": "New records detail how AI helps government make quick, accurate decisions (GOV.UK)",
+    "date": null,
+    "url": "https://www.gov.uk/government/news/new-records-detail-how-ai-helps-government-make-quick-accurate-decisions-to-boost-trade-speed-up-responses-and-more",
+    "category": "public-services",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "UK government says AI has been successful so far, but retires one tool (Neowin)",
+    "date": null,
+    "url": "https://www.neowin.net/amp/uk-government-says-ai-has-been-successful-so-far-but-retires-one-tool/",
+    "category": "public-services",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "Meet Oak Parker: how one community is using AI (Granicus)",
+    "date": null,
+    "url": "https://granicus.com/blog/meet-oak-parker-how-one-community-is-using-ai-to-better-serve-its-residents/",
+    "category": "public-services",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "Montgomery County Azure OpenAI chatbot (Microsoft customer story)",
+    "date": null,
+    "url": "https://www.microsoft.com/en/customers/story/23066-montgomery-county-azure-open-ai-service",
+    "category": "public-services",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "US Treasury machine learning check fraud recovery, fiscal 2024 (NBC News; page blocked)",
+    "date": null,
+    "url": "https://www.nbcnews.com/business/consumer/how-ai-artificial-intelligence-fights-taxpayer-fraud-treasury-dept-rcna175916",
+    "category": "public-services",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "ALERTCalifornia AI camera alerts beat 911 calls about 40% of the time (2023)",
+    "date": "2023-08",
+    "url": "https://www.gov.ca.gov/2023/08/24/icymi-as-california-fires-worsen-can-ai-come-to-the-rescue/",
+    "category": "safety",
+    "why": "Found by the Q4 2023 backfill. AFP (phys.org, September 2023) quotes UC San Diego: the AI beat 911 calls about 40% of the time with 1,000+ cameras since late June 2023. Earlier coverage: AP via gov.ca.gov 2023-08-24, CBS Sacramento 'Cal Fire scores successes using AI'. Find the first report and add on project alert-california; set 2025-09-19-alertcalifornia-fires-before-911 updates to it."
+  },
+  {
+    "title": "Google Ads safety report 2023",
+    "date": "2024-03",
+    "url": "https://blog.google/products/ads-commerce/google-ads-safety-report-2023/",
+    "category": "safety",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "Soter Analytics trial reducing injuries (slides)",
+    "date": null,
+    "url": "https://www.slideshare.net/MatthewHart6/soter-analytics-trial-reducing-injuries",
+    "category": "safety",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "Astronomers used machine learning to mine data from South Africa's MeerKAT telescope (UWC)",
+    "date": "2023-04",
+    "url": "https://www.uwc.ac.za/news-and-announcements/news/science-astronomers-used-machine-learning-to-mine-data-from-south-africas-meerkat-telescope",
+    "category": "science",
+    "why": "Found by the Q4 2023 backfill; for the Q2 2023 window."
+  },
+  {
+    "title": "Machine algorithms find anomalous needles in cosmic haystack (phys.org)",
+    "date": "2023-09",
+    "url": "https://phys.org/news/2023-09-machine-algorithms-anomalous-needles-cosmic.html",
+    "category": "science",
+    "why": "Found by the Q4 2023 backfill; for the Q3 2023 window."
+  },
+  {
+    "title": "AI cracks archaeology secrets (Artnet)",
+    "date": null,
+    "url": "https://news.artnet.com/art-world/ai-cracks-archaeology-secrets-2637925",
+    "category": "science",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "arXiv 2312.02658 (AI weather forecasting)",
+    "date": "2023-12",
+    "url": "https://arxiv.org/pdf/2312.02658v1",
+    "category": "weather",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "AIFS-TC: a simple correction for tropical cyclone intensity forecasting (arXiv 2608.09959)",
+    "date": "2026-08",
+    "url": "https://arxiv.org/pdf/2608.09959",
+    "category": "weather",
+    "why": "Found by the Q4 2023 backfill; not opened."
+  },
+  {
+    "title": "Bridging short- and medium-range weather forecasting with machine learning (arXiv 2608.26822)",
+    "date": "2026-08",
+    "url": "https://arxiv.org/pdf/2608.26822",
+    "category": "weather",
+    "why": "Found by the Q4 2023 backfill; not opened."
   }
 ]

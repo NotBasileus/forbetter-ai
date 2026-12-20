@@ -1,0 +1,37 @@
+{
+  "id": "2023-08-19-uw-generative-ai-accessibility-autoethnography",
+  "date": "2023-08-19",
+  "added": "2026-12-20",
+  "title": "Disabled researchers find generative AI helps at times but errs and stereotypes: UW",
+  "project": "uw-generative-ai-accessibility-autoethnography",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Users' own accounts, with no comparison or counts",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Seven University of Washington researchers, with and without disabilities, testing public generative AI tools on their own work.",
+  "in_short": "Researchers with disabilities used AI chatbots and image tools for three months on their own tasks. Some uses helped, such as drafting messages, but others gave wrong or ableist results.",
+  "impact": "Across seven accounts, chatbots helped format references and helped an autistic author write work messages more confidently. A PDF summarizer sometimes gave completely wrong answers and once shifted a paper's argument in an ableist direction; accessibility tools stated rules without applying them, and AI code for a legally blind author made a chart that made no sense. On the UW release and arXiv preprint.",
+  "caveats": "Seven researchers describing their own experience, with no counts or error rates and no comparison with other ways of doing the tasks. The tools tested were general public products, not built for accessibility. Rated mixed because uses that counted both worked and failed.",
+  "in_detail": "An autoethnographic case study: seven researchers kept accounts of using generative AI, including chatbots, a PDF summarizer, image generators and accessibility-checking tools, over three months, and the paper presents them as vignettes. The preprint was posted in August 2023 and the paper was presented at the ASSETS 2023 accessibility conference in October.",
+  "sources": [
+    {
+      "title": "An Autoethnographic Case Study of Generative Artificial Intelligence's Utility for Accessibility (arXiv)",
+      "url": "https://www.arxiv.org/abs/2308.09924",
+      "kind": "primary"
+    },
+    {
+      "title": "Can AI help boost accessibility? These researchers tested it for themselves (UW News)",
+      "url": "https://www.washington.edu/news/2023/11/02/ai-accessibility-chatgpt-midjourney-ableist/",
+      "kind": "primary"
+    }
+  ]
+}

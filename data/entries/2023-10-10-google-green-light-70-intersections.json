@@ -1,0 +1,38 @@
+{
+  "id": "2023-10-10-google-green-light-70-intersections",
+  "date": "2023-10-10",
+  "added": "2026-12-20",
+  "title": "AI signal timing advice live at 70 intersections in 12 cities: Google Green Light",
+  "project": "google-green-light",
+  "category": "cities",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use count only; stop figures given only as an early upper bound",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Google Research, working with city traffic engineers in 12 cities, including the Seattle Department of Transportation.",
+  "in_short": "Google's AI recommends changes to traffic light timing, and city engineers decide whether to apply them. It was in use at 70 intersections in 12 cities, but Google gave only early, best-case figures for fewer stops.",
+  "impact": "Google reported Green Light live at 70 intersections in 12 cities. It said early numbers from before-and-after tests in 2022 and 2023 suggest a potential of up to 30% fewer stops, with emissions at intersections estimated by a model to fall by up to 10%. In Seattle, the transport department said a 10-second change at two Ballard intersections reduced stop-and-go traffic, giving no figures (GeekWire).",
+  "caveats": "Google's own figures; the stop reduction is a best case ('up to') and the emissions figure is modelled, so neither is rated. Seattle reversed one change that helped one direction but not the intersection overall. No independent measurement.",
+  "in_detail": "Green Light recommends signal timing changes at intersections, which city traffic engineers review and apply. Google compared traffic patterns before and after recommended changes in tests during 2022 and 2023, averaging across coordinated intersections, and modelled emissions with a US Department of Energy model that treats all traffic as one vehicle type.",
+  "sources": [
+    {
+      "title": "Project Green Light's work to reduce urban emissions using AI (Google)",
+      "url": "https://blog.google/outreach-initiatives/sustainability/google-ai-reduce-greenhouse-emissions-project-greenlight/",
+      "kind": "primary"
+    },
+    {
+      "title": "Google's Project Green Light uses AI to improve traffic flow, cut emissions in Seattle and elsewhere (GeekWire)",
+      "url": "https://www.geekwire.com/2023/googles-project-green-light-uses-ai-to-improve-traffic-flow-cut-emissions-in-seattle-and-elsewhere/",
+      "kind": "independent"
+    }
+  ]
+}

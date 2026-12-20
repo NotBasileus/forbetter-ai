@@ -1,0 +1,37 @@
+{
+  "id": "2023-09-25-osaka-ai-hvac-heating-savings",
+  "date": "2023-09-25",
+  "added": "2026-12-20",
+  "title": "Data-driven AI control saved up to 30% of office heating energy: Osaka University",
+  "project": "osaka-ai-hvac-control",
+  "category": "energy",
+  "regions": [
+    "Japan"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Best-case figure only, with no named comparison",
+  "evidence": "peer-reviewed",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Researchers at Osaka University, published in Applied Energy.",
+  "in_short": "An AI system that learns how a building behaves from data cut heating energy in an office building study while keeping rooms comfortable. Only a best-case saving was reported.",
+  "impact": "The researchers reported energy savings of up to 30% during winter heating in an office building, with rooms kept comfortably warm. On the Osaka University release (EurekAlert, ScienceDaily) on the Applied Energy paper.",
+  "caveats": "Only an 'up to' figure is given, the comparison system is not named, and the release does not say whether the test was in an occupied building or a simulation, so it is rated early. One building in one season.",
+  "in_detail": "The online energy management algorithm learns relationships between control settings, conditions and energy use from a large dataset, without detailed physics modelling of the building. It was tested on HVAC control in an office building during winter, as described in Applied Energy in September 2023.",
+  "sources": [
+    {
+      "title": "Comfort with a smaller carbon footprint (Osaka University, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1003791",
+      "kind": "primary"
+    },
+    {
+      "title": "Osaka University HVAC energy management study (ScienceDaily)",
+      "url": "https://sciencedaily.com/releases/2023/10/231005010356.htm",
+      "kind": "independent"
+    }
+  ]
+}

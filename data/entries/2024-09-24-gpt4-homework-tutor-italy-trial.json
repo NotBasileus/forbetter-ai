@@ -1,0 +1,32 @@
+{
+  "id": "2024-09-24-gpt4-homework-tutor-italy-trial",
+  "date": "2024-09-24",
+  "added": "2026-12-20",
+  "title": "GPT-4 homework tutor raised engagement but not overall learning in trial: ETH Zurich",
+  "project": "eth-gpt4-homework-tutor-verona",
+  "category": "education",
+  "regions": [
+    "Italy"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Overall learning gain 0.25 SD, not statistically significant",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Researchers at ETH Zurich, who built the GPT-4 tutor, with English classes at a technical high school in Verona.",
+  "in_short": "High school students who did English homework with a GPT-4 tutor wrote much more and found the work more interesting. Their overall test gains were not clearly better than those of students doing homework the usual way.",
+  "impact": "In a randomized trial with about 76 students in four classes, overall learning gains favoured the tutor group by Cohen's d of 0.251, not statistically significant (p = 0.314). By year, third-year students gained d = 0.603 (p = 0.087) and fifth-year students about zero. Tutor students typed far more (d = 1.421) and rated homework more interesting (d = 0.593). On the arXiv preprint.",
+  "caveats": "A small trial in one school, run by the team that built the tutor. The abstract calls learning gains significant, but the body reports the overall gain as not significant; the entry follows the body. Rated mixed because engagement improved while overall learning, also measured, did not clearly improve. The year-level difference is a subgroup finding.",
+  "in_detail": "Students were stratified by their self-reported English grade within each class and randomly assigned to GPT-4-supported homework or regular homework. The tutor used a prompting strategy written by the researchers on gpt-4-0125-preview, with homework purposes and examples supplied by the teacher. Learning gains were compared between groups, and engagement through words typed and student ratings.",
+  "sources": [
+    {
+      "title": "GPT-4 as a Homework Tutor can Improve Student Engagement and Learning Outcomes (arXiv)",
+      "url": "https://arxiv.org/html/2409.15981v1",
+      "kind": "primary"
+    }
+  ]
+}

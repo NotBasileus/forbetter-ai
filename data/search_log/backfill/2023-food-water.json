@@ -1,0 +1,144 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2023-food-water-1",
+   "query": "AI agriculture farmers results October November December 2023 yields OR water saved study measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-food-water-2",
+   "query": "AI chatbot farmers advice India Africa 2023 pilot results Farmer.Chat OR Kissan AI OR Jugalbandi",
+   "results": 17
+  },
+  {
+   "id": "bf-2023-food-water-3",
+   "query": "AI water utility leak detection OR food waste results 2023 measured reduction percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-food-water-4",
+   "query": "\"2023\" AI satellite crop yield OR insurance OR pest early warning farmers results December study smallholders measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-food-water-5",
+   "query": "Lisaius Tessera Senegal crop mapping embeddings preprint arXiv groundnut basin",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "How farmers harvest new insights with generative AI (SAP)",
+   "url": "https://www.sap.com/blogs/how-farmers-harvest-new-insights-with-generative-ai",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Vendor blog; considered in the 2024 backfill. Not opened.",
+   "found_by": [
+    "bf-2023-food-water-1"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Farmer.Chat: scaling AI-powered agricultural services (arXiv 2409.08916)",
+   "url": "https://arxiv.org/html/2409.08916v2",
+   "date": "2024-09-13",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2024-09-13-farmer-chat-four-countries.",
+   "found_by": [
+    "bf-2023-food-water-2"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Beyond chat: AI-powered advice for women farmers (CGAP)",
+   "url": "https://www.cgap.org/blog/beyond-chat-ai-powered-advice-for-women-farmers",
+   "date": "2025-03-17",
+   "outcome": "lead",
+   "reason": "Opened: cites a 2024 60 Decibels study of Farmer.Chat users in India (61% of women, 55% of men reported better quality of life within 45 days). Lead to find the 60 Decibels report and its date.",
+   "found_by": [
+    "bf-2023-food-water-2"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Generative AI-powered voice technology for agricultural advisory: lessons (CGIAR)",
+   "url": "https://www.cgiar.org/news-events/news/generative-ai-powered-voice-technology-agricultural-advisory-services-lessons",
+   "date": "2026-04-03",
+   "outcome": "skipped",
+   "reason": "Opened: development lessons, no measured result.",
+   "found_by": [
+    "bf-2023-food-water-2"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "AI tool uses sound to pinpoint leaky pipes (Microsoft)",
+   "url": "https://news.microsoft.com/source/features/sustainability/ai-tool-uses-sound-to-pinpoint-leaky-pipes-saving-precious-drinking-water/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2024-09-19-epcor-fido-acoustic-leaks.",
+   "found_by": [
+    "bf-2023-food-water-3"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "VA SYD water artificial intelligence (Siemens)",
+   "url": "https://www.siemens.com/global/en/company/stories/industry/2021/va-syd-water-artificial-intelligence-ai-cloud-sweden.html",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2021-05-01-va-syd-siwa-simulated-leaks.",
+   "found_by": [
+    "bf-2023-food-water-3"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Satellite texts help where farm advisors are unavailable (phys.org / SciDev.Net)",
+   "url": "https://phys.org/news/2023-09-satellite-texts-farm-advisors-unavailable.html",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Opened: interview; AI not named and no measured result.",
+   "found_by": [
+    "bf-2023-food-water-4"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Embedding-based crop type classification in Senegal (arXiv 2601.16900)",
+   "url": "https://arxiv.org/abs/2601.16900v1",
+   "date": "2026-01-23",
+   "outcome": "entry",
+   "entry_id": "2026-01-23-tessera-senegal-crop-mapping-preprint",
+   "found_by": [
+    "bf-2023-food-water-5"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "AI tool for mapping smallholder crops proves itself in Senegal (Cambridge)",
+   "url": "https://www.cam.ac.uk/research/news/ai-tool-for-mapping-smallholder-crops-proves-itself-in-senegal",
+   "date": "2026-09-29",
+   "outcome": "entry",
+   "entry_id": "2026-09-29-tessera-senegal-crop-mapping-journal",
+   "found_by": [
+    "bf-2023-food-water-4"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Rewriting smallholder finance: how AI is changing the game (Microsoft, eSusFarm)",
+   "url": "https://news.microsoft.com/source/emea/features/ai-smallholder-farmer-finance-esusfarm/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened.",
+   "found_by": [
+    "bf-2023-food-water-4"
+   ],
+   "category": "food-water"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2023-energy-1",
+   "query": "AI energy grid OR solar OR wind results October November December 2023 measured savings deployment",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-energy-2",
+   "query": "machine learning building energy HVAC savings verified 2023 results percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-energy-3",
+   "query": "GNoME materials discovery DeepMind November 2023 new stable crystals synthesized A-Lab",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "NextEra, Santee Cooper point to real dollar savings from AI deployments (POWER)",
+   "url": "https://www.powermag.com/nextera-santee-cooper-point-to-real-dollar-savings-from-ai-deployments/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already considered; NextEra on the site as 2026-09-02-nextera-grid-composer-savings.",
+   "found_by": [
+    "bf-2023-energy-1"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "How AI can improve the power grid (MIT Technology Review)",
+   "url": "https://www.technologyreview.com/2023/11/22/1083792/ai-power-grid-improvement/",
+   "date": "2023-11-22",
+   "outcome": "skipped",
+   "reason": "Explainer on potential uses; no specific result. Not opened.",
+   "found_by": [
+    "bf-2023-energy-1"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "DOE AI executive order report section 5.2g(i)",
+   "url": "https://www.energy.gov/sites/default/files/2024-04/AI EO Report Section 5.2g%28i%29_043024.pdf",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Policy report on opportunities; not a result. Not opened.",
+   "found_by": [
+    "bf-2023-energy-1"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Comfort with a smaller carbon footprint (Osaka University, EurekAlert)",
+   "url": "https://www.eurekalert.org/news-releases/1003791",
+   "date": "2023-09-25",
+   "outcome": "entry",
+   "entry_id": "2023-09-25-osaka-ai-hvac-heating-savings",
+   "found_by": [
+    "bf-2023-energy-2"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "AI-powered HVAC in educational buildings (Schneider Electric)",
+   "url": "https://www.se.com/ww/en/insights/sustainability/sustainability-research-institute/ai-powered-hvac-in-educational-buildings",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2024-12-02-ai-hvac-87-school-buildings.",
+   "found_by": [
+    "bf-2023-energy-2"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "AI to reduce building energy use: pilot update (MIT)",
+   "url": "https://sustainability.mit.edu/article/ai-reduce-building-energy-use-pilot-program-update-and-next-steps",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-03-12-mit-ai-building-energy-pilot.",
+   "found_by": [
+    "bf-2023-energy-2"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "AI model slashes HVAC energy costs while predicting them (Johns Hopkins)",
+   "url": "https://engineering.jhu.edu/news/ai-model-slashes-hvac-energy-costs-while-predicting-them-with-precision/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; date unknown. Added to leads.",
+   "found_by": [
+    "bf-2023-energy-2"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Millions of new materials discovered with deep learning (Google DeepMind)",
+   "url": "https://deepmind.google/discover/blog/millions-of-new-materials-discovered-with-deep-learning/",
+   "date": "2023-11-29",
+   "outcome": "entry",
+   "entry_id": "2023-11-29-gnome-stable-crystals-nature",
+   "found_by": [
+    "bf-2023-energy-3"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Berkeley Lab news release on GNoME compounds and A-Lab",
+   "url": "https://newscenter.lbl.gov/2023/11/29/google-deepmind-new-compounds-materials-project/",
+   "date": "2023-11-29",
+   "outcome": "entry",
+   "entry_id": "2023-11-29-a-lab-autonomous-synthesis-nature",
+   "found_by": [
+    "bf-2023-energy-3"
+   ],
+   "category": "energy"
+  }
+ ]
+}

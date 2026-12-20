@@ -1,0 +1,6 @@
+{
+  "id": "noaa-west-coast-illegal-fishing-ml",
+  "name": "NOAA West Coast illegal fishing prediction model",
+  "description": "A NOAA Fisheries machine learning model that flags unobserved US West Coast fishing landings likely caught in waters where the vessel lacked permission.",
+  "status": "active"
+}

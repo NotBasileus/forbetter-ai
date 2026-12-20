@@ -1,0 +1,33 @@
+{
+  "id": "2024-05-02-sullivan-county-chatbot-call-volume",
+  "date": "2024-05-02",
+  "added": "2026-12-20",
+  "title": "County chatbot cut calls to two offices by 62%, then expanded: Sullivan County SAIGE",
+  "project": "sullivan-county-saige-chatbot",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Calls fell 62%, cut to about two fifths; efficiency below threefold",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Sullivan County, New York, with Google Cloud.",
+  "in_short": "A New York county added a chatbot to answer residents' questions for its clerk and treasurer offices, and phone calls to them dropped sharply. It then expanded the bot to more than 40 offices with a generative AI version.",
+  "impact": "The county reported a 62% reduction in call volume for the County Clerk's and Treasurer's offices with its first Dialogflow chatbot. The chatbot then expanded from 2 offices to more than 40, and the generative AI version, SAIGE, was built in ten weeks. On a Google Cloud blog post quoting the county.",
+  "caveats": "Figures from the county and the vendor's blog, with no starting call numbers, period or comparison; other changes may have cut calls too. Fewer calls frees staff time; whether residents got answers as good or faster was not measured. No accuracy figures for the generative AI version.",
+  "in_detail": "The county first deployed a Dialogflow chatbot for two offices and reported call volumes before and after, without a comparison group. It later rebuilt the assistant on generative AI to answer questions across more than 40 offices, with a dashboard tracking sessions and chat success that reports no values in the post.",
+  "sources": [
+    {
+      "title": "Sullivan County debuts generative AI chatbot SAIGE to answer constituent FAQs (Google Cloud blog)",
+      "url": "https://cloud.google.com/blog/topics/public-sector/sullivan-county-debuts-generative-ai-chatbot-saige-to-answer-constituent-faqs",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2024-12-01-chatgpt-feedback-grading-economics-trial",
+  "date": "2024-12-01",
+  "added": "2026-12-20",
+  "title": "ChatGPT 4 feedback matched human feedback, but AI grading was less consistent: UK trial",
+  "project": "royal-holloway-chatgpt-feedback-trial",
+  "category": "education",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No grade difference for ChatGPT 4 feedback against human feedback",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Economists at the University of London (Royal Holloway), using ChatGPT 3.5 and ChatGPT 4 in their own undergraduate courses.",
+  "in_short": "University students who got feedback from ChatGPT 4 did as well on later work as those who got feedback from a teacher. But AI grading was more generous and less consistent than human grading, and older ChatGPT 3.5 feedback may have lowered grades.",
+  "impact": "In a double-blind randomized trial with 110 consenting economics undergraduates, ChatGPT 3.5 feedback lowered later grades against human feedback by an estimated 0.200 SD intention-to-treat (not significant) and 0.255 SD among those treated (significant at 10%). No such penalty appeared for ChatGPT 4. AI grades were more generous and less consistent than human grades. On IZA Discussion Paper 17511.",
+  "caveats": "A small trial in two courses at one university, run by the instructors who used the tools, and not peer reviewed. ChatGPT was used by pasting work into the chat interface. Rated mixed because ChatGPT 4 feedback held level with human feedback while AI grading, also measured, was worse. The paper is dated December 2024 without a day, so the result may be earlier than the date given.",
+  "in_detail": "Students in second- and third-year economics courses were randomly and blindly assigned to receive feedback on their work from a human instructor, ChatGPT 3.5 or ChatGPT 4, and later grades were compared. The study also compared AI-assigned grades with human grades on the same work. It was released as an IZA discussion paper.",
+  "sources": [
+    {
+      "title": "Man vs Machine: Can AI Grade and Give Feedback Like a Human? (IZA DP 17511)",
+      "url": "https://docs.iza.org/dp17511.pdf",
+      "kind": "primary"
+    }
+  ]
+}

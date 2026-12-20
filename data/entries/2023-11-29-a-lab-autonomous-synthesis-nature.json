@@ -1,0 +1,33 @@
+{
+  "id": "2023-11-29-a-lab-autonomous-synthesis-nature",
+  "date": "2023-11-29",
+  "added": "2026-12-20",
+  "title": "Robotic lab guided by AI made 41 of 58 target materials in 17 days: Berkeley Lab A-Lab",
+  "project": "berkeley-lab-a-lab",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Success count with no comparison to human synthesis rates",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Lawrence Berkeley National Laboratory and UC Berkeley, led by Gerd Ceder, published in Nature.",
+  "in_short": "A robotic lab that uses AI to plan its own recipes made most of the new materials it attempted, working without people for over two weeks. It is a research tool, not yet shown to speed up useful discoveries.",
+  "impact": "Over 17 days of independent operation, A-Lab made 41 new compounds out of 58 attempted, about 71%, or more than two a day. On the Berkeley Lab release on the Nature paper.",
+  "caveats": "No comparison with how fast or how often human chemists would succeed on the same targets. The lab's own team reported the results. Whether the compounds made are useful was not tested.",
+  "in_detail": "A-Lab uses robots guided by AI, which proposes synthesis recipes by searching the scientific literature and adjusts them through active learning. GNoME and Materials Project data were used to check that targets were predicted to be stable. Results appeared in Nature alongside the GNoME paper.",
+  "sources": [
+    {
+      "title": "Berkeley Lab news release on GNoME compounds and A-Lab (29 November 2023)",
+      "url": "https://newscenter.lbl.gov/2023/11/29/google-deepmind-new-compounds-materials-project/",
+      "kind": "primary"
+    }
+  ]
+}

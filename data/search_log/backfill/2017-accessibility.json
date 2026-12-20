@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2017-10-01 to 2017-12-31",
+ "window": "2017-10-01 to 2017-12-31; then 2017-07-01 to 2017-09-30",
  "searches": [
   {
    "id": "bf-2017-accessibility-1",
@@ -17,6 +17,21 @@
    "id": "bf-2017-accessibility-3",
    "query": "speech recognition OR automatic captions accessibility deaf 2017 machine learning accuracy improvement results YouTube OR Microsoft",
    "results": 10
+  },
+  {
+   "id": "bf-2017-accessibility-4",
+   "query": "Microsoft Seeing AI launch July 2017 blind users reaction results downloads",
+   "results": 18
+  },
+  {
+   "id": "bf-2017-accessibility-5",
+   "query": "AI sign language OR hearing aid OR dyslexia tool 2017 study results people with disabilities",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-accessibility-6",
+   "query": "AI accessibility 2017 automatic alt text OR captions OR speech recognition for people with disabilities study results August 2017",
+   "results": 10
   }
  ],
  "items": [
@@ -28,6 +43,28 @@
    "reason": "A feature update with no user or accuracy figures in the search results; not opened.",
    "found_by": [
     "bf-2017-accessibility-2"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Microsoft Launches AI-Based Talking Camera for the Visually Impaired (MacRumors)",
+   "url": "https://www.macrumors.com/2017/07/12/microsoft-seeing-ai-app-for-visually-impaired/",
+   "date": "2017-07-12",
+   "outcome": "skipped",
+   "reason": "Launch coverage with no measured result from use.",
+   "found_by": [
+    "bf-2017-accessibility-4"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Accessibility research: developing automatic alt text for Facebook screen reader users (Facebook Research)",
+   "url": "https://research.facebook.com/blog/2017/2/accessibility-research-developing-automatic-alt-text-for-facebook-screen-reader-users/",
+   "date": "2017-02-27",
+   "outcome": "skipped",
+   "reason": "February 2017, before the site's June 12, 2017 start.",
+   "found_by": [
+    "bf-2017-accessibility-6"
    ],
    "category": "accessibility"
   }

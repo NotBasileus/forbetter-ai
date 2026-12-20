@@ -1,0 +1,38 @@
+{
+  "id": "2017-07-06-stanford-arrhythmia-cnn-cardiologists",
+  "date": "2017-07-06",
+  "added": "2026-12-20",
+  "title": "ECG model edged out cardiologists at spotting 14 heart rhythm types: Stanford, iRhythm",
+  "project": "stanford-irhythm-arrhythmia-detection",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "F1 0.809 against 0.751 for cardiologists, under a tenth better",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Stanford University researchers, with data from the heart monitor company iRhythm.",
+  "in_short": "On past recordings from wearable heart monitors, a deep learning model identified 14 kinds of heart rhythm problems slightly better on average than six cardiologists reading the same clips.",
+  "impact": "The arXiv preprint reports training on 64,121 ECG records from 29,163 patients. On a test set of 336 records from 328 patients, labelled by a consensus of three expert cardiologists, the model scored an aggregate F1 of 0.809 against 0.751 for the average of six cardiologists at the set level, and 0.776 against 0.719 at the sequence level.",
+  "caveats": "A preprint on past single-lead recordings from one company's device; not in clinical use. The test set was small. Stanford says the model beat cardiologists on most rhythm types, implying it did worse on some. An earlier version of the study used 13 rhythm types and five cardiologists.",
+  "in_detail": "A convolutional neural network mapped raw single-lead ECG recordings to rhythm labels. Its output was compared with six individual cardiologists reading the same test records, scored against a three-cardiologist consensus, using F1 at both sequence and set level.",
+  "sources": [
+    {
+      "title": "Cardiologist-Level Arrhythmia Detection with Convolutional Neural Networks (arXiv)",
+      "url": "https://arxiv.org/abs/1707.01836v1",
+      "kind": "primary"
+    },
+    {
+      "title": "Stanford computer scientists develop an algorithm that diagnoses heart arrhythmias with cardiologist-level accuracy (Stanford News)",
+      "url": "https://news.stanford.edu/2017/07/06/algorithm-diagnoses-heart-arrhythmias-cardiologist-level-accuracy/",
+      "kind": "primary"
+    }
+  ]
+}

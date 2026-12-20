@@ -1,0 +1,38 @@
+{
+  "id": "2017-06-19-plantvillage-cassava-transfer-learning-preprint",
+  "date": "2017-06-19",
+  "added": "2026-12-20",
+  "title": "Model identified cassava diseases in field photos with 93% accuracy: PlantVillage",
+  "project": "plantvillage-nuru",
+  "category": "food-water",
+  "regions": [
+    "Tanzania"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy on held-out photos, with no comparison to farmers or experts",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Penn State's PlantVillage with the International Institute of Tropical Agriculture (IITA) in Tanzania.",
+  "in_short": "On field photos taken in Tanzania, an AI model identified three cassava diseases and two types of pest damage with high accuracy, an early step toward a phone app for farmers.",
+  "impact": "The arXiv preprint reports 93% overall accuracy on images not used in training, with the best models reaching 98% for brown leaf spot and cassava brown streak disease, 96% for red mite damage and cassava mosaic disease, and 95% for green mite damage. These figures are from the August 2017 version of the preprint.",
+  "caveats": "Accuracy on photos collected by the researchers, not on farmers' own phone photos or with farmers using it. No comparison with farmers, extension workers or experts. The figures shown are from a revised version posted on August 1, 2017; the June version's figures were not checked.",
+  "in_detail": "The team used transfer learning, retraining an existing image recognition network on photos of cassava leaves taken in fields in Tanzania. Google later reported that the model was deployed in PlantVillage's Nuru phone app for farmers.",
+  "sources": [
+    {
+      "title": "Using Transfer Learning for Image-Based Cassava Disease Detection (arXiv)",
+      "url": "https://arxiv.org/abs/1707.03717",
+      "kind": "primary"
+    },
+    {
+      "title": "AI takes root, helping farmers identify diseased plants (Google)",
+      "url": "https://www.blog.google/technology/ai/ai-takes-root-helping-farmers-identity-diseased-plants/",
+      "kind": "independent"
+    }
+  ]
+}

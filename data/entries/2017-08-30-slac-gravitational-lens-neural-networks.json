@@ -1,0 +1,38 @@
+{
+  "id": "2017-08-30-slac-gravitational-lens-neural-networks",
+  "date": "2017-08-30",
+  "added": "2026-12-20",
+  "title": "Neural networks analysed gravitational lenses in seconds, not weeks: SLAC, Stanford",
+  "project": "slac-kipac-lens-neural-networks",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "public agency",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "About ten million times faster than standard analysis, similar precision",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "SLAC National Accelerator Laboratory and Stanford University, through the Kavli Institute for Particle Astrophysics and Cosmology (KIPAC).",
+  "in_short": "In tests, neural networks worked out the properties of galaxies that bend light from more distant galaxies in seconds, a job that usually takes astronomers weeks to months, with similar precision.",
+  "impact": "SLAC reports that standard analysis of one strong gravitational lens takes weeks to months, while the networks took a few seconds, with precision comparable to traditional methods. The arXiv abstract puts the gain at about ten million times faster, analysing 100 systems in about 1 second on a single graphics processor. The result was published in Nature.",
+  "caveats": "The networks were trained on about half a million simulated lens images, and the pages opened give no accuracy figures, only that precision was comparable to standard methods. It saves analysis time rather than producing new findings, and how it performs on the tens of thousands of lenses expected from future surveys is not yet shown. The arXiv version was submitted a day before the Nature paper appeared.",
+  "in_detail": "The team tested three publicly available convolutional networks and one of its own on strong lensing images, estimating each lens's mass distribution and magnification. Training took about a day. A companion paper submitted to The Astrophysical Journal Letters addresses how the networks estimate uncertainties.",
+  "sources": [
+    {
+      "title": "Artificial Intelligence Analyzes Gravitational Lenses 10 Million Times Faster (SLAC news release)",
+      "url": "https://www6.slac.stanford.edu/news/2017-08-30-artificial-intelligence-analyzes-gravitational-lenses-10-million-times-faster",
+      "kind": "primary"
+    },
+    {
+      "title": "Fast Automated Analysis of Strong Gravitational Lenses with Convolutional Neural Networks (arXiv)",
+      "url": "https://arxiv.org/abs/1708.08842",
+      "kind": "primary"
+    }
+  ]
+}

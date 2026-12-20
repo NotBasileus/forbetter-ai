@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2017-10-01 to 2017-12-31",
+ "window": "2017-10-01 to 2017-12-31; then 2017-07-01 to 2017-09-30",
  "searches": [
   {
    "id": "bf-2017-health-1",
@@ -16,6 +16,21 @@
   {
    "id": "bf-2017-health-3",
    "query": "\"2017\" deep learning cancer OR diabetic retinopathy screening study results published October November December 2017",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-health-4",
+   "query": "Stanford arrhythmia detection deep learning cardiologist level July 2017 Hannun Rajpurkar F1",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-health-5",
+   "query": "AI study results patients doctors July August September 2017 machine learning hospital diagnosis published",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-health-6",
+   "query": "machine learning medical imaging 2017 FDA cleared OR trial results summer 2017 deep learning",
    "results": 10
   }
  ],
@@ -61,6 +76,17 @@
    "reason": "Its second study, the CAMELYON16 lymph node challenge in JAMA (Ehteshami Bejnordi et al.), is reported only as an AUC range and a lesion-level comparison; not entered from this summary alone. Kept as a lead.",
    "found_by": [
     "bf-2017-health-3"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Cardiologist-Level Arrhythmia Detection with Convolutional Neural Networks (arXiv)",
+   "url": "https://arxiv.org/abs/1707.01836v1",
+   "date": "2017-07-06",
+   "outcome": "entry",
+   "entry_id": "2017-07-06-stanford-arrhythmia-cnn-cardiologists",
+   "found_by": [
+    "bf-2017-health-4"
    ],
    "category": "health"
   }

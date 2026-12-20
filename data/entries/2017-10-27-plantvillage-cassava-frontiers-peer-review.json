@@ -1,0 +1,34 @@
+{
+  "id": "2017-10-27-plantvillage-cassava-frontiers-peer-review",
+  "date": "2017-10-27",
+  "added": "2026-12-20",
+  "title": "Peer review confirmed cassava disease model accuracy on field photos: PlantVillage",
+  "project": "plantvillage-nuru",
+  "category": "food-water",
+  "regions": [
+    "Tanzania"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of preprint figures, unchanged",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Penn State's PlantVillage with the International Institute of Tropical Agriculture (IITA) in Tanzania.",
+  "in_short": "The cassava disease detection study behind the Nuru phone app was published after peer review, with the same accuracy as its preprint, on field photos.",
+  "impact": "The Frontiers in Plant Science paper reports 93% overall accuracy on held-out images and 95% to 98% for the five disease and pest classes, the same as the preprint. The team took 11,670 photos over four weeks in Tanzania, giving 2,756 whole-leaf images and 15,000 cropped leaflet images.",
+  "caveats": "Still accuracy on researchers' own photos, with no test by farmers and no comparison with people. Later Nuru studies on this site measured use with farmers and extension agents.",
+  "in_detail": "The published paper describes the image sets and the transfer learning approach, comparing whole-leaf and cropped-leaflet training data. It confirms the preprint's headline figures.",
+  "sources": [
+    {
+      "title": "Deep Learning for Image-Based Cassava Disease Detection (Frontiers in Plant Science)",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2017.01852/full",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2017-06-19-plantvillage-cassava-transfer-learning-preprint"
+}

@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2018-10-01 to 2018-12-31",
+ "searches": [
+  {
+   "id": "bf-2018-nature-1",
+   "query": "artificial intelligence wildlife conservation results November 2018 poaching OR species detection accuracy",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-nature-2",
+   "query": "Rainforest Connection illegal logging detection results 2018 chainsaw alerts arrests",
+   "results": 17
+  }
+ ],
+ "items": [
+  {
+   "title": "National Geographic article on AI for identifying and counting wild animals (November 2018)",
+   "url": "https://www.nationalgeographic.com/animals/article/artificial-intelligence-counts-wild-animals",
+   "date": "2018-11-13",
+   "outcome": "entry",
+   "entry_id": "2018-11-13-wildbook-youtube-whale-shark-encounters",
+   "found_by": [
+    "bf-2018-nature-1"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "NBC News article on Rainforest Connection Guardian devices",
+   "url": "https://www.nbcnews.com/mach/science/these-tiny-guardians-are-helping-protect-world-s-forests-ncna873016",
+   "date": "2018-04",
+   "outcome": "lead",
+   "reason": "Undated page, apparently early April 2018; reports two arrests after detections. Kept as a lead for Q2 2018 to confirm the date.",
+   "found_by": [
+    "bf-2018-nature-2"
+   ],
+   "category": "nature"
+  }
+ ]
+}

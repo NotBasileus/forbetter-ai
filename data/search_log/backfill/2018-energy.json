@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2018-10-01 to 2018-12-31",
+ "searches": [
+  {
+   "id": "bf-2018-energy-1",
+   "query": "machine learning deployment results reported December 2018 reduced energy use OR emissions percent pilot",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-energy-2",
+   "query": "\"machine learning\" power grid OR solar OR wind forecast results utility 2018 percent improvement announced November 2018",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Machine learning helps IBM boost accuracy of U.S. Department of Energy solar forecasts by up to 30% (pv magazine)",
+   "url": "https://www.pv-magazine.com/?p=52347",
+   "date": "2015-07-16",
+   "outcome": "skipped",
+   "reason": "July 2015, before the site's June 2017 start; the only figure is an \"up to\" claim.",
+   "found_by": [
+    "bf-2018-energy-2"
+   ],
+   "category": "energy"
+  }
+ ]
+}

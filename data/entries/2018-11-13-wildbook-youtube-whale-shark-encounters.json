@@ -1,0 +1,32 @@
+{
+  "id": "2018-11-13-wildbook-youtube-whale-shark-encounters",
+  "date": "2018-11-13",
+  "added": "2026-12-20",
+  "title": "AI agent logged twice as many whale shark sightings as top human spotters: Wildbook",
+  "project": "wildbook-whale-shark-youtube-agent",
+  "category": "nature",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Twice the sightings of the most productive human spotters",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Wild Me, the nonprofit behind the Wildbook wildlife databases, with whaleshark.org.",
+  "in_short": "An automated program that searches YouTube for whale shark videos and recognizes individual sharks by their spots added sightings to a research database at twice the rate of the most active human contributors.",
+  "impact": "National Geographic reports that since May 2017 the agent had found 1,900 whale shark videos, and in the previous 30 days it logged over 500 encounters, twice as many as the most productive human spotters. It works in five languages and averages about 30 video analyses a day.",
+  "caveats": "Figures come from Wild Me as reported by National Geographic; no outside check. The comparison is with the best human contributors, and the article gives no accuracy figure for the identifications. Whether the extra sightings improved population estimates or protection was not measured.",
+  "in_detail": "The agent searches YouTube in several languages, pulls still frames from matching videos, matches spot patterns against known individuals and records the date and place of each encounter. Wildbook runs similar photo-identification databases for 20 species, including giraffes in Kenya. The only comparison reported is the monthly encounter count against human spotters.",
+  "sources": [
+    {
+      "title": "National Geographic article on AI for identifying and counting wild animals (November 2018)",
+      "url": "https://www.nationalgeographic.com/animals/article/artificial-intelligence-counts-wild-animals",
+      "kind": "independent"
+    }
+  ]
+}

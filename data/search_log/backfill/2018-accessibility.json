@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2018-10-01 to 2018-12-31",
+ "searches": [
+  {
+   "id": "bf-2018-accessibility-1",
+   "query": "AI sign language OR captioning OR blind accessibility app results study late 2018",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-accessibility-2",
+   "query": "Microsoft Seeing AI OR Google Lookout OR Be My Eyes users milestone tasks 2018 blind",
+   "results": 18
+  }
+ ],
+ "items": [
+  {
+   "title": "Microsoft blog on AI-powered captioning at RIT's National Technical Institute for the Deaf",
+   "url": "https://blogs.microsoft.com/ai/ai-powered-captioning",
+   "outcome": "skipped",
+   "reason": "No date on the page and no measured result: captions in 10 classrooms and student anecdotes only.",
+   "found_by": [
+    "bf-2018-accessibility-1"
+   ],
+   "category": "accessibility"
+  }
+ ]
+}

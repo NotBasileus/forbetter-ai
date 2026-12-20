@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2018-10-01 to 2018-12-31",
+ "searches": [
+  {
+   "id": "bf-2018-education-1",
+   "query": "2018 AI tutoring study results students learning gains randomized November 2018",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-education-2",
+   "query": "\"2018\" adaptive learning software study results math scores AI school district evaluation independent",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-education-3",
+   "query": "Georgia State Pounce chatbot randomized trial summer melt results",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Freezing summer melt in its tracks: increasing college enrollment with AI (Brookings)",
+   "url": "https://www.brookings.edu/articles/freezing-summer-melt-in-its-tracks-increasing-college-enrollment-with-ai/",
+   "date": "2017-03-07",
+   "outcome": "lead",
+   "reason": "Georgia State Pounce chatbot trial; first reported March 2017, before the site start, but a later peer-reviewed paper may fall after June 2017. Kept as a lead for the 2017 backfill to check the paper date. Not yet opened.",
+   "found_by": [
+    "bf-2018-education-3"
+   ],
+   "category": "education"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2020-05-13-toronto-cmu-co2-ethylene-catalyst",
+  "date": "2020-05-13",
+  "added": "2026-12-20",
+  "title": "Machine learning helped find a record catalyst for turning CO2 into ethylene: Toronto",
+  "project": "toronto-cmu-co2-catalyst-ml",
+  "category": "climate",
+  "regions": [
+    "Canada",
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Over 80% efficiency against about 66% for pure copper",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The University of Toronto and Carnegie Mellon University.",
+  "in_short": "In the lab, machine learning helped researchers pick a copper-aluminium catalyst that turns waste carbon dioxide into ethylene, a common industrial chemical, more efficiently than the copper usually used.",
+  "impact": "The catalyst converted CO2 to ethylene with a Faradaic efficiency above 80%, against about 66% for pure copper, at a current density of 400 mA per square centimetre. Half-cell power conversion efficiency was 55 plus or minus 2% at 150 mA per square centimetre. The team screened over 240 materials and found four promising candidates. Per the Nature paper and the University of Toronto.",
+  "caveats": "A lab electrolyser result. The university notes the energy cost must fall further before it can compete with ethylene made from fossil fuels. The comparison is pure copper, the standard catalyst for this reaction, not other recent alloys.",
+  "in_detail": "Active machine learning models, with theoretical calculations, predicted how candidate alloy surfaces would bind carbon monoxide, guiding which materials to test. The selected copper-aluminium alloy was etched to leave a porous structure and tested in an electrolyser.",
+  "sources": [
+    {
+      "title": "Accelerated discovery of CO2 electrocatalysts using active machine learning (Nature, PubMed record)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32405017/",
+      "kind": "primary"
+    },
+    {
+      "title": "Artificial intelligence helps researchers up-cycle waste carbon (University of Toronto)",
+      "url": "https://www.ece.utoronto.ca/?p=25587",
+      "kind": "primary"
+    }
+  ]
+}

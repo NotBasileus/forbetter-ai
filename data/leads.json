@@ -189,13 +189,6 @@
     "why": "Found 2026-12-19 by the setback search; only the OECD incident summary was opened. Open the EurekAlert release 'Research identifies blind spots in AI medical triage' or the paper for the figures and first date; likely a setback with independent evidence. Not on the site."
   },
   {
-    "title": "Google Health diabetic retinopathy AI in Thai clinics: lab accuracy did not carry over to real clinics (2020)",
-    "date": "2020-04-27",
-    "url": "https://oecd.ai/en/incidents/2020-04-27-9884",
-    "category": "health",
-    "why": "Found 2026-12-19 by the setback search; TechCrunch coverage (2020-04-27) would not open. Find Google's own evaluation (a CHI 2020 paper) for figures on rejected images and delays; likely a setback for the 2020 backfill. Check the site for an existing Google retinopathy project first."
-  },
-  {
     "title": "Stanford National Student Support Accelerator study: students used an AI tutoring program about 2 to 5 minutes a week against two planned 30-minute sessions",
     "date": "2026-06",
     "url": "https://www.the74million.org/article/ai-tutors-not-yet-a-replacement-for-humans-research-says/",
@@ -1985,7 +1978,7 @@
     "date": "2020-04-06",
     "url": "https://www.nascio.org/wp-content/uploads/2021/08/GA_2021_NASCIO-Chatbot.pdf",
     "category": "public-services",
-    "why": "Found by the Q4 2021 backfill; read: 7.3 million questions from 4.4 million users in a year on Microsoft QnA Maker, under 1% unanswered. Use counts; a 2020 result for the 2020 backfill. Check the award entry date."
+    "why": "Found by the Q4 2021 backfill; read: 7.3 million questions from 4.4 million users in a year on Microsoft QnA Maker, under 1% unanswered. Use counts; a 2020 result for the 2020 backfill. Check the award entry date. Q2 2020 run: launched 2020-04-06; NASCIO's June 2020 report gives no Georgia chatbot figures, and no dated 2020 source with figures was found. Hold until a dated source turns up."
   },
   {
     "title": "Robust ecological analysis of camera trap data labelled by a machine learning model (Methods in Ecology and Evolution)",
@@ -2002,13 +1995,6 @@
     "why": "Found by the Q3 2021 backfill; not opened. Protein structure work is held for the leads sweep, as Nathan asked for the 2022 AlphaFold lead; the AlphaFold 2 Nature paper (July 2021) belongs with it."
   },
   {
-    "title": "Improving atmospheric forecasts with machine learning (Eos; Arcomano et al., Geophysical Research Letters)",
-    "date": "2020-06-02",
-    "url": "https://eos.org/research-spotlights/improving-atmospheric-forecasts-with-machine-learning",
-    "category": "weather",
-    "why": "Found by the Q3 2021 backfill; read: a reservoir computing global model with skill to about 3 days, beating climatology and persistence in the extratropics but not the tropics, and beating the SPEEDY model on some variables but not on winds after 24 hours. Likely mixed; a 2020 result for the 2020 backfill. Find the paper date."
-  },
-  {
     "title": "Improving subseasonal forecasting with machine learning (Microsoft Research)",
     "date": "2023-06-16",
     "url": "https://www.microsoft.com/en-us/research/blog/improving-subseasonal-forecasting-with-machine-learning/",
@@ -2017,10 +2003,10 @@
   },
   {
     "title": "Seeing the universe through new lenses (Berkeley Lab)",
-    "date": "2020-05-14",
+    "date": null,
     "url": "https://newscenter.lbl.gov/2020/05/14/seeing-the-universe-through-new-lenses/",
     "category": "science",
-    "why": "Found by the Q2 2021 backfill; not opened. A 2020 machine learning astronomy result, for the 2020 backfill. Open the primary paper."
+    "why": "Read: 335 lens candidates from a neural network on DECaLS imaging (ApJ, May 2020). The result was first posted on arXiv as 1906.00970 in June 2019 (Caltech record), so take it up in the 2019 backfill from the arXiv version."
   },
   {
     "title": "Missouri Department of Social Services: improving benefits access for residents (Google Cloud case study)",
@@ -2034,7 +2020,7 @@
     "date": "2021-05-25",
     "url": "https://news.ucar.edu/132793/neural-network-improves-forecasts-severe-storm-hazards",
     "category": "weather",
-    "why": "Found by the Q2 2021 backfill; read: NCAR neural network for hail, tornado and wind probabilities, better than updraft-helicity guidance, run in NOAA Hazardous Weather Testbed in spring 2020 and 2021. The news page gives no figures; open the Weather and Forecasting paper for figures and its online date, which may be 2020."
+    "why": "Found by the Q2 2021 backfill; read: NCAR neural network for hail, tornado and wind probabilities, better than updraft-helicity guidance, run in NOAA Hazardous Weather Testbed in spring 2020 and 2021. The news page gives no figures; open the Weather and Forecasting paper for figures and its online date, which may be 2020. Q2 2020 run: UCAR page is dated 2021-05-25 and gives no figures; the paper is in Weather and Forecasting 35(5), 2020. Needs figures from the paper."
   },
   {
     "title": "GI Genius randomized trial in Italy (journal paper behind the 2021 FDA authorization)",
@@ -2142,20 +2128,6 @@
     "why": "Read: 2016 pilot with 175 Andhra Pradesh farmers averaged 30% higher yield; 2017 expansion to over 3,000 farmers with 10% to 30% gains. For the 2017 backfill; check whether the 2016 pilot result was first public before June 2017."
   },
   {
-    "title": "Sign-to-speech translation using machine-learning-assisted stretchable sensor arrays (Nature Electronics)",
-    "date": "2020-06-29",
-    "url": "https://www.nature.com/articles/s41928-020-0428-6.pdf",
-    "category": "accessibility",
-    "why": "UCLA and Chongqing wearable sign-to-speech glove; only an up-to 98.63% recognition figure seen. For the Q2 2020 window: find the typical accuracy and any test with signers."
-  },
-  {
-    "title": "Conditions under which college students can be responsive to nudging (EdWorkingPapers)",
-    "date": "2020-06-10",
-    "url": "https://niss.gsu.edu/wp-content/uploads/2022/08/ai20-242-1.pdf",
-    "category": "education",
-    "why": "Read: randomized trial of Georgia State's Pounce AI chatbot (7,580 then 6,076 students); gains on administrative tasks, little on academic supports, no effect on credits or graduation. Likely mixed. For the Q2 2020 window."
-  },
-  {
     "title": "International evaluation of an AI system for breast cancer screening (Google)",
     "date": "2020-01-01",
     "url": "https://deepmind.google/blog/international-evaluation-of-an-ai-system-for-breast-cancer-screening/",
@@ -2196,5 +2168,19 @@
     "url": "https://thenextweb.com/news/scientists-use-ai-system-to-translate-brain-activity-into-text",
     "category": "accessibility",
     "why": "UCSF brain-to-text decoding; for the Q1 2020 window. Find the primary paper."
+  },
+  {
+    "title": "Machine learning for early detection of sepsis: an internal and temporal validation study (JAMIA Open, Duke)",
+    "date": null,
+    "url": "https://scholars.duke.edu/publication/1436601",
+    "category": "health",
+    "why": "Read: deep learning model C-statistic 0.88 against 0.756 for SIRS and 0.619 for NEWS, detecting sepsis a median of 5 hours early, on past records. Published July 2020; find the exact date and any earlier preprint, then add it in the Q3 2020 window."
+  },
+  {
+    "title": "Nearly 1 Million Georgians Already Benefiting from GDOL A.I. technology (WBHF)",
+    "date": "2023-02-06",
+    "url": "https://wbhfradio.org/?p=14231",
+    "category": "public-services",
+    "why": "Read: Georgia Department of Labor AI virtual agent, about 993,141 sessions with 97% of requests routed accurately; a 2023 result found by the Q2 2020 backfill. Find the department's own release."
   }
 ]

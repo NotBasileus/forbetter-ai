@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-nature-1",
@@ -46,6 +46,21 @@
   {
    "id": "bf-2020-nature-9",
    "query": "\"High performance machine learning models can fully automate labeling of camera trap images for ecological analyses\" bioRxiv posted September 2020",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-nature-10",
+   "query": "2020 AI conservation wildlife results April May June 2020 machine learning camera traps OR acoustic OR drones study detected species",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-nature-11",
+   "query": "2020 machine learning wildlife OR ocean OR forest monitoring results published May June 2020 new detected population count drones satellite",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-nature-12",
+   "query": "2020 AI bird OR bat OR insect monitoring acoustic machine learning results April May June 2020 species study conservation",
    "results": 10
   }
  ],
@@ -129,6 +144,17 @@
    "found_by": [
     "lead",
     "bf-2020-nature-9"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Spotting elephants from space (University of Oxford)",
+   "url": "https://www.ox.ac.uk/news/2020-12-18-spotting-elephants-space-satellite-revolution",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Same satellite elephant study already on the site; the page shows no date.",
+   "found_by": [
+    "bf-2020-nature-11"
    ],
    "category": "nature"
   }

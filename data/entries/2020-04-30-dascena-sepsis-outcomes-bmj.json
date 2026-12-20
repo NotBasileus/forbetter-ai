@@ -1,0 +1,34 @@
+{
+  "id": "2020-04-30-dascena-sepsis-outcomes-bmj",
+  "date": "2020-04-30",
+  "added": "2026-12-20",
+  "title": "Peer review confirmed fewer sepsis deaths after alert algorithm: Dascena",
+  "project": "dascena-insight-sepsis",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "hospital"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of the preprint figures",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Dascena, with nine US hospitals that used its algorithm.",
+  "in_short": "The study of Dascena's sepsis warning at nine US hospitals passed peer review with the same results as its preprint: fewer deaths, shorter stays and fewer readmissions than before.",
+  "impact": "Among 17,758 sepsis-related adult patients in 75,147 encounters, in-hospital mortality fell from 3.86% to 2.34% (39.50%), length of stay from 4.83 to 3.27 days (32.27%) and 30-day readmission from 36.4% to 28.12% (22.74%). Per BMJ Health & Care Informatics.",
+  "caveats": "Still a before-and-after comparison with no comparison hospitals, by authors who include Dascena staff. Five of the nine hospitals had no baseline data, so their first month of use stood in as the baseline; the authors say this may understate the effect.",
+  "in_detail": "The journal version of the 2018 preprint, describing a prospective multicentre evaluation using real-world data, with patients defined as sepsis-related when they met two or more SIRS criteria.",
+  "sources": [
+    {
+      "title": "A prospective multicentre clinical outcomes evaluation of a sepsis prediction algorithm (BMJ Health & Care Informatics)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7245419",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2018-10-31-dascena-sepsis-algorithm-outcomes-preprint"
+}

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-science-1",
@@ -46,6 +46,26 @@
   {
    "id": "bf-2020-science-9",
    "query": "2020 machine learning earthquake detection OR aftershock OR landslide warning results paper July August September 2020",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-science-10",
+   "query": "2020 AI materials OR chemistry OR mathematics discovery April May June 2020 machine learning found new confirmed experiment",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-science-11",
+   "query": "2020 machine learning astronomy OR physics OR mathematics result April May June 2020 discovered new using neural network",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-science-12",
+   "query": "University of Leeds June 2020 Vioque machine learning Gaia Herbig Ae/Be protostars 2,226 news release",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-science-13",
+   "query": "Huang Schlegel \"Finding strong gravitational lenses in the DESI DECam Legacy Survey\" arXiv 2019 neural network 335 candidates",
    "results": 10
   }
  ],
@@ -127,6 +147,30 @@
    "reason": "MIT and Broad antibiotic discovery from early 2020; for the Q1 2020 window (health category).",
    "found_by": [
     "bf-2020-science-6"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Unlocking clues to the origins of the stars (University of Leeds)",
+   "url": "https://www.leeds.ac.uk/news/article/4602/unlocking_clues_to_the_origins_of_the_stars",
+   "date": "2020-06-04",
+   "outcome": "entry",
+   "entry_id": "2020-06-04-leeds-gaia-herbig-protostars",
+   "found_by": [
+    "bf-2020-science-11",
+    "bf-2020-science-12"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Seeing the universe through new lenses (Berkeley Lab)",
+   "url": "https://newscenter.lbl.gov/2020/05/14/seeing-the-universe-through-new-lenses/",
+   "date": "2020-05-14",
+   "outcome": "lead",
+   "reason": "The 335 lens candidates were first posted on arXiv (1906.00970) in June 2019, so this is a 2019 result for the 2019 backfill.",
+   "found_by": [
+    "lead",
+    "bf-2020-science-13"
    ],
    "category": "science"
   }

@@ -1,0 +1,37 @@
+{
+  "id": "2020-06-04-leeds-gaia-herbig-protostars",
+  "date": "2020-06-04",
+  "added": "2026-12-20",
+  "title": "Machine learning flagged over 2,000 young star candidates in Gaia data: Leeds",
+  "project": "leeds-gaia-protostar-ml",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Candidate counts; checks on a sample gave no confirmed count",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "University of Leeds astronomers.",
+  "in_short": "A machine learning search of a star-mapping satellite's data turned up more than 2,000 likely young, planet-forming stars of a type of which only about 100 had been catalogued.",
+  "impact": "From 4.1 million Gaia stars, the system flagged 2,226 candidates with about an 85% chance of being Herbig Ae/Be stars, against about 100 previously catalogued. Spectra of 145 candidates were taken at observatories in Spain and Chile. Per the University of Leeds and TNW, on the Astronomy & Astrophysics paper.",
+  "caveats": "Most candidates are unconfirmed. Leeds says the follow-up spectra showed the predictions were very accurate but gives no count of confirmed stars, so the result is rated as candidates with nothing to compare against.",
+  "in_detail": "The team cleaned Gaia data and narrowed it to 4.1 million stars likely to contain the targets, then trained a classifier to assign probabilities. Herbig Ae/Be stars are young intermediate-mass stars used to study star and planet formation.",
+  "sources": [
+    {
+      "title": "Unlocking clues to the origins of the stars (University of Leeds)",
+      "url": "https://www.leeds.ac.uk/news/article/4602/unlocking_clues_to_the_origins_of_the_stars",
+      "kind": "primary"
+    },
+    {
+      "title": "Scientists built an AI to discover new stars in the quest to explain our galaxy's origin (TNW)",
+      "url": "https://thenextweb.com/news/scientists-built-an-ai-to-discover-new-stars-in-the-quest-to-explain-our-galaxys-origin",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2020-10-14-memphis-ai-pothole-detection",
+  "date": "2020-10-14",
+  "added": "2026-12-20",
+  "title": "Bus camera AI spotted potholes and blight with over 90% accuracy in a test: Memphis",
+  "project": "memphis-bus-camera-pothole-detection",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Accuracy figure with no comparison to manual reporting",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The City of Memphis with Google Cloud and its partner SpringML.",
+  "in_short": "Memphis tested machine learning on video from cameras on city buses to find potholes and blighted properties, and the city says it was right more than nine times in ten.",
+  "impact": "On 30 days of video from a bus camera and a code enforcement vehicle camera, detection of potholes and blighted properties combined reached more than 90% accuracy. Per Route Fifty, reporting the city's and partners' account.",
+  "caveats": "Figures come from the city and its vendors. The accuracy is for potholes and blight together, and staff still review flagged images to remove false positives. Memphis fixed about 63,000 potholes in a year, but the sources do not say how many the AI found. Claim savings of up to $20,000 a year are a best case, not rated.",
+  "in_detail": "TensorFlow object detection models ran on footage uploaded nightly from bus-mounted cameras; flagged images with location and severity went to BigQuery for public works staff to confirm, and confirmed potholes became 311 repair tickets.",
+  "sources": [
+    {
+      "title": "Google Cloud blog post on Memphis bus camera pothole detection",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/video-intelligence-machine-learning-improves-pothole-detection",
+      "kind": "primary"
+    },
+    {
+      "title": "Memphis enlists AI for pothole repairs (Route Fifty)",
+      "url": "https://route-fifty.com/management/2020/10/memphis-enlists-ai-for-pothole-repairs/315787",
+      "kind": "independent"
+    }
+  ]
+}

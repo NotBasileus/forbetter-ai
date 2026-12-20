@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-food-water-1",
@@ -31,6 +31,21 @@
   {
    "id": "bf-2020-food-water-6",
    "query": "2020 AI locust OR pest OR crop monitoring satellite results FAO OR farmers measured 2020 machine learning food security",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-food-water-7",
+   "query": "2020 AI farmers OR crop OR water OR food supply results April May June 2020 machine learning study measured yield OR loss reduced",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-food-water-8",
+   "query": "2020 AI plant disease app OR soil OR irrigation smallholder field trial results published spring 2020 yield measured PlantVillage OR Plantix",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-food-water-9",
+   "query": "2020 AI food waste OR water leaks OR fisheries machine learning results April May June 2020 reduced measured company OR city",
    "results": 10
   }
  ],

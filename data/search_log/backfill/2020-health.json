@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-health-1",
@@ -51,6 +51,36 @@
   {
    "id": "bf-2020-health-10",
    "query": "Potash Ghani JAMA Network Open 2020 validation machine learning model predict childhood lead poisoning Chicago",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-11",
+   "query": "April 2020 OR May 2020 AI COVID-19 CT scan OR chest x-ray deployed hospitals results study accuracy radiologists China OR Europe",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-12",
+   "query": "May 2020 OR June 2020 machine learning study published results AI sepsis OR cancer OR stroke detection hospital outperformed standard",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-13",
+   "query": "2020 AI COVID-19 drug repurposing OR protein OR epidemiology forecast results spring 2020 machine learning study measured accuracy",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-14",
+   "query": "Beede \"A Human-Centered Evaluation of a Deep Learning System Deployed in Clinics for the Detection of Diabetic Retinopathy\" CHI 2020 Thailand results",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-15",
+   "query": "Google medical AI super accurate in lab real life different story Thailand diabetic retinopathy clinics images rejected percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-16",
+   "query": "Burdick Das Dascena \"sepsis prediction algorithm\" mortality length of stay readmission nine hospitals prospective multicentre 2020 preprint medRxiv",
    "results": 10
   }
  ],
@@ -144,6 +174,53 @@
    "found_by": [
     "bf-2020-health-7",
     "bf-2020-health-9"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Healthcare AI systems that put people at the center (Google)",
+   "url": "https://blog.google/technology/health/healthcare-ai-systems-put-people-center/",
+   "date": "2020-04-25",
+   "outcome": "entry",
+   "entry_id": "2020-04-25-google-thai-retinopathy-clinic-study",
+   "found_by": [
+    "lead",
+    "bf-2020-health-14",
+    "bf-2020-health-15"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "A prospective multicentre clinical outcomes evaluation of a sepsis prediction algorithm (BMJ Health & Care Informatics)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7245419",
+   "date": "2020-04-30",
+   "outcome": "entry",
+   "entry_id": "2020-04-30-dascena-sepsis-outcomes-bmj",
+   "found_by": [
+    "bf-2020-health-12",
+    "bf-2020-health-16"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Effect of a Sepsis Prediction Algorithm on Patient Mortality, Length of Stay, and Readmission (bioRxiv)",
+   "url": "https://www.biorxiv.org/content/10.1101/457465v2.full.pdf+html",
+   "date": "2018-10-31",
+   "outcome": "entry",
+   "entry_id": "2018-10-31-dascena-sepsis-algorithm-outcomes-preprint",
+   "found_by": [
+    "bf-2020-health-16"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Machine learning for early detection of sepsis: an internal and temporal validation study (JAMIA Open)",
+   "url": "https://scholars.duke.edu/publication/1436601",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Duke Sepsis Watch validation, JAMIA Open July 2020; only the month is confirmed. Find the exact date.",
+   "found_by": [
+    "bf-2020-health-12"
    ],
    "category": "health"
   }

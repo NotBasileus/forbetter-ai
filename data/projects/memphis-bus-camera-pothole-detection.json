@@ -1,0 +1,6 @@
+{
+  "id": "memphis-bus-camera-pothole-detection",
+  "name": "Memphis bus camera pothole detection",
+  "description": "City of Memphis machine learning that scans video from city bus cameras for potholes and blight and sends confirmed ones to the 311 system.",
+  "status": "active"
+}

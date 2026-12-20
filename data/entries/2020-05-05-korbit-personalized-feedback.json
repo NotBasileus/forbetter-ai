@@ -1,0 +1,39 @@
+{
+  "id": "2020-05-05-korbit-personalized-feedback",
+  "date": "2020-05-05",
+  "added": "2026-12-20",
+  "title": "Personalized AI hints helped more students fix wrong answers in an online course: Korbit",
+  "project": "korbit-ai-tutor",
+  "category": "education",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university",
+    "research institute"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Next-try success 48.5% against 39.5% with generic hints",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Korbit Technologies with the University of Bath and Mila.",
+  "in_short": "In a free online machine learning course, students who got hints tailored to them by an AI tutor more often answered correctly on their next try than students who got generic hints.",
+  "impact": "After a wrong answer, students given hints from the deep personalization model answered correctly next 48.53% of the time, against 46.51% with shallow personalization and 39.47% with the non-personalized baseline. Before a second attempt, the figures were 60.47% against 37.93%, a significant difference. Per the arXiv paper.",
+  "caveats": "Reported by the company that runs the tutor and its academic partners. Based on 796 interactions from 183 students over two months; the confidence intervals for all attempts overlap widely, and only the second-attempt difference was tested as significant. The outcome is a correct next answer, a step short of lasting learning.",
+  "in_detail": "When a student submitted an incorrect solution, the system picked feedback at random from three models: no personalization, shallow and deep personalization, using hints, Wikipedia-based explanations and mathematical hints. Learning gain was the share of cases followed by a correct solution. The paper was presented at AIED 2020.",
+  "sources": [
+    {
+      "title": "Automated Personalized Feedback Improves Learning Gains in an Intelligent Tutoring System (arXiv)",
+      "url": "https://arxiv.org/abs/2005.02431v1",
+      "kind": "primary"
+    },
+    {
+      "title": "Automated Personalized Feedback Improves Learning Gains in an Intelligent Tutoring System (University of Bath research portal)",
+      "url": "https://researchportal.bath.ac.uk/en/publications/automated-personalized-feedback-improves-learning-gains-in-an-int/",
+      "kind": "primary"
+    }
+  ]
+}

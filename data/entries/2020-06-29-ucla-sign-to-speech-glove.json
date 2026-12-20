@@ -1,0 +1,43 @@
+{
+  "id": "2020-06-29-ucla-sign-to-speech-glove",
+  "date": "2020-06-29",
+  "added": "2026-12-20",
+  "title": "Sensor glove turned sign language gestures into speech in lab tests: UCLA",
+  "project": "ucla-sign-to-speech-glove",
+  "category": "accessibility",
+  "regions": [
+    "United States",
+    "China"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Only a best-case recognition rate, with no comparison",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "UCLA with Chongqing University and Chongqing Normal University.",
+  "in_short": "In lab tests with four deaf people who use American Sign Language, a glove with stretchable sensors and machine learning turned hand signs into spoken words through a phone app, about one word a second.",
+  "impact": "The system analysed 660 sign gesture patterns, including the alphabet and numbers 0 to 9, each repeated 15 times by four deaf signers. It recognised signs in under a second, with a recognition rate of up to 98.63%, and spoke about one word per second. Per Nature Electronics and UCLA.",
+  "caveats": "The sources give only a best-case recognition rate, not a typical one, so it is rated minor. Four signers in a lab; NPR reports the glove must be trained for each user. No deaf users or organizations are quoted on whether it helps in daily life.",
+  "in_detail": "Stretchable sensor arrays worn on the hand pick up gestures, and machine learning maps the signals to signs, which a smartphone app speaks aloud. The study was published in Nature Electronics.",
+  "sources": [
+    {
+      "title": "Sign-to-speech translation using machine-learning-assisted stretchable sensor arrays (Nature Electronics)",
+      "url": "https://www.nature.com/articles/s41928-020-0428-6.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Glove translates sign language to speech (UCLA Newsroom)",
+      "url": "https://newsroom.ucla.edu/releases/glove-translates-sign-language-to-speech",
+      "kind": "primary"
+    },
+    {
+      "title": "NPR transcript on UCLA's sign language glove",
+      "url": "https://www.npr.org/transcripts/886487228",
+      "kind": "independent"
+    }
+  ]
+}

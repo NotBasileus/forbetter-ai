@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-energy-1",
@@ -31,6 +31,21 @@
   {
    "id": "bf-2020-energy-6",
    "query": "2020 AI building energy management OR industrial energy efficiency case study results kWh saved percent verified 2020 machine learning",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-energy-7",
+   "query": "2020 machine learning energy grid OR wind OR solar OR heating results April May June 2020 utility deployed measured savings percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-energy-8",
+   "query": "2020 machine learning building energy OR HVAC OR data center pilot results May June 2020 energy reduced percent measured university OR utility",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-energy-9",
+   "query": "2020 machine learning power grid outage OR battery dispatch OR wind turbine maintenance results April May June 2020 measured",
    "results": 10
   }
  ],

@@ -2394,13 +2394,6 @@
     "why": "Q1 2020 search: preprint reports use in 16 hospitals and a sensitivity figure. Confirm the posting date and the comparison before writing."
   },
   {
-    "title": "A major milestone for the treatment of eye disease (Google DeepMind, Moorfields)",
-    "date": "2018-08-13",
-    "url": "https://deepmind.google/blog/a-major-milestone-for-the-treatment-of-eye-disease/",
-    "category": "health",
-    "why": "2018 Nature Medicine study comparing AI referral decisions with Moorfields experts. For the 2018 backfill."
-  },
-  {
     "title": "Identifying students at risk using prior performance versus a machine learning algorithm (REL Mid-Atlantic)",
     "date": "2021-09",
     "url": "https://ies.ed.gov/use-work/resource-library/report/descriptive-study/identifying-students-risk-using-prior-performance-versus-machine-learning-algorithm",
@@ -2450,13 +2443,6 @@
     "why": "June 2018 PNAS Snapshot Serengeti study: 96.6% accuracy, matching volunteers, hours instead of months. For the 2018 backfill."
   },
   {
-    "title": "How Facebook AI Helps Suicide Prevention (Meta)",
-    "date": "2018-09",
-    "url": "https://about.fb.com/news/2018/09/inside-feed-suicide-prevention-and-ai/",
-    "category": "safety",
-    "why": "Found by the Q4 2018 backfill; for Q3 2018. Not yet opened: check whether it reports wellness checks or other counts tied to the AI."
-  },
-  {
     "title": "Review says Babylon's AI claims lack convincing evidence (Digital Health)",
     "date": "2018-11-07",
     "url": "https://www.digitalhealth.net/2018/11/lancet-review-babylons-ai/",
@@ -2476,5 +2462,19 @@
     "url": "https://www.brookings.edu/articles/freezing-summer-melt-in-its-tracks-increasing-college-enrollment-with-ai/",
     "category": "education",
     "why": "Georgia State Pounce chatbot randomized trial. For the 2017 backfill: the result was first reported March 2017, before the site start; check whether a later peer-reviewed paper or new result falls after June 2017."
+  },
+  {
+    "title": "Giannini et al. on Penn's machine learning sepsis early warning system (Critical Care Medicine, 2019)",
+    "date": "2019",
+    "url": "https://maguire-lab.github.io/health_data_science_research_2026/static_files/literature/giannini_sepsis_prediction.pdf",
+    "category": "health",
+    "why": "Found by the Q3 2018 backfill. IEEE Spectrum (October 2018) says Penn's 2016 to 2017 ML sepsis alert did not improve care or outcomes; this paper likely reports the measured result. A possible 2019 setback; find the journal page and date."
+  },
+  {
+    "title": "IT Pro article on councils dropping automated benefit and risk software (October 2019)",
+    "date": "2019-10-17",
+    "url": "https://www.itpro.com/machine-learning/34645/automated-software-proves-faulty-for-councils",
+    "category": "public-services",
+    "why": "Found by the Q3 2018 backfill. UK councils (North Tyneside, Hackney) ended predictive tools after inaccuracies or unrealised benefits. A possible 2019 setback; check The Guardian's earlier report and the council report."
   }
 ]

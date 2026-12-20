@@ -1,0 +1,39 @@
+{
+  "id": "2018-11-06-google-finder-restaurant-inspections-chicago-las-vegas",
+  "date": "2018-11-06",
+  "added": "2026-12-20",
+  "title": "Search-based model sent inspectors to more unsafe restaurants in two cities: Google FINDER",
+  "project": "google-finder-foodborne-illness",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "university",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Unsafe rate 52.1% against 39.4% for complaint-based inspections",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google researchers with the Harvard T.H. Chan School of Public Health and public health departments in Chicago and Las Vegas.",
+  "in_short": "Health inspectors in Chicago and Las Vegas who visited restaurants flagged by an AI model, built from searches about food poisoning, found unsafe conditions more often than on visits prompted by complaints or routine schedules.",
+  "impact": "In the npj Digital Medicine study, model-prompted inspections in Chicago (71 inspections, November 2016 to March 2017) found 52.1% of restaurants unsafe, against 39.4% for complaint-based inspections. Across Chicago and Las Vegas, the model's rate was 52.3% against 22.7% for routine inspections. In 38% of cases the flagged restaurant was not the last one the person had visited.",
+  "caveats": "Short trials in two cities with small numbers of inspections. The figure for Las Vegas alone is not given on the pages opened. The authors include the builder, Google. The study measured inspection hit rates, not fewer illnesses. The model relies on data from people who opted in to location history.",
+  "in_detail": "The model flagged searches for symptoms such as stomach cramps and matched them with aggregated, de-identified location history to identify restaurants recently visited by people who may have fallen ill. Health departments inspected flagged restaurants alongside their usual complaint-driven and routine inspections, and inspectors did not know which visits the model had prompted. A December 2018 preprint describes the same work.",
+  "sources": [
+    {
+      "title": "Harvard Chan School news on the Google foodborne illness model (npj Digital Medicine study)",
+      "url": "https://hsph.harvard.edu/news/harvard-google-food-borne-illness-detection",
+      "kind": "primary"
+    },
+    {
+      "title": "Machine-learned epidemiology: real-time detection of foodborne illness at scale (arXiv)",
+      "url": "https://arxiv.org/abs/1812.01813",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2018-08-17-deepmind-autonomous-data-centre-cooling-30-percent",
+  "date": "2018-08-17",
+  "added": "2026-12-20",
+  "title": "AI in direct control of data centre cooling saved about 30% of its energy: DeepMind",
+  "project": "deepmind-google-data-centre-cooling",
+  "category": "energy",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Cooling energy about 30% below earlier performance; efficiency gain under three times",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "DeepMind and Google's data centre operations team.",
+  "in_short": "Google handed control of cooling in several of its data centres to an AI system, supervised by staff. Cooling used about 30% less energy on average than before.",
+  "impact": "DeepMind reports average cooling energy savings of about 30%, measured as cooling efficiency in kW per ton against historical performance. Its chart shows the improvement growing from about 12% at launch to about 30% over nine months, from September 2017 to July 2018, across multiple Google data centres.",
+  "caveats": "Figures come only from DeepMind and Google, with no outside check, and the number of data centres is not given. The baseline is the sites' own past performance, not a matched comparison, so weather and load changes may play a part. Savings are for cooling, not total data centre energy. The control limits were deliberately narrowed for safety, trading away some savings.",
+  "in_detail": "Unlike the 2016 system, which gave recommendations that operators applied by hand, this one sends actions every five minutes that are checked against operator-set constraints in the cloud and again by the local control system. Low-confidence actions are discarded, and operators can override at any time, with automatic fallback to existing rules. Savings are measured as a before-after change in cooling efficiency.",
+  "sources": [
+    {
+      "title": "Safety-first AI for autonomous data centre cooling and industrial control (Google DeepMind)",
+      "url": "https://deepmind.google/blog/safety-first-ai-autonomous-data-centre-cooling-and-industrial-control/",
+      "kind": "primary"
+    }
+  ]
+}

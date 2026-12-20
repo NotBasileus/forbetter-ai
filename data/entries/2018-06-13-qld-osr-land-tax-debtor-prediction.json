@@ -1,0 +1,33 @@
+{
+  "id": "2018-06-13-qld-osr-land-tax-debtor-prediction",
+  "date": "2018-06-13",
+  "added": "2026-12-20",
+  "title": "Model flagged 71% of later land tax debtors on past records: Queensland revenue office",
+  "project": "qld-osr-land-tax-debt-ml",
+  "category": "public-services",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Share of debtors caught, with no comparison to current methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Queensland's Office of State Revenue, using SAP Leonardo machine learning.",
+  "in_short": "In a trial on past records, a machine learning tool at Queensland's tax office picked out most of the land taxpayers who later fell into debt, so staff could offer payment plans or reminders earlier.",
+  "impact": "iTnews reports the proof of concept analysed more than 187 million records on 97,000 taxpayers over seven years and identified 71% of taxpayers who later became debtors. The office estimated a 5% improvement in debt collection (an estimate, not measured).",
+  "caveats": "Figures are the revenue office's own, reported by iTnews, with no outside check. The 71% figure is on past records; the article gives no false alarm rate and no comparison with how the office already targeted debtors. The collection gain is an estimate. Whether it helped taxpayers in hardship was not measured.",
+  "in_detail": "The proof of concept scored land taxpayers for default risk and suggested next-best actions such as payment plans or reminders, while trying to tell those unable to pay from those unwilling. It was built on SAP's Leonardo machine learning platform and tested on seven years of historical data.",
+  "sources": [
+    {
+      "title": "Qld tax agency cuts debt with machine learning trial (iTnews)",
+      "url": "https://www.itnews.com.au/news/qld-tax-agency-cuts-debt-with-machine-learning-trial-493641",
+      "kind": "independent"
+    }
+  ]
+}

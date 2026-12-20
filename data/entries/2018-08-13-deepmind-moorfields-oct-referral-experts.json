@@ -1,0 +1,44 @@
+{
+  "id": "2018-08-13-deepmind-moorfields-oct-referral-experts",
+  "date": "2018-08-13",
+  "added": "2026-12-20",
+  "title": "Eye scan AI matched experts on referral decisions for 50 diseases: DeepMind, Moorfields",
+  "project": "deepmind-moorfields-oct-referral",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company",
+    "hospital",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Matched expert clinicians on past scans; no gain over them",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "DeepMind with Moorfields Eye Hospital and University College London.",
+  "in_short": "On past eye scans, an AI system recommended the right referral for patients with more than 50 eye diseases about as often as expert eye doctors.",
+  "impact": "In the Nature Medicine study, the system was trained on 14,884 three-dimensional OCT scans. UCL reports it gave the correct referral recommendation more than 94% of the time, matching expert clinicians who read the same scans. The abstract says referral performance reached or exceeded experts and held up on scans from a second type of device.",
+  "caveats": "Tested on past scans, not in clinics; DeepMind said clinical trials and regulatory approval were still needed. The pages opened do not give the number of test scans or experts. Researchers came from the builder and the hospital that supplied the data. No change in waiting times or patient outcomes was measured.",
+  "in_detail": "The system first maps tissue in each 3D OCT scan into a segmentation, then turns that map into a referral recommendation with a confidence score; UCL says it was trained to recognise 10 features of eye disease. Because the recommendation works from the tissue map, it carried over to a second scanner type. Performance was compared with expert clinicians reading the same past scans.",
+  "sources": [
+    {
+      "title": "Clinically applicable deep learning for diagnosis and referral in retinal optical coherence tomography (Nature Medicine, via Google Research)",
+      "url": "https://research.google/pubs/clinically-applicable-deep-learning-for-diagnosis-and-referral-in-retinal-optical-coherence-tomography/",
+      "kind": "primary"
+    },
+    {
+      "title": "A major milestone for the treatment of eye disease (Google DeepMind)",
+      "url": "https://deepmind.google/blog/a-major-milestone-for-the-treatment-of-eye-disease/",
+      "kind": "primary"
+    },
+    {
+      "title": "Artificial intelligence equal to experts in detecting eye diseases (UCL News)",
+      "url": "https://www.ucl.ac.uk/news/2018/aug/artificial-intelligence-equal-experts-detecting-eye-diseases",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31",
+ "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30",
  "searches": [
   {
    "id": "bf-2018-health-1",
@@ -21,6 +21,36 @@
   {
    "id": "bf-2018-health-4",
    "query": "Babylon Health AI symptom checker MRCGP exam claim Lancet critique November 2018",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-health-5",
+   "query": "De Fauw 2018 Nature Medicine OCT referral 94% accuracy error rate eight retina specialists Moorfields",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-health-6",
+   "query": "July 2018 OR August 2018 machine learning study results published hospital patients deployed AI",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-health-7",
+   "query": "Sepsis AI hospital rollout results 2018 mortality reduced machine learning early warning IEEE Spectrum",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-health-8",
+   "query": "Giannini Penn machine learning sepsis early warning random forest prospective no change mortality Critical Care Medicine",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-health-9",
+   "query": "STAT July 2018 IBM Watson for Oncology unsafe incorrect treatment recommendations internal documents",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-health-10",
+   "query": "2018 machine learning rat OR restaurant OR building inspections city results hit rate improvement study",
    "results": 10
   }
  ],
@@ -56,6 +86,73 @@
    "reason": "A Lancet letter critiquing the methods of Babylon's June 2018 study, with no new measurement. Kept as a lead to decide together with the original June 2018 claim in Q2 2018.",
    "found_by": [
     "bf-2018-health-4"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "A major milestone for the treatment of eye disease (Google DeepMind, Moorfields)",
+   "url": "https://deepmind.google/blog/a-major-milestone-for-the-treatment-of-eye-disease/",
+   "date": "2018-08-13",
+   "outcome": "entry",
+   "entry_id": "2018-08-13-deepmind-moorfields-oct-referral-experts",
+   "found_by": [
+    "lead",
+    "bf-2018-health-5"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "How Facebook AI Helps Suicide Prevention (Meta)",
+   "url": "https://about.fb.com/news/2018/09/inside-feed-suicide-prevention-and-ai/",
+   "date": "2018-09-10",
+   "outcome": "entry",
+   "entry_id": "2018-09-10-facebook-suicide-detection-1000-wellness-checks",
+   "found_by": [
+    "lead"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "IEEE Spectrum article on hospitals rolling out AI sepsis systems (October 2018)",
+   "url": "https://spectrum.ieee.org/hospitals-roll-out-ai-systems-to-keep-patients-from-dying-of-sepsis",
+   "date": "2018-10-19",
+   "outcome": "skipped",
+   "reason": "No measured results for Duke Sepsis Watch or Hopkins; Penn's finding of no improvement is given without figures. The Penn result was later published (2019) and is kept as a lead.",
+   "found_by": [
+    "bf-2018-health-7"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Clinician Perception of a Machine Learning-Based Early Warning System Designed to Predict Severe Sepsis and Septic Shock (Critical Care Medicine)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6791738",
+   "date": "2019-11",
+   "outcome": "skipped",
+   "reason": "A 2019 survey of clinician perceptions, not a patient-outcome result; the companion Giannini et al. outcome paper is kept as a lead for 2019.",
+   "found_by": [
+    "bf-2018-health-8"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "STAT report on IBM internal documents about Watson for Oncology (July 2018)",
+   "url": "https://www.statnews.com/2018/07/25/ibm-watson-recommended-unsafe-incorrect-treatments/",
+   "date": "2018-07-25",
+   "outcome": "entry",
+   "entry_id": "2018-07-25-ibm-watson-oncology-unsafe-recommendations",
+   "found_by": [
+    "bf-2018-health-9"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Harvard Chan School news on the Google foodborne illness model (npj Digital Medicine study)",
+   "url": "https://hsph.harvard.edu/news/harvard-google-food-borne-illness-detection",
+   "date": "2018-11-06",
+   "outcome": "entry",
+   "entry_id": "2018-11-06-google-finder-restaurant-inspections-chicago-las-vegas",
+   "found_by": [
+    "bf-2018-health-10"
    ],
    "category": "health"
   }

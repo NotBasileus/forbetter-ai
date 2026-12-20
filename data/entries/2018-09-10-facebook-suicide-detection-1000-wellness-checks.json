@@ -1,0 +1,32 @@
+{
+  "id": "2018-09-10-facebook-suicide-detection-1000-wellness-checks",
+  "date": "2018-09-10",
+  "added": "2026-12-20",
+  "title": "AI-flagged posts led to over 1,000 wellness checks by first responders: Facebook",
+  "project": "facebook-suicide-risk-detection",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "A count of actions with nothing to compare it against",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Facebook (now Meta), with local first responders.",
+  "in_short": "Facebook used AI to spot posts from people who might be at risk of suicide and sent them to trained reviewers. Between its start in 2017 and September 2018, this led to more than 1,000 wellness checks by emergency responders.",
+  "impact": "Facebook reports that since its proactive detection began in 2017, it had worked with first responders on over 1,000 wellness checks based on posts its system flagged, as of September 2018.",
+  "caveats": "The figure comes only from Facebook, with no outside check. It counts wellness checks, not lives saved or harm prevented, and gives no false alarm rate or comparison with reports from friends and family. How many checks found someone in danger is not stated.",
+  "in_detail": "The classifier scores posts using their wording, concerned comments from friends and family, and the time of posting, and passes high-risk posts to Community Operations reviewers. Reviewers decide whether to show support resources or contact local authorities. Facebook says training on posts that were flagged but not at risk improved accuracy, but gives no accuracy figures.",
+  "sources": [
+    {
+      "title": "How Facebook AI Helps Suicide Prevention (Meta)",
+      "url": "https://about.fb.com/news/2018/09/inside-feed-suicide-prevention-and-ai/",
+      "kind": "primary"
+    }
+  ]
+}

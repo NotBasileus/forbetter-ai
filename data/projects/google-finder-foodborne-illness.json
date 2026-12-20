@@ -1,0 +1,6 @@
+{
+  "id": "google-finder-foodborne-illness",
+  "name": "Google FINDER foodborne illness detection",
+  "description": "A Google model that uses aggregated, anonymized search and location data to point health departments to restaurants likely linked to food poisoning.",
+  "status": "active"
+}

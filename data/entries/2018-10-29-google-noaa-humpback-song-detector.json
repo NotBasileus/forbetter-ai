@@ -1,0 +1,34 @@
+{
+  "id": "2018-10-29-google-noaa-humpback-song-detector",
+  "date": "2018-10-29",
+  "added": "2026-12-20",
+  "title": "Neural network found humpback song in 15 years of ocean audio: Google, NOAA",
+  "project": "google-noaa-humpback-detection",
+  "category": "nature",
+  "regions": [
+    "United States",
+    "Pacific Ocean"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy reported with no comparison to manual or earlier detection",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Google's AI for Social Good program with NOAA's Pacific Islands Fisheries Science Center.",
+  "in_short": "Google trained an AI model to pick out humpback whale song in about 15 years of underwater recordings collected by US government scientists, so researchers can track where and when the whales are present.",
+  "impact": "Google reports that on a test set of 75-second clips, the model reached over 90% precision and 90% recall. It was applied to about 9.2 terabytes of NOAA audio, of which only 0.2% had been labeled by people. A change in audio preprocessing cut the error rate by 24% compared with the standard approach.",
+  "caveats": "Figures come only from Google, in a blog post, with no outside check. There is no comparison with NOAA's manual review or earlier detectors, and the post does not confirm that NOAA uses the results in its work. The seasonal patterns it found match what was already known about migration.",
+  "in_detail": "A convolutional network classified spectrograms of the underwater recordings, trained on labels mostly supplied by NOAA. Per-channel energy normalization of the spectrograms worked better than log compression. Predictions across the archive were used to chart presence, seasonality and daily calling patterns.",
+  "sources": [
+    {
+      "title": "Acoustic Detection of Humpback Whales Using a Convolutional Neural Network (Google Research blog)",
+      "url": "https://research.google/blog/acoustic-detection-of-humpback-whales-using-a-convolutional-neural-network/",
+      "kind": "primary"
+    }
+  ]
+}

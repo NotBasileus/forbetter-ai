@@ -1,0 +1,33 @@
+{
+  "id": "2021-12-22-ml-polyelemental-nanoparticles",
+  "date": "2021-12-22",
+  "added": "2026-12-20",
+  "title": "ML picks for new multi-metal nanoparticles held up in 18 of 19 tests: Northwestern",
+  "project": "northwestern-tri-megalibrary-ml",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "18 of 19 predictions confirmed; no comparison with other methods",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Northwestern University and Toyota Research Institute.",
+  "in_short": "A machine learning model suggested new combinations of four to six metals that would form a chosen nanoparticle structure. Lab tests confirmed nearly all of its predictions.",
+  "impact": "Per Northwestern's announcement of the Science Advances paper, 19 of the model's predictions were tested in the lab and 18 were correct, about 95%. The model was trained on data from Northwestern's megalibraries, chips holding millions or more nanostructures each.",
+  "caveats": "A lab result with no comparison against other ways of choosing compositions, so it is rated minor. The stated aim is better catalysts for clean energy and industry, but no catalyst performance was reported. Figures come from the university's announcement of a paper by the same team.",
+  "in_detail": "A model trained on a dataset built from megalibrary experiments predicted compositions of four-, five- and six-element nanoparticles that would show a target structural feature, and the predictions were checked experimentally.",
+  "sources": [
+    {
+      "title": "Machine learning used to predict synthesis of complex novel materials (Northwestern Engineering)",
+      "url": "https://mccormick.northwestern.edu/news/articles/2022/01/machine-learning-used-to-predict-synthesis-of-complex-novel-materials",
+      "kind": "primary"
+    }
+  ]
+}

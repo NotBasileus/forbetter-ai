@@ -1,0 +1,32 @@
+{
+  "id": "2021-11-22-exominer-301-kepler-planets",
+  "date": "2021-11-22",
+  "added": "2026-12-20",
+  "title": "Deep learning tool validated 301 new planets in Kepler data: NASA ExoMiner",
+  "project": "nasa-exominer",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Count of planets validated; no figures against other classifiers",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "NASA's Ames Research Center, with the paper in the Astrophysical Journal.",
+  "in_short": "A NASA neural network sorted real planets from false alarms among leftover candidates in Kepler telescope data, confirming 301 new planets.",
+  "impact": "Per NASA JPL, ExoMiner validated 301 new planets from candidates remaining in the Kepler archive, adding to 4,569 planets already validated. NASA describes it as more precise and consistent than existing machine classifiers and human experts at ruling out false positives but gives no figures.",
+  "caveats": "Reported by the team that built the tool. The comparison with other classifiers and with experts is stated without numbers, so it is rated minor. Validation is statistical, not a direct observation of each planet.",
+  "in_detail": "ExoMiner is a deep neural network trained to separate exoplanet transit signals from false positives in Kepler data, applied to candidates still remaining in the Kepler archive.",
+  "sources": [
+    {
+      "title": "New deep learning method adds 301 planets to Kepler's total count (NASA JPL)",
+      "url": "https://www.jpl.nasa.gov/news/new-deep-learning-method-adds-301-planets-to-keplers-total-count",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-public-services-1",
@@ -47,6 +47,21 @@
    "id": "bf-2022-public-services-9",
    "query": "AI tax fraud OR benefits fraud detection agency 2022 audit report results recovered",
    "results": 13
+  },
+  {
+   "id": "bf-2022-public-services-10",
+   "query": "AI government OR court OR public agency 2022 pilot results processing time reduced evaluation",
+   "results": 20
+  },
+  {
+   "id": "bf-2022-public-services-11",
+   "query": "AI benefits claims OR immigration OR tax agency chatbot 2022 report calls handled resolved percent",
+   "results": 18
+  },
+  {
+   "id": "bf-2022-public-services-12",
+   "query": "AI legal aid OR translation public services OR social services caseworkers 2022 pilot results measured",
+   "results": 10
   }
  ],
  "items": [
@@ -267,6 +282,39 @@
    "reason": "Not opened; title and snippet name no AI tool, only fraud investigations.",
    "found_by": [
     "bf-2022-public-services-9"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Brazil MIDAS court AI (devdiscourse)",
+   "url": "https://www.devdiscourse.com/article/technology/3976481-four-minutes-saved-per-case-brazils-midas-offers-a-new-blueprint-for-ai-powered-justice",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "MIDAS is already on the site.",
+   "found_by": [
+    "bf-2022-public-services-10"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Using voice and chat bots to improve the collection taxpayer experience (IRS)",
+   "url": "https://www.irs.gov/node/114511",
+   "date": "2022-09-29",
+   "outcome": "entry",
+   "entry_id": "2022-09-29-irs-collection-bots-first-results",
+   "found_by": [
+    "bf-2022-public-services-11"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "IRS collection bots have amazing first year (NSTP)",
+   "url": "https://www.nstp.org/node/23469",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Undated year-end update from an unnamed IRS official; later counts of the same bots, not a material new result.",
+   "found_by": [
+    "bf-2022-public-services-11"
    ],
    "category": "public-services"
   }

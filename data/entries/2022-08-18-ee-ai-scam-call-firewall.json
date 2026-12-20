@@ -1,0 +1,32 @@
+{
+  "id": "2022-08-18-ee-ai-scam-call-firewall",
+  "date": "2022-08-18",
+  "added": "2026-12-20",
+  "title": "AI firewall blocked 11 million spoofed scam calls in about six weeks: EE",
+  "project": "ee-ai-scam-call-firewall",
+  "category": "safety",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Count of calls blocked; nothing to compare against",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "EE, the UK mobile network, whose figures also cover BT and Plusnet broadband customers.",
+  "in_short": "A UK phone network's AI system blocks overseas scam calls that fake UK numbers, so they never ring. It reported millions blocked in its first weeks.",
+  "impact": "Per ISPreview's report of EE's announcement, the AI firewall blocked 11 million international scam calls from July 2022 to mid-August, a rate that had risen to about 1 million a day. EE also reported 200 million scam texts blocked by a separate filter since its launch the previous year.",
+  "caveats": "Figures come from EE alone. No figures are given for legitimate calls blocked by mistake, and no change in fraud losses or scams reported by customers is measured.",
+  "in_detail": "The firewall screens calls entering the UK from abroad that present UK caller IDs, blocks those judged to be spoofed, and stops them being passed on to other networks.",
+  "sources": [
+    {
+      "title": "AI firewall helps EE UK block 1 million international scam calls a day (ISPreview)",
+      "url": "https://www.ispreview.co.uk/index.php/2022/08/ai-firewall-helps-ee-uk-block-1-million-international-scam-calls-a-day.html",
+      "kind": "primary"
+    }
+  ]
+}

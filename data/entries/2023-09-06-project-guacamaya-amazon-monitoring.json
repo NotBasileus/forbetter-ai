@@ -1,0 +1,34 @@
+{
+  "id": "2023-09-06-project-guacamaya-amazon-monitoring",
+  "date": "2023-09-06",
+  "added": "2026-12-20",
+  "title": "AI cut camera-trap sorting for Amazon wildlife from days to minutes: Project Guacamaya",
+  "project": "project-guacamaya",
+  "category": "nature",
+  "regions": [
+    "Colombia"
+  ],
+  "org_types": [
+    "research institute",
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Analysis in about a tenth of manual time, an efficiency gain",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The Alexander von Humboldt Institute, Universidad de los Andes, Instituto Sinchi, Microsoft's AI for Good Lab and Planet Labs.",
+  "in_short": "In Colombia's Amazon, AI sorts camera-trap photos and bird recordings for researchers, so they only check a small share by hand. The team says this turns days of work into minutes.",
+  "impact": "Per Microsoft, the project reports that its algorithms produce information in about a tenth of the time of manual analysis, that camera-trap sorting fell from days to minutes, and that only about 10% of images still need a manual check. Bird sound identification is reported as more than 80% reliable.",
+  "caveats": "All figures come from the project team and Microsoft, a partner, and the page does not say how the time savings were measured. No accuracy figures are given for the satellite models that flag deforestation and illegal mining, and no outcome for forests or wildlife is reported. Rated on time saved, which frees researcher time but is not shown to change protection.",
+  "in_detail": "The camera-trap model separates images with and without animals; an audio model splits bird from other sounds and classifies species; satellite models compare daily images to flag possible illegal clearing, mining and new roads, with alerts sent to authorities. Training used about 110,000 camera images.",
+  "sources": [
+    {
+      "title": "Project Guacamaya and PrevisIA in the Amazon (Microsoft News Center Latin America)",
+      "url": "https://news.microsoft.com/source/latam/features/ai/amazon-ai-rainforest-deforestation/?lang=en",
+      "kind": "primary"
+    }
+  ]
+}

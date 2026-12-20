@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-climate-1",
@@ -51,6 +51,21 @@
   {
    "id": "bf-2022-climate-10",
    "query": "AI contrail avoidance OR wildfire detection cameras 2022 results fires detected first",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-climate-11",
+   "query": "machine learning climate emissions OR carbon removal OR satellite methane study results February 2022",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-climate-12",
+   "query": "machine learning climate model OR carbon accounting OR forest carbon 2022 first quarter study results",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-climate-13",
+   "query": "AI wildfire smoke OR deforestation OR emissions satellite 2022 operational results Canada OR Brazil OR California",
    "results": 10
   }
  ],
@@ -206,6 +221,28 @@
    "reason": "Not opened; came up for AI methane detection.",
    "found_by": [
     "bf-2022-climate-7"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Mapping methane with spaceborne spectrometry (Optica OPN)",
+   "url": "https://www.optica-opn.org/home/newsroom/2022/february/mapping_methane_with_spaceborne_spectrometry/",
+   "date": "2022-02-07",
+   "outcome": "lead",
+   "reason": "Primary sources do not name the machine learning role; held as a lead with the CNRS release.",
+   "found_by": [
+    "bf-2022-climate-11"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Machine learning models inaccurately predict current and future high-latitude carbon (AGU poster)",
+   "url": "https://eesm.science.energy.gov/presentations/machine-learning-models-inaccurately-predict-current-and-future-high-latitude-c",
+   "date": "2022-12-12",
+   "outcome": "skipped",
+   "reason": "A conference poster abstract with no authors or paper; tests ML as a modelling method, not an AI tool in use.",
+   "found_by": [
+    "bf-2022-climate-12"
    ],
    "category": "climate"
   }

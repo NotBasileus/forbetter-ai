@@ -1,0 +1,38 @@
+{
+  "id": "2022-04-18-google-thailand-dr-prospective",
+  "date": "2022-04-18",
+  "added": "2026-12-20",
+  "title": "AI caught more sight-threatening eye disease than specialists in Thai clinics: Google",
+  "project": "google-thailand-dr-screening",
+  "category": "health",
+  "regions": [
+    "Thailand"
+  ],
+  "org_types": [
+    "company",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Sensitivity 91.4% against 84.8% for specialists, under a tenth better",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google and Rajavithi Hospital in Bangkok, in Thailand's national diabetic retinopathy screening programme.",
+  "in_short": "At nine clinics in Thailand's national screening programme, an AI system read eye photos of people with diabetes in real time. It found more cases of sight-threatening disease than retina specialists did, with about the same false alarm rate.",
+  "impact": "In the Lancet Digital Health study of 7,651 patients, the system's sensitivity for vision-threatening diabetic retinopathy was 91.4% against 84.8% for retina specialist over-readers, with specificity of 95.4% against 95.5% and accuracy of 94.7% against 93.5%. Screening ran from December 2018 to March 2020 at nine primary care sites.",
+  "caveats": "The study was co-developed and co-funded by Google, which built the system. It measures detection, not saved sight. The journal issue is dated April 2022; the earliest dated report found is from 18 April 2022, so the result may be slightly earlier. Rated minor because the sensitivity gain is under a tenth.",
+  "in_detail": "A prospective interventional cohort study in which the deep learning system graded retinal images in real time at primary care sites, with retina specialists over-reading the same images. Of 7,940 people screened, 7,651 were eligible and 2,412 were referred. The trial was registered with the Thai national clinical trials registry.",
+  "sources": [
+    {
+      "title": "Real-time diabetic retinopathy screening by deep learning in a multisite national screening programme: a prospective interventional cohort study (Google Research)",
+      "url": "https://research.google/pubs/real-time-diabetic-retinopathy-screening-by-deep-learning-in-a-multisite-national-screening-programme-a-prospective-interventional-cohort-study",
+      "kind": "primary"
+    },
+    {
+      "title": "Coverage of the Thai diabetic retinopathy screening study (MobiHealthNews)",
+      "url": "https://www.mobihealthnews.com/news/deep-learning-algorithm-detects-diabetic-retinopathy-par-regional-specialists",
+      "kind": "independent"
+    }
+  ]
+}

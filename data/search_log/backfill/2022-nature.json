@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-nature-1",
@@ -51,6 +51,21 @@
   {
    "id": "bf-2022-nature-10",
    "query": "bioacoustics AI whales OR birds OR coral reef 2022 study detected results",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-nature-11",
+   "query": "AI conservation species identification OR illegal fishing OR deforestation alerts 2022 results early year",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-nature-12",
+   "query": "\"2022\" AI wildlife OR biodiversity monitoring paper published January February results accuracy versus experts",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-nature-13",
+   "query": "AI marine OR fisheries OR invasive species OR whale strike detection 2022 results deployed",
    "results": 10
   }
  ],
@@ -294,6 +309,50 @@
    "entry_id": "2022-05-27-ucl-reef-soundscape-health",
    "found_by": [
     "bf-2022-nature-10"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Project Guacamaya and PrevisIA in the Amazon (Microsoft)",
+   "url": "https://news.microsoft.com/source/latam/features/ai/amazon-ai-rainforest-deforestation/?lang=en",
+   "date": "2023-09-06",
+   "outcome": "entry",
+   "entry_id": "2023-09-06-project-guacamaya-amazon-monitoring",
+   "found_by": [
+    "bf-2022-nature-11"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "2022: A Year in Review (Rainforest Connection)",
+   "url": "https://rfcx.org/?p=1761",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Page gives undated totals only and no 2022 results.",
+   "found_by": [
+    "bf-2022-nature-11"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Perspectives in machine learning for wildlife conservation (Nature Communications)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8828720",
+   "date": "2022-02-09",
+   "outcome": "skipped",
+   "reason": "A perspective piece with no new result of its own.",
+   "found_by": [
+    "bf-2022-nature-12"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Whale Safe (UCSB Benioff Ocean Science Lab)",
+   "url": "https://bosl.ucsb.edu/project/whale-safe",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Already held as a lead.",
+   "found_by": [
+    "bf-2022-nature-13"
    ],
    "category": "nature"
   }

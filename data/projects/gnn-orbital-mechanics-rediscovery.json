@@ -1,0 +1,6 @@
+{
+  "id": "gnn-orbital-mechanics-rediscovery",
+  "name": "Machine learning rediscovery of orbital mechanics",
+  "description": "A research method that pairs a graph neural network with symbolic regression to recover physical laws from observed trajectories.",
+  "status": "active"
+}

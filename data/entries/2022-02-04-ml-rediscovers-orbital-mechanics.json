@@ -1,0 +1,36 @@
+{
+  "id": "2022-02-04-ml-rediscovers-orbital-mechanics",
+  "date": "2022-02-04",
+  "added": "2026-12-20",
+  "title": "AI recovered Newton's law of gravity from solar system orbits: GNN study",
+  "project": "gnn-orbital-mechanics-rediscovery",
+  "category": "science",
+  "regions": [
+    "United Kingdom",
+    "United States",
+    "France"
+  ],
+  "org_types": [
+    "university",
+    "research institute",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Recovered a known law; no comparison with other methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers from the University of Sussex, UCL, ENS Paris, Princeton, the Flatiron Institute, Carnegie Mellon, NYU and DeepMind.",
+  "in_short": "Given 30 years of planet and moon positions, an AI model worked out the law of gravity on its own, along with the bodies' masses. It is a test of whether AI can find physical laws from data.",
+  "impact": "On the arXiv preprint, a graph neural network trained on 30 years of trajectories of the Sun, planets and large moons, combined with symbolic regression, recovered a force law matching Newton's law of gravitation. It also inferred the masses of the planets and moons and physical constants it was not given.",
+  "caveats": "The law found was already known, so this shows the method works rather than finding anything new. Reported by the authors in a preprint, with no comparison against other methods.",
+  "in_detail": "The graph neural network learned pairwise interactions from NASA HORIZONS ephemeris data for 31 bodies, sampled every 30 minutes from 1980 to 2013, and symbolic regression turned the learned interaction into an explicit formula. Masses and constants were fitted in training rather than supplied.",
+  "sources": [
+    {
+      "title": "Rediscovering orbital mechanics with machine learning (arXiv)",
+      "url": "https://arxiv.org/abs/2202.02306",
+      "kind": "primary"
+    }
+  ]
+}

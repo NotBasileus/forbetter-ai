@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-science-1",
@@ -61,6 +61,21 @@
   {
    "id": "bf-2022-science-12",
    "query": "machine learning materials discovery OR chemistry robot 2022 found new catalyst OR compound experimentally confirmed",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-science-13",
+   "query": "machine learning discovery physics OR astronomy OR chemistry January 2022 study found",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-science-14",
+   "query": "machine learning 2022 research result mathematics OR materials OR genomics tool found new published Q1",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-science-15",
+   "query": "deep learning exoplanets OR gravitational waves OR galaxies 2022 discovered new candidates confirmed",
    "results": 10
   }
  ],
@@ -315,6 +330,39 @@
    "reason": "Page gives no date, paper or institutions to check the result against.",
    "found_by": [
     "bf-2022-science-12"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Rediscovering orbital mechanics with machine learning (arXiv)",
+   "url": "https://arxiv.org/abs/2202.02306",
+   "date": "2022-02-04",
+   "outcome": "entry",
+   "entry_id": "2022-02-04-ml-rediscovers-orbital-mechanics",
+   "found_by": [
+    "bf-2022-science-13"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Machine learning used to predict synthesis of complex novel materials (Northwestern Engineering)",
+   "url": "https://mccormick.northwestern.edu/news/articles/2022/01/machine-learning-used-to-predict-synthesis-of-complex-novel-materials",
+   "date": "2021-12-22",
+   "outcome": "entry",
+   "entry_id": "2021-12-22-ml-polyelemental-nanoparticles",
+   "found_by": [
+    "bf-2022-science-14"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "New deep learning method adds 301 planets to Kepler's total count (NASA JPL)",
+   "url": "https://www.jpl.nasa.gov/news/new-deep-learning-method-adds-301-planets-to-keplers-total-count",
+   "date": "2021-11-22",
+   "outcome": "entry",
+   "entry_id": "2021-11-22-exominer-301-kepler-planets",
+   "found_by": [
+    "bf-2022-science-15"
    ],
    "category": "science"
   }

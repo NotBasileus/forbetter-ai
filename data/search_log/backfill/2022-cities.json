@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-cities-1",
@@ -46,6 +46,21 @@
   {
    "id": "bf-2022-cities-9",
    "query": "AI bus routing OR on-demand transit OR pedestrian safety city June 2022 results evaluation",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-cities-10",
+   "query": "AI traffic OR transit OR city operations early 2022 pilot results reduced travel time OR emissions",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-cities-11",
+   "query": "AI smart city 2022 results traffic deaths OR potholes OR street lights OR waste measured reduction",
+   "results": 17
+  },
+  {
+   "id": "bf-2022-cities-12",
+   "query": "machine learning transit ridership OR bike share OR building inspections city 2022 results evaluation",
    "results": 10
   }
  ],
@@ -355,6 +370,17 @@
    "reason": "Already on the site.",
    "found_by": [
     "bf-2022-cities-7"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Project Green Light (Google)",
+   "url": "https://blog.google/outreach-initiatives/sustainability/google-ai-reduce-greenhouse-emissions-project-greenlight/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-cities-10"
    ],
    "category": "cities"
   }

@@ -1,0 +1,6 @@
+{
+  "id": "deepmind-tcv-plasma-control",
+  "name": "DeepMind and EPFL tokamak plasma control",
+  "description": "A reinforcement learning controller from Google DeepMind and EPFL's Swiss Plasma Center that steers the magnetic coils of the TCV fusion reactor.",
+  "status": "active"
+}

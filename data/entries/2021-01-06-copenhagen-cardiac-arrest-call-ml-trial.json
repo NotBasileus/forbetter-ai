@@ -1,0 +1,32 @@
+{
+  "id": "2021-01-06-copenhagen-cardiac-arrest-call-ml-trial",
+  "date": "2021-01-06",
+  "added": "2026-12-20",
+  "title": "AI call alerts did not improve cardiac arrest recognition: Copenhagen EMS trial",
+  "project": "copenhagen-ems-cardiac-arrest-ml",
+  "category": "health",
+  "regions": [
+    "Denmark"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Recognition 93.1% with alerts against 90.5% without; not significant.",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "setback",
+  "who": "Copenhagen Emergency Medical Services researchers.",
+  "in_short": "In a randomized trial, alerts from an AI listening to emergency calls did not help dispatchers recognize cardiac arrests more often or faster, even though the AI on its own caught more cases than dispatchers did.",
+  "impact": "On the JAMA Network Open paper: of 169,049 calls, the model flagged 5,242, which were randomized. Dispatchers recognized 93.1% of confirmed cardiac arrests with alerts (296 of 318) against 90.5% without (304 of 336), a difference that was not significant. Time to recognition was the same, at about 1.7 minutes. Alone, the model was more sensitive than dispatchers (85.0% against 77.5%) but had a far lower positive predictive value (17.8% against 55.8%).",
+  "caveats": "One emergency service. The authors link the null result to dispatchers not acting on alerts and to the model's many false alarms. Patient survival was not the primary outcome.",
+  "in_detail": "A double-masked randomized clinical trial ran from September 2018 to December 2019. Calls the model flagged as suspected out-of-hospital cardiac arrest were assigned 1:1 to an alert shown to the dispatcher or no alert. The primary outcome was dispatcher recognition of confirmed arrests.",
+  "sources": [
+    {
+      "title": "Effect of Machine Learning on Dispatcher Recognition of Out-of-Hospital Cardiac Arrest During Calls to Emergency Medical Services: A Randomized Clinical Trial (JAMA Network Open, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7788469",
+      "kind": "primary"
+    }
+  ]
+}

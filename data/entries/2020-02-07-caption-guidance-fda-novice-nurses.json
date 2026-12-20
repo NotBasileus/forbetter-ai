@@ -1,0 +1,34 @@
+{
+  "id": "2020-02-07-caption-guidance-fda-novice-nurses",
+  "date": "2020-02-07",
+  "added": "2026-12-20",
+  "title": "FDA authorizes AI that guides nurses through heart ultrasound: Caption Health",
+  "project": "caption-guidance-ultrasound",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "hospital",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Image quality met set thresholds; no comparison group in the release.",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Caption Health, with a trial run by Northwestern Medicine and Minneapolis Heart Institute at Allina Health; authorized by the US Food and Drug Administration.",
+  "in_short": "The US regulator authorized software that coaches nurses with no ultrasound experience to take heart scans. In the trial behind it, nearly all their scans were good enough for experts to judge key heart measures.",
+  "impact": "On the Caption Health release: eight registered nurses with no prior ultrasound experience, after a short course, scanned 240 patients. A panel of five expert cardiologists found the exams adequate for left ventricle size in 98.8%, left ventricle function in 98.8%, right ventricle size in 92.5% and pericardial effusion in 98.8%.",
+  "caveats": "The release gives no comparison with scans taken without the software. The study was a pivotal trial at two US centres, and figures come from the company's release of the authorization. Image quality is a step before patient benefit.",
+  "in_detail": "The FDA granted De Novo authorization after a multi-centre prospective trial in which novice nurses captured ten-view limited echocardiograms with real-time AI guidance. Experts rated whether each exam was of sufficient quality for four clinical assessments, the trial's primary endpoints, all of which were met.",
+  "sources": [
+    {
+      "title": "FDA Grants Caption Health Landmark Authorization for First AI-Guided Image Acquisition System (BioSpace, Caption Health release)",
+      "url": "https://www.biospace.com/fda-grants-caption-health-landmark-authorization-for-first-ai-guided-image-acquisition-system",
+      "kind": "primary"
+    }
+  ]
+}

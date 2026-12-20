@@ -1,0 +1,34 @@
+{
+  "id": "2021-02-18-caption-guidance-jama-cardiology",
+  "date": "2021-02-18",
+  "added": "2026-12-20",
+  "title": "AI-guided nurse heart scans match sonographers in peer review: Caption Health",
+  "project": "caption-guidance-ultrasound",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site.",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Northwestern Memorial Hospital and Minneapolis Heart Institute, testing Caption Health software.",
+  "in_short": "The trial behind the 2020 authorization was published in a journal. Nurses guided by the AI produced heart scans about as usable as those of trained sonographers on the main measures, though not for one secondary measure.",
+  "impact": "On AuntMinnie's report of the JAMA Cardiology paper: eight nurses scanned 240 patients, and five expert echocardiographers rated their exams diagnostic for left ventricle size and function and for pericardial effusion in 98.8%, and right ventricle size in 92.5%. Nurse scans did not differ significantly from those of sonographers scanning without the software on the primary endpoints. Sonographers did better on inferior vena cava size, 91.5% against 57.4%.",
+  "caveats": "Two academic centres. Each nurse had one hour of instruction and nine practice scans. Image quality is a step before patient benefit, and the inferior vena cava, a secondary measure, was much harder for nurses.",
+  "in_detail": "A prospective study compared limited echocardiograms acquired by AI-guided novice nurses with scans by sonographers without guidance. The primary endpoints were the share of exams of diagnostic quality for four assessments, against an 80% threshold set with the FDA.",
+  "sources": [
+    {
+      "title": "AI-guided echo helps novice nurses perform ultrasound (AuntMinnie)",
+      "url": "https://www.auntminnie.com/clinical-news/ultrasound/article/15627835/ai-guided-echo-helps-novice-nurses-perform-ultrasound",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2020-02-07-caption-guidance-fda-novice-nurses"
+}

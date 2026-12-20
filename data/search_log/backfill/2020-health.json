@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks; then 2020-01-01 to 2020-03-31 (Q1 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks; then 2020-01-01 to 2020-03-31 (Q1 2020), at least three searches per category plus lead rechecks; then light-month extra pass (Jan and Apr 2020; Feb, Mar, Aug and Oct 2021), 2026-12-20",
  "searches": [
   {
    "id": "bf-2020-health-1",
@@ -121,6 +121,41 @@
   {
    "id": "bf-2020-health-24",
    "query": "Google lung cancer screening AI Nature Medicine May 2019 false positives reduced 11%",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-25",
+   "query": "Exscientia Sumitomo Dainippon DSP-1181 January 2020 first AI-designed drug phase 1 12 months instead of 4.5 years",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-26",
+   "query": "Caption Health Caption Guidance FDA authorization February 2020 nurses no prior ultrasound experience diagnostic quality images study",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-27",
+   "query": "CDC coronavirus self-checker Microsoft healthcare bot March April 2020 millions of assessments results",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-28",
+   "query": "Sumitomo Pharma discontinues DSP-1181 Exscientia phase 1 did not meet expected criteria 2022",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-29",
+   "query": "Ada Health symptom checker BMJ Open December 2020 study accuracy condition suggestions doctors 8 symptom assessment apps",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-30",
+   "query": "DeepMind Moorfields Nature Medicine May 2020 predicting conversion wet age-related macular degeneration results experts comparison",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-31",
+   "query": "Penn Medicine machine learning nudges oncologists serious illness conversations JAMA Oncology 2020 randomized trial quadrupled",
    "results": 10
   }
  ],
@@ -356,6 +391,93 @@
    "found_by": [
     "bf-2020-health-19",
     "bf-2020-health-24"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Sumitomo Dainippon Pharma and Exscientia joint development new drug candidate begins clinical trial (University of Dundee)",
+   "url": "https://www.dundee.ac.uk/news/sumitomo-dainippon-pharma-and-exscientia-joint-development-new-drug-candidate-begins-clinical",
+   "date": "2020-01-30",
+   "outcome": "entry",
+   "entry_id": "2020-01-30-exscientia-dsp-1181-phase-1",
+   "found_by": [
+    "bf-2020-health-25"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "FDA Grants Caption Health Landmark Authorization for First AI-Guided Image Acquisition System (BioSpace, Caption Health release)",
+   "url": "https://www.biospace.com/fda-grants-caption-health-landmark-authorization-for-first-ai-guided-image-acquisition-system",
+   "date": "2020-02-07",
+   "outcome": "entry",
+   "entry_id": "2020-02-07-caption-guidance-fda-novice-nurses",
+   "found_by": [
+    "bf-2020-health-26"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI-guided echo helps novice nurses perform ultrasound (AuntMinnie)",
+   "url": "https://www.auntminnie.com/clinical-news/ultrasound/article/15627835/ai-guided-echo-helps-novice-nurses-perform-ultrasound",
+   "date": "2021-02-18",
+   "outcome": "entry",
+   "entry_id": "2021-02-18-caption-guidance-jama-cardiology",
+   "found_by": [
+    "bf-2020-health-26"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Delivering information and eliminating bottlenecks with CDC's COVID-19 assessment bot (Microsoft blog)",
+   "url": "https://blogs.microsoft.com/blog/2020/03/20/delivering-information-and-eliminating-bottlenecks-with-cdcs-covid-19-assessment-bot/",
+   "date": "2020-03-20",
+   "outcome": "entry",
+   "entry_id": "2020-03-20-cdc-microsoft-covid-assessment-bot",
+   "found_by": [
+    "bf-2020-health-27"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Ada Health-funded vignette study of eight symptom assessment apps (medRxiv)",
+   "url": "https://medrxiv.org/content/10.1101/2020.05.07.20093872v2.full-text",
+   "outcome": "skipped",
+   "reason": "The page opened did not say what part AI plays in the apps; posting date of the first version not confirmed.",
+   "found_by": [
+    "bf-2020-health-29"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Using AI to predict retinal disease progression (Google DeepMind blog)",
+   "url": "https://deepmind.google/discover/blog/using-ai-to-predict-retinal-disease-progression/",
+   "date": "2020-05-18",
+   "outcome": "entry",
+   "entry_id": "2020-05-18-deepmind-moorfields-wet-amd-prediction",
+   "found_by": [
+    "bf-2020-health-30"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Stepped-wedge trial of machine learning mortality estimates with nudges for serious illness conversations (JAMA Oncology, via PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7563672",
+   "date": "2020-10-15",
+   "outcome": "entry",
+   "entry_id": "2020-10-15-penn-ml-nudges-serious-illness-conversations",
+   "found_by": [
+    "bf-2020-health-31"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "40-week follow-up of the Penn machine learning nudge trial (JAMA Oncology, via PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9857721/",
+   "date": "2023-01-12",
+   "outcome": "entry",
+   "entry_id": "2023-01-12-penn-ml-nudges-end-of-life-follow-up",
+   "found_by": [
+    "bf-2020-health-31"
    ],
    "category": "health"
   }

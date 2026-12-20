@@ -1,0 +1,38 @@
+{
+  "id": "2023-04-06-zzapp-malaria-sao-tome-pilot",
+  "date": "2023-04-06",
+  "added": "2026-12-20",
+  "title": "App-guided larviciding pilot halves malaria incidence: ZzappMalaria, São Tomé",
+  "project": "zzapp-malaria",
+  "category": "health",
+  "regions": [
+    "São Tomé and Príncipe"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Malaria incidence ratio 0.475 against four comparison districts.",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "ZzappMalaria with the São Tomé and Príncipe Ministry of Health.",
+  "in_short": "In a pilot in three districts of São Tomé and Príncipe, a program that used an app to find and treat mosquito breeding sites roughly halved malaria cases compared with other districts. The AI part counted houses from satellite images to plan the work.",
+  "impact": "On the Malaria Journal paper: malaria incidence fell 52.5% relative to four control districts (an incidence ratio of 0.475, p = 0.006). Mosquito numbers fell a median 74.9%, but that change was not statistically significant. The cost was US$0.86 per person protected, US$0.44 in urban areas and US$1.41 in rural ones.",
+  "caveats": "Not randomized: three intervention and four control districts, which the authors say were poorly balanced. A test across districts was not significant, and the mosquito result was not significant. The comparison covered early 2022 against 2021. The AI is one part of a larviciding program, and its share of the effect is unknown. Most authors work for ZzappMalaria, which co-funded the work.",
+  "in_detail": "A pilot compared after-to-before malaria incidence ratios in intervention districts with control districts, a design close to difference-in-differences. Fieldworkers used a GPS app to map and treat breeding sites, with a dashboard for task assignment and quality checks. House locations derived from satellite images defined the operational units.",
+  "sources": [
+    {
+      "title": "ZzappMalaria pilot in São Tomé and Príncipe (Malaria Journal)",
+      "url": "https://link.springer.com/article/10.1186/s12936-023-04543-0",
+      "kind": "primary"
+    },
+    {
+      "title": "Study finds AI-based approach cuts mosquito population 75% (ISRAEL21c)",
+      "url": "https://archive.israel21c.org/?p=132372",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks; then 2021-01-01 to 2021-03-31 (Q1 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks; then 2021-01-01 to 2021-03-31 (Q1 2021), at least three searches per category plus lead rechecks; then light-month extra pass (Jan and Apr 2020; Feb, Mar, Aug and Oct 2021), 2026-12-20",
  "searches": [
   {
    "id": "bf-2021-health-1",
@@ -81,6 +81,36 @@
   {
    "id": "bf-2021-health-16",
    "query": "AI sepsis OR deterioration OR diabetic retinopathy screening 2021 deployment results real-world study published early 2021 patients screened",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-health-17",
+   "query": "February 2021 AI study published results randomized OR deployed patients OR students OR farmers improvement percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-health-18",
+   "query": "Zzapp Malaria AI Zanzibar results reduction malaria cases pilot 2021",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-health-19",
+   "query": "MIT Mirai breast cancer risk model Science Translational Medicine January 2021 validation hospitals Sweden Taiwan results",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-health-20",
+   "query": "\"October 2021\" artificial intelligence pilot results reduced OR improved percent hospital OR city OR school OR farmers announced",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-health-21",
+   "query": "2021 randomized controlled trial artificial intelligence results Lancet Digital Health OR Nature Medicine OR JAMA August OR October 2021",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-health-22",
+   "query": "Corti machine learning out-of-hospital cardiac arrest emergency calls randomized trial Copenhagen JAMA Network Open 2021 recognition",
    "results": 10
   }
  ],
@@ -242,6 +272,60 @@
    ],
    "category": "health",
    "entry_id": "2019-12-23-deephealth-mammography-preprint"
+  },
+  {
+   "title": "Harvard research foregrounds AI as colonoscopy tool (Harvard Gazette)",
+   "url": "https://news.harvard.edu/gazette/story/2021/10/harvard-research-foregrounds-ai-as-colonoscopy-tool/",
+   "outcome": "on-site",
+   "reason": "Already recorded as 2021-09-16-bidmc-cade-colonoscopy-tandem-rct.",
+   "found_by": [
+    "bf-2021-health-17"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "ZzappMalaria pilot in São Tomé and Príncipe (Malaria Journal)",
+   "url": "https://link.springer.com/article/10.1186/s12936-023-04543-0",
+   "date": "2023-04-06",
+   "outcome": "entry",
+   "entry_id": "2023-04-06-zzapp-malaria-sao-tome-pilot",
+   "found_by": [
+    "bf-2021-health-18"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Robust artificial intelligence tools to predict future cancer (MIT News)",
+   "url": "https://news.mit.edu/2021/robust-artificial-intelligence-tools-predict-future-cancer-0128",
+   "date": "2021-01-28",
+   "outcome": "entry",
+   "entry_id": "2021-01-28-mit-mirai-breast-cancer-risk-validation",
+   "found_by": [
+    "bf-2021-health-19"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI project reducing A&E attendances (AI News)",
+   "url": "https://www.artificialintelligence-news.com/news/ai-project-reducing-ae-attendances/",
+   "outcome": "skipped",
+   "reason": "No comparison stated for the admission figures, and the measured effect is of nurse coaching; the AI only selects patients. Close call, lower reading taken.",
+   "found_by": [
+    "bf-2021-health-20"
+   ],
+   "date": "2019-10-28",
+   "category": "health"
+  },
+  {
+   "title": "Effect of Machine Learning on Dispatcher Recognition of Out-of-Hospital Cardiac Arrest During Calls to Emergency Medical Services: A Randomized Clinical Trial (JAMA Network Open, via PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7788469",
+   "date": "2021-01-06",
+   "outcome": "entry",
+   "entry_id": "2021-01-06-copenhagen-cardiac-arrest-call-ml-trial",
+   "found_by": [
+    "bf-2021-health-22"
+   ],
+   "category": "health"
   }
  ]
 }

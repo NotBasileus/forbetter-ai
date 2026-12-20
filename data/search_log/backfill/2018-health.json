@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30",
+ "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31",
  "searches": [
   {
    "id": "bf-2018-health-1",
@@ -61,6 +61,16 @@
   {
    "id": "bf-2018-health-12",
    "query": "FDA news release \"FDA permits marketing of artificial intelligence-based device to detect certain diabetes-related eye problems\"",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-health-13",
+   "query": "FDA permits marketing Viz.ai ContaCT February 2018 stroke clinical decision support time saved 52 minutes",
+   "results": 20
+  },
+  {
+   "id": "bf-2018-health-14",
+   "query": "2018 Google AI retinal images cardiovascular risk Nature Biomedical Engineering February 2018 published",
    "results": 10
   }
  ],
@@ -208,6 +218,61 @@
    "entry_id": "2018-08-28-idx-dr-pivotal-trial-npj-digital-medicine",
    "found_by": [
     "bf-2018-health-11"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Scalable and accurate deep learning for electronic health records (arXiv)",
+   "url": "https://arxiv.org/abs/1801.07860",
+   "date": "2018-01-24",
+   "outcome": "entry",
+   "entry_id": "2018-01-24-google-ehr-deep-learning-preprint",
+   "found_by": [
+    "bf-2018-health-6"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Deep Learning for Electronic Health Records (Google Research blog)",
+   "url": "https://research.google/blog/deep-learning-for-electronic-health-records/",
+   "date": "2018-05-08",
+   "outcome": "entry",
+   "entry_id": "2018-05-08-google-ehr-deep-learning-npj-digital-medicine",
+   "found_by": [
+    "bf-2018-health-6"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "FDA press announcement on the Viz.ai ContaCT stroke software (February 2018)",
+   "url": "https://www.fda.gov/NewsEvents/Newsroom/PressAnnouncements/ucm596575.htm",
+   "date": "2018-02-13",
+   "outcome": "entry",
+   "entry_id": "2018-02-13-vizai-contact-fda-stroke-alerts",
+   "found_by": [
+    "bf-2018-health-13"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Predicting Cardiovascular Risk Factors from Retinal Fundus Photographs using Deep Learning (arXiv)",
+   "url": "https://arxiv.org/abs/1708.09843",
+   "date": "2017-08-31",
+   "outcome": "entry",
+   "entry_id": "2017-08-31-google-retinal-photos-cardiovascular-risk-preprint",
+   "found_by": [
+    "bf-2018-health-14"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Assessing Cardiovascular Risk Factors with Computer Vision (Google Research blog)",
+   "url": "https://www.research.google/blog/assessing-cardiovascular-risk-factors-with-computer-vision/",
+   "date": "2018-02-19",
+   "outcome": "entry",
+   "entry_id": "2018-02-19-google-retinal-cardiovascular-nature-bme",
+   "found_by": [
+    "bf-2018-health-14"
    ],
    "category": "health"
   }

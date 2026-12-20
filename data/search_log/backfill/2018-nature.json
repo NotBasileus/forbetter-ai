@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30",
+ "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31",
  "searches": [
   {
    "id": "bf-2018-nature-1",
@@ -27,6 +27,11 @@
    "id": "bf-2018-nature-5",
    "query": "Rainforest Connection Guardian 2018 Peru arrests chainsaw detection results date",
    "results": 16
+  },
+  {
+   "id": "bf-2018-nature-6",
+   "query": "Global Fishing Watch Science February 2018 \"Tracking the global footprint of fisheries\" neural network 55 percent ocean results",
+   "results": 10
   }
  ],
  "items": [
@@ -106,6 +111,17 @@
    "found_by": [
     "lead",
     "bf-2018-nature-5"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Stanford Report article on tracking fishing from space (February 2018)",
+   "url": "https://news.stanford.edu/2018/02/22/tracking-fishing-space/",
+   "date": "2018-02-22",
+   "outcome": "entry",
+   "entry_id": "2018-02-22-gfw-global-fishing-footprint-science",
+   "found_by": [
+    "bf-2018-nature-6"
    ],
    "category": "nature"
   }

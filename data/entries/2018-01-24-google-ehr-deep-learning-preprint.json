@@ -1,0 +1,34 @@
+{
+  "id": "2018-01-24-google-ehr-deep-learning-preprint",
+  "date": "2018-01-24",
+  "added": "2026-12-20",
+  "title": "Deep learning on full health records predicted hospital deaths and readmissions: Google",
+  "project": "google-ehr-deep-learning-predictions",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Beat traditional models, but the preprint abstract gives no baseline figures",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google with UC San Francisco, Stanford Medicine and University of Chicago Medicine.",
+  "in_short": "On past hospital records, Google's deep learning models used each patient's whole electronic record to predict who would die in hospital, be readmitted or stay long, doing better than standard models.",
+  "impact": "The arXiv preprint reports models trained on records of 216,221 adults hospitalized for at least 24 hours at two US academic medical centers. AUROC was 0.93 to 0.94 for in-hospital mortality, 0.75 to 0.76 for 30-day unplanned readmission, 0.85 to 0.86 for prolonged stay and 0.90 for discharge diagnoses. The abstract says the models beat state-of-the-art traditional models in all cases.",
+  "caveats": "Tested on past records from two centers, not in clinical use. The abstract gives no figures for the comparison models. Authors are from Google, the builder, and its partner hospitals. Whether earlier warnings change care was not measured.",
+  "in_detail": "The models learned from each patient's whole record rather than a small set of chosen variables, and were scored against traditional predictive models on the same patients. Predictions were made at fixed points such as 24 hours after admission.",
+  "sources": [
+    {
+      "title": "Scalable and accurate deep learning for electronic health records (arXiv)",
+      "url": "https://arxiv.org/abs/1801.07860",
+      "kind": "primary"
+    }
+  ]
+}

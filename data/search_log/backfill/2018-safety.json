@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31; then 2018-04-01 to 2018-06-30",
+ "window": "2018-10-01 to 2018-12-31; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31; then 2018-07-01 to 2018-09-30 (added pass)",
  "searches": [
   {
    "id": "bf-2018-safety-1",
@@ -22,6 +22,21 @@
    "id": "bf-2018-safety-4",
    "query": "2018 machine learning child abuse OR scam OR fraud detection results deployed spring 2018 percent",
    "results": 10
+  },
+  {
+   "id": "bf-2018-safety-5",
+   "query": "2018 AI fraud OR scam OR child safety OR cybersecurity detection results first quarter 2018 reported figures",
+   "results": 15
+  },
+  {
+   "id": "bf-2018-safety-6",
+   "query": "2018 AI road safety OR scam detection OR child protection machine learning results July August September 2018",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-safety-7",
+   "query": "Facebook October 2018 8.7 million child nudity images removed machine learning 99% before reported newsroom Antigone Davis",
+   "results": 20
   }
  ],
  "items": [
@@ -45,6 +60,29 @@
    "reason": "September 2018 post; outside the Q4 window, kept as a lead for Q3 2018. Not yet opened; date approximate from the URL month.",
    "found_by": [
     "bf-2018-safety-3"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Using AI to help organizations detect and report child sexual abuse material online (Google)",
+   "url": "https://blog.google/around-the-globe/google-europe/using-ai-help-organizations-detect-and-report-child-sexual-abuse-material-online/",
+   "date": "2018-09-03",
+   "outcome": "skipped",
+   "reason": "The only figure, that the classifier can help a reviewer act on 700% more material, has no baseline, period or test described: a bare assertion.",
+   "found_by": [
+    "bf-2018-safety-6"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "New Technology to Fight Child Exploitation (Meta)",
+   "url": "https://about.fb.com/news/2018/10/fighting-child-exploitation/",
+   "date": "2018-10-24",
+   "outcome": "entry",
+   "entry_id": "2018-10-24-facebook-8-7-million-child-exploitation-removals",
+   "found_by": [
+    "bf-2018-safety-6",
+    "bf-2018-safety-7"
    ],
    "category": "safety"
   }

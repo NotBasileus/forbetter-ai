@@ -1,0 +1,35 @@
+{
+  "id": "2018-05-08-google-ehr-deep-learning-npj-digital-medicine",
+  "date": "2018-05-08",
+  "added": "2026-12-20",
+  "title": "Peer review confirmed deep learning on health records beat standard predictions: Google",
+  "project": "google-ehr-deep-learning-predictions",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation; mortality AUROC 0.95 against 0.86",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google with UC San Francisco, Stanford Medicine and University of Chicago Medicine.",
+  "in_short": "The Google study predicting hospital outcomes from whole electronic health records was published after peer review, this time with the figures for the standard models it beat, on past records.",
+  "impact": "Google's summary of the npj Digital Medicine paper reports AUROC of 0.95 against 0.86 for traditional methods in predicting in-hospital death, 0.77 against 0.70 for unexpected readmission, and 0.86 against 0.76 for long stays. It says the gains were statistically significant.",
+  "caveats": "Still on past records, with no clinical use or effect on care measured. Google's summary gives single figures where the preprint gave ranges across sites, so the two are not directly comparable. Authors are from the builder and its partner hospitals.",
+  "in_detail": "The published paper compares the deep learning models with logistic regression and other traditional predictive models on the same patients. Google's summary also walks through one patient case with a prediction made 24 hours after admission, and shows the models inferring the condition being treated from prescriptions and notes.",
+  "sources": [
+    {
+      "title": "Deep Learning for Electronic Health Records (Google Research blog)",
+      "url": "https://research.google/blog/deep-learning-for-electronic-health-records/",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2018-01-24-google-ehr-deep-learning-preprint"
+}

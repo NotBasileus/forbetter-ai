@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30",
+ "window": "2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31; then 2018-10-01 to 2018-12-31 (added pass)",
  "searches": [
   {
    "id": "bf-2018-science-1",
@@ -16,6 +16,16 @@
   {
    "id": "bf-2018-science-3",
    "query": "SLAC machine learning metallic glass discovery 200 times faster Science Advances April 2018",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-science-4",
+   "query": "early 2018 deep learning science discovery results published Nature January February March 2018 astronomy OR physics OR materials",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-science-5",
+   "query": "late 2018 machine learning scientific discovery results published October November December 2018 astronomy OR physics OR chemistry",
    "results": 10
   }
  ],

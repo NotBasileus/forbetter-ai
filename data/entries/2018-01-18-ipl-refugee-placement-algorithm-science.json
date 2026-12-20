@@ -1,0 +1,33 @@
+{
+  "id": "2018-01-18-ipl-refugee-placement-algorithm-science",
+  "date": "2018-01-18",
+  "added": "2026-12-20",
+  "title": "Placement algorithm estimated 41% to 73% higher refugee employment on past data: Stanford",
+  "project": "ipl-geomatch-refugee-placement",
+  "category": "public-services",
+  "regions": [
+    "United States",
+    "Switzerland"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Employment gain is a model estimate on past cases, not measured",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Stanford's Immigration Policy Lab, with a US resettlement agency and Swiss asylum data.",
+  "in_short": "On past records, researchers estimated that placing refugees where a machine learning model predicted they would most likely find work would have raised employment well above what the refugees actually achieved.",
+  "impact": "In the Science study, the model was trained on over 30,000 refugees placed by a major US resettlement agency from 2011 to 2016, and on asylum seekers in Switzerland from 1999 to 2013. Stanford reports the estimated average employment rate for late-2016 US arrivals would have been about 41% higher under the model's placements, and about 73% higher for 2013 Swiss arrivals (both estimates).",
+  "caveats": "These are estimates from applying the model to past arrivals, not results from refugees actually placed by it; the authors said prospective tests were needed. Absolute employment rates are not given on the page opened. Officials would keep discretion to override the recommendations.",
+  "in_detail": "The team trained models on historical placement and employment records to predict each refugee's employment chances in each possible location, then assigned later cohorts to maximize expected employment and compared the estimates with their actual outcomes. The code was released for free use, and pilots with governments and agencies were being planned.",
+  "sources": [
+    {
+      "title": "Stanford News report on the refugee resettlement algorithm (January 2018)",
+      "url": "https://news.stanford.edu/2018/01/18/algorithm-improves-integration-refugees/",
+      "kind": "primary"
+    }
+  ]
+}

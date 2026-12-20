@@ -1,0 +1,38 @@
+{
+  "id": "2018-04-11-idx-dr-fda-autonomous-retinopathy-screening",
+  "date": "2018-04-11",
+  "added": "2026-12-20",
+  "title": "FDA authorized the first autonomous AI eye screening for primary care: IDx-DR",
+  "project": "idx-dr-autonomous-retinopathy",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Accuracy against expert grading, with no comparison to usual screening",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "IDx, with the US Food and Drug Administration.",
+  "in_short": "US regulators allowed the first AI system that screens for diabetic eye disease without a specialist reading the images, so primary care clinics can check people with diabetes and refer those who need an eye doctor.",
+  "impact": "The FDA said its decision rested on a study of retinal images from 900 people with diabetes at 10 primary care sites. The software correctly identified more than mild diabetic retinopathy 87.4% of the time and correctly identified people without it 89.5% of the time.",
+  "caveats": "Accuracy was measured against expert grading; the study did not compare it with the screening people already got, or measure whether more people were screened or sight was saved. It is not for people with prior eye treatment, some symptoms or existing severe disease, or for pregnant patients, and it needs good-quality images. Trial figures came from the maker's study.",
+  "in_detail": "IDx-DR takes photos from a specific retinal camera and returns one of two results: refer to an eye care professional, or rescreen in 12 months. The pivotal trial was prospective in primary care offices, scored against graders from a fundus photograph reading center. The FDA authorized it about two months after granting it breakthrough device status, per the American Academy of Ophthalmology.",
+  "sources": [
+    {
+      "title": "FDA permits marketing of artificial intelligence-based device to detect certain diabetes-related eye problems (FDA, via PR Newswire)",
+      "url": "https://www.prnewswire.com/news-releases/fda-permits-marketing-of-artificial-intelligence-based-device-to-detect-certain-diabetes-related-eye-problems-300628218.html",
+      "kind": "primary"
+    },
+    {
+      "title": "American Academy of Ophthalmology news on the IDx-DR authorization (April 2018)",
+      "url": "https://www.aao.org/headline/first-ai-screen-diabetic-retinopathy-approved-by-f",
+      "kind": "independent"
+    }
+  ]
+}

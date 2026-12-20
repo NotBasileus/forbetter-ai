@@ -1,0 +1,37 @@
+{
+  "id": "2018-06-28-babylon-rcgp-exam-questions-82-percent",
+  "date": "2018-06-28",
+  "added": "2026-12-20",
+  "title": "Symptom checker scored 82% on GP exam practice questions, by its maker's test: Babylon",
+  "project": "babylon-health-ai-triage",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Compared with a pass mark, not with doctors on the same questions",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Babylon Health, a UK digital health company.",
+  "in_short": "Babylon said its AI symptom checker scored 82% on practice questions from the UK exam for family doctors, above the average pass mark, in a test it ran itself. The doctors' college called the comparison dubious.",
+  "impact": "CNBC reports Babylon said its AI scored 82% on questions taken from past Royal College of General Practitioners exam papers, against an average pass mark of 72% for doctors over the previous five years. Babylon ran the test itself.",
+  "caveats": "Babylon's own test, with no outside check. The questions were revision material, not the real exam, and the college said computers and GPs cannot be compared this way. A pass mark is not a measure of how doctors score. Nothing was measured on real patients. A later letter in The Lancet said Babylon's studies gave no convincing evidence it beat doctors. The claim may date from June 27.",
+  "in_detail": "Babylon fed exam-style questions to its diagnostic system and compared the score with the exam's historical pass mark. The company also presented vignette tests against doctors, which outside reviewers later criticised for using doctors, not patients, to enter cases. Its medical director said the AI supports, rather than replaces, GPs.",
+  "sources": [
+    {
+      "title": "CNBC report on Babylon's RCGP exam claim (June 2018)",
+      "url": "https://www.cnbc.com/2018/06/28/babylon-claims-its-ai-can-diagnose-patients-better-than-doctors.html",
+      "kind": "independent"
+    },
+    {
+      "title": "Review says Babylon's AI claims lack convincing evidence (Digital Health)",
+      "url": "https://www.digitalhealth.net/2018/11/lancet-review-babylons-ai/",
+      "kind": "independent"
+    }
+  ]
+}

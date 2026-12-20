@@ -1,0 +1,33 @@
+{
+  "id": "2018-08-28-idx-dr-pivotal-trial-npj-digital-medicine",
+  "date": "2018-08-28",
+  "added": "2026-12-20",
+  "title": "Peer-reviewed trial confirmed autonomous eye screening accuracy in primary care: IDx-DR",
+  "project": "idx-dr-autonomous-retinopathy",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of figures already behind the FDA decision",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "IDx and academic researchers, with 10 US primary care sites.",
+  "in_short": "The trial behind the first autonomous AI eye screening was published after peer review, confirming that it found most people with diabetic eye disease in real primary care offices and cleared most of those without it.",
+  "impact": "Per the npj Digital Medicine paper as summarized by ScienceDaily, 900 adults with diabetes enrolled at 10 primary care sites. Sensitivity was 87% (173 of 198 with disease), specificity 90% (556 of 621 without), and 96% of participants (819 of 852) got a usable result. The system beat all pre-specified superiority endpoints.",
+  "caveats": "The trial was run by the maker with academic partners. It measured accuracy against a reading center, not effects on how many people were screened or on sight. The figures differ slightly from those in the FDA's April 2018 release (87.4% and 89.5%); the pages opened do not say why.",
+  "in_detail": "This prospective pivotal trial compared the autonomous system's result for each participant with grading by Wisconsin Fundus Photograph Reading Center readers, the standard reference. Endpoints for sensitivity, specificity and imageability were set in advance.",
+  "sources": [
+    {
+      "title": "ScienceDaily release on the IDx-DR pivotal trial (August 2018)",
+      "url": "https://www.sciencedaily.com/releases/2018/08/180828085908.htm",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2018-04-11-idx-dr-fda-autonomous-retinopathy-screening"
+}

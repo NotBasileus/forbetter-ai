@@ -1,0 +1,38 @@
+{
+  "id": "2018-06-05-snapshot-serengeti-pnas-volunteer-accuracy",
+  "date": "2018-06-05",
+  "added": "2026-12-20",
+  "title": "Peer review confirmed AI matched volunteers on camera-trap photos: Snapshot Serengeti",
+  "project": "snapshot-serengeti-deep-learning",
+  "category": "nature",
+  "regions": [
+    "Tanzania"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of preprint figures, unchanged",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University of Wyoming, Auburn, Harvard, Oxford and Minnesota researchers with Uber AI Labs.",
+  "in_short": "A peer-reviewed study confirmed that a deep learning system can label animals in millions of camera-trap photos from the Serengeti as accurately as volunteers, in hours rather than months, on past photos.",
+  "impact": "In the PNAS paper, the system was tested on 3.2 million Snapshot Serengeti images covering 48 species. It identified animals with over 93.8% accuracy overall, and on the 99.3% of images it was confident about it matched the volunteers' 96.6% accuracy. The authors estimate this would save more than 17,000 hours of labeling. Yale e360 reports a six-month batch took volunteers two to three months and the AI a few hours.",
+  "caveats": "The same figures appeared in a March 2017 preprint, before this site's coverage begins, so this entry records the peer review. Tested on past images from one park, with labels from volunteers as the reference. The hours saved are the authors' estimate. Use by the project to replace volunteer labeling was not reported.",
+  "in_detail": "Deep convolutional networks were trained on volunteer-labeled Snapshot Serengeti images to detect animals, name the species, count them and describe behaviour. Images where the model was not confident were left for people, which kept accuracy at the volunteers' level while automating most of the dataset.",
+  "sources": [
+    {
+      "title": "Automatically identifying, counting, and describing wild animals in camera-trap images with deep learning (PNAS)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6016780",
+      "kind": "primary"
+    },
+    {
+      "title": "Artificial Intelligence Can Identify Wildlife as Accurately as Humans (Yale Environment 360)",
+      "url": "https://e360.yale.edu/digest/artificial-intelligence-can-identify-wildlife-as-accurately-as-humans",
+      "kind": "independent"
+    }
+  ]
+}

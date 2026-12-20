@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31",
+ "window": "2018-10-01 to 2018-12-31; then 2018-04-01 to 2018-06-30",
  "searches": [
   {
    "id": "bf-2018-safety-1",
@@ -17,6 +17,11 @@
    "id": "bf-2018-safety-3",
    "query": "Facebook suicide prevention AI wellness checks first responders number 2018",
    "results": 15
+  },
+  {
+   "id": "bf-2018-safety-4",
+   "query": "2018 machine learning child abuse OR scam OR fraud detection results deployed spring 2018 percent",
+   "results": 10
   }
  ],
  "items": [

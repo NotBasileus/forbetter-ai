@@ -1,0 +1,34 @@
+{
+  "id": "2020-12-11-oxford-ai-covid-triage-lancet",
+  "date": "2020-12-11",
+  "added": "2026-12-20",
+  "title": "Peer review confirmed Oxford AI COVID-19 hospital screening figures: Oxford",
+  "project": "oxford-curial-covid-triage",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of the preprint figures",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The University of Oxford and Oxford University Hospitals NHS Foundation Trust.",
+  "in_short": "The Oxford COVID-19 screening models passed peer review in The Lancet Digital Health, with the same prospective results as the July preprint.",
+  "impact": "Prospective validation figures are unchanged from the preprint: 92.3% accuracy and 97.6% negative predictive value for the emergency department model on 3,326 patients, and 92.5% and 97.7% for the admissions model on 1,715. On held-out data, negative predictive value at 5% prevalence or lower is now given as above 98.5%, rather than above 99%. Per The Lancet Digital Health.",
+  "caveats": "Still validated against PCR at one hospital group rather than used in care. Fewer than half of positive flags were confirmed (positive predictive values 46.7% and 40.0%).",
+  "in_detail": "The journal version of the July 2020 preprint, published online on 11 December 2020. It reports development on retrospective Oxford hospital data and prospective validation from 20 April to 6 May 2020.",
+  "sources": [
+    {
+      "title": "Rapid triage for COVID-19 using routine clinical data for patients attending hospital: development and prospective validation of an artificial intelligence screening test (The Lancet Digital Health)",
+      "url": "https://eng.ox.ac.uk/media/7491/2020_ldh_as.pdf",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2020-07-08-oxford-ai-covid-triage-preprint"
+}

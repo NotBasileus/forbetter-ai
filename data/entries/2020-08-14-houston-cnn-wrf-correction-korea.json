@@ -1,0 +1,33 @@
+{
+  "id": "2020-08-14-houston-cnn-wrf-correction-korea",
+  "date": "2020-08-14",
+  "added": "2026-12-20",
+  "title": "Deep learning corrected weather model wind and pressure forecasts for Korea: Houston",
+  "project": "houston-cnn-wrf-postprocessing",
+  "category": "weather",
+  "regions": [
+    "South Korea"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Large gains for wind and pressure, none for temperature or dewpoint",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The University of Houston and the Houston Advanced Research Center.",
+  "in_short": "On a year of past forecasts for South Korea, a deep learning model that corrects a standard weather model's output made wind and pressure forecasts agree much better with station readings, with little change for temperature.",
+  "impact": "Against raw WRF output for 2018 at 93 Korea Meteorological Administration stations, the average annual index of agreement rose from 0.67 to 0.85 for surface wind, 0.69 to 0.91 for surface pressure, 0.56 to 0.62 for precipitation and 0.87 to 0.92 for relative humidity. Temperature went from 0.98 to 0.99 and dewpoint stayed at 0.98. Per the arXiv preprint.",
+  "caveats": "A preprint by the team that built the model, tested on one year of past forecasts. The comparison is raw model output without bias correction, not the corrected forecasts weather services issue. Rated minor because the outcomes point to different levels and temperature barely changed.",
+  "in_detail": "A convolutional neural network was trained on 2014 to 2017 WRF forecasts on a 27-kilometre grid and tested on 2018, scored with the index of agreement against surface station observations for six variables.",
+  "sources": [
+    {
+      "title": "A Deep Convolutional Neural Network Model for improving WRF Forecasts (arXiv)",
+      "url": "https://arxiv.org/abs/2008.06489v1",
+      "kind": "primary"
+    }
+  ]
+}

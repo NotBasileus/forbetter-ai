@@ -1995,13 +1995,6 @@
     "why": "Found by the Q4 2021 backfill; abstract read: ML labels for 26 Central African species gave species richness, activity and occupancy (3 of 4 species) equivalent to expert labels on 23,868 out-of-sample images. Accepted 25 January 2021; find the online date (Q1 2021 window). Same Stirling and Appsilon team as the 2023 Gabon entry. Q1 2021 run: the same result was first a bioRxiv preprint (10.1101/2020.09.12.294538, titled \"High performance machine learning models can fully automate labeling of camera trap images for ecological analyses\"); Utrecht's research portal dates v2 to 2020-09-24, and the journal version is dated 2021-03-10 on Oxford ORA. So it is a 2020 result: for the 2020 backfill, confirm the v1 posting day, then add it with the journal paper as a follow-up and link the 2023 Gabon entry."
   },
   {
-    "title": "250,000 tonnes of shipping CO2 emissions saved thanks to machine learning insight (University of Southampton)",
-    "date": "2020-07",
-    "url": "https://www.southampton.ac.uk/news/2020/07/machine-learning-saves-co2.page",
-    "category": "climate",
-    "why": "Found by the Q4 2021 backfill; not opened. Check whether the saving was measured or estimated."
-  },
-  {
     "title": "DeepMind and EMBL release the most complete database of predicted 3D structures of human proteins (EMBL-EBI)",
     "date": "2021-07-22",
     "url": "https://www.ebi.ac.uk/about/news/announcements/alphafold-database-launch",
@@ -2028,20 +2021,6 @@
     "url": "https://newscenter.lbl.gov/2020/05/14/seeing-the-universe-through-new-lenses/",
     "category": "science",
     "why": "Found by the Q2 2021 backfill; not opened. A 2020 machine learning astronomy result, for the 2020 backfill. Open the primary paper."
-  },
-  {
-    "title": "New planets identified using AI and NASA data (Fortune)",
-    "date": "2020-08-25",
-    "url": "https://fortune.com/2020/08/25/new-planets-identified-using-a-i-nasa-data/",
-    "category": "science",
-    "why": "Found by the Q2 2021 backfill; not opened. A 2020 machine learning astronomy result, for the 2020 backfill. Open the primary paper. The Warwick release (warwick.ac.uk/newsandevents/pressreleases/fifty_new_planets/) covers the same result."
-  },
-  {
-    "title": "Using very-high-resolution satellite imagery and deep learning to detect and count African elephants (bioRxiv preprint; Remote Sensing in Ecology and Conservation)",
-    "date": null,
-    "url": "https://www.biorxiv.org/content/10.1101/2020.09.09.289231v1.full-text",
-    "category": "nature",
-    "why": "Found by the Q2 2021 backfill; read: CNN F2 0.78 against 0.77 for human labellers in heterogeneous areas, but 0.73 against 0.80 in homogeneous areas (likely mixed). Journal version 2020-12-23 per Oxford ORA (uuid:76b6144f-7008-4244-886f-0e3a7a8afda2); the bioRxiv DOI is from September 2020 but the posting day was not confirmed. For the 2020 backfill."
   },
   {
     "title": "Missouri Department of Social Services: improving benefits access for residents (Google Cloud case study)",
@@ -2121,13 +2100,6 @@
     "why": "Found by the Q4 2020 backfill; not opened. A machine learning model to find lead pipes in Flint: the 2017 arXiv paper is within the June 2017 scope, and The Atlantic (republished by Route Fifty, January 2019) reported a fall in hit rate after the city moved away from it, a likely setback. For the 2017 to 2019 backfill; also see arxiv.org/pdf/1806.10692."
   },
   {
-    "title": "Lead poisoning risk prediction (Carnegie Mellon University news, September 2020)",
-    "date": null,
-    "url": "https://www.cmu.edu/news/stories/archives/2020/september/lead-poisoning-risk.html",
-    "category": "health",
-    "why": "Found by the Q4 2020 backfill; not opened. For the Q3 2020 window."
-  },
-  {
     "title": "Snake species identification from photos against human experts (Frontiers in Artificial Intelligence, 2021-04-20, PMC8093445)",
     "date": "2021-04-20",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8093445",
@@ -2146,14 +2118,7 @@
     "date": "2020-08-31",
     "url": "https://sri.com/publication/education-learning-pubs/when-adaptive-learning-is-effective-learning-comparison-of-an-adaptive-learning-system-to-teacher-led-instruction",
     "category": "education",
-    "why": "Interactive Learning Environments paper; SRI page gives no effect sizes. Take up in the Q3 2020 window and find figures in the abstract."
-  },
-  {
-    "title": "JPL and NHC machine-learning model for hurricane rapid intensification",
-    "date": "2020-08-25",
-    "url": "https://www.jpl.nasa.gov/news/a-machine-learning-assist-to-predicting-hurricane-intensity",
-    "category": "weather",
-    "why": "GRL paper 2020-08-25 on 2009 to 2014 storms; take up in the Q3 2020 window."
+    "why": "Interactive Learning Environments paper, co-authored by Squirrel AI. Neither the SRI page nor the abstract gives effect sizes, only that adaptive learning beat expert teachers; needs figures from the full paper before it qualifies."
   },
   {
     "title": "Google precipitation nowcasting and MetNet",
@@ -2161,5 +2126,75 @@
     "url": "https://research.google/blog/using-machine-learning-to-nowcast-precipitation-in-high-resolution/",
     "category": "weather",
     "why": "Google Research posts from early 2020; confirm dates and figures in the Q1 2020 window."
+  },
+  {
+    "title": "Machine learning can boost the value of wind energy (Google)",
+    "date": null,
+    "url": "https://blog.google/innovation-and-ai/products/machine-learning-can-boost-value-wind-energy/",
+    "category": "energy",
+    "why": "DeepMind wind power forecasting from 2019; for the 2019 backfill. Not opened yet."
+  },
+  {
+    "title": "Microsoft and ICRISAT AI sowing app (Microsoft News India)",
+    "date": "2017-11-07",
+    "url": "https://news.microsoft.com/en-in/features/ai-agriculture-icrisat-upl-india/",
+    "category": "food-water",
+    "why": "Read: 2016 pilot with 175 Andhra Pradesh farmers averaged 30% higher yield; 2017 expansion to over 3,000 farmers with 10% to 30% gains. For the 2017 backfill; check whether the 2016 pilot result was first public before June 2017."
+  },
+  {
+    "title": "Sign-to-speech translation using machine-learning-assisted stretchable sensor arrays (Nature Electronics)",
+    "date": "2020-06-29",
+    "url": "https://www.nature.com/articles/s41928-020-0428-6.pdf",
+    "category": "accessibility",
+    "why": "UCLA and Chongqing wearable sign-to-speech glove; only an up-to 98.63% recognition figure seen. For the Q2 2020 window: find the typical accuracy and any test with signers."
+  },
+  {
+    "title": "Conditions under which college students can be responsive to nudging (EdWorkingPapers)",
+    "date": "2020-06-10",
+    "url": "https://niss.gsu.edu/wp-content/uploads/2022/08/ai20-242-1.pdf",
+    "category": "education",
+    "why": "Read: randomized trial of Georgia State's Pounce AI chatbot (7,580 then 6,076 students); gains on administrative tasks, little on academic supports, no effect on credits or graduation. Likely mixed. For the Q2 2020 window."
+  },
+  {
+    "title": "International evaluation of an AI system for breast cancer screening (Google)",
+    "date": "2020-01-01",
+    "url": "https://deepmind.google/blog/international-evaluation-of-an-ai-system-for-breast-cancer-screening/",
+    "category": "health",
+    "why": "Nature paper; for the Q1 2020 window. Not opened yet."
+  },
+  {
+    "title": "Artificial intelligence yields new antibiotic (MIT News)",
+    "date": null,
+    "url": "https://news.mit.edu/2020/artificial-intelligence-identifies-new-antibiotic-0220",
+    "category": "health",
+    "why": "MIT and Broad antibiotic discovery from early 2020; for the Q1 2020 window. Record only what was measured, not structures."
+  },
+  {
+    "title": "Deep learning cuts costs of building control (PNNL)",
+    "date": "2020-03-23",
+    "url": "https://www.pnnl.gov/news-media/deep-learning-cuts-costs-building-control",
+    "category": "energy",
+    "why": "For the Q1 2020 window. Not opened yet."
+  },
+  {
+    "title": "A Case for Humans-in-the-Loop: Decisions in the Presence of Erroneous Algorithmic Scores (CMU, CHI 2020)",
+    "date": null,
+    "url": "https://ar5iv.labs.arxiv.org/html/2002.08035",
+    "category": "public-services",
+    "why": "Read: Allegheny Family Screening Tool; screen-in of mandatory cases rose from 58% to 71% after deployment, overall rate about 45% throughout. An outside evaluation; for the Q1 2020 window, confirm the arXiv date and check for an earlier Allegheny entry."
+  },
+  {
+    "title": "Hindsight Analysis of the Chicago Food Inspection Forecasting Model (arXiv)",
+    "date": null,
+    "url": "https://arxiv.org/abs/1910.04906",
+    "category": "cities",
+    "why": "Outside evaluation of Chicago's food inspection model, from October 2019; for the 2019 backfill. Not opened yet."
+  },
+  {
+    "title": "Scientists use AI system to translate brain activity into text (TNW)",
+    "date": "2020-03-30",
+    "url": "https://thenextweb.com/news/scientists-use-ai-system-to-translate-brain-activity-into-text",
+    "category": "accessibility",
+    "why": "UCSF brain-to-text decoding; for the Q1 2020 window. Find the primary paper."
   }
 ]

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-weather-1",
@@ -11,6 +11,26 @@
   {
    "id": "bf-2020-weather-2",
    "query": "2020 machine learning hurricane intensity forecast OR tornado warning OR wildfire detection cameras results improved operational October November December 2020",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-weather-3",
+   "query": "2020 AI wildfire OR flood climate adaptation results deployed summer 2020 Google flood forecasting India Bangladesh alerts",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-weather-4",
+   "query": "2020 machine learning seasonal forecast OR monsoon OR lightning OR heat wave prediction improved skill paper July August September 2020",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-weather-5",
+   "query": "2020 AI weather forecasting startup OR national meteorological service machine learning operational post-processing results improved accuracy percent 2020",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-weather-6",
+   "query": "Su Geophysical Research Letters 2020 machine learning rapid intensification hurricane CloudSat MLS inner-core rain rate SHIPS",
    "results": 10
   }
  ],
@@ -45,6 +65,40 @@
    "reason": "Google precipitation nowcasting (January 2020) and MetNet (March 2020); check in the Q1 window.",
    "found_by": [
     "bf-2020-weather-1"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "A big step for flood forecasts in India and Bangladesh (Google)",
+   "url": "https://blog.google/technology/ai/flood-forecasts-india-bangladesh/",
+   "date": "2020-09-01",
+   "outcome": "entry",
+   "entry_id": "2020-09-01-google-flood-alerts-india-bangladesh-expansion",
+   "found_by": [
+    "bf-2020-weather-3"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "A machine learning assist to predicting hurricane intensity (NASA JPL)",
+   "url": "https://www.jpl.nasa.gov/news/a-machine-learning-assist-to-predicting-hurricane-intensity",
+   "date": "2020-08-25",
+   "outcome": "entry",
+   "entry_id": "2020-08-25-jpl-hurricane-rapid-intensification-ml",
+   "found_by": [
+    "lead",
+    "bf-2020-weather-6"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "A Deep Convolutional Neural Network Model for improving WRF Forecasts (arXiv)",
+   "url": "https://arxiv.org/abs/2008.06489v1",
+   "date": "2020-08-14",
+   "outcome": "entry",
+   "entry_id": "2020-08-14-houston-cnn-wrf-correction-korea",
+   "found_by": [
+    "bf-2020-weather-5"
    ],
    "category": "weather"
   }

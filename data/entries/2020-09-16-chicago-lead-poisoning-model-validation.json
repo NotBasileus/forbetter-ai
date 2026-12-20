@@ -1,0 +1,38 @@
+{
+  "id": "2020-09-16-chicago-lead-poisoning-model-validation",
+  "date": "2020-09-16",
+  "added": "2026-12-20",
+  "title": "Model doubled the hit rate in flagging children at risk of lead poisoning: Chicago",
+  "project": "chicago-lead-poisoning-prediction",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Beat a simpler model built for the study; no in-use baseline",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The University of Chicago, Carnegie Mellon University, the Chicago Department of Public Health and the Southern Nevada Health District.",
+  "in_short": "On past records, a machine learning model picked out young Chicago children who went on to have high blood lead levels about twice as often as a simpler statistical model, so home inspections could start before children are harmed.",
+  "impact": "Among the 5% of children ranked highest risk in a 2013 birth cohort, 15.5% went on to have elevated blood lead, against 7.8% for a logistic regression model; overall AUC was 0.69 against 0.64. The gap narrowed to 12.7% against 9.4% in the top 10% and was not significant in the top 20%. Per the JAMA Network Open paper.",
+  "caveats": "Tested on past records from one city, not in an outreach trial. The comparison is a simpler model built by the same team, not the health department's earlier way of choosing homes, so it is rated minor. Outcomes were known for 81.4% of the 6,812 validation children. Carnegie Mellon says the department runs a program based on the model; no results of it are reported. Department staff are authors.",
+  "in_detail": "A prognostic study with temporal validation: a random forest trained on 194,786 children born 2007 to 2012, using blood tests, past lead investigations, building permits and violations, housing and census data, was tested on a 2013 WIC birth cohort followed to the end of 2018. Elevated blood lead was defined as 6 micrograms per decilitre or more. The paper reports higher sensitivity and lower specificity for non-Hispanic Black children.",
+  "sources": [
+    {
+      "title": "Validation of a Machine Learning Model to Predict Childhood Lead Poisoning (JAMA Network Open)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7495240",
+      "kind": "primary"
+    },
+    {
+      "title": "Lead poisoning risk prediction (Carnegie Mellon University news)",
+      "url": "https://www.cmu.edu/news/stories/archives/2020/september/lead-poisoning-risk.html",
+      "kind": "primary"
+    }
+  ]
+}

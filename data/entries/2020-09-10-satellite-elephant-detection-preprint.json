@@ -1,0 +1,32 @@
+{
+  "id": "2020-09-10-satellite-elephant-detection-preprint",
+  "date": "2020-09-10",
+  "added": "2026-12-20",
+  "title": "Satellite AI matched people counting elephants in mixed terrain, not open land: Oxford",
+  "project": "oxford-satellite-elephant-counting",
+  "category": "nature",
+  "regions": [
+    "Africa"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Roughly matched human labellers; worse in open areas",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "The University of Oxford, the University of Bath and the University of Twente.",
+  "in_short": "On satellite photos, a deep learning model spotted elephants about as well as people where the landscape was varied, but did worse than people on open, uniform ground.",
+  "impact": "The model scored an F2 of 0.78 in heterogeneous areas against 0.77 for human labellers, and 0.73 in homogeneous areas against 0.80. Per the bioRxiv preprint.",
+  "caveats": "A preprint by the team that built the model, trained and tested on 11 satellite images from 2014 to 2019. In a separate test on a small area of Kenya's Maasai Mara, F2 fell to 0.57. Satellites can revisit within a day, but no survey has been run with it.",
+  "in_detail": "A convolutional neural network was trained on very high resolution imagery and scored with F2, which weights missed elephants more than false ones, against labels from several human annotators.",
+  "sources": [
+    {
+      "title": "Using very high resolution satellite imagery and deep learning to detect and count African elephants (bioRxiv)",
+      "url": "https://www.biorxiv.org/content/10.1101/2020.09.09.289231v1.full.pdf+html",
+      "kind": "primary"
+    }
+  ]
+}

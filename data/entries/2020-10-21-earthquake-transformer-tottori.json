@@ -1,0 +1,37 @@
+{
+  "id": "2020-10-21-earthquake-transformer-tottori",
+  "date": "2020-10-21",
+  "added": "2026-12-20",
+  "title": "Deep learning found 2.5 times as many quakes as analysts in Japan data: Stanford",
+  "project": "stanford-earthquake-transformer",
+  "category": "science",
+  "regions": [
+    "Japan"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "About 2.5 times the hand-picked catalogue from a third of stations",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Stanford University and Georgia Tech seismologists.",
+  "in_short": "Run over five weeks of past recordings from western Japan, a deep learning model found and located about two and a half times as many earthquakes as experts had picked by hand, using a third of the stations.",
+  "impact": "The model detected and located 21,092 events in five weeks of data from the Tottori region, more than two and a half times the hand-picked count, using 18 of the 57 original stations. Per Stanford, on the Nature Communications paper.",
+  "caveats": "A test on archived data by the team that built the model. The paper appeared in Nature Communications in 2020, possibly before the earliest date confirmed here, Stanford's article of 21 October 2020. Stanford says the work took about 20 minutes against months for experts, an estimate rather than a measured comparison.",
+  "in_detail": "Earthquake Transformer is an attention-based network that detects earthquakes and picks seismic phase arrivals at the same time, building on the earlier PhaseNet and CRED models. It was applied to five weeks of continuous data from the Tottori region, and its events were compared with the analyst-built catalogue.",
+  "sources": [
+    {
+      "title": "AI detects hidden earthquakes (Stanford Doerr School of Sustainability)",
+      "url": "https://sustainability.stanford.edu/news/ai-detects-hidden-earthquakes",
+      "kind": "primary"
+    },
+    {
+      "title": "Earthquake transformer: an attentive deep-learning model for simultaneous earthquake detection and phase picking (Nature Communications)",
+      "url": "https://www.nature.com/articles/s41467-020-17591-w",
+      "kind": "primary"
+    }
+  ]
+}

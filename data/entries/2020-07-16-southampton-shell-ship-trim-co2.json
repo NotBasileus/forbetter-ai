@@ -1,0 +1,33 @@
+{
+  "id": "2020-07-16-southampton-shell-ship-trim-co2",
+  "date": "2020-07-16",
+  "added": "2026-12-20",
+  "title": "Trim-setting model saved fuel on a year-long LNG carrier trial: Southampton and Shell",
+  "project": "shell-jaws-ship-trim-ml",
+  "category": "climate",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Total saving with no share of fuel use or method given",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The University of Southampton with Shell Shipping and Maritime.",
+  "in_short": "A machine learning model that suggests how a ship should sit in the water saved fuel and carbon emissions across a dozen gas carriers over a year, according to the team.",
+  "impact": "Over a 12-month trial on more than a dozen 300-metre LNG carriers, the trial recorded a cumulative saving of 250,000 tonnes of CO2, equal to a fuel saving of $90 million. Per the University of Southampton.",
+  "caveats": "Reported by the university and Shell, which ran the trial. The page does not say how the saving was worked out or what it was compared with, or what share of the fleet's fuel it represents.",
+  "in_detail": "The model replaced an averaging approach in the JAWS app, which reads a ship's draught and trim, by learning from past voyages to predict settings for future ones. It was developed in a doctoral project.",
+  "sources": [
+    {
+      "title": "250,000 tonnes of shipping CO2 emissions saved thanks to machine learning insight (University of Southampton)",
+      "url": "https://www.southampton.ac.uk/news/2020/07/machine-learning-saves-co2.page",
+      "kind": "primary"
+    }
+  ]
+}

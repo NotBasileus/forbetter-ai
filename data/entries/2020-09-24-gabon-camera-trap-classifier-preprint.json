@@ -1,0 +1,39 @@
+{
+  "id": "2020-09-24-gabon-camera-trap-classifier-preprint",
+  "date": "2020-09-24",
+  "added": "2026-12-20",
+  "title": "Camera trap AI labelled photos faster, matching experts on most measures: Stirling",
+  "project": "gabon-camera-trap-species-classifier",
+  "category": "nature",
+  "regions": [
+    "Gabon"
+  ],
+  "org_types": [
+    "university",
+    "public agency",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Labelled at least 8 times faster than people; one occupancy estimate off",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "The University of Stirling, Gabon's Agence Nationale des Parcs Nationaux and Appsilon, with partners in Europe, Africa and the US.",
+  "in_short": "On new photos from Gabon, a machine learning model labelled wildlife camera trap images far faster than people, and gave the same answers as experts on most ecological measures, but not on every species.",
+  "impact": "On 23,868 out-of-sample images from 227 camera stations, top-one accuracy was 77.63% and top-five 94.24%. Labels from the model gave activity patterns matching experts for all four focal species and occupancy matching for three of four. It classified about 4,000 images an hour, against 125 to 500 by hand. Per the bioRxiv preprint.",
+  "caveats": "A preprint by the team that built the model. The earliest date confirmed is the second version, posted 24 September 2020; the first version may be about two weeks earlier. Outcome is mixed because one of four occupancy estimates did not match experts. The journal version appeared in Methods in Ecology and Evolution in 2021.",
+  "in_detail": "A deep learning classifier for 26 Central African forest mammal and bird species or groups was trained on about 300,000 images and tested on stations not used in training. Ecological analyses (species richness, activity and occupancy) were run on machine and expert labels and compared, with uncertain labels discarded at confidence thresholds.",
+  "sources": [
+    {
+      "title": "High performance machine learning models can fully automate labeling of camera trap images for ecological analyses (bioRxiv, version 2)",
+      "url": "https://www.biorxiv.org/content/10.1101/2020.09.12.294538v2.full.pdf+html",
+      "kind": "primary"
+    },
+    {
+      "title": "High performance machine learning models can fully automate labeling of camera trap images for ecological analyses (bioRxiv, version 1)",
+      "url": "https://www.biorxiv.org/content/10.1101/2020.09.12.294538v1.full.pdf",
+      "kind": "primary"
+    }
+  ]
+}

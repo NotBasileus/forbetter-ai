@@ -1,0 +1,39 @@
+{
+  "id": "2020-08-25-jpl-hurricane-rapid-intensification-ml",
+  "date": "2020-08-25",
+  "added": "2026-12-20",
+  "title": "Satellite-fed model forecast hurricane rapid intensification better: NASA JPL",
+  "project": "jpl-rapid-intensification-ml",
+  "category": "weather",
+  "regions": [
+    "United States",
+    "Atlantic Ocean"
+  ],
+  "org_types": [
+    "public agency",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Skill score 12% to 138% above the hurricane center's guidance",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "NASA's Jet Propulsion Laboratory with a researcher from NOAA's National Hurricane Center.",
+  "in_short": "On past Atlantic storms, a machine learning model that adds satellite views of a storm's core caught sudden hurricane strengthening more often than the National Hurricane Center's own guidance.",
+  "impact": "On Atlantic storms from 2009 to 2014, the model's Peirce Skill Score beat the operational rapid intensification consensus by 37%, 12% and 138% for 24-hour intensity jumps of at least 25, 30 and 35 knots. Probability of detection was 40%, 60% and 200% higher, with false alarm ratios 4%, 7% and 6% higher. Per the Geophysical Research Letters paper.",
+  "caveats": "Tested on past storms only; JPL said it would be tried in the 2020 season. False alarms rose slightly alongside the gains. Rated on the smallest gain, 12%.",
+  "in_detail": "The model adds satellite-observed inner-core rain rate, cloud ice and outflow temperature to the predictors the hurricane center already uses, and was trained on 1998 to 2008 storms. It was built with IBM Watson Studio and compared with the operational consensus on the same test storms.",
+  "sources": [
+    {
+      "title": "Applying Satellite Observations of Tropical Cyclone Internal Structures to Rapid Intensification Forecast With Machine Learning (Caltech record of the GRL paper)",
+      "url": "https://authors.library.caltech.edu/105116",
+      "kind": "primary"
+    },
+    {
+      "title": "A machine learning assist to predicting hurricane intensity (NASA JPL)",
+      "url": "https://www.jpl.nasa.gov/news/a-machine-learning-assist-to-predicting-hurricane-intensity",
+      "kind": "primary"
+    }
+  ]
+}

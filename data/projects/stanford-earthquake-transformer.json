@@ -1,0 +1,6 @@
+{
+  "id": "stanford-earthquake-transformer",
+  "name": "Earthquake Transformer",
+  "description": "A Stanford deep learning model that detects earthquakes and picks seismic wave arrivals in continuous recordings.",
+  "status": "active"
+}

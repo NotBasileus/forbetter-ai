@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-cities-1",
@@ -16,6 +16,21 @@
   {
    "id": "bf-2020-cities-3",
    "query": "\"2020\" AI transit OR bus OR parking OR waste collection city results announced reduced percent machine learning December 2020 pilot evaluation",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-cities-4",
+   "query": "2020 city AI traffic signals OR transit OR pothole detection results reduced delay percent summer 2020 deployed",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-cities-5",
+   "query": "2020 AI air quality OR urban heat OR waste sorting city results measured July August September 2020 machine learning deployed",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-cities-6",
+   "query": "2020 city machine learning inspections OR building permits OR rat OR sewer results evaluation 2020 hit rate improved",
    "results": 10
   }
  ],
@@ -83,6 +98,28 @@
    "reason": "No AI named; a reservation app.",
    "found_by": [
     "bf-2020-cities-3"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Adaptive signal control at Maine's busiest intersection (ITS JPO Knowledge Resources)",
+   "url": "https://www.itskrs.its.dot.gov/2020-b01454",
+   "date": "2019-03-18",
+   "outcome": "skipped",
+   "reason": "Surtrac in Portland, Maine: the 20% delay cut is modelled, not measured, and the source dates to 2019.",
+   "found_by": [
+    "bf-2020-cities-4"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Hindsight Analysis of the Chicago Food Inspection Forecasting Model (arXiv)",
+   "url": "https://arxiv.org/abs/1910.04906",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Outside evaluation of Chicago's food inspection model, arXiv from October 2019; for the 2019 backfill.",
+   "found_by": [
+    "bf-2020-cities-6"
    ],
    "category": "cities"
   }

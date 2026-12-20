@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-climate-1",
@@ -17,7 +17,34 @@
    "id": "bf-2020-climate-3",
    "query": "AI wildfire OR forest carbon OR ocean 2020 study machine learning measured emissions avoided OR methane leaks found and fixed oil gas 2020 report",
    "results": 10
+  },
+  {
+   "id": "bf-2020-climate-4",
+   "query": "2020 AI methane OR deforestation detection satellite results alerts acted on percent summer 2020 study published",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-climate-5",
+   "query": "2020 machine learning carbon emissions reduction measured industry OR agriculture results published July August 2020 AI cut emissions",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-climate-6",
+   "query": "2020 AI forest carbon OR satellite emissions monitoring results published September 2020 machine learning measured climate",
+   "results": 10
   }
  ],
- "items": []
+ "items": [
+  {
+   "title": "250,000 tonnes of shipping CO2 emissions saved thanks to machine learning insight (University of Southampton)",
+   "url": "https://www.southampton.ac.uk/news/2020/07/machine-learning-saves-co2.page",
+   "date": "2020-07-16",
+   "outcome": "entry",
+   "entry_id": "2020-07-16-southampton-shell-ship-trim-co2",
+   "found_by": [
+    "lead"
+   ],
+   "category": "climate"
+  }
+ ]
 }

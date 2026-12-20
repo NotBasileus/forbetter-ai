@@ -1,0 +1,39 @@
+{
+  "id": "2020-09-01-google-flood-alerts-india-bangladesh-expansion",
+  "date": "2020-09-01",
+  "added": "2026-12-20",
+  "title": "Flood alerts expanded to 200 million people in India, most recipients acted: Google",
+  "project": "google-flood-hub",
+  "category": "weather",
+  "regions": [
+    "India",
+    "Bangladesh"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Coverage counts and a survey with no comparison group",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Google with India's Central Water Commission and Bangladesh's Water Development Board, with Yale for a survey.",
+  "in_short": "Google's machine learning flood warnings grew to cover more than 200 million people in India and 40 million in Bangladesh, and most people who got a warning before a flood said they took steps to protect themselves.",
+  "impact": "About 30 million notifications had been sent in flood-affected areas. Coverage in India passed 200 million people over more than 250,000 square kilometres, more than 20 times the previous year's. In a survey run with Yale, 65% of people who received a warning before flooding began took action to protect themselves or their assets. Per Google, with coverage figures also reported by TechCrunch.",
+  "caveats": "Figures come from Google. The survey has no comparison with people who got no warning or only government warnings, and the page gives no accuracy figures. A model expected to double lead time is a plan, not a result.",
+  "in_detail": "The update extended Google's AI-based flood alerts to all of India and parts of Bangladesh. Partners named include India's Central Water Commission, Bangladesh's Water Development Board, the Technion, Bar-Ilan University, Yale and, through Google.org, the International Federation of Red Cross and Red Crescent Societies.",
+  "sources": [
+    {
+      "title": "A big step for flood forecasts in India and Bangladesh (Google)",
+      "url": "https://blog.google/technology/ai/flood-forecasts-india-bangladesh/",
+      "kind": "primary"
+    },
+    {
+      "title": "Google's AI-powered flood alerts now cover all of India and parts of Bangladesh (TechCrunch)",
+      "url": "https://techcrunch.com/2020/09/01/googles-ai-powered-flood-alerts-now-cover-all-of-india-and-parts-of-bangladesh",
+      "kind": "independent"
+    }
+  ]
+}

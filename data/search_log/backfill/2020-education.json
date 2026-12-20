@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-education-1",
@@ -17,6 +17,26 @@
    "id": "bf-2020-education-3",
    "query": "2020 automated essay feedback OR AI reading tutor OR speech recognition reading app children study results reading fluency improved",
    "results": 10
+  },
+  {
+   "id": "bf-2020-education-4",
+   "query": "2020 study AI remote learning pandemic students results automated feedback OR intelligent tutoring evaluation published summer 2020 effect size",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-education-5",
+   "query": "2020 machine learning nudges OR text message students college enrollment OR course completion randomized results 2020 working paper AI chatbot advising",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-education-6",
+   "query": "2020 automated scoring OR AI writing feedback OR math app study results students published 2020 randomized Carnegie Learning OR ASSISTments OR Duolingo",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-education-7",
+   "query": "\"When adaptive learning is effective learning\" Squirrel AI Interactive Learning Environments abstract eighth grade mathematics",
+   "results": 10
   }
  ],
  "items": [
@@ -28,6 +48,29 @@
    "reason": "Squirrel AI randomized studies in Interactive Learning Environments; dated in Q3 2020, take up in the Q3 window with figures from the abstract.",
    "found_by": [
     "bf-2020-education-1"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Conditions under which college students can be responsive to nudging (EdWorkingPapers)",
+   "url": "https://niss.gsu.edu/wp-content/uploads/2022/08/ai20-242-1.pdf",
+   "date": "2020-06-10",
+   "outcome": "lead",
+   "reason": "Randomized trial of Georgia State's Pounce chatbot, working paper dated 2020-06-10; likely mixed. For the Q2 2020 window.",
+   "found_by": [
+    "bf-2020-education-5"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "When adaptive learning is effective learning (Interactive Learning Environments)",
+   "url": "https://informahealthcare.com/doi/full/10.1080/10494820.2020.1808794",
+   "date": "2020-08-31",
+   "outcome": "lead",
+   "reason": "Abstract gives no effect sizes, only that adaptive learning beat teachers; a bare assertion until figures are found in the full paper. Co-authored by Squirrel AI.",
+   "found_by": [
+    "lead",
+    "bf-2020-education-7"
    ],
    "category": "education"
   }

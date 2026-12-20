@@ -1,0 +1,37 @@
+{
+  "id": "2020-08-24-warwick-ml-50-kepler-planets",
+  "date": "2020-08-24",
+  "added": "2026-12-20",
+  "title": "Machine learning validated 50 new planets in Kepler data: University of Warwick",
+  "project": "warwick-exoplanet-validation-ml",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Count of planets validated; speed against existing tool not sized",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "University of Warwick astronomers and computer scientists.",
+  "in_short": "Astronomers used machine learning, for the first time, to confirm that 50 candidate signals in old Kepler telescope data are real planets rather than false alarms.",
+  "impact": "50 Kepler candidates were validated as planets, each with under a 1% chance of being a false positive, ranging from Neptune-sized to smaller than Earth. The best classifier reached a mean log-loss of 0.54 in separating confirmed planets from false positives. Per the arXiv preprint and Fortune.",
+  "caveats": "Reported by the team that built the method, on archival data. The authors say the models can validate thousands of candidates in seconds, but give no timing against the standard tool, vespa. Where the models and vespa disagreed on other candidates, the abstract gives no count. Fortune reports the paper was published in Monthly Notices of the Royal Astronomical Society.",
+  "in_detail": "Several classifiers, led by a Gaussian process classifier, were trained on Kepler threshold crossing events to output calibrated probabilities that a candidate is a planet. The 50 new validations were cross-checked against vespa with updated stellar parameters. Validation, rather than follow-up observation, accounts for over 30% of known exoplanets.",
+  "sources": [
+    {
+      "title": "Exoplanet Validation with Machine Learning: 50 new validated Kepler planets (arXiv)",
+      "url": "https://arxiv.org/abs/2008.10516v1",
+      "kind": "primary"
+    },
+    {
+      "title": "New planets identified using AI and NASA data (Fortune)",
+      "url": "https://fortune.com/2020/08/25/new-planets-identified-using-a-i-nasa-data/",
+      "kind": "independent"
+    }
+  ]
+}

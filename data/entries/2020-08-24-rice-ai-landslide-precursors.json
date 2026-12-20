@@ -1,0 +1,32 @@
+{
+  "id": "2020-08-24-rice-ai-landslide-precursors",
+  "date": "2020-08-24",
+  "added": "2026-12-20",
+  "title": "Deep learning found tremors hours before a Greenland landslide, in hindsight: Rice",
+  "project": "rice-seismic-clustering-landslide",
+  "category": "science",
+  "regions": [
+    "Greenland"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Hindsight detection with no measured comparison to other methods",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Rice University with the University of Grenoble-Alpes and partners.",
+  "in_short": "Looking back at seismic records, a deep learning method found weak repeating tremors that began about nine hours before a 2017 landslide that set off a deadly tsunami in Greenland.",
+  "impact": "The method picked out repetitive seismic signals starting about nine hours before the 17 June 2017 Nuugaatsiaq landslide, growing stronger until it failed. Per Rice University, on the Nature Communications paper.",
+  "caveats": "One past event, analysed in hindsight; no warning was issued and no false alarm rate is given. An earlier study without AI also examined precursors to this landslide; Rice says the signals were not visible in the raw records, but no side-by-side figures are given.",
+  "in_detail": "A deep learning method grouped weak, repeating seismic signals in continuous records, picking out patterns Rice says were not visible in the raw data. The landslide released up to 51 million cubic metres of material; the tsunami killed four people.",
+  "sources": [
+    {
+      "title": "Small quake clusters can't hide from AI (Rice University)",
+      "url": "https://news.rice.edu/news/2020/small-quake-clusters-cant-hide-ai",
+      "kind": "primary"
+    }
+  ]
+}

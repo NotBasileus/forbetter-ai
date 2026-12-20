@@ -1,0 +1,6 @@
+{
+  "id": "jpl-rapid-intensification-ml",
+  "name": "JPL hurricane rapid intensification model",
+  "description": "An experimental NASA JPL machine learning model that uses satellite views of a storm's core to forecast rapid hurricane intensification.",
+  "status": "active"
+}

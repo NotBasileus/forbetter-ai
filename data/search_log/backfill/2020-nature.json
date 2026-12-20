@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-nature-1",
@@ -16,6 +16,36 @@
   {
    "id": "bf-2020-nature-3",
    "query": "machine learning species identification 2020 study iNaturalist OR eBird OR Wildlife Insights launch results accuracy images processed December 2020",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-nature-4",
+   "query": "2020 AI wildlife poaching OR species monitoring OR ocean conservation results deployed July September 2020 detected measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-nature-5",
+   "query": "2020 iNaturalist OR eBird OR bioacoustics AI species identification results new species records study July August September 2020",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-nature-6",
+   "query": "2020 AI whale OR coral reef OR illegal fishing detection results Global Fishing Watch OR Wildbook study July September 2020",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-nature-7",
+   "query": "Park Science Advances July 2020 illuminating dark fishing fleets North Korea satellite machine learning 900 vessels squid",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-nature-8",
+   "query": "Duporge \"Using very high resolution satellite imagery and deep learning to detect and count African elephants\" bioRxiv September 2020",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-nature-9",
+   "query": "\"High performance machine learning models can fully automate labeling of camera trap images for ecological analyses\" bioRxiv posted September 2020",
    "results": 10
   }
  ],
@@ -53,6 +83,54 @@
     "bf-2020-nature-3"
    ],
    "category": "health"
+  },
+  {
+   "title": "Report Exposes Rampant Illegal Fishing in North Korean Waters (Global Fishing Watch)",
+   "url": "https://globalfishingwatch.org/press-release/illegal-fishing-north-korea/",
+   "date": "2020-07-22",
+   "outcome": "entry",
+   "entry_id": "2020-07-22-gfw-north-korea-dark-fleets",
+   "found_by": [
+    "bf-2020-nature-6",
+    "bf-2020-nature-7"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Using very high resolution satellite imagery and deep learning to detect and count African elephants (bioRxiv)",
+   "url": "https://www.biorxiv.org/content/10.1101/2020.09.09.289231v1.full.pdf+html",
+   "date": "2020-09-10",
+   "outcome": "entry",
+   "entry_id": "2020-09-10-satellite-elephant-detection-preprint",
+   "found_by": [
+    "lead",
+    "bf-2020-nature-8"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Using very high resolution satellite imagery and deep learning to detect and count African elephants (Oxford University Research Archive)",
+   "url": "https://ora.ox.ac.uk/objects/uuid:76b6144f-7008-4244-886f-0e3a7a8afda2",
+   "date": "2020-12-23",
+   "outcome": "entry",
+   "entry_id": "2020-12-23-satellite-elephant-detection-journal",
+   "found_by": [
+    "lead",
+    "bf-2020-nature-8"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "High performance machine learning models can fully automate labeling of camera trap images (bioRxiv)",
+   "url": "https://www.biorxiv.org/content/10.1101/2020.09.12.294538v2.full.pdf+html",
+   "date": "2020-09-24",
+   "outcome": "entry",
+   "entry_id": "2020-09-24-gabon-camera-trap-classifier-preprint",
+   "found_by": [
+    "lead",
+    "bf-2020-nature-9"
+   ],
+   "category": "nature"
   }
  ]
 }

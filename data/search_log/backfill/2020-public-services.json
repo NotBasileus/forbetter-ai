@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-public-services-1",
@@ -17,6 +17,21 @@
    "id": "bf-2020-public-services-3",
    "query": "2020 machine learning fraud detection OR inspections targeting government agency evaluation results hit rate improved restaurant OR building OR tax audit",
    "results": 10
+  },
+  {
+   "id": "bf-2020-public-services-4",
+   "query": "2020 COVID-19 chatbot government OR health agency results questions answered calls diverted July August 2020 evaluation",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-public-services-5",
+   "query": "2020 AI public benefits fraud OR unemployment claims processing state agency results backlog cleared machine learning summer 2020",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-public-services-6",
+   "query": "2020 machine learning court OR immigration OR social services caseworkers tool evaluation results Allegheny OR Estonia OR UK 2020 published",
+   "results": 10
   }
  ],
  "items": [
@@ -28,6 +43,39 @@
    "entry_id": "2020-10-09-california-courts-voice-to-text-test",
    "found_by": [
     "lead"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "VA found a fast solution to its growing call center wait-time problem (Federal News Network)",
+   "url": "https://federalnewsnetwork.com/ask-the-cio/2020/09/va-found-a-fast-solution-to-its-growing-call-center-wait-time-problem/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Chatbot session counts only, and the source does not say it uses AI.",
+   "found_by": [
+    "bf-2020-public-services-4"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Wisconsin clears UI backlog with cloud-based AI (Route Fifty)",
+   "url": "https://route-fifty.com/infrastructure/2021/08/wisconsin-clears-ui-backlog-with-cloud-based-ai/316238",
+   "date": "2020-10-19",
+   "outcome": "skipped",
+   "reason": "Backlog cleared alongside 1,300 added staff; the AI is one part and its share is not separated, so the result is not the AI's.",
+   "found_by": [
+    "bf-2020-public-services-5"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "A Case for Humans-in-the-Loop: Decisions in the Presence of Erroneous Algorithmic Scores (arXiv)",
+   "url": "https://ar5iv.labs.arxiv.org/html/2002.08035",
+   "date": null,
+   "outcome": "lead",
+   "reason": "CMU study of Allegheny Family Screening Tool decisions, CHI 2020; for the Q1 2020 window, confirm the date.",
+   "found_by": [
+    "bf-2020-public-services-6"
    ],
    "category": "public-services"
   }

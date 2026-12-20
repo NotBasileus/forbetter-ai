@@ -1,0 +1,37 @@
+{
+  "id": "2020-07-08-liverpool-mobile-robot-chemist",
+  "date": "2020-07-08",
+  "added": "2026-12-20",
+  "title": "Robot chemist ran 688 experiments in 8 days, finding a better catalyst: Liverpool",
+  "project": "liverpool-mobile-robot-chemist",
+  "category": "science",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Catalyst six times as active as its starting mix; human time not measured",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "University of Liverpool chemists at the Materials Innovation Factory.",
+  "in_short": "In the lab, a mobile robot guided by a search algorithm ran hundreds of chemistry experiments on its own over a week and found a catalyst six times as active as the one it started from.",
+  "impact": "Over 8 days the robot ran 688 experiments, working 172 of 192 hours, and found a photocatalyst six times more active than the starting formulation, with no extra guidance from the team. Per the University of Liverpool and Times Higher Education, on the Nature paper.",
+  "caveats": "One lab demonstration. The researchers say a person would have needed several months and that the robot works about 1,000 times faster, but these are estimates, not a measured comparison. Rated on the catalyst gain against its own starting point, not against what human chemists would have found.",
+  "in_detail": "The robot uses laser scanning and touch feedback to move between ordinary lab instruments, weighing solids, dispensing liquids and running and analysing reactions. A search algorithm chose each next experiment from a 10-dimensional space of more than 98 million candidates, based on earlier outcomes.",
+  "sources": [
+    {
+      "title": "Experiment too big? Hire a mobile robot scientist (University of Liverpool)",
+      "url": "https://news.liverpool.ac.uk/2020/07/08/experiment-too-big-hire-a-mobile-robot-scientist/",
+      "kind": "primary"
+    },
+    {
+      "title": "Robot scientist works 1,000 times faster than human researchers (Times Higher Education)",
+      "url": "https://timeshighereducation.com/news/robot-scientist-works-1000-times-faster-human-researchers",
+      "kind": "independent"
+    }
+  ]
+}

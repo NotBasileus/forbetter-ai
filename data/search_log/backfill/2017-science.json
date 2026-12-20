@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2017-10-01 to 2017-12-31",
+ "searches": [
+  {
+   "id": "bf-2017-science-1",
+   "query": "Google AI Kepler-90i eighth planet neural network December 2017 Shallue Vanderburg results",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-science-2",
+   "query": "AI discovery science 2017 machine learning new materials OR particle physics OR mathematics results published late 2017",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-science-3",
+   "query": "2017 neural network gravitational waves OR galaxies OR particle physics faster analysis results published October December 2017",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "NASA JPL news release on the AI discovery of an eighth planet around Kepler-90 (December 2017)",
+   "url": "https://www.jpl.nasa.gov/news/artificial-intelligence-nasa-data-used-to-discover-eighth-planet-circling-distant-star/",
+   "date": "2017-12-14",
+   "outcome": "entry",
+   "entry_id": "2017-12-14-google-astronet-kepler-90i",
+   "found_by": [
+    "bf-2017-science-1"
+   ],
+   "category": "science"
+  }
+ ]
+}

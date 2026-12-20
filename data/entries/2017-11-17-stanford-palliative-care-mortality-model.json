@@ -1,0 +1,38 @@
+{
+  "id": "2017-11-17-stanford-palliative-care-mortality-model",
+  "date": "2017-11-17",
+  "added": "2026-12-20",
+  "title": "Health record model flagged patients for palliative care on past data: Stanford",
+  "project": "stanford-palliative-care-deep-learning",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy given with no numeric comparison to existing tools",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Stanford University researchers, including Andrew Ng, with Stanford's palliative care team.",
+  "in_short": "On past hospital records, a deep learning model picked out patients likely to die within a year who might benefit from palliative care. Palliative care staff agreed that all 50 flagged patients they reviewed were suitable for referral.",
+  "impact": "The arXiv preprint reports that on a test set of 22,134 patients, the model reached an AUROC of 0.93 for death in the next 3 to 12 months. At 90% precision it caught 34% of such deaths. Palliative care staff reviewed 50 high-confidence patients and judged all 50 appropriate for referral.",
+  "caveats": "Results are on past records from one academic medical center; a pilot was under way but had no outcome data. Older tools are discussed but not compared numerically. At high precision the model misses most patients who will die. The chart review covered 50 patients.",
+  "in_detail": "The model uses electronic record data, such as diagnoses, medications and days in hospital, to predict death from any cause within 3 to 12 months as a stand-in for palliative care need. It also produces a short report of the factors behind each prediction for clinicians.",
+  "sources": [
+    {
+      "title": "Improving Palliative Care with Deep Learning (arXiv)",
+      "url": "https://arxiv.org/abs/1711.06402v1",
+      "kind": "primary"
+    },
+    {
+      "title": "MIT Technology Review article on the Stanford palliative care algorithm (November 2017)",
+      "url": "https://www.technologyreview.com/2017/11/28/3815/a-new-algorithm-identifies-candidates-for-palliative-care-by-predicting-when-patients-will/",
+      "kind": "independent"
+    }
+  ]
+}

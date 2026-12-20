@@ -1,0 +1,43 @@
+{
+  "id": "2017-12-12-georgia-state-pounce-aera-open-trial",
+  "date": "2017-12-12",
+  "added": "2026-12-20",
+  "title": "Peer review confirmed chatbot cut summer melt about a fifth: Georgia State Pounce",
+  "project": "georgia-state-pounce-chatbot",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result first reported in March 2017",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Georgia State University and AdmitHub; study by Lindsay Page and Hunter Gehlbach.",
+  "in_short": "A randomized trial of a texting chatbot that nudged admitted students through enrollment tasks was published after peer review, confirming that students who had committed to the university were more likely to start on time.",
+  "impact": "The AERA Open paper reports a randomized trial with 7,489 students admitted to Georgia State for fall 2016, split into 3,745 treatment and 3,744 control students. Committed students offered the chatbot were 3.3 percentage points more likely to enroll on time, which the authors equate to a 21% reduction in summer melt. Students not committed to Georgia State showed essentially no effect.",
+  "caveats": "The result was first reported in March 2017, before this site's coverage, as a 21.4% lower melt rate and 3.9% higher enrollment; the published figures are slightly lower. One university and one cohort. The effect held only for students already committed to Georgia State. The paper says effects were similar to earlier staff-led outreach, with less staff burden.",
+  "in_detail": "Students were stratified by commitment status before random assignment. The chatbot sent reminders about outstanding tasks such as transcripts and financial aid, and answered most questions automatically, passing a small share to counselors, per Brookings. The authors compare its effect with earlier counselor-led summer outreach and note far lower staff effort.",
+  "sources": [
+    {
+      "title": "How an Artificially Intelligent Virtual Assistant Helps Students Navigate the Road to College (AERA Open)",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/2332858417749220",
+      "kind": "primary"
+    },
+    {
+      "title": "Brookings article on the Georgia State Pounce trial (September 2018)",
+      "url": "https://www.brookings.edu/articles/freezing-summer-melt-in-its-tracks-increasing-college-enrollment-with-ai/",
+      "kind": "independent"
+    },
+    {
+      "title": "Using AI Chatbots to Freeze Summer Melt in Higher Ed (Campus Technology)",
+      "url": "https://campustechnology.com/articles/2017/03/07/using-ai-chatbots-to-freeze-summer-melt-in-higher-ed.aspx",
+      "kind": "independent"
+    }
+  ]
+}

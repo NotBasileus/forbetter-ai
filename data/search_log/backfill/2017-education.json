@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2017-10-01 to 2017-12-31",
+ "searches": [
+  {
+   "id": "bf-2017-education-1",
+   "query": "students learning AI tutor OR chatbot study results 2017 college enrollment OR grades machine learning",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-education-2",
+   "query": "AI teaching assistant OR adaptive learning 2017 study results students university Jill Watson OR intelligent tutor",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-education-3",
+   "query": "AI helped children learn reading OR math 2017 results school pilot study machine learning",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "How an Artificially Intelligent Virtual Assistant Helps Students Navigate the Road to College (AERA Open)",
+   "url": "https://journals.sagepub.com/doi/full/10.1177/2332858417749220",
+   "date": "2017-12-12",
+   "outcome": "entry",
+   "entry_id": "2017-12-12-georgia-state-pounce-aera-open-trial",
+   "found_by": [
+    "lead",
+    "bf-2017-education-1"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Jill Watson, Round Three (Georgia Tech)",
+   "url": "https://www.news.gatech.edu/2017/01/09/jill-watson-round-three",
+   "date": "2017-01-09",
+   "outcome": "skipped",
+   "reason": "January 2017, before the site's June 12, 2017 start.",
+   "found_by": [
+    "bf-2017-education-2"
+   ],
+   "category": "education"
+  }
+ ]
+}

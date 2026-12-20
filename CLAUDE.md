@@ -11,7 +11,7 @@ Most coverage of AI focuses on harms. This site exists to record the measurable 
 | `data/entries/*.json` | One file per entry. The site is built from these. |
 | `data/projects/*.json` | One small record per project: name, one-line description, status. Every entry belongs to a project. |
 | `data/taxonomy.json` | Categories, rating scales, outcomes, project statuses and organization types. The single source of truth for allowed values. |
-| `data/backfill.json` | The year-by-category checklist for adding past results (June 2017 onward). |
+| `data/backfill.json` | The year-by-category checklist for adding past results (June 12, 2017 onward). |
 | `data/leads.json` | Qualifying results a run found but could not finish writing; the next run works through them first. Not published. |
 | `data/search.json` | The nightly search plan: queries by category, the sites to search, deep-dive and language rotations. Each search has a stable id. Not published. |
 | `data/search_log/` | One file per night: which searches ran, and every result considered with what became of it. The only record of what was left out. Not published. |
@@ -219,7 +219,7 @@ One category per entry, by where the benefit lands. Drug discovery goes to Healt
 
 ## Past results (backfill)
 
-The site covers results from June 2017 onward, when "Attention Is All You Need" introduced the transformer design behind most of today's AI. Past results are added by the backfill run (`prompts/backfill.md`), working through `data/backfill.json` newest year first. Past results meet the same bar as new ones (see What qualifies). A regulatory clearance qualifies only with a reported result, like anything else. Rate each past entry as things stood on its `date`; later progress goes in later entries on the same project (see Dates and status changes).
+The site covers results from June 12, 2017 onward, the day "Attention Is All You Need" was posted, introducing the transformer design behind most of today's AI. Past results are added by the backfill run (`prompts/backfill.md`), working through `data/backfill.json` newest year first. Past results meet the same bar as new ones (see What qualifies). A regulatory clearance qualifies only with a reported result, like anything else. Rate each past entry as things stood on its `date`; later progress goes in later entries on the same project (see Dates and status changes).
 
 The RSS feed only carries entries whose `date` is within 60 days of their `added` date, so past results never flood subscribers.
 

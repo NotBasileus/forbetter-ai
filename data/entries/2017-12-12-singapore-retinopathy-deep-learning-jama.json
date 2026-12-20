@@ -1,0 +1,39 @@
+{
+  "id": "2017-12-12-singapore-retinopathy-deep-learning-jama",
+  "date": "2017-12-12",
+  "added": "2026-12-20",
+  "title": "Eye screening AI held up across ten multiethnic groups: Singapore National Eye Centre",
+  "project": "singapore-selena-retinopathy-ai",
+  "category": "health",
+  "regions": [
+    "Singapore",
+    "Global"
+  ],
+  "org_types": [
+    "hospital",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "High accuracy, but no sized comparison with human graders on the pages opened",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The Singapore National Eye Centre and colleagues.",
+  "in_short": "On past retinal photos from Singapore and ten other groups of people with diabetes of different ethnicities, an AI system spotted diabetic eye disease needing referral with accuracy close to trained graders.",
+  "impact": "In the JAMA study, using 494,661 retinal images, the system detected referable diabetic retinopathy with an AUC of 0.936, 90.5% sensitivity and 91.6% specificity. For vision-threatening disease the AUC was 0.958, with 100% sensitivity and 91.1% specificity.",
+  "caveats": "Tested on past images, not in a screening program; the authors said clinical use needed more study. The pages opened do not give the graders' own accuracy, so the gap with people cannot be sized. Several authors hold patents on the system.",
+  "in_detail": "The system was developed on Singapore screening images and validated on 10 external multiethnic cohorts, with professional graders as the reference standard. Beyond diabetic retinopathy, it was also tested on related eye diseases.",
+  "sources": [
+    {
+      "title": "Development and Validation of a Deep Learning System for Diabetic Retinopathy and Related Eye Diseases Using Retinal Images From Multiethnic Populations With Diabetes (JAMA)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5820739",
+      "kind": "primary"
+    },
+    {
+      "title": "Artificial intelligence promising for CA, retinopathy diagnoses (Medical Xpress)",
+      "url": "https://medicalxpress.com/news/2017-12-artificial-intelligence-ca-retinopathy.amp",
+      "kind": "independent"
+    }
+  ]
+}

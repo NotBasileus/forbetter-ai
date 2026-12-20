@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2017-10-01 to 2017-12-31",
+ "searches": [
+  {
+   "id": "bf-2017-energy-1",
+   "query": "AI reduced energy use building OR grid OR data center results reported late 2017 machine learning percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-energy-2",
+   "query": "AI lowered electricity bills OR cut power use homes OR factories 2017 results utility pilot",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-energy-3",
+   "query": "wind OR solar forecasting machine learning grid operator 2017 results accuracy improvement",
+   "results": 10
+  }
+ ],
+ "items": []
+}

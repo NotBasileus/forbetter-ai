@@ -1015,13 +1015,6 @@
     "why": "Found by the Q3 2023 backfill; not opened."
   },
   {
-    "title": "AI in agriculture with ICRISAT and UPL (Microsoft India)",
-    "date": null,
-    "url": "https://news.microsoft.com/en-in/features/ai-agriculture-icrisat-upl-india/",
-    "category": "food-water",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
     "title": "AI and drone-driven precise pest control (IJCAI AI4Good 2024)",
     "date": null,
     "url": "https://ijcai.org/proceedings_aai4g/2024/5",
@@ -2366,13 +2359,6 @@
     "why": "Interactive Learning Environments paper, co-authored by Squirrel AI. Neither the SRI page nor the abstract gives effect sizes, only that adaptive learning beat expert teachers; needs figures from the full paper before it qualifies."
   },
   {
-    "title": "Microsoft and ICRISAT AI sowing app (Microsoft News India)",
-    "date": "2017-11-07",
-    "url": "https://news.microsoft.com/en-in/features/ai-agriculture-icrisat-upl-india/",
-    "category": "food-water",
-    "why": "Read: 2016 pilot with 175 Andhra Pradesh farmers averaged 30% higher yield; 2017 expansion to over 3,000 farmers with 10% to 30% gains. For the 2017 backfill; check whether the 2016 pilot result was first public before June 2017."
-  },
-  {
     "title": "Machine learning for early detection of sepsis: an internal and temporal validation study (JAMIA Open, Duke)",
     "date": null,
     "url": "https://scholars.duke.edu/publication/1436601",
@@ -2399,13 +2385,6 @@
     "url": "https://ies.ed.gov/use-work/resource-library/report/descriptive-study/identifying-students-risk-using-prior-performance-versus-machine-learning-algorithm",
     "category": "education",
     "why": "Independent comparison of a machine-learning risk flag with prior performance. Dated 2021; check whether it is already covered."
-  },
-  {
-    "title": "Using Data Science in Policy (Behavioural Insights Team)",
-    "date": "2017-12-14",
-    "url": "https://www.bi.team/?p=5629",
-    "category": "public-services",
-    "why": "December 2017 report: a model found 95% of inadequate GP practices by inspecting one in five, against 30% for the regulator's system; school and social work referral models too. For the 2017 backfill."
   },
   {
     "title": "Machine learning helps flag issues with police forces sooner (GOV.UK case study)",
@@ -2443,13 +2422,6 @@
     "why": "Found by the Q4 2018 backfill; undated, apparently early April 2018. Chainsaw-sound detection led to two arrests in Tambopata, Peru. For Q2 2018: confirm the date and look for a dated primary source. Q2 2018 backfill: still no dated primary source found; check Rainforest Connection's own 2018 posts."
   },
   {
-    "title": "Freezing summer melt in its tracks: increasing college enrollment with AI (Brookings)",
-    "date": "2017-03",
-    "url": "https://www.brookings.edu/articles/freezing-summer-melt-in-its-tracks-increasing-college-enrollment-with-ai/",
-    "category": "education",
-    "why": "Georgia State Pounce chatbot randomized trial. For the 2017 backfill: the result was first reported March 2017, before the site start; check whether a later peer-reviewed paper or new result falls after June 2017."
-  },
-  {
     "title": "Giannini et al. on Penn's machine learning sepsis early warning system (Critical Care Medicine, 2019)",
     "date": "2019",
     "url": "https://maguire-lab.github.io/health_data_science_research_2026/static_files/literature/giannini_sepsis_prediction.pdf",
@@ -2469,5 +2441,12 @@
     "url": "https://research.facebook.com/blog/2018/4/designing-a-face-recognition-application-for-people-with-visual-impairments/",
     "category": "accessibility",
     "why": "Found by the Q1 2018 backfill; not opened. Check whether it reports a study with blind or low-vision users and figures."
+  },
+  {
+    "title": "JAMA CAMELYON16 study of deep learning for breast cancer lymph node metastases (Ehteshami Bejnordi et al., December 2017), via Medical Xpress",
+    "date": "2017-12-12",
+    "url": "https://medicalxpress.com/news/2017-12-artificial-intelligence-ca-retinopathy.amp",
+    "category": "health",
+    "why": "Found by the Q4 2017 backfill. Challenge comparing 32 algorithms with pathologists; Medical Xpress gives only an AUC range (0.556 to 0.994). Open the JAMA abstract for the pathologist comparison before entering."
   }
 ]

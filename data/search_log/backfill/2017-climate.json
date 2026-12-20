@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2017-10-01 to 2017-12-31",
+ "searches": [
+  {
+   "id": "bf-2017-climate-1",
+   "query": "machine learning climate OR deforestation OR emissions satellite results 2017 published study October November December",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-climate-2",
+   "query": "AI helped cut emissions OR track carbon 2017 machine learning results reported",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-climate-3",
+   "query": "machine learning forest loss OR land use climate mapping 2017 study results accuracy satellite published",
+   "results": 10
+  }
+ ],
+ "items": []
+}

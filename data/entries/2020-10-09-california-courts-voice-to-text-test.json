@@ -1,0 +1,32 @@
+{
+  "id": "2020-10-09-california-courts-voice-to-text-test",
+  "date": "2020-10-09",
+  "added": "2026-12-20",
+  "title": "Court test found three of four AI translation tools usable, one failing: California",
+  "project": "california-courts-voice-to-text",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Vendor scores on a 0-5 scale with no human baseline",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "The Judicial Council of California's Information Technology Advisory Committee, testing services from Amazon, Google, IBM and Microsoft.",
+  "in_short": "California's court system tested AI speech-to-text and translation tools to help Spanish speakers at court counters. Three of the four tools scored reasonably well in testing, but one translated very poorly, and none was judged ready for hearings.",
+  "impact": "On a 0 to 5 scale, average transcription scores were 3.8 for Amazon and Google, 3.6 for IBM and 3.5 for Microsoft. Translation scores were 4.0 for Google, 3.6 for Amazon, 3.5 for Microsoft and 0.5 for IBM. Per the Judicial Council's report.",
+  "caveats": "A proof-of-concept test with court scripts, not a pilot with members of the public. Testers were workstream members, and the report notes some may lack translation experience. There was no comparison with human interpreters. The report says the technology was not yet accurate enough for hearings or trials, and recommends a counter pilot.",
+  "in_detail": "The workstream ran English-to-Spanish transcription and translation through each vendor's API on a test site, using scripts from the Superior Court of Orange County, and scored outputs across 34 to 114 trials per vendor and task. The report sets this against interpreter costs of $0.99 to $1.99 a minute.",
+  "sources": [
+    {
+      "title": "Voice-to-text language services outside the courtroom (Judicial Council of California)",
+      "url": "https://courts.ca.gov/system/files/file/voice-text-report.pdf",
+      "kind": "primary"
+    }
+  ]
+}

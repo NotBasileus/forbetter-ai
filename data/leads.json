@@ -1719,7 +1719,7 @@
     "date": "2020-04-01",
     "url": "https://www.itskrs.its.dot.gov/2022-b01642",
     "category": "safety",
-    "why": "Found by the Q4 2022 backfill; read: summary of an RTC Southern Nevada report dated 2020-04-01, with 20% more crashes found, response 9 to 10 minutes faster and primary crashes down 17% on an I-15 pilot. Waycare is on the site from 2021; this is the earlier result, for the 2020 backfill. Open the Roads & Bridges source."
+    "why": "Found by the Q4 2022 backfill; read: summary of an RTC Southern Nevada report dated 2020-04-01, with 20% more crashes found, response 9 to 10 minutes faster and primary crashes down 17% on an I-15 pilot. Waycare is on the site from 2021; this is the earlier result, for the 2020 backfill. Open the Roads & Bridges source. Q4 2020 run: USDOT ITS entry 2020-B01507 (itskrs.its.dot.gov/node/209172) dates the 17% primary-crash fall on I-15 and 12-minute-faster detection to an AASHTO Journal article of 2019-10-18, so the first Waycare result is a 2019 result: handle it in the 2019 backfill, then link the RTC report and the 2021 entry."
   },
   {
     "title": "How Moncton is using AI for bilingual communications (Bloomberg Cities)",
@@ -1727,13 +1727,6 @@
     "url": "https://bloombergcities.jhu.edu/program/city-data-alliance/impact-stories/moncton",
     "category": "public-services",
     "why": "Found by the Q4 2022 backfill; read: Moncton's AI drafts English and French replies to residents, with translation quality up from 88.7% to 92.1% over the untuned model. No date or time figures; find a dated source."
-  },
-  {
-    "title": "Voice-to-text language services outside the courtroom (Judicial Council of California)",
-    "date": "2020-10-09",
-    "url": "https://courts.ca.gov/system/files/file/voice-text-report.pdf",
-    "category": "public-services",
-    "why": "Found by the Q4 2022 backfill; read: court workstream scored AWS, Google, IBM and Microsoft transcription and translation for Spanish speakers at filing counters on a 0 to 5 scale, with no baseline. For the 2020 backfill; check it clears the bar."
   },
   {
     "title": "CottonAce Kharif 2021 field report (Wadhwani AI)",
@@ -2112,5 +2105,61 @@
     "url": "https://arxiv.org/pdf/2611.07072",
     "category": "education",
     "why": "Found by the Q1 2021 backfill; read: four-arm RCT with 1,030 volunteer tutors and 7,443 learners in SAT bootcamps (April to May 2024); GPT-4 Turbo feedback raised eliciting about 8%, uptake about 9% and learner reasoning about 15%, with no change in balance of talk and null learner attendance and test outcomes. Likely mixed. Confirm the arXiv submission date (November 2026) and check whether the nightly run has it."
+  },
+  {
+    "title": "Auto-captions often fall short on Zoom, Facebook and others (Consumer Reports, with Northeastern University and Pomona College)",
+    "date": null,
+    "url": "https://www.consumerreports.org/disability-rights/auto-captions-often-fall-short-on-zoom-facebook-and-others-a9742392879",
+    "category": "accessibility",
+    "why": "Found by the Q4 2020 backfill; read: about 850 TED Talks run through seven platforms' auto-captions; some got about 1 in 10 words wrong, Zoom ranged from 2 errors per 100 words to nearly 1 in 3; non-native speakers averaged 10 errors per 100 words against 7. Likely mixed (independent). The page is undated; find the date (likely 2021) and the peer-reviewed paper."
+  },
+  {
+    "title": "Flint lead service line prediction (University of Michigan): arXiv 1707.01591 (2017), later results, and the 2019 Atlantic report that the city stopped using the model",
+    "date": null,
+    "url": "https://www.route-fifty.com/health-human-services/2019/01/artificial-intelligence-lead-flint/153911/",
+    "category": "food-water",
+    "why": "Found by the Q4 2020 backfill; not opened. A machine learning model to find lead pipes in Flint: the 2017 arXiv paper is within the June 2017 scope, and The Atlantic (republished by Route Fifty, January 2019) reported a fall in hit rate after the city moved away from it, a likely setback. For the 2017 to 2019 backfill; also see arxiv.org/pdf/1806.10692."
+  },
+  {
+    "title": "Lead poisoning risk prediction (Carnegie Mellon University news, September 2020)",
+    "date": null,
+    "url": "https://www.cmu.edu/news/stories/archives/2020/september/lead-poisoning-risk.html",
+    "category": "health",
+    "why": "Found by the Q4 2020 backfill; not opened. For the Q3 2020 window."
+  },
+  {
+    "title": "Snake species identification from photos against human experts (Frontiers in Artificial Intelligence, 2021-04-20, PMC8093445)",
+    "date": "2021-04-20",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8093445",
+    "category": "health",
+    "why": "Found by the Q4 2020 backfill; read: EfficientNet model for 45 snake species, 84-87% accuracy on two large test sets and 72-73% on a hard set, where human experts scored higher (F1 0.76 against 0.53 across 45 classes). Aimed at snakebite care. Likely mixed, early, peer-reviewed. Check for an earlier preprint (AICrowd challenge) before adding."
+  },
+  {
+    "title": "CIAT machine-learning guidance raises Colombian maize yields",
+    "date": "2019-10-15",
+    "url": "https://www.sciencedaily.com/releases/2019/10/191015164654.htm",
+    "category": "food-water",
+    "why": "Global Food Security study with CIAT and FENALCE; ScienceDaily dates it 2019-10-15. Take up in the 2019 backfill; confirm figures on the paper or release."
+  },
+  {
+    "title": "Squirrel AI adaptive learning randomized studies (SRI)",
+    "date": "2020-08-31",
+    "url": "https://sri.com/publication/education-learning-pubs/when-adaptive-learning-is-effective-learning-comparison-of-an-adaptive-learning-system-to-teacher-led-instruction",
+    "category": "education",
+    "why": "Interactive Learning Environments paper; SRI page gives no effect sizes. Take up in the Q3 2020 window and find figures in the abstract."
+  },
+  {
+    "title": "JPL and NHC machine-learning model for hurricane rapid intensification",
+    "date": "2020-08-25",
+    "url": "https://www.jpl.nasa.gov/news/a-machine-learning-assist-to-predicting-hurricane-intensity",
+    "category": "weather",
+    "why": "GRL paper 2020-08-25 on 2009 to 2014 storms; take up in the Q3 2020 window."
+  },
+  {
+    "title": "Google precipitation nowcasting and MetNet",
+    "date": null,
+    "url": "https://research.google/blog/using-machine-learning-to-nowcast-precipitation-in-high-resolution/",
+    "category": "weather",
+    "why": "Google Research posts from early 2020; confirm dates and figures in the Q1 2020 window."
   }
 ]

@@ -1,0 +1,38 @@
+{
+  "id": "2020-11-24-northwestern-deepcovid-xr",
+  "date": "2020-11-24",
+  "added": "2026-12-20",
+  "title": "AI matched chest radiologists on COVID X-rays in a fraction of the time: DeepCOVID-XR",
+  "project": "northwestern-deepcovid-xr",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Matched radiologist accuracy; 18 minutes for 300 X-rays against hours",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Northwestern University engineers and Northwestern Medicine clinicians.",
+  "in_short": "On past chest X-rays from a US health system, an AI tool spotted COVID-19 pneumonia about as accurately as specialist radiologists, and read the images many times faster.",
+  "impact": "On a random sample of 300 images, the AI was 82% accurate against 76-81% for five individual cardiothoracic radiologists and 81% for their consensus; its AUC of 0.88 against 0.85 for the consensus was not a significant difference. It read the 300 images in about 18 minutes, while each radiologist took roughly 2.5 to 3.5 hours. On a 2,214-image test set it reached 83% accuracy. Per the Radiology paper and Northwestern.",
+  "caveats": "Past images from one health system, not live use; the speed comparison is a reading test, not time saved in practice. Developed and tested by the same team. Rated as matching radiologists at much lower reading time, an efficiency gain.",
+  "in_detail": "The deep learning algorithm was developed on 17,002 chest radiographs, 5,445 of them from COVID-positive patients, and evaluated on a 2,214-image test set. Five cardiothoracic radiologists read a random 300-image sample from Lake Forest Hospital for a direct reader comparison.",
+  "sources": [
+    {
+      "title": "DeepCOVID-XR: An Artificial Intelligence Algorithm to Detect COVID-19 on Chest Radiographs Trained and Tested on a Large U.S. Clinical Data Set (Radiology, PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7993244",
+      "kind": "primary"
+    },
+    {
+      "title": "A.I. detects COVID-19 on chest X-rays with accuracy and speed (Northwestern)",
+      "url": "https://news.northwestern.edu/stories/2020/11/a-i-detects-covid-19-on-chest-x-rays-with-accuracy-and-speed",
+      "kind": "primary"
+    }
+  ]
+}

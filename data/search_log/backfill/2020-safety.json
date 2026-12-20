@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2020-safety-1",
+   "query": "late 2020 AI road safety OR workplace safety OR child protection deployment results crashes reduced percent measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-safety-2",
+   "query": "2020 study machine learning predicts fall OR overdose OR suicide risk deployed hospital OR county results outreach measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-safety-3",
+   "query": "2020 computer vision railway OR mine OR construction site safety AI results incidents reduced percent deployed",
+   "results": 10
+  }
+ ],
+ "items": []
+}

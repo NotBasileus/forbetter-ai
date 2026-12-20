@@ -1,0 +1,33 @@
+{
+  "id": "2020-11-24-nist-cameo-phase-change-material",
+  "date": "2020-11-24",
+  "added": "2026-12-20",
+  "title": "Self-driving AI lab found a better data storage material in 19 experiments: NIST",
+  "project": "nist-cameo-autonomous-materials",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "19 of 177 candidates tested instead of the full set",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "NIST with the University of Maryland, SLAC National Accelerator Laboratory and the University of Washington.",
+  "in_short": "An AI system that picks and runs its own lab experiments found a new material for data storage chips after testing only a small share of the candidates a scientist would normally have to check.",
+  "impact": "CAMEO needed 19 experimental cycles, about 10 hours, to search 177 candidate compositions; NIST estimates a scientist testing the full set would need about 90 hours. The material it found, Ge4Sb6Te7, has twice the optical contrast of Ge2Sb2Te5, a common DVD material. Per NIST and the Nature Communications paper.",
+  "caveats": "A lab result on one family of compositions, run at a synchrotron. The 90-hour figure is an estimate; the rating rests on the measured 19 of 177 experiments. Reported by the team that built the system, though peer reviewed. Speed is an efficiency gain, so it rates moderate.",
+  "in_detail": "The closed-loop system chose each next composition to measure from a library of 177 germanium-antimony-tellurium samples, ran X-ray diffraction at the Stanford Synchrotron Radiation Lightsource and updated its model after each cycle. The University of Washington built a phase-change memory device from the material.",
+  "sources": [
+    {
+      "title": "NIST AI system discovers new material (NIST)",
+      "url": "https://www.nist.gov/news-events/news/2020/11/nist-ai-system-discovers-new-material",
+      "kind": "primary"
+    }
+  ]
+}

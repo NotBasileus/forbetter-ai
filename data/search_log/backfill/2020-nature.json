@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2020-nature-1",
+   "query": "AI wildlife conservation 2020 results machine learning poaching OR chainsaw OR camera traps OR whales study found late 2020 deployed",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-nature-2",
+   "query": "Google Cloud ZSL gunshot detection Cameroon Dja machine learning 2020 audio hours",
+   "results": 16
+  },
+  {
+   "id": "bf-2020-nature-3",
+   "query": "machine learning species identification 2020 study iNaturalist OR eBird OR Wildlife Insights launch results accuracy images processed December 2020",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "How ZSL uses Google Cloud to analyse acoustic data (Google Cloud)",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-zsl-uses-google-cloud-to-analyse-acoustic-data",
+   "date": "2020-11-18",
+   "outcome": "entry",
+   "entry_id": "2020-11-18-zsl-dja-gunshot-detection",
+   "found_by": [
+    "bf-2020-nature-1",
+    "bf-2020-nature-2"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "New computer vision model (iNaturalist)",
+   "url": "https://www.inaturalist.org/posts/54236-new-computer-vision-model",
+   "date": "2021-07-13",
+   "outcome": "skipped",
+   "reason": "Model update with no accuracy figures; counts of taxa and photos only describe the model.",
+   "found_by": [
+    "bf-2020-nature-3"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Snake species identification benchmark against human experts (Frontiers in Artificial Intelligence, PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8093445",
+   "date": "2021-04-20",
+   "outcome": "lead",
+   "reason": "A 2021 benchmark, likely mixed (below experts on the hard set); check for an earlier preprint. Held as a lead.",
+   "found_by": [
+    "bf-2020-nature-3"
+   ],
+   "category": "health"
+  }
+ ]
+}

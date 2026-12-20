@@ -1,0 +1,52 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2020-weather-1",
+   "query": "2020 deep learning weather forecast nowcasting operational results improved skill national weather service late 2020",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-weather-2",
+   "query": "2020 machine learning hurricane intensity forecast OR tornado warning OR wildfire detection cameras results improved operational October November December 2020",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Hurricane Forecasting: A Novel Multimodal Machine Learning Framework (arXiv)",
+   "url": "https://arxiv.org/abs/2011.06125v1",
+   "date": "2020-11-11",
+   "outcome": "skipped",
+   "reason": "Abstract claims comparable error to operational models but gives no figures; a bare assertion.",
+   "found_by": [
+    "bf-2020-weather-2"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "A machine learning assist to predicting hurricane intensity (NASA JPL)",
+   "url": "https://www.jpl.nasa.gov/news/a-machine-learning-assist-to-predicting-hurricane-intensity",
+   "date": "2020-08-25",
+   "outcome": "lead",
+   "reason": "JPL and NHC rapid-intensification model in GRL, 2020-08-25; take up in the Q3 window.",
+   "found_by": [
+    "bf-2020-weather-2"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Google Research nowcasting and MetNet posts",
+   "url": "https://research.google/blog/using-machine-learning-to-nowcast-precipitation-in-high-resolution/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Google precipitation nowcasting (January 2020) and MetNet (March 2020); check in the Q1 window.",
+   "found_by": [
+    "bf-2020-weather-1"
+   ],
+   "category": "weather"
+  }
+ ]
+}

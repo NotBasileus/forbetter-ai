@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-education-1",
@@ -37,6 +37,21 @@
    "id": "bf-2020-education-7",
    "query": "\"When adaptive learning is effective learning\" Squirrel AI Interactive Learning Environments abstract eighth grade mathematics",
    "results": 10
+  },
+  {
+   "id": "bf-2020-education-8",
+   "query": "2020 AI education study results spring 2020 intelligent tutor OR automated feedback OR language learning app randomized evaluation published",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-education-9",
+   "query": "2020 AI education results India OR Africa OR Latin America adaptive learning OR chatbot students study April May June 2020 learning outcomes",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-education-10",
+   "query": "2020 automated essay scoring OR reading assessment AI study accuracy teachers time saved published 2020 school district",
+   "results": 10
   }
  ],
  "items": [
@@ -71,6 +86,28 @@
    "found_by": [
     "lead",
     "bf-2020-education-7"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Automated Personalized Feedback Improves Learning Gains in an Intelligent Tutoring System (arXiv)",
+   "url": "https://arxiv.org/abs/2005.02431v1",
+   "date": "2020-05-05",
+   "outcome": "entry",
+   "entry_id": "2020-05-05-korbit-personalized-feedback",
+   "found_by": [
+    "bf-2020-education-8"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Conditions under which college students can be responsive to nudging (EdWorkingPapers)",
+   "url": "https://niss.gsu.edu/wp-content/uploads/2022/08/ai20-242-1.pdf",
+   "date": "2020-06-10",
+   "outcome": "entry",
+   "entry_id": "2020-06-10-georgia-state-pounce-nudging-rct",
+   "found_by": [
+    "lead"
    ],
    "category": "education"
   }

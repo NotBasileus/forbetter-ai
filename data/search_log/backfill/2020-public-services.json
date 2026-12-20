@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-public-services-1",
@@ -31,6 +31,21 @@
   {
    "id": "bf-2020-public-services-6",
    "query": "2020 machine learning court OR immigration OR social services caseworkers tool evaluation results Allegheny OR Estonia OR UK 2020 published",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-public-services-7",
+   "query": "April 2020 government chatbot COVID-19 unemployment results questions answered state agency AI 2020 Texas Larry OR Illinois OR New York",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-public-services-8",
+   "query": "2020 AI public services evaluation June 2020 machine learning tax OR benefits OR permits processing time reduced government report",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-public-services-9",
+   "query": "Georgia Department of Labor chatbot QnA Maker 2020 million questions answered Georgia Technology Authority news",
    "results": 10
   }
  ],
@@ -76,6 +91,51 @@
    "reason": "CMU study of Allegheny Family Screening Tool decisions, CHI 2020; for the Q1 2020 window, confirm the date.",
    "found_by": [
     "bf-2020-public-services-6"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Texas uses chatbots to manage uptick in unemployment calls (GovTech)",
+   "url": "https://www.govtech.com/workforce/texas-uses-chatbots-to-manage-uptick-in-unemployment-calls.html",
+   "date": "2020-04-02",
+   "outcome": "skipped",
+   "reason": "Launch story with no figures, and the source does not say the chatbot uses AI.",
+   "found_by": [
+    "bf-2020-public-services-7"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Chat with Us: How States are Using Chatbots to Respond to the Demands of COVID-19 (NASCIO)",
+   "url": "https://www.nascio.org/wp-content/uploads/2020/06/NASCIO_ChatbotsRespondtoCOVID-19.pdf",
+   "date": "2020-06-10",
+   "outcome": "skipped",
+   "reason": "Survey of state chatbots; usage counts only for chatbots not described as AI, and none for Georgia's chatbot.",
+   "found_by": [
+    "bf-2020-public-services-7"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Georgia COVID-19 and unemployment chatbot (NASCIO 2021 award entry)",
+   "url": "https://www.nascio.org/wp-content/uploads/2021/08/GA_2021_NASCIO-Chatbot.pdf",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Use counts with no dated public source in 2020; the award entry itself is undated.",
+   "found_by": [
+    "lead",
+    "bf-2020-public-services-9"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Nearly 1 Million Georgians Already Benefiting from GDOL A.I. technology (WBHF)",
+   "url": "https://wbhfradio.org/?p=14231",
+   "date": "2023-02-06",
+   "outcome": "lead",
+   "reason": "A later Georgia Department of Labor AI virtual agent, reported 2023-02-06 with routing accuracy figures; for a later leads sweep.",
+   "found_by": [
+    "bf-2020-public-services-9"
    ],
    "category": "public-services"
   }

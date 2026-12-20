@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-safety-1",
@@ -31,6 +31,21 @@
   {
    "id": "bf-2020-safety-6",
    "query": "2020 AI driver drowsiness OR fleet safety OR pedestrian detection results crashes reduced study 2020 published",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-safety-7",
+   "query": "2020 AI safety results spring 2020 machine learning crash OR fire OR workplace injury reduction measured deployment study",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-safety-8",
+   "query": "2020 AI road safety camera OR distracted driving detection results April May June 2020 Australia OR UK trial drivers caught",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-safety-9",
+   "query": "2020 AI wildfire detection OR earthquake early warning OR drowning detection results deployed April May June 2020 measured",
    "results": 10
   }
  ],

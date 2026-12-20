@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-climate-1",
@@ -32,6 +32,21 @@
    "id": "bf-2020-climate-6",
    "query": "2020 AI forest carbon OR satellite emissions monitoring results published September 2020 machine learning measured climate",
    "results": 10
+  },
+  {
+   "id": "bf-2020-climate-7",
+   "query": "2020 AI climate emissions OR deforestation results April May June 2020 machine learning satellite measured study",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-climate-8",
+   "query": "Zhong Tran Ulissi Sargent Nature 2020 \"Accelerated discovery of CO2 electrocatalysts using active machine learning\" University of Toronto news copper aluminum ethylene",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-climate-9",
+   "query": "2020 machine learning methane leak OR carbon capture OR emissions monitoring results spring 2020 company deployed reduced measured",
+   "results": 10
   }
  ],
  "items": [
@@ -43,6 +58,17 @@
    "entry_id": "2020-07-16-southampton-shell-ship-trim-co2",
    "found_by": [
     "lead"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Artificial intelligence helps researchers up-cycle waste carbon (University of Toronto)",
+   "url": "https://www.ece.utoronto.ca/?p=25587",
+   "date": "2020-05-13",
+   "outcome": "entry",
+   "entry_id": "2020-05-13-toronto-cmu-co2-ethylene-catalyst",
+   "found_by": [
+    "bf-2020-climate-8"
    ],
    "category": "climate"
   }

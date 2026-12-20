@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-accessibility-1",
@@ -31,6 +31,21 @@
   {
    "id": "bf-2020-accessibility-6",
    "query": "2020 Microsoft Seeing AI OR Google Lookout OR Be My Eyes OR Envision AI update results blind users survey 2020",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-accessibility-7",
+   "query": "2020 AI accessibility app results May 2020 Global Accessibility Awareness Day machine learning feature users blind deaf study",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-accessibility-8",
+   "query": "2020 AI captions OR speech recognition accessibility study accuracy deaf users OR dysarthria April May June 2020 results",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-accessibility-9",
+   "query": "UCLA Jun Chen wearable glove translates sign language into speech June 2020 news release accuracy signers tested",
    "results": 10
   }
  ],
@@ -87,6 +102,18 @@
    "reason": "UCSF brain-to-text decoding reported 2020-03-30; for the Q1 2020 window.",
    "found_by": [
     "bf-2020-accessibility-5"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Glove translates sign language to speech (UCLA Newsroom)",
+   "url": "https://newsroom.ucla.edu/releases/glove-translates-sign-language-to-speech",
+   "date": "2020-06-29",
+   "outcome": "entry",
+   "entry_id": "2020-06-29-ucla-sign-to-speech-glove",
+   "found_by": [
+    "lead",
+    "bf-2020-accessibility-9"
    ],
    "category": "accessibility"
   }

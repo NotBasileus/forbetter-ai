@@ -1,0 +1,6 @@
+{
+  "id": "dascena-insight-sepsis",
+  "name": "Dascena InSight sepsis prediction",
+  "description": "Dascena's machine learning algorithm that warns hospital staff of patients at risk of severe sepsis from routine electronic health record data.",
+  "status": "active"
+}

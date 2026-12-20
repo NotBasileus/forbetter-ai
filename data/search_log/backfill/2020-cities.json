@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-cities-1",
@@ -31,6 +31,21 @@
   {
    "id": "bf-2020-cities-6",
    "query": "2020 city machine learning inspections OR building permits OR rat OR sewer results evaluation 2020 hit rate improved",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-cities-7",
+   "query": "2020 machine learning city traffic OR transit OR waste results measured spring 2020 deployment pilot reduced percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-cities-8",
+   "query": "2020 AI city services OR parking OR road maintenance machine learning results pilot spring 2020 measured cost OR time saved",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-cities-9",
+   "query": "2020 machine learning air pollution OR urban planning OR housing city results April May June 2020 study measured deployed",
    "results": 10
   }
  ],
@@ -120,6 +135,17 @@
    "reason": "Outside evaluation of Chicago's food inspection model, arXiv from October 2019; for the 2019 backfill.",
    "found_by": [
     "bf-2020-cities-6"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Memphis enlists AI for pothole repairs (Route Fifty)",
+   "url": "https://route-fifty.com/management/2020/10/memphis-enlists-ai-for-pothole-repairs/315787",
+   "date": "2020-10-14",
+   "outcome": "entry",
+   "entry_id": "2020-10-14-memphis-ai-pothole-detection",
+   "found_by": [
+    "bf-2020-cities-8"
    ],
    "category": "cities"
   }

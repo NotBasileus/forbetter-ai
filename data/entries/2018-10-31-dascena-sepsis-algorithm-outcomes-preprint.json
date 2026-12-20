@@ -1,0 +1,33 @@
+{
+  "id": "2018-10-31-dascena-sepsis-algorithm-outcomes-preprint",
+  "date": "2018-10-31",
+  "added": "2026-12-20",
+  "title": "Hospitals using a sepsis alert algorithm saw fewer deaths in sepsis patients: Dascena",
+  "project": "dascena-insight-sepsis",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "hospital"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "In-hospital deaths down 39.5% against the period before use",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Dascena, with nine US hospitals that used its algorithm.",
+  "in_short": "At nine US hospitals that started using a machine learning sepsis warning, fewer patients at risk of sepsis died in hospital and stays were shorter than before it was in use, according to the company.",
+  "impact": "Across nine hospitals, in-hospital mortality among sepsis-related patients fell 39.5%, length of stay 32.3% and 30-day readmission 22.7% after the algorithm was introduced. On past records, it predicted severe sepsis at onset with an AUROC of 0.91, and 0.77 at 48 hours before. Per the bioRxiv preprint.",
+  "caveats": "Reported by the company that makes the algorithm, with no comparison hospitals, so other changes over the same time could explain part of the fall. The preprint gives the onset AUROC as 0.91 in the abstract and 0.93 in the findings. Sepsis-related patients were defined broadly, by two or more SIRS criteria.",
+  "in_detail": "A before-and-after clinical outcomes evaluation of the InSight algorithm at nine hospitals, alongside retrospective validation on data from 461 US health centres. The algorithm uses routine electronic health record data to flag patients at risk of severe sepsis.",
+  "sources": [
+    {
+      "title": "Effect of a Sepsis Prediction Algorithm on Patient Mortality, Length of Stay, and Readmission (bioRxiv)",
+      "url": "https://www.biorxiv.org/content/10.1101/457465v2.full.pdf+html",
+      "kind": "primary"
+    }
+  ]
+}

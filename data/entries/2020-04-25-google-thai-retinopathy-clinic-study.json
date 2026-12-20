@@ -1,0 +1,48 @@
+{
+  "id": "2020-04-25-google-thai-retinopathy-clinic-study",
+  "date": "2020-04-25",
+  "added": "2026-12-20",
+  "title": "Eye screening AI rejected over a fifth of photos in Thai clinics, slowing care: Google",
+  "project": "google-thailand-dr-screening",
+  "category": "health",
+  "regions": [
+    "Thailand"
+  ],
+  "org_types": [
+    "company",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Field problems in a tool not yet widely relied on",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "setback",
+  "who": "Google Health with Thai clinics in Pathum Thani and Chiang Mai provinces.",
+  "in_short": "In 11 Thai clinics, an AI that grades diabetic eye disease from photos turned away more than a fifth of images as too poor to read, sending patients elsewhere and slowing nurses, so its lab accuracy did not carry over.",
+  "impact": "Over eight months of field research in 11 clinics, more than a fifth of retinal images were rejected as ungradable, often because of poor lighting. Uploads took 60 to 90 seconds an image on slow connections; one nurse screened only 10 patients in the first two hours. Per Google, MIT Technology Review and Engadget.",
+  "caveats": "An observational study by Google's own researchers, published at the CHI 2020 conference; no accuracy or patient outcome figures are given. The faster results, minutes against up to 10 weeks, were possible in principle but not measured. Google changed the protocol so specialists review rejected images with medical records.",
+  "in_detail": "Researchers observed and interviewed nurses using a deep learning system for diabetic retinopathy screening in routine clinic work. They found that the model's image-quality thresholds clashed with the photos clinics could produce, and that cloud uploads depended on unreliable internet.",
+  "sources": [
+    {
+      "title": "Healthcare AI systems that put people at the center (Google)",
+      "url": "https://blog.google/technology/health/healthcare-ai-systems-put-people-center/",
+      "kind": "primary"
+    },
+    {
+      "title": "A Human-Centered Evaluation of a Deep Learning System Deployed in Clinics for the Detection of Diabetic Retinopathy (Google Research)",
+      "url": "https://research.google/pubs/a-human-centered-evaluation-of-a-deep-learning-system-deployed-in-clinics-for-the-detection-of-diabetic-retinopathy/",
+      "kind": "primary"
+    },
+    {
+      "title": "Google's medical AI was super accurate in a lab. Real life was a different story. (MIT Technology Review)",
+      "url": "https://www.technologyreview.com/2020/04/27/1000658/google-medical-ai-accurate-lab-real-life-clinic-covid-diabetes-retina-disease/amp/",
+      "kind": "independent"
+    },
+    {
+      "title": "Google admits its diabetic blindness AI fell short in real-life tests (Engadget)",
+      "url": "https://www.engadget.com/google-diabetic-blindness-reallife-tests-134057972.html",
+      "kind": "independent"
+    }
+  ]
+}

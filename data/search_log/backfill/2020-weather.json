@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-weather-1",
@@ -31,6 +31,21 @@
   {
    "id": "bf-2020-weather-6",
    "query": "Su Geophysical Research Letters 2020 machine learning rapid intensification hurricane CloudSat MLS inner-core rain rate SHIPS",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-weather-7",
+   "query": "2020 machine learning weather OR flood OR wildfire forecast results April May June 2020 paper improved skill operational",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-weather-8",
+   "query": "Arcomano Szunyogh \"A machine learning-based global atmospheric forecast model\" Geophysical Research Letters 2020 reservoir computing",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-weather-9",
+   "query": "2020 machine learning hail OR tornado OR tropical cyclone OR rainfall forecast study April May June 2020 results better than operational",
    "results": 10
   }
  ],
@@ -99,6 +114,30 @@
    "entry_id": "2020-08-14-houston-cnn-wrf-correction-korea",
    "found_by": [
     "bf-2020-weather-5"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Improving atmospheric forecasts with machine learning (Eos)",
+   "url": "https://eos.org/research-spotlights/improving-atmospheric-forecasts-with-machine-learning",
+   "date": "2020-05-09",
+   "outcome": "entry",
+   "entry_id": "2020-05-09-reservoir-computing-global-forecast-grl",
+   "found_by": [
+    "lead",
+    "bf-2020-weather-7",
+    "bf-2020-weather-8"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "A neural network improves forecasts for severe storm hazards (UCAR)",
+   "url": "https://news.ucar.edu/132793/neural-network-improves-forecasts-severe-storm-hazards",
+   "date": "2021-05-25",
+   "outcome": "skipped",
+   "reason": "No figures; says only that the network significantly improved on updraft helicity forecasts.",
+   "found_by": [
+    "bf-2020-weather-9"
    ],
    "category": "weather"
   }

@@ -1,0 +1,37 @@
+{
+  "id": "2020-05-09-reservoir-computing-global-forecast-grl",
+  "date": "2020-05-09",
+  "added": "2026-12-20",
+  "title": "Machine learning weather model beat simple baselines outside the tropics only: Maryland",
+  "project": "reservoir-computing-global-weather-model",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Mixed against simple baselines and a low-resolution physics model",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "University of Maryland researchers and colleagues.",
+  "in_short": "On past weather data, a global forecast model built with machine learning gave useful forecasts about three days ahead outside the tropics, but not in the tropics, and fell behind a physics model on winds.",
+  "impact": "The model beat daily climatology and persistence for the first three forecast days in the midlatitudes but not in the tropics. Against SPEEDY, a physics-based model at the same resolution, it did better on tropical temperature and surface humidity, but SPEEDY was better on winds beyond 24 hours. Each of 171 forecasts of 20 days took about a minute. Per Geophysical Research Letters and Eos.",
+  "caveats": "A research test at low resolution, compared with simple baselines and a low-resolution physics model rather than operational forecasts. No skill scores are given in the summaries. The earliest date confirmed is the journal issue of 9 May 2020; a preprint may be earlier.",
+  "in_detail": "Reservoir computing, chosen to cut training time, was used to build a parallel global model on a supercomputer, trained on ECMWF data. It produced hourly 20-day forecasts with the same state variables and resolution as SPEEDY and did best on variables that the physics model handles with parameterizations.",
+  "sources": [
+    {
+      "title": "A Machine Learning-Based Global Atmospheric Forecast Model (University of Maryland IREAP)",
+      "url": "https://ireap.umd.edu/node/1842",
+      "kind": "primary"
+    },
+    {
+      "title": "Improving atmospheric forecasts with machine learning (Eos)",
+      "url": "https://eos.org/research-spotlights/improving-atmospheric-forecasts-with-machine-learning",
+      "kind": "independent"
+    }
+  ]
+}

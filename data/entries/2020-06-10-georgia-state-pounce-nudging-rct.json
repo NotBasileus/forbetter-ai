@@ -1,0 +1,33 @@
+{
+  "id": "2020-06-10-georgia-state-pounce-nudging-rct",
+  "date": "2020-06-10",
+  "added": "2026-12-20",
+  "title": "Chatbot texts helped students with admin tasks, not academics or grades: Georgia State",
+  "project": "georgia-state-ai-chatbot",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Admin gains of several points; academic and grade effects small or absent",
+  "evidence": "independent",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Researchers at the University of Pittsburgh, Georgia Tech and Johns Hopkins, studying Georgia State University's Pounce chatbot built on AdmitHub.",
+  "in_short": "In a randomized trial across Georgia State University, AI chatbot texts got more students to settle bills, clear holds and file aid forms, but did little for use of academic help and did not change credits or graduation.",
+  "impact": "For targeted students, settling a fall bill balance rose 9 percentage points (control 22%), clearing registration holds about 8 points (control 37%) and semester withdrawal fell about 10 points. Aid form filing rose about 3.7 points (control 59%). Effects on academic and career supports were small or absent, and there was no consistent effect on credits, GPA or graduation. Per the EdWorkingPapers study.",
+  "caveats": "One university in 2018-19. Effects on fall registration faded from about 4.6 points in April to about 2.2 by July. About 5% of the first wave opted out of messages. A one-term GPA gain of about 0.10 points was not repeated.",
+  "in_detail": "An intent-to-treat randomized trial of 7,580 students from fall 2018, plus 6,076 added in March 2019, randomized within year groups to Pounce texts or business as usual. The chatbot sent proactive messages on academic, social and career, and administrative topics and answered routine questions, passing others to staff. Instrumental variable models adjusted for undelivered messages.",
+  "sources": [
+    {
+      "title": "Conditions under which college students can be responsive to nudging (EdWorkingPapers)",
+      "url": "https://niss.gsu.edu/wp-content/uploads/2022/08/ai20-242-1.pdf",
+      "kind": "primary"
+    }
+  ]
+}

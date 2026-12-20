@@ -1,0 +1,34 @@
+{
+  "id": "2021-09-16-bidmc-cade-colonoscopy-tandem-rct",
+  "date": "2021-09-16",
+  "added": "2026-12-20",
+  "title": "AI-assisted colonoscopy missed fewer precancerous growths in US tandem trial: BIDMC",
+  "project": "wision-cade-colonoscopy",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Adenoma miss rate about 20% with AI first against 34%",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Beth Israel Deaconess Medical Center with Baylor, NYU Langone, University of Chicago Medicine and Chinese partners, using Wision software.",
+  "in_short": "At four US hospitals, patients had two back-to-back colonoscopies, one with AI help, in random order. When the AI exam came first, doctors missed about a third fewer precancerous growths.",
+  "impact": "Per BIDMC, in 223 patients at four US academic centres in 2019 and 2020, the adenoma miss rate was just above 20% when the AI-assisted exam came first, against 34% when the standard exam came first, a relative cut of nearly a third.",
+  "caveats": "Misses were judged by a second same-day exam, not by later cancers. Wision supplied the software and funding. Figures come from the hospital's release of the Clinical Gastroenterology and Hepatology paper.",
+  "in_detail": "A prospective multicentre randomized tandem trial: each patient had high-definition white light colonoscopy and computer-aided detection colonoscopy by the same endoscopist, with the order randomized; the miss rate is the share of adenomas found only on the second pass.",
+  "sources": [
+    {
+      "title": "Study finds computer-assisted colonoscopies reduce rate of missed lesions (BIDMC)",
+      "url": "https://bidmc.org/news-stories/all-news-stories/news/2021/09/study-finds-computer-assisted-colonoscopies-reduce-rate-of-missed-lesions",
+      "kind": "primary"
+    }
+  ]
+}

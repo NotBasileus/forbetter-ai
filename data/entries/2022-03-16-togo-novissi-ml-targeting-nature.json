@@ -1,0 +1,35 @@
+{
+  "id": "2022-03-16-togo-novissi-ml-targeting-nature",
+  "date": "2022-03-16",
+  "added": "2026-12-20",
+  "title": "Peer review confirms machine learning cut exclusion errors in Togo cash aid: Nature",
+  "project": "togo-novissi-ml-targeting",
+  "category": "public-services",
+  "regions": [
+    "Togo"
+  ],
+  "org_types": [
+    "university",
+    "public agency",
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers with UC Berkeley's Center for Effective Global Action and Innovations for Poverty Action, in Nature.",
+  "in_short": "The Togo cash aid targeting study passed peer review in Nature with the same figures as its working paper.",
+  "impact": "In Nature, the authors report that against the geographic targeting options Togo considered, the machine learning approach reduced exclusion errors by 4% to 21%, and against methods needing a full social registry it increased them by 9% to 35%, the same figures as the 2021 working paper.",
+  "caveats": "A confirmation of the earlier result, not a new measured gain. The comparisons remain simulations on the same population.",
+  "in_detail": "The paper reports the same design as the working paper: satellite-based poverty maps to choose cantons and phone-data consumption predictions to rank individuals, scored against survey data.",
+  "sources": [
+    {
+      "title": "Machine learning and phone data can improve targeting of humanitarian aid (Nature, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8967719",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2021-07-21-togo-novissi-ml-targeting-working-paper"
+}

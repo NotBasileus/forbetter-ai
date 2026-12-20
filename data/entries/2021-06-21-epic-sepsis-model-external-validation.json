@@ -1,0 +1,33 @@
+{
+  "id": "2021-06-21-epic-sepsis-model-external-validation",
+  "date": "2021-06-21",
+  "added": "2026-12-20",
+  "title": "Widely used sepsis alert missed its claimed accuracy in outside test: Epic Sepsis Model",
+  "project": "epic-sepsis-model",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "university"
+  ],
+  "maturity": "at-scale",
+  "significance": "major",
+  "significance_reason": "Overturns claimed accuracy of a tool in 56% of US hospitals",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "setback",
+  "who": "Michigan Medicine researchers, in JAMA Internal Medicine, testing Epic Systems' sepsis prediction model.",
+  "in_short": "A sepsis warning tool used across US hospitals sorted patients by risk far less well than its maker reported. It alerted on nearly one in five patients, most of whom did not have sepsis.",
+  "impact": "Per Michigan Medicine, in close to 40,000 hospitalisations in 2018 and 2019, the model's area under the curve was 0.63, against the 0.76 to 0.83 Epic had reported. It alerted on nearly 1 in 5 patients; about 12% of alerted patients developed sepsis during their stay, and the team estimated 8 evaluations for each sepsis case found.",
+  "caveats": "One health system's records. The researchers and Epic define sepsis onset differently, which explains part of the gap; the lead author said Epic's own analysis was not wrong. Patients alerted after clinicians had already acted were excluded. Rated major because the tool was used by 56% of US hospitals and health systems.",
+  "in_detail": "An external validation of the proprietary Epic Sepsis Model on retrospective hospitalisation data, scoring discrimination and alert burden against a clinical definition of sepsis rather than billing codes.",
+  "sources": [
+    {
+      "title": "Popular sepsis prediction tool less accurate than claimed (University of Michigan IHPI)",
+      "url": "https://ihpi.umich.edu/news/popular-sepsis-prediction-tool-less-accurate-claimed",
+      "kind": "primary"
+    }
+  ]
+}

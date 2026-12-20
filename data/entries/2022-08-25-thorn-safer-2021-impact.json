@@ -1,0 +1,32 @@
+{
+  "id": "2022-08-25-thorn-safer-2021-impact",
+  "date": "2022-08-25",
+  "added": "2026-12-20",
+  "title": "Classifier flagged nearly 100,000 likely new abuse images for review in 2021: Thorn Safer",
+  "project": "thorn-safer",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Counts of material flagged; nothing to compare against",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Thorn, a nonprofit that builds technology against child sexual abuse, and the platforms using its Safer tool.",
+  "in_short": "A child-safety nonprofit's tool helps online platforms find and report child sexual abuse material. In 2021 its machine learning classifier flagged nearly 100,000 images not previously known, for moderators to review.",
+  "impact": "Per Thorn's 2021 impact report, Safer's classifiers flagged nearly 100,000 potential abuse images that were not previously known, and customers detected 159,688 known images and videos by hash matching. Safer hashed over 11 billion files in 2021, and reports made through it rose 1,696% from 2020.",
+  "caveats": "Figures come from Thorn alone. Flagged images are potential matches that moderators then review; how many were confirmed is not given. Most of the detections and the rise in reports come from hash matching and growth in use, not the AI classifier. The report was first posted on Safer's own site in July 2022, so it was public slightly earlier than this date.",
+  "in_detail": "Safer combines perceptual hash matching against a database of more than 32 million known hashes with machine learning classifiers that score new, unmatched images and videos and queue likely matches for human review, with direct reporting to the US National Center for Missing and Exploited Children.",
+  "sources": [
+    {
+      "title": "Safer impact report (Thorn)",
+      "url": "https://www.thorn.org/blog/safer-impact-report",
+      "kind": "primary"
+    }
+  ]
+}

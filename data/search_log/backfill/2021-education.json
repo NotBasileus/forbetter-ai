@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-education-1",
@@ -17,6 +17,26 @@
    "id": "bf-2021-education-3",
    "query": "AI essay feedback OR writing tool OR reading app students 2021 study results improved scores",
    "results": 10
+  },
+  {
+   "id": "bf-2021-education-4",
+   "query": "AI tutor OR adaptive learning OR automated feedback study 2021 summer published students results effect",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-education-5",
+   "query": "\"2021\" AI reading OR math app low-income countries students randomized evaluation results learning",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-education-6",
+   "query": "Writing Pal strategy uptake adaptive feedback Journal of Educational Computing Research 2021 online first",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-education-7",
+   "query": "Litman 2021 eRevise automated writing evaluation gender fairness AIED",
+   "results": 10
   }
  ],
  "items": [
@@ -28,6 +48,39 @@
    "reason": "Already on the site (Tennessee mastery tutoring trial).",
    "found_by": [
     "bf-2021-education-2"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Which Students Benefit from Personalized Learning? Experimental Evidence from a Math Software in Public Schools in India (de Barros and Ganimian)",
+   "url": "https://appam.confex.com/appam/2022/mediafile/ExtendedAbstract/Paper45417/4432916_de%20Barros%20and%20Ganimian%20-%202021%20-%20Which%20Students%20Benefit%20from%20Personalized%20Learning.pdf",
+   "date": "2021-04-06",
+   "outcome": "skipped",
+   "reason": "Computer-adaptive software; the paper does not describe it as AI or machine learning.",
+   "found_by": [
+    "bf-2021-education-5"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Strategy uptake in Writing Pal (NSF PAR record)",
+   "url": "https://par.nsf.gov/biblio/10344106",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Still undated; kept as a lead.",
+   "found_by": [
+    "bf-2021-education-6"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "A Fairness Evaluation of Automated Methods for Scoring Text Evidence Usage in Writing (RAND)",
+   "url": "https://www.rand.org/pubs/external_publications/EP68809.html",
+   "date": "2021",
+   "outcome": "lead",
+   "reason": "Bias found but no figures on the page; kept as a lead to open the paper.",
+   "found_by": [
+    "bf-2021-education-7"
    ],
    "category": "education"
   }

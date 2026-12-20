@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-public-services-1",
@@ -16,6 +16,21 @@
   {
    "id": "bf-2021-public-services-3",
    "query": "AI benefits OR tax OR passport agency 2021 machine learning results backlog processing faster government report",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-public-services-4",
+   "query": "AI government 2021 results chatbot unemployment OR benefits OR court machine learning evaluation July 2021",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-public-services-5",
+   "query": "AI public services 2021 machine learning case triage OR inspections OR translation government agency results reduced backlog",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-public-services-6",
+   "query": "AI humanitarian aid 2021 GiveDirectly OR WFP machine learning targeting results Togo cash transfers",
    "results": 10
   }
  ],
@@ -50,6 +65,39 @@
    "reason": "Already held as a lead.",
    "found_by": [
     "bf-2021-public-services-2"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "States bullish on chatbots, report finds (Route Fifty)",
+   "url": "https://www.route-fifty.com/management/2021/10/states-bullish-on-chatbots-report-finds/316481/",
+   "date": "2021-10",
+   "outcome": "skipped",
+   "reason": "Not opened; a survey of state officials' views, which are opinions rather than results.",
+   "found_by": [
+    "bf-2021-public-services-4"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Machine learning and mobile data improves aid delivery in Togo (CEGA)",
+   "url": "https://cega.berkeley.edu/article/machine-learning-and-mobile-data-improves-aid-delivery-in-togo/",
+   "date": "2021-07-21",
+   "outcome": "entry",
+   "entry_id": "2021-07-21-togo-novissi-ml-targeting-working-paper",
+   "found_by": [
+    "bf-2021-public-services-6"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Machine learning and phone data can improve targeting of humanitarian aid (Nature, via PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8967719",
+   "date": "2022-03-16",
+   "outcome": "entry",
+   "entry_id": "2022-03-16-togo-novissi-ml-targeting-nature",
+   "found_by": [
+    "bf-2021-public-services-6"
    ],
    "category": "public-services"
   }

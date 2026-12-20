@@ -1,0 +1,32 @@
+{
+  "id": "2023-10-18-be-my-ai-million-sessions",
+  "date": "2023-10-18",
+  "added": "2026-12-20",
+  "title": "AI image descriptions for blind users reached a million sessions in two weeks: Be My AI",
+  "project": "be-my-ai",
+  "category": "accessibility",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use counts only, with no measured benefit",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Be My Eyes, which built Be My AI on OpenAI's GPT-4 model.",
+  "in_short": "Be My Eyes opened its AI image description feature to blind and low-vision iPhone users. Within two weeks it had been used about a million times.",
+  "impact": "About two weeks after the iOS open beta, Be My AI had been used about 1,000,000 times, with over 5,500 people using it and over 30,000 questions answered each day. On the Be My Eyes blog.",
+  "caveats": "Use counts from the company, with no measure of accuracy or of benefit to users. Use shows uptake, not that descriptions were correct or helpful.",
+  "in_detail": "Be My AI lets users photograph their surroundings and get a GPT-4-generated description they can question further, without calling a volunteer. The figures are the app's own usage counts after the open beta on iOS.",
+  "sources": [
+    {
+      "title": "Be My AI hits one million sessions only two weeks after open beta release (Be My Eyes)",
+      "url": "https://bemyeyes.com/blog/one-million-sessions-be-my-ai",
+      "kind": "primary"
+    }
+  ]
+}

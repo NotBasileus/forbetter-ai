@@ -1,0 +1,6 @@
+{
+  "id": "epri-openbats-solar-storage-optimizer",
+  "name": "EPRI OpenBATS solar and storage optimizer",
+  "description": "A data-based battery dispatch optimizer in EPRI's open-source OpenBATS building controller, tested for a small commercial building in California.",
+  "status": "active"
+}

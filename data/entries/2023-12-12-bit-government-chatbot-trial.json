@@ -1,0 +1,32 @@
+{
+  "id": "2023-12-12-bit-government-chatbot-trial",
+  "date": "2023-12-12",
+  "added": "2026-12-20",
+  "title": "Chatbots on government web pages did not raise answer accuracy in a trial: BIT",
+  "project": "bit-government-chatbot-trial",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy no better than pages without a bot, in a randomized test",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "setback",
+  "who": "The Behavioural Insights Team (BIT).",
+  "in_short": "In an online test, adding an AI chatbot to government rental and health information pages did not help people answer questions about them more accurately. People who saw a bot were more willing to support government use of AI.",
+  "impact": "In BIT's randomized online experiment, with a no-bot control arm of 1,090 people, about 40% of those offered a bot messaged it. Overall accuracy was lower with a bot available, and time taken did not change. Support for government AI tools on similar problems was 63% in control and 72% to 77% in the bot arms.",
+  "caveats": "An online experiment with recruited participants, not live use of a public service. BIT's own slide deck; who built the bots is not stated, so it is rated self-reported as the lower reading. Accuracy figures per arm are shown only in charts. Bot users scored higher than non-users, but they chose to use it.",
+  "in_detail": "About 5,000 people were randomly assigned to a control page or one of four chatbot designs, including a pop-up, a cartoon bot, a whole-page bot and one that flagged AI risks. Fieldwork ran from 6 to 28 November 2023. Outcomes were accuracy on set questions, time taken, perceived ease and trust.",
+  "sources": [
+    {
+      "title": "AI chatbots in public services (Behavioural Insights Team, slides)",
+      "url": "https://www.bi.team/wp-content/uploads/2024/01/External-AI-Chatbot-Trial-For-presentations.pdf",
+      "kind": "primary"
+    }
+  ]
+}

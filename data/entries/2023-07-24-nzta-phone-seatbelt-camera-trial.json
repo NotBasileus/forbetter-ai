@@ -1,0 +1,33 @@
+{
+  "id": "2023-07-24-nzta-phone-seatbelt-camera-trial",
+  "date": "2023-07-24",
+  "added": "2026-12-20",
+  "title": "AI cameras checked 12.7 million vehicles for phone and seatbelt use: NZTA trial",
+  "project": "nzta-phone-seatbelt-detection",
+  "category": "safety",
+  "regions": [
+    "New Zealand"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Detection counts only; no comparison with existing enforcement",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Waka Kotahi NZ Transport Agency, with an unnamed camera and AI vendor.",
+  "in_short": "A six-month trial on three Auckland roads used AI cameras to spot drivers on their phones or without seatbelts. About one driver in 42 was seen using a phone. No fines or warnings were issued.",
+  "impact": "Over 183 days the cameras checked 12,774,978 vehicles and recorded 242,959 detections, per the agency's trial report. Phone use was seen in 1 in 42 drivers and seatbelt non-use in 1 in 95 vehicles. In an audit of 487 images the AI found 14 offending drivers to the human auditor's 17.",
+  "caveats": "The agency's own report. The accuracy audit was cut from 1,200 to 487 images by a setup fault, so the detection rate rests on 17 cases. No enforcement took place, so no change in driver behaviour or crashes was measured.",
+  "in_detail": "Cameras ran from May to November 2022 on State Highway 1 Newmarket, the State Highway 16 causeway and Fanshawe Street. People reviewed images the AI flagged. The audit compared AI detections with a human reviewer on the same images.",
+  "sources": [
+    {
+      "title": "Mobile phone and seatbelt detection trial report, July 2023 (NZ Transport Agency)",
+      "url": "https://www.nzta.govt.nz/assets/Safety/docs/safety-cameras/mobile-phone-and-seatbelt-detection-trial-report-july-2023.pdf",
+      "kind": "primary"
+    }
+  ]
+}

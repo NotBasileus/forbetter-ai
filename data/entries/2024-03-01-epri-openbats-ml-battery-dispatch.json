@@ -1,0 +1,33 @@
+{
+  "id": "2024-03-01-epri-openbats-ml-battery-dispatch",
+  "date": "2024-03-01",
+  "added": "2026-12-20",
+  "title": "ML battery control cut a simulated monthly power bill a third below fixed schedule: EPRI",
+  "project": "epri-openbats-solar-storage-optimizer",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "nonprofit",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Simulated bill about a third lower than rule-based battery control",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "EPRI, under a California Energy Commission research grant, for an office building in San Leandro, California.",
+  "in_short": "In simulation, a battery controller that predicts the next day's power use lowered a small office's monthly electricity bill compared with a fixed charging schedule. Field tests could not be completed.",
+  "impact": "For May 2021 on a PG&E commercial rate, the simulated bill was $164.84 with the machine learning optimizer, against $246.92 with a rule-based fixed battery schedule, $433.12 with solar only and $3,407.96 with no solar or storage. Peak demand was 10.98 kW against 13.54 kW for the rule-based case. On the CEC final report.",
+  "caveats": "Simulation for one building and one month; field data were disrupted by COVID-19, a building sale and vandalism. The report's bill line items do not add up to its totals, so the figures need caution. The team that built the controller reported it, and the CEC did not verify the report. Rated against the rule-based battery schedule, the standard alternative.",
+  "in_detail": "The optimizer predicts the next day's building load and schedules battery discharge to minimise daily cost under time-of-use and demand charges. It was compared in simulation with no solar, solar only and a fixed-schedule battery. The report is dated March 2024 without a day, so the result may be earlier than the date shown.",
+  "sources": [
+    {
+      "title": "Solar+: Integrating Building-Scale Solar + Storage Advanced Technologies (CEC-500-2024-018)",
+      "url": "https://www.energy.ca.gov/sites/default/files/2024-03/CEC-500-2024-018.pdf",
+      "kind": "primary"
+    }
+  ]
+}

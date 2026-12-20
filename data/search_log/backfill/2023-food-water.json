@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2023-food-water-1",
@@ -26,6 +26,21 @@
   {
    "id": "bf-2023-food-water-5",
    "query": "Lisaius Tessera Senegal crop mapping embeddings preprint arXiv groundnut basin",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-food-water-6",
+   "query": "AI farmers agriculture results July August September 2023 yields OR income OR water measured pilot",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-food-water-7",
+   "query": "AI pest OR locust OR crop disease early warning 2023 results farmers losses reduced study",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-food-water-8",
+   "query": "machine learning water utility OR irrigation OR fisheries 2023 results leaks OR water saved percent case study",
    "results": 10
   }
  ],
@@ -137,6 +152,95 @@
    "reason": "Not opened.",
    "found_by": [
     "bf-2023-food-water-4"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "AI for agriculture in India (World Economic Forum)",
+   "url": "https://www.weforum.org/stories/2024/01/ai-for-agriculture-in-india/",
+   "date": "2024-01-11",
+   "outcome": "entry",
+   "entry_id": "2024-01-11-saagu-baagu-chili-farmers",
+   "found_by": [
+    "lead",
+    "bf-2023-food-water-6"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "AI elevates chili farming in India with smarter yields (The Batch)",
+   "url": "https://www.deeplearning.ai/the-batch/ai-elevates-chili-farming-in-india-with-smarter-yields",
+   "date": "2024-01-31",
+   "outcome": "entry",
+   "entry_id": "2024-01-11-saagu-baagu-chili-farmers",
+   "found_by": [
+    "bf-2023-food-water-6"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "AI in agriculture with ICRISAT and UPL (Microsoft India)",
+   "url": "https://news.microsoft.com/en-in/features/ai-agriculture-icrisat-upl-india/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-food-water-6"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "AI and drone-driven precise pest control (IJCAI AI4Good 2024)",
+   "url": "https://ijcai.org/proceedings_aai4g/2024/5",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-food-water-7"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Plantix pest and disease insights (GSMA)",
+   "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/detecting-and-managing-crop-pests-and-diseases-with-ai-insights-from-plantix/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-02-07-plantix-crop-diagnosis-use.",
+   "found_by": [
+    "bf-2023-food-water-7"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "African smallholders benefit from pest alert service (NextBillion, PRISE)",
+   "url": "https://nextbillion.net/news/report-african-smallholder-farmers-benefit-from-reduced-crop-losses-and-higher-incomes-from-a-novel-pest-alert-service",
+   "date": "2024-01-30",
+   "outcome": "skipped",
+   "reason": "Opened: AI not named and no figures given.",
+   "found_by": [
+    "bf-2023-food-water-7"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Can AI be integrated into pest monitoring schemes? (Agricultural and Forest Entomology 2024)",
+   "url": "https://eprints.whiterose.ac.uk/id/eprint/212650/1/Agri%20and%20Forest%20Entomology%20-%202024%20-%20Leybourne%20-%20Can%20artificial%20intelligence%20be%20integrated%20into%20pest%20monitoring%20schemes%20to.pdf",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-food-water-7"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "5 ways artificial intelligence is changing water (Xylem blog)",
+   "url": "https://www.xylem.com/en-ca/resources/blog-posts/making-waves/5-ways-artificial-intelligence/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Vendor overview; not a result. Not opened.",
+   "found_by": [
+    "bf-2023-food-water-8"
    ],
    "category": "food-water"
   }

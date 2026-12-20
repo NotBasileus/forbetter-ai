@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2023-science-1",
@@ -16,6 +16,21 @@
   {
    "id": "bf-2023-science-3",
    "query": "machine learning astronomy OR particle physics OR archaeology discovery late 2023 result",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-science-4",
+   "query": "AI discovery 2023 July August September result astronomy OR physics OR mathematics machine learning found new",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-science-5",
+   "query": "machine learning archaeology OR ancient texts deciphered 2023 results Vesuvius OR cuneiform",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-science-6",
+   "query": "AI laboratory automation OR materials discovery 2023 Nature paper results experiments faster",
    "results": 10
   }
  ],
@@ -117,6 +132,116 @@
    "reason": "Not opened; date unknown. Added to leads.",
    "found_by": [
     "bf-2023-science-3"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Astronomaly at scale: searching for anomalies amongst 4 million galaxies (arXiv)",
+   "url": "https://arxiv.org/abs/2309.08660",
+   "date": "2023-09-15",
+   "outcome": "entry",
+   "entry_id": "2023-09-15-astronomaly-four-million-galaxies",
+   "found_by": [
+    "lead"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "AI reveals unsuspected math underlying search for exoplanets (UC Berkeley)",
+   "url": "http://news.berkeley.edu/2022/05/24/ai-reveals-unsuspected-math-underlying-search-for-exoplanets/",
+   "date": "2022-05-24",
+   "outcome": "lead",
+   "reason": "2022 result; for the 2022 backfill. Release not yet read.",
+   "found_by": [
+    "bf-2023-science-4"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Scientific discovery in the age of artificial intelligence (Nature)",
+   "url": "https://www.nature.com/articles/s41586-023-06221-2.pdf",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Review article; not a result.",
+   "found_by": [
+    "bf-2023-science-4"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Machine learning unravels mysteries of atomic shapes (University of Nottingham)",
+   "url": "https://nottingham.ac.uk/news/machine-learning-unravels-mysteries-of-atomic-shapes",
+   "date": "2023-09-25",
+   "outcome": "lead",
+   "reason": "Release gives no figures; the Nature Communications paper may report classifier accuracy. Not yet opened.",
+   "found_by": [
+    "bf-2023-science-4"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "First word discovered in unopened Herculaneum scroll (Vesuvius Challenge)",
+   "url": "https://scrollprize.org/firstletters",
+   "date": "2023-10-12",
+   "outcome": "entry",
+   "entry_id": "2023-10-12-vesuvius-challenge-first-word",
+   "found_by": [
+    "bf-2023-science-5"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "AI unravels ancient Roman scroll charred by volcano (Scientific American)",
+   "url": "https://www.scientificamerican.com/article/ai-unravels-ancient-roman-scrolls-charred-by-volcano/",
+   "date": "2024-02-05",
+   "outcome": "on-site",
+   "reason": "Grand prize result already on the site as 2024-02-05-vesuvius-challenge-scroll-passages; used as a source for the first-word entry.",
+   "found_by": [
+    "bf-2023-science-5"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "AI and the Roman Empire (NSF)",
+   "url": "https://www.nsf.gov/science-matters/ai-roman-empire",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Covers the Vesuvius Challenge results already on the site.",
+   "found_by": [
+    "bf-2023-science-5"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Coscientist automates discovery (Carnegie Mellon)",
+   "url": "https://www.cmu.edu/chemistry/news/2023/1220_ai-coscientist-automates-discovery.html",
+   "date": "2023-12-20",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2023-12-20-coscientist-nature.",
+   "found_by": [
+    "bf-2023-science-6"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "DeepMind AI tool for new materials discovery (MIT Technology Review)",
+   "url": "https://www.technologyreview.com/2023/11/29/1084061/deepmind-ai-tool-for-new-materials-discovery",
+   "date": "2023-11-29",
+   "outcome": "on-site",
+   "reason": "GNoME and A-Lab already on the site.",
+   "found_by": [
+    "bf-2023-science-6"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Meet the autonomous lab of the future (Berkeley Lab)",
+   "url": "https://newscenter.lbl.gov/2023/04/17/meet-the-autonomous-lab-of-the-future/",
+   "date": "2023-04-17",
+   "outcome": "skipped",
+   "reason": "Not opened; dated months before A-Lab's results, which are already on the site.",
+   "found_by": [
+    "bf-2023-science-6"
    ],
    "category": "science"
   }

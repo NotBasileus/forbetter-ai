@@ -1,0 +1,33 @@
+{
+  "id": "2023-01-21-stanford-speech-bci-preprint",
+  "date": "2023-01-21",
+  "added": "2026-12-20",
+  "title": "Brain implant decoded attempted speech at 62 words a minute in ALS trial: BrainGate",
+  "project": "braingate-stanford-speech-neuroprosthesis",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Speed 3.4 times the prior research record; no everyday baseline given",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Stanford University and the BrainGate consortium, with a trial participant who has ALS.",
+  "in_short": "A trial participant who lost clear speech to ALS had sensors implanted in the brain, and AI turned attempts to speak into text on a screen. It was much faster than earlier brain implants, though still far slower than normal talk and with frequent errors.",
+  "impact": "Decoding reached 62 words per minute, about 3.4 times the previous record for any brain-computer interface; natural conversation runs at about 160. Word error rate was 9.1% on a 50-word vocabulary, about 2.7 times fewer errors than before, and 23.8% on a 125,000-word vocabulary, which the authors call the first successful large-vocabulary decoding. On the bioRxiv preprint (PMC).",
+  "caveats": "One participant in a research trial, reported by the team that built the system. The comparison is with earlier research devices, not with the tools the participant uses day to day, so it is rated moderate rather than major. About one word in four was wrong with a large vocabulary.",
+  "in_detail": "Electrodes implanted in speech-related brain areas recorded activity as the participant tried to speak; an algorithm decoded phonemes and a language model assembled them into words. Performance was measured in sentence tests and compared with published results from earlier brain-computer interfaces.",
+  "sources": [
+    {
+      "title": "A high-performance speech neuroprosthesis (bioRxiv preprint, PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9882398",
+      "kind": "primary"
+    }
+  ]
+}

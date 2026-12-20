@@ -1,0 +1,33 @@
+{
+  "id": "2025-06-25-gallup-teachers-ai-time-saved",
+  "date": "2025-06-25",
+  "added": "2026-12-20",
+  "title": "US teachers using AI weekly report saving about six hours a week: Gallup survey",
+  "project": "gallup-walton-teachers-ai-survey",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "nonprofit"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Teachers' own time estimates, with no baseline or comparison",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Gallup and the Walton Family Foundation, surveying more than 2,000 US public school teachers.",
+  "in_short": "A national survey found most US public school teachers had used AI tools in the past year. Those using them every week said they saved about six hours a week, mostly on preparing materials and paperwork.",
+  "impact": "Of more than 2,000 K-12 public school teachers surveyed in April 2025, 6 in 10 had used AI tools in the past school year. Weekly users estimated saving about six hours a week, about 8 in 10 AI users said it saves time on worksheets, quizzes, assessments and administrative work, and about 6 in 10 said it improves their work. On Fortune's report of the Gallup study.",
+  "caveats": "Teachers' own estimates in a survey, with no measurement of hours or of effects on students. About half of teachers worried that student use of AI will reduce critical thinking or persistence. Weekly users may differ from other teachers, so the six hours does not apply to all.",
+  "in_detail": "A national survey of US K-12 public school teachers, run in April 2025, asked about AI tool use, time saved and work quality. The time saving is self-estimated by teachers who use AI weekly, with no comparison group.",
+  "sources": [
+    {
+      "title": "Teachers using AI tools for grading and lessons say it saves them 6 hours a week (Fortune)",
+      "url": "https://fortune.com/2025/06/25/teachers-ai-tools-grading-lessons-say-it-saves-them-6-hours-a-week/",
+      "kind": "independent"
+    }
+  ]
+}

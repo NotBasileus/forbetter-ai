@@ -1,0 +1,39 @@
+{
+  "id": "2024-01-11-saagu-baagu-chili-farmers",
+  "date": "2024-01-11",
+  "added": "2026-12-20",
+  "title": "Program built on AI farm tools raised chili yields 21% for 7,000 farmers: Saagu Baagu",
+  "project": "saagu-baagu-telangana",
+  "category": "food-water",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "public agency",
+    "nonprofit",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Yields up 21% per acre and income reported doubled",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The Telangana state government and Digital Green, with Gates Foundation support and AI tools from Glific, KrishiTantra and AgNext.",
+  "in_short": "In an Indian state pilot, chili farmers got AI chatbot advice, quick soil tests and automated quality grading. Participating farmers reported higher yields and prices and lower pesticide use.",
+  "impact": "Among more than 7,000 chili farmers in Khammam district, the program reported chili yields up 21% per acre, pesticide use down 9%, fertilizer use down 5% and unit prices up 8%, with income up by more than INR 66,000 (about USD 800) per acre per crop cycle, described as doubling earnings. On the World Economic Forum page; The Batch describes the AI tools.",
+  "caveats": "Program figures with no stated baseline, comparison group or method, so other factors may explain the gains. The AI tools are part of a wider program with data systems and support, and their share of the result is unknown. The Batch describes the 21% as more plants per acre rather than yield.",
+  "in_detail": "Saagu Baagu combines a WhatsApp advisory chatbot in Telugu built by Digital Green with Glific, a machine learning soil-testing device from KrishiTantra that returns fertilizer advice within an hour, and AgNext computer vision that grades chilies in the field. The first 18-month phase covered 7,000 farmers, and the program later expanded.",
+  "sources": [
+    {
+      "title": "AI for agriculture: how Indian farmers are harvesting innovation (World Economic Forum)",
+      "url": "https://www.weforum.org/stories/2024/01/ai-for-agriculture-in-india/",
+      "kind": "primary"
+    },
+    {
+      "title": "AI elevates chili farming in India with smarter yields (The Batch)",
+      "url": "https://www.deeplearning.ai/the-batch/ai-elevates-chili-farming-in-india-with-smarter-yields",
+      "kind": "independent"
+    }
+  ]
+}

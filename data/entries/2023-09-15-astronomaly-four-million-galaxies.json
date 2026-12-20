@@ -1,0 +1,37 @@
+{
+  "id": "2023-09-15-astronomaly-four-million-galaxies",
+  "date": "2023-09-15",
+  "added": "2026-12-20",
+  "title": "Active learning AI picked 1,635 anomalies from 4 million galaxy images: Astronomaly",
+  "project": "astronomaly",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Counts of objects found, with no comparison to other searches",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Verlon Etsebeth, Michelle Lochner, Mike Walmsley and Margherita Grespan, the developers of Astronomaly.",
+  "in_short": "Astronomers used an AI tool that learns from their feedback to search millions of galaxy images for unusual objects. Most of the top-ranked candidates were genuine oddities, including a handful never noted before.",
+  "impact": "Searching almost 4 million galaxy images from the Dark Energy Camera Legacy Survey, Astronomaly ranked sources and, after active learning, 1,635 of the top 2,000 were anomalies. These included 8 strong gravitational lens candidates, 1,609 galaxy merger candidates and 18 previously unidentified sources with highly unusual morphology. On the arXiv preprint.",
+  "caveats": "A preprint by the tool's developers, with no comparison to other search methods. The lens and merger candidates and unusual sources were not reported as confirmed by follow-up observations.",
+  "in_detail": "Astronomaly scores images for how unusual they are and uses a human's labels on a small number of them, through active learning, to re-rank the rest toward objects of scientific interest. It was applied to the DECaLS survey, and the share of anomalies among the 2,000 top-ranked sources was reported.",
+  "sources": [
+    {
+      "title": "Astronomaly at scale: searching for anomalies amongst 4 million galaxies (arXiv 2309.08660)",
+      "url": "https://arxiv.org/abs/2309.08660",
+      "kind": "primary"
+    },
+    {
+      "title": "Machine algorithms find anomalous needles in cosmic haystack (phys.org / Universe Today)",
+      "url": "https://phys.org/news/2023-09-machine-algorithms-anomalous-needles-cosmic.html",
+      "kind": "independent"
+    }
+  ]
+}

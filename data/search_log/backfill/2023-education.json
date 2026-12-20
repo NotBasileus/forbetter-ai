@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2023-education-1",
@@ -17,6 +17,21 @@
    "id": "bf-2023-education-3",
    "query": "GPT-4 tutoring OR feedback randomized controlled trial 2023 working paper students exam scores",
    "results": 10
+  },
+  {
+   "id": "bf-2023-education-4",
+   "query": "AI tutor OR ChatGPT students study results July August September 2023 learning outcomes randomized",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-education-5",
+   "query": "GPT-4 feedback students essays OR coding course experiment 2023 results published working paper learning",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-education-6",
+   "query": "AI teaching assistant teachers time saved pilot 2023 results school district measured",
+   "results": 11
   }
  ],
  "items": [
@@ -116,6 +131,161 @@
    "reason": "Already on the site as 2025-12-01-ai-tutor-reading-effort-experiment.",
    "found_by": [
     "bf-2023-education-3"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Harvard AI tutor physics study (Scientific Reports, PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-06-03-harvard-ai-tutor-scientific-reports.",
+   "found_by": [
+    "bf-2023-education-4"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "AI tutoring in UK classrooms exploratory RCT (arXiv 2512.23633)",
+   "url": "https://arxiv.org/pdf/2512.23633",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-12-29-eedi-learnlm-exploratory-rct.",
+   "found_by": [
+    "bf-2023-education-4"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "The GPT Surprise (Stanford)",
+   "url": "https://stanford.edu/~cpiech/bio/papers/gptsurprise.pdf",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Existing lead from the Q4 2023 backfill.",
+   "found_by": [
+    "bf-2023-education-4",
+    "bf-2023-education-5"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "eScholarship qt42x5f0tm (AI tutoring)",
+   "url": "https://escholarship.org/content/qt42x5f0tm/qt42x5f0tm.pdf",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-education-4"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "ACL 2025 long paper 1502 (tutoring)",
+   "url": "https://preview.aclanthology.org/landing_page/2025.acl-long.1502.pdf",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-education-4"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "International Journal of Educational Technology in Higher Education s41239-023-00425-2",
+   "url": "https://link.springer.com/article/10.1186/s41239-023-00425-2",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Page would not open. Added to leads.",
+   "found_by": [
+    "bf-2023-education-5"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Evaluating LLMs to generate feedback in programming education (arXiv 2403.09744)",
+   "url": "https://arxiv.org/pdf/2403.09744",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; March 2024. Added to leads.",
+   "found_by": [
+    "bf-2023-education-5"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Bridging learnersourcing and AI: student-AI collaborative feedback (arXiv 2311.12148)",
+   "url": "https://arxiv.org/pdf/2311.12148",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-education-5"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "How AI is giving Northern Ireland teachers time back (Google)",
+   "url": "https://blog.google/technology/google-deepmind/ai-classroom-northern-ireland/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-11-10-northern-ireland-teachers-gemini-pilot.",
+   "found_by": [
+    "bf-2023-education-6"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Teachers using ChatGPT with a guide cut lesson planning time by over 30% (EEF)",
+   "url": "https://educationendowmentfoundation.org.uk/news/teachers-using-chatgpt-alongside-a-guide-to-support-them-to-use-it-effectively-can-cut-lesson-planning-time-by-over-30-per-cent",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2024-12-12-eef-chatgpt-lesson-planning-trial.",
+   "found_by": [
+    "bf-2023-education-6"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Teachers using AI tools say it saves them 6 hours a week (Fortune, Gallup)",
+   "url": "https://fortune.com/2025/06/25/teachers-ai-tools-grading-lessons-say-it-saves-them-6-hours-a-week/",
+   "date": "2025-06-25",
+   "outcome": "entry",
+   "entry_id": "2025-06-25-gallup-teachers-ai-time-saved",
+   "found_by": [
+    "bf-2023-education-6"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Indiana schools embrace AI pilot programs (Chalkbeat)",
+   "url": "https://www.chalkbeat.org/indiana/2024/06/17/students-use-ai-pilot-programs-in-class",
+   "date": "2024-06-17",
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-education-6"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "This AI tool cut one teacher's grading time in half (EdWeek)",
+   "url": "https://www.edweek.org/technology/this-ai-tool-cut-one-teachers-grading-time-in-half-how-it-works/2024/04",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Single teacher's anecdote; not opened.",
+   "found_by": [
+    "bf-2023-education-6"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Connecticut AI pilot project report, October 2026",
+   "url": "https://portal.ct.gov/ccerc/-/media/ccerc/reports/ai-pilot-project-october-2026.pdf",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Existing lead; not reopened.",
+   "found_by": [
+    "bf-2023-education-6"
    ],
    "category": "education"
   }

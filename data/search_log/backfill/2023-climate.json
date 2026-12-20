@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2023-climate-1",
@@ -17,6 +17,21 @@
    "id": "bf-2023-climate-3",
    "query": "COP28 AI tool results announced December 2023 measured climate",
    "results": 18
+  },
+  {
+   "id": "bf-2023-climate-4",
+   "query": "AI climate results July August September 2023 emissions methane OR contrails OR carbon measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-climate-5",
+   "query": "machine learning methane super-emitter detection satellite 2023 study leaks found results",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-climate-6",
+   "query": "AI heat OR urban cooling OR climate adaptation tool 2023 results deployed measured",
+   "results": 10
   }
  ],
  "items": [
@@ -72,6 +87,105 @@
    "reason": "Announcement of a challenge; no result. Not opened.",
    "found_by": [
     "bf-2023-climate-3"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "How AI is helping airlines mitigate the climate impact of contrails (Google)",
+   "url": "https://blog.google/technology/ai/ai-airlines-contrails-climate-change/",
+   "date": "2023-08-08",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2023-08-08-google-aa-contrail-test.",
+   "found_by": [
+    "bf-2023-climate-4"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Airline touts success at curbing non-CO2 climate impact using AI mapping (Carbon Pulse)",
+   "url": "https://carbon-pulse.com/216125/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Contrail test already on the site; not opened.",
+   "found_by": [
+    "bf-2023-climate-4"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Automated detection and monitoring of methane super-emitters (ACP)",
+   "url": "https://acp.copernicus.org/articles/23/9071/2023/",
+   "date": "2023-09-07",
+   "outcome": "entry",
+   "entry_id": "2023-09-07-sron-methane-super-emitters-acp",
+   "found_by": [
+    "bf-2023-climate-5"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Automated detection of methane super-emitters (ACP discussion preprint)",
+   "url": "https://acp.copernicus.org/articles/23/9071/2023/acp-23-9071-2023-discussion.html",
+   "date": "2023-01-26",
+   "outcome": "entry",
+   "entry_id": "2023-01-26-sron-methane-super-emitters-preprint",
+   "found_by": [
+    "bf-2023-climate-5"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Trio of Sentinel satellites map methane super-emitters (ESA)",
+   "url": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Trio_of_Sentinel_satellites_map_methane_super-emitters",
+   "date": "2023-09-20",
+   "outcome": "entry",
+   "entry_id": "2023-09-07-sron-methane-super-emitters-acp",
+   "found_by": [
+    "bf-2023-climate-5"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Nature Communications s41467-024-47754-y (methane)",
+   "url": "https://www.nature.com/articles/s41467-024-47754-y.pdf",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; 2024 paper. Added to leads.",
+   "found_by": [
+    "bf-2023-climate-5"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "How we're using AI to help cities tackle extreme heat (Google)",
+   "url": "https://blog.google/outreach-initiatives/sustainability/google-ai-research-extreme-heat-resilience/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-climate-6"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Cool it: AI-driven solutions to lower urban heat need community buy-in (QUT)",
+   "url": "https://www.qut.edu.au/about/faculty-of-engineering/news-and-events?id=205355",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-climate-6"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "AI tool analyses Melbourne and Brisbane hot spots",
+   "url": "https://architectureanddesign.com.au/news/ai-tool-analyses-melbourne-and-brisbane-hot-spots",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-climate-6"
    ],
    "category": "climate"
   }

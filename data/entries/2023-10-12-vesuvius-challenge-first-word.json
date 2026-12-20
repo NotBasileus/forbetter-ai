@@ -1,0 +1,39 @@
+{
+  "id": "2023-10-12-vesuvius-challenge-first-word",
+  "date": "2023-10-12",
+  "added": "2026-12-20",
+  "title": "Machine learning revealed first word inside an unopened scroll: Vesuvius Challenge",
+  "project": "vesuvius-challenge",
+  "category": "science",
+  "regions": [
+    "Italy",
+    "Global"
+  ],
+  "org_types": [
+    "nonprofit",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "First whole word seen inside a scroll no one could open",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Luke Farritor and Youssef Nader, competing in the Vesuvius Challenge, with papyrologists judging the readings.",
+  "in_short": "Two students used machine learning on scans of a scroll burned by Vesuvius to read a whole word, \"purple\", without opening it. It was the first word seen inside one of these scrolls.",
+  "impact": "Papyrologists independently and unanimously marked 13 letters in the region read, which spelled the Greek word for purple, per the Vesuvius Challenge. Farritor won the $40,000 First Letters Prize and Nader, who found the same word independently, won $10,000.",
+  "caveats": "One word in a small patch of one scroll; nearby proposed words were speculative. Readings were judged by papyrologists, not checked against an opened original. Rated moderate rather than major for the same reason as the later grand prize entry: reading lost texts is not one of the wellbeing outcomes the scale names.",
+  "in_detail": "The ink is the same density as the papyrus in CT scans, so it cannot be seen directly. Farritor trained a model on a faint crackle texture first spotted by Casey Handmer, while Nader adapted a model from a Kaggle ink-detection contest with pretraining on scroll data. The prize required at least 10 letters in a 4 square centimetre area.",
+  "sources": [
+    {
+      "title": "First word discovered in unopened Herculaneum scroll by 21yo computer science student (Vesuvius Challenge)",
+      "url": "https://scrollprize.org/firstletters",
+      "kind": "primary"
+    },
+    {
+      "title": "AI unravels ancient Roman scroll charred by volcano (Scientific American)",
+      "url": "https://www.scientificamerican.com/article/ai-unravels-ancient-roman-scrolls-charred-by-volcano/",
+      "kind": "independent"
+    }
+  ]
+}

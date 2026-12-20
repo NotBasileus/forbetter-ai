@@ -1,0 +1,36 @@
+{
+  "id": "2023-09-01-birdnet-four-country-evaluation-preprint",
+  "date": "2023-09-01",
+  "added": "2026-12-20",
+  "title": "Bird call AI precise for many species but not all across four countries: BirdNET study",
+  "project": "birdnet-global-precision-evaluation",
+  "category": "nature",
+  "regions": [
+    "Norway",
+    "Taiwan",
+    "Costa Rica",
+    "Brazil"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Checked precision only, with no comparison to field surveys",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Researchers at Imperial College London, the Norwegian Institute for Nature Research, National Taiwan University, Academia Sinica and others, separate from BirdNET's developers.",
+  "in_short": "Researchers ran a free bird call recognition AI over years of recordings from four countries and checked its detections by ear. It was reliable for many species but much less so for others, especially in Taiwan.",
+  "impact": "Over 152,376 hours of audio, BirdNET detected 379 species, and 135 had more than 50 detections in a dataset. Checked detections were over 80% precise for 41 of 57 species in Norway, 18 of 40 in Taiwan, 19 of 19 in Costa Rica and 14 of 16 in Brazil. On the bioRxiv preprint.",
+  "caveats": "Recall, how many calls the AI missed, was not measured, and there was no comparison with field bird surveys. A run on past recordings by independent researchers. Rated mixed because precision held for most species in some datasets and fell short for over half in Taiwan. The preprint's posting day could not be confirmed; it was submitted in mid-September 2023, so the date shown is the first of the month.",
+  "in_detail": "The team ran the pretrained BirdNET model, with its location filter, over passive acoustic recordings and checked samples of each species' detections by hand to estimate precision. Results were compared across the four datasets.",
+  "sources": [
+    {
+      "title": "Automatic vocalisation detection delivers reliable, multi-faceted, and global avian biodiversity monitoring (bioRxiv)",
+      "url": "https://www.biorxiv.org/content/10.1101/2023.09.14.557670v1",
+      "kind": "primary"
+    }
+  ]
+}

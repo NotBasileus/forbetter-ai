@@ -1,0 +1,43 @@
+{
+  "id": "2023-09-12-alertcalifornia-ai-pilot-beats-911",
+  "date": "2023-09-12",
+  "added": "2026-12-20",
+  "title": "AI smoke alerts beat 911 calls about 40% of the time in pilot: ALERTCalifornia",
+  "project": "alert-california",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Share of fires flagged before 911, with no comparison of response",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "UC San Diego, which runs the ALERTCalifornia camera network, with Cal Fire.",
+  "in_short": "In a Cal Fire pilot, AI watching more than 1,000 wildfire cameras flagged possible smoke, and staff confirmed the alerts. It spotted fires before anyone called 911 in about two of every five cases.",
+  "impact": "From late June or early July 2023, AI scanned live feeds from more than 1,000 cameras and flagged possible smoke for human operators. UC San Diego's Neal Driscoll told AFP it beat 911 calls about 40% of the time; CBS later reported the same share from Cal Fire for fires since 10 July. Cal Fire expanded it to all 21 of its dispatch centers in early September.",
+  "caveats": "The program's own figure, quoted in news reports, with no published method or count of fires. No comparison of how much sooner crews arrived or how much damage was avoided. Operators confirm every alert.",
+  "in_detail": "The pilot ran in Cal Fire dispatch centers from summer 2023, with AI marking likely smoke in camera images and giving a certainty score for staff to confirm. After about two months it was extended statewide across Cal Fire's dispatch centers.",
+  "sources": [
+    {
+      "title": "California firefighters use AI to battle wildfires (AFP via eNCA)",
+      "url": "https://www.enca.com/opinion/california-firefighters-use-ai-battle-wildfires",
+      "kind": "independent"
+    },
+    {
+      "title": "California firefighters use AI to battle wildfires (AFP via phys.org)",
+      "url": "https://phys.org/news/2023-09-california-firefighters-ai-wildfires.html",
+      "kind": "independent"
+    },
+    {
+      "title": "Cal Fire scores successes using AI to spot wildfires (CBS Sacramento)",
+      "url": "https://www.cbsnews.com/sacramento/news/cal-fire-scores-successes-using-ai-spot-wildfires",
+      "kind": "independent"
+    }
+  ]
+}

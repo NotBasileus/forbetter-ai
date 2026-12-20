@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2023-safety-1",
@@ -26,6 +26,21 @@
   {
    "id": "bf-2023-safety-5",
    "query": "\"2023\" AI early warning landslide OR flood OR earthquake alert results lives OR evacuations measured November",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-safety-6",
+   "query": "AI road safety camera results 2023 crashes reduced study mobile phone detection OR near-miss",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-safety-7",
+   "query": "AI workplace safety OR mine safety OR construction injuries reduced 2023 deployment results measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-safety-8",
+   "query": "machine learning drowning OR gunshot detection OR landslide early warning 2023 evaluation results lives",
    "results": 10
   }
  ],
@@ -116,6 +131,138 @@
    "reason": "Technical report on approaches; not a result. Not opened.",
    "found_by": [
     "bf-2023-safety-5"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "California firefighters use AI to battle wildfires (AFP via eNCA)",
+   "url": "https://www.enca.com/opinion/california-firefighters-use-ai-battle-wildfires",
+   "date": "2023-09-12",
+   "outcome": "entry",
+   "entry_id": "2023-09-12-alertcalifornia-ai-pilot-beats-911",
+   "found_by": [
+    "lead"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Cal Fire scores successes using AI to spot wildfires (CBS Sacramento)",
+   "url": "https://www.cbsnews.com/sacramento/news/cal-fire-scores-successes-using-ai-spot-wildfires",
+   "date": "2023-09-23",
+   "outcome": "entry",
+   "entry_id": "2023-09-12-alertcalifornia-ai-pilot-beats-911",
+   "found_by": [
+    "lead"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "ICYMI: As California fires worsen, can AI come to the rescue? (Governor's office)",
+   "url": "https://www.gov.ca.gov/2023/08/24/icymi-as-california-fires-worsen-can-ai-come-to-the-rescue/",
+   "date": "2023-08-24",
+   "outcome": "skipped",
+   "reason": "Page would not open (redirect loop); the earliest report with the figure confirmed is AFP on 12 September.",
+   "found_by": [
+    "lead"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Mobile phone and seatbelt detection trial report (NZTA)",
+   "url": "https://www.nzta.govt.nz/assets/Safety/docs/safety-cameras/mobile-phone-and-seatbelt-detection-trial-report-july-2023.pdf",
+   "date": "2023-07-24",
+   "outcome": "entry",
+   "entry_id": "2023-07-24-nzta-phone-seatbelt-camera-trial",
+   "found_by": [
+    "bf-2023-safety-6"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "No deaths, injuries down after AI camera on Highway 7 (CBS Minnesota)",
+   "url": "https://www.cbsnews.com/minnesota/news/no-deaths-injuries-down-ai-camera-highway-7",
+   "date": "2026-02-04",
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2023-safety-6"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Automated enforcement and traffic safety (LSE working paper)",
+   "url": "https://researchonline.lse.ac.uk/id/eprint/127319/1/Cheng_Dong_Pang_2025_Automated_Enforcement_and_Traffic_Safety.pdf",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Same study as the INFORMS release skipped earlier: crash figures are modelled, not measured.",
+   "found_by": [
+    "bf-2023-safety-6"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI cameras drive better behaviour, new data suggests (Highways Magazine)",
+   "url": "https://www.highwaysmagazine.co.uk/AI-cameras-drive-better-behaviour-new-data-suggests/14773",
+   "date": "2025-09-03",
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2023-safety-6"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Harnessing AI to make mining safer (McKinsey)",
+   "url": "https://www.mckinsey.com/industries/metals-and-mining/our-insights/harnessing-ai-to-make-mining-safer",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Consultancy commentary, not a measured result.",
+   "found_by": [
+    "bf-2023-safety-7"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Mining AI automation for health and safety (Deloitte)",
+   "url": "https://www.deloitte.com/us/en/industries/energy/articles/mining-ai-automation-for-health-safety.html",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Consultancy commentary, not a measured result.",
+   "found_by": [
+    "bf-2023-safety-7"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Companies turn to AI to improve workplace safety (SHRM)",
+   "url": "https://www.shrm.org/resourcesandtools/hr-topics/technology/pages/companies-turn-ai-improve-workplace-safety.aspx",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-safety-7"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "PMC11416264",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11416264",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-safety-8"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "PMC11548417",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11548417",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-safety-8"
    ],
    "category": "safety"
   }

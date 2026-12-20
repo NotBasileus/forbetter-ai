@@ -1,0 +1,40 @@
+{
+  "id": "2023-09-07-sron-methane-super-emitters-acp",
+  "date": "2023-09-07",
+  "added": "2026-12-20",
+  "title": "Peer review confirms AI methane plume detection, now run weekly: SRON",
+  "project": "sron-tropomi-super-emitter-detection",
+  "category": "climate",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "research institute",
+    "company",
+    "intergovernmental"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "SRON Netherlands Institute for Space Research and partners, published in Atmospheric Chemistry and Physics.",
+  "in_short": "The satellite methane plume detector passed peer review with its figures unchanged. SRON now publishes dozens of detected plumes every week, and the UN methane observatory uses them with companies and authorities.",
+  "impact": "The published paper reports the same 2,974 plumes detected in 2021, with 12 detections traced to specific facilities using GHGSat, PRISMA and Sentinel-2. ESA reported that the model gives a daily list of detections that staff check each week, with dozens of plumes published weekly. On the ACP paper and ESA.",
+  "caveats": "Weekly publication shows routine use, not leaks fixed; UNEP's use of the findings is described without counts. Staff check every detection by hand.",
+  "in_detail": "The paper passed open peer review in Atmospheric Chemistry and Physics after a discussion phase that began in January 2023. The detection pipeline combines a convolutional neural network and a support vector classifier on daily TROPOMI data.",
+  "sources": [
+    {
+      "title": "Automated detection and monitoring of methane super-emitters using satellite data (Atmospheric Chemistry and Physics)",
+      "url": "https://acp.copernicus.org/articles/23/9071/2023/",
+      "kind": "primary"
+    },
+    {
+      "title": "Trio of Sentinel satellites map methane super-emitters (ESA)",
+      "url": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Trio_of_Sentinel_satellites_map_methane_super-emitters",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2023-01-26-sron-methane-super-emitters-preprint"
+}

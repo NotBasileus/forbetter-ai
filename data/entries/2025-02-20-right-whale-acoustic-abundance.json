@@ -1,0 +1,37 @@
+{
+  "id": "2025-02-20-right-whale-acoustic-abundance",
+  "date": "2025-02-20",
+  "added": "2026-12-20",
+  "title": "Deep learning call detector helped estimate right whale numbers in Cape Cod Bay: Cornell",
+  "project": "cornell-right-whale-acoustic-abundance",
+  "category": "nature",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Detector precision and recall, with no comparison to human analysts",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Cornell University researchers, published in Endangered Species Research.",
+  "in_short": "Researchers used AI to pick out the calls of critically endangered right whales in underwater recordings, then combined them with aerial surveys to estimate how many whales were present each day.",
+  "impact": "On recordings from five underwater recording units deployed from February to June 2019, the deep learning detector found right whale upcalls with precision of 0.857 and recall of 0.896, and its detections were used with aerial surveys to estimate daily whale numbers. On the Endangered Species Research abstract and the Cornell release.",
+  "caveats": "One bay and one season of past recordings, analysed by the method's developers. No comparison with human analysts' time or accuracy was given. Use for managing ship traffic or fishing was not reported.",
+  "in_detail": "The detector was trained and validated on labelled recordings, then applied to an array in Cape Cod Bay, and call counts were calibrated against aerial survey counts to estimate daily abundance. The paper appeared in Endangered Species Research on 20 February 2025.",
+  "sources": [
+    {
+      "title": "Acoustic abundance estimation for critically endangered North Atlantic right whales in Cape Cod Bay (Endangered Species Research)",
+      "url": "https://int-res.com/prepress/n01384.html",
+      "kind": "primary"
+    },
+    {
+      "title": "New study advances acoustic monitoring of endangered whale (Cornell Chronicle)",
+      "url": "https://news.cornell.edu/node/330317",
+      "kind": "primary"
+    }
+  ]
+}

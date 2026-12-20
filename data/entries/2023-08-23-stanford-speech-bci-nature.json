@@ -1,0 +1,39 @@
+{
+  "id": "2023-08-23-stanford-speech-bci-nature",
+  "date": "2023-08-23",
+  "added": "2026-12-20",
+  "title": "Peer review confirms brain implant speech decoding at 62 words a minute: BrainGate",
+  "project": "braingate-stanford-speech-neuroprosthesis",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Stanford University, Brown University, Massachusetts General Hospital, the Providence VA and the BrainGate consortium, published in Nature.",
+  "in_short": "The brain implant study that turned a trial participant's attempted speech into text passed peer review with the same results as its preprint.",
+  "impact": "The Nature paper reports decoding at 62 words per minute, with word error rates of 9.1% on a 50-word vocabulary and 23.8% on a 125,000-word vocabulary. The participant, Pat Bennett, trained the system over about 25 sessions of roughly four hours each. On the Nature paper (PMC) and the Brown University release.",
+  "caveats": "Still one participant in a research trial. The figures match the preprint. Daily use outside the lab was not tested.",
+  "in_detail": "The published version confirms the preprint's decoding results; an algorithm identified phoneme patterns from implanted electrodes and a language model turned them into words, like an advanced autocorrect.",
+  "sources": [
+    {
+      "title": "A high-performance speech neuroprosthesis (Nature, PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/10468393",
+      "kind": "primary"
+    },
+    {
+      "title": "Brain-computer interface guides speech-disabled person's intended words to computer screen (Brown University)",
+      "url": "https://www.brown.edu/news/2023-08-23/decoding-speech",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2023-01-21-stanford-speech-bci-preprint"
+}

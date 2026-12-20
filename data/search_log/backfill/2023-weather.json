@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2023-weather-1",
@@ -21,6 +21,21 @@
   {
    "id": "bf-2023-weather-4",
    "query": "GraphCast arXiv 2212.12794 learning skillful medium-range global weather forecasting December 2022",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-weather-5",
+   "query": "AI weather forecast model 2023 July August September results accuracy hurricane track OR heatwave machine learning",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-weather-6",
+   "query": "Pangu-Weather Nature July 2023 forecast accuracy faster ECMWF",
+   "results": 20
+  },
+  {
+   "id": "bf-2023-weather-7",
+   "query": "machine learning nowcasting OR flood forecast 2023 operational results meteorological service evaluation",
    "results": 10
   }
  ],
@@ -143,6 +158,105 @@
    "reason": "Not opened; August 2026. Added to leads.",
    "found_by": [
     "bf-2023-weather-3"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Weather forecasting is having an AI moment (MIT Technology Review)",
+   "url": "https://www.technologyreview.com/2023/07/11/1076067/weather-forecasting-is-having-an-ai-moment/amp/",
+   "date": "2023-07-11",
+   "outcome": "skipped",
+   "reason": "Overview article that re-reports results; not opened.",
+   "found_by": [
+    "bf-2023-weather-5"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "AI accurately forecasts extreme weather up to 23 days ahead (NVIDIA blog)",
+   "url": "https://developer.nvidia.com/blog/ai-accurately-forecasts-extreme-weather-up-to-23-days-ahead/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-weather-5"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "arXiv 2404.17652",
+   "url": "https://www.arxiv.org/pdf/2404.17652",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-weather-5"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Pangu-Weather preprint (arXiv)",
+   "url": "https://arxiv.org/abs/2211.02556v1",
+   "date": "2022-11-03",
+   "outcome": "entry",
+   "entry_id": "2022-11-03-pangu-weather-preprint",
+   "found_by": [
+    "bf-2023-weather-6"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Accurate medium-range global weather forecasting with 3D neural networks (Nature, via PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10356604",
+   "date": "2023-07-05",
+   "outcome": "entry",
+   "entry_id": "2023-07-05-pangu-weather-nature",
+   "found_by": [
+    "bf-2023-weather-6"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Huawei Pangu-Weather released to the public for free (AAP release)",
+   "url": "https://www.aap.com.au/aapreleases/cision20230804ae75410",
+   "date": "2023-08-04",
+   "outcome": "lead",
+   "reason": "Release of the model to the public; not opened. Would need a reported result from use.",
+   "found_by": [
+    "bf-2023-weather-6"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "WeaMyL project report (MET Norway)",
+   "url": "https://weamyl.met.no/assets/files/report23.pdf",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-weather-7"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "EGUsphere preprint egusphere-2023-2621",
+   "url": "https://egusphere.copernicus.org/preprints/2024/egusphere-2023-2621/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-weather-7"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Flood Forecasting Centre annual review 2022 to 2023 (GOV.UK)",
+   "url": "https://www.gov.uk/government/publications/flood-forecasting-centre-annual-review-2022-to-2023/flood-forecasting-centre-annual-review-2022-to-2023",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-weather-7"
    ],
    "category": "weather"
   }

@@ -1,0 +1,38 @@
+{
+  "id": "2023-08-28-cadillac-colonoscopy-ai-trial",
+  "date": "2023-08-28",
+  "added": "2026-12-20",
+  "title": "Colonoscopy AI did not raise detection of advanced adenomas in randomized trial: CADILLAC",
+  "project": "cadillac-colonoscopy-cade-trial",
+  "category": "health",
+  "regions": [
+    "Spain"
+  ],
+  "org_types": [
+    "hospital",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No change in advanced neoplasia detection, about 34% in both arms",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "setback",
+  "who": "Researchers led by Rodrigo Jover at six colonoscopy centres in Spain, published in Annals of Internal Medicine.",
+  "in_short": "In a large trial in Spain, adding AI polyp detection to colonoscopy did not help experienced doctors find more of the growths most likely to become cancer. It mainly found more very small polyps.",
+  "impact": "Among more than 3,000 people with a positive stool blood test, randomly assigned to standard colonoscopy or colonoscopy with computer-aided detection across six centres and 64 endoscopists, advanced adenomas or colorectal cancer were found in about 34% of both groups. The AI raised the total number of adenomas found, driven by smaller growths, and increased removal of polyps under 5 mm. On the NCI Cancer Currents summary and the Annals release.",
+  "caveats": "Endoscopists were experienced, so results may differ for less experienced doctors. More small polyps removed may mean more procedures with small risks of bleeding or perforation. A meta-analysis of 21 trials in the same issue found more small polyps but no gain in advanced adenomas. Long-term cancer outcomes were not measured.",
+  "in_detail": "CADILLAC was a multicentre randomized controlled trial in a faecal immunochemical test screening population. It compared the detection of advanced adenomas or cancer, total adenomas and polyp sizes between colonoscopy with and without computer-aided detection.",
+  "sources": [
+    {
+      "title": "Two studies demonstrate the benefits and limitations of artificial intelligence in colonoscopy (Annals of Internal Medicine, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/999255",
+      "kind": "primary"
+    },
+    {
+      "title": "Colonoscopy computer-aided detection and AI (NCI Cancer Currents blog)",
+      "url": "https://cancer.gov/news-events/cancer-currents-blog/2023/colonoscopy-cad-artificial-intelligence",
+      "kind": "independent"
+    }
+  ]
+}

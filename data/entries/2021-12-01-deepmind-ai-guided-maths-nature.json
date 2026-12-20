@@ -1,0 +1,39 @@
+{
+  "id": "2021-12-01-deepmind-ai-guided-maths-nature",
+  "date": "2021-12-01",
+  "added": "2026-12-20",
+  "title": "AI pointed mathematicians to new results in knot theory and group theory: DeepMind",
+  "project": "deepmind-maths-intuition",
+  "category": "science",
+  "regions": [
+    "United Kingdom",
+    "Australia"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "New results with no measure of how much the AI sped them",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Google DeepMind with mathematicians at the University of Oxford and the University of Sydney.",
+  "in_short": "Machine learning spotted hidden patterns between mathematical objects, and mathematicians used them to prove a new link in knot theory and propose a new approach to a decades-old question about symmetric groups.",
+  "impact": "Per the Nature paper and VentureBeat's report, the AI found that a knot's signature is related to its geometry, which led Oxford mathematicians to define a new quantity, the natural slope, and prove the relationship. In representation theory it pointed to a new approach to the combinatorial invariance conjecture, about 40 years old; the resulting candidate algorithm was checked by computer on more than 3 million examples.",
+  "caveats": "The knot theory result was proved and peer reviewed, but the representation theory work is a candidate approach checked on examples, not a proof of the conjecture. No measure is given of how much faster or further the mathematicians got with the AI. Close call: rated minor rather than higher because neither result is shown to solve a long-open problem.",
+  "in_detail": "Machine learning models searched for patterns and relations between properties of mathematical objects, and attribution techniques showed which properties drove them, guiding mathematicians toward conjectures they then proved or tested. An outside researcher quoted by VentureBeat called it likely the first use of deep learning for mathematical discovery.",
+  "sources": [
+    {
+      "title": "Advancing mathematics by guiding human intuition with AI (Nature, via PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34853458/",
+      "kind": "primary"
+    },
+    {
+      "title": "DeepMind claims AI has aided new discoveries and insights in mathematics (VentureBeat)",
+      "url": "https://venturebeat.com/business/deepmind-claims-ai-has-aided-new-discoveries-and-insights-in-mathematics",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2021-food-water-1",
+   "query": "AI farmers OR crop OR irrigation OR water 2021 results yield increase pilot India OR Africa machine learning",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-food-water-2",
+   "query": "AI food waste OR water leaks OR pest detection 2021 results reduced percent deployment",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-food-water-3",
+   "query": "AI crop monitoring OR locust OR fall armyworm OR drinking water 2021 results deployed farmers measured",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "PlantVillage team lauded for projects to protect food supply amid COVID, locusts (Penn State)",
+   "url": "https://www.psu.edu/news/impact/story/plantvillage-team-lauded-projects-protect-food-supply-amid-covid-locusts",
+   "date": "2021-06-05",
+   "outcome": "skipped",
+   "reason": "The food security figures are for the whole FAO-led locust response; the AI app is a small piece and its share is not separated.",
+   "found_by": [
+    "bf-2021-food-water-3"
+   ],
+   "category": "food-water"
+  }
+ ]
+}

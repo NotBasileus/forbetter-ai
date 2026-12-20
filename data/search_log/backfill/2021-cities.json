@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2021-cities-1",
+   "query": "AI traffic signals OR transit OR city 2021 pilot results reduced delay OR emissions measured fall 2021",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-cities-2",
+   "query": "AI city services 2021 pothole OR inspection OR 311 OR parking machine learning results measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-cities-3",
+   "query": "AI transit OR traffic safety city 2021 report results Pittsburgh OR Las Vegas OR Singapore machine learning measured",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Connected Corridor smart traffic signals pilot (SFMTA)",
+   "url": "https://www.sfmta.com/projects/smart-traffic-signals-pilot",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Signal priority pilot; the page names no AI or machine learning.",
+   "found_by": [
+    "bf-2021-cities-1"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "More data, more engagement: using tech to respond to resident concerns about Philadelphia streets (City of Philadelphia)",
+   "url": "https://phila.gov/2021-11-03-more-data-more-engagement-using-tech-to-respond-to-resident-concerns-about-philadelphia-streets",
+   "date": "2021-11-03",
+   "outcome": "entry",
+   "entry_id": "2021-11-03-philadelphia-ai-road-imaging-pilot",
+   "found_by": [
+    "bf-2021-cities-2"
+   ],
+   "category": "cities"
+  }
+ ]
+}

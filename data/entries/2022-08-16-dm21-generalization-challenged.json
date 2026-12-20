@@ -1,0 +1,36 @@
+{
+  "id": "2022-08-16-dm21-generalization-challenged",
+  "date": "2022-08-16",
+  "added": "2026-12-20",
+  "title": "Outside chemists found DM21's key test did not show it generalizes: Skoltech-led comment",
+  "project": "deepmind-dm21",
+  "category": "science",
+  "regions": [
+    "Russia",
+    "South Korea"
+  ],
+  "org_types": [
+    "university",
+    "research institute",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Questions one benchmark of a tool not widely relied on",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "Researchers from Skoltech, the Zelinsky Institute of Organic Chemistry, HSE University, Yandex and Kyungpook National University, in a comment in Science.",
+  "in_short": "An outside team checked DeepMind's DM21 and argued that its strongest test case looked too much like its training data to prove it learned the physics. Other evidence they examined was inconclusive.",
+  "impact": "Per Skoltech, the group found that the bond-breaking test set on which DM21 beat classic functionals closely resembles fractional-electron systems in its training set, so the result may reflect memorising rather than generalising. Of four other sets of evidence, none was conclusive; only the SIE4x4 results may be reliable, and there DM21's errors grow with distance.",
+  "caveats": "A comment questioning the evidence, not a full re-test showing DM21 is wrong. Whether DeepMind replied is not stated on the page opened. Rated a setback because the check did not confirm the main claim.",
+  "in_detail": "The comment compared the structures in DM21's training data with its bond-breaking benchmark and re-examined the other evidence for its handling of fractional charge and spin.",
+  "sources": [
+    {
+      "title": "Scientists doubt that DeepMind's AI is as good for fractional-charge systems as it seems (Skoltech)",
+      "url": "https://skoltech.ru/en/archived-news/scientists-doubt-that-deepminds-ai-is-as-good-for-fractional-charge-systems-as-it-seems",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2021-12-09-deepmind-dm21-density-functional"
+}

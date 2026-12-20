@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2021-science-1",
+   "query": "machine learning scientific discovery 2021 November new materials OR particles OR astronomy found",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-science-2",
+   "query": "AI discovery 2021 published Nature machine learning found antibiotic OR materials OR physics OR astronomy result December 2021",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-science-3",
+   "query": "DeepMind DM21 density functional Science December 2021 fractional electrons results",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Advancing mathematics by guiding human intuition with AI (Nature, via PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34853458/",
+   "date": "2021-12-01",
+   "outcome": "entry",
+   "entry_id": "2021-12-01-deepmind-ai-guided-maths-nature",
+   "found_by": [
+    "lead"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "DeepMind claims AI has aided new discoveries and insights in mathematics (VentureBeat)",
+   "url": "https://venturebeat.com/business/deepmind-claims-ai-has-aided-new-discoveries-and-insights-in-mathematics",
+   "date": "2021-12-01",
+   "outcome": "on-site",
+   "reason": "Coverage of the same result; used as the independent source.",
+   "found_by": [
+    "lead"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "DeepMind AI tackles one of chemistry's most valuable techniques (Nature news, via PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34893781/",
+   "date": "2021-12",
+   "outcome": "skipped",
+   "reason": "PubMed record of a news item with no figures; DM21 needs its Science paper or DeepMind's page.",
+   "found_by": [
+    "bf-2021-science-2"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Simulating matter on the quantum scale with AI (Google DeepMind)",
+   "url": "https://deepmind.google/blog/simulating-matter-on-the-quantum-scale-with-ai/",
+   "date": "2021-12-09",
+   "outcome": "entry",
+   "entry_id": "2021-12-09-deepmind-dm21-density-functional",
+   "found_by": [
+    "bf-2021-science-3"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Scientists doubt that DeepMind's AI is as good for fractional-charge systems as it seems (Skoltech)",
+   "url": "https://skoltech.ru/en/archived-news/scientists-doubt-that-deepminds-ai-is-as-good-for-fractional-charge-systems-as-it-seems",
+   "date": "2022-08-16",
+   "outcome": "entry",
+   "entry_id": "2022-08-16-dm21-generalization-challenged",
+   "found_by": [
+    "bf-2021-science-3"
+   ],
+   "category": "science"
+  }
+ ]
+}

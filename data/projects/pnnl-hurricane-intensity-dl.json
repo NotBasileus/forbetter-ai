@@ -1,0 +1,6 @@
+{
+  "id": "pnnl-hurricane-intensity-dl",
+  "name": "PNNL deep learning hurricane intensity model",
+  "description": "A deep learning model from Pacific Northwest National Laboratory that forecasts how strong Atlantic hurricanes will become over the next day.",
+  "status": "active"
+}

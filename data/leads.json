@@ -1757,13 +1757,6 @@
     "why": "Found by the Q4 2022 backfill; read: court workstream scored AWS, Google, IBM and Microsoft transcription and translation for Spanish speakers at filing counters on a 0 to 5 scale, with no baseline. For the 2020 backfill; check it clears the bar."
   },
   {
-    "title": "DeepMind claims AI has aided new discoveries in mathematics (VentureBeat)",
-    "date": "2021-12",
-    "url": "https://venturebeat.com/business/deepmind-claims-ai-has-aided-new-discoveries-and-insights-in-mathematics",
-    "category": "science",
-    "why": "Found by the Q4 2022 backfill; not opened; DeepMind work with mathematicians, for the 2021 backfill."
-  },
-  {
     "title": "CottonAce Kharif 2021 field report (Wadhwani AI)",
     "date": null,
     "url": "https://wadhwaniai.org/cottonace_k21",
@@ -1995,13 +1988,6 @@
     "why": "Found by the Q2 2022 backfill; not opened; vendor case study, check for figures."
   },
   {
-    "title": "Advancing mathematics by guiding human intuition with AI (Nature, DeepMind)",
-    "date": "2021-12",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/34853458/",
-    "category": "science",
-    "why": "Found by the Q2 2022 backfill; not opened beyond the search result; December 2021 result, for the 2021 backfill. Check the outside check status of the knot theory and representation theory findings."
-  },
-  {
     "title": "Massive methane emissions by oil and gas industry detected from space (CNRS; Science, Lauvaux et al.)",
     "date": "2022-02-03",
     "url": "https://www.cnrs.fr/en/massive-methane-emissions-oil-and-gas-industry-detected-space",
@@ -2014,5 +2000,40 @@
     "url": "https://lin-web.clarkson.edu/~jmatthew/publications/ShotSpotterReport_MatthewsMurrayDean_202208.pdf",
     "category": "safety",
     "why": "Found by the Q1 2022 backfill; not opened. An outside evaluation of gunshot detection in use; check what the AI does in the system and what was measured."
+  },
+  {
+    "title": "Machine Learning for Workflow Applications in Screening Mammography: Systematic Review and Meta-Analysis (Radiology)",
+    "date": "2021-10-19",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8717814",
+    "category": "health",
+    "why": "Found by the Q4 2021 backfill; abstract read: 15 retrospective studies, pooled sensitivity 75.4% vs 73.0% for readers and specificity 90.6% vs 88.6%, neither significant. Held with the colonoscopy meta-analysis lead: decide once whether pooled reviews of a kind of tool get entries."
+  },
+  {
+    "title": "Illinois IDES Contact Center AI virtual agent (NASCIO 2021 award entry)",
+    "date": "2020-03",
+    "url": "https://www.nascio.org/wp-content/uploads/2021/08/20210526-IL-NASCIO-EIT-Chatbot.pdf",
+    "category": "public-services",
+    "why": "Found by the Q4 2021 backfill; read: 6.5 million+ chatbot conversations, 140,000+ inquiries a day, over 90% accuracy, against existing systems meeting 2.5% of requests; savings are estimates. A 2020 result for the 2020 backfill; find an earlier dated public source (Google Cloud case study)."
+  },
+  {
+    "title": "Georgia COVID-19 and unemployment chatbot (NASCIO 2021 award entry)",
+    "date": "2020-04-06",
+    "url": "https://www.nascio.org/wp-content/uploads/2021/08/GA_2021_NASCIO-Chatbot.pdf",
+    "category": "public-services",
+    "why": "Found by the Q4 2021 backfill; read: 7.3 million questions from 4.4 million users in a year on Microsoft QnA Maker, under 1% unanswered. Use counts; a 2020 result for the 2020 backfill. Check the award entry date."
+  },
+  {
+    "title": "Robust ecological analysis of camera trap data labelled by a machine learning model (Methods in Ecology and Evolution)",
+    "date": "2021-01",
+    "url": "https://dspace.stir.ac.uk/bitstream/1893/32410/1/2041-210X.13576.pdf",
+    "category": "nature",
+    "why": "Found by the Q4 2021 backfill; abstract read: ML labels for 26 Central African species gave species richness, activity and occupancy (3 of 4 species) equivalent to expert labels on 23,868 out-of-sample images. Accepted 25 January 2021; find the online date (Q1 2021 window). Same Stirling and Appsilon team as the 2023 Gabon entry."
+  },
+  {
+    "title": "250,000 tonnes of shipping CO2 emissions saved thanks to machine learning insight (University of Southampton)",
+    "date": "2020-07",
+    "url": "https://www.southampton.ac.uk/news/2020/07/machine-learning-saves-co2.page",
+    "category": "climate",
+    "why": "Found by the Q4 2021 backfill; not opened. Check whether the saving was measured or estimated."
   }
 ]

@@ -1,0 +1,6 @@
+{
+  "id": "deepmind-dgmr-nowcasting",
+  "name": "DeepMind rain nowcasting (DGMR)",
+  "description": "A deep generative model from Google DeepMind and the UK Met Office that forecasts rain up to two hours ahead from radar.",
+  "status": "active"
+}

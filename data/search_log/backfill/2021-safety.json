@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2021-safety-1",
+   "query": "AI road safety OR fraud detection OR wildfire detection 2021 results deployment fewer crashes OR detected",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-safety-2",
+   "query": "AI cybersecurity OR child safety OR scam OR fraud 2021 results blocked removed machine learning report numbers",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-safety-3",
+   "query": "AI wildfire detection cameras OR drowning detection OR workplace safety 2021 results fires detected first deployment",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Waycare Nevada project (Repairer Driven News)",
+   "url": "https://www.repairerdrivennews.com/2021/06/16/ai-traffic-management-firm-waycare-says-nevada-project-cut-crashes-18/",
+   "date": "2021-06-16",
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2021-safety-1"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Google Maps blocked 100 million abusive edits in 2021 thanks to AI (Android Central)",
+   "url": "https://androidcentral.com/apps-software/google-maps-blocked-100-million-abusive-edits-in-2021-thanks-to-ai",
+   "date": "2022-03-28",
+   "outcome": "skipped",
+   "reason": "Company-wide enforcement totals from machine learning and human operators together; the AI share is not separated (as for Google's 2022 Ads Safety Report).",
+   "found_by": [
+    "bf-2021-safety-2"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "How we fought Search spam on Google in 2021 (Google Search Central)",
+   "url": "https://developers.google.com/search/blog/2022/04/webspam-report-2021",
+   "date": "2022-04",
+   "outcome": "skipped",
+   "reason": "The page body did not load; no figures could be checked.",
+   "found_by": [
+    "bf-2021-safety-2"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI sifts through video data to spot fires (Route Fifty)",
+   "url": "https://www.route-fifty.com/digital-government/2021/07/ai-sifts-through-video-data-to-spot-fires/316438/",
+   "date": "2021-07-21",
+   "outcome": "entry",
+   "entry_id": "2021-07-21-sonoma-ai-smoke-detection-911-faster",
+   "found_by": [
+    "bf-2021-safety-3"
+   ],
+   "category": "weather"
+  }
+ ]
+}

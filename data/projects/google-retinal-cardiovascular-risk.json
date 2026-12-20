@@ -1,0 +1,6 @@
+{
+  "id": "google-retinal-cardiovascular-risk",
+  "name": "Google retinal photo cardiovascular risk model",
+  "description": "A Google deep learning model that estimates heart disease risk factors, such as age, blood pressure and smoking, from photos of the back of the eye.",
+  "status": "active"
+}

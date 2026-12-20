@@ -1,0 +1,32 @@
+{
+  "id": "2017-08-31-google-retinal-photos-cardiovascular-risk-preprint",
+  "date": "2017-08-31",
+  "added": "2026-12-20",
+  "title": "Eye photos predicted heart risk factors and later cardiac events: Google",
+  "project": "google-retinal-cardiovascular-risk",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Cardiac event AUC 0.70, with no sized comparison to existing calculators",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Google researchers.",
+  "in_short": "On past records, a Google AI model read photos of the back of the eye and estimated a person's age, blood pressure and smoking status, and gave a rough prediction of who would later have a major heart event.",
+  "impact": "The arXiv preprint reports models trained on 284,335 patients and validated on two independent sets of 12,026 and 999 patients. They predicted age within 3.26 years and systolic blood pressure within 11.23 mmHg, with AUCs of 0.97 for sex, 0.71 for smoking and 0.70 for major adverse cardiac events.",
+  "caveats": "Tested on past data only. Few cardiac events were in the data, so the event prediction is uncertain, and the preprint abstract gives no comparison with standard risk calculators. Researchers were from Google, the builder. Whether it would help patients was not studied.",
+  "in_detail": "Deep learning models were trained on retinal fundus photographs linked to health data, then tested on held-out datasets. Besides direct risk factors, the model's combined output was scored on predicting major adverse cardiac events over follow-up.",
+  "sources": [
+    {
+      "title": "Predicting Cardiovascular Risk Factors from Retinal Fundus Photographs using Deep Learning (arXiv)",
+      "url": "https://arxiv.org/abs/1708.09843",
+      "kind": "primary"
+    }
+  ]
+}

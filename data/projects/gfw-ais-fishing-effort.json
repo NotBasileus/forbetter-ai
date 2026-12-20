@@ -1,0 +1,6 @@
+{
+  "id": "gfw-ais-fishing-effort",
+  "name": "Global Fishing Watch fishing activity from vessel tracking",
+  "description": "Global Fishing Watch models that read ships' AIS position broadcasts to tell what kind of vessel each is and when it is fishing, mapping fishing worldwide.",
+  "status": "active"
+}

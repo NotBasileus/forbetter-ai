@@ -1,0 +1,38 @@
+{
+  "id": "2018-02-13-vizai-contact-fda-stroke-alerts",
+  "date": "2018-02-13",
+  "added": "2026-12-20",
+  "title": "FDA allowed AI stroke alerts that reached specialists 52 minutes sooner on average: Viz.ai",
+  "project": "vizai-stroke-lvo-alerts",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Time saved given without the usual notification time to size it",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Viz.ai, with the US Food and Drug Administration.",
+  "in_short": "US regulators allowed the first AI software that reads stroke scans and texts a specialist when it suspects a large blocked vessel. In the study behind the decision, alerts reached specialists sooner than usual in most cases, on past scans.",
+  "impact": "The FDA said its decision drew on a retrospective study of 300 CT images, with the software compared with two trained neuroradiologists. ITN reports the study found 90% sensitivity and 90% specificity, with a median scan-to-notification time under 6 minutes. Alerts reached the specialist faster in over 95% of cases, saving 6 to 206 minutes, 52 minutes on average.",
+  "caveats": "Results come from the maker's study as submitted to the FDA, mainly on past images; the usual notification time is not given. Faster alerts were not shown to change treatment or recovery. The software is only for stroke specialists, does not replace full evaluation, and images must still be reviewed on a workstation.",
+  "in_detail": "The software analyses brain CT images for a suspected large vessel blockage and sends a notification to a stroke specialist's mobile device. The FDA authorized it through the De Novo pathway, for devices with no existing equivalent, citing real-world evidence and a clinical study showing earlier notification.",
+  "sources": [
+    {
+      "title": "FDA press announcement on the Viz.ai ContaCT stroke software (February 2018)",
+      "url": "https://www.fda.gov/NewsEvents/Newsroom/PressAnnouncements/ucm596575.htm",
+      "kind": "primary"
+    },
+    {
+      "title": "ITN report on the FDA clearance of AI stroke decision support software (February 2018)",
+      "url": "https://www.itnonline.com/content/fda-clears-first-ai-powered-clinical-decision-support-software-stroke",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2018-02-22-gfw-global-fishing-footprint-science",
+  "date": "2018-02-22",
+  "added": "2026-12-20",
+  "title": "AI on ship-tracking signals mapped fishing across 55% of the ocean: Global Fishing Watch",
+  "project": "gfw-ais-fishing-effort",
+  "category": "nature",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "nonprofit",
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy against registries, with no comparison to other methods",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Global Fishing Watch, SkyTruth, Google, Stanford, UC Santa Barbara and Dalhousie University.",
+  "in_short": "On past tracking data, researchers used AI to read billions of position signals from ships and map where industrial fishing happens. They found fishing covered more than half of the ocean in 2016, an area over four times that of all farmland.",
+  "impact": "Per Stanford, the Science study processed billions of AIS signals from more than 70,000 fishing vessels from 2012 to 2016. The algorithms identified vessel type and fishing activity and estimated length, engine power and tonnage with over 90% accuracy against official registries. Fishing covered more than 55% of the ocean in 2016, with China, Spain, Taiwan, Japan and South Korea making over 85% of high seas effort.",
+  "caveats": "Only vessels that broadcast AIS are covered: a small share of the world's 2.9 million motorized fishing vessels, though up to about three quarters of the larger ones. Smaller boats are largely missed. The ocean-area figure is for 2016 only. Accuracy was checked against registries, not against observed fishing on every vessel.",
+  "in_detail": "The algorithms classified vessels and detected fishing from movement patterns in AIS position tracks, and vessel characteristics were checked against official fleet registries. The authors describe the ocean-area estimate as lower than earlier estimates but more precise.",
+  "sources": [
+    {
+      "title": "Stanford Report article on tracking fishing from space (February 2018)",
+      "url": "https://news.stanford.edu/2018/02/22/tracking-fishing-space/",
+      "kind": "primary"
+    }
+  ]
+}

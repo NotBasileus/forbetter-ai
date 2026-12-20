@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30",
+ "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31",
  "searches": [
   {
    "id": "bf-2018-accessibility-1",
@@ -22,6 +22,11 @@
    "id": "bf-2018-accessibility-4",
    "query": "2018 AI accessibility launch results users deaf blind captions study April May June 2018",
    "results": 10
+  },
+  {
+   "id": "bf-2018-accessibility-5",
+   "query": "2018 AI accessibility blind OR deaf app results January February March 2018 launch users study",
+   "results": 10
   }
  ],
  "items": [
@@ -32,6 +37,17 @@
    "reason": "No date on the page and no measured result: captions in 10 classrooms and student anecdotes only.",
    "found_by": [
     "bf-2018-accessibility-1"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Designing a face recognition application for people with visual impairments (Facebook Research)",
+   "url": "https://research.facebook.com/blog/2018/4/designing-a-face-recognition-application-for-people-with-visual-impairments/",
+   "date": "2018-04-23",
+   "outcome": "lead",
+   "reason": "April 2018 research post on a face recognition app for blind and low-vision users; not opened. Kept as a lead to check for a user study with figures.",
+   "found_by": [
+    "bf-2018-accessibility-5"
    ],
    "category": "accessibility"
   }

@@ -1,0 +1,33 @@
+{
+  "id": "2018-02-19-google-retinal-cardiovascular-nature-bme",
+  "date": "2018-02-19",
+  "added": "2026-12-20",
+  "title": "Peer review confirmed eye photos can estimate heart risk factors: Google",
+  "project": "google-retinal-cardiovascular-risk",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of preprint figures",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Google researchers.",
+  "in_short": "Google's study estimating heart disease risk factors from eye photos was published after peer review, with the same main results as its 2017 preprint, on past records.",
+  "impact": "Google reports the Nature Biomedical Engineering paper, trained on 284,335 patients and tested on sets of 12,026 and 999, told smokers from non-smokers 71% of the time, predicted systolic blood pressure within 11 mmHg on average, and picked the patient who later had a major cardiac event 70% of the time. Google says this approaches risk calculators that need a blood draw, without giving their figures.",
+  "caveats": "Past data only, with a few hundred cardiac events. The comparison with blood-test calculators is not given in figures on the pages opened. Researchers were from Google. Use in care was not tested.",
+  "in_detail": "The published paper reports the same training and validation set sizes as the preprint. Google says larger datasets with more cardiac events are needed, and plans to study how treatments such as medication change the model's risk estimates.",
+  "sources": [
+    {
+      "title": "Assessing Cardiovascular Risk Factors with Computer Vision (Google Research blog)",
+      "url": "https://www.research.google/blog/assessing-cardiovascular-risk-factors-with-computer-vision/",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2017-08-31-google-retinal-photos-cardiovascular-risk-preprint"
+}

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30",
+ "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31",
  "searches": [
   {
    "id": "bf-2018-energy-1",
@@ -21,6 +21,11 @@
   {
    "id": "bf-2018-energy-4",
    "query": "2018 AI energy savings HVAC OR grid OR solar machine learning results reported April May June 2018 building pilot percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-energy-5",
+   "query": "2018 AI weather OR climate OR energy result first quarter 2018 machine learning forecast utility deployed savings January",
    "results": 10
   }
  ],

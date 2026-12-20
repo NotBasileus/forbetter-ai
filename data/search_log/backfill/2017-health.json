@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2017-10-01 to 2017-12-31; then 2017-07-01 to 2017-09-30",
+ "window": "2017-10-01 to 2017-12-31; then 2017-07-01 to 2017-09-30; then 2017-06-12 to 2017-06-30",
  "searches": [
   {
    "id": "bf-2017-health-1",
@@ -31,6 +31,36 @@
   {
    "id": "bf-2017-health-6",
    "query": "machine learning medical imaging 2017 FDA cleared OR trial results summer 2017 deep learning",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-health-7",
+   "query": "deep learning medical study June 2017 results doctors accuracy published machine learning diagnosis",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-health-8",
+   "query": "JAMA Ehteshami Bejnordi 2017 deep learning lymph node metastases breast cancer pathologists AUC abstract",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-health-9",
+   "query": "AI hospital OR patients results announced late June 2017 machine learning sepsis OR readmissions OR cancer screening",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-health-10",
+   "query": "\"June 2017\" artificial intelligence study results diabetic OR cancer OR heart machine learning accuracy",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-health-11",
+   "query": "machine learning hospital deployment 2017 results reduced deaths OR readmissions OR length of stay published evaluation",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-health-12",
+   "query": "Shimabukuro \"Effect of a machine learning-based severe sepsis prediction algorithm on patient survival and hospital length of stay\" BMJ Open Respiratory Research 2017 published",
    "results": 10
   }
  ],
@@ -87,6 +117,53 @@
    "entry_id": "2017-07-06-stanford-arrhythmia-cnn-cardiologists",
    "found_by": [
     "bf-2017-health-4"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Diagnostic Assessment of Deep Learning Algorithms for Detection of Lymph Node Metastases in Women With Breast Cancer (JAMA, via PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5820737",
+   "date": "2017-12-12",
+   "outcome": "entry",
+   "entry_id": "2017-12-12-camelyon16-algorithms-vs-pathologists-jama",
+   "found_by": [
+    "lead",
+    "bf-2017-health-8"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Machine-learning algorithm predicts severe sepsis in hospital patients (Healio)",
+   "url": "https://cm.healio.com/news/infectious-disease/20170608/machinelearning-algorithm-predicts-severe-sepsis-in-hospital-patients",
+   "date": "2017-06-08",
+   "outcome": "skipped",
+   "reason": "June 8, 2017, before the site's June 12, 2017 start; not opened.",
+   "found_by": [
+    "bf-2017-health-9"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Reducing patient mortality, length of stay and readmissions through machine learning-based sepsis prediction (BMJ Open Quality, via PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5699136",
+   "date": "2017-10-25",
+   "outcome": "entry",
+   "entry_id": "2017-10-25-dascena-cape-regional-sepsis-mortality",
+   "found_by": [
+    "bf-2017-health-9",
+    "bf-2017-health-11"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Effect of a machine learning-based severe sepsis prediction algorithm on patient survival and hospital length of stay: a randomised clinical trial (via PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/5687546",
+   "date": "2017-11-01",
+   "outcome": "entry",
+   "entry_id": "2017-11-01-dascena-ucsf-sepsis-randomized-trial",
+   "found_by": [
+    "bf-2017-health-11",
+    "bf-2017-health-12"
    ],
    "category": "health"
   }

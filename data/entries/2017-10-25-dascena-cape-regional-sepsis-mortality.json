@@ -1,0 +1,33 @@
+{
+  "id": "2017-10-25-dascena-cape-regional-sepsis-mortality",
+  "date": "2017-10-25",
+  "added": "2026-12-20",
+  "title": "Sepsis deaths fell after a hospital began using an alert algorithm: Dascena",
+  "project": "dascena-insight-sepsis",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "hospital"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Sepsis-related deaths fell from 7.37% to 2.93% after use began",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Cape Regional Medical Center in New Jersey and Dascena, which makes the InSight algorithm.",
+  "in_short": "After a New Jersey hospital started using a machine learning sepsis warning in its emergency department, intensive care and wards, fewer patients with suspected sepsis died in hospital than before.",
+  "impact": "On the BMJ Open Quality paper, sepsis-related in-hospital mortality fell from 7.37% at baseline to an average of 2.93% after the algorithm was introduced, across 1,328 cases. 30-day readmissions fell from 46.19% to 23.03%. Length of stay fell from 3.35 to 3.03 days, a change that was not statistically significant.",
+  "caveats": "A before-and-after quality improvement study at one hospital, with no comparison group; the authors say it cannot show cause and effect, and other changes over the same time could explain part of the fall. A Dascena employee is a co-author. Each period had a few hundred cases, so chance may explain part of the change.",
+  "in_detail": "A prospective quality improvement study comparing a baseline period of 407 cases with post-implementation periods of 336, 381 and 204 cases. The algorithm drew on routine electronic health record data to flag patients at risk of sepsis to staff across three care settings.",
+  "sources": [
+    {
+      "title": "Reducing patient mortality, length of stay and readmissions through machine learning-based sepsis prediction in the emergency department, intensive care unit and hospital floor units (BMJ Open Quality, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5699136",
+      "kind": "primary"
+    }
+  ]
+}

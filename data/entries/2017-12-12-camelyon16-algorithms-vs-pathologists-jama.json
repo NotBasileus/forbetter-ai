@@ -1,0 +1,38 @@
+{
+  "id": "2017-12-12-camelyon16-algorithms-vs-pathologists-jama",
+  "date": "2017-12-12",
+  "added": "2026-12-20",
+  "title": "Top lymph node cancer algorithms matched an expert pathologist on slides: CAMELYON16",
+  "project": "camelyon16-lymph-node-challenge",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Top algorithms about level with an expert pathologist with unlimited time",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "A challenge led by Radboud University Medical Center in the Netherlands, with 23 teams from universities and companies.",
+  "in_short": "On a set of past breast cancer lymph node slides, the best challenge algorithms spotted cancer spread about as well as an expert pathologist with no time limit, and better than pathologists given a two-hour limit.",
+  "impact": "On the JAMA paper, 32 algorithms from 23 teams were tested on 129 slides, 49 with metastases. The best five averaged an AUC of 0.960, against 0.966 for one pathologist with no time limit, who took about 30 hours. Seven algorithms beat a panel of 11 pathologists working under a simulated 2-hour limit, whose mean AUC was 0.810. The best algorithm reached 0.994.",
+  "caveats": "The slides were past cases judged in a challenge, not in clinical work, and 25 of the 32 algorithms did not beat the time-limited panel. The comparison with a single unhurried pathologist rests on one person. The challenge leaderboard was public before the paper, so some algorithm results may be earlier; the comparison with pathologists first appeared here.",
+  "in_detail": "Teams trained on 270 whole-slide images of sentinel lymph node sections and were scored on a held-out test set against pathologists reading the same glass slides. Whole-slide classification was measured by AUC and lesion detection by FROC score, where the top algorithm scored 0.807 against 0.724 for the unhurried pathologist.",
+  "sources": [
+    {
+      "title": "Diagnostic Assessment of Deep Learning Algorithms for Detection of Lymph Node Metastases in Women With Breast Cancer (JAMA, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5820737",
+      "kind": "primary"
+    },
+    {
+      "title": "Artificial intelligence promising for CA, retinopathy diagnoses (Medical Xpress)",
+      "url": "https://medicalxpress.com/news/2017-12-artificial-intelligence-ca-retinopathy.amp",
+      "kind": "independent"
+    }
+  ]
+}

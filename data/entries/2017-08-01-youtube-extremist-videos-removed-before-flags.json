@@ -1,0 +1,37 @@
+{
+  "id": "2017-08-01-youtube-extremist-videos-removed-before-flags",
+  "date": "2017-08-01",
+  "added": "2026-12-20",
+  "title": "Machine learning flagged most removed extremist videos before any user did: YouTube",
+  "project": "youtube-extremist-content-detection",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Removals doubled in a month; no accuracy or harm measure",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "YouTube, part of Google.",
+  "in_short": "YouTube said its machine learning now found most of the violent extremist videos it removed before any viewer reported them, and that it took down twice as many as before.",
+  "impact": "Fortune reported YouTube's August 1 figures: more than 75% of videos removed for violent extremism in the past month were taken down before any human flag, and the company removed twice as many such videos, at twice the rate. In an October 17 update, YouTube put the share removed before a human flag at over 83%.",
+  "caveats": "All figures come from YouTube itself, with no outside check. No accuracy figure is given, and YouTube acknowledged that both its systems and its reviewers make mistakes. Removals measure moderation work, not whether exposure to extremist content or its harms fell. The baseline period for the doubling is not described.",
+  "in_detail": "The classifiers were trained on examples from human review, with YouTube saying staff manually reviewed over a million videos to improve flagging. The figures are platform-wide monthly counts of removals, compared with an earlier period that the sources do not describe.",
+  "sources": [
+    {
+      "title": "An update on our commitment to fight violent extremist content online (YouTube Official Blog)",
+      "url": "https://blog.youtube/news-and-events/an-update-on-our-commitment-to-fight/",
+      "kind": "primary"
+    },
+    {
+      "title": "Fortune report on YouTube machine learning for terror content (August 2017)",
+      "url": "https://fortune.com/2017/08/01/youtube-machine-learning-terror-content/",
+      "kind": "independent"
+    }
+  ]
+}

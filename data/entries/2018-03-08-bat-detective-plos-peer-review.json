@@ -1,0 +1,36 @@
+{
+  "id": "2018-03-08-bat-detective-plos-peer-review",
+  "date": "2018-03-08",
+  "added": "2026-12-20",
+  "title": "Bat call detector beat commercial tools in peer-reviewed paper: Bat Detective",
+  "project": "bat-detective-batdetect",
+  "category": "nature",
+  "regions": [
+    "United Kingdom",
+    "Romania",
+    "Bulgaria"
+  ],
+  "org_types": [
+    "university",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University College London with the Zoological Society of London, the Bat Conservation Trust, the British Trust for Ornithology, Imperial College London and others.",
+  "in_short": "The bat call detector from the 2017 preprint was published after peer review, confirming that it found bat calls in survey recordings far more reliably than commercial tools.",
+  "impact": "On the PLoS Computational Biology paper, the full network reached average precision of 0.895, 0.866 and 0.882 on three test sets, against 0.189 to 0.553 for SonoBat, SCAN'R and Kaleidoscope. On Jersey monitoring from 2011 to 2015, the fast version found 107.69 calls per sampling event against 64.95 for SonoBat, and 29.57 bat passes against 27.27, across 216 events.",
+  "caveats": "Results are still on past recordings. Bat passes, the usual survey measure, rose only slightly. The paper does not show use in a live survey program or a change in conservation decisions.",
+  "in_detail": "The published version reports the same comparison design as the preprint, with average precision by test set in its main table and statistical tests on the Jersey counts. The paper was received in August 2017 and accepted in January 2018.",
+  "sources": [
+    {
+      "title": "Bat detective: Deep learning tools for bat acoustic signal detection (PLoS Computational Biology, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5843167",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2017-06-29-bat-detective-call-detection-preprint"
+}

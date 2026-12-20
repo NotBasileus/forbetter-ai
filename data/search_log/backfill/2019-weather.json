@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks; then 2019-01-01 to 2019-03-31 (Q1 2019), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2019-weather-1",
@@ -56,6 +56,21 @@
   {
    "id": "bf-2019-weather-11",
    "query": "Mignan Broccardo \"One neuron versus deep learning in aftershock prediction\" Nature 2019",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-weather-12",
+   "query": "early 2019 machine learning weather forecast OR flood OR wildfire results published January March",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-weather-13",
+   "query": "2019 deep learning earthquake detection OR hurricane intensity OR rainfall forecast study January March",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-weather-14",
+   "query": "2019 machine learning weather forecast agency operational improvement Met Office OR NOAA early 2019",
    "results": 10
   }
  ],
@@ -126,6 +141,17 @@
    "found_by": [
     "lead",
     "bf-2019-weather-10"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Predicting the holy grail of climate forecasting: a new model and a new public dataset (Microsoft Research)",
+   "url": "https://www.microsoft.com/en-us/research/?p=563532",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Won a forecasting contest, but the page gives no skill figures against the baselines.",
+   "found_by": [
+    "bf-2019-weather-12"
    ],
    "category": "weather"
   }

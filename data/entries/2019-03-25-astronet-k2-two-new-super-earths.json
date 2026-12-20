@@ -1,0 +1,37 @@
+{
+  "id": "2019-03-25-astronet-k2-two-new-super-earths",
+  "date": "2019-03-25",
+  "added": "2026-12-20",
+  "title": "Neural network found two new super-Earths in noisy K2 telescope data: AstroNet-K2",
+  "project": "astronet-k2",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Two planets found; no comparison with other search methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Anne Dattilo and colleagues at the University of Texas at Austin.",
+  "in_short": "A neural network searching noisy data from NASA's K2 telescope mission flagged two planets larger than Earth that earlier searches had missed, and astronomers confirmed both.",
+  "impact": "The network reached 98% accuracy on its test set at telling exoplanet signals from false positives, and was used to identify and validate two previously unknown planets, both super-Earths orbiting sun-like stars, with orbits of about 13 and 3 days. Per the arXiv preprint and MIT Technology Review.",
+  "caveats": "The builders report the results. The abstract says the model still needs human supervision to produce a complete and reliable candidate list. No comparison with other search methods on the same data is given.",
+  "in_detail": "AstroNet-K2 classifies light curves from the K2 mission, which kept observing after Kepler lost two reaction wheels and had extra noise, including scattered light while Mars crossed the field of view in 2016 and 2017. Candidates it flagged were then vetted and validated by the team.",
+  "sources": [
+    {
+      "title": "Identifying Exoplanets with Deep Learning II: Two New Super-Earths Uncovered by a Neural Network in K2 Data (arXiv)",
+      "url": "https://export.arxiv.org/abs/1903.10507",
+      "kind": "primary"
+    },
+    {
+      "title": "Deep learning has found two exoplanets that human astronomers missed (MIT Technology Review)",
+      "url": "https://www.technologyreview.com/2019/04/01/136239/deep-learning-has-found-two-exoplanets-that-human-astronomers-missed/",
+      "kind": "independent"
+    }
+  ]
+}

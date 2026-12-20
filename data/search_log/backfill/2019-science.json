@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks; then 2019-01-01 to 2019-03-31 (Q1 2019), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2019-science-1",
@@ -52,6 +52,21 @@
    "id": "bf-2019-science-10",
    "query": "Huang \"Finding Strong Gravitational Lenses in the DESI DECam Legacy Survey\" arXiv 2019 335 candidates",
    "results": 10
+  },
+  {
+   "id": "bf-2019-science-11",
+   "query": "Dattilo \"Identifying Exoplanets with Deep Learning II\" K2 two super-Earths March 2019 Astronomical Journal",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-science-12",
+   "query": "early 2019 machine learning chemistry OR materials OR mathematics discovery published results",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-science-13",
+   "query": "2019 machine learning protein-free physics discovery OR new antibiotics OR catalyst January February March",
+   "results": 10
   }
  ],
  "items": [
@@ -98,6 +113,18 @@
    "reason": "Preprint arXiv 1903.10507 from March 2019; for the Q1 2019 window.",
    "found_by": [
     "bf-2019-science-9"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Identifying Exoplanets with Deep Learning II: Two New Super-Earths Uncovered by a Neural Network in K2 Data (arXiv)",
+   "url": "https://export.arxiv.org/abs/1903.10507",
+   "date": "2019-03-25",
+   "outcome": "entry",
+   "entry_id": "2019-03-25-astronet-k2-two-new-super-earths",
+   "found_by": [
+    "lead",
+    "bf-2019-science-11"
    ],
    "category": "science"
   }

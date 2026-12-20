@@ -1,0 +1,6 @@
+{
+  "id": "stanford-mit-tri-battery-lifetime-ml",
+  "name": "Stanford, MIT and Toyota Research Institute battery lifetime prediction",
+  "description": "A machine learning method that predicts how long lithium-ion battery cells will last from their first few charging cycles.",
+  "status": "active"
+}

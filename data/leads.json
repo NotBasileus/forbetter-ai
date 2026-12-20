@@ -2349,7 +2349,7 @@
     "date": null,
     "url": "https://www.route-fifty.com/health-human-services/2019/01/artificial-intelligence-lead-flint/153911/",
     "category": "food-water",
-    "why": "Found by the Q4 2020 backfill; not opened. A machine learning model to find lead pipes in Flint: the 2017 arXiv paper is within the June 2017 scope, and The Atlantic (republished by Route Fifty, January 2019) reported a fall in hit rate after the city moved away from it, a likely setback. For the 2017 to 2019 backfill; also see arxiv.org/pdf/1806.10692."
+    "why": "The January 2019 report is now an entry (2019-01-03-flint-lead-pipe-hit-rate-without-model). Still to add: the original 2017 model result (arXiv 1707.01591), for the 2017 backfill, with the 2019 entry updating it."
   },
   {
     "title": "Snake species identification from photos against human experts (Frontiers in Artificial Intelligence, 2021-04-20, PMC8093445)",
@@ -2364,13 +2364,6 @@
     "url": "https://sri.com/publication/education-learning-pubs/when-adaptive-learning-is-effective-learning-comparison-of-an-adaptive-learning-system-to-teacher-led-instruction",
     "category": "education",
     "why": "Interactive Learning Environments paper, co-authored by Squirrel AI. Neither the SRI page nor the abstract gives effect sizes, only that adaptive learning beat expert teachers; needs figures from the full paper before it qualifies."
-  },
-  {
-    "title": "Machine learning can boost the value of wind energy (Google)",
-    "date": "2019-02-26",
-    "url": "https://blog.google/innovation-and-ai/products/machine-learning-can-boost-value-wind-energy/",
-    "category": "energy",
-    "why": "DeepMind wind power forecasting from 2019; for the 2019 backfill. Not opened yet."
   },
   {
     "title": "Microsoft and ICRISAT AI sowing app (Microsoft News India)",
@@ -2415,13 +2408,6 @@
     "why": "Independent comparison of a machine-learning risk flag with prior performance. Dated 2021; check whether it is already covered."
   },
   {
-    "title": "Real-time Continuous Transcription with Live Transcribe (Google Research)",
-    "date": "2019-02",
-    "url": "https://research.google/blog/real-time-continuous-transcription-with-live-transcribe/",
-    "category": "accessibility",
-    "why": "Live Transcribe launch; check for measured results in the Q1 2019 window."
-  },
-  {
     "title": "Using Data Science in Policy (Behavioural Insights Team)",
     "date": "2017-12-14",
     "url": "https://www.bi.team/?p=5629",
@@ -2434,20 +2420,6 @@
     "url": "https://www.gov.uk/government/case-studies/machine-learning-helps-flag-issues-with-police-forces-sooner",
     "category": "public-services",
     "why": "HMICFRS proof of concept predicting police inspection grades: about 60% exact, 90% within one grade. Found during the 2019 backfill."
-  },
-  {
-    "title": "AI accurately predicts the useful life of batteries, Stanford and MIT researchers find (Stanford)",
-    "date": "2019-03-25",
-    "url": "https://news.stanford.edu/2019/03/25/ai-accurately-predicts-useful-life-batteries/",
-    "category": "energy",
-    "why": "For the Q1 2019 window."
-  },
-  {
-    "title": "Flint returns to machine learning solution for lead line replacement (Water Online)",
-    "date": "2019-02-11",
-    "url": "https://www.wateronline.com/doc/flint-returns-to-machine-learning-solution-for-lead-line-replacement-0001",
-    "category": "food-water",
-    "why": "For the Q1 2019 window, with the existing Flint lead."
   },
   {
     "title": "Google dermatology AI peer-reviewed in Nature Medicine (May 2020)",
@@ -2471,24 +2443,17 @@
     "why": "PNAS brick kiln mapping in Bangladesh; check the paper for accuracy and findings. Found during the 2019 backfill."
   },
   {
-    "title": "Deep learning has found two exoplanets that human astronomers missed (MIT Technology Review)",
-    "date": "2019-03",
-    "url": "https://www.technologyreview.com/2019/04/01/136239/deep-learning-has-found-two-exoplanets-that-human-astronomers-missed/",
-    "category": "science",
-    "why": "AstroNet-K2, arXiv 1903.10507; for the Q1 2019 window."
-  },
-  {
-    "title": "An AI system can diagnose childhood diseases better than some doctors (MIT Technology Review)",
-    "date": "2019-02",
-    "url": "https://www.technologyreview.com/the-download/612937/an-ai-system-can-diagnose-childhood-diseases-better-than-some-doctors/",
-    "category": "health",
-    "why": "February 2019 Nature Medicine paper from Guangzhou; for the Q1 2019 window."
-  },
-  {
     "title": "Thorn uses Amazon-powered AI to save minors from sex trafficking (Quartz)",
     "date": "2019-06-13",
     "url": "https://qz.com/1636498/thorn-uses-amazon-powered-ai-to-save-minors-from-sex-trafficking",
     "category": "safety",
     "why": "Only the opening loaded. Find Thorn Spotlight figures from another source."
+  },
+  {
+    "title": "Artificial Intelligence Can Identify Wildlife as Accurately as Humans (Yale Environment 360)",
+    "date": "2018-06-05",
+    "url": "https://e360.yale.edu/digest/artificial-intelligence-can-identify-wildlife-as-accurately-as-humans",
+    "category": "nature",
+    "why": "June 2018 PNAS Snapshot Serengeti study: 96.6% accuracy, matching volunteers, hours instead of months. For the 2018 backfill."
   }
 ]

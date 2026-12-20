@@ -1,0 +1,32 @@
+{
+  "id": "2019-02-22-gfw-birdlife-longline-night-setting",
+  "date": "2019-02-22",
+  "added": "2026-12-20",
+  "title": "Vessel-tracking AI found only 15% of longliners set lines at night as rules ask: BirdLife",
+  "project": "gfw-birdlife-longline-night-setting",
+  "category": "nature",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "A monitoring finding with no comparison of detection methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "BirdLife International and Global Fishing Watch.",
+  "in_short": "Using AI to read public ship-tracking data, conservation groups found that most longline fishing boats set their hooks in daylight, when albatrosses get caught, even though some countries reported mostly night-time setting.",
+  "impact": "Across more than 15,000 vessels, slightly more than 15% set their lines fully at night, and 85% of line sets overlapped with daylight by more than two hours. Some countries had self-reported 85% night setting. Per Mongabay's report on the BirdLife and Global Fishing Watch study.",
+  "caveats": "The groups that ran the analysis report it, and the page gives no accuracy figure for detecting line-setting from tracking data. It shows the scale of non-compliance, not any change in fishing practice or bycatch that followed. No journal is named.",
+  "in_detail": "Neural network models applied to vessel movement data, including AIS, identified when longline vessels were setting lines; the timing of each set was then compared with dusk and dawn to check use of night setting, a measure that reduces albatross bycatch.",
+  "sources": [
+    {
+      "title": "AI and public data identifies fishing behavior to protect hungry seabirds (Mongabay)",
+      "url": "https://news.mongabay.com/2019/02/ai-and-public-data-identifies-fishing-behavior-to-protect-hungry-seabirds/",
+      "kind": "independent"
+    }
+  ]
+}

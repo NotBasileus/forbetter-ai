@@ -1,0 +1,6 @@
+{
+  "id": "noaa-cook-inlet-beluga-acoustic-ai",
+  "name": "NOAA Cook Inlet beluga call classifier",
+  "description": "NOAA Fisheries' deep learning model, built with Microsoft AI for Good, that sorts recorded sounds into endangered Cook Inlet beluga calls and false signals.",
+  "status": "active"
+}

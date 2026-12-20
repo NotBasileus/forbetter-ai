@@ -1,0 +1,37 @@
+{
+  "id": "2019-04-03-aftershock-deep-learning-one-neuron-reanalysis",
+  "date": "2019-04-03",
+  "added": "2026-12-20",
+  "title": "Two-parameter model matched deep learning aftershock forecasts in reanalysis",
+  "project": "devries-aftershock-deep-learning",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Overturns a lab result that was not in operational use",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "Arnaud Mignan of ETH Zurich and Marco Broccardo, reanalysing a deep learning model published by DeVries and colleagues at Harvard and Google.",
+  "in_short": "An outside reanalysis found that a much-publicized deep learning model for forecasting where aftershocks strike did no better than a simple formula with two adjustable numbers.",
+  "impact": "The original deep neural network reached an area under the curve of 0.85, against 0.58 for classical Coulomb stress. A single logistic regression with 2 free parameters, against the network's 13,451, also reached 0.85, and using distance and mainshock slip gave 0.86. The authors say 0.85 had already been reached in 2017 with the same stress measures. Per the arXiv preprint.",
+  "caveats": "A preprint at this date; it later appeared in Nature as a Matters Arising comment. It does not show the deep learning model is wrong, only that it adds nothing over simpler methods. Neither model was in operational use. The original 2018 result is not yet on this site.",
+  "in_detail": "The authors refit the published aftershock dataset with logistic regression on scalar stress metrics and on simple geometric features, comparing area under the ROC curve with the original deep neural network and with Coulomb failure stress change.",
+  "sources": [
+    {
+      "title": "One neuron is more informative than a deep neural network for aftershock pattern forecasting (arXiv)",
+      "url": "https://arxiv.org/abs/1904.01983",
+      "kind": "primary"
+    },
+    {
+      "title": "Forecasting aftershocks: Back to square one after a Deep Learning anticlimax (Temblor)",
+      "url": "https://temblor.net/earthquake-insights/forecasting-aftershocks-back-to-square-one-after-a-deep-learning-anticlimax-10068/",
+      "kind": "primary"
+    }
+  ]
+}

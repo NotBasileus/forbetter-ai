@@ -1,0 +1,33 @@
+{
+  "id": "2020-03-24-noaa-beluga-call-classifier",
+  "date": "2020-03-24",
+  "added": "2026-12-20",
+  "title": "Beluga call classifier did 10 to 15 days of sorting overnight: NOAA Fisheries",
+  "project": "noaa-cook-inlet-beluga-acoustic-ai",
+  "category": "nature",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Overnight against 10 to 15 days per dataset, with 96% agreement",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "NOAA Fisheries with Microsoft AI for Good.",
+  "in_short": "Scientists tracking endangered beluga whales in Alaska's Cook Inlet used a deep learning model that sorts their underwater recordings overnight, a job that took a person up to two weeks per dataset.",
+  "impact": "The model agreed with a scientist's classification of detections as beluga calls or false signals more than 96 percent of the time, and picked up some calls the analysts missed. Classifying one mooring's 6 to 8 months of recordings by hand takes 10 to 15 days; the model does it overnight. Per NOAA Fisheries.",
+  "caveats": "NOAA reports its own figures, and \"overnight\" is not an exact time. The model classifies detections but did not yet find calls in raw audio. Whether faster processing changed conservation decisions was not measured. The page carries two dates, so the publication date is uncertain.",
+  "in_detail": "A deep learning classifier was trained on scientist-labelled detections from a network of 15 acoustic moorings in Cook Inlet, deployed and retrieved twice a year, and its labels were compared with an analyst's on the same data.",
+  "sources": [
+    {
+      "title": "Using artificial intelligence to identify endangered beluga whales (NOAA Fisheries)",
+      "url": "https://www.fisheries.noaa.gov/feature-story/using-artificial-intelligence-identify-endangered-beluga-whales",
+      "kind": "primary"
+    }
+  ]
+}

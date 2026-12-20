@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2019-education-1",
@@ -32,6 +32,21 @@
    "id": "bf-2019-education-6",
    "query": "2019 AI essay scoring OR reading tutor OR math app study results schools India OR Africa",
    "results": 10
+  },
+  {
+   "id": "bf-2019-education-7",
+   "query": "spring 2019 AI education study students results chatbot OR tutor OR grading published",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-education-8",
+   "query": "2019 adaptive learning platform randomized study India OR China students math results Mindspark Squirrel",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-education-9",
+   "query": "2019 machine learning teacher feedback OR classroom discourse OR automated scoring study results June",
+   "results": 10
   }
  ],
  "items": [
@@ -43,6 +58,28 @@
    "reason": "Graduation gains span 15 years and many changes, including four times as many advisers; nothing isolates the chatbot.",
    "found_by": [
     "bf-2019-education-2"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Stanford News article on the QuizBot study",
+   "url": "https://news.stanford.edu/2019/05/08/learning-chatbot-teaches-beats-flashcards/",
+   "date": "2019-05-08",
+   "outcome": "entry",
+   "entry_id": "2019-05-08-stanford-quizbot-vs-flashcards",
+   "found_by": [
+    "bf-2019-education-7"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Disrupting Education? Experimental Evidence on Technology-Aided Instruction in India (NBER working paper 22923)",
+   "url": "https://www.nber.org/papers/w22923.pdf",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Not opened: the working paper predates the site's June 2017 start; a later journal version would be a status change of a result outside coverage.",
+   "found_by": [
+    "bf-2019-education-8"
    ],
    "category": "education"
   }

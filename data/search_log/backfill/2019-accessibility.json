@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2019-accessibility-1",
@@ -32,6 +32,21 @@
    "id": "bf-2019-accessibility-6",
    "query": "2019 machine translation Africa languages OR sign language recognition results published",
    "results": 10
+  },
+  {
+   "id": "bf-2019-accessibility-7",
+   "query": "2019 Google Live Relay OR Live Caption OR Euphonia May 2019 results speech",
+   "results": 16
+  },
+  {
+   "id": "bf-2019-accessibility-8",
+   "query": "spring 2019 AI accessibility sign language OR captioning OR prosthetics study results",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-accessibility-9",
+   "query": "Parrotron Google AI blog end-to-end speech-to-speech conversion word error rate deaf speaker",
+   "results": 10
   }
  ],
  "items": [
@@ -54,6 +69,29 @@
    "reason": "The result comes from arXiv 1904.04169 (April 2019) and one deaf speaker; check in the Q2 2019 window.",
    "found_by": [
     "bf-2019-accessibility-4"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Parrotron: New Research into Improving Verbal Communication for People with Speech Impairments (Google Research)",
+   "url": "https://research.google/blog/parrotron-new-research-into-improving-verbal-communication-for-people-with-speech-impairments/",
+   "date": "2019-07-17",
+   "outcome": "entry",
+   "entry_id": "2019-07-17-google-parrotron-deaf-speaker-wer",
+   "found_by": [
+    "lead",
+    "bf-2019-accessibility-9"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Live transcription and captioning in Android are a boon to the hearing-impaired (TechCrunch)",
+   "url": "https://techcrunch.com/2019/05/07/live-transcription-and-captioning-in-android-are-a-boon-to-the-hearing-impaired",
+   "date": "2019-05-07",
+   "outcome": "skipped",
+   "reason": "From the listing, Google I/O announcements of features not yet available; not opened.",
+   "found_by": [
+    "bf-2019-accessibility-7"
    ],
    "category": "accessibility"
   }

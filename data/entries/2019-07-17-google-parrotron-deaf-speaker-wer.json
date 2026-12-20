@@ -1,0 +1,37 @@
+{
+  "id": "2019-07-17-google-parrotron-deaf-speaker-wer",
+  "date": "2019-07-17",
+  "added": "2026-12-20",
+  "title": "Speech conversion model cut recognition errors for one deaf speaker: Google Parrotron",
+  "project": "google-parrotron",
+  "category": "accessibility",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Word error rate from 89% to 32% for one speaker; under three times",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google Research, with Google speech researcher Dimitri Kanevsky as the main test speaker.",
+  "in_short": "In tests with one deaf speaker, a Google model that turns hard-to-understand speech into clear synthesized speech made what he said much easier for speech recognition to get right.",
+  "impact": "On a held-out test set from one deaf speaker, Google's speech recognizer got 89% of words wrong on his own voice and 32% on Parrotron's converted speech. A separate approach from Project Euphonia reached 25%. A preliminary listening study with speakers with ALS found intelligibility improved for most of them. Per Google's research blog.",
+  "caveats": "Results are for one speaker, and come from Google alone. No figures are given for the ALS study. The work first appeared as an arXiv preprint in April 2019, so the result may be earlier than this date. Not released for use.",
+  "in_detail": "An end-to-end neural network converts speech directly into synthesized speech; TNW reports training on a corpus of nearly 30,000 hours of anonymized utterance pairs. Word error rate was measured by running Google's speech recognizer on the converted audio from a held-out test set.",
+  "sources": [
+    {
+      "title": "Parrotron: New Research into Improving Verbal Communication for People with Speech Impairments (Google Research)",
+      "url": "https://research.google/blog/parrotron-new-research-into-improving-verbal-communication-for-people-with-speech-impairments/",
+      "kind": "primary"
+    },
+    {
+      "title": "Google Parrotron speech conversion for people with speech impairments (TNW)",
+      "url": "https://thenextweb.com/news/google-ai-speech-impairment-help",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2019-06-03-decals-neural-network-335-lens-candidates",
+  "date": "2019-06-03",
+  "added": "2026-12-20",
+  "title": "Neural network found 335 new gravitational lens candidates in survey images: DECaLS",
+  "project": "decals-strong-lens-search",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "A count of candidates with no comparison of search methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The University of San Francisco, Lawrence Berkeley National Laboratory and the National Optical Astronomy Observatory.",
+  "in_short": "A neural network searching sky survey images picked out 335 likely gravitational lenses, where a galaxy bends light from one behind it, that no one had reported before.",
+  "impact": "The search of DECam Legacy Survey images produced 335 new strong lensing candidates, per the preprint abstract; the body lists 60 grade A, 106 grade B and 176 grade C. Per the arXiv preprint and the Caltech record of it.",
+  "caveats": "Candidates, not confirmed lenses; telescope follow-up had not yet confirmed them. The abstract and body give slightly different counts. The builders report the results, and no comparison with other search methods is given.",
+  "in_detail": "A neural network, first built for the 2016 to 2017 Strong Gravitational Lens Finding Challenge, was trained on known lenses and non-lens cutouts and run over Legacy Survey imaging, with candidates graded by visual inspection.",
+  "sources": [
+    {
+      "title": "Finding Strong Gravitational Lenses in the DESI DECam Legacy Survey (arXiv, via ar5iv)",
+      "url": "https://ar5iv.arxiv.org/html/1906.00970",
+      "kind": "primary"
+    },
+    {
+      "title": "Finding Strong Gravitational Lenses in the DESI DECam Legacy Survey (Caltech Authors record)",
+      "url": "https://authors.library.caltech.edu/records/pmf2c-w5c23",
+      "kind": "primary"
+    }
+  ]
+}

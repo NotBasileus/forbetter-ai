@@ -2289,13 +2289,6 @@
     "why": "Found by the Q3 2021 backfill; read: adaptive bias correction roughly doubles or triples CFSv2 and ECMWF skill at weeks 3 to 6, and the Rodeo ensemble improved debiased CFSv2 skill 40% to 50% (temperature) and 129% to 169% (precipitation) over 2011 to 2018. The blog summarises earlier papers; find the first public date of each (arXiv, Nature Communications) and write one entry per result."
   },
   {
-    "title": "Seeing the universe through new lenses (Berkeley Lab)",
-    "date": null,
-    "url": "https://newscenter.lbl.gov/2020/05/14/seeing-the-universe-through-new-lenses/",
-    "category": "science",
-    "why": "Read: 335 lens candidates from a neural network on DECaLS imaging (ApJ, May 2020). The result was first posted on arXiv as 1906.00970 in June 2019 (Caltech record), so take it up in the 2019 backfill from the arXiv version."
-  },
-  {
     "title": "Missouri Department of Social Services: improving benefits access for residents (Google Cloud case study)",
     "date": null,
     "url": "https://cloud.google.com/customers/missouridepartmentofsocialservices",
@@ -2415,13 +2408,6 @@
     "why": "2018 Nature Medicine study comparing AI referral decisions with Moorfields experts. For the 2018 backfill."
   },
   {
-    "title": "A promising step forward for predicting lung cancer (Google)",
-    "date": null,
-    "url": "https://blog.google/technology/health/lung-cancer-prediction/",
-    "category": "health",
-    "why": "2019 Nature Medicine lung CT screening study. For the 2019 backfill."
-  },
-  {
     "title": "Identifying students at risk using prior performance versus a machine learning algorithm (REL Mid-Atlantic)",
     "date": "2021-09",
     "url": "https://ies.ed.gov/use-work/resource-library/report/descriptive-study/identifying-students-risk-using-prior-performance-versus-machine-learning-algorithm",
@@ -2436,27 +2422,6 @@
     "why": "Live Transcribe launch; check for measured results in the Q1 2019 window."
   },
   {
-    "title": "One neuron is more informative than a deep neural network for aftershock pattern forecasting (arXiv)",
-    "date": "2019-04",
-    "url": "https://arxiv.org/abs/1904.01983",
-    "category": "weather",
-    "why": "Challenge to a deep learning aftershock model, later in Nature; for the Q2 2019 window."
-  },
-  {
-    "title": "USAGov uses human-centered design to roll out AI chatbot (data.gov)",
-    "date": "2019-06-07",
-    "url": "https://strategy.data.gov/proof-points/2019/06/07/usagov-uses-human-centered-design-to-roll-out-ai-chatbot/",
-    "category": "public-services",
-    "why": "For the Q2 2019 window."
-  },
-  {
-    "title": "Rethinking the detection of child sexual abuse imagery on the Internet (Google Research)",
-    "date": "2019-05",
-    "url": "https://research.google/pubs/rethinking-the-detection-of-child-sexual-abuse-imagery-on-the-internet/",
-    "category": "safety",
-    "why": "2019 conference paper; for the Q2 2019 window."
-  },
-  {
     "title": "Using Data Science in Policy (Behavioural Insights Team)",
     "date": "2017-12-14",
     "url": "https://www.bi.team/?p=5629",
@@ -2469,13 +2434,6 @@
     "url": "https://www.gov.uk/government/case-studies/machine-learning-helps-flag-issues-with-police-forces-sooner",
     "category": "public-services",
     "why": "HMICFRS proof of concept predicting police inspection grades: about 60% exact, 90% within one grade. Found during the 2019 backfill."
-  },
-  {
-    "title": "Google Parrotron speech conversion for people with speech impairments (TNW)",
-    "date": "2019-04",
-    "url": "https://thenextweb.com/news/google-ai-speech-impairment-help",
-    "category": "accessibility",
-    "why": "arXiv 1904.04169; word error rate for one deaf speaker from 89% to 25%. For the Q2 2019 window."
   },
   {
     "title": "AI accurately predicts the useful life of batteries, Stanford and MIT researchers find (Stanford)",
@@ -2497,5 +2455,40 @@
     "url": "https://research.google/blog/using-deep-learning-to-inform-differential-diagnoses-of-skin-diseases/",
     "category": "health",
     "why": "The blog's update says the September 2019 result was published in Nature Medicine on 18 May 2020. Open the paper and add a confirmation entry updating 2019-09-13-google-skin-condition-differential-diagnosis."
+  },
+  {
+    "title": "AI Enhances Highway Safety in Las Vegas (Insurance Journal)",
+    "date": "2018-11-26",
+    "url": "https://www.insurancejournal.com/news/west/2018/11/26/510059.htm",
+    "category": "safety",
+    "why": "Waycare I-15 pilot crash results from November 2018; for the 2018 backfill, as the earlier entry for the Waycare project."
+  },
+  {
+    "title": "Stanford researchers use AI to empower environmental regulators (Stanford Woods Institute)",
+    "date": "2021-04-19",
+    "url": "https://woods.stanford.edu/news/stanford-researchers-use-ai-empower-environmental-regulators",
+    "category": "climate",
+    "why": "PNAS brick kiln mapping in Bangladesh; check the paper for accuracy and findings. Found during the 2019 backfill."
+  },
+  {
+    "title": "Deep learning has found two exoplanets that human astronomers missed (MIT Technology Review)",
+    "date": "2019-03",
+    "url": "https://www.technologyreview.com/2019/04/01/136239/deep-learning-has-found-two-exoplanets-that-human-astronomers-missed/",
+    "category": "science",
+    "why": "AstroNet-K2, arXiv 1903.10507; for the Q1 2019 window."
+  },
+  {
+    "title": "An AI system can diagnose childhood diseases better than some doctors (MIT Technology Review)",
+    "date": "2019-02",
+    "url": "https://www.technologyreview.com/the-download/612937/an-ai-system-can-diagnose-childhood-diseases-better-than-some-doctors/",
+    "category": "health",
+    "why": "February 2019 Nature Medicine paper from Guangzhou; for the Q1 2019 window."
+  },
+  {
+    "title": "Thorn uses Amazon-powered AI to save minors from sex trafficking (Quartz)",
+    "date": "2019-06-13",
+    "url": "https://qz.com/1636498/thorn-uses-amazon-powered-ai-to-save-minors-from-sex-trafficking",
+    "category": "safety",
+    "why": "Only the opening loaded. Find Thorn Spotlight figures from another source."
   }
 ]

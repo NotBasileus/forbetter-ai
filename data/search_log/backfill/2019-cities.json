@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2019-cities-1",
@@ -31,6 +31,21 @@
   {
    "id": "bf-2019-cities-6",
    "query": "2019 machine learning parking OR street lights OR waste collection city pilot measured savings",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-cities-7",
+   "query": "April 2019 OR May 2019 AI traffic signals OR city transit results machine learning",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-cities-8",
+   "query": "2019 Waycare Las Vegas crash reduction results Interstate 15",
+   "results": 17
+  },
+  {
+   "id": "bf-2019-cities-9",
+   "query": "2019 machine learning road crash hotspots OR pedestrian safety city results reduced",
    "results": 10
   }
  ],
@@ -76,6 +91,28 @@
    "reason": "December 2017 report: a model found 95% of inadequate GP practices by inspecting one in five, against 30% for the regulator's own system; for the 2017 backfill.",
    "found_by": [
     "bf-2019-cities-5"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Using deep learning to improve traffic signal performance (Penn State)",
+   "url": "https://www.cee.psu.edu/news-archive/2019/gayah-vikash-traffic-signal-performance.aspx",
+   "date": "2019-07-16",
+   "outcome": "skipped",
+   "reason": "A seed grant announcement with no results.",
+   "found_by": [
+    "bf-2019-cities-7"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "AI Enhances Highway Safety in Las Vegas (Insurance Journal)",
+   "url": "https://www.insurancejournal.com/news/west/2018/11/26/510059.htm",
+   "date": "2018-11-26",
+   "outcome": "lead",
+   "reason": "Waycare I-15 pilot results from November 2018; for the 2018 backfill. The Waycare project is on the site.",
+   "found_by": [
+    "bf-2019-cities-8"
    ],
    "category": "cities"
   }

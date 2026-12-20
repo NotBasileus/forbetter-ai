@@ -1,0 +1,33 @@
+{
+  "id": "2019-05-20-google-lung-ct-cancer-prediction",
+  "date": "2019-05-20",
+  "added": "2026-12-20",
+  "title": "Lung CT model cut false positives 11% against radiologists on past scans: Google",
+  "project": "google-lung-cancer-screening-ai",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "5% more cancers found; 11% fewer false positives; lower level rated",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google with Northwestern University, using data from the US National Lung Screening Trial.",
+  "in_short": "On past screening scans, a Google model that reads chest CT scans for lung cancer found slightly more cancers than radiologists and raised fewer false alarms when each had a single scan to go on.",
+  "impact": "Working from a single CT scan, the model detected 5% more cancers than six unassisted board-certified radiologists and cut false-positive exams by more than 11%, with an area under the curve of 94.4%. It was trained and tested on 45,856 de-identified screening cases and validated on a second dataset. Per Google's blog on the Nature Medicine paper.",
+  "caveats": "A retrospective reader comparison on past scans; the model was not used in screening. Radiologists usually compare with earlier scans, and the gains are for the single-scan setting. The blog gives no false-negative figures. Google built and evaluated it, with peer review.",
+  "in_detail": "A three-dimensional deep learning model on low-dose chest CT, trained on National Lung Screening Trial and Northwestern data, was compared with six radiologists in a reader study. The cancer detection and false-positive figures differ in size, so the entry is rated at the smaller gain.",
+  "sources": [
+    {
+      "title": "A promising step forward for predicting lung cancer (Google)",
+      "url": "https://blog.google/technology/health/lung-cancer-prediction/",
+      "kind": "primary"
+    }
+  ]
+}

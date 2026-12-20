@@ -1,0 +1,43 @@
+{
+  "id": "2018-08-30-devries-aftershock-deep-learning-nature",
+  "date": "2018-08-30",
+  "added": "2026-12-20",
+  "title": "Neural network beat the standard stress model at aftershock forecasts: Harvard, Google",
+  "project": "devries-aftershock-deep-learning",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "AUC 0.849 against 0.583 for Coulomb stress change",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Harvard University researchers with machine learning experts at Google.",
+  "in_short": "On records of past earthquakes, a neural network predicted where aftershocks would strike more accurately than the stress measure seismologists commonly use.",
+  "impact": "On the Nature abstract, trained on more than 131,000 mainshock and aftershock pairs and tested on more than 30,000 others, the network scored an AUC of 0.849, against 0.583 for Coulomb failure stress change.",
+  "caveats": "Tested on past earthquakes, not used in live forecasts; Google said the system was still imprecise. A 2019 reanalysis, on the site, found a two-parameter model matched it, so the gain may not need deep learning.",
+  "in_detail": "The network learned the relationship between static stress changes from large mainshocks and where aftershocks occurred, using a global database of more than 118 major earthquakes. Its outputs pointed to stress quantities that predicted aftershocks better than the standard measure.",
+  "sources": [
+    {
+      "title": "Deep learning of aftershock patterns following large earthquakes (Nature, via RePEc)",
+      "url": "https://ideas.repec.org/a/nat/nature/v560y2018i7720d10.1038_s41586-018-0438-y.html",
+      "kind": "primary"
+    },
+    {
+      "title": "Forecasting earthquake aftershock locations with AI-assisted science (Google)",
+      "url": "https://blog.google/technology/ai/forecasting-earthquake-aftershock-locations-ai-assisted-science/",
+      "kind": "primary"
+    },
+    {
+      "title": "Harvard Gazette on the aftershock study (September 2018)",
+      "url": "https://news.harvard.edu/gazette/story/2018/09/harvard-scientists-probe-aftershocks-with-ai",
+      "kind": "independent"
+    }
+  ]
+}

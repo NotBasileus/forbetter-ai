@@ -1,0 +1,6 @@
+{
+  "id": "utoronto-lunar-crater-cnn",
+  "name": "University of Toronto lunar crater detection network",
+  "description": "A deep learning model from the University of Toronto's Centre for Planetary Sciences that finds craters in lunar elevation maps.",
+  "status": "active"
+}

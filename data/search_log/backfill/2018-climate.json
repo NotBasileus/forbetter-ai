@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31",
+ "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31; then 2018 extra pass (searches added so every quarter has at least three per category)",
  "searches": [
   {
    "id": "bf-2018-climate-1",
@@ -22,7 +22,80 @@
    "id": "bf-2018-climate-4",
    "query": "2018 AI deforestation OR methane OR carbon emissions machine learning result January February March 2018 study",
    "results": 10
+  },
+  {
+   "id": "bf-2018-climate-5",
+   "query": "AI deforestation OR emissions OR climate satellite mapping results early 2018 machine learning study",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-climate-6",
+   "query": "machine learning methane OR air pollution OR emissions monitoring results published January March 2018",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-climate-7",
+   "query": "Chesapeake Conservancy Microsoft AI for Earth land cover map 2018 machine learning results accuracy cost",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-climate-8",
+   "query": "machine learning carbon emissions OR forest monitoring OR coal plants satellite 2018 results study measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-climate-9",
+   "query": "AI climate emissions OR methane OR deforestation results July August September 2018 machine learning satellite study",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-climate-10",
+   "query": "machine learning reduced carbon emissions OR fuel use shipping OR trucking OR aviation 2018 results reported",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-climate-11",
+   "query": "machine learning climate emissions OR air quality OR deforestation results October November December 2018 study",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-climate-12",
+   "query": "AI emissions measured cut 2018 results company OR utility machine learning methane leaks OR flaring reduced",
+   "results": 10
   }
  ],
- "items": []
+ "items": [
+  {
+   "title": "Artificial Intelligence Helps Distinguish the Forest From the Trees: Part 1 (Global Forest Watch)",
+   "url": "https://globalnaturewatch.org/blog/data-and-tools/artificial-intelligence-helps-distinguish-the-forest-from-the-trees-part-1/",
+   "date": "2018-12-11",
+   "outcome": "skipped",
+   "reason": "Oil palm mapping prototype with no accuracy or area figures.",
+   "found_by": [
+    "bf-2018-climate-5"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Achievement Unlocked: nearly 200 million images into a national land cover map in about 10 minutes (Microsoft)",
+   "url": "https://blogs.microsoft.com/green/2018/05/23/achievement-unlocked-nearly-200-million-images-into-a-national-land-cover-map-in-about-10-minutes/",
+   "date": "2018-05-23",
+   "outcome": "skipped",
+   "reason": "A computing speed demonstration with no accuracy figure for the map.",
+   "found_by": [
+    "bf-2018-climate-7"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Successful AI-project saves fuel on Stena Line vessels (Hellenic Shipping News)",
+   "url": "https://www.hellenicshippingnews.com/successful-ai-project-saves-fuel-on-stena-line-vessels/",
+   "outcome": "lead",
+   "reason": "Undated article reporting 2 to 3% fuel saved per trip; needs the date and Stena's own release. Added to leads.",
+   "found_by": [
+    "bf-2018-climate-10"
+   ],
+   "category": "climate"
+  }
+ ]
 }

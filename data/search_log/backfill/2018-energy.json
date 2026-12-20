@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31",
+ "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31; then 2018 extra pass (searches added so every quarter has at least three per category)",
  "searches": [
   {
    "id": "bf-2018-energy-1",
@@ -27,6 +27,41 @@
    "id": "bf-2018-energy-5",
    "query": "2018 AI weather OR climate OR energy result first quarter 2018 machine learning forecast utility deployed savings January",
    "results": 10
+  },
+  {
+   "id": "bf-2018-energy-6",
+   "query": "machine learning energy savings building OR grid OR wind farm results reported early 2018 percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-energy-7",
+   "query": "AI power plant OR grid operator OR battery storage machine learning results first quarter 2018 reported savings",
+   "results": 17
+  },
+  {
+   "id": "bf-2018-energy-8",
+   "query": "AI energy efficiency results April May June 2018 machine learning building OR data center OR industrial percent saved",
+   "results": 16
+  },
+  {
+   "id": "bf-2018-energy-9",
+   "query": "machine learning solar OR wind forecasting operational 2018 results error reduced grid operator",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-energy-10",
+   "query": "machine learning grid OR wind OR solar OR building energy results July August September 2018 utility reported percent improvement",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-energy-11",
+   "query": "AI optimizes heating cooling OR industrial energy 2018 case study measured savings percent verified",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-energy-12",
+   "query": "Stanford DeepSolar December 2018 Joule solar panels 1.47 million mapped accuracy",
+   "results": 10
   }
  ],
  "items": [
@@ -49,6 +84,28 @@
    "entry_id": "2018-08-17-deepmind-autonomous-data-centre-cooling-30-percent",
    "found_by": [
     "bf-2018-energy-3"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Coal plant's AI drives down emissions, boosts efficiency (Power Engineering)",
+   "url": "https://www.power-eng.com/om/plant-optimization/coal-plants-ai-drives-down-emissions-boosts-efficiency/",
+   "date": "2024-08-02",
+   "outcome": "lead",
+   "reason": "Vistra heat rate optimizer; figures are McKinsey's with no baseline and may be projections. Needs the earliest McKinsey source. Added to leads.",
+   "found_by": [
+    "bf-2018-energy-7"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Stanford news release on the DeepSolar solar panel inventory (December 2018)",
+   "url": "https://news.stanford.edu/2018/12/19/inventory-indicates-goes-solar/",
+   "date": "2018-12-19",
+   "outcome": "entry",
+   "entry_id": "2018-12-19-stanford-deepsolar-1-47-million-installations",
+   "found_by": [
+    "bf-2018-energy-12"
    ],
    "category": "energy"
   }

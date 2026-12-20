@@ -1,0 +1,34 @@
+{
+  "id": "2018-03-29-segler-synthesis-planning-nature",
+  "date": "2018-03-29",
+  "added": "2026-12-20",
+  "title": "Neural synthesis planning passed peer review in Nature with the same speed gain: Münster",
+  "project": "segler-3n-mcts-synthesis-planning",
+  "category": "science",
+  "regions": [
+    "Germany",
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Marwin Segler, Mike Preuss and Mark Waller, working at the University of Münster.",
+  "in_short": "The 2017 chemical synthesis planning system was published in Nature after peer review, confirming it was about 30 times faster than standard programs and that chemists rated its plans as good as tested routes.",
+  "impact": "The University of Münster reports the Nature paper found the method about 30 times faster than conventional planning programs, finding routes for twice as many molecules. In a double-blind test, chemists rated its routes as good as tried-and-tested ones.",
+  "caveats": "Figures are given only as approximations on the page opened. Routes were assessed by chemists, not carried out in the lab.",
+  "in_detail": "Published in Nature volume 555. The peer-reviewed version reports the same benchmark design as the preprint: comparison with a rule-based search on the same targets and a double-blind A/B preference test with chemists.",
+  "sources": [
+    {
+      "title": "University of Münster news release on AI chemical synthesis planning (March 2018)",
+      "url": "https://www.uni-muenster.de/news/view.php?cmdid=9456&lang=en",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2017-08-14-segler-neural-synthesis-planning-preprint"
+}

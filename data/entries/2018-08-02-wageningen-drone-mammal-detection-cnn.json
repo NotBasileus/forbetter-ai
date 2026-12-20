@@ -1,0 +1,32 @@
+{
+  "id": "2018-08-02-wageningen-drone-mammal-detection-cnn",
+  "date": "2018-08-02",
+  "added": "2026-12-20",
+  "title": "Neural network cut drone wildlife photos needing human checks to under a third: Wageningen",
+  "project": "wageningen-drone-mammal-detection",
+  "category": "nature",
+  "regions": [
+    "Namibia"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Fewer images to check than earlier models, not manual screening",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Wageningen University and Research, with drone surveys at the Kuzikus reserve in Namibia.",
+  "in_short": "In tests on drone survey photos from a Namibian reserve, a neural network found most animals and left people far fewer images to check than earlier automatic methods did.",
+  "impact": "Mongabay reports, on the Remote Sensing of Environment study, that the network detected 90% of animals in the test data and cut the images needing human checks to less than a third of what earlier models flagged, with substantially fewer false alarms than a 2017 model.",
+  "caveats": "The comparison is with earlier automatic models, not with people screening every image, and no time or cost figures are given. Results are on test data from one reserve. The date is from the earliest dated report found; the paper may have appeared online earlier.",
+  "in_detail": "Convolutional networks were trained on an imbalanced set of UAV images in which animals are rare, with a scoring scheme that penalised a missed animal 80 times more than a false alarm. People still confirm the flagged images.",
+  "sources": [
+    {
+      "title": "Automating drone-based wildlife surveys saves time and money, study finds (Mongabay)",
+      "url": "https://news.mongabay.com/2018/08/automating-drone-based-wildlife-surveys-saves-time-and-money-study-finds/",
+      "kind": "independent"
+    }
+  ]
+}

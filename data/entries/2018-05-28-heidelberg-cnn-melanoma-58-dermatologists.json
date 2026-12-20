@@ -1,0 +1,38 @@
+{
+  "id": "2018-05-28-heidelberg-cnn-melanoma-58-dermatologists",
+  "date": "2018-05-28",
+  "added": "2026-12-20",
+  "title": "Neural network spotted melanoma with fewer false alarms than 58 dermatologists: Heidelberg",
+  "project": "heidelberg-melanoma-cnn",
+  "category": "health",
+  "regions": [
+    "Germany",
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Specificity 82.5% against 75.7% for dermatologists given clinical details",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The University of Heidelberg's dermatology department, with 58 dermatologists from 17 countries, published by the European Society for Medical Oncology.",
+  "in_short": "In a test on past skin lesion images, a neural network told melanoma from harmless moles more accurately than 58 dermatologists did on average, wrongly flagging fewer harmless moles.",
+  "impact": "On the Annals of Oncology abstract, dermatologists shown only dermoscopic images found 86.6% of melanomas and correctly cleared 71.3% of benign lesions; with clinical details and close-ups, 88.9% and 75.7%. Set to the dermatologists' sensitivity, the network cleared 82.5% of benign lesions. Its AUC was 0.86 against a mean of 0.79.",
+  "caveats": "A test on 100 hard cases from a 300-image set, not a study in clinical practice. The comparison that best matches practice, dermatologists with clinical details, shows a smaller gap. How doctors would use the tool was not tested.",
+  "in_detail": "A reader study in two stages: 58 dermatologists, 30 of them with more than five years of dermoscopy experience, rated lesions first from images alone and then with clinical information. The network, trained on more than 100,000 dermoscopic images, was compared at matched sensitivity.",
+  "sources": [
+    {
+      "title": "Man against machine: diagnostic performance of a deep learning convolutional neural network for dermoscopic melanoma recognition in comparison to 58 dermatologists (Annals of Oncology, PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29846502/",
+      "kind": "primary"
+    },
+    {
+      "title": "European Society for Medical Oncology release on the melanoma study (ScienceDaily, May 2018)",
+      "url": "https://www.sciencedaily.com/releases/2018/05/180528190839.htm",
+      "kind": "independent"
+    }
+  ]
+}

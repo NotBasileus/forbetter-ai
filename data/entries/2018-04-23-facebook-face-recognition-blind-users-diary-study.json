@@ -1,0 +1,32 @@
+{
+  "id": "2018-04-23-facebook-face-recognition-blind-users-diary-study",
+  "date": "2018-04-23",
+  "added": "2026-12-20",
+  "title": "Face recognition prototype helped low-vision testers more than fully blind ones: Facebook",
+  "project": "facebook-accessibility-bot-face-recognition",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Qualitative week-long study with seven users; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Facebook's accessibility research team.",
+  "in_short": "Seven visually impaired people used a phone prototype that names nearby friends and reads their expressions for a week. It helped most in crowded, noisy places, but people with no sight struggled to aim the camera at faces.",
+  "impact": "Facebook reports a one-week diary study with 7 visually impaired participants, after interviews with 8. Testers found it most useful at family gatherings, work events and loud parties, and almost all found the facial expression information very helpful. It helped most those with some functional vision; people with none had more trouble pointing the camera at faces.",
+  "caveats": "A small qualitative study reported by Facebook, with no figures beyond participant counts. A prototype, not a released product, and recognition accuracy was not reported.",
+  "in_detail": "A two-stage design study: interviews about social situations, then a diary study in which participants used the Accessibility Bot prototype in daily life and recorded what worked and what did not.",
+  "sources": [
+    {
+      "title": "Designing a face recognition application for people with visual impairments (Facebook Research)",
+      "url": "https://research.facebook.com/blog/2018/4/designing-a-face-recognition-application-for-people-with-visual-impairments/",
+      "kind": "primary"
+    }
+  ]
+}

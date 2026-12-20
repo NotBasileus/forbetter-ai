@@ -1,0 +1,32 @@
+{
+  "id": "2018-11-02-facebook-ai-photo-sharing-blind-users-trial",
+  "date": "2018-11-02",
+  "added": "2026-12-20",
+  "title": "AI photo descriptions helped blind testers but could not pick photos alone: Facebook",
+  "project": "facebook-photo-sharing-descriptions",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Qualitative week-long test with six users; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Facebook's research and accessibility teams.",
+  "in_short": "Six visually impaired people tried an app feature that describes their own photos for a week. It helped them recall memories and spot blurry shots, but they still could not rely on it to choose their best photo without help.",
+  "impact": "Facebook reports that after interviews with 12 visually impaired users, 6 tested an Android prototype for one week. Testers said the descriptions helped them recall memories, organise photos on their phones and catch blurry photos or closed eyes, but they could not fully rely on it to pick the best photo without another person. The vision models were less accurate on photos taken by visually impaired people.",
+  "caveats": "A small, short test reported by Facebook with no numbers on accuracy or use. The lower accuracy on blind users' own photos was put down to blur, lighting and framing. A prototype, not a released feature.",
+  "in_detail": "A qualitative study in two stages: interviews about photo sharing practices, then a one-week field deployment of a prototype that applied Facebook's image recognition to photos on the user's device, with feedback gathered from testers.",
+  "sources": [
+    {
+      "title": "Using AI to help people with visual impairments share images on Facebook (Facebook Research)",
+      "url": "https://research.facebook.com/blog/2018/11/using-ai-to-help-people-with-visual-impairments-share-images-on-facebook/",
+      "kind": "primary"
+    }
+  ]
+}

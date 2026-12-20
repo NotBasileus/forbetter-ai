@@ -1,0 +1,6 @@
+{
+  "id": "segler-3n-mcts-synthesis-planning",
+  "name": "Segler and Waller neural synthesis planning (3N-MCTS)",
+  "description": "A University of Münster system that combines deep neural networks with tree search to plan how to make organic molecules.",
+  "status": "active"
+}

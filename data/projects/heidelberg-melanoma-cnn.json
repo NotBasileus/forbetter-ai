@@ -1,0 +1,6 @@
+{
+  "id": "heidelberg-melanoma-cnn",
+  "name": "Heidelberg melanoma recognition network",
+  "description": "A convolutional neural network from the University of Heidelberg trained to tell melanoma from benign moles in dermoscopic images.",
+  "status": "active"
+}

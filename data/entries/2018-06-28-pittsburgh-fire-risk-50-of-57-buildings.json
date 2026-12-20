@@ -1,0 +1,33 @@
+{
+  "id": "2018-06-28-pittsburgh-fire-risk-50-of-57-buildings",
+  "date": "2018-06-28",
+  "added": "2026-12-20",
+  "title": "Fire risk model flagged 57 buildings and 50 had a fire call within a year: Pittsburgh",
+  "project": "pittsburgh-fire-risk-model",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Hit rate among flagged buildings with no baseline given",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Carnegie Mellon University's Metro21 Smart Cities Institute with the City of Pittsburgh and its Bureau of Fire.",
+  "in_short": "Pittsburgh's fire bureau began using a risk score to choose which commercial buildings to inspect, and most of the buildings it rated highest risk had a fire incident within a year.",
+  "impact": "Carnegie Mellon reports the model scored about 22,000 commercial properties and flagged 57 as highest risk. Of those 57, 50 had a fire incident of some type within a year.",
+  "caveats": "Reported by the team that built it. No comparison with how often other buildings had incidents is given, and a claim that it is nearly twice as predictive as the next model comes without figures. Fire incidents of any type were counted, and whether inspections then prevented fires is not shown.",
+  "in_detail": "The model was trained on past fire incidents and inspections, business permits and property condition data, and gives each commercial property a risk score the fire bureau can use to rank inspections. The work was accepted at the KDD 2018 conference.",
+  "sources": [
+    {
+      "title": "Carnegie Mellon news story on the Pittsburgh fire risk model (June 2018)",
+      "url": "https://www.cmu.edu/news/stories/archives/2018/june/fire-predicting-model.html",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2018-04-05-rit-microsoft-translator-classroom-captions",
+  "date": "2018-04-05",
+  "added": "2026-12-20",
+  "title": "AI live captions reached 10 classrooms for deaf students: RIT, Microsoft Translator",
+  "project": "rit-microsoft-classroom-captions",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Count of classrooms with no measure of benefit",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Rochester Institute of Technology with Microsoft.",
+  "in_short": "A university with many deaf and hard of hearing students put automatic live captions into lecture classrooms, and a student said it let him follow lectures at the same time as hearing classmates.",
+  "impact": "Microsoft reports that 10 RIT classrooms had been equipped with the automatic captioning service after its introduction in the fall 2017 quarter. One first-year student said he could get information at the same time as his hearing peers.",
+  "caveats": "Reported by Microsoft, with one student's account and no measure of caption accuracy, learning or student numbers. No comparison with human captioning cost or availability is given.",
+  "in_detail": "Microsoft's Presentation Translator produced real-time captions of lectures, with speech recognition that can be tuned to course vocabulary.",
+  "sources": [
+    {
+      "title": "How Rochester Institute of Technology uses Microsoft Translator to scale accessibility support in its classrooms (Microsoft Translator blog)",
+      "url": "https://microsoft.com/en-us/translator/blog/2018/04/05/how-rochester-institute-of-technology-uses-microsoft-translator-to-scale-accessibility-support-in-its-classrooms",
+      "kind": "primary"
+    }
+  ]
+}

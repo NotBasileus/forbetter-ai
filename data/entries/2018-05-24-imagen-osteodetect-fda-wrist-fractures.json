@@ -1,0 +1,38 @@
+{
+  "id": "2018-05-24-imagen-osteodetect-fda-wrist-fractures",
+  "date": "2018-05-24",
+  "added": "2026-12-20",
+  "title": "FDA authorized AI that helped clinicians find more wrist fractures: Imagen OsteoDetect",
+  "project": "imagen-osteodetect",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Reader sensitivity rose from 74.7% to 80.3% with the software",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Imagen, with authorization from the US Food and Drug Administration.",
+  "in_short": "US regulators authorized software that marks likely wrist fractures on X-rays, after a study found clinicians using it caught more fractures and made fewer false calls.",
+  "impact": "In the FDA decision summary, 24 clinicians reading 200 past cases found 80.3% of fractures with the software against 74.7% without, with specificity of 91.4% against 88.9% and AUC 0.889 against 0.840. On its own, on 1,000 past X-rays, it reached an AUC of 0.965.",
+  "caveats": "Both studies used past images, not live care, and patient outcomes were not measured. The figures come from the company's submission as reviewed by the FDA.",
+  "in_detail": "A De Novo authorization based on a standalone study of 1,000 retrospective radiographs judged against three orthopedic hand surgeons, and a retrospective multi-reader study of 24 providers on 200 cases, aided against unaided.",
+  "sources": [
+    {
+      "title": "FDA news release on permitting marketing of AI software for detecting wrist fractures (May 2018)",
+      "url": "https://www.fda.gov/newsevents/newsroom/pressannouncements/ucm608833.htm",
+      "kind": "primary"
+    },
+    {
+      "title": "OsteoDetect De Novo DEN180005 decision summary (Innolitics FDA database)",
+      "url": "https://fda.innolitics.com/device/DEN180005",
+      "kind": "primary"
+    }
+  ]
+}

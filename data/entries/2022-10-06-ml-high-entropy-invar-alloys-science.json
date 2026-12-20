@@ -1,0 +1,39 @@
+{
+  "id": "2022-10-06-ml-high-entropy-invar-alloys-science",
+  "date": "2022-10-06",
+  "added": "2026-12-20",
+  "title": "Peer review confirms ML-found low-expansion alloys: Max Planck in Science",
+  "project": "mpie-active-learning-alloys",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "research institute",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers led by the Max-Planck-Institut für Eisenforschung, with the Technical University of Darmstadt, Delft University of Technology and KTH Royal Institute of Technology, published in Science.",
+  "in_short": "The machine learning search for new low-expansion alloys, first posted as a preprint, passed peer review in Science.",
+  "impact": "Per the Max Planck release, six rounds of the loop, each screening to about 20 candidates and testing three in the lab, identified two new Invar alloys. The release calls the gain in efficiency orders of magnitude but gives no figure.",
+  "caveats": "A confirmation of the preprint, not a new measured gain. The efficiency claim has no figure behind it and is not rated. The alloys are aimed at tanks for liquid hydrogen, ammonia and natural gas, which have not been tested.",
+  "in_detail": "The Science paper describes the same three-step loop: a deep generative model proposes compositions, a two-stage ensemble regression model screens them, and the top three are made and tested before results feed back. Coverage in Axios said the search took two to three months.",
+  "sources": [
+    {
+      "title": "Discovering new materials with the help of machine learning (Max Planck Society)",
+      "url": "https://www.mpg.de/19567982/discovering-new-materials-with-the-help-of-machine-learning",
+      "kind": "primary"
+    },
+    {
+      "title": "AI searches for new materials (Axios)",
+      "url": "https://www.axios.com/2022/10/09/ai-discover-new-materials-science",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2022-02-28-ml-high-entropy-invar-alloys-preprint"
+}

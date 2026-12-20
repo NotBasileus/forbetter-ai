@@ -1,0 +1,37 @@
+{
+  "id": "2022-09-26-agel-neural-network-lenses-confirmed",
+  "date": "2022-09-26",
+  "added": "2026-12-20",
+  "title": "Neural network picks confirmed as 68 gravitational lenses: AGEL survey",
+  "project": "agel-lens-survey",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "A count of lenses confirmed; no comparison with other selection",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Astronomers led by the University of New South Wales and ASTRO 3D, with a neural network developed at Swinburne University of Technology.",
+  "in_short": "A neural network sifted tens of millions of galaxy images for gravitational lenses, where a galaxy bends light from one behind it. Telescope follow-up confirmed most of the candidates checked.",
+  "impact": "Per the Astronomical Journal paper summary, follow-up of 77 candidate systems gave redshifts for 68 lenses, a success rate of at least 88%, with both lens and source measured for 53. Space.com notes astronomers previously had only about a hundred good lenses.",
+  "caveats": "Confirmation was checked only for 77 of about 5,000 candidates. No comparison with other ways of picking candidates is given. The preprint may have been public before the date shown, which is the earliest dated report found.",
+  "in_detail": "Convolutional neural networks selected about 5,000 candidate lenses from Dark Energy Survey and DECaLS imaging. The team measured 104 redshifts in 77 systems with the Keck telescopes and the Very Large Telescope. Many lenses lie at higher redshift than most previously known ones, with 41 deflectors at redshift 0.5 or more.",
+  "sources": [
+    {
+      "title": "The AGEL Survey: spectroscopic confirmation of strong gravitational lenses selected using convolutional neural networks (Astronomical Journal, via NSF PAR)",
+      "url": "https://par.nsf.gov/biblio/10450407",
+      "kind": "primary"
+    },
+    {
+      "title": "Advanced AI discovers a treasure trove of gravitational lenses (Space.com)",
+      "url": "https://www.space.com/gravitational-lens-treasure-trove-discovered",
+      "kind": "independent"
+    }
+  ]
+}

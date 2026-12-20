@@ -1,0 +1,6 @@
+{
+  "id": "deepmind-trane-bcooler",
+  "name": "DeepMind and Trane building cooling control",
+  "description": "A reinforcement learning controller from DeepMind and Google that runs chiller plants in commercial buildings, tested with Trane Technologies.",
+  "status": "active"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2022-10-13-uconn-hurricane-ian-damage-mapping",
+  "date": "2022-10-13",
+  "added": "2026-12-20",
+  "title": "Satellite algorithm mapped Hurricane Ian damage patches with about 84% accuracy: UConn",
+  "project": "uconn-satellite-damage-alerts",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "An accuracy figure with no comparison method",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Su Ye and Zhe Zhu of the University of Connecticut.",
+  "in_short": "Researchers used an algorithm on free satellite images to map where Hurricane Ian damaged the land across South Florida, five days after the storm, in a research test.",
+  "impact": "The authors say their technique spotted patches of damage with about 84% accuracy and produced alert maps across South Florida five days after Ian, in an article republished by the World Economic Forum.",
+  "caveats": "The researchers' own account, with no description of how accuracy was checked. Responders' use of the maps was not reported, and free images often arrive days after a disaster. The article may first have appeared on The Conversation earlier than the date shown.",
+  "in_detail": "The algorithm runs on freely available satellite images and outputs alert polygons where damage is likely. The team said it was working toward near real-time monitoring of the continental United States.",
+  "sources": [
+    {
+      "title": "New satellite mapping with AI can quickly pinpoint hurricane damage across an entire state (World Economic Forum, from The Conversation)",
+      "url": "https://www.weforum.org/stories/2022/10/new-satellite-mapping-with-ai-can-quickly-pinpoint-hurricane-damage-across-an-entire-state-to-spot-where-people-may-be-trapped/",
+      "kind": "primary"
+    }
+  ]
+}

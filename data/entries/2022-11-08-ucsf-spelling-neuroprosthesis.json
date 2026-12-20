@@ -1,0 +1,37 @@
+{
+  "id": "2022-11-08-ucsf-spelling-neuroprosthesis",
+  "date": "2022-11-08",
+  "added": "2026-12-20",
+  "title": "Brain implant let a man with no speech spell sentences faster than his own device: UCSF",
+  "project": "ucsf-speech-neuroprosthesis-avatar",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "29.4 characters a minute against 17.37 on his usual typing device",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University of California, San Francisco and UC Berkeley.",
+  "in_short": "A man paralysed and unable to speak after a brainstem stroke spelled out sentences by silently attempting code words for letters, which a brain implant system decoded. He spelled faster than with his usual assistive typing device.",
+  "impact": "On the Nature Communications paper, the participant spelled a median 29.4 characters a minute with a median character error rate of 6.13%, using a 1,152-word vocabulary in real time. With his commercial Tobii Dynavox typing device he managed a median 17.37 characters a minute.",
+  "caveats": "One trial participant. Offline simulations reached over 9,000 words, but real-time use covered about 1,150. The research team ran the comparison with his own device.",
+  "in_detail": "The system decoded the participant's silent attempts at NATO alphabet code words from implanted brain recordings in real time. Adding low-frequency signals to the usual high-gamma features nearly doubled performance, per UCSF. The vocabulary grew from 50 words in the team's earlier study.",
+  "sources": [
+    {
+      "title": "Generalizable spelling using a speech neuroprosthesis in an individual with severe limb and vocal paralysis (Nature Communications)",
+      "url": "https://link.springer.com/10.1038/s41467-022-33611-3",
+      "kind": "primary"
+    },
+    {
+      "title": "UCSF Neurosurgery news on the spelling neuroprosthesis",
+      "url": "https://neurosurgery.ucsf.edu/node/4661",
+      "kind": "primary"
+    }
+  ]
+}

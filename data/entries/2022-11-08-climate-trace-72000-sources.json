@@ -1,0 +1,34 @@
+{
+  "id": "2022-11-08-climate-trace-72000-sources",
+  "date": "2022-11-08",
+  "added": "2026-12-20",
+  "title": "AI-built inventory estimated emissions from 72,612 individual sources: Climate TRACE",
+  "project": "climate-trace",
+  "category": "climate",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company",
+    "research institute"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "A count of sources covered; underreporting given only as a maximum",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Climate TRACE coalition, including WattTime, RMI, TransitionZero, Johns Hopkins APL and others, co-founded by Al Gore.",
+  "in_short": "A coalition used satellites and machine learning to publish emissions estimates for tens of thousands of individual power plants, oil fields and other sites, many of which countries do not report.",
+  "impact": "The inventory released at COP27 covers 72,612 individual sources, using data from over 300 satellites and 11,100 sensors, per Climate TRACE. The top 500 sources made up 14% of global emissions in 2021. For top reporting countries, it found oil and gas emissions as much as three times their own reports.",
+  "caveats": "The coalition's own estimates, built with models rather than direct measurement at most sites; accuracy is not given in the release. The underreporting figure is a maximum. Whether anyone cut emissions because of it was not measured.",
+  "in_detail": "Machine learning models trained on satellite imagery, remote sensing and other data estimate emissions source by source. The release notes that 52 countries had submitted no inventory in ten years.",
+  "sources": [
+    {
+      "title": "More than 70,000 of the highest-emitting greenhouse gas sources identified (Climate TRACE)",
+      "url": "https://climatetrace.org/news/more-than-70000-of-the-highest-emitting-greenhouse-gas",
+      "kind": "primary"
+    }
+  ]
+}

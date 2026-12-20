@@ -711,7 +711,7 @@
     "date": "2022-07-21",
     "url": "https://hub.jhu.edu/2022/07/21/artificial-intelligence-sepsis-detection/",
     "category": "health",
-    "why": "Found by the Q3 2023 backfill; for the 2022 backfill. Check for an earlier preprint."
+    "why": "Found by the Q3 2023 backfill; for the 2022 backfill. Check for an earlier preprint. Also check the later FDA clearance (engineering.jhu.edu/news/fda-approves-early-warning-system-for-sepsis/) for its date and any result."
   },
   {
     "title": "Real-time surveillance system for patient deterioration: cluster-randomized trial (PubMed 40175738)",
@@ -1036,13 +1036,6 @@
     "why": "Found by the Q2 2023 backfill; not opened; check whether AI plays a named part."
   },
   {
-    "title": "Water agency sustainability goal with AI and ML (Rockwell Automation, Eastern Municipal Water District)",
-    "date": "2022-10-30",
-    "url": "https://www.rockwellautomation.com/en-au/company/news/case-studies/water-agency-sustainability-goal-ai-ml.html",
-    "category": "food-water",
-    "why": "Found by the Q2 2023 backfill; 2022 case study for the 2022 backfill. Airflow figure is a maximum and energy savings are estimates; rate only on a measured typical figure if one exists."
-  },
-  {
     "title": "CEC-500-2024-096 (California Energy Commission report)",
     "date": "2024-09",
     "url": "https://www.energy.ca.gov/sites/default/files/2024-09/CEC-500-2024-096.pdf",
@@ -1062,13 +1055,6 @@
     "url": "https://agriculture.gov.au/about/news/ai-help-forecast-locust-plagues",
     "category": "food-water",
     "why": "Found by the Q2 2023 backfill; not opened; may be an announcement only."
-  },
-  {
-    "title": "Inside the new software used to curb South African locust swarms (Fast Company)",
-    "date": null,
-    "url": "https://www.fastcompany.com/90785979/inside-the-new-software-used-to-curb-south-african-locust-swarms",
-    "category": "food-water",
-    "why": "Found by the Q2 2023 backfill; Not opened; likely a 2022 article, for the 2022 backfill."
   },
   {
     "title": "RSNA press release 2453",
@@ -1313,7 +1299,7 @@
     "date": "2022-11",
     "url": "https://psychologytoday.com/gb/blog/the-future-brain/202211/brain-machine-interface-enables-mind-controlled-wheelchairs",
     "category": "accessibility",
-    "why": "Found by the Q1 2023 backfill; 2022 result; for the 2022 backfill. Open the study itself."
+    "why": "Coverage gives no figures; open the iScience paper (UT Austin, three participants) for its results and date."
   },
   {
     "title": "How one city is cutting down speeding in its municipal fleet (Route Fifty)",
@@ -1617,13 +1603,6 @@
     "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
   },
   {
-    "title": "New satellite mapping with AI can pinpoint hurricane damage (WEF)",
-    "date": "2022-10",
-    "url": "https://www.weforum.org/stories/2022/10/new-satellite-mapping-with-ai-can-quickly-pinpoint-hurricane-damage-across-an-entire-state-to-spot-where-people-may-be-trapped/",
-    "category": "safety",
-    "why": "Found by the Q1 2023 backfill; 2022 item; for the 2022 backfill."
-  },
-  {
     "title": "arXiv 2303.17607",
     "date": "2023-03",
     "url": "https://arxiv.org/abs/2303.17607v2",
@@ -1692,5 +1671,166 @@
     "url": "https://arxiv.org/pdf/2601.17268",
     "category": "weather",
     "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Trace Center UMD post 1699",
+    "date": null,
+    "url": "https://www.trace.umd.edu/?p=1699",
+    "category": "accessibility",
+    "why": "Found by the Q4 2022 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Project Relate use by people with MND (Richard Cave slides, MND Association)",
+    "date": null,
+    "url": "https://www.mndassociation.org/media/4332",
+    "category": "accessibility",
+    "why": "Found by the Q4 2022 backfill; slides read: proper-noun meaning loss fell from 70% to 24% with custom cards, three participants. Undated; find the date or published paper before writing."
+  },
+  {
+    "title": "Brain implant allows people who are paralyzed to type at the speed of texting (Scientific American)",
+    "date": null,
+    "url": "https://www.scientificamerican.com/article/brain-implant-allows-people-who-are-paralyzed-to-type-using-their-thoughts/",
+    "category": "accessibility",
+    "why": "Found by the Q4 2022 backfill; not opened; may be the 2021 BrainGate handwriting result, for the 2021 backfill."
+  },
+  {
+    "title": "PMC8163299",
+    "date": "2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8163299/",
+    "category": "accessibility",
+    "why": "Found by the Q4 2022 backfill; not opened; likely a 2021 result, for the 2021 backfill."
+  },
+  {
+    "title": "Curb management data monetizes parking, boosts safety (Route Fifty)",
+    "date": "2022-07",
+    "url": "https://www.route-fifty.com/digital-government/2022/07/curb-management-data-monetizes-parking-boosts-safety/374737",
+    "category": "cities",
+    "why": "Found by the Q4 2022 backfill; for the Q3 2022 window; not opened."
+  },
+  {
+    "title": "NoTraffic reduces road delays with NVIDIA AI (NVIDIA)",
+    "date": null,
+    "url": "https://blogs.nvidia.com/?p=77332",
+    "category": "cities",
+    "why": "Found by the Q4 2022 backfill; noTraffic is on the site; check this vendor blog for a new measured result."
+  },
+  {
+    "title": "Miovision RapidFlow and Surtrac Peterborough case study",
+    "date": "2023-11",
+    "url": "https://miovision.com/wp-content/uploads/2023/11/Miovision_RapidFlow__Surtrac_Peterborough_CaseStudy.pdf",
+    "category": "cities",
+    "why": "Found by the Q4 2022 backfill; read: peak travel time down 11% and 30% but side-street delay up about 63% in a two-week on-off test. Confirm the source names AI for Surtrac and the test year before writing; likely mixed."
+  },
+  {
+    "title": "ITS JPO executive briefing on AI for adaptive traffic signal control (USDOT)",
+    "date": null,
+    "url": "https://www.itskrs.its.dot.gov/briefings/executive-briefing/artificial-intelligence-ai-and-machine-learning-ml-transportation",
+    "category": "cities",
+    "why": "Found by the Q4 2022 backfill; not opened; may list evaluated deployments."
+  },
+  {
+    "title": "Using AI and machine learning to proactively address urban blight (NLC)",
+    "date": "2022-10-28",
+    "url": "https://nlc.org/article/2022/10/28/using-ai-and-machine-learning-to-proactively-address-urban-blight",
+    "category": "cities",
+    "why": "Found by the Q4 2022 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Forecasting 311 service requests for a proactive Toronto (City of Toronto)",
+    "date": null,
+    "url": "https://open.toronto.ca/?p=3762",
+    "category": "cities",
+    "why": "Found by the Q4 2022 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "NREL report fy22osti 83236",
+    "date": "2022",
+    "url": "https://nrel.gov/docs/fy22osti/83236.pdf",
+    "category": "energy",
+    "why": "Found by the Q4 2022 backfill; not opened; may report measured building or grid results from machine learning."
+  },
+  {
+    "title": "Sun in their AIs: nonprofit forecasts solar energy for UK grid (NVIDIA)",
+    "date": "2023-02-24",
+    "url": "https://blogs.nvidia.com/blog/ai-forecasts-solar-energy-uk",
+    "category": "energy",
+    "why": "Found by the Q4 2022 backfill; read: Open Climate Fix models '3x better' than ESO's methods with no metric, and ESO only testing. Find Open Climate Fix's or ESO's own measured figures."
+  },
+  {
+    "title": "CEC-500-2023-025 report (California Energy Commission)",
+    "date": "2023-05",
+    "url": "https://www.energy.ca.gov/sites/default/files/2023-05/CEC-500-2023-025.pdf",
+    "category": "energy",
+    "why": "Found by the Q4 2022 backfill; not opened; came up for AI renewable forecasting."
+  },
+  {
+    "title": "Real-time diabetic retinopathy screening by deep learning in Thailand (Google Research)",
+    "date": "2022",
+    "url": "https://research.google/pubs/real-time-diabetic-retinopathy-screening-by-deep-learning-in-a-multisite-national-screening-programme-a-prospective-interventional-cohort-study",
+    "category": "health",
+    "why": "Found by the Q4 2022 backfill; read: in 7,651 patients at nine Thai screening sites, sensitivity 91.4% against 84.8% for retina specialist over-readers, specificity similar. Lancet Digital Health 2022; confirm the exact date (Q1 window)."
+  },
+  {
+    "title": "AI better at spotting heart failure than current tests (University of Edinburgh)",
+    "date": "2022-06-14",
+    "url": "https://www.ed.ac.uk/news/2022/ai-better-at-spotting-heart-failure",
+    "category": "health",
+    "why": "Found by the Q4 2022 backfill; read: CoDE-HF more accurate than NT-proBNP alone in 10,369 patients, but no figures; open the BMJ paper (Q2 window)."
+  },
+  {
+    "title": "One-hour artificial intelligence tool rules out COVID-19 (NIHR Evidence)",
+    "date": "2021-09-03",
+    "url": "https://evidence.nihr.ac.uk/alert/one-hour-artificial-intelligence-tool-rules-out-covid-19",
+    "category": "health",
+    "why": "Found by the Q4 2022 backfill; read: 92% agreement with PCR and 98% correct negatives in a two-week test at Oxford. Find the Lancet Digital Health publication date; likely the 2020 or 2021 backfill."
+  },
+  {
+    "title": "Open-access paper e37188 (JMIR, August 2022)",
+    "date": "2022-08",
+    "url": "https://jmir.org/2022/8/e37188",
+    "category": "health",
+    "why": "Found by the Q4 2022 backfill; page came back empty; recheck in the Q3 window."
+  },
+  {
+    "title": "AI roadway safety and work zone detection in Nevada uncovered 20% more crashes (USDOT ITS Deployment Evaluation)",
+    "date": "2020-04-01",
+    "url": "https://www.itskrs.its.dot.gov/2022-b01642",
+    "category": "safety",
+    "why": "Found by the Q4 2022 backfill; read: summary of an RTC Southern Nevada report dated 2020-04-01, with 20% more crashes found, response 9 to 10 minutes faster and primary crashes down 17% on an I-15 pilot. Waycare is on the site from 2021; this is the earlier result, for the 2020 backfill. Open the Roads & Bridges source."
+  },
+  {
+    "title": "How Moncton is using AI for bilingual communications (Bloomberg Cities)",
+    "date": null,
+    "url": "https://bloombergcities.jhu.edu/program/city-data-alliance/impact-stories/moncton",
+    "category": "public-services",
+    "why": "Found by the Q4 2022 backfill; read: Moncton's AI drafts English and French replies to residents, with translation quality up from 88.7% to 92.1% over the untuned model. No date or time figures; find a dated source."
+  },
+  {
+    "title": "Voice-to-text language services outside the courtroom (Judicial Council of California)",
+    "date": "2020-10-09",
+    "url": "https://courts.ca.gov/system/files/file/voice-text-report.pdf",
+    "category": "public-services",
+    "why": "Found by the Q4 2022 backfill; read: court workstream scored AWS, Google, IBM and Microsoft transcription and translation for Spanish speakers at filing counters on a 0 to 5 scale, with no baseline. For the 2020 backfill; check it clears the bar."
+  },
+  {
+    "title": "DeepMind claims AI has aided new discoveries in mathematics (VentureBeat)",
+    "date": "2021-12",
+    "url": "https://venturebeat.com/business/deepmind-claims-ai-has-aided-new-discoveries-and-insights-in-mathematics",
+    "category": "science",
+    "why": "Found by the Q4 2022 backfill; not opened; DeepMind work with mathematicians, for the 2021 backfill."
+  },
+  {
+    "title": "FourCastNet: a global data-driven high-resolution weather model (arXiv)",
+    "date": "2022-02",
+    "url": "https://arxiv.org/pdf/2202.11214",
+    "category": "weather",
+    "why": "Found by the Q4 2022 backfill; not on the site; NVIDIA and partners' AI weather model preprint, for the Q1 window. Open the abstract for its comparison with ECMWF's IFS and the exact date."
+  },
+  {
+    "title": "CottonAce Kharif 2021 field report (Wadhwani AI)",
+    "date": null,
+    "url": "https://wadhwaniai.org/cottonace_k21",
+    "category": "food-water",
+    "why": "Found by the Q4 2022 backfill; read: Kharif 2021 field trial with 479 app users and 577 controls in five states; the pooled spray difference was not significant (p = 0.142), with gains only in Gujarat (sprays) and Telangana (damage, yield). The page is undated; Google's COP27 post (2022-11-02) cites 20% fewer sprays and 26% higher margins. Find a dated Wadhwani source; likely mixed."
   }
 ]

@@ -1,0 +1,156 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2022-safety-1",
+   "query": "AI road safety OR wildfire detection OR disaster 2022 deployment results machine learning reduced crashes OR fires detected",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-safety-2",
+   "query": "AI camera detection 2022 results drivers mobile phone OR seatbelt enforcement fatalities reduced",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-safety-3",
+   "query": "AI ship collision OR maritime safety 2022 results close encounters reduced",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "New satellite mapping with AI can pinpoint hurricane damage (WEF, from The Conversation)",
+   "url": "https://www.weforum.org/stories/2022/10/new-satellite-mapping-with-ai-can-quickly-pinpoint-hurricane-damage-across-an-entire-state-to-spot-where-people-may-be-trapped/",
+   "date": "2022-10-13",
+   "outcome": "entry",
+   "entry_id": "2022-10-13-uconn-hurricane-ian-damage-mapping",
+   "found_by": [
+    "lead"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI roadway safety and work zone detection in Nevada (USDOT ITS)",
+   "url": "https://www.itskrs.its.dot.gov/2022-b01642",
+   "date": "2020-04-01",
+   "outcome": "lead",
+   "reason": "Earlier result for Waycare, already on the site from 2021; for the 2020 backfill.",
+   "found_by": [
+    "bf-2022-safety-1"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Successful pilot shows how AI can fight wildfires (WEF)",
+   "url": "https://www.weforum.org/media/successful-pilot-shows-how-artificial-intelligence-can-fight-wildfires/",
+   "date": "2023-01-16",
+   "outcome": "skipped",
+   "reason": "No figures; only says response time and risk fell.",
+   "found_by": [
+    "bf-2022-safety-1"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "What California has learned from AI early wildfire detection (Route Fifty)",
+   "url": "https://www.route-fifty.com/public-safety/2026/07/what-california-has-learned-ai-enabled-early-wildfire-detection-system/414566/",
+   "date": "2026-07",
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run.",
+   "found_by": [
+    "bf-2022-safety-1"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "As wildfires burn throughout the West, officials turn to AI (Route Fifty)",
+   "url": "https://route-fifty.com/emerging-tech/2024/09/wildfires-burn-throughout-west-officials-are-turning-ai/399566",
+   "date": "2024-09",
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run; already in leads.",
+   "found_by": [
+    "bf-2022-safety-1"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Unsafe driver detected every six minutes during UK-first trial (National Highways)",
+   "url": "https://highwaysengland.co.uk/about-us/unsafe-driver-detected-every-six-minutes-during-uk-first-trial/",
+   "date": "2022-10-21",
+   "outcome": "entry",
+   "entry_id": "2022-10-21-national-highways-ai-van-seatbelt-phone",
+   "found_by": [
+    "bf-2022-safety-2"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "No deaths, injuries down with AI camera on Highway 7 (CBS Minnesota)",
+   "url": "https://www.cbsnews.com/minnesota/news/no-deaths-injuries-down-ai-camera-highway-7",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-safety-2"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI cameras drive better behaviour, new data suggests (Highways Magazine)",
+   "url": "https://www.highwaysmagazine.co.uk/AI-cameras-drive-better-behaviour-new-data-suggests/14773",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-safety-2"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Study: AI situational awareness system reduces close encounters (Maritime Executive)",
+   "url": "https://maritime-executive.com/article/study-ai-situational-awareness-system-reduces-close-encounters",
+   "date": "2023-03-30",
+   "outcome": "entry",
+   "entry_id": "2023-03-30-orca-ai-close-encounters-2022",
+   "found_by": [
+    "bf-2022-safety-3"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "In focus: close encounters down by 25 per cent for Orca AI customers (Marine Industry News)",
+   "url": "https://marineindustrynews.co.uk/?p=138927",
+   "date": "2023-04-28",
+   "outcome": "entry",
+   "entry_id": "2023-03-30-orca-ai-close-encounters-2022",
+   "found_by": [
+    "bf-2022-safety-3"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Joint Orca AI and NorthStandard study (AJOT)",
+   "url": "https://www.ajot.com/news/joint-orca-ai-northstandard-study-highlights-strong-impact-of-ai-on-navigational-safety",
+   "date": "2026-04-15",
+   "outcome": "entry",
+   "entry_id": "2026-04-15-orca-ai-northstandard-close-encounters",
+   "found_by": [
+    "bf-2022-safety-3"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI cuts close calls at sea, Orca AI and NorthStandard study (Splash247)",
+   "url": "https://splash247.com/ai-cuts-close-calls-at-sea-as-orca-ai-northstandard-study-shows-sharp-safety-gains/",
+   "date": "2026-04-15",
+   "outcome": "entry",
+   "entry_id": "2026-04-15-orca-ai-northstandard-close-encounters",
+   "found_by": [
+    "bf-2022-safety-3"
+   ],
+   "category": "safety"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2022-climate-1",
+   "query": "AI climate results late 2022 methane OR deforestation OR emissions machine learning October November December 2022 COP27",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-climate-2",
+   "query": "Climate TRACE emissions inventory November 2022 machine learning facilities results",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-climate-3",
+   "query": "machine learning deforestation alerts OR forest monitoring 2022 evaluation results reduced deforestation study",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "More than 70,000 of the highest-emitting greenhouse gas sources (Climate TRACE)",
+   "url": "https://climatetrace.org/news/more-than-70000-of-the-highest-emitting-greenhouse-gas",
+   "date": "2022-11-08",
+   "outcome": "entry",
+   "entry_id": "2022-11-08-climate-trace-72000-sources",
+   "found_by": [
+    "bf-2022-climate-2"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "GLAD alerts reduce deforestation in Africa (Global Nature Watch)",
+   "url": "https://globalnaturewatch.org/blog/data/glad-alerts-reduce-deforestation-africa/",
+   "date": "2021-01-04",
+   "outcome": "skipped",
+   "reason": "The page does not say the alerts use machine learning.",
+   "found_by": [
+    "bf-2022-climate-3"
+   ],
+   "category": "climate"
+  }
+ ]
+}

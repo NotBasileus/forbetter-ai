@@ -1,0 +1,33 @@
+{
+  "id": "2022-02-28-ml-high-entropy-invar-alloys-preprint",
+  "date": "2022-02-28",
+  "added": "2026-12-20",
+  "title": "Machine learning loop found two new low-expansion alloys: Max Planck preprint",
+  "project": "mpie-active-learning-alloys",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "research institute",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Two alloys found; no measured comparison with usual methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers led by the Max-Planck-Institut für Eisenforschung, with the Technical University of Darmstadt, Delft University of Technology and KTH Royal Institute of Technology.",
+  "in_short": "In lab work, a machine learning system proposed new metal mixtures that barely expand when heated, and tests confirmed two of them.",
+  "impact": "On the arXiv preprint, the team made and characterized 17 new alloys chosen from millions of possible compositions and found two high-entropy Invar alloys with thermal expansion of around 2 x 10^-6 per kelvin at 300 K.",
+  "caveats": "Reported by the team that built the method, in a preprint. No figures compare the time or cost with usual alloy searches. Lab samples only.",
+  "in_detail": "The closed loop combined a deep generative model that proposes compositions, an ensemble regression model that screens them, density functional theory and thermodynamic calculations, and lab tests whose results feed back into the model. The target was iron-nickel Invar-type alloys with very low thermal expansion.",
+  "sources": [
+    {
+      "title": "Machine learning-enabled high-entropy alloy discovery (arXiv)",
+      "url": "https://web3.arxiv.org/abs/2202.13753",
+      "kind": "primary"
+    }
+  ]
+}

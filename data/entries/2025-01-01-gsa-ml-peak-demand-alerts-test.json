@@ -1,0 +1,34 @@
+{
+  "id": "2025-01-01-gsa-ml-peak-demand-alerts-test",
+  "date": "2025-01-01",
+  "added": "2026-12-20",
+  "title": "ML peak alerts saved capacity charges, but monthly alerts went unused: GSA test",
+  "project": "logical-buildings-geb-gsa",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company",
+    "research institute"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Load cut 20% on alert days; baseline not stated",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "mixed",
+  "who": "The US General Services Administration's Center for Emerging Building Technologies and Pacific Northwest National Laboratory, testing software from Logical Buildings.",
+  "in_short": "Machine learning software warned staff at a federal building in Newark of grid peak days, and acting on those warnings cut capacity charges. Its alerts for monthly peaks were never acted on, so they saved nothing.",
+  "impact": "On GSA's findings sheet, staff acted on all 14 day-ahead capacity events over two summers, cutting load 20% and saving about $20,000 in capacity charges in 2022. Of 29 monthly peak alerts over 122 days, none were acted on, for $0 in savings. No real utility demand response events occurred.",
+  "caveats": "One building, and the report does not say what the 20% is measured against. Reported by the agency that runs the building, with a national lab. Savings are utility costs, not measured emissions. The findings sheet gives only a month, so the result may be earlier than the date shown.",
+  "in_detail": "The software predicted load-shedding days from live and past building load, grid operator data and weather, then sent text and email alerts for staff to act on. GSA tested it at 20 Washington Place in Newark, New Jersey, from August 2021 to November 2022. GSA estimates simple payback under a year from the capacity savings.",
+  "sources": [
+    {
+      "title": "Operator in the Loop Grid-Interactive Efficient Building findings (GSA)",
+      "url": "https://www.gsa.gov/system/files/055-Operator%20in%20the%20Loop%20GEB-Findings-508R.pdf",
+      "kind": "primary"
+    }
+  ]
+}

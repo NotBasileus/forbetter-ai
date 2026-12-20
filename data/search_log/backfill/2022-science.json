@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2022-science-1",
+   "query": "AI scientific discovery results late 2022 machine learning materials OR mathematics OR physics published December 2022",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-science-2",
+   "query": "DeepMind AlphaTensor matrix multiplication October 2022 Nature results",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-science-3",
+   "query": "machine learning astronomy discovery 2022 new planets OR galaxies OR gravitational lenses found neural network",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-science-4",
+   "query": "Tran ASTRO 3D AGEL survey 68 gravitational lenses confirmed neural network Dark Energy Camera Astronomical Journal",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-science-5",
+   "query": "Science 2022 machine learning active learning high-entropy Invar alloys discovered Max Planck Rao",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "AI searches for new materials (Axios)",
+   "url": "https://www.axios.com/2022/10/09/ai-discover-new-materials-science",
+   "date": "2022-10-09",
+   "outcome": "entry",
+   "entry_id": "2022-10-06-ml-high-entropy-invar-alloys-science",
+   "found_by": [
+    "bf-2022-science-1"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "DeepMind claims AI has aided new discoveries in mathematics (VentureBeat)",
+   "url": "https://venturebeat.com/business/deepmind-claims-ai-has-aided-new-discoveries-and-insights-in-mathematics",
+   "date": "2021-12",
+   "outcome": "lead",
+   "reason": "Not opened; a 2021 result, for the 2021 backfill.",
+   "found_by": [
+    "bf-2022-science-1"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Discovering novel algorithms with AlphaTensor (Google DeepMind)",
+   "url": "https://deepmind.google/blog/discovering-novel-algorithms-with-alphatensor/",
+   "date": "2022-10-05",
+   "outcome": "entry",
+   "entry_id": "2022-10-05-alphatensor-matrix-multiplication",
+   "found_by": [
+    "bf-2022-science-2"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "AlphaTensor matrix multiplication coverage (IEEE Spectrum)",
+   "url": "https://spectrum.ieee.org/matrix-multiplication-deepmind",
+   "date": "2022-10-26",
+   "outcome": "entry",
+   "entry_id": "2022-10-05-alphatensor-matrix-multiplication",
+   "found_by": [
+    "bf-2022-science-2"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "AI reveals unsuspected math underlying search for exoplanets (UC Berkeley)",
+   "url": "https://news.berkeley.edu/2022/05/24/ai-reveals-unsuspected-math-underlying-search-for-exoplanets/",
+   "date": "2022-05-24",
+   "outcome": "lead",
+   "reason": "Already in leads for the Q2 window.",
+   "found_by": [
+    "bf-2022-science-3"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Advanced AI discovers a treasure trove of gravitational lenses (Space.com)",
+   "url": "https://www.space.com/gravitational-lens-treasure-trove-discovered",
+   "date": "2022-09-26",
+   "outcome": "entry",
+   "entry_id": "2022-09-26-agel-neural-network-lenses-confirmed",
+   "found_by": [
+    "bf-2022-science-3"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Astronomers discover over 800 cosmic anomalies using a new AI tool (Engadget)",
+   "url": "https://www.engadget.com/ai/astronomers-discover-over-800-cosmic-anomalies-using-a-new-ai-tool-205135155.html?guccounter=1",
+   "date": "2025",
+   "outcome": "on-site",
+   "reason": "AnomalyMatch is already on the site.",
+   "found_by": [
+    "bf-2022-science-3"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Deep learning has found two exoplanets human astronomers missed (MIT Technology Review)",
+   "url": "https://www.technologyreview.com/2019/04/01/136239/deep-learning-has-found-two-exoplanets-that-human-astronomers-missed/",
+   "date": "2019-04-01",
+   "outcome": "skipped",
+   "reason": "2019 result, before the site's 2020 start.",
+   "found_by": [
+    "bf-2022-science-3"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "The AGEL Survey (Astronomical Journal, via NSF PAR)",
+   "url": "https://par.nsf.gov/biblio/10450407",
+   "date": "2022",
+   "outcome": "entry",
+   "entry_id": "2022-09-26-agel-neural-network-lenses-confirmed",
+   "found_by": [
+    "bf-2022-science-4"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Machine learning-enabled high-entropy alloy discovery (arXiv)",
+   "url": "https://web3.arxiv.org/abs/2202.13753",
+   "date": "2022-02-28",
+   "outcome": "entry",
+   "entry_id": "2022-02-28-ml-high-entropy-invar-alloys-preprint",
+   "found_by": [
+    "bf-2022-science-5"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Discovering new materials with the help of machine learning (Max Planck Society)",
+   "url": "https://www.mpg.de/19567982/discovering-new-materials-with-the-help-of-machine-learning",
+   "date": "2022-10-06",
+   "outcome": "entry",
+   "entry_id": "2022-10-06-ml-high-entropy-invar-alloys-science",
+   "found_by": [
+    "bf-2022-science-5"
+   ],
+   "category": "science"
+  }
+ ]
+}

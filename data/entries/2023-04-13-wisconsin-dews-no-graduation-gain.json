@@ -1,0 +1,33 @@
+{
+  "id": "2023-04-13-wisconsin-dews-no-graduation-gain",
+  "date": "2023-04-13",
+  "added": "2026-12-20",
+  "title": "Accurate dropout predictions did not raise graduation rates: Wisconsin DEWS",
+  "project": "wisconsin-dews",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "at-scale",
+  "significance": "moderate",
+  "significance_reason": "No clear graduation gain for students flagged at higher risk",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "Researchers at UC Berkeley, the Max Planck Institute for Intelligent Systems and Harvard, studying a system used across Wisconsin.",
+  "in_short": "Wisconsin uses machine learning to flag middle school students at risk of not graduating. Researchers found the flags were accurate but found no evidence they led to more students graduating.",
+  "impact": "On the arXiv preprint, the scores had a historical AUC of 0.80. Students just above a risk cutoff graduated on time about 4.8 points more often (95% interval about -2 to 11.6, p = 0.17), and about 2.2 points at a lower cutoff; neither rules out no effect.",
+  "caveats": "A preprint, not peer reviewed. The design compares students just either side of score cutoffs, so it speaks to students near those lines. It cannot say what schools did with the flags. Rated moderate rather than major, the lower reading of how widely the system is relied on.",
+  "in_detail": "The authors used data on over 200,000 Wisconsin students from 2013 to 2021 and a regression discontinuity design around the cutoffs that sort students into risk categories. The system's models are ensembles such as random forests and gradient-boosted trees. They also found that school-level factors carry much of the predictive signal, and that giving every student in a school the same probability does nearly as well.",
+  "sources": [
+    {
+      "title": "Difficult Lessons on Social Prediction from Wisconsin Public Schools (arXiv)",
+      "url": "https://arxiv.org/abs/2304.06205v1",
+      "kind": "primary"
+    }
+  ]
+}

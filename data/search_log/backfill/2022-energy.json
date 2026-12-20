@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2022-energy-1",
+   "query": "machine learning energy savings buildings OR grid deployment results 2022 measured percent reduction",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-energy-2",
+   "query": "AI wind OR solar forecasting deployed 2022 results improved accuracy utility grid operator",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-energy-3",
+   "query": "DeepMind OR Google AI data center cooling OR commercial building HVAC 2022 results energy saved trial",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Operator in the Loop GEB findings (GSA)",
+   "url": "https://www.gsa.gov/system/files/055-Operator%20in%20the%20Loop%20GEB-Findings-508R.pdf",
+   "date": "2025-01",
+   "outcome": "entry",
+   "entry_id": "2025-01-01-gsa-ml-peak-demand-alerts-test",
+   "found_by": [
+    "bf-2022-energy-1"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "MIT AI building energy pilot update",
+   "url": "https://sustainability.mit.edu/article/ai-reduce-building-energy-use-pilot-program-update-and-next-steps",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-energy-1"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "NREL report fy22osti 83236",
+   "url": "https://nrel.gov/docs/fy22osti/83236.pdf",
+   "date": "2022",
+   "outcome": "lead",
+   "reason": "Not opened; carried in leads.",
+   "found_by": [
+    "bf-2022-energy-1"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Sun in their AIs: nonprofit forecasts solar energy for UK grid (NVIDIA)",
+   "url": "https://blogs.nvidia.com/blog/ai-forecasts-solar-energy-uk",
+   "date": "2023-02-24",
+   "outcome": "lead",
+   "reason": "Read: '3x better' than ESO's forecasts with no metric, and ESO only testing; look for Open Climate Fix's own measured figures.",
+   "found_by": [
+    "bf-2022-energy-2"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "CEC-500-2023-025 report (California Energy Commission)",
+   "url": "https://www.energy.ca.gov/sites/default/files/2023-05/CEC-500-2023-025.pdf",
+   "date": "2023-05",
+   "outcome": "lead",
+   "reason": "Not opened; carried in leads.",
+   "found_by": [
+    "bf-2022-energy-2"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Controlling Commercial Cooling Systems Using Reinforcement Learning (arXiv)",
+   "url": "https://arxiv.org/abs/2211.07357",
+   "date": "2022-11-11",
+   "outcome": "entry",
+   "entry_id": "2022-11-11-deepmind-trane-cooling-rl-trial",
+   "found_by": [
+    "bf-2022-energy-3"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "DeepMind AI reduces Google data centre cooling bill by 40%",
+   "url": "https://deepmind.google/blog/deepmind-ai-reduces-google-data-centre-cooling-bill-40/",
+   "date": "2016-07-20",
+   "outcome": "skipped",
+   "reason": "2016 result, before the site's 2020 start.",
+   "found_by": [
+    "bf-2022-energy-3"
+   ],
+   "category": "energy"
+  }
+ ]
+}

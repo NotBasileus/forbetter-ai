@@ -1,0 +1,133 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2022-health-1",
+   "query": "AI deep learning health study published October November December 2022 prospective results patients clinicians detection",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-health-2",
+   "query": "randomized controlled trial artificial intelligence 2022 results Lancet OR Nature Medicine OR JAMA endoscopy OR mammography OR ECG",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-health-3",
+   "query": "FDA cleared AI 2022 hospital deployment results reduced time to treatment stroke OR sepsis OR mortality",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-health-4",
+   "query": "\"2022\" AI study Lancet Digital Health prospective deployment screening results December 2022 OR November 2022",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-health-5",
+   "query": "AI tool study results announced November 2022 hospital patients faster diagnosis machine learning university press release",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Open-access paper e37188 (JMIR, August 2022)",
+   "url": "https://jmir.org/2022/8/e37188",
+   "date": "2022-08",
+   "outcome": "lead",
+   "reason": "Page came back empty; recheck in the Q3 window.",
+   "found_by": [
+    "bf-2022-health-2"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "FDA approves early warning system for sepsis (Johns Hopkins Engineering)",
+   "url": "https://engineering.jhu.edu/news/fda-approves-early-warning-system-for-sepsis/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "TREWS is in leads for the Q3 window; check the clearance date and any result with it.",
+   "found_by": [
+    "bf-2022-health-3"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Recommendations for imaging test sets for AI in health screening (Lancet Digital Health, via Warwick)",
+   "url": "https://wrap.warwick.ac.uk/173013/",
+   "date": "2022-11-22",
+   "outcome": "skipped",
+   "reason": "A methods review; no AI result.",
+   "found_by": [
+    "bf-2022-health-4"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Real-time diabetic retinopathy screening by deep learning in Thailand (Google Research)",
+   "url": "https://research.google/pubs/real-time-diabetic-retinopathy-screening-by-deep-learning-in-a-multisite-national-screening-programme-a-prospective-interventional-cohort-study",
+   "date": "2022",
+   "outcome": "lead",
+   "reason": "Read: sensitivity 91.4% against 84.8% for retina specialists. Needs an exact 2022 date; for the Q1 window.",
+   "found_by": [
+    "bf-2022-health-4"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI better at spotting heart failure than current tests (University of Edinburgh)",
+   "url": "https://www.ed.ac.uk/news/2022/ai-better-at-spotting-heart-failure",
+   "date": "2022-06-14",
+   "outcome": "lead",
+   "reason": "No figures on the release; open the BMJ paper for them.",
+   "found_by": [
+    "bf-2022-health-5"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "New AI transforms radiology with speed, accuracy never seen before (EurekAlert)",
+   "url": "https://www.eurekalert.org/news-releases/1086035",
+   "date": "2025-06-05",
+   "outcome": "skipped",
+   "reason": "Release body withdrawn; only an 'up to' figure remains.",
+   "found_by": [
+    "bf-2022-health-5"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "University Hospitals study of AI to reduce missed fractures on X-rays",
+   "url": "https://www.uhhospitals.org/for-clinicians/articles-and-news/articles/2022/06/university-hospitals-plays-key-role-in-study-of-ai-technology-to-reduce-missed-fractures-on-xrays",
+   "date": "2022-06-14",
+   "outcome": "entry",
+   "entry_id": "2022-06-14-azmed-fracture-reader-study-uh",
+   "found_by": [
+    "bf-2022-health-5"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "One-hour artificial intelligence tool rules out COVID-19 (NIHR Evidence)",
+   "url": "https://evidence.nihr.ac.uk/alert/one-hour-artificial-intelligence-tool-rules-out-covid-19",
+   "date": "2021-09-03",
+   "outcome": "lead",
+   "reason": "Read: 92% agreement with PCR, 98% negative predictive value in a two-week test. Find the Lancet Digital Health date (likely 2020 or 2021).",
+   "found_by": [
+    "bf-2022-health-5"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "RWJBarnabas and Rutgers AI tool detects patients at risk earlier (Rutgers)",
+   "url": "https://www.rutgers.edu/news/rwjbarnabas-health-and-rutgers-researchers-find-ai-tool-helps-detect-patients-risk-earlier",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-health-5"
+   ],
+   "category": "health"
+  }
+ ]
+}

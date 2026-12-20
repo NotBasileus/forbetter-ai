@@ -1,0 +1,37 @@
+{
+  "id": "2022-10-05-alphatensor-matrix-multiplication",
+  "date": "2022-10-05",
+  "added": "2026-12-20",
+  "title": "AI found faster matrix multiplication methods, beating some human records: AlphaTensor",
+  "project": "deepmind-alphatensor",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "10% to 20% faster on chosen hardware; small cuts in steps",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "DeepMind, published in Nature.",
+  "in_short": "An AI system searched for new ways to multiply grids of numbers, a basic step in most computing. It found methods needing fewer steps than the best human ones for some sizes, and ran somewhat faster on chips it was tuned for.",
+  "impact": "Per DeepMind and IEEE Spectrum, AlphaTensor multiplied 4x5 by 5x5 matrices in 76 multiplications against 80 for the best human method, and 4x4 matrices in 47 against 49 for Strassen's method in a special arithmetic. Tuned algorithms ran large multiplications 10% to 20% faster than common ones on Nvidia V100 and Google TPU v2 chips.",
+  "caveats": "Reported by the builder, though peer reviewed. The 4x4 result holds only in arithmetic modulo 2, not ordinary numbers, as a reader comment on IEEE Spectrum noted. Speedups are for the two chips tested. No measured use in real software.",
+  "in_detail": "The team framed finding a matrix multiplication algorithm as a single-player game of decomposing a tensor and trained an AlphaZero-based agent with reinforcement learning, starting with no known algorithms. It found up to thousands of state-of-the-art algorithms for each size studied. Hardware-specific versions were compared with standard algorithms on the same chips.",
+  "sources": [
+    {
+      "title": "Discovering novel algorithms with AlphaTensor (Google DeepMind)",
+      "url": "https://deepmind.google/blog/discovering-novel-algorithms-with-alphatensor/",
+      "kind": "primary"
+    },
+    {
+      "title": "Coverage of AlphaTensor matrix multiplication results (IEEE Spectrum)",
+      "url": "https://spectrum.ieee.org/matrix-multiplication-deepmind",
+      "kind": "independent"
+    }
+  ]
+}

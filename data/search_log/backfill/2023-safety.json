@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2023-safety-1",
@@ -56,6 +56,21 @@
   {
    "id": "bf-2023-safety-11",
    "query": "machine learning earthquake early warning OR aftershock forecast 2023 results evaluation accuracy",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-safety-12",
+   "query": "AI road safety OR crash reduction early 2023 results camera OR intersection machine learning January February March 2023",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-safety-13",
+   "query": "Turkey Syria earthquake February 2023 AI damage assessment satellite results buildings mapped",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-safety-14",
+   "query": "AI flood OR disaster response 2023 machine learning damage mapping results humanitarian time saved",
    "results": 10
   }
  ],
@@ -410,6 +425,138 @@
    "reason": "Not opened yet; carried in leads.",
    "found_by": [
     "bf-2023-safety-11"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Virginia Tech Transportation Institute and NEC demonstrate intersection safety",
+   "url": "https://news.vt.edu/content/news_vt_edu/en/articles/2023/05/vtti-nec-research-intersection-safety.html",
+   "date": "2023-05",
+   "outcome": "lead",
+   "reason": "Not opened; may be a demonstration only.",
+   "found_by": [
+    "bf-2023-safety-12"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI intersection monitoring (IEEE Spectrum)",
+   "url": "https://spectrum.ieee.org/ai-intersection-monitoring",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Already in leads.",
+   "found_by": [
+    "bf-2023-safety-12"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI traffic cameras are preventing thousands of crashes each year (Earth.com)",
+   "url": "https://www.earth.com/news/ai-traffic-cameras-are-preventing-thousands-of-crashes-each-year",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Coverage of the INFORMS modelled study, skipped earlier; not opened.",
+   "found_by": [
+    "bf-2023-safety-12"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "USDOT report dot 77358",
+   "url": "https://rosap.ntl.bts.gov/view/dot/77358/dot_77358_DS1.pdf",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-safety-12"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Turkey Earthquake Report (Microsoft Research)",
+   "url": "https://www.microsoft.com/en-us/research/publication/turkey-earthquake-report/",
+   "date": "2023-02-16",
+   "outcome": "entry",
+   "entry_id": "2023-02-16-microsoft-turkey-earthquake-damage-report",
+   "found_by": [
+    "bf-2023-safety-13"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Rapid building damage estimates for the M7.8 Turkey earthquake sequence (USGS)",
+   "url": "https://www.usgs.gov/publications/rapid-building-damage-estimates-m78-turkey-earthquake-sequence-causality-informed",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-safety-13"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Post-earthquake damage mapping via remote sensing: lessons from the 2023 Turkiye disaster (DLR)",
+   "url": "https://elib.dlr.de/220803/1/Post-Earthquake_Damage_Mapping_via_Remote_Sensing_Lessons_from_the_2023_Trkiye_Disaster.pdf",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; may compare AI damage maps with ground truth.",
+   "found_by": [
+    "bf-2023-safety-13"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Remote sensing models for the 2023 Turkey earthquake (CrisisReady)",
+   "url": "https://www.crisisready.io/publications/remote-sensing-models-2023-earthquake-turkey/",
+   "date": "2025-10-27",
+   "outcome": "lead",
+   "reason": "Not opened; may be an outside evaluation of AI damage maps.",
+   "found_by": [
+    "bf-2023-safety-13"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "When disaster strikes, AI helps responders reach people more quickly (Microsoft)",
+   "url": "https://news.microsoft.com/source/features/ai/when-disaster-strikes-ai-helps-responders-reach-people-more-quickly/",
+   "date": "2026-09-22",
+   "outcome": "entry",
+   "entry_id": "2026-09-22-microsoft-haste-disaster-damage-maps",
+   "found_by": [
+    "bf-2023-safety-14"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Fusing AI and satellite image analysis to inform rapid response to floods (UN Global Pulse, ReliefWeb)",
+   "url": "https://reliefweb.int/report/world/fusing-ai-satellite-image-analysis-inform-rapid-response-floods-un-global-pulse",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-safety-14"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "WFP innovation project 57",
+   "url": "https://innovation.wfp.org/node/57",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-safety-14"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "New satellite mapping with AI can pinpoint hurricane damage (WEF)",
+   "url": "https://www.weforum.org/stories/2022/10/new-satellite-mapping-with-ai-can-quickly-pinpoint-hurricane-damage-across-an-entire-state-to-spot-where-people-may-be-trapped/",
+   "date": "2022-10",
+   "outcome": "lead",
+   "reason": "2022 item; for the 2022 backfill.",
+   "found_by": [
+    "bf-2023-safety-14"
    ],
    "category": "safety"
   }

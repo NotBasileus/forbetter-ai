@@ -1,0 +1,33 @@
+{
+  "id": "2023-02-16-microsoft-turkey-earthquake-damage-report",
+  "date": "2023-02-16",
+  "added": "2026-12-20",
+  "title": "AI on satellite images estimated 3,849 damaged buildings after Turkey quake: Microsoft",
+  "project": "microsoft-ai-for-good-damage-mapping",
+  "category": "safety",
+  "regions": [
+    "Turkey"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "A count of damage estimates; no accuracy or speed comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Microsoft Research's AI for Good Lab with Turkey's disaster agency AFAD.",
+  "in_short": "After the February 2023 earthquake in Turkey, Microsoft used AI on satellite images to estimate which buildings were damaged in four cities, working with the national disaster agency.",
+  "impact": "Using imagery from the first three days, the analysis estimated 3,849 buildings damaged or destroyed across four cities in southeast Turkey, per the Microsoft Research report. In Marash, 7.44% of buildings showed damage visible from space.",
+  "caveats": "Microsoft's own report, with no accuracy figures, total buildings assessed or delivery time. How AFAD used the estimates was not reported. Dated by when the report page was posted; the report lists only February 2023.",
+  "in_detail": "The team applied AI to high-resolution satellite images to produce building-level damage estimates, published as technical report MSR-TR-2023-7.",
+  "sources": [
+    {
+      "title": "Turkey Earthquake Report (Microsoft Research)",
+      "url": "https://www.microsoft.com/en-us/research/publication/turkey-earthquake-report/",
+      "kind": "primary"
+    }
+  ]
+}

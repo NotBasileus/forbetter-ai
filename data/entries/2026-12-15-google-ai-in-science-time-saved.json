@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-15-google-ai-in-science-time-saved",
+  "date": "2026-12-15",
+  "added": "2026-12-20",
+  "title": "Scientists using AI reported saving about 8 hours a week: Google AI in Science study",
+  "project": "google-ai-in-science-survey",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Self-reported hours saved with no measured baseline",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Google and Google DeepMind with MIT FutureTech.",
+  "in_short": "In a survey of over 1,600 scientists, most of those using AI said it saved them time, about a working day a week on average. Many also said checking AI output and running experiments had become the new bottleneck.",
+  "impact": "Nearly 4 in 5 AI-using scientists surveyed reported saving time, averaging 8 hours a week, per Google. Two thirds said they could now pursue questions they had thought impractical. Half said they spend over a quarter of saved time verifying outputs, and 49% perceived a rise in low-quality papers.",
+  "caveats": "Time saved is self-reported in a survey run by the maker of the AI tools studied; the sampling is not described in the summary. Whether research output or quality improved was not measured. Usage data covers Google's products only.",
+  "in_detail": "The study combines over 1 million de-identified Gemini science interactions, 185,000 agent workflows and a two-wave survey of more than 1,600 active scientists worldwide. It estimates AI touches about 54% of scientific tasks.",
+  "sources": [
+    {
+      "title": "AI in Science: Early Insights (Google blog)",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "kind": "primary"
+    }
+  ]
+}

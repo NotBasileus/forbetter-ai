@@ -1,0 +1,32 @@
+{
+  "id": "2023-05-18-csiro-deep-sea-coral-images",
+  "date": "2023-05-18",
+  "added": "2026-12-20",
+  "title": "Deep learning sorted deep-sea coral images in minutes instead of months: CSIRO",
+  "project": "csiro-deep-sea-coral-classifier",
+  "category": "nature",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Minutes against more than three months by a person, at matching accuracy",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "CSIRO, Australia's national science agency.",
+  "in_short": "Scientists trained an AI to sort seabed photos into coral, rubble, sand and rock. It did in under 20 minutes what would take a person months, about as accurately, on past survey images.",
+  "impact": "The system classified more than 2,300 images in under 20 minutes, a job CSIRO says would take a person more than three months. Accuracy was about 98% (98.19% and 98.18% in two reported results), and on unseen test data it did at least as well as a person.",
+  "caveats": "CSIRO's own account; the journal is not named. Tested on past survey images, not yet in routine monitoring. The three-month figure for a person is the agency's estimate.",
+  "in_detail": "A deep learning model trained on nearly 6,000 manually reviewed photos sorts towed-camera images into six seafloor classes, including established coral and coral rubble. The training set was cleaned from about 140,000 image snips to about 70,000.",
+  "sources": [
+    {
+      "title": "AI to the rescue: protecting deep-sea coral (CSIRO)",
+      "url": "https://www.csiro.au/en/news/all/articles/2023/may/ai-to-the-rescue-protecting-deep-sea-coral",
+      "kind": "primary"
+    }
+  ]
+}

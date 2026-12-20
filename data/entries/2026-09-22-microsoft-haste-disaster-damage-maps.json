@@ -1,0 +1,34 @@
+{
+  "id": "2026-09-22-microsoft-haste-disaster-damage-maps",
+  "date": "2026-09-22",
+  "added": "2026-12-20",
+  "title": "AI damage maps used after 23 disasters in 16 countries since 2023: Microsoft HASTE",
+  "project": "microsoft-ai-for-good-damage-mapping",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "intergovernmental",
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use counts and turnaround; the manual baseline is an estimate",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Microsoft's AI for Good Lab, with responders including UN OCHA and Catholic Relief Services.",
+  "in_short": "Microsoft's tool for spotting damaged buildings in before-and-after satellite images has been used after 23 major disasters. After a 2026 earthquake in Venezuela, a damage map was ready by the next morning.",
+  "impact": "Microsoft says HASTE has been used after 23 major disasters in 16 countries since 2023. The Venezuela map was ready the morning after the June 2026 quake, and Colombia maps within an hour. Catholic Relief Services estimated a similar manual assessment would take about two weeks.",
+  "caveats": "Microsoft's own article, with no accuracy figures or building totals. The two-week manual figure is an estimate, so speed is not rated. Whether faster maps changed aid delivery was not measured.",
+  "in_detail": "An analyst labels examples of damaged and intact buildings, and the model applies the pattern across a wider area; training takes a few hours per event. OCHA combined HASTE output with eight other mapping products in a web viewer.",
+  "sources": [
+    {
+      "title": "When disaster strikes, AI helps responders reach people more quickly (Microsoft Source)",
+      "url": "https://news.microsoft.com/source/features/ai/when-disaster-strikes-ai-helps-responders-reach-people-more-quickly/",
+      "kind": "primary"
+    }
+  ]
+}

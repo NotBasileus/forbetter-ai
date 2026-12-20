@@ -1,0 +1,32 @@
+{
+  "id": "2023-01-04-stirling-ai-camera-trap-gabon",
+  "date": "2023-01-04",
+  "added": "2026-12-20",
+  "title": "AI camera traps sent rangers elephant alerts by satellite in a Gabon pilot: Stirling",
+  "project": "stirling-ai-satellite-camera-traps",
+  "category": "nature",
+  "regions": [
+    "Gabon"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Accuracy and alert time with no comparison to standard camera traps",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The University of Stirling, testing in Gabon.",
+  "in_short": "Camera traps with built-in AI recognised elephants and alerted rangers within minutes over satellite, in places with no phone signal. In a pilot they named elephants correctly most of the time.",
+  "impact": "In a 72-day pilot in Gabon, five camera systems took more than 800 photos, 217 of them showing elephants, per the University of Stirling. The AI recognised elephants with 82% accuracy, and rangers got alerts within seven minutes on average.",
+  "caveats": "A small pilot of five cameras, with no comparison against ordinary camera traps. Whether alerts changed ranger response or reduced conflict or poaching was not measured.",
+  "in_detail": "The system pairs an AI model with off-the-shelf camera traps, custom hardware and an Iridium satellite link, so it works without wifi, radio or mobile coverage. It detects animals and people in real time. The work appeared in Methods in Ecology and Evolution.",
+  "sources": [
+    {
+      "title": "Groundbreaking AI wildlife camera developed to improve conservation (University of Stirling)",
+      "url": "https://stir.ac.uk/news/2023/january-2023-news/groundbreaking-ai-wildlife-camera-developed-to-improve-conservation",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2025-06-11-amsterdam-smart-check-welfare-pilot-ended",
+  "date": "2025-06-11",
+  "added": "2026-12-20",
+  "title": "Welfare-flagging AI was no better than caseworkers and showed bias, pilot ended: Amsterdam",
+  "project": "amsterdam-smart-check",
+  "category": "public-services",
+  "regions": [
+    "Netherlands"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "A pilot setback; the tool was not in wide use",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "The City of Amsterdam; investigated by Lighthouse Reports, MIT Technology Review and Trouw.",
+  "in_short": "Amsterdam built a model meant to flag welfare applications fairly for investigation. In a pilot it was no better than caseworkers at finding cases worth checking, flagged too many people, and wrongly flagged some groups more, so the city stopped it.",
+  "impact": "In a pilot from March 2023, nearly 1,600 applications were run through the model while people reviewed the same cases in parallel. It flagged more applicants than intended and was no better than caseworkers. Wrongful flags fell more heavily on Dutch nationals and women, per MIT Technology Review.",
+  "caveats": "Findings come from journalists' analysis of city records and data. Before the pilot, the city had reweighted the model to remove bias against non-Western applicants found in testing. Caseworkers' own process was also biased, in the other direction, and the city has gone back to it.",
+  "in_detail": "Smart Check was an explainable boosting machine using 15 characteristics, trained on 3,400 past investigations. Testing in May 2022 found the first version nearly twice as likely to wrongly flag non-Western applicants. The pilot was stopped in late November 2023.",
+  "sources": [
+    {
+      "title": "Investigation of Amsterdam's Smart Check welfare algorithm (MIT Technology Review)",
+      "url": "https://www.technologyreview.com/2025/06/11/1118233/amsterdam-fair-welfare-ai-discriminatory-algorithms-failure/amp/",
+      "kind": "independent"
+    }
+  ]
+}

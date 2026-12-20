@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2023-weather-1",
@@ -52,6 +52,21 @@
    "id": "bf-2023-weather-10",
    "query": "Google flood forecasting Flood Hub 2023 expansion 80 countries results warnings lead time",
    "results": 17
+  },
+  {
+   "id": "bf-2023-weather-11",
+   "query": "AI weather forecast early 2023 January February March machine learning model results accuracy FengWu OR FourCastNet OR MetNet-3",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-weather-12",
+   "query": "FuXi weather model 15-day forecast 2023 arXiv results ECMWF ensemble comparison",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-weather-13",
+   "query": "machine learning precipitation nowcasting OR lightning OR hail forecast national meteorological service 2023 results operational",
+   "results": 10
   }
  ],
  "items": [
@@ -393,6 +408,127 @@
    "reason": "Not opened; may be a later expansion with new figures.",
    "found_by": [
     "bf-2023-weather-10"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "FengWu: pushing the skillful global medium-range weather forecast beyond 10 days lead (arXiv)",
+   "url": "https://arxiv.org/abs/2304.02948v1",
+   "date": "2023-04-06",
+   "outcome": "entry",
+   "entry_id": "2023-04-06-fengwu-10-day-forecast-preprint",
+   "found_by": [
+    "bf-2023-weather-11"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Storm Ciaran case study of AI and physics forecasts (arXiv)",
+   "url": "https://arxiv.org/pdf/2312.02658",
+   "date": "2023-12",
+   "outcome": "lead",
+   "reason": "Already in leads.",
+   "found_by": [
+    "bf-2023-weather-11"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Pangu-Weather (Nature, arXiv)",
+   "url": "https://www.nature.com/articles/s41586-023-06185-3.pdf",
+   "date": "2023-07-05",
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2023-weather-11"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "The rise of machine learning in weather forecasting (ECMWF)",
+   "url": "https://www.ecmwf.int/node/28765",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; may report ECMWF's own evaluation of AI models.",
+   "found_by": [
+    "bf-2023-weather-11"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "AI-driven weather forecasts enable anticipated attribution of extreme events (arXiv)",
+   "url": "https://arxiv.org/pdf/2408.16433",
+   "date": "2024-08",
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-weather-11"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "FuXi: a cascade machine learning forecasting system for 15-day global weather forecast (arXiv)",
+   "url": "https://arxiv.org/abs/2306.12873v3",
+   "date": "2023-06-22",
+   "outcome": "entry",
+   "entry_id": "2023-06-22-fuxi-15-day-forecast-preprint",
+   "found_by": [
+    "bf-2023-weather-12"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "FuXi in npj Climate and Atmospheric Science",
+   "url": "https://www.nature.com/articles/s41612-023-00512-1.pdf",
+   "date": "2023-11",
+   "outcome": "lead",
+   "reason": "Peer-reviewed version of FuXi; confirm the date and write a follow-up entry with updates.",
+   "found_by": [
+    "bf-2023-weather-12"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "EGUsphere preprint egusphere-2023-551",
+   "url": "https://egusphere.copernicus.org/preprints/2023/egusphere-2023-551",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-weather-13"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "NHESS 24-133-2024",
+   "url": "https://nhess.copernicus.org/articles/24/133/2024/nhess-24-133-2024.pdf",
+   "date": "2024",
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-weather-13"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Skillful thunderstorm forecasts learned directly from observations (arXiv)",
+   "url": "https://arxiv.org/pdf/2601.17268",
+   "date": "2026-01",
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-weather-13"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "WeaMyL project report (MET Norway)",
+   "url": "https://weamyl.met.no/assets/files/report23.pdf",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Already in leads.",
+   "found_by": [
+    "bf-2023-weather-13"
    ],
    "category": "weather"
   }

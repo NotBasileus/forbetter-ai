@@ -1,0 +1,6 @@
+{
+  "id": "purdue-predictive-heat-pump-control",
+  "name": "Purdue predictive heat pump control",
+  "description": "A Purdue University control system that uses machine-learned building models and forecasts to run home heat pumps.",
+  "status": "active"
+}

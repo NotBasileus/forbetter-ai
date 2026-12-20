@@ -1,0 +1,33 @@
+{
+  "id": "2026-05-11-la-cleanstat-weekly-street-assessments",
+  "date": "2026-05-11",
+  "added": "2026-12-20",
+  "title": "Truck-camera AI made street cleanliness checks weekly, not quarterly: LA Sanitation",
+  "project": "la-cleanstat-ai",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "More frequent checks reported, with no measured cleanliness or cost change",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Los Angeles Sanitation and Environment, using Esri's ArcGIS.",
+  "in_short": "Los Angeles now checks how clean its streets are using cameras on trash trucks and AI, instead of teams driving every street. Checks can happen weekly rather than every three months.",
+  "impact": "Under the earlier process, five teams drove about 42,500 street segments once every three months, which took six to eight weeks, per Esri's ArcUser. The AI version allows weekly assessments and frees field crews for other work. No measured changes in cleanliness or cost are given.",
+  "caveats": "Reported in the software vendor's magazine, with no figures on accuracy, time saved or cleaner streets. Whether faster detection led to faster pickups was not measured.",
+  "in_detail": "An object-detection model finds trash, bins, cones, discarded furniture and tents in truck camera footage, which uploads when trucks return to the yard. Results appear on dashboards with the model's confidence and a Street View link for checking.",
+  "sources": [
+    {
+      "title": "AI helps clean up LA (Esri ArcUser)",
+      "url": "https://www.esri.com/about/newsroom/arcuser/ai-helps-clean-up-la",
+      "kind": "primary"
+    }
+  ]
+}

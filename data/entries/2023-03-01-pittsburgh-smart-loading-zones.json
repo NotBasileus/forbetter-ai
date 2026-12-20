@@ -1,0 +1,34 @@
+{
+  "id": "2023-03-01-pittsburgh-smart-loading-zones",
+  "date": "2023-03-01",
+  "added": "2026-12-20",
+  "title": "Camera-run loading zones cut double-parking 40% in a pilot: Pittsburgh with Automotus",
+  "project": "pittsburgh-smart-loading-zones",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "40% less double-parking, with no baseline period or starting values",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The City of Pittsburgh with Automotus, in a case study published through Carnegie Mellon University's Metro21 institute.",
+  "in_short": "Pittsburgh used cameras with computer vision to manage delivery loading zones, charging drivers automatically. Double-parking near the zones fell and more vehicles got to use each space.",
+  "impact": "The 2023 case study reports loading zone turnover up 40%, average stays down 23% and double-parking down 40%. An emissions cut per zone is an estimate and is left out.",
+  "caveats": "No baseline period, starting values or comparison zones are given, so chance and other changes could explain part of it. Payment and enforcement changed along with the cameras, and the AI's share is unknown. The report gives only a month, so the result may be earlier than the date shown.",
+  "in_detail": "Automotus cameras use computer vision to log curb use, automate payment and support enforcement in designated loading zones. The figures compare the zones before and after the pilot began. Treated as an efficiency result, so it rates minor.",
+  "sources": [
+    {
+      "title": "City of Pittsburgh Smart Loading Zones Case Study, 2023 Report (Carnegie Mellon Metro21)",
+      "url": "https://www.cmu.edu/metro21/news/news-articles/news-articles-2023/images/pittsburgh-case-study---stage-1---final-1-002.pdf",
+      "kind": "primary"
+    }
+  ]
+}

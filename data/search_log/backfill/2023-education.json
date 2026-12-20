@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2023-education-1",
@@ -46,6 +46,21 @@
   {
    "id": "bf-2023-education-9",
    "query": "machine learning early warning dropout school 2023 evaluation results students retained",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-education-10",
+   "query": "ChatGPT education study early 2023 results students OR teachers measured January February March 2023 experiment",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-education-11",
+   "query": "Noy Zhang ChatGPT writing productivity experiment March 2023 time saved quality",
+   "results": 20
+  },
+  {
+   "id": "bf-2023-education-12",
+   "query": "AI reading tutor OR math software developing countries 2023 evaluation randomized learning results",
    "results": 10
   }
  ],
@@ -411,6 +426,105 @@
    "reason": "Not opened yet; carried in leads.",
    "found_by": [
     "bf-2023-education-9"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Frontiers in Education 2025.1574477",
+   "url": "https://www.frontiersin.org/articles/10.3389/feduc.2025.1574477/full",
+   "date": "2025",
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-education-10"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "arXiv 2305.02230",
+   "url": "https://arxiv.org/pdf/2305.02230v1",
+   "date": "2023-05",
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-education-10"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "ASEE paper 44826",
+   "url": "https://peer.asee.org/44826.pdf",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-education-10"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Experimental evidence on the productivity effects of generative AI (Noy and Zhang, MIT)",
+   "url": "https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1_0.pdf",
+   "date": "2023-03",
+   "outcome": "skipped",
+   "reason": "Professional writing tasks for white-collar workers; the source describes no benefit in one of the site's categories. Not opened.",
+   "found_by": [
+    "bf-2023-education-11"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Effective and scalable math support: AI tutor in Ghana (arXiv)",
+   "url": "https://arxiv.org/pdf/2402.09809",
+   "date": "2024-02-15",
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2023-education-12"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "From chalkboards to chatbots: Nigeria (World Bank)",
+   "url": "https://blogs.worldbank.org/en/education/From-chalkboards-to-chatbots-Transforming-learning-in-Nigeria",
+   "date": "2025-01-09",
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2023-education-12"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "IZA DP 19025",
+   "url": "https://docs.iza.org/dp19025.pdf",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Logged by earlier backfill runs.",
+   "found_by": [
+    "bf-2023-education-12"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Addressing the learning crisis with generative AI (World Bank blog)",
+   "url": "https://blogs.worldbank.org/en/developmenttalk/addressing-the-learning-crisis-with-generative-ai--lessons-from-",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; may re-report the Nigeria trial.",
+   "found_by": [
+    "bf-2023-education-12"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "World Bank document IDU-8de7bc9d",
+   "url": "https://documents1.worldbank.org/curated/en/099902106292633899/pdf/IDU-8de7bc9d-8bba-40a5-96eb-3f85f197d2c1.pdf",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-education-12"
    ],
    "category": "education"
   }

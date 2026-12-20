@@ -1,0 +1,32 @@
+{
+  "id": "2024-04-04-purdue-predictive-heating-control",
+  "date": "2024-04-04",
+  "added": "2026-12-20",
+  "title": "Predictive heat pump control cut a test home's heating energy 19%: Purdue",
+  "project": "purdue-predictive-heat-pump-control",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "19% less heating energy than a similar earlier winter stretch",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Purdue University researchers led by Elias Pergantis, Kevin Kircher and Davide Ziviani.",
+  "in_short": "A control system that plans heating ahead using weather forecasts and a learned model of the house cut a test home's heating energy by about a fifth over a winter trial.",
+  "impact": "In a 40-day test from January to March 2023 at a 1920s house in Indiana, daily heating energy fell 19% (95% CI 13% to 24%) against a comparable stretch of the previous winter, per the Applied Energy abstract quoted by Purdue. Backup heat use fell 38%, and use of the highest backup stage 83%.",
+  "caveats": "One house over 40 days, compared with a different winter, so weather and chance could explain part of it. Researchers ran the test house. The journal paper may have appeared before the Purdue release date used here.",
+  "in_detail": "Model predictive control adjusts indoor set-points from weather forecasts, occupancy and data-driven models of the building and an air-to-air heat pump, built with machine learning. It cut reliance on electric resistance backup heat.",
+  "sources": [
+    {
+      "title": "Let go of the thermostat: predictive heating control system demonstrates huge energy savings (Purdue)",
+      "url": "https://engineering.purdue.edu/ME/news/2024/let-go-of-the-thermostat-predictive-heating-control-system-demonstrates-huge-energy-savings",
+      "kind": "primary"
+    }
+  ]
+}

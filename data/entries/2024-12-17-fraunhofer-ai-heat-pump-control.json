@@ -1,0 +1,34 @@
+{
+  "id": "2024-12-17-fraunhofer-ai-heat-pump-control",
+  "date": "2024-12-17",
+  "added": "2026-12-20",
+  "title": "Neural network heat pump control saved 5% to 13% in simulation: Fraunhofer ISE",
+  "project": "fraunhofer-ai4hp",
+  "category": "energy",
+  "regions": [
+    "Germany",
+    "France"
+  ],
+  "org_types": [
+    "research institute",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "5% to 13% less energy than the standard heating curve, in simulation",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Fraunhofer ISE with Stiebel Eltron, CEA List, LPNC and EDF R&D, in the AI4HP project funded by Germany's research ministry.",
+  "in_short": "An AI that learns how a building warms and cools set a heat pump's water temperature better than fixed settings. It saved energy in simulations and in a short test in one real building.",
+  "impact": "Over a simulated heating season in three buildings, the control saved 5% to 13% against the standard heating curve, per Fraunhofer ISE. In a one-week test in one building, efficiency (COP) rose 25% against a reference period.",
+  "caveats": "Mostly simulation; the real-building test lasted one week, and the institute says it needs longer testing. Reported by the project team. A hot-water figure is given only as a maximum and is left out.",
+  "in_detail": "A transformer-based time-series model learns a building's thermal behaviour from measured data, and a real-time optimizer sets the flow temperature in place of a static heating curve. A hardware-in-the-loop test used a real heat pump in a climate chamber.",
+  "sources": [
+    {
+      "title": "AI-controlled heat pumps increase efficiency (Fraunhofer ISE press release)",
+      "url": "https://www.ise.fraunhofer.de/en/press-media/press-releases/2024/ai-controlled-heat-pumps-increase-efficiency.html",
+      "kind": "primary"
+    }
+  ]
+}

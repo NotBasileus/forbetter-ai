@@ -1,0 +1,32 @@
+{
+  "id": "2023-06-22-fuxi-15-day-forecast-preprint",
+  "date": "2023-06-22",
+  "added": "2026-12-20",
+  "title": "AI 15-day global forecasts matched Europe's ensemble average on past data: FuXi",
+  "project": "fuxi-weather",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Matched the ECMWF ensemble mean; no scores in the summary",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Fudan University's Artificial Intelligence Innovation and Incubation Institute, with the Shanghai Qi Zhi Institute.",
+  "in_short": "On past weather, an AI system made global forecasts 15 days ahead about as good as the average of Europe's main ensemble forecast, its makers reported.",
+  "impact": "On the arXiv preprint, FuXi performed comparably to the ECMWF ensemble mean in 15-day forecasts at 6-hour and quarter-degree resolution. The abstract gives no scores.",
+  "caveats": "Tested on past weather by its builders. Matching the ensemble mean is the stated result; how often it was better or worse is not in the summary.",
+  "in_detail": "FuXi chains models tuned for different lead times to limit error growth, trained on 39 years of ERA5 data. The comparison is with the mean of ECMWF's ensemble, an operational forecast product.",
+  "sources": [
+    {
+      "title": "FuXi: A cascade machine learning forecasting system for 15-day global weather forecast (arXiv)",
+      "url": "https://arxiv.org/abs/2306.12873v3",
+      "kind": "primary"
+    }
+  ]
+}

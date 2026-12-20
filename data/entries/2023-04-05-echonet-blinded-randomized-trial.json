@@ -1,0 +1,38 @@
+{
+  "id": "2023-04-05-echonet-blinded-randomized-trial",
+  "date": "2023-04-05",
+  "added": "2026-12-20",
+  "title": "Doctors corrected AI heart scan readings less often than sonographers': EchoNet",
+  "project": "echonet-ejection-fraction",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "16.8% of AI readings corrected against 27.2% of sonographers'",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Stanford Medicine and Cedars-Sinai Medical Center.",
+  "in_short": "In a blinded trial, heart doctors reviewing ultrasound scans had to correct AI first readings of heart pumping strength less often than first readings by sonographers. The AI was also faster.",
+  "impact": "Across 3,495 echocardiograms randomly given a first reading by EchoNet or a sonographer, cardiologists corrected 16.8% of the AI's assessments against 27.2% of the sonographers', per Cedars-Sinai on the Nature paper. The AI was about 130 seconds faster per scan, per Stanford Medicine.",
+  "caveats": "One hospital. Cardiologists' corrections stand in for accuracy; patient outcomes were not measured. Cardiologists could not tell which readings came from the AI, but the system's developers ran the trial.",
+  "in_detail": "The trial randomized studies at Cedars-Sinai to an initial assessment by the deep learning model or by a sonographer, with cardiologists blinded to which. Average changes were 2.79 points for the AI against 3.77 for sonographers. Cardiologists also reviewed AI readings about 8 seconds faster.",
+  "sources": [
+    {
+      "title": "Cedars-Sinai release on the blinded EchoNet trial (EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/984716",
+      "kind": "primary"
+    },
+    {
+      "title": "Is AI up to snuff? Cardiac clinical trial points to yes (Stanford Medicine)",
+      "url": "https://med.stanford.edu/news/insights/2023/04/is-ai-up-to-snuff-cardiac-clinical-trial-points-to-yes.html",
+      "kind": "primary"
+    }
+  ]
+}

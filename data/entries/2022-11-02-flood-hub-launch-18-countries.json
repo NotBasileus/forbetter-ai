@@ -1,0 +1,40 @@
+{
+  "id": "2022-11-02-flood-hub-launch-18-countries",
+  "date": "2022-11-02",
+  "added": "2026-12-20",
+  "title": "AI flood forecasts extended to 18 more countries as Flood Hub launched: Google",
+  "project": "google-flood-hub",
+  "category": "weather",
+  "regions": [
+    "Brazil",
+    "Colombia",
+    "Sri Lanka",
+    "Africa"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Counts of countries and alerts, with nothing to compare them to",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Google.",
+  "in_short": "Google opened Flood Hub, a public site showing its AI river flood forecasts, and extended forecasts to 18 more countries, mostly in Africa. It said its flood alerts had reached millions of people the year before.",
+  "impact": "Per Google's announcement, forecasts reached 18 additional countries, including Brazil, Colombia, Sri Lanka, Nigeria, Ghana, Malawi and South Africa. In 2021, about 115 million flood alert notifications went to 23 million people through Search and Maps.",
+  "caveats": "Reported by Google only. Alerts sent show use, not that people acted on them or that harm fell. Forecast accuracy in the new countries is not given here. Lead time is not stated in the announcement.",
+  "in_detail": "The November 2022 post, timed for COP27, introduced Flood Hub as a platform showing where and when river floods may occur. The 18 new countries were Brazil, Colombia, Sri Lanka, Burkina Faso, Cameroon, Chad, DR Congo, Ivory Coast, Ghana, Guinea, Malawi, Nigeria, Sierra Leone, Angola, South Sudan, Namibia, Liberia and South Africa.",
+  "sources": [
+    {
+      "title": "COP27 adaptation efforts post (Google)",
+      "url": "https://blog.google/outreach-initiatives/sustainability/cop27-adaptation-efforts/",
+      "kind": "primary"
+    },
+    {
+      "title": "Google flood and wildfire tracking expansion (9to5Google)",
+      "url": "https://9to5google.com/2022/11/02/google-flood-wildfire-tracking-expansion/",
+      "kind": "independent"
+    }
+  ]
+}

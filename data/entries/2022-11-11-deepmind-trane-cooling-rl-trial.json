@@ -1,0 +1,32 @@
+{
+  "id": "2022-11-11-deepmind-trane-cooling-rl-trial",
+  "date": "2022-11-11",
+  "added": "2026-12-20",
+  "title": "AI cooling control cut energy 9% and 13% at two buildings: DeepMind and Trane",
+  "project": "deepmind-trane-bcooler",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "9% and 13% less energy than the sites' rule-based controllers",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "DeepMind and Google, with Trane Technologies supplying the buildings and the baseline controllers.",
+  "in_short": "An AI controller ran the cooling plants of two large buildings, switching daily with the usual control rules. It used somewhat less energy for the same cooling.",
+  "impact": "On the arXiv paper, live tests at two facilities saved about 9% and 13% of cooling energy against Trane's tuned rule-based controllers, which alternated control with the AI daily for about three months at each site.",
+  "caveats": "Reported by the teams that built and ran it, in a preprint. Two sites over one shoulder season each. The baseline controllers had been retuned before the test, which the authors say may understate savings against typical plants. The paper does not name where the sites are; United States is inferred from its use of Fahrenheit.",
+  "in_detail": "The controller, trained with offline reinforcement learning, alternated daily with the sites' Sequence of Operations rules, dropping two hours after each handover. Results were normalized by outside wet-bulb temperature and building load. The sites were a university campus chiller plant and a mixed-use building with shops, apartments and a clinic.",
+  "sources": [
+    {
+      "title": "Controlling Commercial Cooling Systems Using Reinforcement Learning (arXiv)",
+      "url": "https://arxiv.org/abs/2211.07357",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2022-06-14-azmed-fracture-reader-study-uh",
+  "date": "2022-06-14",
+  "added": "2026-12-20",
+  "title": "AI fracture flags raised doctors' sensitivity on X-rays: AZMed at University Hospitals",
+  "project": "azmed-rayvolve-fractures",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Overall accuracy up 5.6% against the same doctors without AI",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University Hospitals in Cleveland, testing a deep learning tool from the French company AZMed.",
+  "in_short": "Emergency doctors and radiologists read past limb X-rays with and without an AI tool that marks likely fractures. With it, they missed fewer fractures and read a little faster.",
+  "impact": "On the University Hospitals article, 24 physicians reading 186 cases had sensitivity of 0.865 without AI and 0.955 with it, specificity of 0.826 and 0.831, overall accuracy up 5.6% and reading time down 27%.",
+  "caveats": "Past cases read in a study, not live care. Reported by the hospital that ran the study, with no journal named. Rated on overall accuracy, the lower of the measured outcomes; the gain in sensitivity alone is larger. The study may have been made public before this article.",
+  "in_detail": "Three musculoskeletal radiologists set the ground truth on 2,626 X-rays from four sites. Then eight emergency physicians, eight general radiologists and eight musculoskeletal radiologists read 186 randomly chosen cases with and without AI, at least a month apart. The largest gains were for emergency physicians and non-specialist radiologists.",
+  "sources": [
+    {
+      "title": "University Hospitals plays key role in study of AI technology to reduce missed fractures on X-rays (University Hospitals)",
+      "url": "https://www.uhhospitals.org/for-clinicians/articles-and-news/articles/2022/06/university-hospitals-plays-key-role-in-study-of-ai-technology-to-reduce-missed-fractures-on-xrays",
+      "kind": "primary"
+    }
+  ]
+}

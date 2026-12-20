@@ -1,0 +1,38 @@
+{
+  "id": "2026-04-15-orca-ai-northstandard-close-encounters",
+  "date": "2026-04-15",
+  "added": "2026-12-20",
+  "title": "Serious close calls fell 52% over a year of AI lookout use: Orca AI and NorthStandard",
+  "project": "orca-ai-ship-awareness",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "52% fewer close calls, late versus early months of use",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Orca AI with NorthStandard, a marine insurer, using data from container ships fitted with Orca AI's system.",
+  "in_short": "Container ships using an AI lookout system had about half as many serious close calls with other ships after a year as in their first months of use.",
+  "impact": "Per AJOT and Splash247, on 139 container ships over more than 10.8 million nautical miles, high-severity close encounters fell 52% between the first three months after installation and months 10 to 12, and 22% within six months. Falls were 36% in the North and Baltic Seas and 18% in the China and Japan Seas.",
+  "caveats": "Compares early and later months on the system, not ships with and without it, so crew practice or routes may explain part of the change. The maker co-ran the study. Close encounters are a step from collisions, which were not reported. Rated minor, the lower reading of a comparison that starts after the AI was in use.",
+  "in_detail": "The study defined high-severity close encounters by closest point of approach, time to closest approach, collision-rule interactions and traffic density. It is a before-after comparison within the same fleet over 12 months. Use of the platform was highest in the most congested corridors.",
+  "sources": [
+    {
+      "title": "Joint Orca AI and NorthStandard study highlights impact of AI on navigational safety (AJOT)",
+      "url": "https://www.ajot.com/news/joint-orca-ai-northstandard-study-highlights-strong-impact-of-ai-on-navigational-safety",
+      "kind": "primary"
+    },
+    {
+      "title": "AI cuts close calls at sea as Orca AI and NorthStandard study shows safety gains (Splash247)",
+      "url": "https://splash247.com/ai-cuts-close-calls-at-sea-as-orca-ai-northstandard-study-shows-sharp-safety-gains/",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2023-03-30-orca-ai-close-encounters-2022"
+}

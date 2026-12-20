@@ -93,9 +93,9 @@
    "year": 2026,
    "category": "safety",
    "status": "done",
-   "added": 10,
+   "added": 11,
    "last_run": "2026-12-18",
-   "notes": "2026-01-01 to 2026-10-27 searched by calendar month (from 2026-10-28 on was covered by sweeps). Open 2026 leads were moved to data/leads.json; leads for other years are in the cell log. 1 more added 2026-12-19 by the 2025 backfill (found outside its window). 1 more added 2026-12-19 by the 2025 backfill (found outside its window). 1 added 2026-12-20 by the 2023 backfill (found outside its window)."
+   "notes": "2026-01-01 to 2026-10-27 searched by calendar month (from 2026-10-28 on was covered by sweeps). Open 2026 leads were moved to data/leads.json; leads for other years are in the cell log. 1 more added 2026-12-19 by the 2025 backfill (found outside its window). 1 more added 2026-12-19 by the 2025 backfill (found outside its window). 1 added 2026-12-20 by the 2023 backfill (found outside its window). 1 added 2026-12-20 by the 2022 backfill (found outside its window)."
   },
   {
    "year": 2025,
@@ -125,9 +125,9 @@
    "year": 2025,
    "category": "energy",
    "status": "done",
-   "added": 3,
+   "added": 4,
    "last_run": "2026-12-19",
-   "notes": "All of 2025 searched (Q1 to Q4 windows)."
+   "notes": "All of 2025 searched (Q1 to Q4 windows). 1 added 2026-12-20 by the 2022 backfill (found outside its window)."
   },
   {
    "year": 2025,
@@ -141,9 +141,9 @@
    "year": 2025,
    "category": "nature",
    "status": "done",
-   "added": 6,
+   "added": 7,
    "last_run": "2026-12-19",
-   "notes": "All of 2025 searched (Q1 to Q4 windows). 1 added 2026-12-19 by the 2024 backfill (found outside its window). 1 added 2026-12-20 by the 2023 backfill (found outside its window)."
+   "notes": "All of 2025 searched (Q1 to Q4 windows). 1 added 2026-12-19 by the 2024 backfill (found outside its window). 1 added 2026-12-20 by the 2023 backfill (found outside its window). 1 added 2026-12-20 by the 2022 backfill (found outside its window)."
   },
   {
    "year": 2025,
@@ -357,9 +357,9 @@
    "year": 2023,
    "category": "education",
    "status": "done",
-   "added": 1,
+   "added": 2,
    "last_run": "2026-12-20",
-   "notes": "All of 2023 searched (Q1 to Q4 windows)."
+   "notes": "All of 2023 searched (Q1 to Q4 windows). 1 added 2026-12-20 by the 2022 backfill (found outside its window)."
   },
   {
    "year": 2023,
@@ -381,105 +381,105 @@
    "year": 2023,
    "category": "safety",
    "status": "done",
-   "added": 4,
+   "added": 5,
    "last_run": "2026-12-20",
-   "notes": "All of 2023 searched (Q1 to Q4 windows)."
+   "notes": "All of 2023 searched (Q1 to Q4 windows). 1 added 2026-12-20 by the 2022 backfill (found outside its window)."
   },
   {
    "year": 2022,
    "category": "health",
-   "status": "todo",
-   "added": 0,
-   "last_run": null,
-   "notes": ""
+   "status": "partial",
+   "added": 1,
+   "last_run": "2026-12-20",
+   "notes": "October to December 2022 searched (Q4 window). January to September 2022 not yet searched."
   },
   {
    "year": 2022,
    "category": "science",
-   "status": "todo",
-   "added": 1,
-   "last_run": null,
-   "notes": "1 added 2026-12-20 by the 2023 backfill (found outside its window)."
+   "status": "partial",
+   "added": 5,
+   "last_run": "2026-12-20",
+   "notes": "October to December 2022 searched (Q4 window). January to September 2022 not yet searched. Earlier: 1 added 2026-12-20 by the 2023 backfill (found outside its window)."
   },
   {
    "year": 2022,
    "category": "climate",
-   "status": "todo",
-   "added": 0,
-   "last_run": null,
-   "notes": ""
+   "status": "partial",
+   "added": 1,
+   "last_run": "2026-12-20",
+   "notes": "October to December 2022 searched (Q4 window). January to September 2022 not yet searched."
   },
   {
    "year": 2022,
    "category": "energy",
-   "status": "todo",
-   "added": 0,
-   "last_run": null,
-   "notes": ""
+   "status": "partial",
+   "added": 1,
+   "last_run": "2026-12-20",
+   "notes": "October to December 2022 searched (Q4 window). January to September 2022 not yet searched."
   },
   {
    "year": 2022,
    "category": "weather",
-   "status": "todo",
-   "added": 2,
-   "last_run": null,
-   "notes": "2 added 2026-12-20 by the 2023 backfill (found outside its window)."
+   "status": "partial",
+   "added": 3,
+   "last_run": "2026-12-20",
+   "notes": "October to December 2022 searched (Q4 window). January to September 2022 not yet searched. Earlier: 2 added 2026-12-20 by the 2023 backfill (found outside its window)."
   },
   {
    "year": 2022,
    "category": "nature",
-   "status": "todo",
+   "status": "partial",
    "added": 0,
-   "last_run": null,
-   "notes": ""
+   "last_run": "2026-12-20",
+   "notes": "October to December 2022 searched (Q4 window). January to September 2022 not yet searched."
   },
   {
    "year": 2022,
    "category": "food-water",
-   "status": "todo",
+   "status": "partial",
    "added": 0,
-   "last_run": null,
-   "notes": ""
+   "last_run": "2026-12-20",
+   "notes": "October to December 2022 searched (Q4 window). January to September 2022 not yet searched."
   },
   {
    "year": 2022,
    "category": "cities",
-   "status": "todo",
+   "status": "partial",
    "added": 0,
-   "last_run": null,
-   "notes": ""
+   "last_run": "2026-12-20",
+   "notes": "October to December 2022 searched (Q4 window). January to September 2022 not yet searched."
   },
   {
    "year": 2022,
    "category": "education",
-   "status": "todo",
-   "added": 0,
-   "last_run": null,
-   "notes": ""
+   "status": "partial",
+   "added": 1,
+   "last_run": "2026-12-20",
+   "notes": "October to December 2022 searched (Q4 window). January to September 2022 not yet searched."
   },
   {
    "year": 2022,
    "category": "accessibility",
-   "status": "todo",
-   "added": 0,
-   "last_run": null,
-   "notes": ""
+   "status": "partial",
+   "added": 1,
+   "last_run": "2026-12-20",
+   "notes": "October to December 2022 searched (Q4 window). January to September 2022 not yet searched."
   },
   {
    "year": 2022,
    "category": "public-services",
-   "status": "todo",
+   "status": "partial",
    "added": 1,
-   "last_run": null,
-   "notes": "1 added 2026-12-20 by the 2023 backfill (found outside its window)."
+   "last_run": "2026-12-20",
+   "notes": "October to December 2022 searched (Q4 window). January to September 2022 not yet searched. Earlier: 1 added 2026-12-20 by the 2023 backfill (found outside its window)."
   },
   {
    "year": 2022,
    "category": "safety",
-   "status": "todo",
-   "added": 1,
-   "last_run": null,
-   "notes": "1 added 2026-12-20 by the 2023 backfill (found outside its window)."
+   "status": "partial",
+   "added": 3,
+   "last_run": "2026-12-20",
+   "notes": "October to December 2022 searched (Q4 window). January to September 2022 not yet searched. Earlier: 1 added 2026-12-20 by the 2023 backfill (found outside its window)."
   },
   {
    "year": 2021,

@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2022-education-1",
+   "query": "AI tutor OR machine learning education randomized study results published late 2022 learning gains",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-education-2",
+   "query": "automated feedback machine learning teachers study 2022 results students improved",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-education-3",
+   "query": "early warning system dropout machine learning school district 2022 results graduation",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Feedback from an AI-driven tool improves teaching (Stanford)",
+   "url": "https://news.stanford.edu/2023/05/08/ai-feedback-tool-improves-teaching-practices/",
+   "date": "2023-05-08",
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-education-2"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "AI helps instructors give better feedback (Michigan Engineering)",
+   "url": "https://news.engin.umich.edu/?p=27253",
+   "date": "2026-04-16",
+   "outcome": "on-site",
+   "reason": "FeedbackWriter is already on the site.",
+   "found_by": [
+    "bf-2022-education-2"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Trainee teachers made sharper assessments after AI feedback (Cambridge)",
+   "url": "https://www.cam.ac.uk/research/news/trainee-teachers-made-sharper-assessments-about-learning-difficulties-after-receiving-feedback-from",
+   "date": "2022-04-11",
+   "outcome": "entry",
+   "entry_id": "2022-04-11-trainee-teacher-ai-feedback-trial",
+   "found_by": [
+    "bf-2022-education-2"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Difficult Lessons on Social Prediction from Wisconsin Public Schools (arXiv)",
+   "url": "https://arxiv.org/abs/2304.06205v1",
+   "date": "2023-04-13",
+   "outcome": "entry",
+   "entry_id": "2023-04-13-wisconsin-dews-no-graduation-gain",
+   "found_by": [
+    "bf-2022-education-3"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Can an AI tutor help students improve at math? (UTM)",
+   "url": "https://www.utm.utoronto.ca/main-news/can-ai-tutor-help-students-improve-math-utm-study-investigates",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run.",
+   "found_by": [
+    "bf-2022-education-1"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "AI tutoring exploratory RCT in UK classrooms (arXiv)",
+   "url": "https://arxiv.org/abs/2512.23633v1",
+   "date": "2025-12",
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-education-1"
+   ],
+   "category": "education"
+  }
+ ]
+}

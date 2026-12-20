@@ -1,0 +1,39 @@
+{
+  "id": "2025-07-24-gfw-mpa-industrial-fishing-science",
+  "date": "2025-07-24",
+  "added": "2026-12-20",
+  "title": "AI satellite detection shows strict marine reserves keep out most industrial fishing",
+  "project": "gfw-satellite-activity-map",
+  "category": "nature",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Applies an existing vessel map; AI's own gain largely shown before",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at the University of Wisconsin–Madison, UC Santa Barbara, National Geographic Pristine Seas and The Nature Conservancy, using Global Fishing Watch's AI models.",
+  "in_short": "Researchers used AI to spot fishing boats in satellite radar images, including boats that hide their location. They found that most strictly protected marine areas had little or no industrial fishing.",
+  "impact": "Per the Science study as reported by Pristine Seas, 78.5% of 1,380 protected areas had no commercial fishing, and strongly protected areas had about nine times fewer fishing vessels per square kilometer than unprotected coastal waters. Public tracking missed almost 90% of the radar detections in these areas.",
+  "caveats": "A research finding about how well reserves are kept, not a change caused by the AI. The models reliably detect only boats longer than about 15 meters. The nine-fold gap compares protected and unprotected waters, not AI and another method. Rated minor because the AI's added detection was already on the site.",
+  "in_detail": "The team combined Global Fishing Watch's deep learning detections in synthetic aperture radar imagery with about five billion vessel tracking positions. They measured fishing presence in protected areas that ban industrial fishing, covering 2.1% of national waters, over five years. A few large reserves still logged roughly 900 hours of fishing a year.",
+  "sources": [
+    {
+      "title": "Little-to-no industrial fishing occurs in fully and highly protected marine areas, news release (National Geographic Pristine Seas, via EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1091617",
+      "kind": "primary"
+    },
+    {
+      "title": "Satellite monitoring confirms compliance in MPAs (UC Santa Barbara Marine Science Institute)",
+      "url": "https://msi.ucsb.edu/news/satellite-monitoring-confirms-compliance-mpas",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2024-01-03-gfw-dark-vessels-nature"
+}

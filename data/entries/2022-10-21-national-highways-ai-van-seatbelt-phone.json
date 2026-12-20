@@ -1,0 +1,33 @@
+{
+  "id": "2022-10-21-national-highways-ai-van-seatbelt-phone",
+  "date": "2022-10-21",
+  "added": "2026-12-20",
+  "title": "AI camera van spotted 664 phone and seatbelt offences in 64 hours: National Highways",
+  "project": "national-highways-ai-sensor-van",
+  "category": "safety",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Counts of offences found, with nothing to compare them to",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "National Highways with the consultancy AECOM and Warwickshire Police.",
+  "in_short": "A test van with AI cameras checked passing vehicles in England for drivers on phones and people without seatbelts. Staff confirmed each detection, and police sent notices to hundreds of drivers.",
+  "impact": "On National Highways' release, the van checked 122,241 vehicles on the M40 and A46 over 64 hours and found 152 phone uses and 512 occupants without seatbelts, 664 offences in all. Warwickshire Police issued over 216 notices of intended prosecution.",
+  "caveats": "Counts of offences found, not a measured change in driving, injuries or deaths. A short trial on a few roads, reported by the agency that ran it. The page does not say how many detections staff rejected.",
+  "in_detail": "The sensor test vehicle uses AI detection to flag likely phone use and missing seatbelts in passing vehicles, and human staff confirm each one. The trial ran on motorways and major A-roads, with the Warwickshire leg through October 2022. Detections fed Warwickshire Police enforcement.",
+  "sources": [
+    {
+      "title": "Unsafe driver detected every six minutes during UK-first trial (National Highways)",
+      "url": "https://highwaysengland.co.uk/about-us/unsafe-driver-detected-every-six-minutes-during-uk-first-trial/",
+      "kind": "primary"
+    }
+  ]
+}

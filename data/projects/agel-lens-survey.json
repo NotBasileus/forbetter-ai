@@ -1,0 +1,6 @@
+{
+  "id": "agel-lens-survey",
+  "name": "AGEL gravitational lens survey",
+  "description": "An astronomy survey that uses convolutional neural networks to pick likely gravitational lenses from Dark Energy Camera images for follow-up with large telescopes.",
+  "status": "active"
+}

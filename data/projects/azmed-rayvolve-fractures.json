@@ -1,0 +1,6 @@
+{
+  "id": "azmed-rayvolve-fractures",
+  "name": "AZMed fracture detection",
+  "description": "A deep learning tool from the French company AZMed that flags and outlines fractures on limb X-rays.",
+  "status": "active"
+}

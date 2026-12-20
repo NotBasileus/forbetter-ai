@@ -1,0 +1,32 @@
+{
+  "id": "2022-04-11-trainee-teacher-ai-feedback-trial",
+  "date": "2022-04-11",
+  "added": "2026-12-20",
+  "title": "AI feedback sharpened trainee teachers' reasoning but not accuracy: Cambridge and LMU",
+  "project": "cambridge-lmu-diagnostic-feedback",
+  "category": "education",
+  "regions": [
+    "Germany"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Reasoning scores about 10 points higher than with expert solutions",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Researchers at the University of Cambridge and LMU Munich, with a team at the Technical University of Darmstadt.",
+  "in_short": "Trainee teachers who got automated feedback on their assessments of simulated pupils reasoned better than those shown an expert's model answer. They were not more accurate at spotting the learning difficulty.",
+  "impact": "On the University of Cambridge release, trainees working alone scored 43% on diagnostic reasoning with AI feedback against 33% with expert solutions; in pairs, 45% against 35%. Diagnostic accuracy showed no major effect.",
+  "caveats": "Simulated pupils, not real ones, and 178 trainees in Germany. Measured soon after training, not in classrooms. Rated mixed because accuracy, also measured, did not improve. The journal version may have appeared before this release.",
+  "in_detail": "In a randomized trial published in Learning and Instruction, trainees assessed six simulated pupils for difficulties such as dyslexia or ADHD. A neural network trained on an earlier cohort's answers picked pre-written feedback on each answer; the control group saw an expert solution. Two follow-up tests without feedback measured the effect.",
+  "sources": [
+    {
+      "title": "Trainee teachers made sharper assessments about learning difficulties after receiving feedback from AI (University of Cambridge)",
+      "url": "https://www.cam.ac.uk/research/news/trainee-teachers-made-sharper-assessments-about-learning-difficulties-after-receiving-feedback-from",
+      "kind": "primary"
+    }
+  ]
+}

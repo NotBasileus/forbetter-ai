@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2022-public-services-1",
+   "query": "government AI chatbot OR machine learning public services 2022 results evaluation benefits claims processed faster",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-public-services-2",
+   "query": "machine learning tax OR welfare OR fraud detection government 2022 audit evaluation results recovered OR errors",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-public-services-3",
+   "query": "AI translation OR transcription court OR city services 2022 pilot results residents wait time",
+   "results": 18
+  }
+ ],
+ "items": [
+  {
+   "title": "Benefits of AI in government (BCG)",
+   "url": "https://www.bcg.com/publications/2025/benefits-of-ai-in-government",
+   "date": "2025",
+   "outcome": "skipped",
+   "reason": "Consultancy overview; no single measured result.",
+   "found_by": [
+    "bf-2022-public-services-1"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "ML for tax audit selection in Italy (NBER w30777)",
+   "url": "https://www.nber.org/system/files/working_papers/w30777/w30777.pdf",
+   "date": "2022-12",
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-public-services-2"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "TIGTA report 2025308022",
+   "url": "https://www.tigta.gov/sites/default/files/reports/2025-08/2025308022fr.pdf",
+   "date": "2025-08",
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run; already in leads.",
+   "found_by": [
+    "bf-2022-public-services-2"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "San Jose AI initiative boosts accessibility, but by how much? (GovTech)",
+   "url": "https://www.govtech.com/artificial-intelligence/san-jose-ai-initiative-boosts-accessibility-but-by-how-much",
+   "date": "2024-05-21",
+   "outcome": "skipped",
+   "reason": "No usage, cost or satisfaction figures.",
+   "found_by": [
+    "bf-2022-public-services-3"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "How Moncton is using AI for bilingual communications (Bloomberg Cities)",
+   "url": "https://bloombergcities.jhu.edu/program/city-data-alliance/impact-stories/moncton",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Read: translation quality 88.7% to 92.1% against the untuned model only; no date. Find a dated source and any time or volume figures.",
+   "found_by": [
+    "bf-2022-public-services-3"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Voice-to-text language services outside the courtroom (Judicial Council of California)",
+   "url": "https://courts.ca.gov/system/files/file/voice-text-report.pdf",
+   "date": "2020-10-09",
+   "outcome": "lead",
+   "reason": "Read: court staff scored four vendors' transcription and translation on a 0 to 5 scale. For the 2020 backfill; check it clears the bar.",
+   "found_by": [
+    "bf-2022-public-services-3"
+   ],
+   "category": "public-services"
+  }
+ ]
+}

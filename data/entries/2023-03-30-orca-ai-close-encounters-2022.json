@@ -1,0 +1,37 @@
+{
+  "id": "2023-03-30-orca-ai-close-encounters-2022",
+  "date": "2023-03-30",
+  "added": "2026-12-20",
+  "title": "Ships with AI lookout logged 26.9% fewer close encounters, by maker's figures: Orca AI",
+  "project": "orca-ai-ship-awareness",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "26.9% fewer close encounters; comparison not named",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Orca AI, analysing data from commercial ships using its system.",
+  "in_short": "A company whose AI system helps ship crews watch for other vessels says its customers' ships had fewer close encounters at sea in 2022. It did not say what it compared them with.",
+  "impact": "Per The Maritime Executive and Marine Industry News, reporting Orca AI's own analysis of 110 commercial vessels in 2022 over about 10 million nautical miles, close encounter events fell 26.9%, sharp manoeuvres 21.6% and extreme speed drops 18%. Orca AI's carbon saving is an estimate and is not rated here.",
+  "caveats": "Only the maker's figures, with no stated baseline or method. Close encounters are a step from collisions, which were not reported. Customers chose the system, so they may differ from other ships.",
+  "in_detail": "The system uses onboard infrared and visible cameras with computer vision to spot nearby traffic and warn the crew; it does not steer the ship. The analysis covered tankers, container ships, bulkers and ro-ro vessels equipped through 2022, averaging three close encounters per 1,000 nautical miles. No independent check or comparison fleet is described.",
+  "sources": [
+    {
+      "title": "Study: AI situational awareness system reduces close encounters (The Maritime Executive)",
+      "url": "https://maritime-executive.com/article/study-ai-situational-awareness-system-reduces-close-encounters",
+      "kind": "primary"
+    },
+    {
+      "title": "In focus: close encounters down by 25 per cent for Orca AI customers (Marine Industry News)",
+      "url": "https://marineindustrynews.co.uk/?p=138927",
+      "kind": "primary"
+    }
+  ]
+}

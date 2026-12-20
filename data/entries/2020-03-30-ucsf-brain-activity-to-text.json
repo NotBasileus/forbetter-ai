@@ -1,0 +1,37 @@
+{
+  "id": "2020-03-30-ucsf-brain-activity-to-text",
+  "date": "2020-03-30",
+  "added": "2026-12-20",
+  "title": "AI turned brain signals of spoken sentences into text with few errors: UCSF",
+  "project": "ucsf-brain-to-text-decoding",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Best-case error rate only, on a small fixed sentence set",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University of California, San Francisco researchers.",
+  "in_short": "In lab tests with people who had brain implants for epilepsy, an AI system turned brain activity during spoken sentences into text, in the best case with fewer errors than professional transcribers make.",
+  "impact": "Word error rates on held-out repeats were as low as 3%, decoding from about 250 electrodes, with 30 to 50 sentences per participant. TNW reports four participants and puts professional human transcription error at about 5%. Per the Nature Neuroscience paper and TNW.",
+  "caveats": "Participants could speak and had implants to monitor seizures, not paralysis; the sentences came from a small fixed set. Only the best-case error rate is in the abstract, so it is rated minor. A step toward devices for people who cannot speak, not yet tested with them.",
+  "in_detail": "A machine learning model mapped brain activity, recorded by about 250 electrodes while participants spoke sentences, to word sequences, and was scored on held-out repeats of those sentences. The paper was received in August 2019 and accepted in February 2020.",
+  "sources": [
+    {
+      "title": "Makin et al. 2020, Nature Neuroscience (UCSF Chang Lab copy)",
+      "url": "https://changlab.ucsf.edu/s/Makin_et_al_2020.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Scientists use AI system to translate brain activity into text (TNW)",
+      "url": "https://thenextweb.com/news/scientists-use-ai-system-to-translate-brain-activity-into-text",
+      "kind": "independent"
+    }
+  ]
+}

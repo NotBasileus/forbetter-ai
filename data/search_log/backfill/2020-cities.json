@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks; then 2020-01-01 to 2020-03-31 (Q1 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-cities-1",
@@ -46,6 +46,26 @@
   {
    "id": "bf-2020-cities-9",
    "query": "2020 machine learning air pollution OR urban planning OR housing city results April May June 2020 study measured deployed",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-cities-10",
+   "query": "early 2020 AI traffic signals result city",
+   "results": 8
+  },
+  {
+   "id": "bf-2020-cities-11",
+   "query": "Surtrac 2020 travel time results",
+   "results": 7
+  },
+  {
+   "id": "bf-2020-cities-12",
+   "query": "2020 AI waste collection OR street lighting city results",
+   "results": 8
+  },
+  {
+   "id": "bf-2020-cities-13",
+   "query": "Carnegie Mellon Surtrac adaptive signals travel time reduction study 2019",
    "results": 10
   }
  ],
@@ -146,6 +166,18 @@
    "entry_id": "2020-10-14-memphis-ai-pothole-detection",
    "found_by": [
     "bf-2020-cities-8"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Traffic moves at speed of technology (Carnegie Mellon University)",
+   "url": "https://www.cmu.edu/news/stories/archives/2019/october/traffic-moves-at-speed-of-technology.html",
+   "date": "2019-10",
+   "outcome": "lead",
+   "reason": "Surtrac account from 2019; outside this window, kept for the 2019 backfill.",
+   "found_by": [
+    "bf-2020-cities-11",
+    "bf-2020-cities-13"
    ],
    "category": "cities"
   }

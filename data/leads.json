@@ -1701,13 +1701,6 @@
     "why": "Found by the Q4 2022 backfill; not opened; came up for AI renewable forecasting."
   },
   {
-    "title": "One-hour artificial intelligence tool rules out COVID-19 (NIHR Evidence)",
-    "date": "2021-09-03",
-    "url": "https://evidence.nihr.ac.uk/alert/one-hour-artificial-intelligence-tool-rules-out-covid-19",
-    "category": "health",
-    "why": "Found by the Q4 2022 backfill; read: 92% agreement with PCR and 98% correct negatives across 3,326 arrivals in a two-week test at Oxford. Lancet Digital Health 2021;3, PII S2589-7500(20)30274-0, so likely online in late 2020: for the 2020 backfill; check for a 2020 preprint."
-  },
-  {
     "title": "AI roadway safety and work zone detection in Nevada uncovered 20% more crashes (USDOT ITS Deployment Evaluation)",
     "date": "2020-04-01",
     "url": "https://www.itskrs.its.dot.gov/2022-b01642",
@@ -1967,13 +1960,6 @@
     "why": "Found by the Q4 2021 backfill; abstract read: 15 retrospective studies, pooled sensitivity 75.4% vs 73.0% for readers and specificity 90.6% vs 88.6%, neither significant. Held with the colonoscopy meta-analysis lead: decide once whether pooled reviews of a kind of tool get entries."
   },
   {
-    "title": "Illinois IDES Contact Center AI virtual agent (NASCIO 2021 award entry)",
-    "date": "2020-03",
-    "url": "https://www.nascio.org/wp-content/uploads/2021/08/20210526-IL-NASCIO-EIT-Chatbot.pdf",
-    "category": "public-services",
-    "why": "Found by the Q4 2021 backfill; read: 6.5 million+ chatbot conversations, 140,000+ inquiries a day, over 90% accuracy, against existing systems meeting 2.5% of requests; savings are estimates. A 2020 result for the 2020 backfill; find an earlier dated public source (Google Cloud case study)."
-  },
-  {
     "title": "Georgia COVID-19 and unemployment chatbot (NASCIO 2021 award entry)",
     "date": "2020-04-06",
     "url": "https://www.nascio.org/wp-content/uploads/2021/08/GA_2021_NASCIO-Chatbot.pdf",
@@ -2023,13 +2009,6 @@
     "why": "Found by the Q2 2021 backfill; read: NCAR neural network for hail, tornado and wind probabilities, better than updraft-helicity guidance, run in NOAA Hazardous Weather Testbed in spring 2020 and 2021. The news page gives no figures; open the Weather and Forecasting paper for figures and its online date, which may be 2020. Q2 2020 run: UCAR page is dated 2021-05-25 and gives no figures; the paper is in Weather and Forecasting 35(5), 2020. Needs figures from the paper."
   },
   {
-    "title": "GI Genius randomized trial in Italy (journal paper behind the 2021 FDA authorization)",
-    "date": null,
-    "url": "https://www.ajmc.com/view/fda-clears-first-ai-device-to-find-possible-cancerous-hot-spots-during-colonoscopies",
-    "category": "health",
-    "why": "Found by the Q1 2021 backfill; the 2021-04-09 GI Genius FDA entry rests on a 700-subject Italian RCT (adenoma or carcinoma detection 55.1% against 42.0% in the 263-patient primary analysis). The trial paper was not opened and its date is unknown; it is probably earlier than the authorization, possibly 2020. Find the paper and its online date, add it, and set the FDA entry's updates to it."
-  },
-  {
     "title": "Astronomaly anomaly ranking finds the SAURON radio ring in MeerKAT data (UWC, from The Conversation; MNRAS stad074)",
     "date": "2023-04-05",
     "url": "https://www.uwc.ac.za/news-and-announcements/news/science-astronomers-used-machine-learning-to-mine-data-from-south-africas-meerkat-telescope",
@@ -2042,13 +2021,6 @@
     "url": "https://www.pv-magazine.com/2025/11/07/ai-powered-solar-forecasting-helps-uk-grid-operator-reduce-balancing-costs/",
     "category": "energy",
     "why": "Found by the Q1 2021 backfill; not read (redirected to http). Open Climate Fix machine learning solar nowcasts for the UK grid operator; check for measured forecast-error or balancing-cost results and earlier NESO reports (neso.energy PV Nowcasting project page)."
-  },
-  {
-    "title": "Accuracy of a smartphone-based object detection model, PlantVillage Nuru, in identifying cassava virus symptoms (Frontiers in Plant Science; bioRxiv 10.1101/2020.01.26.919449)",
-    "date": null,
-    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7775399/",
-    "category": "food-water",
-    "why": "Found by the Q1 2021 backfill; not opened. Compares Nuru with extension agents and farmers on cassava disease diagnosis; a bioRxiv preprint exists from January 2020. For the 2020 backfill: confirm the preprint posting day and the figures."
   },
   {
     "title": "Effectiveness of chatbots on COVID vaccine confidence and acceptance in Thailand, Hong Kong, and Singapore (npj Digital Medicine 6, 96, 2023)",
@@ -2107,15 +2079,8 @@
     "why": "Interactive Learning Environments paper, co-authored by Squirrel AI. Neither the SRI page nor the abstract gives effect sizes, only that adaptive learning beat expert teachers; needs figures from the full paper before it qualifies."
   },
   {
-    "title": "Google precipitation nowcasting and MetNet",
-    "date": null,
-    "url": "https://research.google/blog/using-machine-learning-to-nowcast-precipitation-in-high-resolution/",
-    "category": "weather",
-    "why": "Google Research posts from early 2020; confirm dates and figures in the Q1 2020 window."
-  },
-  {
     "title": "Machine learning can boost the value of wind energy (Google)",
-    "date": null,
+    "date": "2019-02-26",
     "url": "https://blog.google/innovation-and-ai/products/machine-learning-can-boost-value-wind-energy/",
     "category": "energy",
     "why": "DeepMind wind power forecasting from 2019; for the 2019 backfill. Not opened yet."
@@ -2128,46 +2093,11 @@
     "why": "Read: 2016 pilot with 175 Andhra Pradesh farmers averaged 30% higher yield; 2017 expansion to over 3,000 farmers with 10% to 30% gains. For the 2017 backfill; check whether the 2016 pilot result was first public before June 2017."
   },
   {
-    "title": "International evaluation of an AI system for breast cancer screening (Google)",
-    "date": "2020-01-01",
-    "url": "https://deepmind.google/blog/international-evaluation-of-an-ai-system-for-breast-cancer-screening/",
-    "category": "health",
-    "why": "Nature paper; for the Q1 2020 window. Not opened yet."
-  },
-  {
-    "title": "Artificial intelligence yields new antibiotic (MIT News)",
-    "date": null,
-    "url": "https://news.mit.edu/2020/artificial-intelligence-identifies-new-antibiotic-0220",
-    "category": "health",
-    "why": "MIT and Broad antibiotic discovery from early 2020; for the Q1 2020 window. Record only what was measured, not structures."
-  },
-  {
-    "title": "Deep learning cuts costs of building control (PNNL)",
-    "date": "2020-03-23",
-    "url": "https://www.pnnl.gov/news-media/deep-learning-cuts-costs-building-control",
-    "category": "energy",
-    "why": "For the Q1 2020 window. Not opened yet."
-  },
-  {
-    "title": "A Case for Humans-in-the-Loop: Decisions in the Presence of Erroneous Algorithmic Scores (CMU, CHI 2020)",
-    "date": null,
-    "url": "https://ar5iv.labs.arxiv.org/html/2002.08035",
-    "category": "public-services",
-    "why": "Read: Allegheny Family Screening Tool; screen-in of mandatory cases rose from 58% to 71% after deployment, overall rate about 45% throughout. An outside evaluation; for the Q1 2020 window, confirm the arXiv date and check for an earlier Allegheny entry."
-  },
-  {
     "title": "Hindsight Analysis of the Chicago Food Inspection Forecasting Model (arXiv)",
     "date": null,
     "url": "https://arxiv.org/abs/1910.04906",
     "category": "cities",
     "why": "Outside evaluation of Chicago's food inspection model, from October 2019; for the 2019 backfill. Not opened yet."
-  },
-  {
-    "title": "Scientists use AI system to translate brain activity into text (TNW)",
-    "date": "2020-03-30",
-    "url": "https://thenextweb.com/news/scientists-use-ai-system-to-translate-brain-activity-into-text",
-    "category": "accessibility",
-    "why": "UCSF brain-to-text decoding; for the Q1 2020 window. Find the primary paper."
   },
   {
     "title": "Machine learning for early detection of sepsis: an internal and temporal validation study (JAMIA Open, Duke)",
@@ -2182,5 +2112,47 @@
     "url": "https://wbhfradio.org/?p=14231",
     "category": "public-services",
     "why": "Read: Georgia Department of Labor AI virtual agent, about 993,141 sessions with 97% of requests routed accurately; a 2023 result found by the Q2 2020 backfill. Find the department's own release."
+  },
+  {
+    "title": "Deep learning CT system for COVID-19 deployed in 16 hospitals in China (medRxiv preprint)",
+    "date": null,
+    "url": "https://medrxiv.org/content/10.1101/2020.03.19.20039354v1.full",
+    "category": "health",
+    "why": "Q1 2020 search: preprint reports use in 16 hospitals and a sensitivity figure. Confirm the posting date and the comparison before writing."
+  },
+  {
+    "title": "A major milestone for the treatment of eye disease (Google DeepMind, Moorfields)",
+    "date": "2018-08-13",
+    "url": "https://deepmind.google/blog/a-major-milestone-for-the-treatment-of-eye-disease/",
+    "category": "health",
+    "why": "2018 Nature Medicine study comparing AI referral decisions with Moorfields experts. For the 2018 backfill."
+  },
+  {
+    "title": "A promising step forward for predicting lung cancer (Google)",
+    "date": null,
+    "url": "https://blog.google/technology/health/lung-cancer-prediction/",
+    "category": "health",
+    "why": "2019 Nature Medicine lung CT screening study. For the 2019 backfill."
+  },
+  {
+    "title": "New satellite system can map tropical forest carbon emissions (ASU)",
+    "date": "2019-12-02",
+    "url": "https://news.asu.edu/20191202-first-operational-mapping-system-high-resolution-tropical-forest-carbon-emissions-created",
+    "category": "climate",
+    "why": "Peru forest carbon mapping with machine learning, Scientific Reports. For the 2019 backfill."
+  },
+  {
+    "title": "Traffic moves at speed of technology (Carnegie Mellon University)",
+    "date": "2019-10",
+    "url": "https://www.cmu.edu/news/stories/archives/2019/october/traffic-moves-at-speed-of-technology.html",
+    "category": "cities",
+    "why": "Surtrac account from 2019. Check for measured travel-time figures. For the 2019 backfill."
+  },
+  {
+    "title": "Identifying students at risk using prior performance versus a machine learning algorithm (REL Mid-Atlantic)",
+    "date": "2021-09",
+    "url": "https://ies.ed.gov/use-work/resource-library/report/descriptive-study/identifying-students-risk-using-prior-performance-versus-machine-learning-algorithm",
+    "category": "education",
+    "why": "Independent comparison of a machine-learning risk flag with prior performance. Dated 2021; check whether it is already covered."
   }
 ]

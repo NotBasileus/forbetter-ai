@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks; then 2020-01-01 to 2020-03-31 (Q1 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-health-1",
@@ -81,6 +81,46 @@
   {
    "id": "bf-2020-health-16",
    "query": "Burdick Das Dascena \"sepsis prediction algorithm\" mortality length of stay readmission nine hospitals prospective multicentre 2020 preprint medRxiv",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-17",
+   "query": "January 2020 OR February 2020 AI study results hospital deployed",
+   "results": 8
+  },
+  {
+   "id": "bf-2020-health-18",
+   "query": "March 2020 AI COVID-19 early detection OR triage CT deployed hospital",
+   "results": 9
+  },
+  {
+   "id": "bf-2020-health-19",
+   "query": "2020 Google Health OR DeepMind study results Nature",
+   "results": 8
+  },
+  {
+   "id": "bf-2020-health-20",
+   "query": "Mei Mount Sinai COVID-19 CT clinical AI medRxiv April 2020",
+   "results": 7
+  },
+  {
+   "id": "bf-2020-health-21",
+   "query": "Repici GI Genius randomized trial Gastroenterology 2020 adenoma detection",
+   "results": 8
+  },
+  {
+   "id": "bf-2020-health-22",
+   "query": "medRxiv March 2020 deep learning CT COVID-19 deployed 16 hospitals China sensitivity 0.974",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-23",
+   "query": "DeepMind Moorfields Nature Medicine 2018 AI eye disease referral accuracy",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-24",
+   "query": "Google lung cancer screening AI Nature Medicine May 2019 false positives reduced 11%",
    "results": 10
   }
  ],
@@ -221,6 +261,101 @@
    "reason": "Duke Sepsis Watch validation, JAMIA Open July 2020; only the month is confirmed. Find the exact date.",
    "found_by": [
     "bf-2020-health-12"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "International evaluation of an AI system for breast cancer screening (Google DeepMind)",
+   "url": "https://deepmind.google/blog/international-evaluation-of-an-ai-system-for-breast-cancer-screening/",
+   "date": "2020-01-01",
+   "outcome": "entry",
+   "entry_id": "2020-01-01-google-mammography-ai-nature",
+   "found_by": [
+    "lead",
+    "bf-2020-health-19"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Artificial intelligence yields new antibiotic (MIT News)",
+   "url": "https://news.mit.edu/2020/artificial-intelligence-identifies-new-antibiotic-0220",
+   "date": "2020-02-20",
+   "outcome": "entry",
+   "entry_id": "2020-02-20-mit-halicin-antibiotic",
+   "found_by": [
+    "lead"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Efficacy of Real-Time Computer-Aided Detection of Colorectal Neoplasia in a Randomized Trial (Mayo Clinic research record)",
+   "url": "https://mayoclinic.elsevierpure.com/en/publications/efficacy-of-real-time-computer-aided-detection-of-colorectal-neop",
+   "date": "2020-05-18",
+   "outcome": "entry",
+   "entry_id": "2020-05-18-gi-genius-colonoscopy-rct",
+   "found_by": [
+    "lead",
+    "bf-2020-health-21"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Artificial intelligence-enabled rapid diagnosis of COVID-19 patients (medRxiv)",
+   "url": "https://medrxiv.org/content/10.1101/2020.04.12.20062661v2.full.pdf+html",
+   "date": "2020-05-07",
+   "outcome": "entry",
+   "entry_id": "2020-05-07-mount-sinai-covid-ct-ai-preprint",
+   "found_by": [
+    "bf-2020-health-18",
+    "bf-2020-health-20"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Mount Sinai First in U.S. to Use Artificial Intelligence to Analyze Coronavirus (COVID-19) Patients (Mount Sinai)",
+   "url": "https://www.mountsinai.org/about/newsroom/2020/mount-sinai-first-in-us-to-use-artificial-intelligence-to-analyze-coronavirus-covid19-patients-pr",
+   "date": "2020-05-19",
+   "outcome": "entry",
+   "entry_id": "2020-05-19-mount-sinai-covid-ct-ai-nature-medicine",
+   "found_by": [
+    "bf-2020-health-18",
+    "bf-2020-health-20"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Deep learning CT system for COVID-19 deployed in 16 hospitals in China (medRxiv preprint)",
+   "url": "https://medrxiv.org/content/10.1101/2020.03.19.20039354v1.full",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Reports deployment in 16 hospitals and a sensitivity figure; posting date and comparison still to confirm on the page.",
+   "found_by": [
+    "bf-2020-health-18",
+    "bf-2020-health-22"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "A major milestone for the treatment of eye disease (Google DeepMind, Moorfields)",
+   "url": "https://deepmind.google/blog/a-major-milestone-for-the-treatment-of-eye-disease/",
+   "date": "2018-08-13",
+   "outcome": "lead",
+   "reason": "2018 Nature Medicine reader comparison with Moorfields experts; belongs to the 2018 backfill.",
+   "found_by": [
+    "bf-2020-health-19",
+    "bf-2020-health-23"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "A promising step forward for predicting lung cancer (Google)",
+   "url": "https://blog.google/technology/health/lung-cancer-prediction/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "2019 Nature Medicine lung CT screening study; belongs to the 2019 backfill.",
+   "found_by": [
+    "bf-2020-health-19",
+    "bf-2020-health-24"
    ],
    "category": "health"
   }

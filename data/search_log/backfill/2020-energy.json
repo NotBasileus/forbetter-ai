@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks; then 2020-01-01 to 2020-03-31 (Q1 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-energy-1",
@@ -47,6 +47,21 @@
    "id": "bf-2020-energy-9",
    "query": "2020 machine learning power grid outage OR battery dispatch OR wind turbine maintenance results April May June 2020 measured",
    "results": 10
+  },
+  {
+   "id": "bf-2020-energy-10",
+   "query": "early 2020 AI energy efficiency result",
+   "results": 8
+  },
+  {
+   "id": "bf-2020-energy-11",
+   "query": "2020 machine learning solar OR wind OR fusion result",
+   "results": 8
+  },
+  {
+   "id": "bf-2020-energy-12",
+   "query": "2020 AI smart thermostat energy savings study",
+   "results": 8
   }
  ],
  "items": [
@@ -69,6 +84,30 @@
    "reason": "PNNL building control release dated 2020-03-23; for the Q1 2020 window.",
    "found_by": [
     "bf-2020-energy-6"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Deep learning cuts costs of building control (PNNL)",
+   "url": "https://www.pnnl.gov/news-media/deep-learning-cuts-costs-building-control",
+   "date": "2020-03-23",
+   "outcome": "skipped",
+   "reason": "Rechecked: describes a method with no measured saving we could confirm.",
+   "found_by": [
+    "lead",
+    "bf-2020-energy-10"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Machine learning can boost the value of wind energy (Google)",
+   "url": "https://blog.google/innovation-and-ai/products/machine-learning-can-boost-value-wind-energy/",
+   "date": "2019-02-26",
+   "outcome": "lead",
+   "reason": "Dated 2019-02-26; stays a lead for the 2019 backfill.",
+   "found_by": [
+    "lead",
+    "bf-2020-energy-11"
    ],
    "category": "energy"
   }

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks; then 2020-01-01 to 2020-03-31 (Q1 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-accessibility-1",
@@ -47,6 +47,21 @@
    "id": "bf-2020-accessibility-9",
    "query": "UCLA Jun Chen wearable glove translates sign language into speech June 2020 news release accuracy signers tested",
    "results": 10
+  },
+  {
+   "id": "bf-2020-accessibility-10",
+   "query": "early 2020 AI accessibility result people with disabilities",
+   "results": 8
+  },
+  {
+   "id": "bf-2020-accessibility-11",
+   "query": "Project Euphonia 2020 speech recognition results",
+   "results": 7
+  },
+  {
+   "id": "bf-2020-accessibility-12",
+   "query": "2020 AI wheelchair OR blind navigation study",
+   "results": 8
   }
  ],
  "items": [
@@ -114,6 +129,17 @@
    "found_by": [
     "lead",
     "bf-2020-accessibility-9"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Scientists use AI system to translate brain activity into text (TNW)",
+   "url": "https://thenextweb.com/news/scientists-use-ai-system-to-translate-brain-activity-into-text",
+   "date": "2020-03-30",
+   "outcome": "entry",
+   "entry_id": "2020-03-30-ucsf-brain-activity-to-text",
+   "found_by": [
+    "lead"
    ],
    "category": "accessibility"
   }

@@ -1,0 +1,35 @@
+{
+  "id": "2020-12-18-plantvillage-nuru-cassava-frontiers",
+  "date": "2020-12-18",
+  "added": "2026-12-20",
+  "title": "Peer review confirmed phone AI out-diagnosed agents on cassava disease: Nuru",
+  "project": "plantvillage-nuru",
+  "category": "food-water",
+  "regions": [
+    "Tanzania"
+  ],
+  "org_types": [
+    "research institute",
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of the preprint result",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "IITA in Tanzania with Penn State, the University of Dar es Salaam and Bayer Crop Science.",
+  "in_short": "The study of the Nuru phone app for cassava disease passed peer review: checking six leaves, it diagnosed virus symptoms more accurately than extension agents and farmers.",
+  "impact": "Using six leaves, Nuru was 74% to 88% accurate, against 40% to 58% for extension agents and 18% to 31% for farmers; experts scored about 95% for mosaic disease and 81% for brown streak. On single leaves Nuru managed about 21% to 59% for diseased leaves. On a standard image test it averaged 65% in 2020, up from about 54% in 2018. Per Frontiers in Plant Science.",
+  "caveats": "Tested in Tanzania on two cassava virus diseases; single-leaf accuracy was low, especially for brown streak at 21%. Effects on harvests were not measured.",
+  "in_detail": "The journal version of the 2020 preprint, comparing the app's on-phone object detection model with experts, extension agents and farmers, using molecular tests as the reference.",
+  "sources": [
+    {
+      "title": "Frontiers in Plant Science paper on PlantVillage Nuru accuracy for cassava virus symptoms",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7775399",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2020-03-31-plantvillage-nuru-cassava-accuracy-preprint"
+}

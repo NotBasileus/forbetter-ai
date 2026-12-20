@@ -1,0 +1,38 @@
+{
+  "id": "2020-05-18-gi-genius-colonoscopy-rct",
+  "date": "2020-05-18",
+  "added": "2026-12-20",
+  "title": "AI during colonoscopy raised adenoma detection to 54.8% from 40.4% in a trial: GI Genius",
+  "project": "gi-genius-colonoscopy",
+  "category": "health",
+  "regions": [
+    "Italy"
+  ],
+  "org_types": [
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Adenoma detection 30% higher than standard colonoscopy",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Researchers at three Italian endoscopy centres, testing Medtronic's GI Genius detection system.",
+  "in_short": "In a randomized trial in Italy, doctors using an AI system that flags possible growths during colonoscopy found precancerous adenomas in more patients than doctors working without it, with no longer procedures.",
+  "impact": "Among 685 patients at three centres, adenoma or cancer detection was 54.8% with the AI against 40.4% without it (relative risk 1.30). Adenomas per colonoscopy rose from 0.71 to 1.07. Withdrawal time did not differ significantly (417 against 435 seconds), and removal of non-neoplastic tissue was similar (26.0% against 28.7%). Per the journal abstract.",
+  "caveats": "Six experienced endoscopists at three centres, September to November 2019. Adenoma detection is a step toward the benefit, preventing colorectal cancer, which was not measured. Most of the gain was in small adenomas. The earliest date confirmed is a 18 May 2020 NEJM Journal Watch summary; the paper was online earlier.",
+  "in_detail": "A multicentre randomized trial with 1:1 allocation to high-definition colonoscopy with or without real-time computer-aided detection. The primary outcome was the adenoma detection rate; the paper appeared in the August 2020 print issue and underpinned the 2021 FDA authorization.",
+  "sources": [
+    {
+      "title": "Efficacy of Real-Time Computer-Aided Detection of Colorectal Neoplasia in a Randomized Trial (Mayo Clinic research record)",
+      "url": "https://mayoclinic.elsevierpure.com/en/publications/efficacy-of-real-time-computer-aided-detection-of-colorectal-neop",
+      "kind": "primary"
+    },
+    {
+      "title": "NEJM Journal Watch summary of the GI Genius randomized trial",
+      "url": "https://clinician.nejm.org/nejm-jw.NA51572",
+      "kind": "independent"
+    }
+  ]
+}

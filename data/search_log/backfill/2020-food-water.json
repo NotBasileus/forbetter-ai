@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks; then 2020-01-01 to 2020-03-31 (Q1 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-food-water-1",
@@ -47,6 +47,21 @@
    "id": "bf-2020-food-water-9",
    "query": "2020 AI food waste OR water leaks OR fisheries machine learning results April May June 2020 reduced measured company OR city",
    "results": 10
+  },
+  {
+   "id": "bf-2020-food-water-10",
+   "query": "early 2020 AI agriculture farmers result",
+   "results": 8
+  },
+  {
+   "id": "bf-2020-food-water-11",
+   "query": "2020 crop disease OR pest AI app Africa OR India farmers",
+   "results": 8
+  },
+  {
+   "id": "bf-2020-food-water-12",
+   "query": "2020 machine learning water quality OR leak results utility",
+   "results": 8
   }
  ],
  "items": [
@@ -103,6 +118,40 @@
    "reason": "Same Nob Hill deployment; no measured result.",
    "found_by": [
     "bf-2020-food-water-5"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "TNW article on Wadhwani AI's cotton pest app (October 2020)",
+   "url": "https://thenextweb.com/news/how-ai-is-helping-indian-cotton-farmers-reduce-pesticide-use",
+   "date": "2020-10-30",
+   "outcome": "entry",
+   "entry_id": "2020-10-30-wadhwani-cotton-pest-app",
+   "found_by": [
+    "bf-2020-food-water-11"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "bioRxiv preprint on PlantVillage Nuru accuracy for cassava virus symptoms (version 3)",
+   "url": "https://www.biorxiv.org/content/10.1101/2020.01.26.919449v3.full.pdf+html",
+   "date": "2020-03-31",
+   "outcome": "entry",
+   "entry_id": "2020-03-31-plantvillage-nuru-cassava-accuracy-preprint",
+   "found_by": [
+    "lead",
+    "bf-2020-food-water-11"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Frontiers in Plant Science paper on PlantVillage Nuru accuracy for cassava virus symptoms",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7775399",
+   "date": "2020-12-18",
+   "outcome": "entry",
+   "entry_id": "2020-12-18-plantvillage-nuru-cassava-frontiers",
+   "found_by": [
+    "lead"
    ],
    "category": "food-water"
   }

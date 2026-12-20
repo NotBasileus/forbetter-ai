@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks; then 2019-01-01 to 2019-03-31 (Q1 2019), at least three searches per category plus lead rechecks",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks; then 2019-01-01 to 2019-03-31 (Q1 2019), at least three searches per category plus lead rechecks; then light-month extra pass (Jul and Sep 2017; Jan, Jun and Nov 2019), 2026-12-20",
  "searches": [
   {
    "id": "bf-2019-health-1",
@@ -71,6 +71,46 @@
   {
    "id": "bf-2019-health-14",
    "query": "2019 deep learning sepsis OR heart OR cancer screening study results January February clinical",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-health-15",
+   "query": "Hannun Nature Medicine January 2019 cardiologist-level arrhythmia detection single-lead ECG deep neural network F1 0.837",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-health-16",
+   "query": "Stanford iRhythm Nature Medicine arrhythmia deep learning news January 2019 published",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-health-17",
+   "query": "Mayo Clinic Attia Nature Medicine January 2019 ECG artificial intelligence low ejection fraction AUC 0.93 screening",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-health-18",
+   "query": "Mayo Clinic news release January 2019 artificial intelligence ECG weak heart pump Nature Medicine Attia Friedman",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-health-19",
+   "query": "Wang Gut 2019 randomised trial computer-aided detection colonoscopy adenoma detection rate 29.1% 20.3%",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-health-20",
+   "query": "FDNA DeepGestalt Nature Medicine published January 7 2019 Face2Gene study news",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-health-21",
+   "query": "Google Ardila Nature Medicine May 2019 deep learning lung cancer screening low-dose CT radiologists 11% fewer false positives 5% fewer false negatives",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-health-22",
+   "query": "Mayo Clinic Lancet August 2019 AI ECG atrial fibrillation normal sinus rhythm AUC 0.87 Attia",
    "results": 10
   }
  ],
@@ -218,6 +258,75 @@
    "found_by": [
     "lead",
     "bf-2019-health-12"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Cardiologist-level arrhythmia detection and classification in ambulatory electrocardiograms using a deep neural network (Nature Medicine)",
+   "url": "https://www.nature.com/articles/s41591-018-0268-3",
+   "date": "2019-01-07",
+   "outcome": "entry",
+   "entry_id": "2019-01-07-stanford-arrhythmia-nature-medicine",
+   "found_by": [
+    "bf-2019-health-15",
+    "bf-2019-health-16"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Screening for cardiac contractile dysfunction using an artificial intelligence-enabled electrocardiogram (Nature Medicine)",
+   "url": "https://dx.doi.org/10.1038/s41591-018-0240-2",
+   "date": "2019-01-07",
+   "outcome": "entry",
+   "entry_id": "2019-01-07-mayo-ai-ecg-weak-heart-pump",
+   "found_by": [
+    "bf-2019-health-17",
+    "bf-2019-health-18"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Real-time automatic detection system increases colonoscopic polyp and adenoma detection rates: a prospective randomised controlled study (Gut)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6839720/",
+   "date": "2019-02-27",
+   "outcome": "entry",
+   "entry_id": "2019-02-27-wision-cade-colonoscopy-rct-sichuan",
+   "found_by": [
+    "bf-2019-health-19"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "DeepGestalt study of facial analysis for genetic syndromes (Nature Medicine)",
+   "url": "https://www.nature.com/articles/s41591-018-0279-0",
+   "date": "2019-01-07",
+   "outcome": "entry",
+   "entry_id": "2019-01-07-fdna-deepgestalt-nature-medicine",
+   "found_by": [
+    "bf-2019-health-20",
+    "bf-2018-health-20"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "A promising step forward for predicting lung cancer (Google blog)",
+   "url": "https://blog.google/technology/health/lung-cancer-prediction/",
+   "outcome": "on-site",
+   "reason": "Already recorded as 2019-05-20-google-lung-ct-cancer-prediction.",
+   "found_by": [
+    "bf-2019-health-21"
+   ],
+   "date": "2019-05-20",
+   "category": "health"
+  },
+  {
+   "title": "The Lancet: Deep learning AI may identify atrial fibrillation from a normal rhythm ECG (EurekAlert, Lancet press release)",
+   "url": "https://www.eurekalert.org/news-releases/599752",
+   "date": "2019-08-01",
+   "outcome": "entry",
+   "entry_id": "2019-08-01-mayo-ai-ecg-hidden-atrial-fibrillation",
+   "found_by": [
+    "bf-2019-health-22"
    ],
    "category": "health"
   }

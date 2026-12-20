@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2017-10-01 to 2017-12-31; then 2017-07-01 to 2017-09-30; then 2017-06-12 to 2017-06-30",
+ "window": "2017-10-01 to 2017-12-31; then 2017-07-01 to 2017-09-30; then 2017-06-12 to 2017-06-30; then light-month extra pass (Jul and Sep 2017; Jan, Jun and Nov 2019), 2026-12-20",
  "searches": [
   {
    "id": "bf-2017-nature-1",
@@ -52,6 +52,11 @@
    "id": "bf-2017-nature-10",
    "query": "\"Bat Detective\" deep learning tools for bat acoustic signal detection bioRxiv 2017 Mac Aodha",
    "results": 10
+  },
+  {
+   "id": "bf-2017-nature-11",
+   "query": "Global Fishing Watch transshipment machine learning 2017 report encounters identified refrigerated vessels",
+   "results": 10
   }
  ],
  "items": [
@@ -87,6 +92,15 @@
    "found_by": [
     "bf-2017-nature-9",
     "bf-2017-nature-10"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Global Fishing Watch transshipment report (search results)",
+   "outcome": "skipped",
+   "reason": "The report appeared in February 2017, before the site start date.",
+   "found_by": [
+    "bf-2017-nature-11"
    ],
    "category": "nature"
   }

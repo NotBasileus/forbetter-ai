@@ -1,0 +1,6 @@
+{
+  "id": "mayo-ai-ecg-atrial-fibrillation",
+  "name": "Mayo Clinic AI-ECG for atrial fibrillation",
+  "description": "A Mayo Clinic model that looks for signs of past or hidden atrial fibrillation in a standard ECG recorded during a normal heart rhythm.",
+  "status": "active"
+}

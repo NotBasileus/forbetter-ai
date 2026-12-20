@@ -1,0 +1,32 @@
+{
+  "id": "2018-01-23-fdna-deepgestalt-preprint",
+  "date": "2018-01-23",
+  "added": "2026-12-20",
+  "title": "Facial photo model lists likely genetic syndromes in preprint: FDNA DeepGestalt",
+  "project": "fdna-deepgestalt",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Top-10 accuracy reported with no figure for a comparison.",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at FDNA, the company behind the Face2Gene app.",
+  "in_short": "In tests on past cases, an AI reading a patient's facial photo put the right rare genetic syndrome among its top ten suggestions in most cases.",
+  "impact": "On the arXiv preprint: trained on over 26,000 patient cases, the model reached 91% top-10 accuracy across over 215 genetic syndromes. The authors say it beat clinical experts in three experiments but the abstract gives no figures for them.",
+  "caveats": "The builder's own preprint, on past cases. The claimed comparison with clinicians has no figures in the abstract, so there is no usable baseline. A list of ten candidates still needs genetic testing to confirm a diagnosis.",
+  "in_detail": "A deep convolutional network was trained on a phenotype-genotype database of validated clinical cases and evaluated on held-out cases. The output is a ranked list of candidate syndromes, scored by whether the confirmed one appears among the top ten.",
+  "sources": [
+    {
+      "title": "DeepGestalt - Identifying Rare Genetic Syndromes Using Deep Learning (arXiv)",
+      "url": "https://arxiv.org/abs/1801.07637",
+      "kind": "primary"
+    }
+  ]
+}

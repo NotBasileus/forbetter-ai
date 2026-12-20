@@ -1,0 +1,39 @@
+{
+  "id": "2019-01-07-stanford-arrhythmia-nature-medicine",
+  "date": "2019-01-07",
+  "added": "2026-12-20",
+  "title": "Arrhythmia model matches cardiologists in peer review: Stanford and iRhythm",
+  "project": "stanford-irhythm-arrhythmia-detection",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site.",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Stanford University researchers with the heart monitor company iRhythm, which supplied the recordings.",
+  "in_short": "The Stanford heart rhythm model, first shared as a preprint in 2017, passed peer review. On past recordings it read rhythm problems about as well as heart specialists, slightly better on average.",
+  "impact": "On the Nature Medicine paper and Healio coverage: trained on 91,232 single-lead ECG records from 53,549 patients. On an independent test set of 328 records, the average F1 score was 0.837 for the model against 0.780 for the average cardiologist, with an average area under the curve of 0.97.",
+  "caveats": "Tested on past recordings from one company's single-lead patch monitor, not in clinical use. The test set was small. iRhythm supplied the data. No patient outcomes were measured.",
+  "in_detail": "A deep neural network classified heart rhythms from raw single-lead ECG signals. On the same independent test records, its scores were compared with those of practising cardiologists. This is the peer-reviewed version of the 2017 preprint.",
+  "sources": [
+    {
+      "title": "Cardiologist-level arrhythmia detection and classification in ambulatory electrocardiograms using a deep neural network (Nature Medicine)",
+      "url": "https://www.nature.com/articles/s41591-018-0268-3",
+      "kind": "primary"
+    },
+    {
+      "title": "AI system performs similarly to cardiologists to diagnose arrhythmias (Healio)",
+      "url": "https://www.healio.com/news/cardiology/20190107/deep-neural-network-performs-similarly-to-cardiologists-to-diagnose-arrhythmias",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2017-07-06-stanford-arrhythmia-cnn-cardiologists"
+}

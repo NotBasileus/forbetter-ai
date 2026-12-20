@@ -1,0 +1,32 @@
+{
+  "id": "2019-08-01-mayo-ai-ecg-hidden-atrial-fibrillation",
+  "date": "2019-08-01",
+  "added": "2026-12-20",
+  "title": "Normal-rhythm ECGs reveal hidden atrial fibrillation: Mayo Clinic AI-ECG",
+  "project": "mayo-ai-ecg-atrial-fibrillation",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy reported with no comparison to usual detection methods.",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Mayo Clinic researchers, publishing in The Lancet.",
+  "in_short": "On past records, an AI found signs of an irregular heart rhythm that comes and goes in standard heart tracings taken while the rhythm looked normal.",
+  "impact": "On the Lancet press release: the study used about 650,000 ECGs from almost 181,000 patients, testing on 130,802 ECGs from 36,280 patients. The model identified atrial fibrillation with 79% accuracy from a single ECG and 83% when several ECGs per patient were used.",
+  "caveats": "Past records from one health system; no patients were screened prospectively and no outcomes such as strokes were measured. No comparison with current detection methods is given, so there is no usable baseline. Figures come from the press release, not the full paper.",
+  "in_detail": "A deep learning model was trained on 454,789 ECGs from 126,526 patients and tuned on 64,340 ECGs from 18,116 patients. It was then tested on a separate set of past patients, reading ECGs recorded during normal rhythm for signs of atrial fibrillation.",
+  "sources": [
+    {
+      "title": "The Lancet: Deep learning AI may identify atrial fibrillation from a normal rhythm ECG (EurekAlert, Lancet press release)",
+      "url": "https://www.eurekalert.org/news-releases/599752",
+      "kind": "primary"
+    }
+  ]
+}

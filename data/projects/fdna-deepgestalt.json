@@ -1,0 +1,6 @@
+{
+  "id": "fdna-deepgestalt",
+  "name": "FDNA DeepGestalt (Face2Gene)",
+  "description": "A facial image analysis model from FDNA that suggests likely genetic syndromes from a patient photo, used in the Face2Gene app for clinicians.",
+  "status": "active"
+}

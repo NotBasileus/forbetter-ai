@@ -1,0 +1,33 @@
+{
+  "id": "2019-02-27-wision-cade-colonoscopy-rct-sichuan",
+  "date": "2019-02-27",
+  "added": "2026-12-20",
+  "title": "AI raises adenoma detection in colonoscopy trial: Wision CADe, Sichuan",
+  "project": "wision-cade-colonoscopy",
+  "category": "health",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Adenoma detection rose from 20.3% to 29.1% versus routine colonoscopy.",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Sichuan Provincial People's Hospital, using a detection system from Shanghai Wision AI.",
+  "in_short": "In a randomized trial, doctors using an AI system that flags polyps during colonoscopy found precancerous growths in more patients than doctors working without it.",
+  "impact": "On the Gut paper: among 1,058 patients, the adenoma detection rate was 29.1% with the AI (522 patients) against 20.3% with routine colonoscopy (536). Adenomas found per patient rose from 0.31 to 0.53. The system raised about 0.075 false alarms per colonoscopy.",
+  "caveats": "One hospital, and the trial was not blinded. Extra finds were mostly small adenomas, and there was no significant difference for larger ones. Detection is a step before benefit; later cancer rates were not measured. Wision supplied the system free of charge.",
+  "in_detail": "An open, single-centre randomized controlled trial assigned consecutive patients to routine colonoscopy or colonoscopy with real-time computer-aided detection. The primary outcome was adenoma detection rate. Withdrawal time excluding biopsies did not differ significantly between arms.",
+  "sources": [
+    {
+      "title": "Real-time automatic detection system increases colonoscopic polyp and adenoma detection rates: a prospective randomised controlled study (Gut)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6839720/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2019-05-13-illinois-ml-australian-wheat-forecast",
+  "date": "2019-05-13",
+  "added": "2026-12-20",
+  "title": "Machine learning forecasts Australian wheat yields early: Illinois and Stanford",
+  "project": "illinois-australia-wheat-yield-ml",
+  "category": "food-water",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Beat a traditional statistical method, but no figure for the gap.",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University of Illinois and Stanford University researchers with international collaborators.",
+  "in_short": "In tests on past seasons, machine learning combining climate and satellite data forecast Australian wheat yields two months before the crop matured, better than a traditional statistical method.",
+  "impact": "On the Stanford news article: using both climate and satellite data, the forecast reached about 75% accuracy two months before the end of the growing season. Three machine learning methods each outperformed a traditional statistical method, but no figures are given for that comparison.",
+  "caveats": "Tested on past seasons only; nobody used the forecasts in the study. How accuracy was measured is not stated in the article, and the comparison with the traditional method has no figures. The article is dated May 13, 2019; the paper may have appeared earlier.",
+  "in_detail": "Published in Agricultural and Forest Meteorology, the study compared several machine learning algorithms with a traditional statistical approach for regional wheat yield forecasting. Climate data alone performed reasonably well, and adding satellite data improved the predictions.",
+  "sources": [
+    {
+      "title": "A better way to predict Australian wheat yields (Stanford news)",
+      "url": "https://sustainability.stanford.edu/news/better-way-predict-australian-wheat-yields/",
+      "kind": "primary"
+    }
+  ]
+}

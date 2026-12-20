@@ -1,0 +1,33 @@
+{
+  "id": "2018-11-23-wysa-chatbot-depression-real-world-study",
+  "date": "2018-11-23",
+  "added": "2026-12-20",
+  "title": "Frequent users of a mental health chatbot saw larger falls in depression scores: Wysa",
+  "project": "wysa-mental-health-chatbot",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "About 0.47 SD larger depression score fall than light users",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Wysa, with a University of Cambridge researcher who advises the company.",
+  "in_short": "Among people using a free mental health chatbot app who screened as depressed, those who used it often between two check-ins saw their depression scores fall more than those who barely used it.",
+  "impact": "On the JMIR mHealth and uHealth paper, 108 frequent users' PHQ-9 depression scores fell from 18.92 to 13.07 on average, against 19.86 to 16.33 for 21 light users: a mean improvement of 5.84 against 3.52 points. The common language effect size was 0.632, which the authors put at roughly a Cohen's d of 0.47. 67.7% of 282 feedback responses were favourable.",
+  "caveats": "Not randomized: users chose how much to use the app, there was no untreated control group, and the groups were small and unbalanced. The authors say regression to the mean explains part of the fall, and the difference weakened below significance with looser entry cutoffs. Two authors are paid by Wysa, the third advises it, and Wysa paid the publication fees. A preprint may have appeared before the journal date.",
+  "in_detail": "A quasi-experimental pre-post mixed-methods study of anonymous real-world users from July to September 2017 who scored high on a PHQ-2 screen and completed two PHQ-9 screens at least 14 days apart, comparing high and low engagement groups with a Mann-Whitney test and analysing written feedback thematically.",
+  "sources": [
+    {
+      "title": "An Empathy-Driven, Conversational Artificial Intelligence Agent (Wysa) for Digital Mental Well-Being: Real-World Data Evaluation Mixed-Methods Study (JMIR mHealth and uHealth, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6286427",
+      "kind": "primary"
+    }
+  ]
+}

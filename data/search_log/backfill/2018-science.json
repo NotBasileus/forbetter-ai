@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2018-07-01 to 2018-09-30",
+ "searches": [
+  {
+   "id": "bf-2018-science-1",
+   "query": "2018 machine learning materials OR chemistry discovery experimentally confirmed new compound results August 2018",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-science-2",
+   "query": "Cronin organic synthesis robot machine learning Nature July 2018 new reactions discovered results",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Robot chemist discovers new molecules and reactions (University of Glasgow)",
+   "url": "https://www.gla.ac.uk/news/archiveofnews/2018/july/headline_598161_en.html",
+   "date": "2018-07-18",
+   "outcome": "entry",
+   "entry_id": "2018-07-18-glasgow-robot-reactivity-prediction",
+   "found_by": [
+    "bf-2018-science-2"
+   ],
+   "category": "science"
+  }
+ ]
+}

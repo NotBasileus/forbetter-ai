@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31",
+ "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30",
  "searches": [
   {
    "id": "bf-2018-nature-1",
@@ -12,6 +12,11 @@
    "id": "bf-2018-nature-2",
    "query": "Rainforest Connection illegal logging detection results 2018 chainsaw alerts arrests",
    "results": 17
+  },
+  {
+   "id": "bf-2018-nature-3",
+   "query": "2018 AI conservation acoustic monitoring whales OR elephants OR birds neural network results published summer 2018",
+   "results": 10
   }
  ],
  "items": [
@@ -34,6 +39,28 @@
    "reason": "Undated page, apparently early April 2018; reports two arrests after detections. Kept as a lead for Q2 2018 to confirm the date.",
    "found_by": [
     "bf-2018-nature-2"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Acoustic Detection of Humpback Whales Using a Convolutional Neural Network (Google Research blog)",
+   "url": "https://research.google/blog/acoustic-detection-of-humpback-whales-using-a-convolutional-neural-network/",
+   "date": "2018-10-29",
+   "outcome": "entry",
+   "entry_id": "2018-10-29-google-noaa-humpback-song-detector",
+   "found_by": [
+    "bf-2018-nature-3"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Mongabay roundup: 10 ways conservation tech shifted into auto in 2018",
+   "url": "https://news.mongabay.com/2018/12/10-ways-conservation-tech-shifted-into-auto-in-2018/",
+   "date": "2018-12",
+   "outcome": "skipped",
+   "reason": "A year-end roundup that re-reports other results without dates; the Snapshot Serengeti study it mentions is already a lead.",
+   "found_by": [
+    "bf-2018-nature-3"
    ],
    "category": "nature"
   }

@@ -1,0 +1,6 @@
+{
+  "id": "deepmind-google-data-centre-cooling",
+  "name": "DeepMind data centre cooling control",
+  "description": "An AI system from DeepMind and Google that sets cooling equipment in Google data centres, first as recommendations to operators and later in direct control.",
+  "status": "active"
+}

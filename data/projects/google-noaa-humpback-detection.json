@@ -1,0 +1,6 @@
+{
+  "id": "google-noaa-humpback-detection",
+  "name": "Google and NOAA humpback whale song detection",
+  "description": "A Google neural network that finds humpback whale song in years of NOAA underwater recordings from the Pacific.",
+  "status": "active"
+}

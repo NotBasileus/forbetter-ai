@@ -1,0 +1,32 @@
+{
+  "id": "2018-07-18-glasgow-robot-reactivity-prediction",
+  "date": "2018-07-18",
+  "added": "2026-12-20",
+  "title": "Learning robot found new reactions after testing a tenth of the options: Glasgow",
+  "project": "glasgow-ml-reaction-discovery-robot",
+  "category": "science",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Prediction accuracy given with no comparison to other methods",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Lee Cronin's group at the University of Glasgow.",
+  "in_short": "In lab tests, a chemistry robot guided by machine learning ran about a tenth of roughly 1,000 possible reactions and used the results to predict which of the rest were worth trying, finding some previously unknown reactions.",
+  "impact": "The University of Glasgow reports that the robot searched about 1,000 reactions built from 18 starting chemicals, ran about 100 of them, and predicted with over 80% accuracy which combinations should be explored. It found a range of previously unknown molecules and reactions, one ranking in the top 1% of the most unique reactions known. The work was published in Nature.",
+  "caveats": "A lab demonstration on one set of 18 starting chemicals. The press release gives no count of new reactions and no comparison of speed or cost with chemists doing the same search. Researchers built and ran the system themselves.",
+  "in_detail": "The robot ran reactions and fed the outcomes to a machine learning model that scored the remaining combinations for likely reactivity, choosing what to run next. Exploring a tenth of the space was enough to predict the rest with over 80% accuracy, per the university.",
+  "sources": [
+    {
+      "title": "Robot chemist discovers new molecules and reactions (University of Glasgow)",
+      "url": "https://www.gla.ac.uk/news/archiveofnews/2018/july/headline_598161_en.html",
+      "kind": "primary"
+    }
+  ]
+}

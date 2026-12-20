@@ -1,0 +1,38 @@
+{
+  "id": "2018-07-25-ibm-watson-oncology-unsafe-recommendations",
+  "date": "2018-07-25",
+  "added": "2026-12-20",
+  "title": "Internal review found unsafe cancer treatment advice: IBM Watson for Oncology",
+  "project": "ibm-watson-for-oncology",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "hospital"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Reported errors with no figures on how often they occurred",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "setback",
+  "who": "IBM Watson Health and Memorial Sloan Kettering Cancer Center; reported by STAT.",
+  "in_short": "A cancer treatment advice system sold to hospitals around the world often gave inaccurate advice, including unsafe and incorrect recommendations, according to IBM's own internal documents reported by STAT. It had been trained on a small number of made-up patient cases.",
+  "impact": "STAT reports that 2017 slide decks by Watson Health's deputy chief health officer described multiple examples of unsafe and incorrect treatment recommendations found by IBM specialists and customers, and called the advice often inaccurate. Healthcare Dive reports a physician at Jupiter Hospital in Florida called the product unusable for most cases. IBM said it supported more than 84,000 patients at 230 hospitals.",
+  "caveats": "No figures on how often errors occurred; the findings come from portions of internal documents seen by STAT. STAT reports no patients died from the inaccurate advice. IBM defended the product and said it had been improved since. The review covers recommendations as of 2017.",
+  "in_detail": "The internal review traced the problems to how the system was built: it was trained on a small number of synthetic, hypothetical cases rather than real patient data, and its recommendations reflected a few specialists per cancer type rather than guidelines or evidence. The documents questioned both the content-building process and the underlying technology.",
+  "sources": [
+    {
+      "title": "STAT report on IBM internal documents about Watson for Oncology (July 2018)",
+      "url": "https://www.statnews.com/2018/07/25/ibm-watson-recommended-unsafe-incorrect-treatments/",
+      "kind": "independent"
+    },
+    {
+      "title": "Healthcare Dive summary of the STAT Watson for Oncology report (July 2018)",
+      "url": "https://www.healthcaredive.com/news/stat-ibms-watson-gave-unsafe-and-incorrect-cancer-treatment-advice/528666/",
+      "kind": "independent"
+    }
+  ]
+}

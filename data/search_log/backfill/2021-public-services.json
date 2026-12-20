@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-public-services-1",
@@ -32,6 +32,21 @@
    "id": "bf-2021-public-services-6",
    "query": "AI humanitarian aid 2021 GiveDirectly OR WFP machine learning targeting results Togo cash transfers",
    "results": 10
+  },
+  {
+   "id": "bf-2021-public-services-7",
+   "query": "government AI 2021 evaluation results benefits claims OR unemployment OR tax machine learning reduced backlog OR fraud percent audit report",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-public-services-8",
+   "query": "humanitarian AI 2021 results UNHCR OR WFP OR GiveDirectly machine learning targeting OR satellite poverty mapping deployed evaluation",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-public-services-9",
+   "query": "2021 public agency chatbot OR virtual assistant results calls reduced OR wait times cut percent state OR city machine learning",
+   "results": 18
   }
  ],
  "items": [
@@ -98,6 +113,39 @@
    "entry_id": "2022-03-16-togo-novissi-ml-targeting-nature",
    "found_by": [
     "bf-2021-public-services-6"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Wisconsin clears UI backlog with cloud-based AI (Route Fifty)",
+   "url": "https://route-fifty.com/infrastructure/2021/08/wisconsin-clears-ui-backlog-with-cloud-based-ai/316238",
+   "date": "2021-08-12",
+   "outcome": "skipped",
+   "reason": "AI was one part of a wider cloud and staffing effort; the figures do not separate its share, and they come from the vendor and the state.",
+   "found_by": [
+    "bf-2021-public-services-7"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Using machine learning and mobile phone data to improve the speed and cost-effectiveness of social protection (J-PAL)",
+   "url": "https://www.povertyactionlab.org/case-study/using-machine-learning-and-mobile-phone-data-improve-speed-and-cost-effectiveness-social",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Togo Novissi targeting is already on the site.",
+   "found_by": [
+    "bf-2021-public-services-8"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Missouri Department of Social Services: improving benefits access for residents (Google Cloud)",
+   "url": "https://cloud.google.com/customers/missouridepartmentofsocialservices",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Virtual agent results with a 2019 baseline, but the page is undated; held until a date is found.",
+   "found_by": [
+    "bf-2021-public-services-9"
    ],
    "category": "public-services"
   }

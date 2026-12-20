@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-nature-1",
@@ -32,6 +32,26 @@
    "id": "bf-2021-nature-6",
    "query": "AI marine conservation OR illegal fishing OR whale detection 2021 results Global Fishing Watch machine learning",
    "results": 10
+  },
+  {
+   "id": "bf-2021-nature-7",
+   "query": "AI wildlife conservation 2021 results machine learning poaching OR camera traps OR bioacoustics study found species April 2021",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-nature-8",
+   "query": "\"2021\" machine learning ocean OR coral reef OR whales OR forest monitoring deployed results reduced bycatch OR ship strikes OR illegal logging",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-nature-9",
+   "query": "deep learning drones OR satellite counted animals 2021 study accuracy compared with human counts elephants OR seals OR birds",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-nature-10",
+   "query": "Duporge \"Using very high resolution satellite imagery and deep learning to detect and count African elephants\" bioRxiv September 2020",
+   "results": 10
   }
  ],
  "items": [
@@ -54,6 +74,29 @@
    "reason": "Q1 2021 result; held as a lead until the online date is found.",
    "found_by": [
     "bf-2021-nature-2"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Protecting the Pacific's endangered marine species using artificial intelligence (UF/IFAS)",
+   "url": "https://blogs.ifas.ufl.edu/news/2021/11/16/protecting-the-pacifics-endangered-marine-species-using-artificial-intelligence/",
+   "date": "2021-11-16",
+   "outcome": "skipped",
+   "reason": "No figures for the AI model; the bycatch reductions quoted come from gear changes.",
+   "found_by": [
+    "bf-2021-nature-8"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Using very-high-resolution satellite imagery and deep learning to detect and count African elephants (bioRxiv preprint)",
+   "url": "https://www.biorxiv.org/content/10.1101/2020.09.09.289231v1.full-text",
+   "date": null,
+   "outcome": "lead",
+   "reason": "A 2020 result (journal 2020-12-23, preprint earlier); the preprint posting day could not be confirmed. Held for the 2020 backfill.",
+   "found_by": [
+    "bf-2021-nature-9",
+    "bf-2021-nature-10"
    ],
    "category": "nature"
   }

@@ -1,0 +1,38 @@
+{
+  "id": "2021-09-22-paige-prostate-fda-de-novo",
+  "date": "2021-09-22",
+  "added": "2026-12-20",
+  "title": "FDA authorized AI that helped pathologists spot more prostate cancer: Paige Prostate",
+  "project": "paige-prostate",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Slide-level cancer detection up 7.3% with the AI in a reader study",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Paige, with the US Food and Drug Administration, which granted the authorization.",
+  "in_short": "US regulators allowed the sale of AI software that points pathologists to the spot on a prostate biopsy slide most likely to hold cancer. In the study behind the decision, pathologists found cancer on slightly more slides with it, with no change on healthy slides.",
+  "impact": "Per the FDA, 16 pathologists each read 527 digitized prostate biopsy slides, 171 with cancer and 356 benign, once alone and once with the software. Cancer detection on individual slides improved by 7.3% on average, with no impact on reads of benign slides.",
+  "caveats": "A reader study on stored slides; the FDA says it did not measure the effect on final patient diagnoses. The FDA release gives no false-positive or false-negative rates. The release is undated; the date is from MedTech Dive coverage, so the authorization may be slightly earlier.",
+  "in_detail": "The FDA granted the authorization through the De Novo pathway for new low- to moderate-risk device types, creating a new classification with special controls. The pivotal study was a paired reader study, with each pathologist reading every slide with and without assistance. MedTech Dive notes the device had breakthrough designation and a CE mark.",
+  "sources": [
+    {
+      "title": "FDA Authorizes Software that Can Help Identify Prostate Cancer (FDA)",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-authorizes-software-can-help-identify-prostate-cancer",
+      "kind": "primary"
+    },
+    {
+      "title": "MedTech Dive report on the FDA authorization of Paige Prostate",
+      "url": "https://www.medtechdive.com/news/paige-ai-based-software-fda-doctors-identify-prostate-cancer/606972/",
+      "kind": "independent"
+    }
+  ]
+}

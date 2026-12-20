@@ -1,0 +1,32 @@
+{
+  "id": "2021-04-28-lisbon-ml-irrigation-water-savings",
+  "date": "2021-04-28",
+  "added": "2026-12-20",
+  "title": "Machine learning irrigation used about 60% less water on a small farm: Lisbon trial",
+  "project": "lisbon-ml-smart-irrigation",
+  "category": "food-water",
+  "regions": [
+    "Portugal"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "About 60% less water than hand watering; under three times",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers André Glória, João Cardoso and Pedro Sebastião, on a small urban farm near Lisbon.",
+  "in_short": "On a small farm near Lisbon, a sensor system that used machine learning to pick the best time to water used much less water than the owner's usual hand watering over three months.",
+  "impact": "Over 90 days, the owner's manual hose watering used 356.5 litres. The combined machine learning and formula system used about 60% less, saving more than 214 litres, and about 19.6% less than the formula alone. The Random Forest model chose the irrigation hour with 84.6% cross-validated accuracy. On the Sensors paper.",
+  "caveats": "One small farm, two zones and three months, measured by the researchers. Crop growth or yield was not reported here, so it is not shown that the plants did as well. Water saved for the same crop is treated as an efficiency gain, so it rates minor. The paper extends a 2020 conference paper, so part of the result may be earlier.",
+  "in_detail": "A year of air, soil, wind, rain and weather-service data trained four classifiers to predict the best hour to irrigate; Random Forest did best. A formula set the volume for each zone. Two adjacent zones ran the formula-only and combined systems from September to November 2020, compared with the owner's usual daily watering.",
+  "sources": [
+    {
+      "title": "Sustainable Irrigation System for Farming Supported by Machine Learning and Real-Time Sensor Data (Sensors, PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8125042/",
+      "kind": "primary"
+    }
+  ]
+}

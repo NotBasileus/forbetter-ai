@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-cities-1",
@@ -32,6 +32,21 @@
    "id": "bf-2021-cities-6",
    "query": "AI city 2021 results waste collection OR street lighting OR building permits OR potholes machine learning measured savings",
    "results": 10
+  },
+  {
+   "id": "bf-2021-cities-7",
+   "query": "city AI traffic signals OR transit OR potholes 2021 pilot results reduced delays percent spring 2021",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-cities-8",
+   "query": "machine learning city services 2021 results water main breaks OR building inspections OR lead pipes prediction found percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-cities-9",
+   "query": "\"2021\" city deploys AI cameras OR sensors results first months reduced percent April 2021 OR May 2021 OR June 2021 municipal",
+   "results": 16
   }
  ],
  "items": [
@@ -76,6 +91,28 @@
    "reason": "Simulation of navigation in general; the abstract does not name AI or machine learning as the part credited.",
    "found_by": [
     "bf-2021-cities-5"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Implementation of Adaptive Signal Control Technology in Florida: 9.36 percent travel time reduction for eight corridors (USDOT ITS)",
+   "url": "https://www.itskrs.its.dot.gov/2021-b01579",
+   "date": "2019-08-29",
+   "outcome": "skipped",
+   "reason": "Adaptive signal control with no AI or machine learning named on the page.",
+   "found_by": [
+    "bf-2021-cities-7"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Detroit lead service line replacement program to use location technology (City of Detroit)",
+   "url": "https://detroitmi.gov/node/46866",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Snippet gives only an estimated saving; not opened.",
+   "found_by": [
+    "bf-2021-cities-8"
    ],
    "category": "cities"
   }

@@ -1,0 +1,37 @@
+{
+  "id": "2021-06-03-princess-margaret-ml-radiotherapy-plans",
+  "date": "2021-06-03",
+  "added": "2026-12-20",
+  "title": "Machine learning drafted prostate radiotherapy plans in 60% less time: Princess Margaret",
+  "project": "uhn-ml-radiotherapy-planning",
+  "category": "health",
+  "regions": [
+    "Canada"
+  ],
+  "org_types": [
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Planning time cut by about 60%; plan preference only",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Princess Margaret Cancer Centre and the University Health Network in Toronto.",
+  "in_short": "At a Toronto cancer hospital, a machine learning system drafted radiation plans for prostate cancer, and doctors chose them over staff-made plans most of the time while planning took much less time. Doctors chose them less often when the plans were for real treatment than in a test on past cases.",
+  "impact": "Across 100 patients, 89% of machine plans were judged clinically acceptable and 72% were chosen over human plans in blinded comparisons. Median planning time fell from 118 hours to 47, about 60%. The selection rate was 83% on 50 past cases but 61% on 50 patients about to be treated. On the Nature Medicine abstract and the hospital release.",
+  "caveats": "The outcomes are physician preference and planning time, not patient health. One centre and 100 patients. Two of the researchers receive royalties from RaySearch Laboratories related to this kind of technology, per the hospital release. Rated minor: planning still took more than a third of the earlier time, and preference alone is not a measured health gain.",
+  "in_detail": "A random forest model inferred full treatment plans from the most similar prior patients in its database. Treating physicians compared machine and human plans blind, first in a retrospective simulation and then in a prospective clinical deployment. The drop in selection between phases led the authors to warn that simulated tests may not predict acceptance in practice.",
+  "sources": [
+    {
+      "title": "Clinical integration of machine learning for curative-intent radiation treatment of patients with prostate cancer (Nature Medicine, abstract via BVS)",
+      "url": "https://pesquisa.bvsalud.org/bvsiec/resource/pt/mdl-34083812",
+      "kind": "primary"
+    },
+    {
+      "title": "AI outperforms humans in creating cancer treatments, but do doctors trust it? It depends (UHN)",
+      "url": "https://www.uhn.ca/corporate/News/PressReleases/Pages/AI_outperforms_humans_in_creating_cancer_treatments_but_do_doctors_trust_it_It_depends.aspx",
+      "kind": "primary"
+    }
+  ]
+}

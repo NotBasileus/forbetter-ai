@@ -1,0 +1,33 @@
+{
+  "id": "2020-07-02-stanford-handwriting-bci-preprint",
+  "date": "2020-07-02",
+  "added": "2026-12-20",
+  "title": "Brain implant turned imagined handwriting into text at 90 characters a minute: BrainGate",
+  "project": "braingate-stanford-handwriting-bci",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Over twice the prior brain-implant typing record; no everyday baseline given",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Stanford University, Brown University, the Providence VA Medical Center and Massachusetts General Hospital, in the BrainGate trial.",
+  "in_short": "A man paralyzed from the neck down had sensors implanted in his brain, and AI turned his attempts to write letters by hand into text on a screen. He typed more than twice as fast as with earlier brain implants that move a cursor.",
+  "impact": "In copy-typing the participant reached 90 characters per minute with a 5.4% character error rate in real time; the earlier record for an implanted cursor-based system was about 40 characters per minute. Free typing reached 73.8 characters per minute against a prior best of 24.4. With a language model applied afterwards, the word error rate fell to 3.4%. On the bioRxiv preprint.",
+  "caveats": "One participant in a research trial, reported by the team that built the system. The comparison is with earlier research devices, not with the tools he uses day to day, so it is rated moderate rather than major. The language-model figures were computed offline, not during typing. Rated as the preprint stood.",
+  "in_detail": "Microelectrode arrays in the hand area of motor cortex recorded activity as the participant attempted to handwrite; a recurrent neural network decoded the activity into characters in real time. Speed and error rates in sentence-copying and free-response sessions were compared with published intracortical cursor-typing records.",
+  "sources": [
+    {
+      "title": "High-performance brain-to-text communication via imagined handwriting (bioRxiv preprint)",
+      "url": "https://www.biorxiv.org/content/10.1101/2020.07.01.183384v1",
+      "kind": "primary"
+    }
+  ]
+}

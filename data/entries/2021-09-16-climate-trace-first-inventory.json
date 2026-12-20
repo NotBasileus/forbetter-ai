@@ -1,0 +1,39 @@
+{
+  "id": "2021-09-16-climate-trace-first-inventory",
+  "date": "2021-09-16",
+  "added": "2026-12-20",
+  "title": "Satellite and AI inventory suggested oil and gas emissions are undercounted: Climate TRACE",
+  "project": "climate-trace",
+  "category": "climate",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company",
+    "research institute"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Estimates of undercounting with no measured change in emissions",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Climate TRACE coalition of 11 member organizations, including WattTime, co-founded by Al Gore.",
+  "in_short": "A coalition released a free global record of greenhouse gas emissions built from satellite data and AI rather than countries' own reports. Its estimates suggested oil and gas emissions in top reporting countries may be about double what they report.",
+  "impact": "The first release covers 2015 to 2020 across 10 sectors and 38 subsectors, built from over 300 satellites and more than 11,100 sensors, per Climate TRACE. Its estimates put oil and gas emissions in top reporting countries at about double recent UNFCCC reports, and found over 1 billion more tons a year may go uncounted in countries that do not report them regularly. These are model estimates, not direct measurements.",
+  "caveats": "The coalition's own estimates; the release does not say how accurate they are or how they were checked. Axios coverage gives a different size for the oil and gas gap than the release. Whether anyone cut emissions because of it was not measured. The release page shows 14 September and a 16 September dateline; the later date is used.",
+  "in_detail": "Climate TRACE combined satellite imagery, remote sensing and machine learning to estimate emissions by sector and country, analysing more than 59 trillion bytes of data. Results were compared with national inventories submitted to the UN climate convention, which more than 100 countries have not updated comprehensively in five years, per the coalition.",
+  "sources": [
+    {
+      "title": "Release of the first Climate TRACE global emissions inventory (Climate TRACE)",
+      "url": "https://climatetrace.org/news/climate-trace-releases-first-comprehensive-independent",
+      "kind": "primary"
+    },
+    {
+      "title": "Al Gore's Climate TRACE finds vast undercounts of emissions (Axios)",
+      "url": "https://www.axios.com/2021/09/16/global-carbon-emissions-inventory-surprises",
+      "kind": "independent"
+    }
+  ]
+}

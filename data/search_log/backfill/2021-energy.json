@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-energy-1",
@@ -32,6 +32,21 @@
    "id": "bf-2021-energy-6",
    "query": "Google DeepMind OR Microsoft AI 2021 energy efficiency results measured buildings OR wind power value",
    "results": 10
+  },
+  {
+   "id": "bf-2021-energy-7",
+   "query": "machine learning power grid OR wind farm OR solar forecasting 2021 deployed results utility reduced curtailment OR outages percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-energy-8",
+   "query": "AI HVAC OR building energy savings verified 2021 case study measured percent savings machine learning control school OR office",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-energy-9",
+   "query": "2021 utility AI predictive maintenance OR outage prediction results reduced outages percent machine learning vegetation transformer failures",
+   "results": 10
   }
  ],
  "items": [
@@ -54,6 +69,28 @@
    "reason": "Not opened; a 2016 result, before the site's January 2020 start.",
    "found_by": [
     "bf-2021-energy-4"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Machine learning improves weather predictions for harvesting renewable energy (AIP Scilight)",
+   "url": "https://www.aip.org/scilights/machine-learning-improves-weather-predictions-for-harvesting-renewable-energy",
+   "date": "2022-06-24",
+   "outcome": "skipped",
+   "reason": "Only an up-to projected saving if implemented; no measured result.",
+   "found_by": [
+    "bf-2021-energy-7"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "EPIC 3.20 Data Analytics for Predictive Maintenance, final report (PG&E)",
+   "url": "https://PGE.com/assets/pge/docs/about/corporate-responsibility-and-sustainability/PGE-EPIC-Project-3.20.pdf",
+   "date": "2023-03-23",
+   "outcome": "entry",
+   "entry_id": "2023-03-23-pge-epic-transformer-failure-prediction",
+   "found_by": [
+    "bf-2021-energy-9"
    ],
    "category": "energy"
   }

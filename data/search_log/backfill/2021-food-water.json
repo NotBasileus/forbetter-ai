@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-food-water-1",
@@ -31,6 +31,21 @@
   {
    "id": "bf-2021-food-water-6",
    "query": "AI water utility leak detection OR food bank OR irrigation 2021 results machine learning saved liters measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-food-water-7",
+   "query": "AI farmers app 2021 field trial results yield OR income increase smallholder machine learning advisory study",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-food-water-8",
+   "query": "machine learning irrigation OR water leaks OR crop disease detection 2021 deployment results water saved measured farm OR utility",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-food-water-9",
+   "query": "AI food waste OR food bank OR hunger 2021 results machine learning reduced waste percent supermarket OR WFP measured",
    "results": 10
   }
  ],
@@ -65,6 +80,50 @@
    "reason": "Already on the site.",
    "found_by": [
     "bf-2021-food-water-6"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Personalized digital extension services and agricultural performance: evidence from smallholder farmers in India (PLoS ONE)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8553076",
+   "date": "2021-10-28",
+   "outcome": "skipped",
+   "reason": "The platform uses unspecified algorithms; no AI or machine learning role is named.",
+   "found_by": [
+    "bf-2021-food-water-7"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Sustainable Irrigation System for Farming Supported by Machine Learning and Real-Time Sensor Data (Sensors, PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8125042/",
+   "date": "2021-04-28",
+   "outcome": "entry",
+   "entry_id": "2021-04-28-lisbon-ml-irrigation-water-savings",
+   "found_by": [
+    "bf-2021-food-water-8"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "WaterWise save water (CSIRO)",
+   "url": "https://www.csiro.au/en/news/All/Articles/2023/August/WaterWise-save-water",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2021-food-water-8"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Waste less, sell more: how one startup is using AI to transform food retail (World Economic Forum)",
+   "url": "https://www.weforum.org/stories/2021/06/wasteless-ai-retail-food-waste/",
+   "date": "2021-06-04",
+   "outcome": "entry",
+   "entry_id": "2021-06-04-wasteless-spanish-retailer-pilot",
+   "found_by": [
+    "bf-2021-food-water-9"
    ],
    "category": "food-water"
   }

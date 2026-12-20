@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-accessibility-1",
@@ -32,6 +32,21 @@
    "id": "bf-2021-accessibility-6",
    "query": "AI sign language OR captioning OR visually impaired navigation 2021 study published results participants accuracy",
    "results": 10
+  },
+  {
+   "id": "bf-2021-accessibility-7",
+   "query": "bioRxiv 2020 \"High-performance brain-to-text communication via imagined handwriting\" Willett preprint",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-accessibility-8",
+   "query": "biorxiv.org Willett imagined handwriting brain-to-text 2020.07.01",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-accessibility-9",
+   "query": "2021 AI app blind OR low vision OR deaf users study results speech recognition accessibility evaluation published",
+   "results": 10
   }
  ],
  "items": [
@@ -43,6 +58,41 @@
    "reason": "Closed beta announcement with no measured result.",
    "found_by": [
     "bf-2021-accessibility-2"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "High-performance brain-to-text communication via imagined handwriting (bioRxiv preprint)",
+   "url": "https://www.biorxiv.org/content/10.1101/2020.07.01.183384v1",
+   "date": "2020-07-02",
+   "outcome": "entry",
+   "entry_id": "2020-07-02-stanford-handwriting-bci-preprint",
+   "found_by": [
+    "lead",
+    "bf-2021-accessibility-8"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "High-performance brain-to-text communication via handwriting (Nature, PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8163299/",
+   "date": "2021-05-12",
+   "outcome": "entry",
+   "entry_id": "2021-05-12-stanford-handwriting-bci-nature",
+   "found_by": [
+    "lead",
+    "bf-2021-accessibility-7"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Brain implant allows people who are paralyzed to type at the speed of texting (Scientific American)",
+   "url": "https://www.scientificamerican.com/article/brain-implant-allows-people-who-are-paralyzed-to-type-using-their-thoughts/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Coverage of the BrainGate handwriting result by its title; not opened, the primary sources were used.",
+   "found_by": [
+    "lead"
    ],
    "category": "accessibility"
   }

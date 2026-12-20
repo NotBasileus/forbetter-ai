@@ -1,0 +1,6 @@
+{
+  "id": "microsoft-weather-ms-nowcasting",
+  "name": "Microsoft Weather MS-nowcasting",
+  "description": "A deep learning model that predicts rain from radar images up to six hours ahead for the Microsoft Weather service.",
+  "status": "active"
+}

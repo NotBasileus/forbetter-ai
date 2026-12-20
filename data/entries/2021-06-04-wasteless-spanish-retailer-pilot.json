@@ -1,0 +1,32 @@
+{
+  "id": "2021-06-04-wasteless-spanish-retailer-pilot",
+  "date": "2021-06-04",
+  "added": "2026-12-20",
+  "title": "AI dynamic pricing cut a third of food waste in a supermarket pilot: Wasteless",
+  "project": "wasteless-dynamic-pricing",
+  "category": "food-water",
+  "regions": [
+    "Spain"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Overall waste down 32.7% in one retailer pilot; no baseline period",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Wasteless, an Israeli and Dutch startup, with an unnamed Spanish retailer.",
+  "in_short": "A supermarket in Spain tried AI software that cuts prices on fresh food as its best-before date nears, and reported throwing away about a third less food in the pilot.",
+  "impact": "A Spanish retailer's pilot reported 32.7% less overall waste, per a World Economic Forum article. Wasteless also says it is on track for an 80% reduction; that is a company target, not a measured result.",
+  "caveats": "The figure comes from the company and an unnamed retailer, repeated by the World Economic Forum; no baseline period, store count or measurement method is given. Sales, prices paid by shoppers and emissions were not reported. The pilot may have been announced before this article.",
+  "in_detail": "The software sets dynamic prices for perishable items based on their remaining shelf life, replacing fixed prices. The only reported comparison is overall waste in the pilot against an unstated earlier level. The article was published as part of the company's selection for a 2021 circular-economy accelerator.",
+  "sources": [
+    {
+      "title": "Waste less, sell more: how one startup is using AI to transform food retail (World Economic Forum)",
+      "url": "https://www.weforum.org/stories/2021/06/wasteless-ai-retail-food-waste/",
+      "kind": "primary"
+    }
+  ]
+}

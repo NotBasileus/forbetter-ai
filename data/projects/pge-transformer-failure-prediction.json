@@ -1,0 +1,6 @@
+{
+  "id": "pge-transformer-failure-prediction",
+  "name": "PG&E transformer failure prediction (EPIC 3.20)",
+  "description": "A PG&E demonstration that used smart meter data and machine learning to predict distribution transformer failures before they happen.",
+  "status": "active"
+}

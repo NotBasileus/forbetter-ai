@@ -1,0 +1,6 @@
+{
+  "id": "mayo-ai-ecg-low-ejection-fraction",
+  "name": "Mayo Clinic AI-ECG for low ejection fraction",
+  "description": "An AI algorithm from Mayo Clinic that reads a standard electrocardiogram to flag patients likely to have a weak heart pump.",
+  "status": "active"
+}

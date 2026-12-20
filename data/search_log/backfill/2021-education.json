@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-education-1",
@@ -36,6 +36,21 @@
   {
    "id": "bf-2021-education-7",
    "query": "Litman 2021 eRevise automated writing evaluation gender fairness AIED",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-education-8",
+   "query": "Litman 2021 eRevise automated writing evaluation fairness gender bias study",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-education-9",
+   "query": "AI tutoring OR adaptive learning 2021 study results students learning gains randomized effect size published April May June 2021",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-education-10",
+   "query": "2021 study AI chatbot OR predictive analytics college students retention OR enrollment results randomized Georgia State OR university nudges",
    "results": 10
   }
  ],
@@ -81,6 +96,62 @@
    "reason": "Bias found but no figures on the page; kept as a lead to open the paper.",
    "found_by": [
     "bf-2021-education-7"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "A Fairness Evaluation of Automated Methods for Scoring Text Evidence Usage in Writing (AIED 2021, Springer)",
+   "url": "https://link.springer.com/chapter/10.1007/978-3-030-78292-4_21",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Compares scoring model types on fairness; the abstract gives no figures and no result for a tool in classroom use.",
+   "found_by": [
+    "lead",
+    "bf-2021-education-8"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "AI tutors not yet a replacement for humans (The 74)",
+   "url": "https://www.the74million.org/article/ai-tutors-not-yet-a-replacement-for-humans/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Later coverage outside the window; not opened.",
+   "found_by": [
+    "bf-2021-education-9"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Inside Higher Ed report on Georgia State chatbot trials",
+   "url": "https://www.insidehighered.com/news/2022/03/18/new-study-explores-how-use-chat-bots-retain-students",
+   "date": "2022-03-17",
+   "outcome": "entry",
+   "entry_id": "2022-03-17-georgia-state-perimeter-chatbot-rct",
+   "found_by": [
+    "bf-2021-education-10"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Inside Higher Ed report on Georgia State chatbot trials (course study)",
+   "url": "https://www.insidehighered.com/news/2022/03/18/new-study-explores-how-use-chat-bots-retain-students",
+   "date": "2022-03-17",
+   "outcome": "entry",
+   "entry_id": "2022-03-17-georgia-state-course-chatbot-rct",
+   "found_by": [
+    "bf-2021-education-10"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Freezing summer melt in its tracks: increasing college enrollment with AI (Brookings)",
+   "url": "https://www.brookings.edu/articles/freezing-summer-melt-in-its-tracks-increasing-college-enrollment-with-ai/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Not opened; the title points to earlier summer-melt enrollment work, not a result in this window.",
+   "found_by": [
+    "bf-2021-education-10"
    ],
    "category": "education"
   }

@@ -1659,20 +1659,6 @@
     "why": "Found by the Q4 2022 backfill; slides read: proper-noun meaning loss fell from 70% to 24% with custom cards, three participants. Undated; find the date or published paper before writing."
   },
   {
-    "title": "Brain implant allows people who are paralyzed to type at the speed of texting (Scientific American)",
-    "date": null,
-    "url": "https://www.scientificamerican.com/article/brain-implant-allows-people-who-are-paralyzed-to-type-using-their-thoughts/",
-    "category": "accessibility",
-    "why": "Found by the Q4 2022 backfill; not opened; may be the 2021 BrainGate handwriting result, for the 2021 backfill."
-  },
-  {
-    "title": "High-performance brain-to-text communication via handwriting (Nature, via PMC)",
-    "date": "2021-05-12",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8163299/",
-    "category": "accessibility",
-    "why": "Found by the Q4 2022 backfill; abstract read in the Q3 2021 run: one participant, 90 characters a minute at 94.1% raw accuracy (over 99% offline with autocorrect). For the Q2 2021 window; check for an earlier bioRxiv preprint first. Same result as the Scientific American lead."
-  },
-  {
     "title": "NoTraffic reduces road delays with NVIDIA AI (NVIDIA)",
     "date": null,
     "url": "https://blogs.nvidia.com/?p=77332",
@@ -2056,5 +2042,40 @@
     "url": "https://www.microsoft.com/en-us/research/blog/improving-subseasonal-forecasting-with-machine-learning/",
     "category": "weather",
     "why": "Found by the Q3 2021 backfill; read: adaptive bias correction roughly doubles or triples CFSv2 and ECMWF skill at weeks 3 to 6, and the Rodeo ensemble improved debiased CFSv2 skill 40% to 50% (temperature) and 129% to 169% (precipitation) over 2011 to 2018. The blog summarises earlier papers; find the first public date of each (arXiv, Nature Communications) and write one entry per result."
+  },
+  {
+    "title": "Seeing the universe through new lenses (Berkeley Lab)",
+    "date": "2020-05-14",
+    "url": "https://newscenter.lbl.gov/2020/05/14/seeing-the-universe-through-new-lenses/",
+    "category": "science",
+    "why": "Found by the Q2 2021 backfill; not opened. A 2020 machine learning astronomy result, for the 2020 backfill. Open the primary paper."
+  },
+  {
+    "title": "New planets identified using AI and NASA data (Fortune)",
+    "date": "2020-08-25",
+    "url": "https://fortune.com/2020/08/25/new-planets-identified-using-a-i-nasa-data/",
+    "category": "science",
+    "why": "Found by the Q2 2021 backfill; not opened. A 2020 machine learning astronomy result, for the 2020 backfill. Open the primary paper."
+  },
+  {
+    "title": "Using very-high-resolution satellite imagery and deep learning to detect and count African elephants (bioRxiv preprint; Remote Sensing in Ecology and Conservation)",
+    "date": null,
+    "url": "https://www.biorxiv.org/content/10.1101/2020.09.09.289231v1.full-text",
+    "category": "nature",
+    "why": "Found by the Q2 2021 backfill; read: CNN F2 0.78 against 0.77 for human labellers in heterogeneous areas, but 0.73 against 0.80 in homogeneous areas (likely mixed). Journal version 2020-12-23 per Oxford ORA (uuid:76b6144f-7008-4244-886f-0e3a7a8afda2); the bioRxiv DOI is from September 2020 but the posting day was not confirmed. For the 2020 backfill."
+  },
+  {
+    "title": "Missouri Department of Social Services: improving benefits access for residents (Google Cloud case study)",
+    "date": null,
+    "url": "https://cloud.google.com/customers/missouridepartmentofsocialservices",
+    "category": "public-services",
+    "why": "Found by the Q2 2021 backfill; read: Dialogflow virtual agents for SNAP interview scheduling; blocked calls fell from 60% in 2019 to 10% two years later, about half of 32,000 monthly queries handled without a live agent, 70% faster average speed to answer. Vendor case study with no date; find the launch or publication date first (likely 2021 to 2022)."
+  },
+  {
+    "title": "A neural network improves forecasts for severe storm hazards (UCAR news; Weather and Forecasting paper)",
+    "date": "2021-05-25",
+    "url": "https://news.ucar.edu/132793/neural-network-improves-forecasts-severe-storm-hazards",
+    "category": "weather",
+    "why": "Found by the Q2 2021 backfill; read: NCAR neural network for hail, tornado and wind probabilities, better than updraft-helicity guidance, run in NOAA Hazardous Weather Testbed in spring 2020 and 2021. The news page gives no figures; open the Weather and Forecasting paper for figures and its online date, which may be 2020."
   }
 ]

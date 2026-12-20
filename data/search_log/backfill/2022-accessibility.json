@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-accessibility-1",
@@ -36,6 +36,26 @@
   {
    "id": "bf-2022-accessibility-7",
    "query": "UC Davis Health brain-computer interface ALS Casey Harrell 97% accuracy NEJM artificial intelligence",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-accessibility-8",
+   "query": "AI accessibility April May June 2022 results app blind OR deaf users study OR launch measured accuracy",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-accessibility-9",
+   "query": "AI sign language OR captions OR blind accessibility study results May 2022",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-accessibility-10",
+   "query": "\"2022\" AI reading glasses OR speech recognition dysarthria OR Be My Eyes users study results",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-accessibility-11",
+   "query": "Project Relate Google speech impairment launch 2022 results",
    "results": 10
   }
  ],
@@ -279,6 +299,72 @@
    "reason": "Same result as the Brown release; AI not named.",
    "found_by": [
     "bf-2022-accessibility-7"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "New apps for visually impaired users: VizLens and ImageExplorer (Michigan Engineering)",
+   "url": "https://news.engin.umich.edu/?p=10685",
+   "date": "2023-06-12",
+   "outcome": "skipped",
+   "reason": "No figures; qualitative feedback only.",
+   "found_by": [
+    "bf-2022-accessibility-8"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Apple previews innovative accessibility features (Apple)",
+   "url": "https://apple.com/newsroom/2022/05/apple-previews-innovative-accessibility-features",
+   "date": "2022-05",
+   "outcome": "skipped",
+   "reason": "A preview of features not yet released; no result.",
+   "found_by": [
+    "bf-2022-accessibility-8"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "AI tools to help vision-impaired are good, but could be better (Cornell)",
+   "url": "https://news.cornell.edu/node/332835",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-accessibility-8"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "AI apps for blind users, UMD study (Digital Trends)",
+   "url": "https://digitaltrends.com/cool-tech/ai-apps-blind-users-umd-study",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Logged by earlier backfill runs.",
+   "found_by": [
+    "bf-2022-accessibility-8"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "AI quagmire survey (American Foundation for the Blind)",
+   "url": "https://afb.org/research-and-initiatives/ai-series/ai-quagmire/executive-summary",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-accessibility-8"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "A communication tool for people with non-standard speech (Google blog)",
+   "url": "https://blog.google/outreach-initiatives/accessibility/project-relate/",
+   "date": "2021-11-09",
+   "outcome": "skipped",
+   "reason": "Closed beta announcement with no measured result.",
+   "found_by": [
+    "bf-2022-accessibility-11"
    ],
    "category": "accessibility"
   }

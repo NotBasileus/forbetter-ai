@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-cities-1",
@@ -31,6 +31,21 @@
   {
    "id": "bf-2022-cities-6",
    "query": "AI parking OR transit OR air quality city 2022 machine learning pilot results measured percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-cities-7",
+   "query": "machine learning traffic OR transit OR city services 2022 spring pilot results reduced delays OR emissions measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-cities-8",
+   "query": "AI traffic signals OR parking OR waste collection city 2022 pilot results percent reduction",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-cities-9",
+   "query": "AI bus routing OR on-demand transit OR pedestrian safety city June 2022 results evaluation",
    "results": 10
   }
  ],
@@ -194,7 +209,7 @@
    "url": "https://www.masstransitmag.com/technology/miscellaneous/press-release/21278703/san-mateo-county-transit-district-samtrans-samtrans-completes-transit-signal-prioritization-pilot-project-in-east-palo-alto",
    "date": "2022-08-25",
    "outcome": "entry",
-   "entry_id": "2022-08-25-samtrans-lyt-bus-signal-pilot",
+   "entry_id": "2022-06-30-samtrans-lyt-bus-signal-pilot",
    "found_by": [
     "bf-2022-cities-4"
    ],
@@ -307,6 +322,39 @@
    "reason": "Logged this run: no AI named.",
    "found_by": [
     "bf-2022-cities-6"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Intelligent Transit Signal Priority final report (C/CAG San Mateo County)",
+   "url": "https://ccag.ca.gov/wp-content/uploads/2022/08/Final-Report.pdf",
+   "date": "2022-06-30",
+   "outcome": "entry",
+   "entry_id": "2022-06-30-samtrans-lyt-bus-signal-pilot",
+   "found_by": [
+    "bf-2022-cities-7"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Digital-twin project green-lights traffic congestion improvements (NREL)",
+   "url": "https://www.nrel.gov/news/program/2023/digital-twin-project-green-lights-traffic-congestion-improvements.html",
+   "date": "2023-06-08",
+   "outcome": "skipped",
+   "reason": "Field figures are 'up to' maxima with no baseline; the 50% figure is simulation.",
+   "found_by": [
+    "bf-2022-cities-7"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Boston Green Light first intersections (Boston.gov)",
+   "url": "https://www.boston.gov/node/16218586",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-cities-7"
    ],
    "category": "cities"
   }

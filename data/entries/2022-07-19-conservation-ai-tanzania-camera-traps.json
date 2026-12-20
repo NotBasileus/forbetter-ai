@@ -1,0 +1,33 @@
+{
+  "id": "2022-07-19-conservation-ai-tanzania-camera-traps",
+  "date": "2022-07-19",
+  "added": "2026-12-20",
+  "title": "Camera-trap AI found half the animals volunteers did in Tanzania: Conservation AI",
+  "project": "conservation-ai",
+  "category": "nature",
+  "regions": [
+    "Tanzania"
+  ],
+  "org_types": [
+    "university",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Model detected 41.1% of wildlife against analysts' 81.1%",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "Liverpool John Moores University researchers behind Conservation AI, with University College London.",
+  "in_short": "On past camera-trap photos from western Tanzania, the AI model spotted and named far fewer animals than volunteer analysts did. It matched them only at spotting people.",
+  "impact": "On the Sensors paper, the model detected 41.1% of wildlife in the images against 81.1% for three citizen-scientist analysts, and classified 47.5% correctly against 76.6%. For people in daylight it detected 69.4% against the analysts' 71.8%; at dusk 17.6% against 16.2%, a difference that was not significant.",
+  "caveats": "A test on past images from one region, written by the team that built the platform. Animals more than 10 m away or heavily hidden were missed much more often by the model. Rated minor as a setback because the model was not yet widely relied on for this region.",
+  "in_detail": "A Faster R-CNN model with a ResNet101 backbone, trained by transfer learning on the Conservation AI platform, was run on camera-trap images of humans and 11 wildlife species. Its detection and classification were compared on the same images with three citizen-science analysts, and distance, occlusion and light were tested as influences on each.",
+  "sources": [
+    {
+      "title": "Understanding External Influences on Target Detection and Classification Using Camera Trap Images and Machine Learning (Sensors)",
+      "url": "https://researchonline.ljmu.ac.uk/id/eprint/17256/1/Westworth_etal_2022.pdf",
+      "kind": "primary"
+    }
+  ]
+}

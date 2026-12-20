@@ -1,0 +1,34 @@
+{
+  "id": "2022-03-31-dutch-ml-seasonal-water-forecasts",
+  "date": "2022-03-31",
+  "added": "2026-12-20",
+  "title": "ML seasonal river forecasts beat averages at most Dutch stations, not all: Deltares",
+  "project": "deltares-hybrid-seasonal-hydro-ml",
+  "category": "weather",
+  "regions": [
+    "Netherlands"
+  ],
+  "org_types": [
+    "university",
+    "research institute",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Beat climatology at about 60% of discharge stations and models",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Utrecht University, the Deltares research institute and Rijkswaterstaat, the Dutch national water authority.",
+  "in_short": "On past records, machine learning models fed with seasonal weather forecasts predicted Dutch river flows better than long-term averages at most stations, but not at the rest. Their edge mostly lasted only the first month.",
+  "impact": "On the HESS discussion preprint, the hybrid framework scored better than a climatological reference for about 60% of combinations of discharge station and model, and about 80% for surface water levels, measured with the continuous ranked probability skill score. Discharge skill held for the first month of lead time, and for 2 to 3 months in spring.",
+  "caveats": "A hindcast on 1993 to 2018 records, written by the research team that built the framework, in a discussion preprint not yet peer reviewed. The comparison is with long-term averages, not with the forecasts water managers already use, so it is rated minor; mixed because the gain held at some stations and not others.",
+  "in_detail": "Five pretrained models (multiple linear regression, Lasso, decision tree, random forest and LSTM) learned from past discharge, precipitation, evaporation and sea level, then were driven by EFAS and SEAS5 seasonal forecasts without retraining. Skill was scored against climatology at Dutch gauging stations.",
+  "sources": [
+    {
+      "title": "The suitability of a hybrid framework including data-driven approaches for hydrological forecasting (HESS discussions preprint)",
+      "url": "https://hess.copernicus.org/preprints/hess-2022-89/hess-2022-89.pdf",
+      "kind": "primary"
+    }
+  ]
+}

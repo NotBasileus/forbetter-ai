@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-education-1",
@@ -31,6 +31,26 @@
   {
    "id": "bf-2022-education-6",
    "query": "AI reading OR language learning app 2022 study results children literacy machine learning speech recognition evaluation",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-education-7",
+   "query": "AI education spring 2022 results randomized study students learning gains automated feedback OR adaptive learning",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-education-8",
+   "query": "AI tutoring OR automated feedback randomized trial students 2022 results effect size",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-education-9",
+   "query": "\"2022\" study AI essay scoring OR reading tutor OR math app students learning gains randomized",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-education-10",
+   "query": "AI language learning OR teacher feedback tool 2022 study classroom improvement measured",
    "results": 10
   }
  ],
@@ -186,6 +206,50 @@
    "reason": "Not opened; vendor story, check for figures.",
    "found_by": [
     "bf-2022-education-6"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "A new era: intelligent tutoring systems will transform online learning (arXiv)",
+   "url": "https://arxiv.org/abs/2203.03724v1",
+   "date": "2022-03-03",
+   "outcome": "entry",
+   "entry_id": "2022-03-03-korbit-ai-tutor-learning-gains",
+   "found_by": [
+    "bf-2022-education-7"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "How students use AI feedback matters (arXiv)",
+   "url": "https://arxiv.org/html/2505.08672v1",
+   "date": "2025-05-13",
+   "outcome": "entry",
+   "entry_id": "2025-05-13-tsinghua-ai-physics-hints-rcts",
+   "found_by": [
+    "bf-2022-education-7"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Instructor-designed AI improves learning across 19 universities (arXiv)",
+   "url": "https://arxiv.org/pdf/2611.19099",
+   "date": "2026-11",
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-education-7"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Proof points: AI tutor results (Hechinger Report)",
+   "url": "https://hechingerreport.org/proof-points-ai-tutor-results/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-education-7"
    ],
    "category": "education"
   }

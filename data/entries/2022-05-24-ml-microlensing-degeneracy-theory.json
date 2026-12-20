@@ -1,0 +1,32 @@
+{
+  "id": "2022-05-24-ml-microlensing-degeneracy-theory",
+  "date": "2022-05-24",
+  "added": "2026-12-20",
+  "title": "Machine learning led to a broader theory for reading exoplanet signals: UC Berkeley",
+  "project": "berkeley-microlensing-ml",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Fits past data better; no measured size of the gain",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Astronomers at UC Berkeley and Ohio State University, published in Nature Astronomy.",
+  "in_short": "A machine learning tool for reading the light signals used to find planets around distant stars turned up patterns that the usual explanations missed. That led researchers to a broader theory that fit past observations better.",
+  "impact": "Per UC Berkeley's release, the algorithm analysed microlensing light curves in milliseconds rather than days, and the new unifying theory fit the data from about two dozen earlier exoplanet microlensing papers better than the old interpretations in every case.",
+  "caveats": "No figure is given for how much better the theory fits. Checked by peer review but not by outside replication on the page. The authors say the theory is likely incomplete. A preprint was posted before the journal paper, so the result may be earlier than the date shown.",
+  "in_detail": "Gravitational microlensing light curves often admit several star-planet configurations, known as degeneracies. Testing the algorithm on hundreds of simulated configurations exposed ambiguities that two long-used degeneracies did not cover; the authors show those as special cases of a broader offset degeneracy.",
+  "sources": [
+    {
+      "title": "AI reveals unsuspected math underlying search for exoplanets (UC Berkeley, via Phys.org)",
+      "url": "https://phys.org/news/2022-05-ai-reveals-unsuspected-math-underlying.pdf",
+      "kind": "primary"
+    }
+  ]
+}

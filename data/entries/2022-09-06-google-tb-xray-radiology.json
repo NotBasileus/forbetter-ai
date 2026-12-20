@@ -1,0 +1,32 @@
+{
+  "id": "2022-09-06-google-tb-xray-radiology",
+  "date": "2022-09-06",
+  "added": "2026-12-20",
+  "title": "AI read chest X-rays for TB about as well as radiologists across five countries: Google",
+  "project": "google-tb-xray-ai",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Comparable to radiologists; holding steady",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google Health researchers, published in Radiology.",
+  "in_short": "On past chest X-rays from five countries, including places with a lot of tuberculosis, a deep learning system spotted active TB about as well as radiologists.",
+  "impact": "Per RSNA News, the system was trained on data from nine countries and tested on data from five, over 165,000 images from more than 22,000 patients, and was comparable to 14 international radiologists. A simulation found confirmatory testing guided by it would cut cost per positive patient by 40% to 80%, an estimate not rated here.",
+  "caveats": "Past images only. Built and tested by the same company. The RSNA page gives no sensitivity or specificity values.",
+  "in_detail": "A single operating point was chosen in advance on development data, then applied to test sets including a South African gold miner group. The cost result is a simulation of follow-up NAAT testing, not a measured saving.",
+  "sources": [
+    {
+      "title": "AI-based system shows promise in tuberculosis detection (RSNA News)",
+      "url": "https://www.rsna.org/news/2022/september/deep-learning-tuberculosis-detection",
+      "kind": "independent"
+    }
+  ]
+}

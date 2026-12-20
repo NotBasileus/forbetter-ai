@@ -1,0 +1,32 @@
+{
+  "id": "2022-03-03-korbit-ai-tutor-learning-gains",
+  "date": "2022-03-03",
+  "added": "2026-12-20",
+  "title": "Learners with AI tutor feedback gained 2 to 2.5 times more than in a standard MOOC: Korbit",
+  "project": "korbit-ai-tutor",
+  "category": "education",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Learning gains 2 to 2.5 times those of comparison groups",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at Korbit, with co-authors including Yoshua Bengio and Laurent Charlin.",
+  "in_short": "In an online course, learners who got personalised feedback from an AI tutor learned more and finished more often than learners in a standard video course or on the same platform without feedback.",
+  "impact": "On the arXiv preprint, among 199 learners, those on Korbit with full personalised feedback had learning gains 2 to 2.5 times higher than learners in a traditional MOOC and than a Korbit group without feedback, and higher completion rates.",
+  "caveats": "Reported by the company that built the tutor, in a preprint. A small study; the abstract does not say how learners were assigned or how gains were measured. Exact scores are not in the summary.",
+  "in_detail": "The study compared three groups: a lecture-video MOOC with multiple-choice quizzes, the Korbit platform with personalised active learning and feedback, and Korbit without personalised feedback.",
+  "sources": [
+    {
+      "title": "A new era: intelligent tutoring systems will transform online learning for millions (arXiv)",
+      "url": "https://arxiv.org/abs/2203.03724v1",
+      "kind": "primary"
+    }
+  ]
+}

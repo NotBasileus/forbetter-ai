@@ -805,13 +805,6 @@
     "why": "Found by the Q3 2023 backfill; not opened."
   },
   {
-    "title": "AI reveals unsuspected math underlying search for exoplanets (UC Berkeley)",
-    "date": "2022-05-24",
-    "url": "http://news.berkeley.edu/2022/05/24/ai-reveals-unsuspected-math-underlying-search-for-exoplanets/",
-    "category": "science",
-    "why": "2022 result; for the 2022 backfill. Release not yet read."
-  },
-  {
     "title": "Machine learning unravels mysteries of atomic shapes (University of Nottingham)",
     "date": "2023-09-25",
     "url": "https://nottingham.ac.uk/news/machine-learning-unravels-mysteries-of-atomic-shapes",
@@ -1750,13 +1743,6 @@
     "why": "Found by the Q4 2022 backfill; read: in 7,651 patients at nine Thai screening sites, sensitivity 91.4% against 84.8% for retina specialist over-readers, specificity similar. Lancet Digital Health 2022; confirm the exact date (Q1 window)."
   },
   {
-    "title": "AI better at spotting heart failure than current tests (University of Edinburgh)",
-    "date": "2022-06-14",
-    "url": "https://www.ed.ac.uk/news/2022/ai-better-at-spotting-heart-failure",
-    "category": "health",
-    "why": "Found by the Q4 2022 backfill; read: CoDE-HF more accurate than NT-proBNP alone in 10,369 patients, but no figures; open the BMJ paper (Q2 window)."
-  },
-  {
     "title": "One-hour artificial intelligence tool rules out COVID-19 (NIHR Evidence)",
     "date": "2021-09-03",
     "url": "https://evidence.nihr.ac.uk/alert/one-hour-artificial-intelligence-tool-rules-out-covid-19",
@@ -1958,5 +1944,89 @@
     "url": "https://www.nvidia.com/en-us/customer-stories/an-ai-powered-reading-tutor-for-every-child/",
     "category": "education",
     "why": "Found by the Q3 2022 backfill; not opened; vendor story, check for figures."
+  },
+  {
+    "title": "CMAJ E1027 article",
+    "date": "2024",
+    "url": "https://www.cmaj.ca/content/196/30/E1027",
+    "category": "health",
+    "why": "Found by the Q2 2022 backfill; page would not open; a 2024 CMAJ study that came up for AI hospital outcomes."
+  },
+  {
+    "title": "Frontiers in Digital Health 10.3389/fdgth.2022.932123",
+    "date": "2022",
+    "url": "https://www.frontiersin.org/articles/10.3389/fdgth.2022.932123",
+    "category": "health",
+    "why": "Found by the Q2 2022 backfill; not opened; a 2022 digital health study that came up for AI hospital outcomes."
+  },
+  {
+    "title": "ECR: AI cuts radiologist workload by prioritizing mammography (AuntMinnie)",
+    "date": null,
+    "url": "https://www.auntminnie.com/clinical-news/womens-imaging/breast/article/15631456/ecr-ai-cuts-radiologist-workload-by-prioritizing-mammography",
+    "category": "health",
+    "why": "Found by the Q2 2022 backfill; not opened; a conference report that may be a separate study from the Copenhagen one."
+  },
+  {
+    "title": "Harnessing artificial intelligence for health (UNDP)",
+    "date": null,
+    "url": "https://www.undp.org/stories/harnessing-artificial-intelligence-health",
+    "category": "health",
+    "why": "Found by the Q2 2022 backfill; not opened; check for measured figures."
+  },
+  {
+    "title": "Oxford computer science news item 2218",
+    "date": null,
+    "url": "https://www.cs.ox.ac.uk/news/2218-full.html",
+    "category": "climate",
+    "why": "Found by the Q2 2022 backfill; not opened; came up for AI methane or deforestation detection."
+  },
+  {
+    "title": "WUR edepot 584318",
+    "date": null,
+    "url": "https://edepot.wur.nl/584318",
+    "category": "nature",
+    "why": "Found by the Q2 2022 backfill; not opened; a Wageningen report on forest monitoring that came up for AI deforestation alerts."
+  },
+  {
+    "title": "CSEM wind turbine predictive maintenance (cited in Energy and AI 2022)",
+    "date": "2022-05-20",
+    "url": "https://infoscience.epfl.ch/record/294292/files/1-s2.0-S2666546822000234-main.pdf",
+    "category": "energy",
+    "why": "Found by the Q2 2022 backfill; a framework paper cites a CSEM predictive maintenance tool on nearly 200 turbines that prevented about 40 failures in a year. Find CSEM's own source and date."
+  },
+  {
+    "title": "Farmers use predictive analytics to optimize irrigation (Dell)",
+    "date": null,
+    "url": "https://www.dell.com/da-dk/perspectives/farmers-use-predictive-analytics-to-optimize-irrigation-amidst-climate-change/",
+    "category": "food-water",
+    "why": "Found by the Q2 2022 backfill; not opened; vendor story, check for measured figures."
+  },
+  {
+    "title": "AI for adjudication: the Social Security Administration and AI governance (Oxford Handbook, via Stanford)",
+    "date": "2022-04-20",
+    "url": "https://dho.stanford.edu/wp-content/uploads/SSA_Oxford.pdf",
+    "category": "public-services",
+    "why": "Found by the Q2 2022 backfill; read: describes SSA's Insight decision-support tool but gives no figures for its effect. Look for SSA, ACUS or audit reports with measured results."
+  },
+  {
+    "title": "AI for road infrastructure safety management (ITF-OECD)",
+    "date": null,
+    "url": "https://www.itf-oecd.org/sites/default/files/docs/artificial-intelligence-road-infrastructure-safety-management.pdf",
+    "category": "safety",
+    "why": "Found by the Q2 2022 backfill; not opened; may list measured deployments."
+  },
+  {
+    "title": "C3 AI case study: Seattle DOT safety analysis",
+    "date": "2025-12",
+    "url": "https://c3.ai/wp-content/uploads/2025/12/C3-AI-Case-Study-Seattle-Department-of-Transportation-C3-AI-Safety-Analysis.pdf",
+    "category": "safety",
+    "why": "Found by the Q2 2022 backfill; not opened; vendor case study, check for figures."
+  },
+  {
+    "title": "Advancing mathematics by guiding human intuition with AI (Nature, DeepMind)",
+    "date": "2021-12",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34853458/",
+    "category": "science",
+    "why": "Found by the Q2 2022 backfill; not opened beyond the search result; December 2021 result, for the 2021 backfill. Check the outside check status of the knot theory and representation theory findings."
   }
 ]

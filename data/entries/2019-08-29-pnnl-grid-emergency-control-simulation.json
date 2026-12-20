@@ -1,0 +1,32 @@
+{
+  "id": "2019-08-29-pnnl-grid-emergency-control-simulation",
+  "date": "2019-08-29",
+  "added": "2026-12-20",
+  "title": "Grid emergency AI cut simulated recovery time 16% on average: PNNL",
+  "project": "pnnl-grid-emergency-control-rl",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Baseline not quantified; recovery time 16% shorter in simulation",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Pacific Northwest National Laboratory.",
+  "in_short": "In computer simulations of power grid emergencies, a system that learned by trial and error suggested responses that restored power faster and left fewer customers affected than fixed procedures.",
+  "impact": "In a simulated grid test environment, the controller cut the number of affected customers during emergency events by 20 to 65 percent and grid recovery time by 16 percent on average, producing each countermeasure in milliseconds. Per PNNL.",
+  "caveats": "Simulation only, reported by the lab that built it. The page does not say what the 20 to 65 percent range depends on or give the baseline procedures' figures; it describes them only as predefined and often overly conservative. Not used on a real grid.",
+  "in_detail": "Deep reinforcement learning was trained in a grid simulation environment to recommend emergency countermeasures in real time, as an alternative to choosing from predefined operating procedures.",
+  "sources": [
+    {
+      "title": "AI ups response time when grid goes down (PNNL)",
+      "url": "https://www.pnnl.gov/news-media/ai-ups-response-time-when-grid-goes-down",
+      "kind": "primary"
+    }
+  ]
+}

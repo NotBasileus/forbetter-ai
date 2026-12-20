@@ -1,0 +1,6 @@
+{
+  "id": "pnnl-grid-emergency-control-rl",
+  "name": "PNNL adaptive grid emergency control",
+  "description": "A Pacific Northwest National Laboratory deep reinforcement learning system that recommends real-time countermeasures to grid operators during emergencies.",
+  "status": "active"
+}

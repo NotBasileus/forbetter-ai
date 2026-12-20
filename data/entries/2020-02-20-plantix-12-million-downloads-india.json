@@ -1,0 +1,34 @@
+{
+  "id": "2020-02-20-plantix-12-million-downloads-india",
+  "date": "2020-02-20",
+  "added": "2026-12-20",
+  "title": "Crop diagnosis app reached nearly 12 million downloads, mostly in India: Plantix",
+  "project": "plantix",
+  "category": "food-water",
+  "regions": [
+    "India",
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "research institute"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Use counts and an accuracy figure with no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "PEAT GmbH, the Berlin company that builds Plantix, working with ICRISAT in Hyderabad.",
+  "in_short": "A phone app that diagnoses crop pests, diseases and nutrient problems from a photo had been downloaded nearly 12 million times, mostly by farmers in India, where it works in eight local languages.",
+  "impact": "About 75,000 people used the app daily and nearly 12 million had downloaded it worldwide, most in India. Detection accuracy was 85 percent across a database of 500 diseases focused on groundnuts, rice, wheat, tomato and cotton. Per the CGIAR Platform for Big Data in Agriculture.",
+  "caveats": "The figures come from the app's makers and an ICRISAT partner, and the accuracy figure has no stated test set or comparison. Downloads and daily users show use, not better harvests or lower pesticide use, which were not measured.",
+  "in_detail": "Farmers photograph an affected crop and a machine learning model suggests a diagnosis; users can discuss treatments with other farmers or paid experts. Training needed about 400 images for some short life-cycle diseases and about 5,000 for others.",
+  "sources": [
+    {
+      "title": "Artificial intelligence to track pests and diseases in India (CGIAR Platform for Big Data in Agriculture)",
+      "url": "https://bigdata.cgiar.org/blog-post/artificial-intelligence-to-track-pests-and-diseases-in-india/",
+      "kind": "primary"
+    }
+  ]
+}

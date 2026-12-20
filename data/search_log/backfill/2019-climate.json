@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2019-climate-1",
@@ -32,6 +32,21 @@
    "id": "bf-2019-climate-6",
    "query": "September 2019 machine learning carbon OR emissions monitoring satellite study published results",
    "results": 10
+  },
+  {
+   "id": "bf-2019-climate-7",
+   "query": "June 2019 machine learning climate OR emissions OR deforestation result published",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-climate-8",
+   "query": "2019 AI satellite methane leaks OR illegal mining OR air pollution detection results April May",
+   "results": 16
+  },
+  {
+   "id": "bf-2019-climate-9",
+   "query": "2019 machine learning carbon capture OR cement OR steel emissions cut plant results",
+   "results": 10
   }
  ],
  "items": [
@@ -55,6 +70,17 @@
    "reason": "A 2021 result with no accuracy figures or comparison on the page.",
    "found_by": [
     "bf-2019-climate-4"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Stanford researchers use AI to empower environmental regulators (Stanford Woods Institute)",
+   "url": "https://woods.stanford.edu/news/stanford-researchers-use-ai-empower-environmental-regulators",
+   "date": "2021-04-19",
+   "outcome": "lead",
+   "reason": "April 2021 PNAS brick kiln mapping in Bangladesh; findings on illegal kiln siting, no accuracy figures on the page. For the 2021 lead sweep.",
+   "found_by": [
+    "bf-2019-climate-8"
    ],
    "category": "climate"
   }

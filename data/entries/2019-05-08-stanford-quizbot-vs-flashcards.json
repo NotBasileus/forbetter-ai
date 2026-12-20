@@ -1,0 +1,32 @@
+{
+  "id": "2019-05-08-stanford-quizbot-vs-flashcards",
+  "date": "2019-05-08",
+  "added": "2026-12-20",
+  "title": "Quiz chatbot beat flashcards on recall but took 2.6 times as long: Stanford QuizBot",
+  "project": "stanford-quizbot",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "25% more recall, but study time rose 2.6 times; lower level rated",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Researchers at Stanford University, presenting at the CHI 2019 conference.",
+  "in_short": "Students remembered more facts after studying with a quizzing chatbot than with a flashcard app, but they also spent well over twice as long with it, so it is unclear whether the chatbot taught more efficiently.",
+  "impact": "Among 36 students, those learning with QuizBot correctly recalled over 25% more answers than with a flashcard app, and spent more than 2.6 times as long studying. Both tools used the same algorithm to choose the next item, on science, personal safety and advanced English vocabulary. Per Stanford News.",
+  "caveats": "A small study reported by the team that built the chatbot. The longer study time may explain much of the recall gain, so time is treated as an outcome that got worse. How students were assigned to each tool is not described.",
+  "in_detail": "A comparison study of a conversational quizzing agent against a flashcard app with identical item sequencing. QuizBot accepts paraphrased and near-miss answers and typos, and lets students ask clarifying questions or request hints.",
+  "sources": [
+    {
+      "title": "Stanford News article on the QuizBot study",
+      "url": "https://news.stanford.edu/2019/05/08/learning-chatbot-teaches-beats-flashcards/",
+      "kind": "primary"
+    }
+  ]
+}

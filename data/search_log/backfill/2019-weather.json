@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2019-weather-1",
@@ -41,6 +41,21 @@
   {
    "id": "bf-2019-weather-8",
    "query": "2019 deep learning precipitation nowcasting OR typhoon forecast operational results agency",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-weather-9",
+   "query": "May 2019 machine learning weather OR flood OR hurricane forecast study results",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-weather-10",
+   "query": "April 2019 deep learning tornado OR lightning OR earthquake detection results published",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-weather-11",
+   "query": "Mignan Broccardo \"One neuron versus deep learning in aftershock prediction\" Nature 2019",
    "results": 10
   }
  ],
@@ -99,6 +114,18 @@
    "entry_id": "2019-09-19-google-flood-alerts-800000-india",
    "found_by": [
     "lead"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "One neuron is more informative than a deep neural network for aftershock pattern forecasting (arXiv)",
+   "url": "https://arxiv.org/abs/1904.01983",
+   "date": "2019-04-03",
+   "outcome": "entry",
+   "entry_id": "2019-04-03-aftershock-deep-learning-one-neuron-reanalysis",
+   "found_by": [
+    "lead",
+    "bf-2019-weather-10"
    ],
    "category": "weather"
   }

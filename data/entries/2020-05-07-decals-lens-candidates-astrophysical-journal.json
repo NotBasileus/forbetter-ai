@@ -1,0 +1,34 @@
+{
+  "id": "2020-05-07-decals-lens-candidates-astrophysical-journal",
+  "date": "2020-05-07",
+  "added": "2026-12-20",
+  "title": "Peer review confirmed neural network lens candidates in survey images: DECaLS",
+  "project": "decals-strong-lens-search",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The University of San Francisco, Lawrence Berkeley National Laboratory and partners, with Hubble follow-up time awarded.",
+  "in_short": "The neural network search for gravitational lenses in sky survey images passed peer review, and the team won Hubble telescope time to confirm the most promising candidates.",
+  "impact": "The Astrophysical Journal published the 335 new strong lensing candidates on 7 May 2020, graded 60 A, 105 B and 176 C in Berkeley Lab's account. Hubble observations of some of the best candidates began in late 2019. Per Berkeley Lab.",
+  "caveats": "Berkeley Lab gives no count of candidates confirmed by Hubble. An Australian team using another method found many candidates, and about 40% of their finds were not found by this search, and the reverse; neither method caught everything.",
+  "in_detail": "The network ran on Berkeley Lab's Cori supercomputer, trained on 423 known lenses and 9,451 non-lenses. Only several hundred strong lenses had been confirmed since 1979, which the team cites to show the scale of the new candidate list.",
+  "sources": [
+    {
+      "title": "Seeing the universe through new lenses (Berkeley Lab)",
+      "url": "https://newscenter.lbl.gov/2020/05/14/seeing-the-universe-through-new-lenses/",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2019-06-03-decals-neural-network-335-lens-candidates"
+}

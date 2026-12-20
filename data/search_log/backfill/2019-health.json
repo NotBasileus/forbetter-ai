@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2019-health-1",
@@ -36,6 +36,21 @@
   {
    "id": "bf-2019-health-7",
    "query": "Tomašev \"A clinically applicable approach to continuous prediction of future acute kidney injury\" Nature abstract 55.8%",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-health-8",
+   "query": "April 2019 OR May 2019 AI study results patients hospital deployed diagnosis",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-health-9",
+   "query": "June 2019 deep learning trial OR evaluation published results clinicians",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-health-10",
+   "query": "2019 Moorfields OR diabetic retinopathy AI screening India Thailand prospective results",
    "results": 10
   }
  ],
@@ -127,6 +142,50 @@
    "reason": "A meta-analysis of many separate tools, not a result for one system.",
    "found_by": [
     "bf-2019-health-5"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "A promising step forward for predicting lung cancer (Google)",
+   "url": "https://blog.google/technology/health/lung-cancer-prediction/",
+   "date": "2019-05-20",
+   "outcome": "entry",
+   "entry_id": "2019-05-20-google-lung-ct-cancer-prediction",
+   "found_by": [
+    "lead"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Deep learning versus human graders for classifying diabetic retinopathy severity in a nationwide screening program (npj Digital Medicine)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6550283",
+   "date": "2019-04-10",
+   "outcome": "entry",
+   "entry_id": "2019-04-10-google-thai-retinopathy-graders-comparison",
+   "found_by": [
+    "bf-2019-health-10"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Diagnostic Accuracy of Community-Based Diabetic Retinopathy Screening With an Offline Artificial Intelligence System on a Smartphone (JAMA Ophthalmology)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6692680",
+   "date": "2019-08-08",
+   "outcome": "entry",
+   "entry_id": "2019-08-08-mumbai-offline-smartphone-retinopathy-ai",
+   "found_by": [
+    "bf-2019-health-10"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "An AI system can diagnose childhood diseases better than some doctors (MIT Technology Review)",
+   "url": "https://www.technologyreview.com/the-download/612937/an-ai-system-can-diagnose-childhood-diseases-better-than-some-doctors/",
+   "date": "2019-02",
+   "outcome": "lead",
+   "reason": "February 2019; for the Q1 2019 window.",
+   "found_by": [
+    "bf-2019-health-8"
    ],
    "category": "health"
   }

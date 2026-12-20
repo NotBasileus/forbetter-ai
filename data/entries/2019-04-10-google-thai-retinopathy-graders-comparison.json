@@ -1,0 +1,33 @@
+{
+  "id": "2019-04-10-google-thai-retinopathy-graders-comparison",
+  "date": "2019-04-10",
+  "added": "2026-12-20",
+  "title": "Eye disease AI caught more referable cases than Thai screening graders: Google",
+  "project": "google-thailand-dr-screening",
+  "category": "health",
+  "regions": [
+    "Thailand"
+  ],
+  "org_types": [
+    "company",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Sensitivity 0.97 against 0.74 for graders; specificity 0.96 against 0.98",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google with hospitals and health centres in Thailand's national diabetic retinopathy screening programme.",
+  "in_short": "On past retinal photos from Thailand's national screening programme, Google's system spotted far more people needing referral for diabetic eye disease than the programme's own graders, with slightly more false alarms.",
+  "impact": "Across 25,326 gradable images from 7,517 patients in all 13 health regions, sensitivity for referable retinopathy was 0.97 for the algorithm against 0.74 for human graders, and specificity 0.96 against 0.98. The authors say it cut the false negative rate by 23% at a cost of about 2% more false positives. Per the npj Digital Medicine paper.",
+  "caveats": "A retrospective comparison on past images, not a test in clinics; a later field study found real-world problems with image quality and workflow. The paper was later corrected. Google co-authored and built the system.",
+  "in_detail": "A retrospective reader comparison between the algorithm and the screening programme's human graders on the same images. Agreement on severity (quadratic-weighted kappa) was 0.85 for the algorithm and 0.78 for graders, and the algorithm was also more sensitive for severe disease and diabetic macular oedema.",
+  "sources": [
+    {
+      "title": "Deep learning versus human graders for classifying diabetic retinopathy severity in a nationwide screening program (npj Digital Medicine)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6550283",
+      "kind": "primary"
+    }
+  ]
+}

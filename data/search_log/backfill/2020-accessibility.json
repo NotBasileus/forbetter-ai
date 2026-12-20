@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2020-accessibility-1",
+   "query": "AI accessibility 2020 results late 2020 deaf OR blind OR speech impairment app study users improved captions OR sign language recognition evaluation",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-accessibility-2",
+   "query": "Project Guideline Google Thomas Panek blind runner AI 2020 ran 5K",
+   "results": 19
+  },
+  {
+   "id": "bf-2020-accessibility-3",
+   "query": "2020 AI captioning OR live transcribe OR sound recognition launch results deaf users study October November 2020 accessibility feature evaluation",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "How Project Guideline gave me the freedom to run solo (Google)",
+   "url": "https://blog.google/outreach-initiatives/accessibility/project-guideline/",
+   "date": "2020-11-19",
+   "outcome": "entry",
+   "entry_id": "2020-11-19-google-project-guideline-solo-run",
+   "found_by": [
+    "bf-2020-accessibility-2"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Auto-captions often fall short on Zoom, Facebook and others (Consumer Reports)",
+   "url": "https://www.consumerreports.org/disability-rights/auto-captions-often-fall-short-on-zoom-facebook-and-others-a9742392879",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Independent test of auto-captions with error-rate figures; the page shows no date. Held as a lead.",
+   "found_by": [
+    "bf-2020-accessibility-3"
+   ],
+   "category": "accessibility"
+  }
+ ]
+}

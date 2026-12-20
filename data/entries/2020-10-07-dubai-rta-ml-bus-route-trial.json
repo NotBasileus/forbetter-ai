@@ -1,0 +1,32 @@
+{
+  "id": "2020-10-07-dubai-rta-ml-bus-route-trial",
+  "date": "2020-10-07",
+  "added": "2026-12-20",
+  "title": "Machine learning bus route changes cut wasted time 13.3% in trial: Dubai RTA",
+  "project": "dubai-rta-ml-bus-routes",
+  "category": "cities",
+  "regions": [
+    "United Arab Emirates"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "13.3% less wasted time on routes; efficiency gain under three times",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Dubai's Roads and Transport Authority.",
+  "in_short": "Dubai's transport authority used machine learning on bus card data to rework 10 bus routes in a month-long trial, and reported less time wasted on those routes.",
+  "impact": "In a 30-day trial on 10 bus routes, the authority reports a 13.3% cut in wasted time on the routes. Per Cities Today, republished by The Next Web. The article says up to 150 routes and 2,158 buses could eventually be updated; no wider results are given.",
+  "caveats": "The authority's own figure; the article does not say what wasted time means or what the baseline was. Ridership, fuel and emissions effects were not reported. The original Cities Today article may be slightly earlier than this date.",
+  "in_detail": "Machine learning algorithms analysed Nol smart card taps to show how each stop is used through the day, so planners could change routes, drop little-used stops or add express services. The trial measured one month of operation on the redesigned routes.",
+  "sources": [
+    {
+      "title": "The Next Web report on Dubai's AI bus route planning (from Cities Today)",
+      "url": "https://thenextweb.com/news/til-dubai-uses-ai-to-plan-its-bus-routes-syndication",
+      "kind": "primary"
+    }
+  ]
+}

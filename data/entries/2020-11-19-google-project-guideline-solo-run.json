@@ -1,0 +1,38 @@
+{
+  "id": "2020-11-19-google-project-guideline-solo-run",
+  "date": "2020-11-19",
+  "added": "2026-12-20",
+  "title": "Blind runner ran solo without a guide using on-device AI: Google Project Guideline",
+  "project": "google-project-guideline",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "First unguided outdoor runs in 25 years for one runner",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Google Research with Thomas Panek, chief executive of Guiding Eyes for the Blind.",
+  "in_short": "A blind runner used a phone that follows a painted line and steers him with sounds in his ears to run on his own, without a human guide or guide dog, for the first time in decades. He then ran a 5K alone in New York's Central Park.",
+  "impact": "Panek writes that he ran eight laps of an indoor track, his first unguided mile in decades, then ran solo outdoors in a park after waiting 25 years to do so. Al Jazeera reports he completed a solo 5-kilometre run in Central Park along a taped line, without guides or a guide dog.",
+  "caveats": "One runner's account, written with Google, which built the system; no figures on accuracy or safety are given. It needs a line marked on the ground and was an early research project not available to others. He could already run with human guides or guide dogs, so this is rated as a clear gain in independence, not something he could not do at all.",
+  "in_detail": "On-device machine learning detects a guideline in the phone camera image, and bone-conducting headphones play sounds that grow louder and more dissonant in the ear on the side the runner drifts toward. The project began as a prototype at a Google hackathon in fall 2019.",
+  "sources": [
+    {
+      "title": "How Project Guideline gave me the freedom to run solo (Google)",
+      "url": "https://blog.google/outreach-initiatives/accessibility/project-guideline/",
+      "kind": "primary"
+    },
+    {
+      "title": "Blind runner completes solo 5K guided by AI (Al Jazeera)",
+      "url": "https://www.aljazeera.com/program/newsfeed/2020/11/23/blind-runner-completes-solo-5k-guided-by-ai/",
+      "kind": "independent"
+    }
+  ]
+}

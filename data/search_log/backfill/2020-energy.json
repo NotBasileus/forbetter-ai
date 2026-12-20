@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2020-energy-1",
+   "query": "AI energy 2020 results late 2020 machine learning grid OR wind OR solar OR building HVAC saved energy measured percent utility deployed",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-energy-2",
+   "query": "2020 utility machine learning storm outage prediction OR vegetation management results crews prepositioned restoration faster measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-energy-3",
+   "query": "December 2020 machine learning wind farm OR solar forecasting deployed results improved accuracy percent grid operator",
+   "results": 10
+  }
+ ],
+ "items": []
+}

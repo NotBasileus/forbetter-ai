@@ -1,0 +1,33 @@
+{
+  "id": "2020-11-18-zsl-dja-gunshot-detection",
+  "date": "2020-11-18",
+  "added": "2026-12-20",
+  "title": "Machine learning sifted a month of rainforest audio for gunshots in minutes: ZSL",
+  "project": "zsl-dja-acoustic-gunshot-detection",
+  "category": "nature",
+  "regions": [
+    "Cameroon"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Review time against an unsized estimate of many months",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Zoological Society of London with Google Cloud.",
+  "in_short": "Conservationists used a ready-made AI sound model to search a month of recordings from a Cameroon rainforest reserve for gunshots, and found signs of daytime hunting that past data had missed.",
+  "impact": "Audio from 69 recorders, 267 days of continuous sound, was classified in under 15 minutes, returning 1,746 high-confidence gunshot detections that took about 2.5 hours to check by hand. Three unique gunshots were confirmed, at three locations and times, showing hunting during the day as well as at night. Per Google Cloud's account.",
+  "caveats": "Told by Google, whose tools were used, with ZSL. Checking 1,746 detections yielded three unique gunshots; the page does not say how many detections were false alarms or give an accuracy figure. The manual alternative is described only as many months, so the time saving is not sized. No enforcement action is reported.",
+  "in_detail": "The pre-trained YAMNet audio event model, which recognises 521 sound classes, was run over recordings stored in the cloud, with results loaded to BigQuery and checked in a notebook by listening to clips and viewing spectrograms. The recorders covered the northern sector of the Dja Faunal Reserve for one month.",
+  "sources": [
+    {
+      "title": "How ZSL uses Google Cloud to analyse acoustic data (Google Cloud)",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-zsl-uses-google-cloud-to-analyse-acoustic-data",
+      "kind": "primary"
+    }
+  ]
+}

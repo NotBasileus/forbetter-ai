@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2020-food-water-1",
+   "query": "2020 AI crop disease OR irrigation farmers field trial results yield increase percent October November",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-food-water-2",
+   "query": "2020 AI water leak detection utility OR food waste OR fisheries results reduced percent November December 2020",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-food-water-3",
+   "query": "Jimenez Cock Global Food Security maize Córdoba Colombia machine learning yields 3.5 to 6 tons FENALCE CIAT",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Artificial intelligence and farmer knowledge boost smallholder maize yields (Farms.com)",
+   "url": "https://www.farms.com/news/artificial-intelligence-and-farmer-knowledge-boost-smallholder-maize-yields-150520.aspx",
+   "date": "2019-10-15",
+   "outcome": "lead",
+   "reason": "CIAT machine-learning guidance for Colombian maize; ScienceDaily dates it 2019-10-15, so it belongs to the 2019 backfill.",
+   "found_by": [
+    "bf-2020-food-water-1",
+    "bf-2020-food-water-3"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Sense Analytics waterworks leak detection (University of Copenhagen news)",
+   "url": "https://science.ku.dk/english/press/news/2020/billions-of-liters-pouring-from-waterworks-pipes--new-invention-uses-ai-to-solve-the-problem",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "No measured result: no detection rate or leaks found, only that it runs at one utility.",
+   "found_by": [
+    "bf-2020-food-water-2"
+   ],
+   "category": "food-water"
+  }
+ ]
+}

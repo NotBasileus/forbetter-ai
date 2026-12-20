@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2020-health-1",
+   "query": "AI study results October OR November OR December 2020 deep learning patients hospital trial published detection improved",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-2",
+   "query": "DeepCOVID-XR preprint medRxiv OR arXiv 2020 Wehbe Katsaggelos",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-3",
+   "query": "2020 AI deployed hospital results November December 2020 machine learning reduced time OR deaths OR missed diagnoses real-world rollout",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-4",
+   "query": "FDA clearance OR CE mark AI 2020 fourth quarter study results radiology OR pathology OR stroke clinicians faster accuracy October 2020",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "DeepCOVID-XR (Radiology, PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7993244",
+   "date": "2020-11-24",
+   "outcome": "entry",
+   "entry_id": "2020-11-24-northwestern-deepcovid-xr",
+   "found_by": [
+    "bf-2020-health-1",
+    "bf-2020-health-2"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Real-time in-hospital alerts associated with lower mortality (Kaiser Permanente Division of Research)",
+   "url": "https://divisionofresearch.kaiserpermanente.org/blog/2020/11/11/real-time-in-hospital-alerts/",
+   "date": "2020-11-11",
+   "outcome": "entry",
+   "entry_id": "2020-11-11-kaiser-advance-alert-monitor-nejm",
+   "found_by": [
+    "bf-2020-health-3"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI tool cuts unexpected deaths in hospital by 26% (CBC)",
+   "url": "https://www.cbc.ca/1.7322671",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "CHARTwatch is already on the site.",
+   "found_by": [
+    "bf-2020-health-3"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "RapidAI gets FDA clearance for stroke imaging AI (AuntMinnie)",
+   "url": "https://auntminnie.com/clinical-news/ct/article/15626252/rapidai-gets-fda-clearance-for-stroke-imaging-ai",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Clearance notice; snippet shows no reported result. Not opened.",
+   "found_by": [
+    "bf-2020-health-4"
+   ],
+   "category": "health"
+  }
+ ]
+}

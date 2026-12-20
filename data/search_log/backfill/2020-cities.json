@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2020-cities-1",
+   "query": "city AI 2020 results late 2020 traffic signals OR transit OR road maintenance machine learning pilot reduced delays OR crashes percent",
+   "results": 16
+  },
+  {
+   "id": "bf-2020-cities-2",
+   "query": "2020 city government machine learning results lead pipes OR building inspections OR rat OR potholes found percent hit rate Flint OR Chicago OR New York late 2020",
+   "results": 20
+  },
+  {
+   "id": "bf-2020-cities-3",
+   "query": "\"2020\" AI transit OR bus OR parking OR waste collection city results announced reduced percent machine learning December 2020 pilot evaluation",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Adaptive signal control at Maine's busiest intersection was estimated to reduce intersection delays by 20 percent (USDOT ITS)",
+   "url": "https://www.itskrs.its.dot.gov/2020-b01454",
+   "date": "2019-03-18",
+   "outcome": "skipped",
+   "reason": "The delay figures are modeled estimates, not measured.",
+   "found_by": [
+    "bf-2020-cities-1"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "AI-based traffic management pilot near Las Vegas contributed to a 17 percent reduction in primary crashes (USDOT ITS)",
+   "url": "https://www.itskrs.its.dot.gov/node/209172",
+   "date": "2019-10-18",
+   "outcome": "lead",
+   "reason": "Waycare result first reported in October 2019 per this summary; held for the 2019 backfill with the related lead.",
+   "found_by": [
+    "bf-2020-cities-1"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "How a feel-good AI story went wrong in Flint (Route Fifty, from The Atlantic)",
+   "url": "https://www.route-fifty.com/health-human-services/2019/01/artificial-intelligence-lead-flint/153911/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Flint lead-pipe prediction (University of Michigan), from a 2017 arXiv paper to a 2019 setback; held for the 2017 to 2019 backfill. Not opened.",
+   "found_by": [
+    "bf-2020-cities-2"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Lead poisoning risk (Carnegie Mellon University)",
+   "url": "https://www.cmu.edu/news/stories/archives/2020/september/lead-poisoning-risk.html",
+   "date": null,
+   "outcome": "lead",
+   "reason": "September 2020 item; held for the Q3 2020 window. Not opened.",
+   "found_by": [
+    "bf-2020-cities-2"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "The Next Web report on Dubai's AI bus route planning (from Cities Today)",
+   "url": "https://thenextweb.com/news/til-dubai-uses-ai-to-plan-its-bus-routes-syndication",
+   "date": "2020-10-07",
+   "outcome": "entry",
+   "entry_id": "2020-10-07-dubai-rta-ml-bus-route-trial",
+   "found_by": [
+    "bf-2020-cities-3"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "A curb management app in Washington, DC reduced double parking by 64 percent (USDOT ITS)",
+   "url": "https://www.itskrs.its.dot.gov/node/209178",
+   "date": "2019-11-14",
+   "outcome": "skipped",
+   "reason": "No AI named; a reservation app.",
+   "found_by": [
+    "bf-2020-cities-3"
+   ],
+   "category": "cities"
+  }
+ ]
+}

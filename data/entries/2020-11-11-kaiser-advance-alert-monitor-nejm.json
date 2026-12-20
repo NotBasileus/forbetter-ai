@@ -1,0 +1,32 @@
+{
+  "id": "2020-11-11-kaiser-advance-alert-monitor-nejm",
+  "date": "2020-11-11",
+  "added": "2026-12-20",
+  "title": "Deterioration alerts and nurse follow-up linked to fewer deaths: Kaiser Permanente",
+  "project": "kaiser-advance-alert-monitor",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital"
+  ],
+  "maturity": "at-scale",
+  "significance": "moderate",
+  "significance_reason": "30-day deaths 15.8% against 20.4% in comparison patients",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Kaiser Permanente Northern California and its Division of Research.",
+  "in_short": "Across 21 hospitals in California, a program that uses a prediction model to warn of patients likely to worsen, with nurses checking each alert, was followed by fewer deaths among the patients it flagged.",
+  "impact": "Among patients who reached the alert threshold, 30-day mortality was 15.8% in the intervention group against 20.4% in comparison patients who would have triggered an alert, which Kaiser reports as a 16% lower mortality rate after adjustment. The study covered 15,487 intervention and 28,462 comparison patients. Per Kaiser Permanente's summary of the New England Journal of Medicine paper.",
+  "caveats": "Not randomized: the comparison comes from a staggered rollout. Kaiser says the gains came from the combined program of model, remote nurse review and new clinical workflows, so the model's own share is unknown. The NEJM paper itself was not opened; figures come from Kaiser's research division.",
+  "in_detail": "The Advance Alert Monitor was deployed in stages at all 21 Kaiser Permanente Northern California hospitals between August 2016 and February 2019. Trained nurses reviewed alerts off-site before contacting bedside teams. Outcomes for patients reaching the threshold were compared with patients who would have triggered an alert had the system been active.",
+  "sources": [
+    {
+      "title": "Real-time in-hospital alerts associated with lower mortality (Kaiser Permanente Division of Research)",
+      "url": "https://divisionofresearch.kaiserpermanente.org/blog/2020/11/11/real-time-in-hospital-alerts/",
+      "kind": "primary"
+    }
+  ]
+}

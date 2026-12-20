@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2020-science-1",
+   "query": "machine learning scientific discovery October November December 2020 AI found new results published Nature astronomy OR materials OR physics",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-science-2",
+   "query": "\"neural network\" discovered \"new\" astronomers 2020 machine learning found hundreds candidates paper November 2020 OR December 2020",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-science-3",
+   "query": "machine learning materials discovery 2020 experimentally confirmed new compound OR catalyst OR alloy found by AI university news late 2020",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Warwick press release on fifty new planets",
+   "url": "https://warwick.ac.uk/newsandevents/pressreleases/fifty_new_planets/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Held as a lead for the Q3 2020 window.",
+   "found_by": [
+    "bf-2020-science-2"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "NIST AI system discovers new material (NIST)",
+   "url": "https://www.nist.gov/news-events/news/2020/11/nist-ai-system-discovers-new-material",
+   "date": "2020-11-24",
+   "outcome": "entry",
+   "entry_id": "2020-11-24-nist-cameo-phase-change-material",
+   "found_by": [
+    "bf-2020-science-3"
+   ],
+   "category": "science"
+  }
+ ]
+}

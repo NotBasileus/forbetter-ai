@@ -1,0 +1,32 @@
+{
+  "id": "2022-04-19-copenhagen-ai-mammography-protocol-simulation",
+  "date": "2022-04-19",
+  "added": "2026-12-20",
+  "title": "AI triage of past mammograms cut reading workload 62.6% at similar sensitivity: Copenhagen",
+  "project": "capital-region-denmark-ai-breast-screening",
+  "category": "health",
+  "regions": [
+    "Denmark"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Workload cut to about 37% of reads; efficiency under three times",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers led by the University of Copenhagen, published in Radiology.",
+  "in_short": "In a simulation on past screening mammograms from Denmark, letting AI clear the lowest-risk exams would have cut radiologists' reading by more than half. It caught about as many cancers, with fewer false alarms.",
+  "impact": "Per Radiology Business, on more than 114,000 past screening mammograms, the AI protocol cut radiologist workload 62.6%. Sensitivity was 69.7% against 70.8% for radiologists, specificity 98.6% against 98.1%, and false positives fell 25.1%.",
+  "caveats": "A retrospective simulation, not live screening. The AI product is not named on the page. Workload saved is staff time; whether it changed women's care was not measured here.",
+  "in_detail": "The AI scored each exam for malignancy risk from 0 to 10. In the simulated protocol, exams scoring below 5 skipped radiologist reading and the most suspicious were recalled; results were also checked across breast density categories. The comparison is with the programme's actual radiologist reads on the same exams.",
+  "sources": [
+    {
+      "title": "AI-based mammo screening protocol reduces radiologist workload by 62% (Radiology Business)",
+      "url": "https://radiologybusiness.com/topics/artificial-intelligence/ai-based-mammo-screening-protocol-reduces-radiologist-workload-62",
+      "kind": "independent"
+    }
+  ]
+}

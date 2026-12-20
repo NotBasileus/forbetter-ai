@@ -1,0 +1,33 @@
+{
+  "id": "2022-03-01-epri-enerbrain-hvac-pilot",
+  "date": "2022-03-01",
+  "added": "2026-12-20",
+  "title": "AI heat pump control saved over 20% of HVAC energy in EPRI test rooms: Enerbrain",
+  "project": "enerbrain-epri-hvac",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "research institute",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Over 20% HVAC energy saved; efficiency under three times",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "EPRI, with Duke Energy and Southern California Edison, testing technology from Enerbrain.",
+  "in_short": "Reinforcement learning software controlled the heat pumps in four rooms at a research institute's offices. It used noticeably less heating and cooling energy while keeping temperature and humidity in range.",
+  "impact": "On EPRI's Incubatenergy Labs pilot report, HVAC energy savings of more than 20% were recorded against the existing control and setpoints, above the project's 9% success threshold. In a demand response test on one unit, precooling with cheaper energy cut energy costs by about 50%.",
+  "caveats": "Four unoccupied, windowless electrical rooms, not working offices. The report says the pilot was not designed to verify guaranteed savings, and it gives no baseline period. The report is dated by month only, so the result may be earlier than the date shown.",
+  "in_detail": "Networked sensors fed cloud-hosted reinforcement learning software that adjusted existing Daikin heat pumps at EPRI's Charlotte headquarters, standing in for small commercial buildings without building automation. Savings were framed against the IPMVP measurement protocol.",
+  "sources": [
+    {
+      "title": "Intelligent energy monitoring and control for commercial space conditioning, Incubatenergy Labs 2021 pilot project report (EPRI)",
+      "url": "https://restservice.epri.com/publicdownload/000000003002023025/0/Product",
+      "kind": "primary"
+    }
+  ]
+}

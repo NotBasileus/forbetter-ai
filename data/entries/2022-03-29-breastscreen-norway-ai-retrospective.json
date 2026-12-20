@@ -1,0 +1,32 @@
+{
+  "id": "2022-03-29-breastscreen-norway-ai-retrospective",
+  "date": "2022-03-29",
+  "added": "2026-12-20",
+  "title": "AI gave its top risk score to 87.6% of screen-found breast cancers: BreastScreen Norway",
+  "project": "breastscreen-norway-ai",
+  "category": "health",
+  "regions": [
+    "Norway"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Detection shares with no direct accuracy comparison to radiologists",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The Cancer Registry of Norway with four BreastScreen Norway facilities, published in Radiology.",
+  "in_short": "Researchers ran a commercial AI system over past mammograms from Norway's screening programme. It gave its highest risk score to most cancers that radiologists had found, and to almost half of cancers that appeared between screens.",
+  "impact": "Per RSNA News, across 122,969 past exams from more than 47,000 women, the AI gave its top score of 10 to 87.6% of 752 screen-detected cancers and 44.9% of 205 interval cancers. At a threshold matching radiologists' average positive rate, it missed under 20% of screen-detected cancers.",
+  "caveats": "Past exams only; no live use. The AI product is not named on the page. No workload, false positive or sensitivity figures are given there, so the rating rests on detection shares.",
+  "in_detail": "The retrospective study compared AI scores with the outcomes of routine independent double reading in a population-based programme. Interval cancers are those diagnosed between screening rounds.",
+  "sources": [
+    {
+      "title": "AI shows potential in breast cancer screening programs (RSNA News)",
+      "url": "https://www.rsna.org/news/2022/march/ai-potential-in-breast-screening",
+      "kind": "independent"
+    }
+  ]
+}

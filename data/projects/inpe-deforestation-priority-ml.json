@@ -1,0 +1,6 @@
+{
+  "id": "inpe-deforestation-priority-ml",
+  "name": "INPE machine learning deforestation priority map",
+  "description": "A random forest model from Brazil's National Institute for Space Research (INPE) and partners that ranks areas of the Brazilian Amazon by expected deforestation the next year.",
+  "status": "active"
+}

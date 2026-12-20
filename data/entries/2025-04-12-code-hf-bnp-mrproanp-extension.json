@@ -1,0 +1,33 @@
+{
+  "id": "2025-04-12-code-hf-bnp-mrproanp-extension",
+  "date": "2025-04-12",
+  "added": "2026-12-20",
+  "title": "Heart failure AI tool extended to two more blood tests with fewer missed cases: CoDE-HF",
+  "project": "code-hf",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "NPV 98.5% against 93.6% for the BNP guideline threshold",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers led by the University of Edinburgh with collaborators in 12 countries, published in the European Heart Journal: Acute Cardiovascular Care.",
+  "in_short": "The machine learning heart failure tool was rebuilt for two other common heart blood tests. On past records, it again ruled out heart failure more reliably than the standard cut-offs.",
+  "impact": "On the journal paper, with BNP, CoDE-HF ruled out 30% of patients without previous heart failure at an NPV of 98.5%, against 93.6% for the 100 pg/mL guideline threshold. With MR-proANP it ruled out 48% at an NPV of 98.5%, against 95.6% for the threshold.",
+  "caveats": "Past records from 14 studies, not a prospective test; the authors call for prospective validation. Tool figures are for patients without previous heart failure. Built and tested by the same team.",
+  "in_detail": "The team pooled 8,493 patients with BNP and 3,899 with MR-proANP results and developed versions of CoDE-HF using internal-external cross-validation. The paper reports that machine learning improved diagnosis with all three natriuretic peptides.",
+  "sources": [
+    {
+      "title": "Machine learning to optimize use of natriuretic peptides in the diagnosis of acute heart failure (EHJ Acute Cardiovascular Care, PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12342151/",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2022-06-13-code-hf-heart-failure-bmj"
+}

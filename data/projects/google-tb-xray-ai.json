@@ -1,0 +1,6 @@
+{
+  "id": "google-tb-xray-ai",
+  "name": "Google chest X-ray TB detection",
+  "description": "A deep learning system from Google Health that reads chest X-rays for active pulmonary tuberculosis.",
+  "status": "active"
+}

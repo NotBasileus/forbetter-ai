@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-food-water-1",
@@ -31,6 +31,21 @@
   {
    "id": "bf-2022-food-water-6",
    "query": "AI food waste OR food security 2022 results machine learning deployment measured reduction",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-food-water-7",
+   "query": "AI farming OR food 2022 results spring machine learning farmers app yields OR water saved field study April 2022",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-food-water-8",
+   "query": "AI predictive maintenance water main breaks OR leak detection utility 2022 results reduced",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-food-water-9",
+   "query": "AI crop disease app farmers India OR Africa 2022 study yield income results",
    "results": 10
   }
  ],
@@ -241,6 +256,72 @@
    "reason": "Logged by an earlier backfill run.",
    "found_by": [
     "bf-2022-food-water-6"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "How The Yield is using data and AI to help feed the world (Microsoft)",
+   "url": "https://news.microsoft.com/en-au/features/how-the-yield-is-using-data-and-ai-to-help-feed-the-world/",
+   "date": "2022-05-05",
+   "outcome": "entry",
+   "entry_id": "2022-05-05-the-yield-digital-playbooks",
+   "found_by": [
+    "bf-2022-food-water-7"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Does AI hold the key to a new green revolution? (PBS NOVA)",
+   "url": "https://www.pbs.org/wgbh/nova/article/does-ai-hold-key-to-new-green-revolution-in-agriculture/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Feature article.",
+   "found_by": [
+    "bf-2022-food-water-7"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Farmers use predictive analytics to optimize irrigation (Dell)",
+   "url": "https://www.dell.com/da-dk/perspectives/farmers-use-predictive-analytics-to-optimize-irrigation-amidst-climate-change/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; vendor story, check for figures.",
+   "found_by": [
+    "bf-2022-food-water-7"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "AI on the cob (The Batch)",
+   "url": "https://www.deeplearning.ai/the-batch/ai-on-the-cob",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Logged in Q3; a newsletter item, not opened.",
+   "found_by": [
+    "bf-2022-food-water-7"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Technology from Startup VODA.ai Reduces Water Loss Due to Pipe Failures (Esri)",
+   "url": "https://www.esri.com/about/newsroom/?p=378551",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "No date on the page, and the accuracy claim has no figures behind it.",
+   "found_by": [
+    "bf-2022-food-water-8"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Detecting and managing crop pests and diseases with AI: Insights from Plantix (GSMA)",
+   "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/detecting-and-managing-crop-pests-and-diseases-with-ai-insights-from-plantix/",
+   "date": "2025-02-07",
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-food-water-9"
    ],
    "category": "food-water"
   }

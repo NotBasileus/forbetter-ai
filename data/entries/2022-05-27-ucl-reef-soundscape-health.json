@@ -1,0 +1,38 @@
+{
+  "id": "2022-05-27-ucl-reef-soundscape-health",
+  "date": "2022-05-27",
+  "added": "2026-12-20",
+  "title": "AI judged coral reef health from sound 92% of the time in Indonesia: UCL",
+  "project": "ucl-reef-soundscape-ml",
+  "category": "nature",
+  "regions": [
+    "Indonesia"
+  ],
+  "org_types": [
+    "university",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy given with no comparison to manual or visual surveys",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "UCL with the University of Exeter, Lancaster University and the Zoological Society of London.",
+  "in_short": "A computer model learned to tell healthy from damaged coral reefs by listening to underwater recordings. Researchers used it to check reef restoration sites in Indonesia, where older restored sites mostly sounded healthy.",
+  "impact": "Per UCL's announcement of the Ecological Indicators paper, the algorithm classified reef health correctly 92% of the time. Mongabay reports that most recordings from two restoration sites set up more than two years earlier were classed as healthy, while most from a newly restored site were classed as degraded.",
+  "caveats": "No comparison with expert listening or visual surveys is given, so it is rated minor. Recordings come from one restoration project in Sulawesi; the paper itself was not opened, and its figures come from the university's news story. The work was by the research team itself.",
+  "in_detail": "The model was trained on soundscape recordings from healthy and degraded reefs at the Mars Coral Reef Restoration Project in the Sangkarang Archipelago, then applied to new recordings to classify each site. It builds on earlier soundscape work by the same group in the Journal of Applied Ecology.",
+  "sources": [
+    {
+      "title": "AI learns coral reef song (UCL News)",
+      "url": "https://www.ucl.ac.uk/news/2022/may/ai-learns-coral-reef-song",
+      "kind": "primary"
+    },
+    {
+      "title": "Scientists develop AI that can listen to the pulse of a reef being restored (Mongabay)",
+      "url": "https://news.mongabay.com/2022/08/scientists-develop-ai-that-can-listen-to-the-pulse-of-a-reef-being-restored/",
+      "kind": "independent"
+    }
+  ]
+}

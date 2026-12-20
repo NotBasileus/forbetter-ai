@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-science-1",
@@ -46,6 +46,21 @@
   {
    "id": "bf-2022-science-9",
    "query": "AI astronomy OR particle physics 2022 results machine learning discovered OR detected summer 2022 telescope data",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-science-10",
+   "query": "machine learning protein OR materials OR mathematics discovery 2022 Nature paper new result found",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-science-11",
+   "query": "AI astronomy OR particle physics discovery May 2022 neural network found new",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-science-12",
+   "query": "machine learning materials discovery OR chemistry robot 2022 found new catalyst OR compound experimentally confirmed",
    "results": 10
   }
  ],
@@ -245,6 +260,61 @@
    "reason": "AnomalyMatch is already on the site.",
    "found_by": [
     "bf-2022-science-9"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "AI reveals unsuspected math underlying search for exoplanets (UC Berkeley)",
+   "url": "http://news.berkeley.edu/2022/05/24/ai-reveals-unsuspected-math-underlying-search-for-exoplanets/",
+   "date": "2022-05-24",
+   "outcome": "entry",
+   "entry_id": "2022-05-24-ml-microlensing-degeneracy-theory",
+   "found_by": [
+    "lead"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "AI reveals unsuspected math underlying search for exoplanets (UC Berkeley)",
+   "url": "https://news.berkeley.edu/2022/05/24/ai-reveals-unsuspected-math-underlying-search-for-exoplanets/",
+   "date": "2022-05-24",
+   "outcome": "on-site",
+   "reason": "Already on the site from this run.",
+   "found_by": [
+    "bf-2022-science-11"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Machine learning could help reveal undiscovered particles within data from the Large Hadron Collider (Argonne)",
+   "url": "https://www.anl.gov/article/machine-learning-could-help-reveal-undiscovered-particles-within-data-from-the-large-hadron-collider",
+   "date": "2024-04-15",
+   "outcome": "skipped",
+   "reason": "A search with no new finding; outside this window and no result in a category.",
+   "found_by": [
+    "bf-2022-science-11"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Advancing mathematics by guiding human intuition with AI (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34853458/",
+   "date": "2021-12-01",
+   "outcome": "lead",
+   "reason": "December 2021 result, held as a lead for the 2021 backfill.",
+   "found_by": [
+    "bf-2022-science-10"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "AI robot tests, predicts and even discovers reactions that are new to chemistry (Chemistry World)",
+   "url": "https://chemistryworld.com/3009276.article",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Page gives no date, paper or institutions to check the result against.",
+   "found_by": [
+    "bf-2022-science-12"
    ],
    "category": "science"
   }

@@ -1,0 +1,6 @@
+{
+  "id": "deltares-hybrid-seasonal-hydro-ml",
+  "name": "Deltares hybrid seasonal water forecasts",
+  "description": "A research framework from Utrecht University, Deltares and Rijkswaterstaat that feeds seasonal weather forecasts into machine learning models to forecast Dutch river discharge and water levels.",
+  "status": "active"
+}

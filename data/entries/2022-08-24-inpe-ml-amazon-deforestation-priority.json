@@ -1,0 +1,33 @@
+{
+  "id": "2022-08-24-inpe-ml-amazon-deforestation-priority",
+  "date": "2022-08-24",
+  "added": "2026-12-20",
+  "title": "ML priority map held 66% of Amazon clearing against 37% for 11 municipalities: INPE",
+  "project": "inpe-deforestation-priority-ml",
+  "category": "nature",
+  "regions": [
+    "Brazil"
+  ],
+  "org_types": [
+    "research institute",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Captures 66% of deforestation against 37% for 11 municipalities",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at Brazil's National Institute for Space Research (INPE) and US universities, published in Conservation Letters.",
+  "in_short": "A machine learning model picked out the parts of the Brazilian Amazon most likely to be cleared the next year. On past data, its high-priority areas held far more of the actual clearing than a comparison set of 11 municipalities, while covering less land.",
+  "impact": "Per Phys.org's report of the Conservation Letters study, the model's high-priority cells covered 414,603 square kilometres and held 66% of average annual deforestation in 2019 to 2021. The 11 priority municipalities covered 574,724 square kilometres and held 37%.",
+  "caveats": "A research model tested on past data, not a measured fall in deforestation. The release gives no accuracy figures beyond these shares. The paper appeared in June 2022 by month only, so the result may be earlier than the date shown.",
+  "in_detail": "A random forest model used prior deforestation, distance to cleared areas, roads and waterways, protected status and active fires to rank 25 km grid cells into high, medium and low priority at the 90th and 70th percentiles. The comparison is with 11 municipalities in Pará, Amazonas, Mato Grosso and Rondônia.",
+  "sources": [
+    {
+      "title": "Coverage of the INPE AI deforestation priority areas study (Phys.org)",
+      "url": "https://phys.org/news/2022-08-ai-priority-areas-action-combat.pdf",
+      "kind": "independent"
+    }
+  ]
+}

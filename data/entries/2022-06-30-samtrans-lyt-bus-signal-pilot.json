@@ -1,0 +1,44 @@
+{
+  "id": "2022-06-30-samtrans-lyt-bus-signal-pilot",
+  "date": "2022-06-30",
+  "added": "2026-12-20",
+  "title": "AI bus signal priority cut intersection delays in East Palo Alto pilot: SamTrans and LYT",
+  "project": "samtrans-lyt-signal-priority",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Delays cut 19% to 45%; baseline not stated",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Sustainable Silicon Valley with the company LYT, for the City/County Association of Governments of San Mateo County and SamTrans.",
+  "in_short": "A bus agency in California tested software that predicts when buses will reach traffic lights and asks the lights to stay green. Buses waited less at intersections on the route tested.",
+  "impact": "On the iTSP final report, average intersection delay fell from 88.46 to 48.46 seconds northbound (45.22%) and from 37.43 to 30.31 seconds southbound (19.02%). Bus travel time fell about 18% northbound and 7% southbound, and the share of buses getting a green light rose from 46.00% to 56.30% northbound.",
+  "caveats": "Reported by the project team, which included the vendor. Four intersections on one route over four months; the report does not say clearly how the baseline period was chosen. Effects on riders' trips or ridership were not reported.",
+  "in_detail": "LYT's system uses machine learning on bus location data to predict arrivals at signals and sends priority requests over the existing network. The pilot ran on four intersections of University Avenue in East Palo Alto on SamTrans Route 281 from November 2021 to February 2022. The report found the travel time gain statistically significant.",
+  "sources": [
+    {
+      "title": "Intelligent Transit Signal Priority (iTSP) final report (Sustainable Silicon Valley for C/CAG)",
+      "url": "https://ccag.ca.gov/wp-content/uploads/2022/08/Final-Report.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "SamTrans completes transit signal prioritization pilot project in East Palo Alto (Mass Transit)",
+      "url": "https://www.masstransitmag.com/technology/miscellaneous/press-release/21278703/san-mateo-county-transit-district-samtrans-samtrans-completes-transit-signal-prioritization-pilot-project-in-east-palo-alto",
+      "kind": "primary"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-20",
+      "note": "Date moved from 2022-08-25 to 2022-06-30, and the id from 2022-08-25-samtrans-lyt-bus-signal-pilot: the pilot's final report, dated 30 June 2022, was public before the SamTrans release and is now the primary source, with baseline figures added. Ratings unchanged."
+    }
+  ]
+}

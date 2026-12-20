@@ -1,0 +1,41 @@
+{
+  "id": "2024-10-17-skai-unosat-damage-assessment-tests",
+  "date": "2024-10-17",
+  "added": "2026-12-20",
+  "title": "AI helped UN analysts map disaster damage about 6 times faster: SKAI with UNOSAT",
+  "project": "skai-unosat-damage-assessment",
+  "category": "weather",
+  "regions": [
+    "Syria",
+    "Morocco",
+    "Rwanda",
+    "Libya",
+    "Tunisia",
+    "Philippines",
+    "Caribbean",
+    "Tonga",
+    "Bangladesh"
+  ],
+  "org_types": [
+    "intergovernmental",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Time to first findings cut about sixfold versus manual assessment",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "UN Global Pulse and the UN Satellite Centre (UNOSAT), with Google Research, in the DISHA coalition.",
+  "in_short": "After nine disasters, AI models helped UN analysts map damaged buildings from satellite images. They covered far more ground and reached first findings in under a day, much faster than fully manual work.",
+  "impact": "Per UN Global Pulse, averaged over nine emergencies and compared with fully manual UNOSAT assessments, the area analysed grew about 7 times and the time to first directional findings fell about 6 times, to under a day. Building-level accuracy reached 0.75 or more when training samples were large and balanced.",
+  "caveats": "Figures come from the UN bodies and Google, who built and ran the work, for a first version described as tests. No accuracy figure for manual work is given. The best models need at least 500 labelled examples per class. The piece first appeared on the DISHA blog, so the result may be earlier than this date. Rated on time saved, an efficiency gain; whether faster maps changed aid delivery is not shown.",
+  "in_detail": "Open Buildings outlines structures, SKAI Zero-Shot gives damage heatmaps to prioritise areas, and SKAI Fine-Tuned classifies damage after training on analyst labels from the same event. Analysts review and correct the outputs before release. Events included the 2023 Syria and Morocco earthquakes, the 2022 Tonga eruption and cyclone Beryl in 2024.",
+  "sources": [
+    {
+      "title": "Google Research and UNOSAT damage assessment results (UN Global Pulse)",
+      "url": "https://www.unglobalpulse.org/ai-from-google-research-and-un-boosts-humanitarian-disaster-response-wider-coverage-faster-damage-assessments",
+      "kind": "primary"
+    }
+  ]
+}

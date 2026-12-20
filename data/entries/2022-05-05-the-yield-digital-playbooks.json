@@ -1,0 +1,32 @@
+{
+  "id": "2022-05-05-the-yield-digital-playbooks",
+  "date": "2022-05-05",
+  "added": "2026-12-20",
+  "title": "AI microclimate advice cut farm water needs 57%, company says: The Yield",
+  "project": "the-yield-digital-playbooks",
+  "category": "food-water",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Water use for the same crops cut 57%; efficiency under three times",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The Yield, an Australian agtech company, as reported by Microsoft.",
+  "in_short": "An Australian company uses AI on sensor and weather data to advise growers when to water, spray and harvest. It reports that growers following its advice needed much less water than when using standard weather models.",
+  "impact": "Per Microsoft's article, compared with advice from traditional gridded weather models, The Yield's Digital Playbooks gave a 57% reduction in water requirements, 47% more safe spray windows, 150% more accurate identification of extreme weather and a 20% improvement in harvest forecasts.",
+  "caveats": "Company figures with no stated trial period, sample size or method. It is not clear whether the water figure was measured on farms or calculated. Effects on yields or farm income were not reported.",
+  "in_detail": "The system builds microclimate predictions for each farm from on-site sensors and weather stations using the company's algorithms, then turns them into recommendations for irrigation, spraying, nutrition, harvest and extreme weather.",
+  "sources": [
+    {
+      "title": "How The Yield is using data and AI to help feed the world (Microsoft News Centre Australia)",
+      "url": "https://news.microsoft.com/en-au/features/how-the-yield-is-using-data-and-ai-to-help-feed-the-world/",
+      "kind": "primary"
+    }
+  ]
+}

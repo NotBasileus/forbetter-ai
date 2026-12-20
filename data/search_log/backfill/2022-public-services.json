@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-public-services-1",
@@ -32,6 +32,21 @@
    "id": "bf-2022-public-services-6",
    "query": "machine learning courts OR legal aid OR immigration OR social services 2022 results evaluation time saved caseworkers",
    "results": 10
+  },
+  {
+   "id": "bf-2022-public-services-7",
+   "query": "AI government OR public services 2022 April May June machine learning results evaluation benefits applications processed OR backlog",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-public-services-8",
+   "query": "AI chatbot government services OR benefits processing 2022 results reduced backlog wait times",
+   "results": 16
+  },
+  {
+   "id": "bf-2022-public-services-9",
+   "query": "AI tax fraud OR benefits fraud detection agency 2022 audit report results recovered",
+   "results": 13
   }
  ],
  "items": [
@@ -208,6 +223,50 @@
    "reason": "Already on the site.",
    "found_by": [
     "bf-2022-public-services-6"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "AI for adjudication: the Social Security Administration and AI governance (Oxford Handbook, via Stanford)",
+   "url": "https://dho.stanford.edu/wp-content/uploads/SSA_Oxford.pdf",
+   "date": "2022-04-20",
+   "outcome": "lead",
+   "reason": "Read: no figures for SSA's Insight tool; internal studies cited without numbers. Look for SSA or ACUS evaluations with figures.",
+   "found_by": [
+    "bf-2022-public-services-7"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "How AI/ML tools help state and local governments (Nextgov sponsored)",
+   "url": "https://www.nextgov.com/sponsors/2022/09/how-aiml-tools-help-state-and-local-governments-improve-citizen-experience-claims-management/377206/?oref=ng-next-story",
+   "date": "2022-09",
+   "outcome": "skipped",
+   "reason": "Sponsored content.",
+   "found_by": [
+    "bf-2022-public-services-7"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Benefits of AI in government (BCG)",
+   "url": "https://www.bcg.com/publications/2025/benefits-of-ai-in-government",
+   "date": "2025",
+   "outcome": "skipped",
+   "reason": "Consultancy overview; logged in Q4.",
+   "found_by": [
+    "bf-2022-public-services-7"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Bureau of Special Investigations identifies over $135 million in public benefit fraud in FY22 (Mass.gov)",
+   "url": "https://www.mass.gov/news/bureau-of-special-investigations-identifies-over-135-million-in-public-benefit-fraud-in-fy22",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Not opened; title and snippet name no AI tool, only fraud investigations.",
+   "found_by": [
+    "bf-2022-public-services-9"
    ],
    "category": "public-services"
   }

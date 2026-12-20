@@ -1,0 +1,37 @@
+{
+  "id": "2022-06-13-code-hf-heart-failure-bmj",
+  "date": "2022-06-13",
+  "added": "2026-12-20",
+  "title": "AI heart failure tool ruled out more patients safely than test cut-offs: CoDE-HF",
+  "project": "code-hf",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Rule-out NPV 98.6% against 94.6%; groups not like for like",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers led by the University of Edinburgh with collaborators in 13 countries, published in The BMJ.",
+  "in_short": "On past records from emergency patients, a machine learning tool combining a heart blood test with routine details sorted out who did and did not have acute heart failure better than the usual test cut-offs.",
+  "impact": "On the BMJ paper, among 6,208 patients without previous heart failure, CoDE-HF placed 40.3% at low probability with a negative predictive value of 98.6%, and 28.0% at high probability with a positive predictive value of 75.0%. The guideline NT-proBNP rule-out threshold gave an NPV of 94.6%, with 30.4% below it, across the whole cohort.",
+  "caveats": "Past records pooled from 14 studies, not a prospective test in care. The tool's figures are for patients without previous heart failure and the threshold's for everyone, so the comparison is not exact; rated minor for that reason. Built and tested by the same team.",
+  "in_detail": "An individual patient data meta-analysis of 10,369 patients with suspected acute heart failure from 14 studies trained an extreme gradient boosting model on NT-proBNP and routine clinical variables. Performance was compared with guideline single and age-specific NT-proBNP thresholds.",
+  "sources": [
+    {
+      "title": "Development and validation of a decision support tool for the diagnosis of acute heart failure (BMJ, PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9189738",
+      "kind": "primary"
+    },
+    {
+      "title": "AI better at spotting heart failure than current tests (University of Edinburgh)",
+      "url": "https://www.ed.ac.uk/news/2022/ai-better-at-spotting-heart-failure",
+      "kind": "primary"
+    }
+  ]
+}

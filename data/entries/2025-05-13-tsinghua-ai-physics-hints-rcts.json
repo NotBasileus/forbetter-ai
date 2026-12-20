@@ -1,0 +1,32 @@
+{
+  "id": "2025-05-13-tsinghua-ai-physics-hints-rcts",
+  "date": "2025-05-13",
+  "added": "2026-12-20",
+  "title": "AI physics hints helped some students but not the class, and hurt autonomy: Tsinghua",
+  "project": "tsinghua-ai-physics-hints",
+  "category": "education",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No overall achievement gain; effects only in subgroups",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Researchers at Tsinghua University's School of Education, in a preprint.",
+  "in_short": "In two school trials in China, generative AI hints on physics homework did not raise results for students overall. Some groups gained, but low achievers relied on the AI and their independent study habits slipped.",
+  "impact": "On the arXiv preprint, in the first five-week trial with 121 students, AI hints had no significant effect on achievement for the whole sample, though low achievers improved (d = 0.673). In the second, with 266 students, full control over AI help raised high achievers' scores (d = 0.378) while low achievers' autonomy fell (d = -0.383).",
+  "caveats": "One school, five weeks per trial, and a preprint by the team that ran it. Gains appear only in subgroups, which may be chance. Rated mixed because the main achievement outcome did not improve overall and autonomy fell for some.",
+  "in_detail": "Two sequential randomized trials in grade 10 compared AI hints with workbook answers and a control in the first, and full learner control, shared control and a control in the second. Effects were analysed by prior achievement level, measuring both physics scores and self-regulated learning.",
+  "sources": [
+    {
+      "title": "How students use AI feedback matters: experimental evidence on physics achievement and autonomy (arXiv)",
+      "url": "https://arxiv.org/html/2505.08672v1",
+      "kind": "primary"
+    }
+  ]
+}

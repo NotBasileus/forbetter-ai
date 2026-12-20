@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-safety-1",
@@ -31,6 +31,21 @@
   {
    "id": "bf-2022-safety-6",
    "query": "AI fleet safety 2022 results driver monitoring camera crashes reduced study OR insurance data",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-safety-7",
+   "query": "AI safety 2022 spring results road crashes OR wildfire OR flood detection machine learning deployed measured reduction",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-safety-8",
+   "query": "AI road safety OR collision prediction OR drowning detection 2022 deployment results fewer crashes",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-safety-9",
+   "query": "AI earthquake OR landslide OR disaster damage assessment 2022 deployment results faster",
    "results": 10
   }
  ],
@@ -265,6 +280,72 @@
     "bf-2022-safety-6"
    ],
    "category": "safety"
+  },
+  {
+   "title": "AI roadway safety in Nevada (USDOT ITS node 209955)",
+   "url": "https://www.itskrs.its.dot.gov/node/209955",
+   "date": "2020-04-01",
+   "outcome": "lead",
+   "reason": "Same Waycare summary already in leads for the 2020 backfill.",
+   "found_by": [
+    "bf-2022-safety-7"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI for road infrastructure safety management (ITF-OECD)",
+   "url": "https://www.itf-oecd.org/sites/default/files/docs/artificial-intelligence-road-infrastructure-safety-management.pdf",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; a report that may list measured deployments.",
+   "found_by": [
+    "bf-2022-safety-7"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "C3 AI case study: Seattle DOT safety analysis",
+   "url": "https://c3.ai/wp-content/uploads/2025/12/C3-AI-Case-Study-Seattle-Department-of-Transportation-C3-AI-Safety-Analysis.pdf",
+   "date": "2025-12",
+   "outcome": "lead",
+   "reason": "Not opened; vendor case study, check for figures.",
+   "found_by": [
+    "bf-2022-safety-7"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI traffic cameras are preventing thousands of crashes (Earth.com)",
+   "url": "https://www.earth.com/news/ai-traffic-cameras-are-preventing-thousands-of-crashes-each-year",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run.",
+   "found_by": [
+    "bf-2022-safety-7"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI-based Roadway Safety and Work Zone Detection in Nevada (USDOT ITS benefits database)",
+   "url": "https://www.itskrs.its.dot.gov/2022-b01642",
+   "date": "2020-04-01",
+   "outcome": "lead",
+   "reason": "Already held as a lead for the 2020 backfill; result first public 2020-04-01.",
+   "found_by": [
+    "bf-2022-safety-8"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Google Research and UNOSAT damage assessment results (UN Global Pulse)",
+   "url": "https://www.unglobalpulse.org/ai-from-google-research-and-un-boosts-humanitarian-disaster-response-wider-coverage-faster-damage-assessments",
+   "date": "2024-10-17",
+   "outcome": "entry",
+   "entry_id": "2024-10-17-skai-unosat-damage-assessment-tests",
+   "found_by": [
+    "bf-2022-safety-9"
+   ],
+   "category": "weather"
   }
  ]
 }

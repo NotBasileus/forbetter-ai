@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-climate-1",
@@ -31,6 +31,26 @@
   {
    "id": "bf-2022-climate-6",
    "query": "AI emissions OR carbon footprint 2022 results machine learning reduced fuel OR flaring measured company study",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-climate-7",
+   "query": "AI climate OR methane OR deforestation 2022 April May June results machine learning detection study published",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-climate-8",
+   "query": "machine learning wildfire OR emissions OR methane detection results April 2022 measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-climate-9",
+   "query": "satellite machine learning deforestation OR carbon OR emissions monitoring 2022 published finding tonnes",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-climate-10",
+   "query": "AI contrail avoidance OR wildfire detection cameras 2022 results fires detected first",
    "results": 10
   }
  ],
@@ -153,6 +173,39 @@
    "reason": "Feature on AI's energy use; no measured benefit.",
    "found_by": [
     "bf-2022-climate-6"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "AI automatically detects methane plumes from space (Oxford)",
+   "url": "https://www.ox.ac.uk/news/2023-11-23-ai-automatically-detects-methane-plumes-space-could-be-powerful-tool-combating",
+   "date": "2023-11-23",
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-climate-7"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "AI is helping to detect and reduce methane emissions (WEF)",
+   "url": "https://www.weforum.org/stories/climate-action-and-waste-reduction/ai-is-helping-to-detect-methane-emissions-heres-how",
+   "date": "2024",
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run.",
+   "found_by": [
+    "bf-2022-climate-7"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Oxford computer science news 2218",
+   "url": "https://www.cs.ox.ac.uk/news/2218-full.html",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; came up for AI methane detection.",
+   "found_by": [
+    "bf-2022-climate-7"
    ],
    "category": "climate"
   }

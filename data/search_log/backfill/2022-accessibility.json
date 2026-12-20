@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-accessibility-1",
@@ -56,6 +56,21 @@
   {
    "id": "bf-2022-accessibility-11",
    "query": "Project Relate Google speech impairment launch 2022 results",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-accessibility-12",
+   "query": "AI accessibility 2022 January OR February OR March blind OR deaf users study results app",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-accessibility-13",
+   "query": "Microsoft Seeing AI OR Google Lookout OR Live Transcribe 2022 update users results accessibility",
+   "results": 17
+  },
+  {
+   "id": "bf-2022-accessibility-14",
+   "query": "AI captioning OR sign language OR prosthetic OR hearing aid machine learning 2022 study users results improved",
    "results": 10
   }
  ],
@@ -365,6 +380,39 @@
    "reason": "Closed beta announcement with no measured result.",
    "found_by": [
     "bf-2022-accessibility-11"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "UMD study of Be My AI with blind users (Digital Trends)",
+   "url": "https://digitaltrends.com/cool-tech/ai-apps-blind-users-umd-study",
+   "date": "2026-10-23",
+   "outcome": "skipped",
+   "reason": "Already considered in an earlier 2022 run; a 2026 usage study with no benefit measure.",
+   "found_by": [
+    "bf-2022-accessibility-12"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "5 products and features that make the digital world more accessible (Google)",
+   "url": "https://blog.google/outreach-initiatives/accessibility/global-accessibility-awareness-day-google-product-update/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Product announcements with no measured result.",
+   "found_by": [
+    "bf-2022-accessibility-13"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Phone captioning app improves communication for users with hearing loss (Hearing Review)",
+   "url": "https://hearingreview.com/hearing-products/amplification/amplified-caption-phones/phone-captioning-app-improves-communication-for-users-with-hearing-loss",
+   "date": "2024-04-18",
+   "outcome": "entry",
+   "entry_id": "2024-04-18-innocaption-user-survey",
+   "found_by": [
+    "bf-2022-accessibility-14"
    ],
    "category": "accessibility"
   }

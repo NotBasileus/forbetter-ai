@@ -1,0 +1,43 @@
+{
+  "id": "2022-02-16-deepmind-epfl-tokamak-plasma-control",
+  "date": "2022-02-16",
+  "added": "2026-12-20",
+  "title": "AI controller shaped and held fusion plasmas in a real reactor: DeepMind and EPFL",
+  "project": "deepmind-tcv-plasma-control",
+  "category": "energy",
+  "regions": [
+    "Switzerland"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No measured comparison with conventional plasma controllers",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Google DeepMind with the Swiss Plasma Center at EPFL.",
+  "in_short": "In experiments on a Swiss research fusion reactor, a single AI controller steered all the magnets to form and hold several plasma shapes, including two separate plasmas at once.",
+  "impact": "On the Nature paper's abstract and the EPFL and DeepMind announcements, the controller produced and held elongated and conventional plasma shapes as well as advanced ones such as negative triangularity and snowflake shapes, and kept two separate plasmas in the vessel at the same time. The abstract reports accurate tracking of plasma position, current and shape but gives no figures.",
+  "caveats": "A lab result on one research reactor whose plasmas last up to about 3 seconds. The papers claim less design effort for new shapes than conventional control but give no measured comparison, so it is rated minor. Nothing here measures progress toward fusion power.",
+  "in_detail": "A deep reinforcement learning policy sets voltages on all 19 magnetic coils of the TCV tokamak from sensor readings, replacing a set of separate per-coil controllers. It was trained to meet high-level shape and current targets within the machine's physical and operational limits, then run on real plasmas.",
+  "sources": [
+    {
+      "title": "Magnetic control of tokamak plasmas through deep reinforcement learning (Nature, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8850200",
+      "kind": "primary"
+    },
+    {
+      "title": "Accelerating fusion science through learned plasma control (Google DeepMind)",
+      "url": "https://deepmind.google/blog/article/Accelerating-fusion-science-through-learned-plasma-control",
+      "kind": "primary"
+    },
+    {
+      "title": "EPFL and DeepMind use AI to control plasmas for nuclear fusion (EPFL)",
+      "url": "https://actu.epfl.ch/news/epfl-and-deepmind-use-ai-to-control-plasmas-for-nu",
+      "kind": "primary"
+    }
+  ]
+}

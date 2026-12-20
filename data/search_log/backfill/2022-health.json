@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-health-1",
@@ -61,6 +61,21 @@
   {
    "id": "bf-2022-health-12",
    "query": "AI tuberculosis OR malaria OR maternal health low income countries 2022 deployment results machine learning screening study",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-health-13",
+   "query": "AI deep learning clinical study results January 2022 patients improved detection hospital",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-health-14",
+   "query": "randomized trial artificial intelligence February 2022 published outcomes patients",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-health-15",
+   "query": "machine learning sepsis OR stroke OR cancer screening deployment results March 2022",
    "results": 10
   }
  ],
@@ -257,7 +272,7 @@
    "url": "https://www.mayoclinic.org/medical-professionals/news/ai-assisted-colonoscopies-reduce-miss-rate-by-50-percent/mac-20536196",
    "date": "2022-08-12",
    "outcome": "entry",
-   "entry_id": "2022-08-12-colonoscopy-ai-miss-rate-tandem-rct",
+   "entry_id": "2022-03-21-colonoscopy-ai-miss-rate-tandem-rct",
    "found_by": [
     "bf-2022-health-7"
    ],
@@ -268,7 +283,7 @@
    "url": "https://experts.umn.edu/en/publications/impact-of-artificial-intelligence-on-miss-rate-of-colorectal-neop/",
    "date": "2022-07",
    "outcome": "entry",
-   "entry_id": "2022-08-12-colonoscopy-ai-miss-rate-tandem-rct",
+   "entry_id": "2022-03-21-colonoscopy-ai-miss-rate-tandem-rct",
    "found_by": [
     "bf-2022-health-7"
    ],
@@ -502,6 +517,51 @@
    "reason": "Not opened; check for measured figures.",
    "found_by": [
     "bf-2022-health-12"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Real-time diabetic retinopathy screening by deep learning in a multisite national screening programme (Google Research)",
+   "url": "https://research.google/pubs/real-time-diabetic-retinopathy-screening-by-deep-learning-in-a-multisite-national-screening-programme-a-prospective-interventional-cohort-study",
+   "date": "2022-04-18",
+   "outcome": "entry",
+   "entry_id": "2022-04-18-google-thailand-dr-prospective",
+   "found_by": [
+    "lead"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI-assisted colonoscopy increases adenoma detection rate (Healio)",
+   "url": "https://www.healio.com/news/gastroenterology/20220321/aiassisted-colonoscopy-increases-adenoma-detection-rate",
+   "date": "2022-03-21",
+   "outcome": "entry",
+   "entry_id": "2022-03-21-colonoscopy-ai-miss-rate-tandem-rct",
+   "found_by": [
+    "lead"
+   ],
+   "reason": "Same trial already on the site, dated 2022-08-12; redated to this earlier report with a correction note.",
+   "category": "health"
+  },
+  {
+   "title": "Randomized Clinical Trials of Machine Learning Interventions in Health Care: A Systematic Review (JAMA Network Open)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9523495",
+   "date": "2022-09-29",
+   "outcome": "skipped",
+   "reason": "A review of trial reporting quality, with no pooled result for patients.",
+   "found_by": [
+    "bf-2022-health-14"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Study Shows Johns Hopkins AI System Catches Sepsis Sooner (Johns Hopkins Medicine)",
+   "url": "https://www.hopkinsmedicine.org/news/articles/2022/09/study-shows-johns-hopkins-ai-system-catches-sepsis-sooner",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site (TREWS, July 2022).",
+   "found_by": [
+    "bf-2022-health-15"
    ],
    "category": "health"
   }

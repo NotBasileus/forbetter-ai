@@ -1,0 +1,34 @@
+{
+  "id": "2022-02-22-fourcastnet-preprint",
+  "date": "2022-02-22",
+  "added": "2026-12-20",
+  "title": "AI weather model far faster than physics model but trailed after two days: FourCastNet",
+  "project": "nvidia-fourcastnet",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "research institute",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Beat IFS only up to about two days; gains not sized",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "NVIDIA with Lawrence Berkeley National Laboratory, the University of Michigan, Rice University, Caltech and Purdue University.",
+  "in_short": "In tests on past weather, an AI model made global forecasts in seconds that matched or beat Europe's main physics model for about two days. After that, the physics model was generally more accurate.",
+  "impact": "On the arXiv preprint, FourCastNet produced a week-long forecast in under 2 seconds. For a 100-member, 24-hour ensemble it took about 7 node-seconds against about 984,000 for ECMWF's IFS, about 145,000 times faster, using about 24,000 times less energy. It beat IFS on precipitation, winds and temperature at lead times of about 48 hours or less; beyond that IFS was generally more accurate.",
+  "caveats": "Tested on past weather by the team that built it, in a preprint. The accuracy gains at short lead times are not sized in the text, so the entry is rated minor on accuracy, the lower of its two outcomes. Mixed because the physics model stayed ahead at longer lead times. The speed comparison is node to node and not like for like on hardware.",
+  "in_detail": "An adaptive Fourier neural operator model forecasts surface wind, precipitation, water vapour and other fields at 0.25 degree resolution. Skill was scored with anomaly correlation and RMSE against IFS, and cost was compared as node-seconds and energy per ensemble forecast.",
+  "sources": [
+    {
+      "title": "FourCastNet: a global data-driven high-resolution weather model using adaptive Fourier neural operators (arXiv)",
+      "url": "https://arxiv.org/abs/2202.11214",
+      "kind": "primary"
+    }
+  ]
+}

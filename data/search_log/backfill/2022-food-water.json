@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-food-water-1",
@@ -46,6 +46,21 @@
   {
    "id": "bf-2022-food-water-9",
    "query": "AI crop disease app farmers India OR Africa 2022 study yield income results",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-food-water-10",
+   "query": "AI irrigation OR crop yield OR water leak 2022 pilot farmers results percent increase",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-food-water-11",
+   "query": "AI agriculture 2022 study smallholder advisory OR pest forecasting OR soil yields measured randomized",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-food-water-12",
+   "query": "AI water utility OR food waste OR livestock 2022 results reduced percent machine learning deployment",
    "results": 10
   }
  ],
@@ -322,6 +337,28 @@
    "reason": "Already on the site.",
    "found_by": [
     "bf-2022-food-water-9"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Wise water management (Penn State College of Agricultural Sciences)",
+   "url": "https://agsci.psu.edu/magazine/articles/2022/summer-fall/wise-water-management",
+   "date": "2022-12-02",
+   "outcome": "skipped",
+   "reason": "Sensor irrigation work with no AI or machine learning named.",
+   "found_by": [
+    "bf-2022-food-water-10"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Using Artificial Intelligence To Meet Water Sustainability Goals (Rockwell Automation)",
+   "url": "https://rockwellautomation.com/en-gb/company/news/press-releases/Using-Artificial-Intelligence-To-Meet-Water-Sustainability-Goals.html",
+   "date": "2023-02-22",
+   "outcome": "skipped",
+   "reason": "Only an up-to airflow figure with no baseline; savings are projections.",
+   "found_by": [
+    "bf-2022-food-water-12"
    ],
    "category": "food-water"
   }

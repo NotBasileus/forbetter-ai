@@ -1,0 +1,32 @@
+{
+  "id": "2022-03-30-vigilent-evoque-data-center-cooling",
+  "date": "2022-03-30",
+  "added": "2026-12-20",
+  "title": "AI cooling control cut a data centre's fan energy 30%: Vigilent at Evoque",
+  "project": "vigilent-evoque-cooling",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Fan power 430 kW to 300 kW; efficiency under three times",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Evoque, a colocation data centre operator, with the AI cooling firm Vigilent and the facilities firm BGIS.",
+  "in_short": "In one data centre, AI software that steers cooling cut the power used by cooling fans by about a third, and let the site run far fewer cooling units.",
+  "impact": "Per Data Center Knowledge's report of a Data Center World 2022 talk, fan power fell from 430 kW to 300 kW, a 30% cut, after a three-month deployment in a 5 MW facility. Cooling units in use fell from 112 to 65, and chillers needed fell to one of six. The operator also reported a 20% lower PUE and 23% less cooling carbon, and estimated savings of nearly $194,000 a year.",
+  "caveats": "One facility, measured before and after by the operator and its contractors, with no comparison site; how PUE and carbon were measured is not described. The dollar figure is an estimate. Rated on energy, an efficiency outcome, so it is minor.",
+  "in_detail": "Wireless sensors fed real-time environmental data to Vigilent's AI cooling control platform, which analysed airflow and load continuously to run the cooling plant. BGIS assessed the 100,000 square foot site and recommended the platform.",
+  "sources": [
+    {
+      "title": "Data Center World 2022: Using AI To Cool Data Centers Yields Big Cost Savings (Data Center Knowledge)",
+      "url": "https://datacenterknowledge.com/cooling/data-center-world-2022-using-ai-to-cool-data-centers-yields-big-cost-savings",
+      "kind": "primary"
+    }
+  ]
+}

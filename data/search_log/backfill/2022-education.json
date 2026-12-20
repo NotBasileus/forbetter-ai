@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-education-1",
@@ -51,6 +51,21 @@
   {
    "id": "bf-2022-education-10",
    "query": "AI language learning OR teacher feedback tool 2022 study classroom improvement measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-education-11",
+   "query": "AI tutor OR adaptive learning platform 2022 evaluation students test scores improved study published early 2022",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-education-12",
+   "query": "AI chatbot OR speech recognition students language learning 2022 classroom trial results Africa OR India",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-education-13",
+   "query": "AI reading assessment OR dropout prediction OR homework help 2022 school district results evaluation",
    "results": 10
   }
  ],
@@ -250,6 +265,17 @@
    "reason": "Already on the site.",
    "found_by": [
     "bf-2022-education-7"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Principal's account of an AI reading tutor at Brewbaker Primary (eSchool News)",
+   "url": "https://www.eschoolnews.com/innovative-teaching/2022/06/03/how-an-ai-tutor-almost-doubled-my-schools-literacy-rates-during-the-pandemic/2/",
+   "date": "2022-06-03",
+   "outcome": "entry",
+   "entry_id": "2022-06-03-amira-brewbaker-reading-proficiency",
+   "found_by": [
+    "bf-2022-education-13"
    ],
    "category": "education"
   }

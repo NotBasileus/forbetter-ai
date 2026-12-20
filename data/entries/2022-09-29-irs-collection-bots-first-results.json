@@ -1,0 +1,37 @@
+{
+  "id": "2022-09-29-irs-collection-bots-first-results",
+  "date": "2022-09-29",
+  "added": "2026-12-20",
+  "title": "AI phone and chat bots handled millions of IRS collection calls: IRS",
+  "project": "irs-collection-voice-chat-bots",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Counts of calls resolved; no measured change in waits",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The US Internal Revenue Service.",
+  "in_short": "The US tax agency put AI voice and chat bots on its collection lines. They handled millions of calls and set up thousands of payment plans without a staff member.",
+  "impact": "Per the IRS, its voice bot took more than 4.8 million calls from January 2022, handling 40% without passing them to a live assistor, and its chat bot had more than 450,000 interactions, 42% resolved without escalation. An authenticated voice bot took more than 1 million calls from 14 June 2022 and created, changed or extended about 7,600 installment agreements covering over $50 million owed. Calls answered overall, including by staff, rose 30% from the end of October 2021.",
+  "caveats": "All figures come from the IRS itself. The 30% rise in calls answered includes live staff, so the bots' share is not separated. No change in wait times or in what taxpayers experienced is reported; the IRS notes that its collection service level had fallen from about 70% in 2014 to about 38% by 2021.",
+  "in_detail": "The bots use natural language understanding to handle one-time payments, common questions and collection notice queries on two toll-free lines and IRS.gov; the authenticated version can access accounts to set up payment plans. Callers can still reach a representative. The voice bot was deployed in January 2022 after the chat bot launched in December 2021.",
+  "sources": [
+    {
+      "title": "Using voice and chat bots to improve the collection taxpayer experience (IRS)",
+      "url": "https://www.irs.gov/node/114511",
+      "kind": "primary"
+    },
+    {
+      "title": "IRS unveils voice and chat bots to assist taxpayers with simple collection questions (IRS, IR-2022-56)",
+      "url": "https://irs.gov/newsroom/irs-unveils-voice-and-chat-bots-to-assist-taxpayers-with-simple-collection-questions-and-tasks-provides-faster-service-reduced-wait-times",
+      "kind": "primary"
+    }
+  ]
+}

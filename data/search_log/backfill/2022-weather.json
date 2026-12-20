@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-weather-1",
@@ -56,6 +56,21 @@
   {
    "id": "bf-2022-weather-11",
    "query": "AI weather model 2022 Pangu OR GraphCast OR FourCastNet OR \"deep learning\" forecast skill paper June 2022",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-weather-12",
+   "query": "AI flood OR wildfire OR cyclone forecast 2022 early warning deployed results lives OR lead time",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-weather-13",
+   "query": "AI weather OR flood model March 2022 study rainfall runoff OR hurricane intensity forecast improved",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-weather-14",
+   "query": "AI early warning landslide OR heatwave OR air quality forecast 2022 deployed results accuracy compared",
    "results": 10
   }
  ],
@@ -288,6 +303,28 @@
    "entry_id": "2022-03-31-dutch-ml-seasonal-water-forecasts",
    "found_by": [
     "bf-2022-weather-10"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "FourCastNet (arXiv)",
+   "url": "https://arxiv.org/abs/2202.11214",
+   "date": "2022-02-22",
+   "outcome": "entry",
+   "entry_id": "2022-02-22-fourcastnet-preprint",
+   "found_by": [
+    "lead"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "WMO/Google flood forecasting pilot (WMO)",
+   "url": "https://wmo.int/ar/node/39381",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-weather-12"
    ],
    "category": "weather"
   }

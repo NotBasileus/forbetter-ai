@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-safety-1",
@@ -46,6 +46,21 @@
   {
    "id": "bf-2022-safety-9",
    "query": "AI earthquake OR landslide OR disaster damage assessment 2022 deployment results faster",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-safety-10",
+   "query": "AI fraud OR scam detection OR child safety OR cybersecurity 2022 results blocked measured early 2022",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-safety-11",
+   "query": "AI gunshot detection OR fire detection OR workplace safety OR drowning 2022 evaluation results independent",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-safety-12",
+   "query": "AI scam call blocking OR phishing detection OR child abuse material detection 2022 report numbers detected removed",
    "results": 10
   }
  ],
@@ -346,6 +361,39 @@
     "bf-2022-safety-9"
    ],
    "category": "weather"
+  },
+  {
+   "title": "Our 2022 Ads Safety Report (Google)",
+   "url": "https://blog.google/products/ads-commerce/our-2022-ads-safety-report/",
+   "date": "2023-03-29",
+   "outcome": "skipped",
+   "reason": "Company-wide enforcement totals from human review and automated systems together; the AI share is not separated.",
+   "found_by": [
+    "bf-2022-safety-10"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "ShotSpotter evaluation report (Clarkson University)",
+   "url": "https://lin-web.clarkson.edu/~jmatthew/publications/ShotSpotterReport_MatthewsMurrayDean_202208.pdf",
+   "date": "2022-08",
+   "outcome": "lead",
+   "reason": "Not opened; held as a lead.",
+   "found_by": [
+    "bf-2022-safety-11"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI firewall helps EE UK block 1 million international scam calls a day (ISPreview)",
+   "url": "https://www.ispreview.co.uk/index.php/2022/08/ai-firewall-helps-ee-uk-block-1-million-international-scam-calls-a-day.html",
+   "date": "2022-08-18",
+   "outcome": "entry",
+   "entry_id": "2022-08-18-ee-ai-scam-call-firewall",
+   "found_by": [
+    "bf-2022-safety-12"
+   ],
+   "category": "safety"
   }
  ]
 }

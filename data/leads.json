@@ -1001,13 +1001,6 @@
     "why": "Found by the Q2 2023 backfill; release gives only an \"up to 300 milliseconds\" warning figure; read the Nature abstract for what the controller achieved in DIII-D experiments."
   },
   {
-    "title": "Accelerating fusion science through learned plasma control (DeepMind)",
-    "date": "2022-02-16",
-    "url": "https://deepmind.google/blog/article/Accelerating-fusion-science-through-learned-plasma-control",
-    "category": "energy",
-    "why": "Found by the Q2 2023 backfill; 2022 result; for the 2022 backfill."
-  },
-  {
     "title": "Building AI-based advisory services for smallholder farmers: technical learnings from the AIEP initiative (arXiv)",
     "date": null,
     "url": "https://arxiv.org/html/2601.11537v1",
@@ -1736,13 +1729,6 @@
     "why": "Found by the Q4 2022 backfill; not opened; came up for AI renewable forecasting."
   },
   {
-    "title": "Real-time diabetic retinopathy screening by deep learning in Thailand (Google Research)",
-    "date": "2022",
-    "url": "https://research.google/pubs/real-time-diabetic-retinopathy-screening-by-deep-learning-in-a-multisite-national-screening-programme-a-prospective-interventional-cohort-study",
-    "category": "health",
-    "why": "Found by the Q4 2022 backfill; read: in 7,651 patients at nine Thai screening sites, sensitivity 91.4% against 84.8% for retina specialist over-readers, specificity similar. Lancet Digital Health 2022; confirm the exact date (Q1 window)."
-  },
-  {
     "title": "One-hour artificial intelligence tool rules out COVID-19 (NIHR Evidence)",
     "date": "2021-09-03",
     "url": "https://evidence.nihr.ac.uk/alert/one-hour-artificial-intelligence-tool-rules-out-covid-19",
@@ -1778,25 +1764,11 @@
     "why": "Found by the Q4 2022 backfill; not opened; DeepMind work with mathematicians, for the 2021 backfill."
   },
   {
-    "title": "FourCastNet: a global data-driven high-resolution weather model (arXiv)",
-    "date": "2022-02",
-    "url": "https://arxiv.org/pdf/2202.11214",
-    "category": "weather",
-    "why": "Found by the Q4 2022 backfill; not on the site; NVIDIA and partners' AI weather model preprint, for the Q1 window. Open the abstract for its comparison with ECMWF's IFS and the exact date."
-  },
-  {
     "title": "CottonAce Kharif 2021 field report (Wadhwani AI)",
     "date": null,
     "url": "https://wadhwaniai.org/cottonace_k21",
     "category": "food-water",
     "why": "Found by the Q4 2022 backfill; read: Kharif 2021 field trial with 479 app users and 577 controls in five states; the pooled spray difference was not significant (p = 0.142), with gains only in Gujarat (sprays) and Telangana (damage, yield). The page is undated; Google's COP27 post (2022-11-02) cites 20% fewer sprays and 26% higher margins. Find a dated Wadhwani source; likely mixed."
-  },
-  {
-    "title": "AI-assisted colonoscopy increases adenoma detection rate (Healio)",
-    "date": "2022-03-21",
-    "url": "https://www.healio.com/news/gastroenterology/20220321/aiassisted-colonoscopy-increases-adenoma-detection-rate",
-    "category": "health",
-    "why": "Found by the Q3 2022 backfill; not opened; an AI colonoscopy trial report for the Q1 window."
   },
   {
     "title": "AI to speed up lung cancer diagnosis deployed in NHS hospitals (GOV.UK)",
@@ -2028,5 +2000,19 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/34853458/",
     "category": "science",
     "why": "Found by the Q2 2022 backfill; not opened beyond the search result; December 2021 result, for the 2021 backfill. Check the outside check status of the knot theory and representation theory findings."
+  },
+  {
+    "title": "Massive methane emissions by oil and gas industry detected from space (CNRS; Science, Lauvaux et al.)",
+    "date": "2022-02-03",
+    "url": "https://www.cnrs.fr/en/massive-methane-emissions-oil-and-gas-industry-detected-space",
+    "category": "climate",
+    "why": "Found by the Q1 2022 backfill; read: 1,800 plumes over 25 t/h mapped from Sentinel-5P, about 10% of oil and gas methane. Only Optica coverage says machine learning picked out plumes; the CNRS release and the arXiv abstract (preprint 2105.06387, 2021-04-28) do not. Check the paper for the ML role before writing a 2021 preprint entry and a 2022 Science entry."
+  },
+  {
+    "title": "ShotSpotter evaluation report (Clarkson University, Matthews, Murray and Dean)",
+    "date": "2022-08",
+    "url": "https://lin-web.clarkson.edu/~jmatthew/publications/ShotSpotterReport_MatthewsMurrayDean_202208.pdf",
+    "category": "safety",
+    "why": "Found by the Q1 2022 backfill; not opened. An outside evaluation of gunshot detection in use; check what the AI does in the system and what was measured."
   }
 ]

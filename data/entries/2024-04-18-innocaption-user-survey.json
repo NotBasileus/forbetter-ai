@@ -1,0 +1,33 @@
+{
+  "id": "2024-04-18-innocaption-user-survey",
+  "date": "2024-04-18",
+  "added": "2026-12-20",
+  "title": "Captioned phone calls eased listening fatigue in a user survey: InnoCaption",
+  "project": "innocaption-call-captions",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Frequent phone use 59% to 70%; fatigue fell further",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "InnoCaption, with a survey led by Barbara Weinstein of the CUNY Graduate Center.",
+  "in_short": "New users of a phone captioning app for people with hearing loss reported far less tiring, effortful and stressful calls three months after starting. The app mixes human and automatic captions.",
+  "impact": "Per Hearing Review's report of the AAA 2024 conference presentation, 341 of 3,606 new users surveyed answered before and three months after starting. The share reporting considerable listening fatigue on calls fell from 62% to 14%, and considerable listening effort from 66% to 19%. Frequent smartphone use rose from 59% to 70%.",
+  "caveats": "A survey with about a 10% response rate and no comparison group, so users who were helped may be more likely to answer. Users can pick live stenographers or automatic speech recognition, and the AI's share of the benefit is not separated. Whether InnoCaption funded the survey is not stated. Rated moderate on phone use, the lower of the outcomes reported.",
+  "in_detail": "A before-and-after survey of new users enrolled in September 2022, with two reminders and follow-up at three months, measured self-reported phone use, listening fatigue, listening effort and emotional strain on calls. The app is free to US residents with hearing loss who need captions.",
+  "sources": [
+    {
+      "title": "Phone captioning app improves communication for users with hearing loss (Hearing Review)",
+      "url": "https://hearingreview.com/hearing-products/amplification/amplified-caption-phones/phone-captioning-app-improves-communication-for-users-with-hearing-loss",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2022-06-03-amira-brewbaker-reading-proficiency",
+  "date": "2022-06-03",
+  "added": "2026-12-20",
+  "title": "Reading proficiency rose after an Alabama school adopted an AI tutor: Amira",
+  "project": "amira-reading-tutor",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Proficiency 18% to 62%; baseline a pandemic low, so capped",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Brewbaker Primary School in Montgomery, Alabama, using Amira, an AI reading tutor.",
+  "in_short": "A primary school in Alabama used an AI tutor that listens to children read. The principal reports the share of pupils reading at grade level rose sharply over two pandemic school years.",
+  "impact": "Per the school's principal, writing in eSchool News, reading proficiency was 18% in July 2020, 48% in spring 2021 and 62% in 2022 after the school adopted Amira, which records each child's reading and analyses mistakes in every session.",
+  "caveats": "Figures come from the school itself, in a principal's article, with no comparison school. The starting point was July 2020, early in the pandemic, so recovery from school closures may explain much of the rise, and the AI's share is not separated. The source does not say which assessment gave the proficiency figures. Close call: rated moderate rather than major because the baseline is a pandemic low and not like for like.",
+  "in_detail": "A single-school before-and-after account over about two school years. Amira listens to pupils read aloud and gives phonics-level micro-interventions, and the principal credits it with the gains.",
+  "sources": [
+    {
+      "title": "Principal's account of an AI reading tutor at Brewbaker Primary (eSchool News)",
+      "url": "https://www.eschoolnews.com/innovative-teaching/2022/06/03/how-an-ai-tutor-almost-doubled-my-schools-literacy-rates-during-the-pandemic/2/",
+      "kind": "primary"
+    }
+  ]
+}

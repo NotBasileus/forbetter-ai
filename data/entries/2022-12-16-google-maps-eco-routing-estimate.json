@@ -1,0 +1,39 @@
+{
+  "id": "2022-12-16-google-maps-eco-routing-estimate",
+  "date": "2022-12-16",
+  "added": "2026-12-20",
+  "title": "Eco-friendly routes estimated to avoid 500,000 tonnes of CO2: Google Maps",
+  "project": "google-maps-eco-routing",
+  "category": "climate",
+  "regions": [
+    "United States",
+    "Canada",
+    "Europe"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Estimated total only, with no baseline or measured figure.",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Google.",
+  "in_short": "Google estimates that drivers following the fuel-saving routes suggested in Google Maps avoided more than half a million tonnes of carbon emissions. The figure is the company's own estimate, not a measurement.",
+  "impact": "On Google's December 2022 post: eco-friendly routing helped avoid an estimated more than half a million metric tons of carbon emissions. The post does not give the period or how the estimate was made.",
+  "caveats": "An estimate by Google, not a measured saving, and the method is not described in the post. No baseline, period or count of trips is given. Where the feature is available is taken from Google's later 2023 post.",
+  "in_detail": "The feature, launched in October 2021, offers drivers a route with lower predicted fuel use when it differs from the fastest route. Savings are inferred from the routes people chose rather than metered.",
+  "sources": [
+    {
+      "title": "5 sustainability updates from 2022 that are good for you and the Earth (Google blog)",
+      "url": "https://blog.google/outreach-initiatives/sustainability/5-sustainability-updates-from-2022/",
+      "kind": "primary"
+    },
+    {
+      "title": "New ways we're helping reduce transportation and energy emissions (Google blog)",
+      "url": "https://blog.google/outreach-initiatives/sustainability/google-transportation-energy-emissions-reduction/",
+      "kind": "primary"
+    }
+  ]
+}

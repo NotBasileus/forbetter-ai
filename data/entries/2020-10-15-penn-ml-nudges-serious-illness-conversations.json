@@ -1,0 +1,38 @@
+{
+  "id": "2020-10-15-penn-ml-nudges-serious-illness-conversations",
+  "date": "2020-10-15",
+  "added": "2026-12-20",
+  "title": "Risk model plus nudges triples end-of-life talks with cancer patients: Penn",
+  "project": "penn-serious-illness-ml-nudges",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Conversations rose from 1.3% to 4.6% of encounters versus usual care.",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Penn Medicine oncology clinics and University of Pennsylvania researchers.",
+  "in_short": "In a randomized trial at cancer clinics, prompting doctors about patients a risk model flagged as likely to die soon roughly tripled conversations about their goals and wishes for care.",
+  "impact": "On the JAMA Oncology paper and Penn release: across 14,607 patients and 78 physicians in nine clinics, serious illness conversations took place in 4.6% of encounters with the program against 1.3% without. Among high-risk patients they rose from 3.6% to 15.2%.",
+  "caveats": "Conversations are a step toward better end-of-life care; that care was not measured in this report. The program combined the risk model with behavioural nudges, and the trial does not separate the model's share of the effect. One health system, over about five months, and rated moderate rather than major because conversation rates are a process measure.",
+  "in_detail": "A stepped-wedge cluster randomized trial across nine oncology clinics ran from June to November 2019. A machine learning model using over 500 health record variables predicted six-month mortality, and clinicians received texts, emails or notifications about flagged patients. The primary outcome was the share of encounters with a serious illness conversation.",
+  "sources": [
+    {
+      "title": "Stepped-wedge trial of machine learning mortality estimates with nudges for serious illness conversations (JAMA Oncology, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7563672",
+      "kind": "primary"
+    },
+    {
+      "title": "Penn Medicine news release on the trial (October 2020)",
+      "url": "https://pennmedicine.org/news/news-releases/2020/october/nudges-combined-with-machine-learning-triples-advanced-care-conversations-among-patients-with-cancer",
+      "kind": "primary"
+    }
+  ]
+}

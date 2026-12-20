@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks; then 2021-01-01 to 2021-03-31 (Q1 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks; then 2021-01-01 to 2021-03-31 (Q1 2021), at least three searches per category plus lead rechecks; then light-month extra pass (Jan and Apr 2020; Feb, Mar, Aug and Oct 2021), 2026-12-20",
  "searches": [
   {
    "id": "bf-2021-climate-1",
@@ -61,6 +61,16 @@
   {
    "id": "bf-2021-climate-12",
    "query": "2021 machine learning aviation OR shipping fuel savings measured trial results airline OR shipping company percent CO2 cut",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-climate-13",
+   "query": "machine learning methane OR deforestation OR emissions detection results 2021 February March satellite study detected",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-climate-14",
+   "query": "Google Maps eco-friendly routing results fuel saved metric tons emissions reported 2022 since launch October 2021",
    "results": 10
   }
  ],
@@ -172,6 +182,17 @@
    "entry_id": "2021-07-27-alaska-airlines-flyways-trial",
    "found_by": [
     "bf-2021-climate-12"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "5 sustainability updates from 2022 that are good for you and the Earth (Google blog)",
+   "url": "https://blog.google/outreach-initiatives/sustainability/5-sustainability-updates-from-2022/",
+   "date": "2022-12-16",
+   "outcome": "entry",
+   "entry_id": "2022-12-16-google-maps-eco-routing-estimate",
+   "found_by": [
+    "bf-2021-climate-14"
    ],
    "category": "climate"
   }

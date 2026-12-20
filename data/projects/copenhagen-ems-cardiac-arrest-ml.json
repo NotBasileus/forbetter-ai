@@ -1,0 +1,6 @@
+{
+  "id": "copenhagen-ems-cardiac-arrest-ml",
+  "name": "Copenhagen EMS cardiac arrest call alerts",
+  "description": "A speech recognition model that listens to emergency calls in Copenhagen and alerts dispatchers when it suspects a cardiac arrest.",
+  "status": "active"
+}

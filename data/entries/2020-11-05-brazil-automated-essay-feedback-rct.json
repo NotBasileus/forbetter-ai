@@ -1,0 +1,34 @@
+{
+  "id": "2020-11-05-brazil-automated-essay-feedback-rct",
+  "date": "2020-11-05",
+  "added": "2026-12-20",
+  "title": "Automated essay feedback lifts exam essay scores slightly: Espírito Santo trial",
+  "project": "espirito-santo-automated-essay-feedback",
+  "category": "education",
+  "regions": [
+    "Brazil"
+  ],
+  "org_types": [
+    "university",
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Essay scores rose about 0.095 SD against control schools.",
+  "evidence": "independent",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Economists Bruno Ferman, Lycia Lima and Flavio Riva, with the Espírito Santo education department and an edtech company.",
+  "in_short": "In a randomized trial in Brazilian public schools, students whose practice essays were scored and commented on by an automated system did slightly better on the national exam essay. Adding human graders on top of the system brought no extra gain.",
+  "impact": "On the November 2020 working paper: 178 public schools took part, 110 treated and 68 controls, with about 19,000 students. Both the fully automated arm and the arm that added human graders raised scores on the national exam essay by about 0.095 standard deviations.",
+  "caveats": "One Brazilian state, in 2019. A working paper not yet peer-reviewed, by researchers separate from the company. The effect is small. Teacher time results came from a survey with uneven drop-out, and the automated-only arm showed little change in teacher time.",
+  "in_detail": "A school-level randomized experiment compared a pure automated writing evaluation arm, an enhanced arm with human graders added, and control schools. The outcome was the essay score on the national university entrance exam. Implementation was supported by the Lemann Foundation, and J-PAL funded data collection and grading.",
+  "sources": [
+    {
+      "title": "Experimental Evidence on Artificial Intelligence in the Classroom (MPRA working paper)",
+      "url": "https://mpra.ub.uni-muenchen.de/103934",
+      "kind": "primary"
+    }
+  ]
+}

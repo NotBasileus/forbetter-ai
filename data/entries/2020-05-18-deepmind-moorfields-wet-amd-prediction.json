@@ -1,0 +1,33 @@
+{
+  "id": "2020-05-18-deepmind-moorfields-wet-amd-prediction",
+  "date": "2020-05-18",
+  "added": "2026-12-20",
+  "title": "Eye scan model predicts wet macular degeneration onset: DeepMind and Moorfields",
+  "project": "deepmind-moorfields-wet-amd-prediction",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Said to match or beat experts, but no expert figures given.",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "DeepMind and Moorfields Eye Hospital, publishing in Nature Medicine.",
+  "in_short": "On past eye scans, an AI predicted which patients' second eye would develop a sight-threatening form of macular degeneration within six months, about as well as or better than eye specialists.",
+  "impact": "On DeepMind's post: using records of 2,795 patients from seven Moorfields sites, the model caught about a third of eyes that progressed within six months (34% sensitivity at 90% specificity). Six retinal experts were tested on the same task; DeepMind says the model did as well as or better than them, but gives no expert figures.",
+  "caveats": "Past records from one hospital group; the authors say it is not yet a product for routine care, and its performance in different populations is untested. The expert comparison has no figures on the page, so there is no usable baseline. False positives could cause needless worry and cost.",
+  "in_detail": "A deep learning system read 3D optical coherence tomography scans of the fellow eye of patients with wet AMD in one eye and predicted conversion within a six-month window. Its predictions were compared with those of three ophthalmologists and three optometrists, each with at least ten years' experience.",
+  "sources": [
+    {
+      "title": "Using AI to predict retinal disease progression (Google DeepMind blog)",
+      "url": "https://deepmind.google/discover/blog/using-ai-to-predict-retinal-disease-progression/",
+      "kind": "primary"
+    }
+  ]
+}

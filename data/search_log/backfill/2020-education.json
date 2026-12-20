@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks; then 2020-01-01 to 2020-03-31 (Q1 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks; then 2020-01-01 to 2020-03-31 (Q1 2020), at least three searches per category plus lead rechecks; then light-month extra pass (Jan and Apr 2020; Feb, Mar, Aug and Oct 2021), 2026-12-20",
  "searches": [
   {
    "id": "bf-2020-education-1",
@@ -72,6 +72,11 @@
    "id": "bf-2020-education-14",
    "query": "REL Mid-Atlantic machine learning early warning system predict students at risk prior performance 2021",
    "results": 10
+  },
+  {
+   "id": "bf-2020-education-15",
+   "query": "Ferman Lima Riva automated writing evaluation Brazil experiment essay scores artificial intelligence classroom",
+   "results": 10
   }
  ],
  "items": [
@@ -140,6 +145,17 @@
    "found_by": [
     "bf-2020-education-13",
     "bf-2020-education-14"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Experimental Evidence on Artificial Intelligence in the Classroom (MPRA working paper)",
+   "url": "https://mpra.ub.uni-muenchen.de/103934",
+   "date": "2020-11-05",
+   "outcome": "entry",
+   "entry_id": "2020-11-05-brazil-automated-essay-feedback-rct",
+   "found_by": [
+    "bf-2020-education-15"
    ],
    "category": "education"
   }

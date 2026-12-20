@@ -1,0 +1,35 @@
+{
+  "id": "2021-01-28-mit-mirai-breast-cancer-risk-validation",
+  "date": "2021-01-28",
+  "added": "2026-12-20",
+  "title": "Mammogram model flags more future breast cancers than standard: MIT Mirai",
+  "project": "mit-mirai-breast-cancer-risk",
+  "category": "health",
+  "regions": [
+    "United States",
+    "Sweden",
+    "Taiwan"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Nearly twice the Tyrer-Cuzick model's catches, but at one hospital only.",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "MIT and Massachusetts General Hospital, with test data from Karolinska Institute in Sweden and Chang Gung Memorial Hospital in Taiwan.",
+  "in_short": "On past mammograms from hospitals in three countries, an AI predicted which women would later get breast cancer more accurately than the risk model doctors now use.",
+  "impact": "On the MIT News article: trained on over 200,000 exams from Massachusetts General Hospital, Mirai was significantly more accurate than earlier methods on test sets from all three hospitals. Among women it placed at high risk at Massachusetts General, it identified nearly two times more future cancer diagnoses than the Tyrer-Cuzick model, the current clinical standard.",
+  "caveats": "Past records only; no women were screened differently because of it, and no health outcomes were measured. The only figure for the size of the gain comes from one hospital, the same one that supplied the training data; for the other two the article gives no numbers. Dated by the MIT article; the paper may have appeared a day or so earlier.",
+  "in_detail": "The Science Translational Medicine paper describes a deep learning risk model built from mammogram images and validated on held-out data from the training hospital and two external hospitals. It was compared with the Tyrer-Cuzick model on identifying women who later developed breast cancer.",
+  "sources": [
+    {
+      "title": "Robust artificial intelligence tools to predict future cancer (MIT News)",
+      "url": "https://news.mit.edu/2021/robust-artificial-intelligence-tools-predict-future-cancer-0128",
+      "kind": "primary"
+    }
+  ]
+}

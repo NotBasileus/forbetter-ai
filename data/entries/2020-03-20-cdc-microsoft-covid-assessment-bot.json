@@ -1,0 +1,34 @@
+{
+  "id": "2020-03-20-cdc-microsoft-covid-assessment-bot",
+  "date": "2020-03-20",
+  "added": "2026-12-20",
+  "title": "COVID-19 assessment bots field a million messages a day: Microsoft and CDC",
+  "project": "microsoft-healthcare-bot-covid",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency",
+    "hospital"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Use count only; no benefit measured.",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Microsoft, the US Centers for Disease Control and Prevention, Providence, Walgreens, Virginia Mason and Novant Health.",
+  "in_short": "Early in the pandemic, the CDC and several health systems launched chatbots that check COVID-19 symptoms and suggest next steps. Together they handled more than a million messages a day.",
+  "impact": "On Microsoft's post: bots built on its AI Healthcare Bot service were fielding more than 1 million messages per day across all users. Providence built its assessment tool in three days, and Virginia Mason and Novant Health each reported thousands of daily users.",
+  "caveats": "Only use was reported; no benefit was measured, such as fewer unneeded clinic visits. The message count covers all users of the service, not only the CDC bot. Figures come from Microsoft.",
+  "in_detail": "The CDC assessment bot and similar tools ran on Microsoft's Azure-based Healthcare Bot service, which asks about symptoms and risk factors and suggests whether to contact a provider or manage at home. The post reports message volume and build times, not outcomes.",
+  "sources": [
+    {
+      "title": "Delivering information and eliminating bottlenecks with CDC's COVID-19 assessment bot (Microsoft blog)",
+      "url": "https://blogs.microsoft.com/blog/2020/03/20/delivering-information-and-eliminating-bottlenecks-with-cdcs-covid-19-assessment-bot/",
+      "kind": "primary"
+    }
+  ]
+}

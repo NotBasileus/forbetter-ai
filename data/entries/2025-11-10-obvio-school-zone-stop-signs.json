@@ -1,0 +1,34 @@
+{
+  "id": "2025-11-10-obvio-school-zone-stop-signs",
+  "date": "2025-11-10",
+  "added": "2026-12-20",
+  "title": "Stop-sign running near schools fell two thirds in four months, maker says: Obvio",
+  "project": "obvio-ai-traffic-cameras",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Stop-sign running near schools down 66.7% over four months",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Obvio, a camera company, with five communities in Prince George's County, Maryland.",
+  "in_short": "Five Maryland communities using AI cameras near schools saw about two thirds less stop-sign running within four months, the camera maker says. This widens an earlier result from two of the towns.",
+  "impact": "On Obvio's release, stop-sign running near schools fell 66.7% over four months in Berwyn Heights, Morningside, Colmar Manor, Brentwood and Capitol Heights. Before the program, nearly three quarters of vehicles at camera intersections, about 6,000 a day, failed to stop. A survey in Colmar Manor found 96% of residents feel safer.",
+  "caveats": "Figures come from the camera maker, which does not say how violations were counted or give an after count. There are no comparison sites, and crashes and injuries were not reported. Four months of data, so novelty and publicity may explain part of the fall. Police can ticket only the most serious violations.",
+  "in_detail": "Solar-powered AI cameras at school-zone intersections detect stop-sign running as well as speeding, red-light and crosswalk violations. Police review the detections and can cite the most serious; towns publish violation dashboards. The figure is an uncontrolled before-and-after comparison across five small communities.",
+  "sources": [
+    {
+      "title": "Stop sign running in school zones drops nearly 70% in 4 months with Obvio's AI cameras (Obvio, Business Wire)",
+      "url": "https://www.businesswire.com/news/home/20251110997256/en",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2025-04-03-obvio-maryland-stop-sign-runners"
+}

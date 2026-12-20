@@ -1,0 +1,38 @@
+{
+  "id": "2026-08-01-afb-ai-assistive-tech-report",
+  "date": "2026-08-01",
+  "added": "2026-12-20",
+  "title": "AI descriptions and captions mostly accurate, but errors harmed some blind users: AFB",
+  "project": "afb-ai-disability-survey",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Users' own ratings, with no before-and-after or tested comparison",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "The American Foundation for the Blind's Public Policy and Research Institute.",
+  "in_short": "A blindness organisation's survey found most people using AI to describe images or caption speech rate it mostly accurate. But about one in five blind users said an AI description error had harmed them, and most caption users still preferred human captions.",
+  "impact": "Of 290 blind or low-vision users of AI visual description, 21% (61) reported harm from an AI error. That compares with 9% of sighted disabled and 9% of nondisabled users. Among 54 deaf or hard-of-hearing caption users, 24% reported harm from caption errors. Overall, 57% rated descriptions mostly accurate and 8% extremely accurate; for captions the shares were 53% and 4%. Of caption users, 64% said human captions were better, 22% equal and 14% said AI was better (AFB report).",
+  "caveats": "Self-reported answers from a 2025 US survey, not tests of named tools; the report does not say which description or caption tools people used. The deaf and hard-of-hearing group is small. Harm is as each person judged it. AFB gives only August 2026 as the date, so the entry is dated to the 1st.",
+  "in_detail": "The report reanalyses AFB's 2025 survey of 1,070 disabled and 665 nondisabled adults. It focuses on AI used as assistive technology: visual description, captions and augmentative and alternative communication. Errors were most harmful on high-stakes items such as tax forms, medication labels, and names or dates in captions. Among 27 users of communication devices, 26% rated their synthetic voice bad or very bad. About 60% would choose AI over a human reader for sensitive text only if images were neither saved nor shared.",
+  "sources": [
+    {
+      "title": "Innovation for Access: AI and its use as assistive technology for people with disabilities (American Foundation for the Blind)",
+      "url": "https://afb.org/research-and-initiatives/ai-series/innovation-access",
+      "kind": "primary"
+    },
+    {
+      "title": "Innovation for Access report, accessible PDF (American Foundation for the Blind)",
+      "url": "https://afb.org/sites/default/files/2026-08/Innovation%20for%20Access%20-%20AI%20Assistive%20Technology%20Report%20-%20Accessible.pdf",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2026-03-23-afb-ai-quagmire-survey"
+}

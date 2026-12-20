@@ -1,0 +1,6 @@
+{
+  "id": "ul-edge-ai-anaesthesia-eeg",
+  "name": "University of Limerick edge-AI anaesthesia EEG monitor",
+  "description": "A compact neural network that reads EEG brain signals on low-power hardware to track unconsciousness during general anaesthesia.",
+  "status": "active"
+}

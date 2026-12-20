@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-04-openai-exotic-four-spheres-claim",
+  "date": "2026-12-04",
+  "added": "2026-12-20",
+  "title": "AI model posts claimed disproof of the smooth 4D Poincare conjecture: OpenAI",
+  "project": "openai-math-release",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Claimed disproof of the last open case of a 1904 problem",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-10-25-openai-math-proofs",
+  "who": "OpenAI, which credits the manuscripts to an unnamed internal model and names no human authors.",
+  "in_short": "OpenAI posted AI-written manuscripts on the last unsettled part of a famous question about spheres, open since 1904. They claim the opposite of what was expected. Computer-checkable code came with them, but mathematicians had not yet read the main argument.",
+  "impact": "On December 4, 2026 OpenAI added a set of manuscripts to its public math repository (OfficeChai). The lead paper, 177 pages, opens by claiming the smooth four-dimensional Poincare conjecture is false. A separate Lean file formalizes only that headline statement, by a different argument. OpenAI's own pull request said Lean and its statement-comparison tool were not run while preparing the submission.",
+  "caveats": "No topologist had publicly assessed the claim at posting, and the main argument is not formalized. The companion claim that infinitely many such shapes exist is unverified. OpenAI names neither the model nor any human author, and nothing is peer-reviewed. Rated moderate because a claimed solution to a long-open problem waits on an outside check. The checks that followed within days have their own entry.",
+  "in_detail": "The smooth four-dimensional case was the last unresolved part of Poincare's 1904 question, after Grigori Perelman settled the three-dimensional case in 2002 and 2003. The lead paper argues that a shape it constructs is told apart from the standard four-sphere by an invariant from knot theory. The formalized route uses a different invariant. The repository held 736 manuscripts in 376 result families at the time, up from 722 in October.",
+  "sources": [
+    {
+      "title": "OpenAI says it has disproved the smooth 4D Poincare conjecture (OfficeChai)",
+      "url": "https://officechai.com/ai/openai-says-it-has-disproved-the-smooth-4d-poincare-conjecture-the-last-open-piece-of-maths-most-famous-shape-problem/",
+      "kind": "independent"
+    },
+    {
+      "title": "Initial thoughts on OpenAI's disproof of the smooth 4D Poincare conjecture (Qiuyu Ren, Stanford)",
+      "url": "https://web.stanford.edu/~qren18/blog/s4pc/2026-12-05-initial-thoughts.html",
+      "kind": "independent"
+    }
+  ]
+}

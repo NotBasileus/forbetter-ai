@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-01-energybench-ai-forecasts-trail-operators",
+  "date": "2026-11-01",
+  "added": "2026-12-20",
+  "title": "AI forecasting models trail grid operators on wind and solar in live test: EnergyBench",
+  "project": "energybench",
+  "category": "energy",
+  "regions": [
+    "Europe"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Errors 16-22% above grid operators' wind and solar forecasts",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "Researchers Evgenii Genov, Ander Martinez Alonso and Christoph Bergmeir, with contact addresses at Vrije Universiteit Brussel and the University of Granada.",
+  "in_short": "In a month-long live benchmark test, general-purpose AI forecasting models made bigger errors than European grid operators' forecasts of next-day wind and solar power. On electricity demand they were about level.",
+  "impact": "On the EnergyBench preprint, the best single foundation models had 16-22% more wind and solar error than operators' forecasts issued before the market gate. On demand the gap was 4-6%, within the uncertainty intervals. Adding weather inputs cut each of ten foundation models' errors by 37-51%. Results cover issue days from 2 October to 2 November 2026.",
+  "caveats": "A short live record of 32 days, and the operators' pre-gate forecasts were available for only 8 of 22 series. The paper does not say whether the operators' own forecasts use machine learning. A preprint, not peer-reviewed. The preprint gives only November 2026 as its date. The 1st is used under the site's rule, though it was posted after its last results on 2 November.",
+  "in_detail": "EnergyBench scores day-ahead forecasts of price, wind, solar and load for six European bidding zones. Each forecast is made from frozen data at 11:30 CET, before the noon market gate. It compares about eighteen time-series foundation models with naive baselines, LightGBM and linear models, ensembles and the transmission operators' published forecasts. Errors are scaled to a seasonal-naive baseline and ranked with a Bradley-Terry rating. In an 18-day subset, a production LightGBM model was 1% behind the operators on wind and solar and 22% behind on load.",
+  "sources": [
+    {
+      "title": "EnergyBench: a live, gate-aligned benchmark of day-ahead forecasts for European power markets (arXiv preprint)",
+      "url": "https://arxiv.org/abs/2611.07784",
+      "kind": "primary"
+    }
+  ]
+}

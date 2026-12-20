@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-02-claude-invariant-subspace-counterexample",
+  "date": "2026-12-02",
+  "added": "2026-12-20",
+  "title": "AI-written counterexample claims to settle the invariant subspace problem: Claude",
+  "project": "anthropic-invariant-subspace-counterexample",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Claimed answer to a decades-old problem; outside review pending",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Anthropic, whose internal Claude research model is credited with the construction and the formal proof.",
+  "in_short": "Anthropic released a construction, produced by its Claude model, that answers a question about infinite-dimensional spaces left open for decades. Proof-checking software accepted it. A leading mathematician said he was still working through the argument.",
+  "impact": "On December 2, 2026 Anthropic posted a paper credited to Claude, with a Lean proof (TNW). It describes an operator on a standard infinite-dimensional space whose only closed invariant subspaces are the two trivial ones. The paper says an internal Claude research model produced the proof on November 14. The formalization has no unproven placeholders and no added axioms. It was accepted by Lean's kernel and by two outside checkers of its exports (Interesting Engineering).",
+  "caveats": "Not peer-reviewed, and no specialist verdict had been published. Terence Tao called the counterexample \"surprisingly elementary\" but said he was still working through the proof. No machine checks that the formal statement matches the paper's claim. The repository ships a short statement file and a list of places where the formal route differs. Two 2023 preprints claimed the opposite answer. Rated moderate pending an outside check.",
+  "in_detail": "The invariant subspace problem asks whether every bounded operator on an infinite-dimensional Hilbert space must leave some non-trivial closed subspace unchanged. Per Enflo and Charles Read built counterexamples on other kinds of space decades ago, while the Hilbert space case stayed open. The construction is described as a limit of small finite-dimensional pieces, with the operator's norm no greater than one.",
+  "sources": [
+    {
+      "title": "Anthropic says Claude has settled the invariant subspace problem (TNW)",
+      "url": "https://thenextweb.com/news/invariant-subspace-problem-anthropic-claude-counterexample",
+      "kind": "independent"
+    },
+    {
+      "title": "Claude produces a counterexample on Hilbert space (Interesting Engineering)",
+      "url": "https://interestingengineering.com/culture/claude-counterexample-hilbert-space-invariant-subspace-problem",
+      "kind": "independent"
+    },
+    {
+      "title": "The AI avalanche continues to sweep over math (Quanta Magazine)",
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "kind": "independent"
+    }
+  ]
+}

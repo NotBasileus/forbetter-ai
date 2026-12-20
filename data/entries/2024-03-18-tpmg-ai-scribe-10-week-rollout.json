@@ -1,0 +1,32 @@
+{
+  "id": "2024-03-18-tpmg-ai-scribe-10-week-rollout",
+  "date": "2024-03-18",
+  "added": "2026-12-20",
+  "title": "AI scribe saved most users about an hour a day in a 10-week rollout: Permanente",
+  "project": "tpmg-ambient-ai-scribes",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "An hour a day saved, with no measured baseline given",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The Permanente Medical Group in Northern California, part of Kaiser Permanente, reported in NEJM Catalyst.",
+  "in_short": "In a short rollout across Northern California clinics, thousands of doctors took up an AI tool that drafts visit notes from the conversation. Most users saved about an hour a day at the keyboard.",
+  "impact": "The scribe was offered to 10,000 physicians at 21 locations. Over 10 weeks, 3,442 physicians adopted it and used it in 303,266 patient encounters; 968 used it more than 100 times. Most users saved an average of about one hour per day at the keyboard. This comes from a NEJM Catalyst commentary as reported by the AMA.",
+  "caveats": "Reported by the medical group that ran it. The page opened does not say how the hour saved was measured or give a starting figure. Effects on patients and note accuracy were not reported. The vendor is not named. Dated by the AMA article of 18 March 2024; the NEJM Catalyst commentary may be earlier.",
+  "in_detail": "The Permanente Medical Group trained physicians with a one-hour webinar and on-site trainers at 21 locations, then tracked uptake. Weekly uses rose from about 20,000 at the start to over 30,000 in seven of the ten weeks. The tool transcribes visits without keeping a recording.",
+  "sources": [
+    {
+      "title": "AI scribe saves doctors an hour at the keyboard every day (AMA)",
+      "url": "https://www.ama-assn.org/practice-management/digital/ai-scribe-saves-doctors-hour-keyboard-every-day?utm_effort=DAMR01",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2018-05-09-syracuse-ml-water-main-breaks",
+  "date": "2018-05-09",
+  "added": "2026-12-20",
+  "title": "Model picked city blocks likely to have water main breaks: Syracuse and UChicago",
+  "project": "syracuse-water-main-break-model",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Precision 0.62 versus 0.48 for ranking blocks by past breaks",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University of Chicago Data Science for Social Good fellows with the City of Syracuse Water Department and Department of Public Works.",
+  "in_short": "Syracuse, New York, worked with data scientists on a model that ranks city blocks by their risk of water main breaks. The aim is to fix pipes before they fail. On past records it picked risky blocks better than ranking by past breaks.",
+  "impact": "On past records, 32 of the model's 52 highest-risk blocks (the top 1% of 5,263) had breaks, a precision of 0.62. Ranking by past breaks scored 0.48, by pipe age 0.10, and random choice 0.08. In a field trial predicting 2016 to 2018, the top 52 blocks had 33 breaks by the end of 2017 (arXiv preprint).",
+  "caveats": "Written by the model's builders and city staff who use it, before peer review; shown at a conference in August 2018. Recall at the top 1% was 0.07, a small share of all breaks. The field-trial count has no comparison. The city was purely reactive before, so baselines are simple rankings; rated on the gain over past breaks, the lower reading. Work began in 2016, so results may be earlier.",
+  "in_detail": "The team trained gradient boosted decision trees on city data from 2005 to 2015. Temporal validation tested each model on the three years after its training data. Precision at 1% compares the 52 highest-ranked blocks with simple rankings. Risk scores feed the Water Department's asset management system and the city's five-year infrastructure plan. The paper says coordinated Dig Once replacements have saved the city more than $1.2 million, without a stated method.",
+  "sources": [
+    {
+      "title": "Using machine learning to assess the risk of and prevent water main breaks (arXiv)",
+      "url": "https://arxiv.org/pdf/1805.03597",
+      "kind": "primary"
+    }
+  ]
+}

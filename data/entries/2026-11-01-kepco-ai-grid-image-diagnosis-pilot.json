@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-01-kepco-ai-grid-image-diagnosis-pilot",
+  "date": "2026-11-01",
+  "added": "2026-12-20",
+  "title": "AI checks grid inspection photos in seconds instead of half an hour in pilot: KEPCO",
+  "project": "kepco-ai-distribution-visual-diagnosis",
+  "category": "energy",
+  "regions": [
+    "South Korea"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "100 images in 30 seconds, versus 28.6 minutes by hand",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Korea Electric Power Corporation (KEPCO) and its research institute, reported in a paper by the European ETIP SNET platform and the international ISGAN network.",
+  "in_short": "Korea's national power company tested AI that checks photos of power poles and equipment for faults. In the pilot, a batch of images took seconds to process instead of about half an hour by hand.",
+  "impact": "KEPCO reports a pilot from April 2024 to June 2025. Its models recognised equipment in thermal images 93.0% of the time, against a target of at least 85%. Pole recognition was 99.4% (target 95%) and pole cracks 83.2% (target 75%). Processing 100 images took 30 seconds and 10 clicks, against 28.6 minutes and 2,105 clicks by hand. The figures are from KEPCO's case study in the ETIP SNET and ISGAN paper.",
+  "caveats": "Written by a KEPCO researcher for a report by two energy research networks; there is no outside check. The paper does not say how the manual time was measured. Recognition rates are compared with KEPCO's own targets, not with inspectors' accuracy. Whether faster review led to earlier repairs or fewer failures is not shown. The report is dated only November 2026, and the results may have been published earlier in Korea.",
+  "in_detail": "Object-detection models were used: YOLOv8 for thermal images and YOLOv9-C for concrete pole cracks. They were trained on about 50,000 annotated thermal images and about 10,000 visual images. KEPCO's power distribution operations department ran the pilot, with regional offices collecting field data. Accuracy was judged against preset performance targets, and the time saving compares manual image review with AI-assisted processing.",
+  "sources": [
+    {
+      "title": "International Use Cases of AI in Smart Energy Systems: From Pilot Projects to Scalable Deployment (ETIP SNET and ISGAN), section 4.6",
+      "url": "https://etipsnet-platform.eu/wp-content/uploads/2026/12/ETIP-SNET-ISGAN-Paper-on-AI-Applications-in-Smart-Grids.pdf",
+      "kind": "primary"
+    }
+  ]
+}

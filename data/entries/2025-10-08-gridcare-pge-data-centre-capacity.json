@@ -1,0 +1,37 @@
+{
+  "id": "2025-10-08-gridcare-pge-data-centre-capacity",
+  "date": "2025-10-08",
+  "added": "2026-12-20",
+  "title": "AI planning tool frees over 80 MW of grid room for data centres, utility says: GridCARE",
+  "project": "gridcare-capacity-platform",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Capacity freed is counted; the time gained is not sized",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Portland General Electric, an Oregon utility, and GridCARE, a grid software company.",
+  "in_short": "An Oregon utility says an AI-based planning tool found room on its existing grid for data centres. They can connect years earlier than expected, without waiting for new power lines.",
+  "impact": "On 8 October 2025, Portland General Electric and GridCARE said the tool freed more than 80 MW for data centres in 2026. Utility Dive reported the announcement. The utility said this lets it connect several data centre customers years earlier than first expected.",
+  "caveats": "Figures come from the two companies' announcement; the press release could not be opened, so they are taken from Utility Dive's report. No connection had yet been made when it was announced, and the time gained is not sized. The tool combines AI with hourly demand modelling and flexible resources such as batteries and on-site generators, so the AI's own share is unknown. Effects on other customers' bills or on emissions are not shown.",
+  "in_detail": "GridCARE models hourly demand and the flexibility of large loads, such as on-site batteries and generators. It uses these to find spare capacity on the existing grid. A utility executive said data centres would previously have been told to wait for transmission upgrades. A per-megawatt value estimate from GridCARE's chief executive is a projection and is left out.",
+  "sources": [
+    {
+      "title": "Portland General Electric invests in AI-powered flexibility to speed data center connection (Utility Dive)",
+      "url": "https://www.utilitydive.com/news/gridcare-portland-general-pge-data-centers/803097/",
+      "kind": "independent"
+    },
+    {
+      "title": "Utilities turn to AI to manage rising power demand — from AI (Utility Dive)",
+      "url": "https://www.utilitydive.com/news/utilities-turn-to-ai-to-manage-rising-power-demand-from-ai/833627/",
+      "kind": "independent"
+    }
+  ]
+}

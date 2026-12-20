@@ -1,0 +1,33 @@
+{
+  "id": "2025-12-08-cleveland-clinic-ai-pv-trial-screening",
+  "date": "2025-12-08",
+  "added": "2026-12-20",
+  "title": "AI chart review found far more blood cancer trial candidates in a week: Cleveland Clinic",
+  "project": "dyania-synapsis-trial-screening",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "22 eligible in a week versus 9 prescreened in a year",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Cleveland Clinic's Cancer Institute with Dyania Health, maker of the Synapsis AI system.",
+  "in_short": "At Cleveland Clinic, AI that reads medical records found people eligible for a blood cancer drug trial in one week. The usual manual screening had found far fewer in a whole year.",
+  "impact": "Searching 4.7 million active records, the AI narrowed 904 patients with polycythemia vera to 22 eligible patients within one week. Research staff confirmed all of them (100% positive predictive value). Over the previous 12 months, the usual approach had prescreened 9 patients, enrolled 4 and treated 3. Cleveland Clinic calls this seven times more eligible patients than standard workflows (Consult QD, on the ASH 2025 abstract).",
+  "caveats": "A conference abstract reported by Cleveland Clinic, which has invested in Dyania Health. The comparison is with the site's own past screening, not a side-by-side test. How many of the 22 enrolled is not reported. One trial at one health system. The abstract may have been public before this December 8 article.",
+  "in_detail": "Synapsis is a language-model system embedded in the electronic medical record. It was set up to mirror the usual prescreening for a randomized phase 3 trial of givinostat against hydroxyurea in polycythemia vera. Research staff verified its eligibility calls. The team notes that manual chart review can take more than 30 minutes per record. The work, led by Aaron Gerds, was presented at the 2025 American Society of Hematology meeting.",
+  "sources": [
+    {
+      "title": "AI screening platform accelerates trial recruitment in polycythemia vera (Cleveland Clinic Consult QD)",
+      "url": "https://consultqd.clevelandclinic.org/ai-screening-platform-accelerates-trial-recruitment-in-polycythemia-vera",
+      "kind": "primary"
+    }
+  ]
+}

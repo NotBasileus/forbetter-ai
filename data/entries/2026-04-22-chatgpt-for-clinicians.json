@@ -1,0 +1,32 @@
+{
+  "id": "2026-04-22-chatgpt-for-clinicians",
+  "date": "2026-04-22",
+  "added": "2026-12-20",
+  "title": "Free ChatGPT for US clinicians; advisers rated 99.6% of test answers safe: OpenAI",
+  "project": "chatgpt-for-clinicians",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Safety rating with no comparison; benchmark scores not given",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "OpenAI, offering the tool free to verified US physicians, nurse practitioners, physician assistants and pharmacists.",
+  "in_short": "OpenAI made a version of ChatGPT for clinicians free in the United States, to help with paperwork and searching medical research. Its own physician advisers rated nearly all test answers safe and accurate.",
+  "impact": "Before release, physician advisers tested 6,924 conversations and rated 99.6% of responses safe and accurate; advisers have reviewed more than 700,000 model responses in all. OpenAI says the clinician workspace beat base GPT-5.4, other models and physician-written answers on its new HealthBench Professional benchmark. It gave no scores (OpenAI release, as reported by Ophthalmology Times).",
+  "caveats": "All figures are OpenAI's own, seen only in trade coverage; the OpenAI release itself was not opened. The safety rating has no comparison, and no benchmark scores were given. Nothing has been measured on patient care or clinicians' time in real use. Free only for verified US clinicians, with access abroad starting as a pilot.",
+  "in_detail": "The workspace offers reusable workflows such as referral letters and prior authorizations. It also has cited search of peer-reviewed sources, literature review support and continuing medical education credit. OpenAI also released HealthBench Professional, an open benchmark of clinician chat tasks. On a 355-case subset with known citations, OpenAI says the tool cited those sources more often than physicians did, without giving rates.",
+  "sources": [
+    {
+      "title": "OpenAI introduces ChatGPT for Clinicians (Ophthalmology Times)",
+      "url": "https://www.ophthalmologytimes.com/view/openai-introduces-chatgpt-for-clinicians?b=ot",
+      "kind": "independent"
+    }
+  ]
+}

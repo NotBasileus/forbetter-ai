@@ -1,0 +1,32 @@
+{
+  "id": "2025-12-09-fau-smart-camera-traps",
+  "date": "2025-12-09",
+  "added": "2026-12-20",
+  "title": "Low-cost AI camera trap detected African wildlife in lab tests: FAU",
+  "project": "fau-smart-camera-traps",
+  "category": "nature",
+  "regions": [
+    "Africa"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy figure with no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Florida Atlantic University engineering and computer science researchers.",
+  "in_short": "Researchers built a low-cost camera trap that spots animals on the device itself, so photos need not be collected and sorted later. So far it has been tested on a collection of African wildlife photos and in early field trials.",
+  "impact": "On a curated African wildlife dataset, the YOLOv11 detection model reached a mean average precision above 0.808. The system runs on a Raspberry Pi with a Hailo AI accelerator (FAU lab page on the conference paper).",
+  "caveats": "A work-in-progress conference paper reported by its authors. The page gives no dataset size, no comparison with other methods or manual sorting, and no figures or location for the early field tests. No use by rangers or researchers was reported. The paper may have appeared before the December 2025 page date.",
+  "in_detail": "The device runs YOLO object detectors on a single-board computer with an AI accelerator, aiming to replace manual retrieval of data and offline processing. Several YOLO models were evaluated, but only the YOLOv11 figure is reported. The work appeared in the proceedings of the 2025 International Conference on Information Technology for Social Good, pages 107 to 112.",
+  "sources": [
+    {
+      "title": "AI-enabled smart camera traps for wildlife monitoring in African ecosystems (Florida Atlantic University)",
+      "url": "https://www.fau.edu/engineering/eecs/research/mlab/publications/12-09-2025-ai-enabled-smart-camera-traps-for-wildlife-monitoring-in-african-ecosystems/",
+      "kind": "primary"
+    }
+  ]
+}

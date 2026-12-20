@@ -1,0 +1,33 @@
+{
+  "id": "2026-01-05-mrelief-ai-document-checks",
+  "date": "2026-01-05",
+  "added": "2026-12-20",
+  "title": "AI photo checks raised first-try SNAP document completion 20% in a pilot: mRelief",
+  "project": "mrelief-ai-snap-help",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "20% more complete first tries; efficiency gain under three times",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "mRelief, a US nonprofit that helps families claim SNAP food benefits, using OpenAI's ChatGPT, in a South Carolina pilot.",
+  "in_short": "mRelief checks photos of the documents families send with food benefit applications, flagging blurry or cropped images on the spot. In a pilot, more people got their documents right on the first try.",
+  "impact": "In a South Carolina pilot, instant AI feedback on photo quality raised first-try document completion by 20%, according to an OpenAI Academy article. The article does not say where the figure comes from or give the starting rate.",
+  "caveats": "Reported by OpenAI, whose ChatGPT mRelief uses; the pilot's size, dates and method are not given. Whether more families were approved, or approved sooner, was not measured. mRelief's totals of people helped cover its whole service, not the AI tools.",
+  "in_detail": "Applicants check eligibility through a short questionnaire online or by text, and an outreach chatbot answers questions and nudges eligible people to apply. A document-checking model flags problems such as blur or cut-off corners before submission. The 20% figure is a relative change in first-try completion.",
+  "sources": [
+    {
+      "title": "Turning benefits eligibility into groceries with AI (OpenAI Academy)",
+      "url": "https://academy.openai.com/public/blogs/turning-benefits-eligibility-into-groceries-with-ai",
+      "kind": "primary"
+    }
+  ]
+}

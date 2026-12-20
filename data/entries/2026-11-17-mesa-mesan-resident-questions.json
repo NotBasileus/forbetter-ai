@@ -1,0 +1,47 @@
+{
+  "id": "2026-11-17-mesa-mesan-resident-questions",
+  "date": "2026-11-17",
+  "added": "2026-12-20",
+  "title": "City virtual assistant resolves most resident questions without staff: Mesa's Mesan",
+  "project": "mesa-mesan",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Share resolved without staff; no baseline or period",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The City of Mesa, Arizona, as reported in Government Technology's Digital Cities Survey results for 2026.",
+  "in_short": "Mesa, Arizona, runs an AI assistant on its website that answers residents' questions at any hour. The city says most questions are settled without a staff member stepping in.",
+  "impact": "The city reports that Mesan resolves 75% to 85% of questions without staff intervention (Government Technology, Digital Cities 2026). An undated city page says an earlier website chatbot received 7,351 questions in its first six months and answered 75% of them.",
+  "caveats": "The city's own figure, with no question count, period or definition of resolved. Accuracy, resident satisfaction and any change in calls to staff were not reported. Mesa launched a website chatbot in October 2020. It is unclear whether the undated six-month figure is the same tool, so this result may be older.",
+  "in_detail": "Mesan is an intelligent virtual assistant on the city website giving round-the-clock answers, and it won a Smart 20 award from Smart Cities Connect. The 75% to 85% figure comes from Mesa's entry in the Digital Cities Survey, 500,000-or-more population category. No method for counting resolutions is given.",
+  "sources": [
+    {
+      "title": "Smart City project updates (City of Mesa)",
+      "url": "https://mesaaz.gov/government/smart-city/updates",
+      "kind": "primary"
+    },
+    {
+      "title": "Smart Government (City of Mesa)",
+      "url": "https://mesaaz.gov/government/smart-city/smart-priorities/smart-government",
+      "kind": "primary"
+    },
+    {
+      "title": "Digital Cities 2026: 500,000 or more population category (Government Technology)",
+      "url": "https://www.govtech.com/digital-cities-2026-500-000-or-more-population-category",
+      "kind": "independent"
+    },
+    {
+      "title": "Mesa: The Arizona City Leading a Digital Frontier (Energy Digital)",
+      "url": "https://energydigital.com/company-reports/mesa-the-arizona-city-leading-a-digital-frontier",
+      "kind": "independent"
+    }
+  ]
+}

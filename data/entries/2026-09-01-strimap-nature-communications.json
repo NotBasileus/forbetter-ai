@@ -1,0 +1,34 @@
+{
+  "id": "2026-09-01-strimap-nature-communications",
+  "date": "2026-09-01",
+  "added": "2026-12-20",
+  "title": "Immune-lookalike screening results published after peer review: StriMap",
+  "project": "strimap",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "research institute",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Confirms a result already on the site, through peer review",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-04-02-strimap-immune-lookalikes-preprint",
+  "who": "Researchers at the Broad Institute and partner institutions, publishing in Nature Communications.",
+  "in_short": "The model that picks out bacterial protein pieces resembling human immune targets passed peer review. The published findings are the same as those first posted in the spring.",
+  "impact": "The paper appeared in Nature Communications, volume 17, in September 2026 (Broad Institute publication record). The published abstract keeps the preprint's figures: 13 million peptides screened from 43,241 bacterial proteins. Candidate lookalikes were confirmed in the laboratory to activate T cells carrying a receptor associated with ankylosing spondylitis. One confirmed peptide is more common in people with inflammatory bowel disease.",
+  "caveats": "Peer review confirms the reported work. It adds no new figures, and the accuracy claim is still given without numbers. The tests remain in cells rather than patients. The record opened gives only the month, so the date here is the first of September under the site's dating rule. The exact publication day may be later; the journal page did not open.",
+  "in_detail": "The journal version is a status change on the same work, not a new result, so it is rated for the change itself. The original was posted as a preprint in April 2026 and has its own entry. Publication details are taken from the Broad Institute's publication record, which gives the journal, volume and month.",
+  "sources": [
+    {
+      "title": "A structure-informed deep learning framework for modeling TCR-peptide-HLA interactions (Nature Communications record, Broad Institute)",
+      "url": "https://www.broadinstitute.org/publications/broad1383601",
+      "kind": "primary"
+    }
+  ]
+}

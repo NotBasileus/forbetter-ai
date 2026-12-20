@@ -1,0 +1,34 @@
+{
+  "id": "2024-08-26-kumc-abridge-survey-preprint",
+  "date": "2024-08-26",
+  "added": "2026-12-20",
+  "title": "Clinicians say an AI scribe made notes much easier to finish: KU Medical Center preprint",
+  "project": "kumc-abridge-ai-scribe",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Survey views improved; no measured time or burnout change",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "University of Kansas Medical Center and University of Kansas Health System staff, with an Abridge author; posted on medRxiv.",
+  "in_short": "At the University of Kansas Medical Center, clinicians began using an AI tool that drafts notes from patient visits. They said documenting became much easier and notes were easier to finish.",
+  "impact": "In the medRxiv preprint, answers after implementation were far more favorable than before on two main measures. The odds ratio was 6.91 (95% CI 3.90 to 12.56) for ease of the documentation workflow. It was 4.95 (95% CI 2.87 to 8.69) for completing notes; both had p<0.001. 48% agreed they could see an additional patient if needed. Specialty and days of use made no significant difference.",
+  "caveats": "Clinicians' own survey answers, with no comparison group. One author works for Abridge, which makes the tool. Response counts differ between the abstract and the body text. Time and burnout were not measured from records or validated scores. An earlier version of the preprint exists; its date was not confirmed, so the result may be a little earlier.",
+  "in_detail": "A quality improvement survey study enrolled 181 of 1,255 credentialed medical staff across 30 specialties, grouped as primary care, medical and surgical subspecialties. Abridge was integrated with Epic and used through a mobile app. Pre- and post-implementation responses were compared with proportional odds logistic regression.",
+  "sources": [
+    {
+      "title": "Enhancing Clinical Documentation Workflow with Ambient Artificial Intelligence: Clinician Perspectives on Work Burden, Burnout, and Job Satisfaction (medRxiv preprint)",
+      "url": "https://www.medrxiv.org/content/10.1101/2024.08.12.24311883v2.full",
+      "kind": "primary"
+    }
+  ]
+}

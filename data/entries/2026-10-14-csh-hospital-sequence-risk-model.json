@@ -1,0 +1,32 @@
+{
+  "id": "2026-10-14-csh-hospital-sequence-risk-model",
+  "date": "2026-10-14",
+  "added": "2026-12-20",
+  "title": "Hospital-record AI beat a standard risk index for most diseases, not all: CSH Vienna",
+  "project": "csh-hospital-sequence-model",
+  "category": "health",
+  "regions": [
+    "Austria"
+  ],
+  "org_types": [
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Beat standard index in most categories; size of gain not given",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Complexity Science Hub Vienna researchers, published in npj Digital Medicine.",
+  "in_short": "On past hospital records across Austria, an AI reading the order and timing of diagnoses predicted new illnesses better than a standard risk score. It did so for most kinds of disease but not all, and was barely better at predicting deaths.",
+  "impact": "The data covered inpatient stays of about 7.4 million people in Austria. The model beat one built on age, sex and the Elixhauser comorbidity index in 93 of 130 disease categories. It was only slightly better at predicting in-hospital deaths. Patients it rated riskier than the index did had a 60.6% five-year rate of a new disease category or death in hospital. The lowest group's rate was 48.6% (Complexity Science Hub release).",
+  "caveats": "Retrospective, inpatient data only, without outpatient conditions, medicines, lab results or lifestyle. The release does not say how much better the model was, so it is rated minor. It did not beat the index in the other categories, so it is rated mixed. The senior author says a model only marginally better than simple measures would not justify clinical use. An earlier preprint was not checked.",
+  "in_detail": "The model learns which diagnoses a patient has, their order and the gaps between hospital stays. It was compared with the Elixhauser index, which sums weighted conditions into one score. Patients were matched on age, sex and index-based risk, then grouped by the gap between the two predictions. The authors call the difference for deaths very small. The paper, by Ledebur, Devetak and Klimek, appeared in npj Digital Medicine.",
+  "sources": [
+    {
+      "title": "Future health risks: Hospital data reveal more than conventional indices capture (Complexity Science Hub, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1156115",
+      "kind": "primary"
+    }
+  ]
+}

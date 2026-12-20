@@ -1,0 +1,33 @@
+{
+  "id": "2024-09-01-met-norway-bris-preprint",
+  "date": "2024-09-01",
+  "added": "2026-12-20",
+  "title": "Nordic AI model beat national forecasts on temperature, not pressure: MET Norway Bris",
+  "project": "met-norway-bris",
+  "category": "weather",
+  "regions": [
+    "Norway"
+  ],
+  "org_types": [
+    "public agency",
+    "intergovernmental"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "About a day's gain on temperature; pressure worse at longer range",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Norwegian Meteorological Institute (MET Norway), with the European Centre for Medium-Range Weather Forecasts (ECMWF).",
+  "in_short": "Norway's weather service tested an AI model that forecasts the Nordic region in fine detail. On a past year of weather, it beat the national forecast system on temperature and rain. It fell behind on air pressure beyond a day and underestimated strong winds.",
+  "impact": "The 2.5 km model was checked against Norwegian stations from June 2023 to May 2024. Its 2 m temperature error beat the MEPS system by around 24 hours of lead time. Six-hour rainfall error was also lower than the physics models'. Wind error was similar to the MEPS control run but worse than its ensemble mean. Sea-level pressure error grew faster after 24 hours (arXiv preprint).",
+  "caveats": "Past weather only; the authors say hourly output, probabilistic forecasts and better use of observations are needed before public use. Figures come from the builders, who also run MEPS. Strong winds and heavy rain were underestimated. The exact posting date was not confirmed. It is dated to the start of September 2024, the month in its arXiv number, and may be a few days later.",
+  "in_detail": "The data-driven model nests a 2.5 km Nordic grid inside a coarser global grid, and was trained on data up to May 2022. It was validated on June 2022 to May 2023 and tested on June 2023 to May 2024. Baselines were the MEPS control and ensemble mean and the IFS control at 0.1 degrees, scored by RMSE and equitable threat scores at stations.",
+  "sources": [
+    {
+      "title": "Regional data-driven weather modeling with a global stretched-grid (arXiv)",
+      "url": "https://arxiv.org/html/2409.02891v1",
+      "kind": "primary"
+    }
+  ]
+}

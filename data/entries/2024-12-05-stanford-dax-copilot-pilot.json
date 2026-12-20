@@ -1,0 +1,33 @@
+{
+  "id": "2024-12-05-stanford-dax-copilot-pilot",
+  "date": "2024-12-05",
+  "added": "2026-12-20",
+  "title": "Doctors' workload and burnout scores fell in a three-month AI scribe pilot: Stanford",
+  "project": "stanford-ambient-ai-scribe-pilot",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No starting levels given, so the change cannot be sized",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Stanford Health Care and Stanford University School of Medicine, testing the DAX Copilot ambient AI scribe; published in JAMIA.",
+  "in_short": "In a three-month pilot at Stanford Health Care, doctors using an AI scribe that drafts notes from patient visits reported less workload and burnout. They also rated it well for ease of use and note quality.",
+  "impact": "Among 38 physicians with surveys before and after, task load scores fell by 24.42 points and burnout scores by 1.94 points. Usability scores rose by 10.9 points. All three changes had p<.001. The 46 physicians who completed the final survey gave favorable views of its efficiency, note quality and ease of use. Figures are from the JAMIA abstract as listed by Stanford Health Care.",
+  "caveats": "A pilot of 48 physicians at one academic health system over three months, with no comparison group. The pages opened give no starting levels or scale ranges, so the size of the changes cannot be judged; rated minor for that reason. Time savings were perceived, not measured. Effects on patients and note errors were not reported. The pages opened mention no earlier preprint.",
+  "in_detail": "A prospective quality improvement study at Stanford Health Care evaluated DAX Copilot with 48 physicians over three months. Pre- and post-pilot surveys measured task load, burnout, usability and perceived time savings, with paired data for 38 physicians. The authors describe it as one of the first pilot implementations of ambient AI scribes.",
+  "sources": [
+    {
+      "title": "Ambient artificial intelligence scribes: physician burnout and perspectives on usability and documentation burden (JAMIA, Stanford Health Care listing)",
+      "url": "https://stanfordhealthcare.org/publications/929/929513.html",
+      "kind": "primary"
+    }
+  ]
+}

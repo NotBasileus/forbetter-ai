@@ -1,0 +1,38 @@
+{
+  "id": "2025-04-03-obvio-maryland-stop-sign-runners",
+  "date": "2025-04-03",
+  "added": "2026-12-20",
+  "title": "Stop-sign running fell almost half after AI cameras in two Maryland towns: Obvio",
+  "project": "obvio-ai-traffic-cameras",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Stop-sign runners down almost half; no starting counts given",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Obvio, a camera company, with the towns of Morningside and Colmar Manor in Prince George's County, Maryland.",
+  "in_short": "Two small Maryland towns put up AI cameras that catch drivers running stop signs, with police checking each case before a ticket. Within about three months, far fewer drivers ran the signs.",
+  "impact": "Route Fifty reports an almost 50% decrease in stop-sign runners in Morningside and Colmar Manor since the cameras went in that January. Colmar Manor's police chief says about 10% of flagged violations are rejected on human review.",
+  "caveats": "The article gives no counts and does not say who measured the fall, so it is treated as the towns' own figure. Two small towns over about three months, with no comparison sites, so chance and publicity may explain part of it. Running stop signs is a step from crashes, which were not reported. Rated no higher than moderate because no starting figures were given. An earlier warning-letter pilot reportedly halved violations, without figures.",
+  "in_detail": "Obvio's solar-powered pole cameras identify cars, bikes and pedestrians in real time and flag rolling stops, illegal turns and failures to yield. Town police review each flagged event before a citation is mailed. Morningside runs six camera systems and Colmar Manor three. The figure is an uncontrolled before-and-after comparison reported by the trade press.",
+  "sources": [
+    {
+      "title": "AI-backed stop sign cameras help slow down drivers (Route Fifty)",
+      "url": "https://www.route-fifty.com/emerging-tech/2025/04/ai-backed-stop-sign-cameras-help-slow-down-drivers/404197/",
+      "kind": "independent"
+    },
+    {
+      "title": "AI intersection monitoring of stop-sign cameras (IEEE Spectrum)",
+      "url": "https://spectrum.ieee.org/ai-intersection-monitoring",
+      "kind": "independent"
+    }
+  ]
+}

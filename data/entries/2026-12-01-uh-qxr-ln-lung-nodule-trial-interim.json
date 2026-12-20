@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-01-uh-qxr-ln-lung-nodule-trial-interim",
+  "date": "2026-12-01",
+  "added": "2026-12-20",
+  "title": "AI second read found lung nodules missed on chest X-rays in a trial: University Hospitals",
+  "project": "uh-qxr-ln-lung-nodules",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Count of missed nodules found; arm comparison not yet reported",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "University Hospitals Cleveland Medical Center researchers, using Qure.ai's qXR-LN software, presenting at the RSNA 2026 annual meeting.",
+  "in_short": "In an ongoing trial at an Ohio health system, AI double-checked routine chest X-rays. It found lung nodules that radiologists had not reported, including one early lung cancer. Whether it finds more cancers than usual reading is not yet known.",
+  "impact": "In interim results from the AI arm of 24,751 patients, the software flagged nodules on 370 X-rays whose reports did not mention them. An expert confirmed 121, and 41 patients needed further attention. By April 30, 2026, follow-up imaging in 20 patients confirmed 16 nodules, including one stage IA2 lung cancer treated with surgery. From Applied Radiology's report of the RSNA talk and Qure.ai's announcement in Imaging Technology News.",
+  "caveats": "Interim results from the AI arm only; the comparison with 24,770 patients read by radiologists alone is not yet reported. About a third of the nodules the AI added were benign. The health system's researchers presented the figures and the maker announced them; they are not peer reviewed. Stage at diagnosis and patient outcomes are not yet measured. The RSNA bulletin report was not opened.",
+  "in_detail": "Since June 2025, a randomized trial at University Hospitals Cleveland Medical Center has enrolled about 50,000 patients. Their chest X-rays are read by a radiologist plus qXR-LN, an FDA-cleared nodule detector, or by a radiologist alone. In the AI arm, a language model workflow from the same company checks AI findings against final reports. An expert then reviews any mismatch, which Qure.ai says added fewer than two cases per working day. Detection rates in the two arms will be compared after follow-up ends.",
+  "sources": [
+    {
+      "title": "AI-assisted chest radiography flagged missed pulmonary nodules in University Hospitals study (Applied Radiology)",
+      "url": "https://www.appliedradiology.com/news/ai-assisted-chest-radiography-flagged-missed-pulmonary-nodules-in-university-hospitals-study",
+      "kind": "independent"
+    },
+    {
+      "title": "Clinical studies show AI helps find missed lung nodules, early-stage lung cancers on routine chest X-rays (Imaging Technology News)",
+      "url": "https://www.itnonline.com/content/clinical-studies-show-ai-helps-find-missed-lung-nodules-early-stage-lung-cancers-routine",
+      "kind": "independent"
+    }
+  ]
+}

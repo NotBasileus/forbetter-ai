@@ -1,0 +1,38 @@
+{
+  "id": "2026-09-24-ul-edge-ai-anaesthesia-eeg",
+  "date": "2026-09-24",
+  "added": "2026-12-20",
+  "title": "Low-power AI chip read anaesthesia brain patterns in lab tests: University of Limerick",
+  "project": "ul-edge-ai-anaesthesia-eeg",
+  "category": "health",
+  "regions": [
+    "Ireland",
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy given with no comparison to existing anaesthesia monitors",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The University of Limerick, with the University of York.",
+  "in_short": "In lab tests on recorded brain waves, a small AI model on a low-power device recognised the brain patterns of anaesthesia. It is meant to aid anaesthetists and has not been used in surgery.",
+  "impact": "On recordings from previously unseen patients, the neural network identified anaesthesia-linked brain activity with 90% accuracy. It kept 88% accuracy on a small low-power device. That compact version made each prediction more than 2.7 times faster than the original model, with sub-millisecond response times (University of Limerick release).",
+  "caveats": "Tested only on recorded data; the release does not name the dataset or say how many patients it covers. No comparison with existing depth-of-anaesthesia monitors or with anaesthetists' judgement is given, so it is rated minor. The speed gain is against the team's own larger model. The university's release came in December 2026, after the journal article; an earlier preprint was not checked.",
+  "in_detail": "The team trained neural networks on EEG to detect patterns of anaesthesia-induced unconsciousness, then compressed them to run on edge-AI hardware in real time. The paper, in BioMedInformatics, presents it as decision support for anaesthesiologists rather than a replacement. Patient monitoring during surgery today relies mainly on vital signs such as heart rate and blood pressure.",
+  "sources": [
+    {
+      "title": "Compact AI for real-time brain monitoring under general anaesthesia (University of Limerick, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1154832",
+      "kind": "primary"
+    },
+    {
+      "title": "UL research explores AI technology to improve brain monitoring during anaesthesia (University of Limerick)",
+      "url": "https://www.ul.ie/news/ul-research-explores-ai-technology-to-improve-brain-monitoring-during-anaesthesia",
+      "kind": "primary"
+    }
+  ]
+}

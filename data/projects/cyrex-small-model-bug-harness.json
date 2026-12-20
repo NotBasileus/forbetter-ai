@@ -1,0 +1,6 @@
+{
+  "id": "cyrex-small-model-bug-harness",
+  "name": "Cyrex small-model bug-hunting harness",
+  "description": "A research system from Cyrex that uses a small open AI model inside a rule-based harness to rank code for memory-safety bug hunting in open-source projects.",
+  "status": "active"
+}

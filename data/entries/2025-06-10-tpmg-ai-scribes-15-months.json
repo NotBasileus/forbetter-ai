@@ -1,0 +1,38 @@
+{
+  "id": "2025-06-10-tpmg-ai-scribes-15-months",
+  "date": "2025-06-10",
+  "added": "2026-12-20",
+  "title": "Doctors and patients report better visits as AI scribes reach 7,260 doctors: Permanente",
+  "project": "tpmg-ambient-ai-scribes",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Time saved only estimated; surveys had no baseline",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The Permanente Medical Group in Northern California, part of Kaiser Permanente, reported in NEJM Catalyst.",
+  "in_short": "After its earlier short rollout, the group reports more than a year of wide use. Most doctors surveyed said the AI scribe improved their conversations with patients. Nearly half of patients surveyed said their doctor looked at the screen less.",
+  "impact": "From October 2023 to December 2024, 7,260 physicians used ambient AI scribes in 2,576,627 encounters (AMA). The group estimates 15,791 hours of note time saved against non-users, without saying how. In a survey of 102 physicians, 84% reported a positive effect on visit interactions; the AMA reports 82% said work satisfaction improved. Of 118 patients surveyed, 47% said their doctor looked at the computer less. 56% reported better visit quality; none reported worse.",
+  "caveats": "Figures come from the group that runs the program, in NEJM Catalyst; the pages opened do not say if it was peer reviewed. The hours saved figure is an estimate, and burnout and time in notes were reported as reduced without figures. Surveys were small next to the number of users. The vendor changed partway through. Patient health was not measured. Dated by Kaiser Permanente's post of 10 June 2025; the paper may be slightly earlier.",
+  "in_detail": "A 63-week evaluation of an ambient AI scribe rollout across The Permanente Medical Group, following the 10-week pilot. Use was concentrated among frequent users. The top third accounted for 89% of activations and saved more than twice as much time per note as lighter users. Adoption did not track physician age or years since training.",
+  "sources": [
+    {
+      "title": "Post on AI scribe results at The Permanente Medical Group (Look Inside Kaiser Permanente)",
+      "url": "https://lookinside.kaiserpermanente.org/?p=26012",
+      "kind": "primary"
+    },
+    {
+      "title": "AI scribes save 15,000 hours and restore human side of medicine (AMA)",
+      "url": "https://ama-assn.org/practice-management/digital-health/ai-scribes-save-15000-hours-and-restore-human-side-medicine",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2024-03-18-tpmg-ai-scribe-10-week-rollout"
+}

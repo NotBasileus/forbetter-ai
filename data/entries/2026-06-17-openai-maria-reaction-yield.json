@@ -1,0 +1,32 @@
+{
+  "id": "2026-06-17-openai-maria-reaction-yield",
+  "date": "2026-06-17",
+  "added": "2026-12-20",
+  "title": "AI suggestion raised reaction yields in robotic lab tests: OpenAI and Molecule.one",
+  "project": "molecule-one-maria",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Mean yield up about half; same product, better output",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "OpenAI, whose GPT-5.4 model made the proposals, and Molecule.one, which ran them in its robotic laboratory.",
+  "in_short": "An OpenAI model suggested a change to a common chemical reaction used in making medicines. Robots tested it on thousands of small reactions, and the amount of product rose by about half. Human chemists confirmed the gain on most of the cases they repeated.",
+  "impact": "Across two experimental cycles of 10,080 reactions, mean yield rose from 16.6% to 25.2% (OpenAI). The share of reactions above 30% yield rose from 15.6% to 37.5%. Yields improved for 88% and 83% of the two sets of building blocks tested. Human chemists then repeated representative reactions at bench scale, where yields rose for 11 of 14 pairs, eight of them more than twofold.",
+  "caveats": "Reported by the model's maker and the laboratory that ran the tests. The work is a preprint that four outside chemists reviewed but no journal has published, and OpenAI says independent replication is still needed. People set the goals, chose which proposals to test and corrected some steps, so the AI's share is not separated. Of four proposals tested, one was disproven. The benefit so far is laboratory output, not any medicine.",
+  "in_detail": "The model worked through Molecule.one's agentic chemistry platform, which translated proposals into high-throughput screens run by robots. The comparison is a side-by-side one: the same pairs of building blocks were run with and without the suggested change. A cheaper variant of the suggestion performed with little loss. The project is the earlier of two reported collaborations between the platform and frontier models.",
+  "sources": [
+    {
+      "title": "An AI chemist improves a reaction (OpenAI)",
+      "url": "https://openai.com/index/ai-chemist-improves-reaction",
+      "kind": "primary"
+    }
+  ]
+}

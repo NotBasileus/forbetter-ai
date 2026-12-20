@@ -1,0 +1,33 @@
+{
+  "id": "2026-06-18-westminster-council-ai-contact-centre",
+  "date": "2026-06-18",
+  "added": "2026-12-20",
+  "title": "Council AI chatbot answers 89.5% of queries without staff: Westminster City Council",
+  "project": "westminster-council-ai-contact-centre",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Call wrap-up cut from 3 to 2 minutes; under three times",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Westminster City Council in London, with Microsoft.",
+  "in_short": "A London council answers residents' first questions with an AI chatbot and uses AI call notes in its contact centre. The chatbot now settles most queries without passing them to staff, and calls take less time to wrap up.",
+  "impact": "Since its September 2025 launch, the chatbot has handled 33,400 queries and answered 89.5% without referral to an agent. The earlier chatbot handled about 300 a month. Wrap-up time per call fell from 3 minutes to 2, which the council estimates saves about 500,000 minutes a year (Microsoft UK Stories).",
+  "caveats": "Figures from the council and Microsoft, which supplies the tools; how times were measured and what counts as answered is not stated. Under a year of data, so chance or seasonal change could explain part of the change. The wrap-up gain comes from the new platform and AI notes together. No figures on residents' waits or satisfaction.",
+  "in_detail": "The council built its chatbot in Microsoft Copilot Studio. It also moved to the Dynamics 365 Contact Centre platform, which adds real-time transcription and AI-generated call summaries. Design drew on a review of over 3,000 call recordings. The council receives around 500,000 requests a year, mostly by phone.",
+  "sources": [
+    {
+      "title": "'Reducing friction': How AI is helping Westminster City Council offer a better service to residents (Microsoft UK Stories)",
+      "url": "https://ukstories.microsoft.com/?p=81031",
+      "kind": "primary"
+    }
+  ]
+}

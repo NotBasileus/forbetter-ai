@@ -1,0 +1,42 @@
+{
+  "id": "2026-02-04-lunar-ai-home-battery-savings",
+  "date": "2026-02-04",
+  "added": "2026-12-20",
+  "title": "AI battery control saved California homes $338 more a year, company says: Lunar Energy",
+  "project": "lunar-ai-home-energy",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Dollar saving against standard battery mode, with no bill total",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Lunar Energy, a US maker of home batteries and the software that runs them.",
+  "in_short": "A home battery company says its AI saved California customers more over a year than the battery's standard setting. The AI decides when batteries store, use or share power.",
+  "impact": "Lunar Energy says California customers using Lunar AI saved an additional $338 on average last year. The comparison is a standard battery operating mode (company blog, 11 November 2026). The figure first appeared with the company's funding news on 4 February 2026, when Canary Media reported it as a yearly average.",
+  "caveats": "A company figure with no method, sample size or exact period published. The page does not say how the standard-mode comparison was worked out, or what share of a typical bill the saving is. Payments customers earn by joining grid-support programs are a separate figure and are left out. A pv magazine report on summer 2026 savings could not be opened.",
+  "in_detail": "Lunar AI uses a home's energy use, electricity rates and weather to schedule battery charging. It also decides when to charge an electric car. The company's Gridshare platform connects more than 150,000 distributed energy devices for Lunar and its partners. The saving is stated against the same battery in a standard operating mode; how that counterfactual was estimated is not described.",
+  "sources": [
+    {
+      "title": "Announcing the next-generation Lunar System and Fast Charger (Lunar Energy)",
+      "url": "https://www.lunarenergy.com/blog/announcing-the-next-generation-lunar-system-and-fast-charger",
+      "kind": "primary"
+    },
+    {
+      "title": "Lunar Energy lands $232M to boost smart home batteries (Canary Media)",
+      "url": "https://www.canarymedia.com/articles/climatetech-finance/lunar-energy-lands-232m-home-batteries",
+      "kind": "independent"
+    },
+    {
+      "title": "Lunar Energy Raises Millions to Support VPPs, Home Battery Energy Storage (Power Magazine)",
+      "url": "https://www.powermag.com/lunar-energy-raises-millions-to-support-vpps-home-battery-energy-storage/",
+      "kind": "independent"
+    }
+  ]
+}

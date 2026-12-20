@@ -1,0 +1,35 @@
+{
+  "id": "2025-02-21-kumc-abridge-survey-jamia-open",
+  "date": "2025-02-21",
+  "added": "2026-12-20",
+  "title": "Peer review confirms clinicians' survey gains with an AI scribe: KU Medical Center",
+  "project": "kumc-abridge-ai-scribe",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Confirms the preprint; perceived gains with no measured baseline",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "University of Kansas Medical Center and University of Kansas Health System staff, with an Abridge author; published in JAMIA Open.",
+  "in_short": "A survey of Kansas clinicians using an AI note-drafting tool passed peer review with the same main findings as its preprint. Most said their after-hours note time and burnout risk went down.",
+  "impact": "In JAMIA Open, the odds ratios matched the preprint: 6.91 for ease of the documentation workflow and 4.95 for completing notes, both P<.001. Of 99 clinicians answering after implementation, 73% said after-hours documenting time decreased. 67% said burnout risk decreased, 64% said job satisfaction increased and 77% said documentation burden decreased. 48% agreed they could see an extra patient if needed.",
+  "caveats": "Clinicians' own survey answers, with no comparison group; the pre-survey was anonymous and the post-survey was not. One author works for Abridge, which makes the tool. Perceived changes, not measured time or validated burnout scores. Response counts were given as 93 before and 99 after, against 94 and 101 in the preprint abstract.",
+  "in_detail": "The journal version reports 93 of 181 clinicians responding before implementation (51.9%) and 99 of 133 after (74.4%). It is designated quality improvement and analyzes responses with proportional odds logistic regression. Specialty type and days of use did not significantly affect answers.",
+  "sources": [
+    {
+      "title": "Enhancing clinical documentation with ambient artificial intelligence: a quality improvement survey assessing clinician perspectives on work burden, burnout, and job satisfaction (JAMIA Open, PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11843214/",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2024-08-26-kumc-abridge-survey-preprint"
+}

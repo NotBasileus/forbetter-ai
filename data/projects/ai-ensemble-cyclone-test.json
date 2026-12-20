@@ -1,0 +1,6 @@
+{
+  "id": "ai-ensemble-cyclone-test",
+  "name": "Test of AI ensemble models on tropical cyclones (INRIA, Sorbonne, AXA)",
+  "description": "An independent comparison of AI ensemble weather models with ECMWF's physics-based ensemble on tropical cyclone track and intensity.",
+  "status": "active"
+}

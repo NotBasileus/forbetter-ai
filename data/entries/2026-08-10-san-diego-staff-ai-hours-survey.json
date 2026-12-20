@@ -1,0 +1,43 @@
+{
+  "id": "2026-08-10-san-diego-staff-ai-hours-survey",
+  "date": "2026-08-10",
+  "added": "2026-12-20",
+  "title": "City staff survey estimates 47,500 hours a year saved with AI assistants: San Diego",
+  "project": "san-diego-city-ai-assistants",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Survey estimate of hours saved; no baseline or method",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The City of San Diego, which gave its roughly 13,000 employees Microsoft Copilot, Copilot Chat and Google Gemini.",
+  "in_short": "San Diego gave city workers AI assistants for writing and office work. A staff survey estimates the tools save tens of thousands of work hours a year, but how this was worked out is not published.",
+  "impact": "A post-deployment staff survey estimated 47,500 employee hours saved a year, worth US$3.8 million (Cities Today). The city's November 2026 release repeats both figures for about 13,000 employees equipped with Copilot, without a method. Most survey respondents said the tools made their work more accurate.",
+  "caveats": "An estimate from the city's own staff survey; sample, response rate and method are not given, and no measured time is reported. Whether residents got faster or better service was not measured. The estimate may have been made before August 2026. Close call: entered as an estimate with method not stated, following the CDC staff chat entry.",
+  "in_detail": "The city began deploying Microsoft 365 Copilot, Google Gemini and Copilot Chat in 2025 across a workforce of about 13,000. A governance subcommittee reviews proposed uses and had received 33 use cases. The hours figure is an annual survey-based estimate, not a record of time logged.",
+  "sources": [
+    {
+      "title": "City of San Diego recognized as a top digital city for innovations in government (City of San Diego, 24 November 2026)",
+      "url": "https://www.sandiego.gov/sites/default/files/2026-11/2026-11-24-city-of-san-diego-recognized-as-a-top-digital-city-for-innovations-in-government.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "How San Diego built a foundation for AI at scale (Cities Today)",
+      "url": "https://cities-today.com/?p=74315",
+      "kind": "independent"
+    },
+    {
+      "title": "Digital Cities 2026: 500,000 or more population category (Government Technology)",
+      "url": "https://www.govtech.com/digital-cities-2026-500-000-or-more-population-category",
+      "kind": "independent"
+    }
+  ]
+}

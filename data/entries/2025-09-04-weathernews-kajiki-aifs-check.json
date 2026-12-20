@@ -1,0 +1,34 @@
+{
+  "id": "2025-09-04-weathernews-kajiki-aifs-check",
+  "date": "2025-09-04",
+  "added": "2026-12-20",
+  "title": "AI model led on Typhoon Kajiki's track for two days, not beyond: ECMWF AIFS",
+  "project": "ecmwf-aifs",
+  "category": "weather",
+  "regions": [
+    "Viet Nam"
+  ],
+  "org_types": [
+    "intergovernmental",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "One storm; best only at short range",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Weathernews, a Japanese weather company, checked forecasts from ECMWF's AI model and other global models; Viet Nam's weather agency supplied rainfall observations.",
+  "in_short": "A weather company checked forecasts for Typhoon Kajiki, which hit central Viet Nam in August 2025. Europe's AI forecast model placed the storm best for the first two days. Over the longer forecast, two physics-based models did better.",
+  "impact": "For Kajiki, AIFS kept position errors under 50 km up to 48 hours ahead. That beat the six US, UK, Japanese, Canadian and German models compared. On cumulative track error to 102 hours, the UK Met Office model was best, then Germany's ICON, then AIFS (Weathernews blog).",
+  "caveats": "One storm, checked by a forecasting company, with no error figures beyond the 48-hour threshold. Rainfall was compared only for physics-based models. Forecast accuracy is a step from harm avoided, which was not measured.",
+  "in_detail": "Weathernews compared track forecasts from AIFS, GFS, UKMET, JMA's GSM, CMC, NOAA's HFSA and DWD's ICON for Typhoon No. 13, Kajiki, which made landfall on 25 August 2025. AIFS, run operationally by ECMWF, had the lowest position errors through 48 hours but ranked third on cumulative error to 102 hours. The post is a single-storm verification, not a season-wide study.",
+  "sources": [
+    {
+      "title": "Typhoon Kajiki forecast review (Weathernews blog)",
+      "url": "https://global.weathernews.com/blog/article-2025090401/",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2025-07-01-ecmwf-aifs-ens-operational"
+}

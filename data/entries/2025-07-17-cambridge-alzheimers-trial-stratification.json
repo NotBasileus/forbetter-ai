@@ -1,0 +1,32 @@
+{
+  "id": "2025-07-17-cambridge-alzheimers-trial-stratification",
+  "date": "2025-07-17",
+  "added": "2026-12-20",
+  "title": "AI sorting of past trial patients found a group an Alzheimer's drug helped: Cambridge",
+  "project": "cambridge-alzheimers-stratification",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Decline slowed 46% in AI-picked subgroup of a null trial",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University of Cambridge researchers led by Zoe Kourtzi, published in Nature Communications.",
+  "in_short": "An AI model re-sorted patients from a finished Alzheimer's drug trial that had shown no benefit, using past trial data. In the early, slow-progressing patients it picked out, the drug slowed decline in memory and thinking by almost half.",
+  "impact": "In Cambridge's re-analysis of the AMARANTH trial, the model identified early-stage, slow-progressing patients with mild cognitive impairment. In them, the drug slowed cognitive decline by 46%. The trial had shown no effect across all participants. The team says its predictions are three times more accurate than standard clinical assessments. Those use memory tests, MRI scans and blood tests (University of Cambridge release).",
+  "caveats": "A re-analysis of one completed trial, not a new trial; the subgroup finding has not been confirmed in a prospective study. The release does not name the drug, give patient numbers or say how accuracy was measured. Its claims of faster, cheaper trials are projections. The team that built the model ran the analysis, though the paper was peer reviewed. An earlier preprint was not checked.",
+  "in_detail": "The model predicts whether, and how quickly, people at an early stage progress to Alzheimer's disease. Applied to AMARANTH participants, it split them into slow and fast progressors before the drug's effect was assessed within each group. The paper, titled as AI-guided patient stratification improving outcomes and efficiency in the trial, appeared in Nature Communications.",
+  "sources": [
+    {
+      "title": "AI can accelerate search for more effective Alzheimer's medicines by streamlining clinical trials (University of Cambridge)",
+      "url": "https://www.cam.ac.uk/research/news/ai-can-accelerate-search-for-more-effective-alzheimers-medicines-by-streamlining-clinical-trials",
+      "kind": "primary"
+    }
+  ]
+}

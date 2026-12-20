@@ -1,0 +1,43 @@
+{
+  "id": "2026-11-30-gemini-maria-one-pot-reaction",
+  "date": "2026-11-30",
+  "added": "2026-12-20",
+  "title": "AI-proposed chemical process confirmed in a robotic lab in 31 days: Molecule.one",
+  "project": "molecule-one-maria",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "New lab process confirmed; pace about twice a previous project",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-06-17-openai-maria-reaction-yield",
+  "who": "Molecule.one and Google DeepMind's science team, using Google's Gemini 4 model and Molecule.one's Maria platform with a robotic laboratory.",
+  "in_short": "A Google model proposed a new one-step way of joining common chemical building blocks into drug-like molecules. A robotic laboratory confirmed it worked, about a month after the first prompt. Most of the molecules made were not listed in large commercial catalogues.",
+  "impact": "Molecule.one reports the project ran 31 days from the first prompt to a confirmed result. That is about twice the pace of a similar project in June. The model produced 10 hypotheses and chemists selected 3. In a second round of 1,728 small-scale reactions, 37 of 96 building-block pairs passed 10% yield. At larger scale 6 of 7 hits reproduced, the median yield rose from 16.1% to 20.5%, and the best reached 76.3%. Of 52 products made, 39 had no exact match in two large commercial catalogues.",
+  "caveats": "Reported by the two companies in their own preprint, which is not peer-reviewed. Expert chemists approved each stage and ran the larger-scale work, so the AI's share is not separated. Yields are low, and the figures are about laboratory chemistry, not any medicine. The post's text and one figure caption disagree on the number of reactions. One model plan held an incompatible combination, which the laboratory caught.",
+  "in_detail": "The companies describe this as near-autonomous discovery. The model generated and ranked hypotheses, and the platform turned a chosen proposal into experimental plans in about 30 minutes. Robots then ran the screens. The work is posted as a technical preprint on ChemRxiv dated November 30, 2026. Catalogue checks against two commercial libraries were used to argue the products were new rather than rediscovered.",
+  "sources": [
+    {
+      "title": "Near-autonomous chemical reaction discovery with Gemini and Maria (Molecule.one)",
+      "url": "https://www.molecule.one/posts/near-autonomous-chemical-reaction-discovery-with-gemini-and-maria",
+      "kind": "primary"
+    },
+    {
+      "title": "Google DeepMind and Molecule.one develop a new chemical process with AI in 31 days (chemeurope)",
+      "url": "https://www.chemeurope.com/en/news/1190463/google-deepmind-and-molecule-one-develop-new-chemical-process-with-ai-in-31-days.html",
+      "kind": "independent"
+    },
+    {
+      "title": "AI is close to making real-world scientific discoveries on its own (TechCrunch)",
+      "url": "https://techcrunch.com/2026/11/30/ai-is-close-to-making-real-world-scientific-discoveries-on-its-own/",
+      "kind": "independent"
+    }
+  ]
+}

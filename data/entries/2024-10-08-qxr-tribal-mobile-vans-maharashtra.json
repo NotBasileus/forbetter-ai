@@ -1,0 +1,32 @@
+{
+  "id": "2024-10-08-qxr-tribal-mobile-vans-maharashtra",
+  "date": "2024-10-08",
+  "added": "2026-12-20",
+  "title": "AI X-ray reading cut the wait for TB sputum collection from 1.5 months to a week: qXR",
+  "project": "qure-qxr-maharashtra-tribal-vans",
+  "category": "health",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Sputum collection wait cut from over 1.5 months to a week",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Qure.ai with STDC Nagpur, which runs mobile X-ray vans in tribal districts of Maharashtra.",
+  "in_short": "On mobile X-ray vans serving remote tribal areas in western India, AI reading of chest X-rays flagged people with possible tuberculosis on the spot. Sputum samples for testing were then collected within about a week instead of over a month.",
+  "impact": "Qure.ai reports that STDC Nagpur added its qXR software in January 2023. Turnaround for sputum collection then fell from over 1.5 months, when no radiologist was on site, to about one week. Over 6,500 X-rays were taken across 16 districts. Of these, 730 were flagged as abnormal and 728 people were marked as presumptive TB.",
+  "caveats": "A vendor case study with no outside check. No confirmed TB cases, treatment starts or comparison with symptom screening are reported, and the period covered by the X-ray count is not given. Faster sputum collection is a step towards earlier diagnosis, not proof of it.",
+  "in_detail": "STDC Nagpur's mobile vans, running since 2019, took chest X-rays in remote tribal districts with no radiologist on site. qXR flags presumptive or abnormal cases in real time, which the case study credits for removing the wait before sputum collection for confirmatory testing.",
+  "sources": [
+    {
+      "title": "Qure.ai transforms TB screening in tribal communities (Qure.ai)",
+      "url": "https://qure.ai/impact_stories/qure-ai-transforms-tb-screening-in-tribal-communities",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-15-abcd-teens-educational-ai-apps-cognition",
+  "date": "2026-12-15",
+  "added": "2026-12-20",
+  "title": "Teens who used AI homework apps scored lower on thinking tests: UCSF study",
+  "project": "ai-homework-help-apps",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Users scored 8.8 points below non-users, under a tenth",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "Researchers led by Jason Nagata at the University of California, San Francisco, using data from the Adolescent Brain Cognitive Development Study.",
+  "in_short": "In a US study, teens whose phones showed use of AI homework-help apps scored lower on thinking tests than teens who did not use them. General and companion chatbots showed no such link. The study cannot show which came first.",
+  "impact": "Among 780 adolescents whose phone app use was tracked over three weeks, 40 (5.1%) used educational AI chatbot apps. They averaged 100.3 on an overall cognition score against 109.1 for non-users, 8.8 points lower; the analysis adjusted for demographic and socioeconomic factors. Gaps were clearest in vocabulary comprehension and episodic memory. General-purpose and companion chatbot use showed no significant link (BMC Medicine paper, as reported by PsyPost and Futurism).",
+  "caveats": "An association, not a trial: the authors say it cannot show whether app use lowered scores or struggling teens turned to the apps. Only 40 teens used educational apps, and data date from 2022 to 2024. The paper would not open, so figures come from news coverage, and it may have appeared before 15 December 2026. Apps are not named.",
+  "in_detail": "The study compared app users and non-users aged about 14 to 17 in the Adolescent Brain Cognitive Development Study. App use was measured passively from phone logs, and cognition from standard tests. Teens were grouped by use of educational, general-purpose or companion chatbot apps. It is an observational analysis published in BMC Medicine.",
+  "sources": [
+    {
+      "title": "Artificial intelligence chatbot use and cognitive outcomes among adolescents (BMC Medicine)",
+      "url": "https://link.springer.com/article/10.1186/s12916-026-05464-w",
+      "kind": "primary"
+    },
+    {
+      "title": "Teens using homework AI trail peers by nearly 9 cognitive points (PsyPost)",
+      "url": "https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/",
+      "kind": "independent"
+    },
+    {
+      "title": "Teens who use 'educational chatbots' are performing far worse than their peers, paper finds (Futurism)",
+      "url": "https://futurism.com/artificial-intelligence/teens-educational-chatbots-performance",
+      "kind": "independent"
+    }
+  ]
+}

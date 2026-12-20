@@ -1,0 +1,34 @@
+{
+  "id": "2026-10-01-ai-ensembles-cyclone-extremes-test",
+  "date": "2026-10-01",
+  "added": "2026-12-20",
+  "title": "AI models tracked cyclones better but forecast them too weak: INRIA and AXA study",
+  "project": "ai-ensemble-cyclone-test",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "research institute",
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Better storm positions, but weaker winds than physics ensemble",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Researchers at INRIA, Sorbonne Université (CNRS, LIP6), the insurer AXA and the Polish Academy of Sciences, who did not build the models they tested.",
+  "in_short": "An outside study compared three AI forecast models with Europe's leading physics-based ensemble on past tropical cyclones. The AI models placed storms more accurately, but forecast them too weak and almost never predicted rapid strengthening.",
+  "impact": "On 53 storms in 2025, FGN placed storms better than ECMWF's IFS-ENS for about 90% of storms. On 125 storms from 2021 to 2023, GenCast did so for 68%; FourCastNet 3's lead was not significant. All three made storms too weak, most of all strong storms, with too little ensemble spread. Rapid intensification was almost absent from raw forecasts; after bias correction they caught about one event in five, with most flags false alarms (arXiv preprint).",
+  "caveats": "Past storms only, and a preprint not yet peer reviewed. The authors trace the weak storms to the models' roughly 0.25-degree grid, too coarse for a storm's core. Several authors work at AXA, an insurer, which does not build the models. The exact posting date was not confirmed. It is dated to the start of October 2026, the month in its arXiv number, and was likely posted later that month.",
+  "in_detail": "The study scored GenCast, FourCastNet 3 and FGN against IFS-ENS in two settings. Versions trained on ERA5 reanalysis were tested on 2021 to 2023; operational versions fine-tuned on HRES analyses were tested on 2025. Track skill used probability-density and footprint scores, intensity used CRPS and peak-wind bias, and wind-pressure links were checked with copulas. Better local CRPS did not carry over to better peak winds.",
+  "sources": [
+    {
+      "title": "Can AI forecast the extremes? Evaluating probabilistic weather models on tropical cyclones (arXiv)",
+      "url": "https://arxiv.org/pdf/2610.22077",
+      "kind": "primary"
+    }
+  ]
+}

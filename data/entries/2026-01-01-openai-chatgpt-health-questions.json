@@ -1,0 +1,32 @@
+{
+  "id": "2026-01-01-openai-chatgpt-health-questions",
+  "date": "2026-01-01",
+  "added": "2026-12-20",
+  "title": "Over 40 million people a day ask ChatGPT health questions, OpenAI says: ChatGPT",
+  "project": "chatgpt-health-questions",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Usage counts only; no benefit measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "OpenAI, in its report AI as a Healthcare Ally.",
+  "in_short": "OpenAI says tens of millions of people a day ask ChatGPT about health, many outside clinic hours or far from a hospital. The report shows how much the chatbot is used, not whether its answers helped.",
+  "impact": "From anonymized message logs, OpenAI reports that more than 40 million people ask healthcare questions every day, more than 5% of all ChatGPT messages. About one in four of its more than 800 million regular users sends a healthcare prompt each week. Seven in 10 healthcare conversations happen outside 8am to 5pm local time. Areas more than 30 minutes from a hospital averaged over 580,000 healthcare messages a week in late 2025 (OpenAI report).",
+  "caveats": "Usage counts reported by the company. No benefit, accuracy or harm was measured, and the report's patient stories are anecdotes. An Oxford trial on this site found chatbots did not help the public make better health decisions. The report gives only a month, January 2026, so it is dated to the 1st; the exact release day was not confirmed.",
+  "in_detail": "The January 2026 report draws on de-identified ChatGPT message logs and an OpenAI survey of US adults whose method is not described. It also cites American Medical Association figures on physicians' use of AI. It reports no controlled study of ChatGPT's effect on health.",
+  "sources": [
+    {
+      "title": "AI as a Healthcare Ally, January 2026 (OpenAI)",
+      "url": "https://cdn.openai.com/pdf/2cb29276-68cd-4ec6-a5f4-c01c5e7a36e9/OpenAI-AI-as-a-Healthcare-Ally-Jan-2026.pdf",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2026-02-23-anne-arundel-gist-voicemail-summaries",
+  "date": "2026-02-23",
+  "added": "2026-12-20",
+  "title": "AI summarises residents' voicemails in seconds for county staff: Anne Arundel GIST",
+  "project": "anne-arundel-gist",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "No measured before-and-after times; processing takes seconds",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Anne Arundel County's Office of Community Engagement and Constituent Services in Maryland, with AWS.",
+  "in_short": "A Maryland county office uses AI to transcribe, summarise and sort residents' voicemails and letters before staff act on them. Staff used to spend a large part of each request on this paperwork.",
+  "impact": "On the AWS Public Sector Blog, voicemail audio is summarised and categorised in under 20 seconds. Before, transcribing, summarising and sorting a case could take 45 minutes or more before staff could address the problem. The post says this now needs almost no manual effort.",
+  "caveats": "Written by AWS staff, with no measured before-and-after times, case counts or method; the 45 minutes is what the work can take. Whether residents got answers sooner was not measured. The launch date is not given.",
+  "in_detail": "GIST (Generative Intelligence Summaries and Tagging) links the county's case management system to Amazon Bedrock models, starting with Claude and testing Amazon Nova. Amazon Transcribe and Textract handle audio and letters, and guardrails filter outputs. The office receives hundreds of resident concerns a day by phone, online and letter.",
+  "sources": [
+    {
+      "title": "Anne Arundel County integrates generative AI into case management to empower staff and improve citizen services (AWS Public Sector Blog)",
+      "url": "https://aws.amazon.com/blogs/publicsector/anne-arundel-county-integrates-generative-ai-into-case-management-to-empower-staff-and-improve-citizen-services",
+      "kind": "primary"
+    }
+  ]
+}

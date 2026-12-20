@@ -1,0 +1,43 @@
+{
+  "id": "2026-02-06-virginia-beach-beach-bot-queries",
+  "date": "2026-02-06",
+  "added": "2026-12-20",
+  "title": "AI website assistant took about 1,300 questions in its first month: Virginia Beach",
+  "project": "virginia-beach-beach-bot",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Usage counts only; no baseline",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The City of Virginia Beach, Virginia, with Amazon Web Services.",
+  "in_short": "Virginia Beach added an AI chat assistant to every page of its city website, answering from city pages, news and events. It is being used, but no one has reported whether it saves residents time or calls.",
+  "impact": "The AWS Public Sector Blog reports about 1,300 queries in the first month after the December 2025 launch. Government Technology later reported roughly 288,000 user sessions during a three-month pilot, from the city's Digital Cities Survey entry.",
+  "caveats": "Use counts only, from the city and its cloud provider. Neither source says how use was counted, and the two figures are hard to reconcile. The city expects fewer calls but has reported no measured drop, and no accuracy or satisfaction figures. The city calls the tool a beta.",
+  "in_detail": "Launched on 11 December 2025 as Beach Bot, the assistant searches city web pages, news releases, blogs and calendar events. It answers follow-up questions, and users can rate answers. It took about seven months from concept to launch on AWS generative AI services, and all interactions are logged.",
+  "sources": [
+    {
+      "title": "City of Virginia Beach launches AI-powered search assistant to transform citizen access to information (AWS Public Sector Blog)",
+      "url": "https://aws.amazon.com/blogs/publicsector/city-of-virginia-beach-launches-ai-powered-search-assistant-to-transform-citizen-access-to-information",
+      "kind": "primary"
+    },
+    {
+      "title": "Beach Bot: AI-powered search (City of Virginia Beach)",
+      "url": "https://virginiabeach.gov/connect/blog/beach-bot-ai-powered-search",
+      "kind": "primary"
+    },
+    {
+      "title": "Digital Cities 2026: 250,000 to 499,999 population category (Government Technology)",
+      "url": "https://www.govtech.com/digital-cities-2026-250-000-to-499-999-population-category",
+      "kind": "independent"
+    }
+  ]
+}

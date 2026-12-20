@@ -1,0 +1,33 @@
+{
+  "id": "2025-10-01-las-vegas-ai-intersection-analytics",
+  "date": "2025-10-01",
+  "added": "2026-12-20",
+  "title": "AI junction video counted cars well but missed many pedestrians in pilot: Las Vegas",
+  "project": "rtc-southern-nevada-ai-intersection-analytics",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Accuracy against manual counts, with no earlier method compared",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "The Regional Transportation Commission of Southern Nevada with the City of Las Vegas, using Derq's AI video analytics.",
+  "in_short": "In a Las Vegas pilot, AI reading traffic camera video counted cars accurately and flagged red-light running and near misses reliably. But it miscounted many pedestrians and cyclists, and its signal timing measures could not be checked.",
+  "impact": "Against manual checks of recorded video at 20 intersections, the AI's counts were 92.2% accurate overall, short of a 95% target. They were 98.00% accurate for vehicles but 70.09% for pedestrians and cyclists. Precision for red-light running, speeding and near-miss events exceeded 97.5%. Its signal performance measures could not be validated for lack of data (the commission's final report to US DOT).",
+  "caveats": "Reported by the agency that ran the pilot, with engineering firms supporting the evaluation. No sample sizes or recall figures were given. The AI's near-miss data led the city to give pedestrians a head start at three crossings. One saw vehicle near misses fall; another saw safety events rise. The report is dated October 2025 and was posted later, so it is dated to the first of the month.",
+  "in_detail": "The analytics used existing video detection feeds at 20 downtown and Medical District intersections, on an on-premise server. It was part of a federal SMART grant Stage 1 project from August 2023 to June 2025. Counts were checked against manual review of recorded footage and separate field cameras and sensors at peak hours. The report advises against relying on the signal performance data or adding that component in Stage 2.",
+  "sources": [
+    {
+      "title": "Safer, Smarter, Faster: pairing cloud-based vehicle preemption and AI intersection vehicle analytics, Stage 1 final implementation report (RTC Southern Nevada, on US DOT site)",
+      "url": "https://www.transportation.gov/sites/dot.gov/files/2026-06/RTCSNV%20Final%20Implementation%20Report%20with%20Appendix-Stage%201%20FINAL%20v5_508%20compliant.pdf",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2024-08-22-stop-for-kids-saddle-rock",
+  "date": "2024-08-22",
+  "added": "2026-12-20",
+  "title": "More drivers stop fully at stop signs watched by AI cameras, maker says: Stop for Kids",
+  "project": "stop-for-kids-cameras",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Full stops rose from 3 in 100 cars to 85%",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Stop for Kids, a startup founded by Kamran and Kiyan Barelli, with the village of Saddle Rock, New York.",
+  "in_short": "A village on Long Island put AI cameras at stop signs that ticket drivers who roll through. The company says almost no drivers stopped fully before, and most do now.",
+  "impact": "On Streetsblog USA, citing the company, only 3 of 100 cars reliably stopped at the line in Saddle Rock before the cameras. Compliance reached 85 percent within 90 days and 95 percent by August 2024. IEEE Spectrum (July 2025), citing chief executive Kamran Barelli, gives 3% to 84% within 90 days and 94% now.",
+  "caveats": "All figures come from the company's founders, and neither source says how stops were counted. There are no comparison sites and no independent check. Full stops are a step from crashes and injuries, which were not reported. A civil liberties advocate quoted by IEEE Spectrum says such claims are rarely backed by independent studies. The cameras went in about 2022, so the figures may have been published earlier than this date.",
+  "in_detail": "Cameras at village intersections use computer vision to box each vehicle and judge whether it came to a full stop. Only footage of violations is kept, with faces blurred. Violation clips are matched to vehicle registration records so the village can mail tickets, with fines set locally. The company reports a false-positive rate under 0.06 percent, in an uncontrolled before-and-after comparison.",
+  "sources": [
+    {
+      "title": "This company will help cities end stop sign running, free (Streetsblog USA)",
+      "url": "https://usa.streetsblog.org/2024/08/22/this-company-will-help-cities-end-stop-sign-running-free",
+      "kind": "independent"
+    },
+    {
+      "title": "AI intersection monitoring of stop-sign cameras (IEEE Spectrum)",
+      "url": "https://spectrum.ieee.org/ai-intersection-monitoring",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2018-11-28-waterloo-hydrant-leak-detection-lab",
+  "date": "2018-11-28",
+  "added": "2026-12-20",
+  "title": "Machine learning heard small water pipe leaks in lab tests: University of Waterloo",
+  "project": "waterloo-hydrant-leak-sensors",
+  "category": "food-water",
+  "regions": [
+    "Canada"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Lab detection threshold only, with no comparison to other methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Civil engineering researchers at the University of Waterloo, with unnamed industry partners.",
+  "in_short": "Researchers in Canada put sound sensors inside fire hydrants and used machine learning to pick out the noise of leaking water pipes. It found small leaks in lab tests; field tests had begun.",
+  "impact": "Per the university, in lab tests the system reliably detected leaks as small as 17 litres a minute. No detection rate, sample size or field results were given (University of Waterloo release, via R&D World).",
+  "caveats": "The university's own release, from lab tests only, with no detection or false alarm rates and no comparison with existing acoustic leak surveys. Industry partners are not named. A conference or journal paper may have reported the work earlier.",
+  "in_detail": "Hydrophones mounted inside existing fire hydrants record sound from the pipes. Signal processing prepares the recordings, and machine learning separates leak signatures from other noise in the network. The team was running field tests and working on locating leaks.",
+  "sources": [
+    {
+      "title": "AI could help cities detect expensive water leaks (University of Waterloo, via R&D World)",
+      "url": "https://www.rdworldonline.com/?p=17145",
+      "kind": "primary"
+    }
+  ]
+}

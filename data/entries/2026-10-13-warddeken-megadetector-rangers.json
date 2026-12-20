@@ -1,0 +1,44 @@
+{
+  "id": "2026-10-13-warddeken-megadetector-rangers",
+  "date": "2026-10-13",
+  "added": "2026-12-20",
+  "title": "AI cut the camera-trap photos rangers had to check by 81%: Warddeken",
+  "project": "warddeken-megadetector-monitoring",
+  "category": "nature",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "nonprofit",
+    "university",
+    "research institute"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Fortnightly processing hours fell a fifth; period cut to a third",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Warddeken Land Management's Indigenous rangers in West Arnhem Land, with Charles Darwin University and CSIRO, using the open MegaDetector model.",
+  "in_short": "Indigenous rangers in northern Australia used an AI animal detector to screen photos from their wildlife cameras. Far fewer photos needed checking by hand, and the rangers put the time they saved into other work.",
+  "impact": "On 1,572 hours of ranger camera-trap data, the number of images needing analysis fell from 925,088 to 172,290, an 81.4% cut. Processing took two months instead of six. Average processing time fell from 52.6 to 41.8 hours a fortnight (Charles Darwin University release on the Conservation Science and Practice paper).",
+  "caveats": "Figures come from the university's release; the journal paper was not opened and may predate it. No accuracy or missed-animal figures were given, and rangers still checked the AI's output. Rated on the smaller gain, fortnightly hours, as the lower reading. Saved time went to species identification, language records and community materials; no conservation outcome was measured.",
+  "in_detail": "Rangers ran MegaDetector, an open animal-detection model, over camera-trap photos from the Mayh monitoring program in the Warddeken Indigenous Protected Area. The study compares the same program's image load and processing time before and after the model was added, with no comparison group. Its authors frame the work around Indigenous-led use of AI, with people kept in the loop to verify results.",
+  "sources": [
+    {
+      "title": "Rangers reimagine AI in wildlife monitoring (Charles Darwin University)",
+      "url": "https://www.cdu.edu.au/news/rangers-reimagine-ai-wildlife-monitoring",
+      "kind": "primary"
+    },
+    {
+      "title": "Indigenous rangers play key role in critical wildlife monitoring (National Indigenous Times)",
+      "url": "https://nit.com.au/13-10-2026/26931/indigenous-rangers-in-critical-wildlife-monitoring",
+      "kind": "independent"
+    },
+    {
+      "title": "AI slashes Indigenous rangers' wildlife monitoring workload by 81% (Cyber Daily)",
+      "url": "https://www.cyberdaily.au/digital-transformation/14299-wallabygpt-ai-slashes-indigenous-rangers-wildlife-monitoring-workload-by-81",
+      "kind": "independent"
+    }
+  ]
+}

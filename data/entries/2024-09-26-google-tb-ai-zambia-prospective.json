@@ -1,0 +1,34 @@
+{
+  "id": "2024-09-26-google-tb-ai-zambia-prospective",
+  "date": "2024-09-26",
+  "added": "2026-12-20",
+  "title": "TB X-ray AI caught more cases than radiologists, with more false alarms: Google",
+  "project": "google-tb-xray-ai",
+  "category": "health",
+  "regions": [
+    "Zambia"
+  ],
+  "org_types": [
+    "company",
+    "research institute"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "More cases caught than radiologists, but more false alarms",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Google researchers with the Centre for Infectious Disease Research in Zambia, published in NEJM AI.",
+  "in_short": "At three clinics in Zambia, an AI system read chest X-rays for tuberculosis without changing anyone's care. At its preset setting it caught more cases than radiologists but raised more false alarms. It also fell short of the World Health Organization's target for catching cases.",
+  "impact": "In the NEJM AI study, 1,827 adults were analyzed for TB, 192 of them confirmed by culture or Xpert Ultra. At the high-sensitivity threshold fixed in advance, the AI caught 87% of cases against 76% for radiologists on average. But its specificity was 70% against 82%, so it failed the planned test of being no worse on false alarms. At an exploratory balanced threshold it scored 78% and 82%, no worse than radiologists on both.",
+  "caveats": "Neither the AI nor the radiologists reached the WHO target of 90% sensitivity; the AI met the 70% specificity target. Accuracy was lower in people with HIV. The AI's readings did not guide care, so effects on diagnosis and treatment were not measured. Google built the system and co-funded the study. The pages opened mention no earlier preprint. Rated mixed because one of the two planned comparisons failed.",
+  "in_detail": "A preregistered prospective observational study (NCT05139940) ran at three Lusaka health facilities from November 2021 to February 2023. It enrolled 1,932 adults with TB symptoms, household contacts of TB patients or new HIV diagnoses. The primary analysis tested noninferiority against 10 radiologists with a 5% margin. The AI's area under the curve was 0.87, and 0.83 in people with HIV against 0.90 without. A separate abnormality detector met its targets, with 97% sensitivity and 79% specificity. The Gates Foundation co-funded the work.",
+  "sources": [
+    {
+      "title": "Prospective Multi-Site Validation of AI to Detect Tuberculosis and Chest X-Ray Abnormalities (NEJM AI, author manuscript on PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11737584/",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2022-09-06-google-tb-xray-radiology"
+}

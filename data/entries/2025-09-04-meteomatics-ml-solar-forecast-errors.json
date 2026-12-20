@@ -1,0 +1,32 @@
+{
+  "id": "2025-09-04-meteomatics-ml-solar-forecast-errors",
+  "date": "2025-09-04",
+  "added": "2026-12-20",
+  "title": "Machine learning cut solar farm forecast errors 13%, company says: Meteomatics",
+  "project": "meteomatics-ai-power-forecasts",
+  "category": "energy",
+  "regions": [
+    "Colombia"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Errors 13% lower than a physics-only forecast model",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Meteomatics, a Swiss weather company, for one customer's two solar farms in Colombia.",
+  "in_short": "A weather company says its machine learning forecasts of how much power two solar farms would produce were more accurate than its physics-based forecasts. It does not say whether this was in live use or on past data.",
+  "impact": "Meteomatics reports its machine learning model had 13% lower errors on average than a purely physical model, at a customer's two Colombian solar farms. The company news page says this held month after month through 2024.",
+  "caveats": "A vendor's own figures; the customer and error measure are not named. It is not said whether the test was live or on past data, so it is rated early. The baseline is the company's physics model, not necessarily what the customer used before. A Texas wind result is a best case only, and savings are projections; both are left out. The page date 09/04/2025 is read as 4 September 2025.",
+  "in_detail": "The page compares a machine learning power forecast with Meteomatics' physics-based forecast, month by month over 2024, for one Colombian customer's two solar farms. The AI-enhanced forecasts are offered only to customers who buy customised portfolio power forecasts. No error metric, forecast horizon or validation method is given. Better solar forecasts matter to plant owners mainly through lower imbalance charges.",
+  "sources": [
+    {
+      "title": "Meteomatics AI Method Enhances Solar and Wind Power Forecasts, Saving Operators and Traders Millions Each Year (Meteomatics)",
+      "url": "https://www.meteomatics.com/en/news/ai-for-solar-and-wind-power-forecasts/",
+      "kind": "primary"
+    }
+  ]
+}

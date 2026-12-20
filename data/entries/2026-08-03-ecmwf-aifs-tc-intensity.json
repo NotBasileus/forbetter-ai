@@ -1,0 +1,39 @@
+{
+  "id": "2026-08-03-ecmwf-aifs-tc-intensity",
+  "date": "2026-08-03",
+  "added": "2026-12-20",
+  "title": "AI correction brought cyclone strength forecasts level with top models: ECMWF AIFS-TC",
+  "project": "ecmwf-aifs",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "intergovernmental",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Matched leading cyclone model and official forecasts; no clear gain",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "European Centre for Medium-Range Weather Forecasts (ECMWF), with researchers at the University of Cambridge.",
+  "in_short": "Europe's weather forecasting centre added a second machine-learning step to its AI forecast model that fixes its habit of forecasting tropical storms too weak. In tests on past storms from 2025, its storm strength forecasts matched the leading AI cyclone model and official US hurricane forecasts.",
+  "impact": "On 70 storms from 2025, unseen in training, mean error in maximum wind fell from about 28.9 knots uncorrected to 10.8. Google's FNV3 scored 10.2, not a significant difference. In the North Atlantic and East Pacific it scored about 11.0 knots, against 10.7 for official US hurricane center forecasts. For rapidly strengthening storms there, error fell from about 71.1 to 20.9 knots, against 20.1 official (arXiv preprint).",
+  "caveats": "Tested on one held-out season of past storms, not in real-time use; real-time trials with forecasters are planned. The figures are ECMWF's and its co-authors' own, in a preprint. All systems still underestimate some peak strengths. Rated against the leading model and official forecasts, which it matched, rather than against the uncorrected model. The blog's page data suggests a late-July date, so the result may be slightly earlier.",
+  "in_detail": "AIFS-TC takes the track, intensity and storm-centred fields from the deterministic AIFS forecast and predicts its intensity error. It combines gradient-boosted trees with a convolutional network. It was trained on 2016 to 2024 storms, weighted toward rapid intensification, and tested on 2025 at lead times of 12 to 168 hours. Comparisons were mean absolute error and bias against raw AIFS, the FNV3 ensemble mean and, in two basins, official forecasts. Minimum central pressure errors fell in step.",
+  "sources": [
+    {
+      "title": "Improving tropical cyclone intensity forecasts with a simple AI correction (ECMWF)",
+      "url": "https://ecmwf.int/en/about/media-centre/aifs-blog/2026/ai-tropical-cyclone-forecasts",
+      "kind": "primary"
+    },
+    {
+      "title": "AIFS-TC: A simple correction competitive with the operational frontier for tropical cyclone intensity forecasting (arXiv)",
+      "url": "https://arxiv.org/pdf/2608.09959",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2026-07-06-ecmwf-aifs-subs"
+}

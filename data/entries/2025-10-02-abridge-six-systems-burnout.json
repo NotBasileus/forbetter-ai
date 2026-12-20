@@ -1,0 +1,44 @@
+{
+  "id": "2025-10-02-abridge-six-systems-burnout",
+  "date": "2025-10-02",
+  "added": "2026-12-20",
+  "title": "Burnout fell after a month with an AI scribe across six US health systems: Abridge",
+  "project": "abridge-six-health-systems-study",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Burnout share fell from 51.9% to 38.8% in 30 days",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Researchers at Yale and five other US health systems, with Abridge staff, studying Abridge's AI scribe; published in JAMA Network Open.",
+  "in_short": "Across six US health systems, clinic doctors and other providers tried an AI scribe that drafts notes from patient visits. After a month, the share reporting burnout had fallen by about a quarter.",
+  "impact": "In the JAMA Network Open study, the share of clinicians reporting burnout fell from 51.9% to 38.8% after 30 days. The adjusted odds ratio for burnout was 0.26 (95% CI 0.13 to 0.54). Of 451 clinicians enrolled, 272 completed both surveys and 263 were analyzed; one site did not ask the burnout question. Clinicians also reported lower note-related mental load, less after-hours documentation and more undivided attention for patients.",
+  "caveats": "Before-and-after surveys with no comparison group and only 30 days of follow-up. Two authors held senior roles at Abridge, which makes the tool, during the study. Secondary outcomes were not corrected for multiple comparisons. Effects on patients and note accuracy were not measured.",
+  "in_detail": "A quality improvement study pooled deidentified pre- and post-implementation surveys from February to October 2024. Participants were ambulatory physicians and advanced practice providers at six academic and community health systems. Burnout was rated on a five-point scale, with 3 or more counted as burnout. The main model adjusted for demographics and site.",
+  "sources": [
+    {
+      "title": "Use of Ambient AI Scribes to Reduce Administrative Burden and Professional Burnout (JAMA Network Open, PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12492056/",
+      "kind": "primary"
+    },
+    {
+      "title": "AI scribes reduce physician burnout and return focus to the patient (Yale School of Medicine)",
+      "url": "https://medicine.yale.edu/news-article/ai-scribes-reduce-physician-burnout-return-focus-to-the-patient/",
+      "kind": "primary"
+    },
+    {
+      "title": "How much can ambient AI scribes help cut doctor burnout? (AMA)",
+      "url": "https://ama-assn.org/practice-management/physician-health/how-much-can-ambient-ai-scribes-help-cut-doctor-burnout",
+      "kind": "independent"
+    }
+  ]
+}

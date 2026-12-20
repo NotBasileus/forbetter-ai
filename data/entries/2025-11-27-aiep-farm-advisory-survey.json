@@ -1,0 +1,36 @@
+{
+  "id": "2025-11-27-aiep-farm-advisory-survey",
+  "date": "2025-11-27",
+  "added": "2026-12-20",
+  "title": "Farmers rated five AI farm-advice pilots highly, but a third found them unclear: AIEP",
+  "project": "aiep-farm-advisory",
+  "category": "food-water",
+  "regions": [
+    "Kenya",
+    "India"
+  ],
+  "org_types": [
+    "nonprofit",
+    "public agency",
+    "research institute",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Satisfaction scores against other services' benchmarks, not farm outcomes",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Gates Foundation-funded AIEP Initiative, run with GIZ and CLEAR Global, and partners including Digital Green, IRRI, CIMMYT, Viamo and DeHaat.",
+  "in_short": "Five AI voice and chat services gave farm advice to smallholders in Kenya and Bihar, India, in pilots. Farmers surveyed rated them more highly than typical services, though a third found the advice hard to understand.",
+  "impact": "A 60 Decibels survey of over 800 smallholder farmers, 38% of them women, found an average Net Promoter Score of about 60. Its benchmarks for other services are 46 globally, 26 in Kenya and 40 in Bihar. 33% said the information was not easy to understand, mostly those with less education (arXiv paper).",
+  "caveats": "Satisfaction scores, not changes in harvests or income. The survey was run by 60 Decibels, but its figures appear only in the initiative's own paper, with no survey date or per-service counts. 30% of respondents held a university or other higher degree, so they may not reflect typical smallholders. Half of those who did not follow the advice cited a lack of inputs or money.",
+  "in_detail": "The initiative built five minimum viable products, including dynAg in Bihar, a FarmerChat cohort and a WhatsApp bot in Kenya. Each pairs a voice or messaging interface with language models that draw on weather, soil and market data and curated farm content. Speech recognition and machine translation handle local languages. Keeping voice replies under 5 seconds proved hard, and Gikuyu speech recognition passed 81% of validated samples.",
+  "sources": [
+    {
+      "title": "Building AI-based advisory services for smallholder farmers: technical learnings from the AIEP Initiative (arXiv 2601.11537)",
+      "url": "https://arxiv.org/abs/2601.11537",
+      "kind": "primary"
+    }
+  ]
+}

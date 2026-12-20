@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-20-alpoge-buckmaster-unforced-navier-stokes",
+  "date": "2026-11-20",
+  "added": "2026-12-20",
+  "title": "AI-assisted proof claims fluid blow-up with no outside force: Alpoge and Buckmaster",
+  "project": "alpoge-buckmaster-navier-stokes",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Claimed unforced blow-up for a Millennium problem; not yet checked",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Levent Alpoge of Anthropic and Tristan Buckmaster of New York University, working with Anthropic and OpenAI models.",
+  "in_short": "Two mathematicians, working with AI models, posted a proof that the standard equations of fluid flow can break down on their own. Nothing pushes the fluid, as an earlier AI proof required. No one has yet checked the new claim.",
+  "impact": "The pair posted a 79-page paper dated November 20, 2026, with a formal proof in Lean of about 2,270 files and 600,000 lines (TNW). They say Anthropic models wrote the first version of the unforced proof. They worked with Claude and Codex throughout, revising over several rounds. A companion 55-page paper with Matei Coiculescu claims the same for the related frictionless equations.",
+  "caveats": "A numerical certificate the paper refers to by hash had not been released. The computation that checks it sits outside the formal proof. A December 8 commentary by three fluid dynamicists notes this and says the claim awaits independent validation. Terence Tao said the strategy is broadly clear but that a properly written proof needs more work. The figures come from the authors, one of whom works at the model's maker.",
+  "in_detail": "Whether solutions of the Navier-Stokes equations stay smooth is one of the seven Millennium Prize Problems. OpenAI's September proof of a finite-time singularity applied a smooth force to the fluid, which this claim removes. The approach combines a numerically computed approximate solution with rigorous perturbation arguments. The authors say they held an unreleased forced proof before OpenAI's announcement, which led to a dispute in September.",
+  "sources": [
+    {
+      "title": "Navier-Stokes can blow up with no outside force, Buckmaster and Alpoge say (TNW)",
+      "url": "https://thenextweb.com/news/navier-stokes-blow-up-without-force-buckmaster-alpoge",
+      "kind": "independent"
+    },
+    {
+      "title": "Recent AI constructions of Navier-Stokes singularities viewed in the light of classical vortex dynamics (arXiv 2612.09131)",
+      "url": "https://arxiv.org/abs/2612.09131",
+      "kind": "independent"
+    }
+  ]
+}

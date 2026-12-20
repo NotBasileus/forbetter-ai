@@ -1,0 +1,33 @@
+{
+  "id": "2025-04-14-uf-row-middle-targeted-spraying",
+  "date": "2025-04-14",
+  "added": "2026-12-20",
+  "title": "AI sprayer cut herbicide between plastic-mulch beds in field trials: UF/IFAS",
+  "project": "uf-ifas-plasticulture-smart-sprayer",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Herbicide 13% to 52% lower than band spraying, main programs",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2024-12-24-uf-punch-hole-smart-sprayer",
+  "who": "University of Florida IFAS researchers at the Gulf Coast and Citrus research and education centers, published in Weed Technology.",
+  "in_short": "In field trials at a Florida research centre, a camera sprayer treated weeds only where it saw them. It worked in the bare strips between plastic-covered vegetable beds. It controlled weeds about as well as standard band spraying, with less herbicide.",
+  "impact": "Per the Weed Technology paper, targeted post-emergence spraying used 52% (Experiment 1) and 13% (Experiment 2) less herbicide than banded spraying. In both, the programs also had a banded pre-emergence herbicide. Without that pre-emergence step, herbicide use fell 40 to 67% and 79 to 84%. Weed control matched banded spraying: in Experiment 1 both cut total weed density by 96%. Input costs fell 37 to 51% in Experiment 1 and 9 to 15% in Experiment 2 with pre-emergence herbicide.",
+  "caveats": "Small-plot trials at a university research centre, run by the team that built the sprayer. No crop was grown, so yield and crop injury were not measured. Savings vary widely by program; this entry is rated on the programs with a pre-emergence herbicide, the lower reading. The comparison is band spraying with shielded sprayers, which the paper says is how row middles are usually treated.",
+  "in_detail": "Two randomized complete block experiments with four blocks ran at the Gulf Coast Research and Education Center. Each was repeated in spring 2020, fall 2020 and spring 2021. A webcam and an NVIDIA Jetson Nano ran a YOLOv3-tiny weed detector, trained on 4,035 annotated images, to open nozzles only over weeds. Programs paired flumioxazin-based pre-emergence herbicides with targeted or banded post-emergence mixes, including glufosinate. Funding came from the Florida Department of Agriculture and Consumer Services.",
+  "sources": [
+    {
+      "title": "Row middle herbicide programs for plasticulture vegetables using targeted herbicide applications (Weed Technology)",
+      "url": "https://www.cambridge.org/core/product/4366B02ADA9B630274B4EFADB295D5A7/core-reader",
+      "kind": "primary"
+    }
+  ]
+}

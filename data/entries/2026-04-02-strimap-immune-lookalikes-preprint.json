@@ -1,0 +1,38 @@
+{
+  "id": "2026-04-02-strimap-immune-lookalikes-preprint",
+  "date": "2026-04-02",
+  "added": "2026-12-20",
+  "title": "AI screen of bacterial proteins flags immune lookalikes, confirmed in cells: StriMap",
+  "project": "strimap",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "research institute",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Lab-confirmed candidates; accuracy claim given without figures",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at the Broad Institute and partner institutions, who built the StriMap model.",
+  "in_short": "Scientists built a model that predicts which small pieces of protein an immune cell will recognise. Screening millions of pieces from bacteria, it picked out lookalikes of human targets. Laboratory tests showed some of them switch on immune cells linked to an inflammatory disease.",
+  "impact": "On the preprint, the team used the model to screen 13 million peptides drawn from 43,241 bacterial proteins. Candidate lookalikes it selected were tested and activated T cells carrying a receptor associated with ankylosing spondylitis. One of the confirmed peptides is more common in people with inflammatory bowel disease, which the authors read as a possible shared microbial trigger.",
+  "caveats": "A preprint by the model's own builders, not peer-reviewed at this stage; it later appeared in Nature Communications. The abstract claims accuracy at the level of the best existing tools, but gives no figures to size the gap. It does not say how many candidates were tested or worked. The tests were in cells, not patients. The posting is dated April 2, 2026 while the preprint identifier carries March 31.",
+  "in_detail": "StriMap scores matches between a receptor, a peptide and the molecule that presents it. It combines physical and chemical properties, sequence context and structural features at the contact surface. The authors present the ankylosing spondylitis screen as a case study, and also propose the model for ranking cancer targets. A second version of the preprint followed on April 11, 2026.",
+  "sources": [
+    {
+      "title": "A structure-informed deep learning framework for modeling TCR-peptide-HLA interactions (bioRxiv preprint record)",
+      "url": "https://www.broadinstitute.org/publications/broad1376721",
+      "kind": "primary"
+    },
+    {
+      "title": "StriMap preprint activity page (Sciety)",
+      "url": "https://sciety.org/articles/activity/10.64898/2026.03.31.715361",
+      "kind": "independent"
+    }
+  ]
+}

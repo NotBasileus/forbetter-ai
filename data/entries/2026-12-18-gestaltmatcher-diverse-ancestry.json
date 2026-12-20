@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-18-gestaltmatcher-diverse-ancestry",
+  "date": "2026-12-18",
+  "added": "2026-12-20",
+  "title": "Diverse photos made rare-disease face AI more accurate across ancestries: GestaltMatcher",
+  "project": "gestaltmatcher",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Compared only with same tool trained on less diverse data",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University Hospital Bonn and the University of Bonn, with University Hospital Cologne and an international consortium, published in Nature Genetics.",
+  "in_short": "On collected patient photos, a face-analysis AI that suggests rare genetic diagnoses grew more accurate for under-represented groups when trained on more diverse faces. It stayed as accurate for people of European ancestry.",
+  "impact": "The study used 10,980 frontal photos of 8,346 patients with 581 rare genetic disorders, gathered worldwide. With more diverse training data, accuracy for under-represented ancestral groups rose by an average of more than 17 percentage points. Accuracy for patients of European ancestry stayed comparably high (University Hospital Bonn release).",
+  "caveats": "Tested on collected photos, not in clinics. The release does not name the under-represented ancestries, the accuracy measure or the starting accuracy. The comparison is with the same tool trained on less diverse data, so it is rated minor. The tool only suggests diagnoses and does not replace examination or genetic testing. Dated by the release; the journal article may be slightly earlier.",
+  "in_detail": "GestaltMatcher analyses frontal facial photos to suggest syndromes associated with recognisable facial features. The GestaltMatcher Database Consortium added 1,493 previously unpublished images from 138 clinicians at 106 institutions. The study compared models trained with and without more ancestrally diverse data, testing accuracy by ancestry group.",
+  "sources": [
+    {
+      "title": "AI needs diversity (University Hospital Bonn, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1156736",
+      "kind": "primary"
+    }
+  ]
+}

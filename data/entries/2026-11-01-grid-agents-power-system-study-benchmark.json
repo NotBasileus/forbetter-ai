@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-01-grid-agents-power-system-study-benchmark",
+  "date": "2026-11-01",
+  "added": "2026-12-20",
+  "title": "AI agent completes 516 of 519 benchmark power-system study tasks: Grid Agents",
+  "project": "grid-agents",
+  "category": "energy",
+  "regions": [
+    "United Kingdom",
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Compared only with other AI agents, not engineers' usual tools",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Grid Agents, a company whose staff wrote the technical report.",
+  "in_short": "A company's AI agent system completed nearly all of several hundred power-grid study tasks in benchmark tests, scoring above general coding agents. It has not yet been shown on a grid operator's real studies.",
+  "impact": "On the company's technical report, its Grid Studio agent scored 99.9% across 519 tasks from eight published power-system benchmark families. Its work was verified on 516. Codex CLI scored 99.4%, Claude Code 85.4% and the base model alone 40.8%. Grid Studio's median work time was 13.9 seconds per task.",
+  "caveats": "Figures come from the builder's own report, which is not peer-reviewed. Tasks used published benchmark networks, a synthetic Texas grid and Great Britain regulation questions. No grid operator used it on real studies. It is compared only with other AI agents, not engineers' usual software, so no real-world saving is shown. The report gives no date, so it is dated to 1 November 2026 from its arXiv number; its last test run was on 2 November.",
+  "in_detail": "Grid Studio calls established power-system solvers for every number it reports, and Grid Ontology retrieves regulation, standards and engineering knowledge with cited evidence. The evaluation checked each agent's tool calls as well as its final answers. On the Great Britain regulation questions, Grid Ontology's recall was 0.967, against 0.856 for Claude Code.",
+  "sources": [
+    {
+      "title": "An Agentic Framework for Automated Power System Studies and Grid Connection Assessment (arXiv technical report)",
+      "url": "https://arxiv.org/abs/2611.03534",
+      "kind": "primary"
+    }
+  ]
+}

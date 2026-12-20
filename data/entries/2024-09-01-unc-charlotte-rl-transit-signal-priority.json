@@ -1,0 +1,32 @@
+{
+  "id": "2024-09-01-unc-charlotte-rl-transit-signal-priority",
+  "date": "2024-09-01",
+  "added": "2026-12-20",
+  "title": "Learning signal controller cut bus and car delays in simulation: UNC Charlotte",
+  "project": "unc-charlotte-rl-transit-signal-priority",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Person delay cut about a fifth against fixed-time signals",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at the University of North Carolina at Charlotte, using Charlotte Department of Transportation traffic volumes.",
+  "in_short": "In computer simulations of Charlotte, North Carolina, AI-run traffic signals that give buses priority cut time spent waiting at junctions compared with fixed-time signals. They have not been tried on real streets.",
+  "impact": "Per the US DOT ITS summary of the university report, a simulated single-intersection controller beat pretimed signals. It cut average person delay 18.77% at peak and 23.37% off-peak. On a simulated five-intersection stretch of Central Avenue, the best multi-agent controller cut bus travel time 21.78%, bus delay 51.67% and car delay 9.00%. The summary does not name that baseline.",
+  "caveats": "Simulation only, reported by the researchers who built the controllers. The full report could not be opened, so figures come from the US DOT summary. The corridor baseline is not stated, and pretimed signals may not be what Charlotte uses. Relies on connected-vehicle data. The summary gives 1 September 2024 as the report date, which may stand for the month.",
+  "in_detail": "The researchers trained a deep Q-network for one intersection. They compared eight multi-agent reinforcement learning controllers on a five-intersection corridor in open-source traffic simulation software. The best corridor controller was a variant of multi-agent proximal policy optimization. Measures were travel time, delay, speed and stops for buses and cars.",
+  "sources": [
+    {
+      "title": "Within a simulated setting, researchers developed a controller for transit signal priority (US DOT ITS Knowledge Resources)",
+      "url": "https://www.itskrs.its.dot.gov/2026-b02032",
+      "kind": "primary"
+    }
+  ]
+}

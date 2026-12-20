@@ -1,0 +1,32 @@
+{
+  "id": "2025-08-05-gpt-oss-healthbench",
+  "date": "2025-08-05",
+  "added": "2026-12-20",
+  "title": "Open-weight models score near OpenAI o3 on health conversation tests: gpt-oss",
+  "project": "gpt-oss",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Benchmark scores; comparison models' figures not given in text",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "OpenAI, which released gpt-oss-120b and gpt-oss-20b under the Apache 2.0 license.",
+  "in_short": "OpenAI released two free, downloadable AI models and tested how well they handle health conversations. In benchmark tests, the larger one came close to OpenAI's stronger closed model o3.",
+  "impact": "On HealthBench, gpt-oss-120b scored 53.0%, 55.9% and 57.6% at low, medium and high reasoning. It scored 22.8% to 30.0% on HealthBench Hard, and gpt-oss-20b scored 40.4% to 42.5%. OpenAI says the larger model at high reasoning nearly matches o3 and clearly beats GPT-4o, o1, o3-mini and o4-mini. It gives those models' scores only in a chart (OpenAI system card).",
+  "caveats": "OpenAI's own tests on its own benchmark, with comparison scores not stated in the text. Benchmark conversations, not real patients or clinicians. OpenAI says the models do not replace a medical professional and are not meant for diagnosis or treatment. Its point about global health is a hope, not a measured result.",
+  "in_detail": "Both models were run at three reasoning settings on HealthBench and its Hard and Consensus subsets. On Consensus, gpt-oss-120b scored 89.9% to 90.8% and gpt-oss-20b 82.6% to 84.9%. OpenAI says the 20b model slightly outperformed o1. The figures appear in the models' system card, published with the release.",
+  "sources": [
+    {
+      "title": "gpt-oss system card: HealthBench (OpenAI)",
+      "url": "https://deploymentsafety.openai.com/gpt-oss/healthbench",
+      "kind": "primary"
+    }
+  ]
+}

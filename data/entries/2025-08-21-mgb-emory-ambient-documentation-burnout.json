@@ -1,0 +1,38 @@
+{
+  "id": "2025-08-21-mgb-emory-ambient-documentation-burnout",
+  "date": "2025-08-21",
+  "added": "2026-12-20",
+  "title": "Burnout fell among clinicians piloting AI note tools: Mass General Brigham and Emory",
+  "project": "mgb-emory-ambient-documentation",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Burnout share fell from about half to under a third",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Mass General Brigham and Emory Healthcare researchers; published in JAMA Network Open.",
+  "in_short": "Clinicians at two large US health systems piloted AI tools that draft notes from patient visits. After a few weeks, fewer reported burnout. More said their documentation work had a positive effect on their well-being.",
+  "impact": "In the JAMA Network Open survey study, burnout among Mass General Brigham users fell from 52.6% to 30.7% at 84 days. At 42 days it had fallen from 50.6% to 29.4%; both changes had P<.001. At Emory, the share saying documentation had a positive effect on their well-being rose from 1.6% to 32.3% (P<.001). The pilots involved 873 Mass General Brigham and 557 Emory users.",
+  "caveats": "Before-and-after surveys with no comparison group. Response rates were low, 22% at Mass General Brigham's final survey and 11% at Emory, and pilot users were likely keener than most clinicians. Some users felt the tools added time or suited some visit types poorly. The tools changed during the pilots, and the vendors are not named. Effects on patients were not measured.",
+  "in_detail": "Two nonrandomized, unmasked quality improvement pilots ran on Epic. Mass General Brigham tested two standalone AI vendors and Emory one vendor built into the record system. Surveys were taken before enrollment and at 42 and 84 days at Mass General Brigham, and at 60 days at Emory. About half of Mass General Brigham respondents used the tool for at least half their visits.",
+  "sources": [
+    {
+      "title": "Ambient Documentation Technology in Clinician Experience of Documentation Burden and Burnout (JAMA Network Open)",
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/article-abstract/2837847",
+      "kind": "primary"
+    },
+    {
+      "title": "Physicians embrace AI note-taking technology (Harvard Gazette, from Mass General Brigham)",
+      "url": "https://news.harvard.edu/gazette/story/2025/08/physicians-embrace-ai-note-taking-technology/",
+      "kind": "primary"
+    }
+  ]
+}

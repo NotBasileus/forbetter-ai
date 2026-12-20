@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-12-cyrex-small-model-memory-bugs",
+  "date": "2026-11-12",
+  "added": "2026-12-20",
+  "title": "Small open AI model helps confirm 187 memory-safety bugs in open code: Cyrex",
+  "project": "cyrex-small-model-bug-harness",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Count of confirmed bugs, with no comparison to other methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at the security companies Cyrex and Deus Rex.",
+  "in_short": "In a research campaign, a small AI model running on modest hardware pointed bug hunters at risky code across thousands of open-source projects. The team confirmed many previously unknown memory-safety flaws, which are being reported to the projects.",
+  "impact": "On the authors' preprint, the harness searched more than 4,000 C and C++ projects on three NVIDIA DGX Spark systems. It confirmed 187 memory-safety findings, each reproduced as an AddressSanitizer crash and again on a hardened build. By worst-case severity, 12 were critical, 148 high, 23 medium and 4 low. In a method study, one added check cut hand-rejected false alarms from 301 to 132 while keeping all 8 known bugs.",
+  "caveats": "All figures are the authors' own. No maintainer confirmations, fixes or CVEs are reported yet, and severity is the authors' worst-case rating. The paper does not compare how many bugs other tools would find on the same projects. The exact arXiv posting day was not confirmed; the date comes from a paper catalogue listing and fits the arXiv number.",
+  "in_detail": "Rule-based tools choose widely packaged repositories, mine Git histories for incomplete security fixes and flag risky code patterns. A small open-weight model, Intern-Decision-4B, then scores candidate functions in a single pass to order the review queues; stronger coding agents and people verify. A 27-billion-parameter model ranked less precisely than the small one in the authors' test. All confirmed findings are going to maintainers under coordinated disclosure.",
+  "sources": [
+    {
+      "title": "Look Here, Then Decide: small decision models in a harness find memory-safety vulnerabilities at scale on commodity GPUs (arXiv)",
+      "url": "https://arxiv.org/pdf/2611.16565",
+      "kind": "primary"
+    }
+  ]
+}

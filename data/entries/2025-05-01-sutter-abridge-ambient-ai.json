@@ -1,0 +1,37 @@
+{
+  "id": "2025-05-01-sutter-abridge-ambient-ai",
+  "date": "2025-05-01",
+  "added": "2026-12-20",
+  "title": "AI scribe cut note time and strain, but burnout change was not significant: Sutter Health",
+  "project": "sutter-health-abridge-ai-scribe",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Note time cut about 15%; burnout change not significant",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "mixed",
+  "who": "Sutter Health researchers, evaluating the Abridge ambient AI scribe; published in JAMA Network Open.",
+  "in_short": "After Sutter Health clinicians began using an AI tool that drafts notes from patient visits, they spent less time on each note. They also felt less rushed and strained. The share reporting burnout dipped, but not by enough to rule out chance.",
+  "impact": "In the JAMA Network Open study, time in notes per appointment fell from 6.2 to 5.3 minutes (P<.001). Among 57 clinicians with both surveys, burnout went from 42.1% to 35.1%, which was not statistically significant (P=.12). Task load scores fell for mental demand (12.2 to 6.3), feeling hurried (13.2 to 6.4) and effort (12.5 to 7.4), all P<.001. Figures are from the abstract as reproduced on a journal club page and from HIT Consultant coverage.",
+  "caveats": "Before-and-after study of 100 clinicians in Northern California, with no comparison group; the program started in April 2024. Satisfaction rose for 33 of 38 primary care clinicians but only 4 of 11 medical and 4 of 8 surgical specialists. Saved time is staff time; patient outcomes and note errors were not reported on the pages opened. The journal page itself was not opened.",
+  "in_detail": "A pre-post cohort of 100 clinicians across specialties, 58 in primary care, combined health record metrics for 92 with surveys. Surveys covered burnout, NASA Task Load Index items and satisfaction. Adjusted models estimated 0.91 fewer minutes in notes per appointment. Female clinicians' note time fell from 8.1 to 6.7 minutes, and male clinicians' from 4.7 to 4.2.",
+  "sources": [
+    {
+      "title": "Evaluation of an Ambient Artificial Intelligence Documentation Platform for Clinicians (JAMA Network Open abstract, CTisus journal club)",
+      "url": "https://ctisus.com/learning/journalclub/344460",
+      "kind": "primary"
+    },
+    {
+      "title": "Sutter Health study finds ambient AI reduces documentation time (HIT Consultant)",
+      "url": "https://hitconsultant.net/2025/05/02/sutter-health-study-finds-ambient-ai-reduces-documentation-time",
+      "kind": "independent"
+    }
+  ]
+}

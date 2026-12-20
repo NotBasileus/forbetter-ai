@@ -1,0 +1,52 @@
+{
+  "id": "2026-06-16-boltzmol-1-hit-discovery",
+  "date": "2026-06-16",
+  "added": "2026-12-20",
+  "title": "AI found drug starting points for six of ten hard targets, none yet for four: BoltzMol-1",
+  "project": "boltz-molecular-design",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No comparison with other methods on the same targets",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Boltz, an AI drug-design company, with results relayed by the Tamarind Bio platform and news coverage.",
+  "in_short": "In lab tests reported by the company, an AI model picked small molecules that bound or acted on six of ten hard drug targets. Only a few dozen were made for each target. It found no confirmed hits for the other four.",
+  "impact": "Boltz reports hits on 6 of 10 targets, most of them unlike the model's training data (Tamarind Bio). It made and tested 28 to 51 compounds per target. Named successes include ROR1 binders confirmed in three biophysical assays and functional compounds for the receptors MRGPRX2 and GLP-2R. Compounds were also active against the TB kinase PknB. Hits are micromolar starting points, not finished drug leads.",
+  "caveats": "Company-reported results, relayed by a partner platform and news coverage; Boltz's technical report was not opened. No potency values or per-target hit counts are given. There is no comparison with other design or screening methods on the same targets. Lab binding is an early step; no compound has been tested in animals or people. An investor post in November 2026 re-reported this June result.",
+  "in_detail": "BoltzMol-1 builds on the affinity prediction of Boltz-2 to rank candidate small molecules for synthesis. The ten validation targets spanned receptors, kinases, ion channels and protein-protein interactions, and 28 to 51 compounds per target were synthesized and assayed. STAT6 binders were still under investigation, with no hit claimed. The model is offered through an API.",
+  "sources": [
+    {
+      "title": "BoltzMol-1, BoltzProt-1, and the Boltz API are live on Tamarind, on day 0 (Tamarind Bio)",
+      "url": "https://www.tamarind.bio/blog/boltzmol-1-boltzprot-1-and-the-boltz-api-are-live-on-tamarind-on-day-0",
+      "kind": "independent"
+    },
+    {
+      "title": "Use Boltz Mol-1 online (Tamarind Bio)",
+      "url": "https://www.tamarind.bio/tools/boltz-mol-1",
+      "kind": "independent"
+    },
+    {
+      "title": "Boltz built its drug-discovery API for agents as much as for people (R&D World)",
+      "url": "https://www.rdworldonline.com/?p=82108",
+      "kind": "independent"
+    },
+    {
+      "title": "BoltzMol-1, BoltzProt-1 and the Boltz API: AI drug discovery goes full-stack (LabCritics)",
+      "url": "https://labcritics.com/?p=14221",
+      "kind": "independent"
+    },
+    {
+      "title": "Medical AI startup Boltz raises $110M to speed up small molecule research (SiliconANGLE)",
+      "url": "https://siliconangle.com/?p=855161",
+      "kind": "independent"
+    }
+  ]
+}

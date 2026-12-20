@@ -1,0 +1,33 @@
+{
+  "id": "2026-02-06-san-jose-hazard-detection-phase-two",
+  "date": "2026-02-06",
+  "added": "2026-12-20",
+  "title": "AI cameras on city vehicles flagged most street hazards before residents did: San José",
+  "project": "san-jose-ai-street-hazards",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Found 50% more non-pothole hazards than residents reported",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2025-09-29-san-jose-ai-pothole-detection",
+  "who": "The City of San José, with grant support from the Toyota Mobility Foundation.",
+  "in_short": "In a San José pilot, AI cameras on city vehicles spotted most potholes, dumped rubbish and debris before residents reported them. Whether repairs got faster was not measured.",
+  "impact": "In the pilot's second phase, the city reported, the system flagged nearly 70% of issues before residents reported them. It also detected 50% more street hazards other than potholes than residents reported (StateScoop, from city results). No counts, period or repair times were given.",
+  "caveats": "City-reported figures with no counts, period or method. StateScoop says only that officials released the results that week; the city's own release was not opened. No measure of faster repairs, fewer complaints or safer streets. Rated as a gain in finding hazards, a step before any benefit to residents.",
+  "in_detail": "Cameras on city vehicles, which drive almost every street, run models that detect potholes, illegal dumping and debris. Crews then need not wait for resident 311 reports. The comparison is with what residents reported over the same streets. Officials hope manual 311 reports will fall over time.",
+  "sources": [
+    {
+      "title": "San José AI streets pilot projects (StateScoop)",
+      "url": "https://statescoop.com/san-jose-california-ai-streets-pilot-projects/",
+      "kind": "independent"
+    }
+  ]
+}

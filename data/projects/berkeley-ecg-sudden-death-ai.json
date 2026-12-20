@@ -1,0 +1,6 @@
+{
+  "id": "berkeley-ecg-sudden-death-ai",
+  "name": "Deep learning ECG marker for sudden cardiac death (UC Berkeley)",
+  "description": "A deep learning model, led by UC Berkeley's Ziad Obermeyer, that reads routine 10-second ECGs to flag people at high risk of sudden cardiac death.",
+  "status": "active"
+}

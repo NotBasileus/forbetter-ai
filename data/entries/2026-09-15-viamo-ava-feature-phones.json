@@ -1,0 +1,32 @@
+{
+  "id": "2026-09-15-viamo-ava-feature-phones",
+  "date": "2026-09-15",
+  "added": "2026-12-20",
+  "title": "Voice assistant for basic phones has answered over 2 million questions: Viamo AVA",
+  "project": "viamo-ava",
+  "category": "accessibility",
+  "regions": [
+    "Rwanda"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Count of questions answered, with no measured benefit",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Viamo, a company that runs voice information services, using Google's Gemini models.",
+  "in_short": "Viamo built a voice assistant that lets people with basic mobile phones, not smartphones, ask questions by phone and hear answers. After a pilot in Rwanda, Google reports it has answered millions of questions.",
+  "impact": "Google's post says the service has used Gemini to answer more than 2 million questions, with no period given. Viamo piloted it in Rwanda with people already using its interactive voice response service.",
+  "caveats": "Only use is reported: no measure of answer accuracy, of who called, or of what callers did with the answers. The figure comes from Google, which supplies the model, and its period and countries are not given. Viamo may have reported earlier results.",
+  "in_detail": "AVA runs over Viamo's interactive voice response service, so callers on standard feature phones can reach a Gemini-based assistant. Google lists it among its language programmes in a September 2026 roundup. The post gives no languages, accuracy checks or safety review for the service.",
+  "sources": [
+    {
+      "title": "AI for everyone in every language (Google)",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-for-every-language/",
+      "kind": "primary"
+    }
+  ]
+}

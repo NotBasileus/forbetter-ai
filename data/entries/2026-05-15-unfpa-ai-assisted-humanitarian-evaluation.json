@@ -1,0 +1,33 @@
+{
+  "id": "2026-05-15-unfpa-ai-assisted-humanitarian-evaluation",
+  "date": "2026-05-15",
+  "added": "2026-12-20",
+  "title": "AI-assisted review saved $12,000 in an evaluation of humanitarian work: UNFPA",
+  "project": "unfpa-ai-assisted-evaluation",
+  "category": "public-services",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "intergovernmental",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "A $12,000 saving with no total cost to compare",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The team evaluating the UN Population Fund's humanitarian action, using Google's NotebookLM.",
+  "in_short": "Evaluators of the UN Population Fund's humanitarian work used an AI tool to summarise interviews and pull evidence from documents. People checked every output, and the agency reports a modest cost saving.",
+  "impact": "The evaluation drew on more than 1,500 documents across 15 countries and over 600 interviews and focus groups. The article does not say how many the AI handled. UNFPA reports a verified cost saving of $12,000 and says the tool shortened work that would otherwise have taken weeks of manual review.",
+  "caveats": "UNFPA's own figures; who verified the saving, and against what budget, is not stated. Evaluators corrected or discarded inaccurate or biased outputs, but no error rate is given. The gain is in the evaluation's cost and speed, not directly for people receiving aid.",
+  "in_detail": "After also testing InsightWise, the team chose NotebookLM to summarise anonymised interview and focus group transcripts. It extracted document passages by country, evaluation assumption and period, and flagged agreement and tension between sources. Human evaluators checked every output against the sources.",
+  "sources": [
+    {
+      "title": "How AI supported the evaluation of UNFPA's humanitarian action (UNFPA)",
+      "url": "https://www.unfpa.org/updates/how-ai-supported-evaluation-unfpas-humanitarian-action",
+      "kind": "primary"
+    }
+  ]
+}

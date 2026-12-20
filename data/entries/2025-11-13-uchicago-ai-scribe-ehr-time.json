@@ -1,0 +1,33 @@
+{
+  "id": "2025-11-13-uchicago-ai-scribe-ehr-time",
+  "date": "2025-11-13",
+  "added": "2026-12-20",
+  "title": "AI scribe users spent 8.5% less time in health records than peers: UChicago Medicine",
+  "project": "uchicago-ambient-ai-scribe-pilot",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Record time 8.5% lower than matched non-users",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "UChicago Medicine researchers Kevin Pearlman, Wen Wan, Sachin Shah and Neda Laiteerapong; published in JAMA Network Open.",
+  "in_short": "At UChicago Medicine, clinicians using an AI scribe in a pilot spent a little less time in health records than similar clinicians without one. Most of the saving came from writing notes.",
+  "impact": "Figures are from UChicago Medicine's summary of the JAMA Network Open paper. Scribe users spent 8.5% less total time in the electronic health record than matched non-users. They spent more than 15% less time composing notes.",
+  "caveats": "Figures come from the health system's own article. The journal page could not be opened, so sample size, study period and the tool used are not given here. Saved time is staff time; effects on patients were not measured. The paper appeared in October 2025, but the exact day could not be confirmed. The entry is therefore dated by the UChicago Medicine article, and the result is a few weeks earlier.",
+  "in_detail": "A matched comparison drew on UChicago Medicine's ambient clinical documentation pilot. Scribe users were paired with look-alike non-users on baseline record-keeping habits, specialty and clinic volume. The outcome was time spent in the electronic health record, overall and on note writing.",
+  "sources": [
+    {
+      "title": "Studies suggest ambient AI saves time, reduces burnout and fosters patient connection (UChicago Medicine)",
+      "url": "https://www.uchicagomedicine.org/forefront/research-and-discoveries-articles/2025/november/ambient-ai-saves-time-reduces-burnout-fosters-patient-connection",
+      "kind": "primary"
+    }
+  ]
+}

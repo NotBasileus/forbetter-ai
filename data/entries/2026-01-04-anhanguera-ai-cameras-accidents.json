@@ -1,0 +1,38 @@
+{
+  "id": "2026-01-04-anhanguera-ai-cameras-accidents",
+  "date": "2026-01-04",
+  "added": "2026-12-20",
+  "title": "Accidents fell 30% at AI seatbelt and phone cameras, operator says: Anhanguera, Brazil",
+  "project": "anhanguera-ai-traffic-cameras",
+  "category": "safety",
+  "regions": [
+    "Brazil"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Accidents down 30%, per operator; no counts or period given",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The toll-road operator on the Anhanguera highway near Ribeirão Preto (Arteris, per Correio), with Brazil's federal highway police.",
+  "in_short": "On a stretch of a major highway in São Paulo state, AI cameras spot drivers on phones and people without seatbelts. Police confirm each case before a fine, and the road operator says accidents there fell by 30%.",
+  "impact": "TV Globo's Fantástico reported on 4 January 2026, as covered by Olhar Digital, on the monitored stretch. Its cameras recorded over 20,000 offences from July to November 2025, nearly 17,000 of them for seatbelts. The operator says accidents on that stretch fell 30% after installation.",
+  "caveats": "The accident figure comes from the road operator, with no counts, comparison period or method published, so chance and other changes could explain it. The cameras work alongside police checks and fines, and the AI's own share is not separated. Offence counts show detections, not changes in behaviour. Coverage differs on phone offences (over 1,000 or about 3,000), so that figure is left out. The TV report itself was not opened.",
+  "in_detail": "High-resolution day-and-night cameras capture vehicles at up to 300 km/h. A model trained on a pre-selected image set flags likely seatbelt and phone violations in real time. A federal highway police inspector confirms each case before a fine is recorded. A similar system on the Campinas–Mogi highway, in place since 2023, recorded over 6,000 unbelted occupants in 2025 (Correio). The accident claim is an uncontrolled before-and-after comparison.",
+  "sources": [
+    {
+      "title": "Radar com IA flagra motoristas sem cinto e usando celular (Olhar Digital, in Portuguese)",
+      "url": "https://olhardigital.com.br/2026/01/05/inteligencia-artificial/radar-com-ia-flagra-motoristas-sem-cinto-e-usando-celular/",
+      "kind": "independent"
+    },
+    {
+      "title": "Como funciona o radar com IA que já aplicou mais de 20 mil multas em rodovias brasileiras (Correio, in Portuguese)",
+      "url": "https://www.correio24horas.com.br/brasil/como-funciona-o-radar-com-ia-que-ja-aplicou-mais-de-20-mil-multas-em-rodovias-brasileiras-0226",
+      "kind": "independent"
+    }
+  ]
+}

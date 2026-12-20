@@ -1,0 +1,33 @@
+{
+  "id": "2026-08-01-noaa-nested-eagle-preprint",
+  "date": "2026-08-01",
+  "added": "2026-12-20",
+  "title": "NOAA AI model beat US models on surface weather, not rain amounts: Nested-EAGLE",
+  "project": "noaa-nested-eagle",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Lower near-surface errors, but rain amounts worse than HRRR",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "NOAA's Physical Sciences and Global Systems Laboratories and Earth Prediction Innovation Center, with CIRES at the University of Colorado Boulder.",
+  "in_short": "US government weather researchers built an AI forecast model with a finer grid over the United States. On a past year of weather, it forecast temperature, wind and humidity near the ground better than the country's main models. It forecast rain amounts less accurately than the national short-range model.",
+  "impact": "Over the contiguous US, February 2024 to January 2025, it had lower near-surface error than NOAA's GFS and HRRR. Against GFS at one day ahead, its skill gap was about 78 hours for 10 m wind and 2 m temperature. For 2 m humidity it was 60 hours. It kept at least a 48-hour gap on wind over 15 days. HRRR was clearly better on rain amounts above the lightest thresholds; the AI model placed storms best at longer lead times (arXiv preprint).",
+  "caveats": "Tested on past weather by the agency that runs GFS and HRRR, in a preprint. HRRR was compared for only two days ahead. The model now runs in a quasi-operational test environment, not in forecasts the public receives. Upper-air skill was about level with GFS. The exact posting date was not confirmed. It is dated to the start of August 2026, the month in its arXiv number, and was likely posted later that month.",
+  "in_detail": "Nested-EAGLE is a machine-learning weather model on a 0.25-degree global grid with a 6 km nest over the contiguous US. It is trained on HRRR analyses inside the nest and GFS data elsewhere. Errors were scored against station observations over 293 fifteen-day forecasts, and rainfall with fractions skill scores over 1,426 forecasts. Swapping initial conditions showed the surface gains come from training rather than the starting data; deterministic training blurs heavy rain.",
+  "sources": [
+    {
+      "title": "Bridging short- and medium-range weather forecasting with machine learning (arXiv)",
+      "url": "https://arxiv.org/pdf/2608.26822",
+      "kind": "primary"
+    }
+  ]
+}

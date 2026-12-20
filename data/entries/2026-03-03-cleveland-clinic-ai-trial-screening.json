@@ -23,6 +23,7 @@
   "impact": "The AI reviewed 1,476 patients' records in one week and flagged 46 possible matches, answering 7,700 eligibility questions with 96.2% accuracy. AI-assisted screening enrolled 7 patients in six days, against 10 in 90 days by traditional screening (Cleveland Clinic, on the Journal of Cardiac Failure paper).",
   "caveats": "Small enrolment numbers, so chance could explain part of the difference. One trial and one health system. Manual review accuracy was not measured for comparison. The AI maker took part. Enrolment stopped early once the site met its goal.",
   "in_detail": "The system combined structured record data with language processing to pre-screen patients for a Phase 3 trial in transthyretin amyloid cardiomyopathy, across 25 hospitals and 250 outpatient centres. Clinicians reviewed its suggestions, which came with auditable justifications. It correctly excluded 198 of 200 ineligible patients.",
+  "updates": "2025-12-08-cleveland-clinic-ai-pv-trial-screening",
   "sources": [
     {
       "title": "AI-driven chart review accurately identifies potential rare disease trial participants in new study (Cleveland Clinic)",

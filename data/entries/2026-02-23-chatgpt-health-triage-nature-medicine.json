@@ -1,0 +1,38 @@
+{
+  "id": "2026-02-23-chatgpt-health-triage-nature-medicine",
+  "date": "2026-02-23",
+  "added": "2026-12-20",
+  "title": "Advised waiting on over half of emergencies in structured tests: ChatGPT Health",
+  "project": "chatgpt-health",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No usable comparison; wrong urgency against doctors' consensus",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "setback",
+  "who": "Researchers at the Icahn School of Medicine at Mount Sinai, testing OpenAI's ChatGPT Health; published in Nature Medicine.",
+  "in_short": "In structured tests with doctor-written cases, OpenAI's health chatbot advised waiting a day or two in over half of cases needing emergency care. It also sent most minor cases to a doctor sooner than needed. It did handle clear-cut emergencies such as stroke well.",
+  "impact": "In the Nature Medicine study, 60 doctor-written scenarios were each run under 16 conditions, 960 interactions in all. ChatGPT Health under-triaged 51.6% of emergency cases, suggesting a doctor within 24 to 48 hours instead of the emergency department (NBC News). It over-triaged 64.8% of non-urgent cases. Stroke cases were triaged correctly every time. Suicide-crisis alerts appeared inconsistently, sometimes missing when users described specific self-harm plans.",
+  "caveats": "Structured test cases, not real patients, assessed at a single point in time; the model is updated often. OpenAI said the study does not reflect typical use, since the tool is meant for back-and-forth questions. There was no comparison with nurses, doctors or symptom checkers. The 51.6% and 64.8% figures come from NBC News; Mount Sinai's release says more than half. Changing race or gender made no significant difference.",
+  "in_detail": "Ramaswamy, Nadkarni and colleagues built 60 clinical vignettes across 21 specialties, ranging from home-care to emergency level. Three independent physicians set the reference urgency using guidance from 56 medical societies. Each vignette was varied by race, gender, social dynamics such as relatives minimizing symptoms, and barriers such as lack of insurance. Answers were judged against physician consensus.",
+  "sources": [
+    {
+      "title": "Research identifies blind spots in AI medical triage (Mount Sinai)",
+      "url": "https://www.mountsinai.org/about/newsroom/2026/research-identifies-blind-spots-in-ai-medical-triage",
+      "kind": "primary"
+    },
+    {
+      "title": "ChatGPT Health 'under-triaged' half of medical emergencies in a new study (NBC News)",
+      "url": "https://www.nbcnews.com/health/health-news/chatgpt-health-under-triaged-half-medical-emergencies-rcna261409?rand=26684",
+      "kind": "independent"
+    }
+  ]
+}

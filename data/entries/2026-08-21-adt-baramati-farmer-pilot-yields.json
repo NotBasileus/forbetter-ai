@@ -1,0 +1,44 @@
+{
+  "id": "2026-08-21-adt-baramati-farmer-pilot-yields",
+  "date": "2026-08-21",
+  "added": "2026-12-20",
+  "title": "AI advice linked to modestly higher sugarcane yields in farmer pilot: ADT Baramati",
+  "project": "adt-baramati-ai-sugarcane",
+  "category": "food-water",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Yield 65.45 to 73.12 tonnes an acre; baseline not described",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "updates": "2025-01-07-adt-baramati-sugarcane-test-plot",
+  "who": "The Agricultural Development Trust (ADT) Baramati in Maharashtra, India, which built the system with Microsoft and Oxford University.",
+  "in_short": "After a test plot, sugarcane farmers in western India tried daily AI advice on water, fertiliser and pests on their own fields. The farm trust behind it says their yields rose somewhat and they used less water.",
+  "impact": "Per ADT's chief executive, as reported by PTI, the pilot had 200 farmers and 164 valid records. Their average output rose from 65.45 tonnes an acre initially to 73.12 tonnes at the final stage. AI-based irrigation management saved 42% of water on average.",
+  "caveats": "The trust's own figures, with no comparison group, season or method. What 'initially' means is not explained, so the gain cannot be sized reliably. Why some records were invalid, and the water baseline, are not given. Other reports claim 20%, 40% or doubled yields, and an IANS copy gives an inconsistent 17.66-tonne gain; this entry uses the lowest figures. Results may have been shown earlier, at an FAO meeting in July 2026.",
+  "in_detail": "Weather stations and low-cost soil sensors feed crop models that send farmers phone advisories in Marathi on irrigation, fertiliser, pests and weather. Irrigation is timed by evapotranspiration rather than the calendar. The figures were presented to Maharashtra's chief minister, who directed a phased 10,000-farmer pilot across crops including cotton, soybean and sugarcane. It is to be scaled only if it succeeds. YourStory notes that no independent or peer-reviewed evaluation is public.",
+  "sources": [
+    {
+      "title": "Maharashtra govt to pilot AI-powered farming project with 10,000 farmers (ThePrint, from PTI)",
+      "url": "https://theprint.in/india/maharashtra-govt-to-pilot-ai-powered-farming-project-with-10000-farmers/3021666/",
+      "kind": "independent"
+    },
+    {
+      "title": "Tiny AI system doubles sugarcane yields in Maharashtra (YourStory)",
+      "url": "https://yourstory.com/ai-story/ai-sugarcane-farming-maharashtra-yield-bar",
+      "kind": "independent"
+    },
+    {
+      "title": "Maharashtra: Baramati AI project doubles sugarcane yields while cutting water and fertiliser use (ChiniMandi)",
+      "url": "https://www.chinimandi.com/maharashtra-baramati-ai-project-doubles-sugarcane-yields-while-cutting-water-and-fertiliser-use/",
+      "kind": "independent"
+    }
+  ]
+}

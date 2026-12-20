@@ -1,0 +1,6 @@
+{
+  "id": "unc-charlotte-rl-transit-signal-priority",
+  "name": "UNC Charlotte reinforcement learning bus signal priority",
+  "description": "Traffic signal controllers trained with deep reinforcement learning on connected-vehicle data to give buses priority, tested in simulations of Charlotte streets.",
+  "status": "active"
+}

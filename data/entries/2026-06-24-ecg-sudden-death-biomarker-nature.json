@@ -1,0 +1,44 @@
+{
+  "id": "2026-06-24-ecg-sudden-death-biomarker-nature",
+  "date": "2026-06-24",
+  "added": "2026-12-20",
+  "title": "AI found an ECG sign that flags sudden death risk the usual test misses: UC Berkeley",
+  "project": "berkeley-ecg-sudden-death-ai",
+  "category": "health",
+  "regions": [
+    "Sweden",
+    "United States",
+    "Taiwan"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "High-risk group's yearly death rate 7.0% against 4.6% by usual test",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Ziad Obermeyer of UC Berkeley and colleagues, using Swedish health records with checks on US and Taiwanese data; published in Nature.",
+  "in_short": "On past heart tracings from Sweden, a deep learning model picked out a small group at high risk of sudden cardiac death. Their yearly death rate was about one and a half times that of people flagged by the usual heart scan. Most of them were people the scan missed.",
+  "impact": "Figures are from the Nature paper as reported by Patient Care Online. In a held-out Swedish set of 119,541 ECGs from 35,885 patients under 80, the area under the curve was 0.872. The model's highest-risk 2.2% had a 7.0% yearly sudden death rate. The 1.9% with reduced ejection fraction, the usual marker, had 4.6%. Of the high-risk group, 86.1% were not flagged by ejection fraction. In outside data, the area under the curve was 0.822 in a US health system and 0.767 in a Taiwanese registry.",
+  "caveats": "Observational, on past records. The authors say trials are needed to show that acting on the flag saves lives. An outside cardiologist says it is not ready to guide defibrillator decisions. A link between the new feature and heart scarring is preliminary. Coverage differs on the outside checks: one report calls them ongoing, another gives their results. The Nature paper itself was not opened. Accuracy was slightly lower on consumer-device ECGs.",
+  "in_detail": "A 64-layer residual network was trained on more than 440,000 ECGs from about 180,000 Swedish patients linked to death certificates. A generative model then morphed low-risk tracings toward high-risk ones to show which features drove predictions. This surfaced axis deviation and a previously undescribed terminal R-wave slur in lead aVL. Comparison was with reduced left ventricular ejection fraction, the standard ultrasound risk marker.",
+  "sources": [
+    {
+      "title": "Artificial intelligence ECG model identifies patients at higher risk for sudden cardiac death (Patient Care Online)",
+      "url": "https://www.patientcareonline.com/view/artificial-intelligence-ecg-model-identifies-patients-at-higher-risk-for-sudden-cardiac-death",
+      "kind": "independent"
+    },
+    {
+      "title": "AI finds hidden ECG signal that predicts sudden cardiac death risk (Scientific American)",
+      "url": "https://www.scientificamerican.com/article/ai-finds-hidden-ecg-signal-that-predicts-sudden-cardiac-death-risk/",
+      "kind": "independent"
+    },
+    {
+      "title": "New AI tool may effectively predict sudden cardiac arrest risk in otherwise healthy patients (HCPLive)",
+      "url": "https://hcplive.com/view/new-ai-tool-may-effectively-predict-sudden-cardiac-arrest-risk-in-otherwise-healthy-patients",
+      "kind": "independent"
+    }
+  ]
+}

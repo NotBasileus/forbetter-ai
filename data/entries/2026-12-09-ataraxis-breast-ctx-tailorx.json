@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-09-ataraxis-breast-ctx-tailorx",
+  "date": "2026-12-09",
+  "added": "2026-12-20",
+  "title": "Slide-reading AI beat a gene test at predicting breast cancer return: Ataraxis Breast CTX",
+  "project": "ataraxis-breast-ctx",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Recurrence prediction C-index 0.74 versus 0.65 for standard gene test",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Ataraxis AI, with researchers at NYU Langone Health's Perlmutter Cancer Center, presenting at the San Antonio Breast Cancer Symposium.",
+  "in_short": "On records from a past trial, an AI that reads tumor slides predicted relapse in early breast cancer better than the standard gene test. It also picked out a small group who seemed to benefit from chemotherapy.",
+  "impact": "On 6,735 TAILORx trial patients given hormone therapy alone, its concordance index was 0.74 against 0.65 for the Oncotype DX score. With added chemotherapy it was 0.72 against 0.66. Of 4,515 patients with intermediate gene scores, it classed 478 (10.6%) as likely to benefit. In them, chemotherapy lowered the hazard of recurrence 47% (hazard ratio 0.53). The rest had 97.8% five-year disease-free rates either way. On the AACR release and Healio's report.",
+  "caveats": "Retrospective, on one past trial and node-negative disease only. Slides were missing for nearly a quarter of trial patients, and those used may not be representative. Ataraxis AI funded the work and the presenter consults for it; no outside check is reported. A conference abstract, not peer reviewed. The authors say prospective trials are needed. The abstract may have been public before the December 9 release.",
+  "in_detail": "Ataraxis Breast CTX combines digitized H&E slides with routine clinical variables to estimate five-year recurrence risk on endocrine therapy and the change with chemotherapy. It was trained on nearly 13,000 patients from 21 cohorts, then evaluated on TAILORx patients who were node-negative, HR-positive and HER2-negative. In patients it classed as likely to benefit, five-year disease-free rates were 95% with chemotherapy against 90% without. The treatment-by-biomarker interaction was significant (P = .001). It was presented as abstract GS1-1 at the San Antonio Breast Cancer Symposium.",
+  "sources": [
+    {
+      "title": "An AI model may improve treatment selection for intermediate-risk, HR-positive, HER2-negative breast cancer (AACR)",
+      "url": "https://www.aacr.org/about-the-aacr/newsroom/news-releases/an-ai-model-may-improve-treatment-selection-for-intermediate-risk-hr-positive-her2-negative-breast-cancer/",
+      "kind": "primary"
+    },
+    {
+      "title": "AI model flags 11% of patients with HR+/HER2- breast cancer likely to benefit from chemo (Healio)",
+      "url": "https://www.healio.com/news/hematology-oncology/20261209/ai-model-flags-11-of-patients-with-hrher2-breast-cancer-likely-to-benefit-from-chemo",
+      "kind": "independent"
+    }
+  ]
+}

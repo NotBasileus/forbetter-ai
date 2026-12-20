@@ -1,0 +1,47 @@
+{
+  "id": "2026-06-17-stanford-ai-reading-tutor-human-support",
+  "date": "2026-06-17",
+  "added": "2026-12-20",
+  "title": "Helpers raised pupils' use of an AI reading tutor, but not reading scores: Stanford",
+  "project": "stanford-ai-reading-tutor-support-trials",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Helpers added 1 to 4 minutes of weekly use; reading unchanged",
+  "evidence": "independent",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Researchers at Stanford's National Student Support Accelerator and SCALE Initiative, in two school districts using an unnamed AI reading platform.",
+  "in_short": "In two school trials, most young pupils given an AI reading tutor barely used it. Adding an in-person helper raised use and stories read a little, but reading scores did not improve.",
+  "impact": "Working alone, 60.7% of pupils in District A and 53.3% in District B ever logged on, averaging 2.18 and 5.23 minutes a week. The platform recommends at least 30 minutes a week. A human helper added about 1 minute a week in A, short of the usual significance level, and 4.4 minutes in B. Stories read per week rose about 71% and 80%. Exploratory reading scores were 0.052 and 0.129 standard deviations lower with helpers, not statistically significant (EdWorkingPaper 26-1451).",
+  "caveats": "A working paper, not peer reviewed, covering about 355 pupils in two districts; District B's helpers were middle-school students. Both groups had the AI tutor, so the trial cannot say whether the tutor itself helped reading. Reading was an exploratory outcome, and the platform is not named. Close call: rated mixed because reading, the tutor's purpose, was measured and did not improve.",
+  "in_detail": "Two randomized trials ran after school (grades 1 to 5) and in school (grades 1 to 3), stratified by site and grade or class. Pupils used the AI literacy platform alone or in small groups with a helper who supported engagement rather than teaching. Pre-registered outcomes were weekly minutes and stories read, from platform logs. Pupils who logged on alone tended to be higher achieving.",
+  "sources": [
+    {
+      "title": "Access is Not Enough: Human Support Improves Engagement with AI Tutoring (EdWorkingPaper 26-1451, Annenberg Institute at Brown University)",
+      "url": "https://edworkingpapers.com/sites/default/files/ai26-1451.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Access is Not Enough: Human Support Improves Engagement with AI Tutoring (Stanford SCALE Initiative)",
+      "url": "https://scale.stanford.edu/publications/access-not-enough-human-support-improves-engagement-ai-tutoring",
+      "kind": "primary"
+    },
+    {
+      "title": "Research on AI tutoring ran into a problem: Most students wouldn't use it (Stanford SCALE Initiative)",
+      "url": "https://scale.stanford.edu/news/research-ai-tutoring-ran-problem-most-students-wouldnt-use-it",
+      "kind": "primary"
+    },
+    {
+      "title": "Study: Giving Kids Access to AI Tutors Doesn't Mean They'll Use Them (The 74)",
+      "url": "https://www.the74million.org/article/study-giving-kids-access-to-ai-tutors-doesnt-mean-theyll-use-them/",
+      "kind": "independent"
+    }
+  ]
+}

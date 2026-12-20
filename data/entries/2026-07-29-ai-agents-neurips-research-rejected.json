@@ -1,0 +1,39 @@
+{
+  "id": "2026-07-29-ai-agents-neurips-research-rejected",
+  "date": "2026-07-29",
+  "added": "2026-12-20",
+  "title": "AI agents ran the experiments but their papers were rejected: Princeton-led study",
+  "project": "ai-research-agent-shadow-evaluation",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "public agency",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Two case studies; agents made no substantial research progress",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "setback",
+  "who": "Researchers at Princeton, the UK AI Security Institute, Toronto, Berkeley, Georgetown and other institutions, testing leading AI agents.",
+  "in_short": "Researchers gave leading AI agents the central question of two unpublished machine learning papers and six days each. The agents ran the work on their own. The scientists who had done the original projects rejected both papers the agents produced.",
+  "impact": "On the paper's abstract, each agent had six days and thousands of dollars of computing. Each attempted the research question behind one of two unpublished conference submissions. The agents completed the engineering without human help, but made no substantial progress on the research questions. The original authors rejected both papers outright. A repeat run with a different model and scaffold reproduced the same failures.",
+  "caveats": "Two projects only, both in machine learning, graded by the authors of the original papers, an approach the researchers call shadow evaluation. It is a preprint, not peer-reviewed. The agents' engineering work did succeed, which the authors stress. The arXiv page itself did not open; the figures come from the abstract, and the list of institutions from a paper-hosting page.",
+  "in_detail": "The study names five recurring failure patterns. The agents judged the publishable bar poorly, responded uncreatively to weaknesses in the design, and backtracked ineffectively from dead ends. They also tracked their remaining resources poorly and drifted from the instructions. The original authors reviewed the output as conference reviewers would. A second model and scaffold, used as a robustness check, showed the same patterns.",
+  "sources": [
+    {
+      "title": "Can AI agents conduct open-ended AI research? Early evidence from two case studies (abstract, arXiv 2607.27191)",
+      "url": "https://huggingface.co/papers/2607.27191",
+      "kind": "primary"
+    },
+    {
+      "title": "Can AI agents conduct open-ended AI research? (paper page, alphaXiv)",
+      "url": "https://www.alphaxiv.org/abs/2607.27191",
+      "kind": "primary"
+    }
+  ]
+}

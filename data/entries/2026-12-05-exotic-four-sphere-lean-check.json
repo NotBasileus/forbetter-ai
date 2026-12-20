@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-05-exotic-four-sphere-lean-check",
+  "date": "2026-12-05",
+  "added": "2026-12-20",
+  "title": "Outside checkers accept AI proof that an exotic four-sphere exists: Is It Solved",
+  "project": "openai-math-release",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "nonprofit",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "major",
+  "significance_reason": "Last open case of a 1904 problem, now outside-checked",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-12-04-openai-exotic-four-spheres-claim",
+  "who": "Is It Solved, a tracker of mathematical claims, and Stanford mathematician Qiuyu Ren, checking the code OpenAI posted.",
+  "in_short": "A day after OpenAI's claim, outside parties rebuilt its computer-checkable proof and the checking software accepted it. The headline claim, that an unusual four-dimensional shape exists, now rests on more than OpenAI's word. Specialists have still not read the main written argument.",
+  "impact": "On December 5, 2026 Is It Solved rebuilt OpenAI's merged code. It reported that Lean accepted the theorem stating the smooth four-dimensional conjecture is false (CryptoSlate). It found no admitted proof gaps and only Lean's three standard axioms. Qiuyu Ren wrote the same day that the code compiles, passes Lean's statement-comparison check, and looks right to him. He put it at about 420,000 lines.",
+  "caveats": "The checks cover only the formal statement that one such shape exists. The 177-page written argument, the claim of infinitely many, and the invariants used are not covered. Specialists said that week they had only begun reading. On December 10 Ren reported his own verification agents could verify neither OpenAI's draft nor his shorter rewrite. No journal has reviewed any of it.",
+  "in_detail": "Verification here means rebuilding the Lean development from a pinned commit, confirming the kernel accepts the named theorem, and checking which axioms it uses. Ren, who works on the invariants involved, says the formalized route differs from the posted draft, which remains unverified. Ciprian Manolescu said the work brings new ideas. Paul Wedrich said specialists had just started on the details, and Kim Morrison of the Lean FRO is formalizing the lead paper separately.",
+  "sources": [
+    {
+      "title": "OpenAI's proof against a four-dimensional conjecture passes independent verification (CryptoSlate)",
+      "url": "https://cryptoslate.com/openais-proof-against-a-major-four-dimensional-math-conjecture-passes-independent-verification/",
+      "kind": "independent"
+    },
+    {
+      "title": "Initial thoughts on OpenAI's disproof of the smooth 4D Poincare conjecture (Qiuyu Ren, Stanford)",
+      "url": "https://web.stanford.edu/~qren18/blog/s4pc/2026-12-05-initial-thoughts.html",
+      "kind": "independent"
+    },
+    {
+      "title": "Simplify and move on (Qiuyu Ren, Stanford, December 10, 2026)",
+      "url": "https://web.stanford.edu/~qren18/blog/s4pc/2026-12-10-simplify-and-move-on.html",
+      "kind": "independent"
+    }
+  ]
+}

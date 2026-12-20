@@ -1,0 +1,47 @@
+{
+  "id": "2026-11-23-claude-vp-vnp-proof",
+  "date": "2026-11-23",
+  "added": "2026-12-20",
+  "title": "AI-written proof claims Valiant's 1979 conjecture is settled: Anthropic Claude",
+  "project": "anthropic-vp-vnp-proof",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Claimed proof of a 1979 conjecture; human review pending",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Anthropic, whose unreleased internal Claude research model is credited as the paper's author.",
+  "in_short": "Anthropic released a proof, written by its Claude model, of a question about the limits of algebraic computing that had stayed open since 1979. Proof-checking software accepted the code. Mathematicians had not yet read the argument.",
+  "impact": "Anthropic posted a 70-page paper credited to Claude, with a formal proof in Lean of about 73,000 lines across 324 files (OfficeChai). The code was accepted by Lean's own kernel and by an independently written checker. The paper claims that computing the permanent of a square matrix needs more steps than any fixed power of its size (Interesting Engineering).",
+  "caveats": "No human mathematician had checked the argument at release. The repository warns that no machine confirms the formal statement matches the intended conjecture. Not peer-reviewed. Three weeks later Harvard reported that human verification was still under way. Rated moderate pending an outside check. Dated by the earliest dated report; the repository posting day was not confirmed.",
+  "in_detail": "Leslie Valiant posed the conjecture in 1979 as the algebraic counterpart of the P versus NP question. Settling it does not settle that question. OpenAI posted its own claimed proof of the same statement hours later, and Quanta reported both as accepted by the Lean proof checker. Valiant said he was positive about the result and Madhu Sudan called it surprising so soon. Complexity theorist Lance Fortnow called it the year's most important result in his field.",
+  "sources": [
+    {
+      "title": "A 47-year-old math problem was solved by AI (Harvard SEAS)",
+      "url": "https://seas.harvard.edu/news/47-year-old-math-problem-was-solved-ai",
+      "kind": "independent"
+    },
+    {
+      "title": "Dual proofs of the longstanding 'VP versus VNP' conjecture (Quanta Magazine)",
+      "url": "https://www.quantamagazine.org/update/169766/",
+      "kind": "independent"
+    },
+    {
+      "title": "Claude claims proof that VP does not equal VNP (OfficeChai)",
+      "url": "https://officechai.com/ai/claude-vp-vnp-proof-valiant-conjecture-p-vs-np/",
+      "kind": "independent"
+    },
+    {
+      "title": "Claude proves VP is not VNP, cracking Valiant's conjecture (Interesting Engineering)",
+      "url": "https://interestingengineering.com/ai-robotics/claude-proves-vp-not-vnp-valiant-conjecture",
+      "kind": "independent"
+    }
+  ]
+}

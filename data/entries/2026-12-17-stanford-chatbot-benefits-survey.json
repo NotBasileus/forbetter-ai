@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-17-stanford-chatbot-benefits-survey",
+  "date": "2026-12-17",
+  "added": "2026-12-20",
+  "title": "Chatbots eased isolation for most users seeking support; a fifth felt dependent: Stanford",
+  "project": "general-chatbots-emotional-support",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Users' own reports, with no comparison group",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Researchers led by Stanford HAI, with co-authors from Cornell, UC Berkeley, Carnegie Mellon and Stony Brook.",
+  "in_short": "In a survey of US chatbot users, most people who turn to a chatbot for emotional help said it made them feel less alone. But a fifth of them said they had come to depend on it emotionally.",
+  "impact": "Of 1,853 US chatbot users surveyed on Prolific in November 2026, 29% used their main chatbot for emotional or mental health help. Of those, 60% said it helped them feel less isolated or more supported, while 20% felt emotionally dependent on it. Across all users, 83% called their chatbot use positive and 7% negative, and 10% regretted a decision based on its advice (Stanford HAI).",
+  "caveats": "Users' own reports, not measured health outcomes, with no comparison with people who do not use chatbots. The sample over-represents frequent users. The authors say the mental health links cannot show cause and effect. The survey did not ask about serious conditions such as suicidal thoughts. Results are not split by tool: 55% mainly used ChatGPT, 29% Gemini and 9% Claude.",
+  "in_detail": "Respondents were current users of general chatbots, recruited with quotas matching US census proportions for age, gender and race. Answers on positive and negative effects were combined into an index from -1 to 1. About three quarters reported at least one negative experience. Users who felt more supported were also more likely to feel dependent and to feel worse about themselves.",
+  "sources": [
+    {
+      "title": "Most Americans who use AI chatbots say they're benefiting (Stanford HAI)",
+      "url": "https://hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting",
+      "kind": "primary"
+    }
+  ]
+}

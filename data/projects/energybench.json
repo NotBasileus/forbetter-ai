@@ -1,0 +1,6 @@
+{
+  "id": "energybench",
+  "name": "EnergyBench",
+  "description": "A live benchmark that scores day-ahead forecasts for European power markets, comparing AI models with grid operators' own forecasts.",
+  "status": "active"
+}

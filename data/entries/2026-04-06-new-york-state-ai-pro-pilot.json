@@ -1,0 +1,38 @@
+{
+  "id": "2026-04-06-new-york-state-ai-pro-pilot",
+  "date": "2026-04-06",
+  "added": "2026-12-20",
+  "title": "Three in four staff in a state AI assistant pilot report saving time: New York AI Pro",
+  "project": "nys-ai-pro",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Share reporting time saved; no amount or baseline",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "New York State's Office of Information Technology Services, with InnovateUS training and Google Gemini, in several state agencies.",
+  "in_short": "New York tried an AI assistant, with training, among workers in several state agencies. Most said it saved them time, and the state is now extending the training across its workforce.",
+  "impact": "About 1,200 employees took part and sent 170,000 prompts. 75% reported saving time with AI Pro, 86% wanted to keep using it and 90% said their understanding of AI improved. Confidence in using AI rose 36% (Government Technology, from the state).",
+  "caveats": "Participants' own reports, relayed by the state; how much time was saved was not measured. The pilot combined training with the tool, so their effects are not separated. Whether residents got better service was not measured. Results may have been announced before April 2026.",
+  "in_detail": "The state IT office launched the pilot in autumn 2025. It paired InnovateUS online courses with hands-on use of AI Pro, a secure assistant built on Google Gemini. Before it, 41% of participants had never used generative AI and 87% had no prior training. The state is scaling the training to more than 100,000 employees.",
+  "sources": [
+    {
+      "title": "After pilot, NYS expands staff AI training to over 100,000 (Government Technology)",
+      "url": "https://www.govtech.com/artificial-intelligence/after-pilot-nys-expands-staff-ai-training-to-over-100-000",
+      "kind": "independent"
+    },
+    {
+      "title": "Digital States 2026 (Government Technology)",
+      "url": "https://www.govtech.com/digitalstates2026",
+      "kind": "independent"
+    }
+  ]
+}

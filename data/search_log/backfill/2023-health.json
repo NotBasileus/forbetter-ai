@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2023-health-1",
@@ -26,6 +26,21 @@
   {
    "id": "bf-2023-health-5",
    "query": "JAMA December 2023 systematically biased AI models clinician diagnostic accuracy explanations Jabbour University of Michigan",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-health-6",
+   "query": "AI health study results July August September 2023 patients randomized OR deployment outcomes published",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-health-7",
+   "query": "AI ECG OR sepsis OR early warning hospital 2023 results mortality reduced study published summer",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-health-8",
+   "query": "AI colonoscopy OR skin cancer OR eye screening real-world 2023 study results detection published August",
    "results": 10
   }
  ],
@@ -204,6 +219,138 @@
    "entry_id": "2023-12-19-biased-ai-clinician-accuracy-jama",
    "found_by": [
     "bf-2023-health-5"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "RCTs of AI in clinical practice: review (medRxiv 2023.09.12.23295381)",
+   "url": "https://medrxiv.org/content/10.1101/2023.09.12.23295381.full",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Considered in the Q4 2023 window: a review of earlier trials.",
+   "found_by": [
+    "bf-2023-health-6"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI-enabled ECG alert and all-cause mortality (PubMed 38684860)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/38684860/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2023-11-06-ai-ecg-alert-trial-aha and its Nature Medicine follow-up.",
+   "found_by": [
+    "bf-2023-health-7"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Impact of a deep learning sepsis prediction model on quality of care and survival (npj Digital Medicine)",
+   "url": "https://www.nature.com/articles/s41746-023-00986-6",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "COMPOSER already on the site as 2024-01-23-composer-sepsis-mortality.",
+   "found_by": [
+    "bf-2023-health-7"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Algorithm that detects sepsis cut deaths by nearly 20 percent (Scientific American)",
+   "url": "https://www.scientificamerican.com/article/algorithm-that-detects-sepsis-cut-deaths-by-nearly-20-percent/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "TREWS (Johns Hopkins, July 2022) is not on the site; left for the 2022 backfill.",
+   "found_by": [
+    "bf-2023-health-7"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Artificial intelligence sepsis detection (Johns Hopkins Hub)",
+   "url": "https://hub.jhu.edu/2022/07/21/artificial-intelligence-sepsis-detection/",
+   "date": "2022-07-21",
+   "outcome": "lead",
+   "reason": "TREWS results; for the 2022 backfill.",
+   "found_by": [
+    "bf-2023-health-7"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Real-time surveillance system for patient deterioration: cluster-randomized trial (PubMed 40175738)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40175738/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; 2025. Added to leads.",
+   "found_by": [
+    "bf-2023-health-7"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Two studies demonstrate benefits and limitations of AI in colonoscopy (Annals, EurekAlert)",
+   "url": "https://www.eurekalert.org/news-releases/999255",
+   "date": "2023-08-28",
+   "outcome": "entry",
+   "entry_id": "2023-08-28-cadillac-colonoscopy-ai-trial",
+   "found_by": [
+    "bf-2023-health-8"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Colonoscopy CAD and AI (NCI Cancer Currents)",
+   "url": "https://cancer.gov/news-events/cancer-currents-blog/2023/colonoscopy-cad-artificial-intelligence",
+   "date": "2023-10-10",
+   "outcome": "entry",
+   "entry_id": "2023-08-28-cadillac-colonoscopy-ai-trial",
+   "found_by": [
+    "bf-2023-health-8"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Meta-analysis of 21 RCTs of computer-aided detection in colonoscopy (Annals, 29 August 2023)",
+   "url": "https://www.eurekalert.org/news-releases/999255",
+   "date": "2023-08-28",
+   "outcome": "lead",
+   "reason": "Same release: 18,232 participants, 55% relative reduction in adenoma miss rate, no gain in advanced adenomas. Needs its own entry (likely mixed). Added to leads.",
+   "found_by": [
+    "bf-2023-health-8"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Mayo Clinic Healthcare expert: AI improves colonoscopy accuracy",
+   "url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-healthcare-expert-artificial-intelligence-improves-colonoscopy-accuracy/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Expert commentary; not opened.",
+   "found_by": [
+    "bf-2023-health-8"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "GI Genius AI helps spot problems during colonoscopies (UCHealth)",
+   "url": "https://www.uchealth.org/today/gi-geniuss-ai-assists-in-colonoscopies",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Hospital feature; not opened.",
+   "found_by": [
+    "bf-2023-health-8"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "ACP Gastroenterology 2023-09-22 item",
+   "url": "https://gastroenterology.acponline.org/archives/2023/09/22/6.htm",
+   "date": "2023-09-22",
+   "outcome": "skipped",
+   "reason": "Newsletter summary of the same Annals studies; not opened.",
+   "found_by": [
+    "bf-2023-health-8"
    ],
    "category": "health"
   }

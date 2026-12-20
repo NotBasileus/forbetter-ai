@@ -1,0 +1,32 @@
+{
+  "id": "2023-08-23-ucsf-speech-bci-avatar",
+  "date": "2023-08-23",
+  "added": "2026-12-20",
+  "title": "Brain implant made a paralysed participant's communication five times faster: UCSF",
+  "project": "ucsf-speech-neuroprosthesis-avatar",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "major",
+  "significance_reason": "78 words a minute against 14.2 with her usual device",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "UCSF researchers led by Edward Chang, with a trial participant, published in Nature.",
+  "in_short": "A trial participant who cannot speak used a brain implant that turned attempts to talk into text and an animated face. Communication was about five times faster than with the participant's usual assistive device, though many words were wrong.",
+  "impact": "Text was decoded at a median 78 words per minute with a median word error rate of 25% on a vocabulary of over 1,000 words; the participant's usual assistive device gives 14.2 words per minute. The authors say the speed is at least four times previous brain-computer interfaces. Viewers identified sentences from the silent avatar's face movements with median accuracy of 74.3% to 87.7% across sentence sets. On the Nature paper (PMC).",
+  "caveats": "One participant in a research trial. A quarter of words were decoded wrongly, so the speed gain comes with many errors. Rated major because the comparison is with the assistive device the participant actually uses, about 5.5 times slower.",
+  "in_detail": "Implanted electrodes recorded brain activity as the participant attempted sentences, and AI models decoded text and drove the facial movements of an avatar. Speed and error rates were measured in sentence tests and compared with the participant's own assistive device and earlier systems.",
+  "sources": [
+    {
+      "title": "A high-performance neuroprosthesis for speech decoding and avatar control (Nature, PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/10826467",
+      "kind": "primary"
+    }
+  ]
+}

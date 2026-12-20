@@ -1,0 +1,6 @@
+{
+  "id": "cornell-right-whale-acoustic-abundance",
+  "name": "Cornell right whale acoustic abundance estimation",
+  "description": "A Cornell method that uses a deep learning call detector on underwater recordings to estimate daily numbers of North Atlantic right whales in Cape Cod Bay.",
+  "status": "active"
+}

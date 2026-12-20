@@ -1,0 +1,33 @@
+{
+  "id": "2024-09-30-contra-costa-da-evidence-transcription",
+  "date": "2024-09-30",
+  "added": "2026-12-20",
+  "title": "Automated evidence transcription cut costs about 60%: Contra Costa DA",
+  "project": "contra-costa-da-transcription",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "About 60% cost saving over manual transcription; under three times",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Contra Costa County District Attorney's Office in California, with AWS and ScaleCapacity.",
+  "in_short": "A California prosecutor's office moved transcription of audio and video evidence to an automated speech-to-text tool. It reports spending a good deal less, with transcripts arriving in minutes rather than days.",
+  "impact": "On the AWS Public Sector Blog, the office saw an immediate cost saving of about 60% over its earlier manual process, and turnaround went from days to minutes. Transcripts were about 80% accurate before editing.",
+  "caveats": "Written by the vendor and its partner, with no baseline costs, timings or method given. The accuracy check is not described, and staff still edit transcripts. Whether cases moved faster for defendants or victims was not measured.",
+  "in_detail": "The office replaced manual transcription with a serverless cloud application built on AWS speech services. It adds timestamps, speaker labels and flags for low-confidence words, and exports to Word. Only percentage and descriptive comparisons are given.",
+  "sources": [
+    {
+      "title": "Reducing transcription costs by 60 percent using AWS AI/ML services (AWS Public Sector Blog)",
+      "url": "https://aws.amazon.com/blogs/publicsector/reducing-transcription-costs-by-60-percent-using-aws-ai-ml-services",
+      "kind": "primary"
+    }
+  ]
+}

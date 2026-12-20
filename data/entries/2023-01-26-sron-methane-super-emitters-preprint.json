@@ -1,0 +1,34 @@
+{
+  "id": "2023-01-26-sron-methane-super-emitters-preprint",
+  "date": "2023-01-26",
+  "added": "2026-12-20",
+  "title": "AI found 2,974 methane super-emitter plumes in a year of satellite data: SRON",
+  "project": "sron-tropomi-super-emitter-detection",
+  "category": "climate",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "research institute",
+    "company",
+    "intergovernmental"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Count of plumes found, with no measured comparison to manual search",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "SRON Netherlands Institute for Space Research, with GHGSat, Vrije Universiteit Amsterdam, Universitat Politècnica de València, Carbon Mapper and UNEP's International Methane Emissions Observatory.",
+  "in_short": "Researchers built an AI system that scans daily satellite methane maps for plumes from very large leaks, a job previously done by hand. Run over 2021, it found nearly 3,000 plumes worldwide.",
+  "impact": "Applied to 2021 TROPOMI data, the pipeline detected 2,974 methane plumes with a mean estimated source rate of 44 tonnes an hour, including 94 persistent emission clusters and hundreds of transient sources. By inventory, 35% were from urban areas or landfills, 24% gas infrastructure, 21% oil and 20% coal mines. On the ACP discussion preprint.",
+  "caveats": "A run on past data, reported by a team led by the system's builder. Source rates are estimates from concentrations and wind. Counts show what was found, not leaks fixed or emissions cut. There is no measured comparison with manual searching.",
+  "in_detail": "A convolutional neural network scans TROPOMI methane scenes for plume-like shapes, and a support vector classifier using engineered features separates real plumes from retrieval artifacts. The models were trained on 2018 to 2020 data and applied to 2021, with selected plumes traced to facilities using higher-resolution satellites.",
+  "sources": [
+    {
+      "title": "Automated detection and monitoring of methane super-emitters using satellite data (ACP discussion preprint)",
+      "url": "https://acp.copernicus.org/articles/23/9071/2023/acp-23-9071-2023-discussion.html",
+      "kind": "primary"
+    }
+  ]
+}

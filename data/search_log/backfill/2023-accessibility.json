@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2023-accessibility-1",
@@ -16,6 +16,26 @@
   {
    "id": "bf-2023-accessibility-3",
    "query": "speech recognition atypical speech OR sign language AI 2023 study results accuracy published late 2023",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-accessibility-4",
+   "query": "AI accessibility results July August September 2023 blind OR deaf OR disability users study measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-accessibility-5",
+   "query": "Be My AI beta testers results September 2023 blind users descriptions rollout",
+   "results": 15
+  },
+  {
+   "id": "bf-2023-accessibility-6",
+   "query": "brain-computer interface speech neuroprosthesis Nature August 2023 words per minute AI decoding paralysis",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-accessibility-7",
+   "query": "Willett high-performance speech neuroprosthesis bioRxiv preprint January 2023 62 words per minute",
    "results": 10
   }
  ],
@@ -83,6 +103,128 @@
    "reason": "Not opened; 2024 paper, outside this window.",
    "found_by": [
     "bf-2023-accessibility-3"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Can AI help boost accessibility? These researchers tested it for themselves (UW)",
+   "url": "https://www.washington.edu/news/2023/11/02/ai-accessibility-chatgpt-midjourney-ableist/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Added in the Q4 2023 window as 2023-08-19-uw-generative-ai-accessibility-autoethnography.",
+   "found_by": [
+    "bf-2023-accessibility-4"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "AI quagmire report (American Foundation for the Blind)",
+   "url": "https://www.afb.org/research-and-initiatives/ai-series/ai-quagmire/executive-summary",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-03-23-afb-ai-quagmire-survey.",
+   "found_by": [
+    "bf-2023-accessibility-4"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Be My AI hits one million sessions two weeks after open beta (Be My Eyes)",
+   "url": "https://bemyeyes.com/blog/one-million-sessions-be-my-ai",
+   "date": "2023-10-18",
+   "outcome": "entry",
+   "entry_id": "2023-10-18-be-my-ai-million-sessions",
+   "found_by": [
+    "bf-2023-accessibility-5"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Announcing Be My AI, soon available for hundreds of thousands of users (Be My Eyes)",
+   "url": "https://www.bemyeyes.com/?p=6455",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Announcement of an upcoming rollout; not opened.",
+   "found_by": [
+    "bf-2023-accessibility-5"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Be My AI mentioned amongst TIME best inventions of 2023 (Be My Eyes)",
+   "url": "https://www.bemyeyes.com/?p=1028",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Award; not a result. Not opened.",
+   "found_by": [
+    "bf-2023-accessibility-5"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Brain-computer interface guides speech-disabled person's intended words to screen (Brown)",
+   "url": "https://www.brown.edu/news/2023-08-23/decoding-speech",
+   "date": "2023-08-23",
+   "outcome": "entry",
+   "entry_id": "2023-08-23-stanford-speech-bci-nature",
+   "found_by": [
+    "bf-2023-accessibility-6"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "A high-performance speech neuroprosthesis (Nature, PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/10468393",
+   "date": "2023-08-23",
+   "outcome": "entry",
+   "entry_id": "2023-08-23-stanford-speech-bci-nature",
+   "found_by": [
+    "bf-2023-accessibility-6",
+    "bf-2023-accessibility-7"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "A high-performance speech neuroprosthesis (bioRxiv preprint, PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9882398",
+   "date": "2023-01-21",
+   "outcome": "entry",
+   "entry_id": "2023-01-21-stanford-speech-bci-preprint",
+   "found_by": [
+    "bf-2023-accessibility-7"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "A high-performance neuroprosthesis for speech decoding and avatar control (Nature, PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/10826467",
+   "date": "2023-08-23",
+   "outcome": "entry",
+   "entry_id": "2023-08-23-ucsf-speech-bci-avatar",
+   "found_by": [
+    "bf-2023-accessibility-6"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "A high-performance neuroprosthesis for speech decoding and avatar control (PubMed 37612505)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/37612505/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "PubMed page returned no content; used the PMC copy instead.",
+   "found_by": [
+    "bf-2023-accessibility-6"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "An ALS patient set a record for communicating via a brain implant (MIT Technology Review)",
+   "url": "https://www.technologyreview.com/2023/01/24/1067226/an-als-patient-set-a-record-for-communicating-via-a-brain-implant-62-words-per-minute/",
+   "date": "2023-01-24",
+   "outcome": "on-site",
+   "reason": "Coverage of the preprint added as 2023-01-21-stanford-speech-bci-preprint; not opened.",
+   "found_by": [
+    "bf-2023-accessibility-7"
    ],
    "category": "accessibility"
   }

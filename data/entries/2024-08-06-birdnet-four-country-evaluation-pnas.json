@@ -1,0 +1,37 @@
+{
+  "id": "2024-08-06-birdnet-four-country-evaluation-pnas",
+  "date": "2024-08-06",
+  "added": "2026-12-20",
+  "title": "Peer-reviewed study finds bird call AI over 90% precise for 109 of 136 species: BirdNET",
+  "project": "birdnet-global-precision-evaluation",
+  "category": "nature",
+  "regions": [
+    "Norway",
+    "Taiwan",
+    "Costa Rica",
+    "Brazil"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Researchers at Imperial College London, the Norwegian Institute for Nature Research, National Taiwan University, Academia Sinica and others, published in PNAS.",
+  "in_short": "The four-country check of a bird call recognition AI passed peer review. With thresholds set per species, most species reached high precision, but some that worked well in one country failed in another.",
+  "impact": "With thresholds set for each species and dataset, precision exceeded 90% for 109 of 136 species: 43 of 57 in Norway, 33 of 51 in Taiwan, 19 of 19 in Costa Rica and 14 of 16 in Brazil. Common Sandpiper and Eurasian Woodcock were 100% precise in Norway but 7% and 0% in Taiwan. On the PNAS paper (PMC).",
+  "caveats": "Recall was not measured, and the species detected were far fewer than the full local bird communities. The published figures use per-species thresholds, so they differ from the preprint's. A published reply criticised the use of BirdNET for neotropical birds.",
+  "in_detail": "The published version reports 625,113 detections from 136 species after filtering, with one listener checking 50 random detections per species and dataset. Thresholds were set at the lowest score that reached 90% precision.",
+  "sources": [
+    {
+      "title": "Large-scale avian vocalization detection delivers reliable global biodiversity insights (PNAS, PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11331061/",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2023-09-01-birdnet-four-country-evaluation-preprint"
+}

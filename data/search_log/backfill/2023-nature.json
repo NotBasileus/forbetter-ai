@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2023-nature-1",
@@ -16,6 +16,26 @@
   {
    "id": "bf-2023-nature-3",
    "query": "AI camera trap OR drone species monitoring 2023 study published accuracy time saved ecologists",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-nature-4",
+   "query": "AI conservation wildlife results July August September 2023 species OR poaching OR deforestation measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-nature-5",
+   "query": "machine learning whale OR coral OR ocean monitoring 2023 study results detected ship strikes",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-nature-6",
+   "query": "AI forest monitoring OR wildlife trafficking detection 2023 results rangers arrests OR alerts acted on",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-nature-7",
+   "query": "right whale upcall deep learning Cape Cod Bay Endangered Species Research 2025 daily abundance acoustic aerial preprint",
    "results": 10
   }
  ],
@@ -128,6 +148,160 @@
    "reason": "January 2023; left for the Q1 2023 window.",
    "found_by": [
     "bf-2023-nature-3"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Automatic vocalisation detection delivers reliable avian biodiversity monitoring (bioRxiv)",
+   "url": "https://www.biorxiv.org/content/10.1101/2023.09.14.557670v1",
+   "date": null,
+   "outcome": "entry",
+   "entry_id": "2023-09-01-birdnet-four-country-evaluation-preprint",
+   "found_by": [
+    "lead"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Large-scale avian vocalization detection delivers reliable global biodiversity insights (PNAS)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11331061/",
+   "date": "2024-08-06",
+   "outcome": "entry",
+   "entry_id": "2024-08-06-birdnet-four-country-evaluation-pnas",
+   "found_by": [
+    "lead"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Computer conservation (IUCN, July 2023)",
+   "url": "https://iucn.org/story/202307/computer-conservation",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Overview of AI uses; not a result. Not opened.",
+   "found_by": [
+    "bf-2023-nature-4"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Harnessing AI for wildlife conservation (Conservation AI, arXiv 2409.10523)",
+   "url": "https://arxiv.org/abs/2409.10523v1",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Conservation AI already on the site.",
+   "found_by": [
+    "bf-2023-nature-4"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "AI system to help conserve wildlife and prevent poaching in Africa (Fox News)",
+   "url": "https://noticias.foxnews.com/world/ai-system-help-conserve-wildlife-prevent-poaching-africa-report.print",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-nature-4"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "New study advances acoustic monitoring of endangered whale (Cornell)",
+   "url": "https://news.cornell.edu/node/330317",
+   "date": "2025-02-21",
+   "outcome": "entry",
+   "entry_id": "2025-02-20-right-whale-acoustic-abundance",
+   "found_by": [
+    "bf-2023-nature-5"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Acoustic abundance estimation for North Atlantic right whales (Endangered Species Research)",
+   "url": "https://int-res.com/prepress/n01384.html",
+   "date": "2025-02-20",
+   "outcome": "entry",
+   "entry_id": "2025-02-20-right-whale-acoustic-abundance",
+   "found_by": [
+    "bf-2023-nature-7"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Fewer than 7% of whale-ship collision hotspots have protection (UC Santa Cruz)",
+   "url": "https://news.ucsc.edu/?p=63588",
+   "date": "2024-11-21",
+   "outcome": "skipped",
+   "reason": "Opened: statistical risk modelling; AI not named.",
+   "found_by": [
+    "bf-2023-nature-5"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "AI predicts whale movements to reduce deadly ship strikes (Earth.com)",
+   "url": "https://www.earth.com/animals/ai-predicts-whale-movements-to-reduce-deadly-ship-strikes/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-nature-5"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Whale Safe (UCSB Benioff Ocean Science Lab)",
+   "url": "https://bosl.ucsb.edu/project/whale-safe",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; project page. Added to leads.",
+   "found_by": [
+    "bf-2023-nature-5"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "How AI is being used to save the whales (Bloomberg, 2022)",
+   "url": "https://www.bloomberg.com/news/articles/2022-09-22/how-ai-is-being-used-to-save-the-whales",
+   "date": "2022-09-22",
+   "outcome": "skipped",
+   "reason": "Feature article; not opened.",
+   "found_by": [
+    "bf-2023-nature-5"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Using AI to combat wildlife crime (Wilson Center)",
+   "url": "https://www.wilsoncenter.org/blog-post/using-artificial-intelligence-combat-wildlife-crime",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Policy blog; not a result. Not opened.",
+   "found_by": [
+    "bf-2023-nature-6"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Could AI help stop deforestation before it starts? (WWF)",
+   "url": "https://www.worldwildlife.org/news/magazine/winter-2023/could-ai-help-stop-deforestation-before-it-starts/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Forest Foresight already on the site.",
+   "found_by": [
+    "bf-2023-nature-6"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Frontiers in Ecology and Evolution 2025.1527976",
+   "url": "https://www.frontiersin.org/journals/ecology-and-evolution/articles/10.3389/fevo.2025.1527976/full",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-nature-6"
    ],
    "category": "nature"
   }

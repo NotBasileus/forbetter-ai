@@ -1,0 +1,6 @@
+{
+  "id": "sron-tropomi-super-emitter-detection",
+  "name": "SRON automated methane super-emitter detection",
+  "description": "A machine learning pipeline from SRON that finds methane super-emitter plumes in daily Sentinel-5P TROPOMI satellite data.",
+  "status": "active"
+}

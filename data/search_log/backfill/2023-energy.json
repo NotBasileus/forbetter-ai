@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2023-energy-1",
@@ -16,6 +16,21 @@
   {
    "id": "bf-2023-energy-3",
    "query": "GNoME materials discovery DeepMind November 2023 new stable crystals synthesized A-Lab",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-energy-4",
+   "query": "AI energy results July August September 2023 grid OR solar OR battery OR building savings measured deployment",
+   "results": 18
+  },
+  {
+   "id": "bf-2023-energy-5",
+   "query": "DeepMind OR Google AI cooling OR wind power value 2023 results industrial energy savings percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-energy-6",
+   "query": "machine learning fusion OR battery materials OR grid forecasting 2023 study result published Nature energy",
    "results": 10
   }
  ],
@@ -116,6 +131,105 @@
    "entry_id": "2023-11-29-a-lab-autonomous-synthesis-nature",
    "found_by": [
     "bf-2023-energy-3"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Solar+: building-scale solar and storage (CEC-500-2024-018)",
+   "url": "https://www.energy.ca.gov/sites/default/files/2024-03/CEC-500-2024-018.pdf",
+   "date": "2024-03-01",
+   "outcome": "entry",
+   "entry_id": "2024-03-01-epri-openbats-ml-battery-dispatch",
+   "found_by": [
+    "bf-2023-energy-4"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Lunar Energy says it saved California customers money this summer (pv magazine)",
+   "url": "https://pv-magazine-usa.com/2026/10/28/lunar-energy-says-it-saved-california-customers-a-ton-of-money-this-summer/",
+   "date": "2026-10-28",
+   "outcome": "lead",
+   "reason": "Page redirect not followed. Added to leads.",
+   "found_by": [
+    "bf-2023-energy-4"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "New Sun Road AI-powered performance optimization with EPRI",
+   "url": "https://newsunroad.com/blog/new-sun-road-delivers-ai-powered-performance-optimization-with-epri-and-incubatenergy-labs/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-energy-4"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "These startups are using AI to cut energy waste from buildings (Canary Media)",
+   "url": "https://canarymedia.com/articles/energy-efficiency/these-startups-are-using-ai-to-cut-energy-waste-from-buildings",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Considered in the 2024 backfill: overview article.",
+   "found_by": [
+    "bf-2023-energy-4"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "ACEEE 2026 summer study paper 088",
+   "url": "https://www.aceee.org/sites/default/files/proceedings/ssb26/pdfs/088_0959_1434_000936.pdf",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Existing lead; not reopened.",
+   "found_by": [
+    "bf-2023-energy-4"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "DeepMind AI reduces Google data centre cooling bill by 40%",
+   "url": "https://deepmind.google/blog/article/deepmind-ai-reduces-google-data-centre-cooling-bill-40",
+   "date": "2016-07-20",
+   "outcome": "skipped",
+   "reason": "2016 result, before the site's 2020 start.",
+   "found_by": [
+    "bf-2023-energy-5"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Machine learning can boost the value of wind energy (Google)",
+   "url": "https://blog.google/innovation-and-ai/products/machine-learning-can-boost-value-wind-energy/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "2019 result, before the site's 2020 start.",
+   "found_by": [
+    "bf-2023-energy-5"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Battery research gets machine learning boost (Stanford HAI)",
+   "url": "https://hai.stanford.edu/news/battery-research-gets-machine-learning-boost",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-energy-6"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Machine learning for battery materials review (Nature Reviews Materials)",
+   "url": "https://link.springer.com/10.1038/s41578-022-00490-5",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Review article; not a result.",
+   "found_by": [
+    "bf-2023-energy-6"
    ],
    "category": "energy"
   }

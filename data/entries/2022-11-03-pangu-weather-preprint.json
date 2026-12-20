@@ -1,0 +1,32 @@
+{
+  "id": "2022-11-03-pangu-weather-preprint",
+  "date": "2022-11-03",
+  "added": "2026-12-20",
+  "title": "AI global forecast model beat a leading physics model on past weather: Pangu-Weather",
+  "project": "pangu-weather",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Claimed better than physics forecasts; size of gains not given",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at Huawei Cloud.",
+  "in_short": "In tests on past weather, an AI model forecast global weather up to a week ahead more accurately than standard physics-based forecasting, its makers reported.",
+  "impact": "The arXiv preprint reports lower errors than leading numerical forecasts on all tested variables, for lead times from one hour to one week, at a resolution comparable to ECMWF's system. The abstract gives no scores and no run times.",
+  "caveats": "Tested on past weather, not in live forecasting, and reported by the builder in a preprint. The abstract gives neither the size of the gains nor a speed comparison, so the result is rated minor, as for the GraphCast preprint.",
+  "in_detail": "The model is a 3D transformer with about 256 million parameters, trained on 43 years of hourly ERA5 reanalysis. Models built for different lead times are combined to limit error growth. Accuracy was scored with latitude-weighted error and anomaly correlation.",
+  "sources": [
+    {
+      "title": "Pangu-Weather: A 3D High-Resolution Model for Fast and Accurate Global Weather Forecast (arXiv)",
+      "url": "https://arxiv.org/abs/2211.02556v1",
+      "kind": "primary"
+    }
+  ]
+}

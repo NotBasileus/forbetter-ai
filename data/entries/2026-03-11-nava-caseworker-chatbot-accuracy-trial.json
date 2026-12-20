@@ -1,0 +1,38 @@
+{
+  "id": "2026-03-11-nava-caseworker-chatbot-accuracy-trial",
+  "date": "2026-03-11",
+  "added": "2026-12-20",
+  "title": "Accurate chatbot help raised caseworker accuracy, wrong help cut it: Nava Labs",
+  "project": "nava-caseworker-benefits-chatbot",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Caseworker accuracy rose 27 points from 49% with accurate suggestions",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Nava Labs, with Georgetown University and Cornell University; Amplifi ran the pilot tool.",
+  "in_short": "Caseworkers who help people apply for benefits such as food aid answered eligibility questions much more accurately with good chatbot suggestions. Wrong suggestions made them worse on easy questions, and a field pilot was inconclusive.",
+  "impact": "In a randomized test on a 770-question benchmark, caseworkers with no chatbot averaged 49% accuracy; highly accurate suggestions raised this by 27 percentage points. Incorrect suggestions cut accuracy on easy questions by about two thirds, per the arXiv preprint. Nava reports 125 caseworkers in the trial; in a 14-week pilot with 61 caseworkers about 65% used the tool and use declined.",
+  "caveats": "Questions were test items, not live cases, and suggestion accuracy was set by the researchers. The builder co-authored the study. The pilot gave inconclusive evidence on caseworker effort and measured no client outcomes.",
+  "in_detail": "Caseworkers from Los Angeles nonprofit outreach groups answered multiple-choice eligibility questions with expert-verified answers, randomly shown suggestions of 53% to 100% accuracy or none. Gains levelled off as suggestion accuracy rose. A separate quasi-experimental pilot ran across six organizations.",
+  "sources": [
+    {
+      "title": "LLMs in social services: How does chatbot accuracy affect human accuracy? (arXiv)",
+      "url": "https://arxiv.org/abs/2603.11213",
+      "kind": "primary"
+    },
+    {
+      "title": "Nava PBC case study on its caseworker chatbot evaluation",
+      "url": "https://www.navapbc.com/case-studies/evaluating-ai-assistive-chatbot-caseworkers",
+      "kind": "primary"
+    }
+  ]
+}

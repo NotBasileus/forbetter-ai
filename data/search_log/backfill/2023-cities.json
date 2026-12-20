@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2023-cities-1",
@@ -17,6 +17,21 @@
    "id": "bf-2023-cities-3",
    "query": "municipal AI pilot 2023 results waste collection OR water leaks OR parking city council report",
    "results": 19
+  },
+  {
+   "id": "bf-2023-cities-4",
+   "query": "city AI results July August September 2023 traffic OR transit OR 311 OR permits measured reduction",
+   "results": 17
+  },
+  {
+   "id": "bf-2023-cities-5",
+   "query": "AI traffic signal OR bus pilot city results summer 2023 travel time cut percent report",
+   "results": 19
+  },
+  {
+   "id": "bf-2023-cities-6",
+   "query": "AI road maintenance OR pothole OR street inspection city 2023 results cost saved detected",
+   "results": 10
   }
  ],
  "items": [
@@ -105,6 +120,128 @@
    "reason": "Not opened.",
    "found_by": [
     "bf-2023-cities-3"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Los Angeles ATSAC reduced travel time by ten percent (ITS JPO knowledge resources)",
+   "url": "https://www.itskrs.its.dot.gov/2023-b01770",
+   "date": "2023-07-25",
+   "outcome": "skipped",
+   "reason": "Opened: automated signal control with no AI named; figure from a 2020 city plan.",
+   "found_by": [
+    "bf-2023-cities-4",
+    "bf-2023-cities-5"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "New Orleans uses AI to improve traffic safety (Planetizen)",
+   "url": "https://www.planetizen.com/news/2023/09/125616-new-orleans-uses-ai-improve-traffic-safety",
+   "date": "2023-09-20",
+   "outcome": "skipped",
+   "reason": "Opened: installation news with no measured result.",
+   "found_by": [
+    "bf-2023-cities-4"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "City of Boston partners with Google on traffic signal optimization",
+   "url": "https://boston.gov/node/16218586",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Boston Green Light already on the site.",
+   "found_by": [
+    "bf-2023-cities-4"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "San José AI road safety pilot data shows 97% accuracy",
+   "url": "https://www.sanjoseca.gov/Home/Components/News/News/6926/4699?npage=5",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2025-09-29-san-jose-ai-pothole-detection.",
+   "found_by": [
+    "bf-2023-cities-4"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "San José AI bus priority (Smart Cities Dive)",
+   "url": "https://www.smartcitiesdive.com/news/san-jose-california-ai-transit-bus-priority/811479/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site as 2026-02-06-san-jose-ai-bus-priority-citywide.",
+   "found_by": [
+    "bf-2023-cities-5"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "New traffic signal tech shows early gains in Nashville",
+   "url": "https://www.aol.com/articles/traffic-signal-tech-shows-early-110323587.html",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Existing lead; not reopened.",
+   "found_by": [
+    "bf-2023-cities-5"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "GPS and AI technology help buses power through traffic (GovTech)",
+   "url": "https://govtech.com/transportation/gps-and-ai-technology-help-buses-power-through-traffic",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-cities-5"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "AI could help Calgary maintain roads, save money (CBC)",
+   "url": "https://amp.cbc.ca/news/canada/calgary/ai-calgary-roadwork-potholes-1.7003767",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Opened: test described with one example detection; savings only expected.",
+   "found_by": [
+    "bf-2023-cities-6"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "New pothole finder uses AI to smooth the road ahead (City of Victoria)",
+   "url": "https://www.victoria.ca/node/579",
+   "date": "2023-03-06",
+   "outcome": "skipped",
+   "reason": "Opened: says detections rose significantly but gives no figures; bare claim.",
+   "found_by": [
+    "bf-2023-cities-6"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "AssetAI (Transport for NSW)",
+   "url": "https://www.nsw.gov.au/assetai",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-cities-6"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "AI creating road maintenance savings (ITS International)",
+   "url": "https://www.itsinternational.com/ai-creating-road-maintenance-savings",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened. Added to leads.",
+   "found_by": [
+    "bf-2023-cities-6"
    ],
    "category": "cities"
   }

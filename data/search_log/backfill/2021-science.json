@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-science-1",
@@ -16,6 +16,21 @@
   {
    "id": "bf-2021-science-3",
    "query": "DeepMind DM21 density functional Science December 2021 fractional electrons results",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-science-4",
+   "query": "AlphaFold protein structure database July 2021 release structures predicted human proteome",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-science-5",
+   "query": "machine learning physics OR astronomy OR biology lab 2021 August discovery published new found AI",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-science-6",
+   "query": "self-driving lab OR robot chemist OR AI materials 2021 discovered experimentally results published",
    "results": 10
   }
  ],
@@ -72,6 +87,17 @@
    "entry_id": "2022-08-16-dm21-generalization-challenged",
    "found_by": [
     "bf-2021-science-3"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "DeepMind and EMBL release the most complete database of predicted 3D structures of human proteins (EMBL-EBI)",
+   "url": "https://www.ebi.ac.uk/about/news/announcements/alphafold-database-launch",
+   "date": "2021-07-22",
+   "outcome": "lead",
+   "reason": "Not opened; protein structure work held for the leads sweep at the user's request.",
+   "found_by": [
+    "bf-2021-science-4"
    ],
    "category": "science"
   }

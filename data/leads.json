@@ -1666,11 +1666,11 @@
     "why": "Found by the Q4 2022 backfill; not opened; may be the 2021 BrainGate handwriting result, for the 2021 backfill."
   },
   {
-    "title": "PMC8163299",
-    "date": "2021",
+    "title": "High-performance brain-to-text communication via handwriting (Nature, via PMC)",
+    "date": "2021-05-12",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8163299/",
     "category": "accessibility",
-    "why": "Found by the Q4 2022 backfill; not opened; likely a 2021 result, for the 2021 backfill."
+    "why": "Found by the Q4 2022 backfill; abstract read in the Q3 2021 run: one participant, 90 characters a minute at 94.1% raw accuracy (over 99% offline with autocorrect). For the Q2 2021 window; check for an earlier bioRxiv preprint first. Same result as the Scientific American lead."
   },
   {
     "title": "NoTraffic reduces road delays with NVIDIA AI (NVIDIA)",
@@ -1733,7 +1733,7 @@
     "date": "2021-09-03",
     "url": "https://evidence.nihr.ac.uk/alert/one-hour-artificial-intelligence-tool-rules-out-covid-19",
     "category": "health",
-    "why": "Found by the Q4 2022 backfill; read: 92% agreement with PCR and 98% correct negatives in a two-week test at Oxford. Find the Lancet Digital Health publication date; likely the 2020 or 2021 backfill."
+    "why": "Found by the Q4 2022 backfill; read: 92% agreement with PCR and 98% correct negatives across 3,326 arrivals in a two-week test at Oxford. Lancet Digital Health 2021;3, PII S2589-7500(20)30274-0, so likely online in late 2020: for the 2020 backfill; check for a 2020 preprint."
   },
   {
     "title": "AI roadway safety and work zone detection in Nevada uncovered 20% more crashes (USDOT ITS Deployment Evaluation)",
@@ -1761,7 +1761,7 @@
     "date": null,
     "url": "https://wadhwaniai.org/cottonace_k21",
     "category": "food-water",
-    "why": "Found by the Q4 2022 backfill; read: Kharif 2021 field trial with 479 app users and 577 controls in five states; the pooled spray difference was not significant (p = 0.142), with gains only in Gujarat (sprays) and Telangana (damage, yield). The page is undated; Google's COP27 post (2022-11-02) cites 20% fewer sprays and 26% higher margins. Find a dated Wadhwani source; likely mixed."
+    "why": "Found by the Q4 2022 backfill; read: Kharif 2021 field trial with 479 app users and 577 controls in five states; the pooled spray difference was not significant (p = 0.142), with gains only in Gujarat (sprays) and Telangana (damage, yield). The page is undated; Google's COP27 post (2022-11-02) cites 20% fewer sprays and 26% higher margins. Find a dated Wadhwani source; likely mixed. Q3 2021 run, read: non-randomized comparison of 479 app users and 577 controls in 5 states; fewer sprays in Gujarat (2.6 vs 3.55) and less boll damage and higher yield in Telangana, but no significant difference across all five states, so likely mixed. The page gives no publication date; find one (likely 2022)."
   },
   {
     "title": "AI to speed up lung cancer diagnosis deployed in NHS hospitals (GOV.UK)",
@@ -1775,14 +1775,14 @@
     "date": "2021",
     "url": "https://par.nsf.gov/servlets/purl/10344106",
     "category": "education",
-    "why": "Found by the Q3 2022 backfill; read: single-group pre-post with about 51 high school students; holistic essay quality 3.2 to 3.5 (p = .006). Online in 2021 (DOI 10.1177/07356331211045304); find the exact date for the 2021 backfill."
+    "why": "Found by the Q3 2022 backfill; read: single-group pre-post with about 51 high school students; holistic essay quality 3.2 to 3.5 (p = .006). Online in 2021 (DOI 10.1177/07356331211045304); find the exact date for the 2021 backfill. Q3 2021 run: NSF PAR record shows JECR vol. 60, issue 3, pp. 696-721, with no date; still needs the online date."
   },
   {
     "title": "eRevise scoring fairness study (cited in RAND brief RBA1062-1)",
     "date": "2021",
     "url": "https://www.rand.org/pubs/research_briefs/RBA1062-1.html",
     "category": "education",
-    "why": "Found by the Q3 2022 backfill; the RAND brief (2022-06-22) cites Litman et al. 2021 finding gender bias in eRevise's scoring algorithm. Open the 2021 paper for the 2021 backfill; possibly a setback."
+    "why": "Found by the Q3 2022 backfill; the RAND brief (2022-06-22) cites Litman et al. 2021 finding gender bias in eRevise's scoring algorithm. Open the 2021 paper for the 2021 backfill; possibly a setback. Q3 2021 run: the paper is in AIED 2021 (LNCS 12748, pp. 255-267, doi 10.1007/978-3-030-78292-4_21); RAND's page (EP68809) reports bias by gender, race and income across model types but no figures. Open the paper for figures and the conference date."
   },
   {
     "title": "Brain-computer interface allows man with ALS to speak again (Brown University)",
@@ -2035,5 +2035,26 @@
     "url": "https://www.southampton.ac.uk/news/2020/07/machine-learning-saves-co2.page",
     "category": "climate",
     "why": "Found by the Q4 2021 backfill; not opened. Check whether the saving was measured or estimated."
+  },
+  {
+    "title": "DeepMind and EMBL release the most complete database of predicted 3D structures of human proteins (EMBL-EBI)",
+    "date": "2021-07-22",
+    "url": "https://www.ebi.ac.uk/about/news/announcements/alphafold-database-launch",
+    "category": "science",
+    "why": "Found by the Q3 2021 backfill; not opened. Protein structure work is held for the leads sweep, as Nathan asked for the 2022 AlphaFold lead; the AlphaFold 2 Nature paper (July 2021) belongs with it."
+  },
+  {
+    "title": "Improving atmospheric forecasts with machine learning (Eos; Arcomano et al., Geophysical Research Letters)",
+    "date": "2020-06-02",
+    "url": "https://eos.org/research-spotlights/improving-atmospheric-forecasts-with-machine-learning",
+    "category": "weather",
+    "why": "Found by the Q3 2021 backfill; read: a reservoir computing global model with skill to about 3 days, beating climatology and persistence in the extratropics but not the tropics, and beating the SPEEDY model on some variables but not on winds after 24 hours. Likely mixed; a 2020 result for the 2020 backfill. Find the paper date."
+  },
+  {
+    "title": "Improving subseasonal forecasting with machine learning (Microsoft Research)",
+    "date": "2023-06-16",
+    "url": "https://www.microsoft.com/en-us/research/blog/improving-subseasonal-forecasting-with-machine-learning/",
+    "category": "weather",
+    "why": "Found by the Q3 2021 backfill; read: adaptive bias correction roughly doubles or triples CFSv2 and ECMWF skill at weeks 3 to 6, and the Rodeo ensemble improved debiased CFSv2 skill 40% to 50% (temperature) and 129% to 169% (precipitation) over 2011 to 2018. The blog summarises earlier papers; find the first public date of each (arXiv, Nature Communications) and write one entry per result."
   }
 ]

@@ -1,0 +1,39 @@
+{
+  "id": "2021-07-21-togo-novissi-ml-targeting-working-paper",
+  "date": "2021-07-21",
+  "added": "2026-12-20",
+  "title": "Machine learning on phone data left out fewer poor people from Togo cash aid",
+  "project": "togo-novissi-ml-targeting",
+  "category": "public-services",
+  "regions": [
+    "Togo"
+  ],
+  "org_types": [
+    "university",
+    "public agency",
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Exclusion errors 4% to 21% lower than geographic targeting",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers with UC Berkeley's Center for Effective Global Action and Innovations for Poverty Action, with Togo's government and GiveDirectly.",
+  "in_short": "Togo used machine learning on satellite images and mobile phone records to decide who got emergency cash during COVID-19. It wrongly left out fewer eligible poor people than targeting by area would have.",
+  "impact": "Per the NBER working paper and CEGA, compared with the geographic targeting Togo's government considered, the machine learning approach cut exclusion errors, eligible people wrongly left out, by 4% to 21%. Over 140,000 people received about $10 million through the programme, paid by GiveDirectly. Against a full social registry, which Togo did not have, exclusion errors would have been 9% to 35% higher.",
+  "caveats": "The comparisons are simulated on the same population rather than run as separate programmes. The researchers helped design the targeting. The gain spans the rating levels, so it is rated on the lower end, minor. No group was found to be systematically excluded by gender or ethnicity, but no method achieved perfect parity.",
+  "in_detail": "A deep learning model estimated wealth from satellite imagery for small areas to pick the poorest cantons, and a second model trained on a phone survey linked to anonymised call and airtime records predicted each subscriber's consumption. Targeting accuracy was scored against survey-measured consumption.",
+  "sources": [
+    {
+      "title": "Machine Learning and Mobile Phone Data Can Improve the Targeting of Humanitarian Assistance (NBER working paper w29070)",
+      "url": "https://nber.org/papers/w29070",
+      "kind": "primary"
+    },
+    {
+      "title": "Machine learning and mobile data improves aid delivery in Togo (CEGA)",
+      "url": "https://cega.berkeley.edu/article/machine-learning-and-mobile-data-improves-aid-delivery-in-togo/",
+      "kind": "primary"
+    }
+  ]
+}

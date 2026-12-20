@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-energy-1",
@@ -17,6 +17,21 @@
    "id": "bf-2021-energy-3",
    "query": "AI solar OR wind forecasting OR battery 2021 operational results improved accuracy utility machine learning deployed",
    "results": 10
+  },
+  {
+   "id": "bf-2021-energy-4",
+   "query": "AI energy 2021 results data center cooling OR building HVAC OR grid machine learning savings measured September 2021",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-energy-5",
+   "query": "AI energy 2021 smart grid OR demand response OR wind turbine machine learning pilot results measured utility report",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-energy-6",
+   "query": "Google DeepMind OR Microsoft AI 2021 energy efficiency results measured buildings OR wind power value",
+   "results": 10
   }
  ],
  "items": [
@@ -28,6 +43,17 @@
    "reason": "Machine learning forecasts at a wind and a solar farm; the page gives no figures for the improvement.",
    "found_by": [
     "bf-2021-energy-3"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "DeepMind AI reduces energy used for cooling Google data centers by 40% (Google)",
+   "url": "https://blog.google/company-news/outreach-and-initiatives/environment/deepmind-ai-reduces-energy-used-for/",
+   "date": "2016-07",
+   "outcome": "skipped",
+   "reason": "Not opened; a 2016 result, before the site's January 2020 start.",
+   "found_by": [
+    "bf-2021-energy-4"
    ],
    "category": "energy"
   }

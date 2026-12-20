@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-safety-1",
@@ -16,6 +16,21 @@
   {
    "id": "bf-2021-safety-3",
    "query": "AI wildfire detection cameras OR drowning detection OR workplace safety 2021 results fires detected first deployment",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-safety-4",
+   "query": "AI road safety 2021 results near-miss OR speeding OR crashes city machine learning evaluation",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-safety-5",
+   "query": "AI fraud detection OR scam OR child sexual abuse material classifier 2021 results numbers detected",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-safety-6",
+   "query": "AI workplace OR drowning OR building fire safety OR gun detection 2021 deployment results evaluation",
    "results": 10
   }
  ],
@@ -63,6 +78,28 @@
     "bf-2021-safety-3"
    ],
    "category": "weather"
+  },
+  {
+   "title": "Bellevue video analytics identify near-crashes and speeding (USDOT ITS)",
+   "url": "https://www.itskrs.its.dot.gov/node/209828",
+   "date": "2021-02-12",
+   "outcome": "lead",
+   "reason": "Already held as a lead for the Q1 2021 window.",
+   "found_by": [
+    "bf-2021-safety-4"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Safer impact report (Thorn)",
+   "url": "https://www.thorn.org/blog/safer-impact-report",
+   "date": "2022-08-25",
+   "outcome": "entry",
+   "entry_id": "2022-08-25-thorn-safer-2021-impact",
+   "found_by": [
+    "bf-2021-safety-5"
+   ],
+   "category": "safety"
   }
  ]
 }

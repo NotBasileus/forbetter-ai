@@ -1,0 +1,32 @@
+{
+  "id": "2024-04-01-caltech-ml-monsoon-intraseasonal",
+  "date": "2024-04-01",
+  "added": "2026-12-20",
+  "title": "ML added to weather models improved 10 to 30 day monsoon rain forecasts: Caltech",
+  "project": "caltech-ml-monsoon-forecasts",
+  "category": "weather",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Only a best-case \"up to 70%\" gain is given",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Caltech with George Mason, Portland State, Maryland, UCLA, ENS Paris and Imperial College London, in PNAS.",
+  "in_short": "On past seasons, adding machine learning to existing weather models gave more accurate forecasts of the monsoon's wet and dry spells 10 to 30 days ahead than the models alone.",
+  "impact": "Per Caltech, the hybrid forecasts of monsoon intraseasonal oscillations were more accurate 10 to 30 days ahead than numerical forecasts alone, with correlations with observations improved by up to 70 percent.",
+  "caveats": "A research test on past data. Only the best-case improvement is given, so the typical gain is unknown and the entry is rated minor. Not shown in use by forecasters or farmers.",
+  "in_detail": "A machine learning component was combined with state-of-the-art numerical weather models to forecast the recurring cycles of heavy rain and dry spells within the Indian summer monsoon, scored by correlation with observed rainfall.",
+  "sources": [
+    {
+      "title": "AI improves monsoon rainfall predictions (Caltech)",
+      "url": "https://lindecenter.caltech.edu/news/ai-improves-monsoon-rainfall-predictions",
+      "kind": "primary"
+    }
+  ]
+}

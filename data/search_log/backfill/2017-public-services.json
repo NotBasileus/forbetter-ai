@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2017-10-01 to 2017-12-31",
+ "window": "2017-10-01 to 2017-12-31; then 2017-07-01 to 2017-09-30",
  "searches": [
   {
    "id": "bf-2017-public-services-1",
@@ -17,6 +17,21 @@
    "id": "bf-2017-public-services-3",
    "query": "AI helped refugees OR humanitarian OR social services 2017 machine learning results caseworkers",
    "results": 10
+  },
+  {
+   "id": "bf-2017-public-services-4",
+   "query": "machine learning government public services 2017 results benefits claims OR caseworkers OR tax audits July August September 2017",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-public-services-5",
+   "query": "AI chatbot government service 2017 results questions answered residents OR citizens launched summer 2017",
+   "results": 19
+  },
+  {
+   "id": "bf-2017-public-services-6",
+   "query": "\"2017\" machine learning court OR immigration OR social services agency evaluation results algorithm summer 2017 reduced backlog",
+   "results": 10
   }
  ],
  "items": [
@@ -29,6 +44,17 @@
    "found_by": [
     "lead",
     "bf-2017-public-services-1"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "In L.A., chatbot chips away at email volume (Route Fifty)",
+   "url": "https://route-fifty.com/emerging-tech/2017/05/in-la-chatbot-chips-away-at-email-volume/304760",
+   "date": "2017-05-01",
+   "outcome": "skipped",
+   "reason": "May 2017, before the site's June 12, 2017 start; not opened.",
+   "found_by": [
+    "bf-2017-public-services-5"
    ],
    "category": "public-services"
   }

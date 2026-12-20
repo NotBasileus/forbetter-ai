@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2017-10-01 to 2017-12-31",
+ "window": "2017-10-01 to 2017-12-31; then 2017-07-01 to 2017-09-30",
  "searches": [
   {
    "id": "bf-2017-food-water-1",
@@ -17,6 +17,21 @@
    "id": "bf-2017-food-water-3",
    "query": "machine learning crop yield OR water leak OR drought prediction results 2017 deployed reported percent",
    "results": 10
+  },
+  {
+   "id": "bf-2017-food-water-4",
+   "query": "AI helped farmers OR crop disease app results summer 2017 machine learning PlantVillage OR Plantix",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-food-water-5",
+   "query": "machine learning water utility OR drinking water OR fisheries 2017 results July August September",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-food-water-6",
+   "query": "PlantVillage cassava disease deep learning Frontiers 2017 Ramcharan accuracy transfer learning",
+   "results": 10
   }
  ],
  "items": [
@@ -29,6 +44,39 @@
    "found_by": [
     "lead",
     "bf-2017-food-water-1"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Using Transfer Learning for Image-Based Cassava Disease Detection (arXiv)",
+   "url": "https://arxiv.org/abs/1707.03717",
+   "date": "2017-06-19",
+   "outcome": "entry",
+   "entry_id": "2017-06-19-plantvillage-cassava-transfer-learning-preprint",
+   "found_by": [
+    "bf-2017-food-water-6"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Deep Learning for Image-Based Cassava Disease Detection (Frontiers in Plant Science)",
+   "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2017.01852/full",
+   "date": "2017-10-27",
+   "outcome": "entry",
+   "entry_id": "2017-10-27-plantvillage-cassava-frontiers-peer-review",
+   "found_by": [
+    "bf-2017-food-water-6"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Flint lead risk model paper (arXiv 1707.01591)",
+   "url": "https://arxiv.org/pdf/1707.01591",
+   "date": "2017-07-05",
+   "outcome": "skipped",
+   "reason": "Predicts tap water lead from home records with cross-validation scores only; no service line hit rates or replacements guided by the model. Lead kept for the later service line work.",
+   "found_by": [
+    "lead"
    ],
    "category": "food-water"
   }

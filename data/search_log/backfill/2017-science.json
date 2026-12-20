@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2017-10-01 to 2017-12-31",
+ "window": "2017-10-01 to 2017-12-31; then 2017-07-01 to 2017-09-30",
  "searches": [
   {
    "id": "bf-2017-science-1",
@@ -17,6 +17,21 @@
    "id": "bf-2017-science-3",
    "query": "2017 neural network gravitational waves OR galaxies OR particle physics faster analysis results published October December 2017",
    "results": 10
+  },
+  {
+   "id": "bf-2017-science-4",
+   "query": "machine learning scientific discovery 2017 July August September materials OR chemistry OR physics result published",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-science-5",
+   "query": "neural network astronomy OR particle physics discovery August 2017 gravitational lenses OR galaxies results faster",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-science-6",
+   "query": "machine learning chemistry reaction prediction OR robot experiments 2017 results published September 2017",
+   "results": 10
   }
  ],
  "items": [
@@ -28,6 +43,17 @@
    "entry_id": "2017-12-14-google-astronet-kepler-90i",
    "found_by": [
     "bf-2017-science-1"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Artificial Intelligence Analyzes Gravitational Lenses 10 Million Times Faster (SLAC news release)",
+   "url": "https://www6.slac.stanford.edu/news/2017-08-30-artificial-intelligence-analyzes-gravitational-lenses-10-million-times-faster",
+   "date": "2017-08-30",
+   "outcome": "entry",
+   "entry_id": "2017-08-30-slac-gravitational-lens-neural-networks",
+   "found_by": [
+    "bf-2017-science-5"
    ],
    "category": "science"
   }

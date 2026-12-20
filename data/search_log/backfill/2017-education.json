@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2017-10-01 to 2017-12-31",
+ "window": "2017-10-01 to 2017-12-31; then 2017-07-01 to 2017-09-30",
  "searches": [
   {
    "id": "bf-2017-education-1",
@@ -16,6 +16,21 @@
   {
    "id": "bf-2017-education-3",
    "query": "AI helped children learn reading OR math 2017 results school pilot study machine learning",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-education-4",
+   "query": "AI tutoring OR learning app students results 2017 study published summer 2017 test scores",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-education-5",
+   "query": "machine learning predict student dropout OR at-risk students university results 2017 graduation rates",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-education-6",
+   "query": "automated essay feedback OR intelligent tutoring system randomized trial 2017 results students learning gains published",
    "results": 10
   }
  ],

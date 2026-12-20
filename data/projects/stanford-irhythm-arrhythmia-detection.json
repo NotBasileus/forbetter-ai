@@ -1,0 +1,6 @@
+{
+  "id": "stanford-irhythm-arrhythmia-detection",
+  "name": "Stanford and iRhythm ECG arrhythmia detection",
+  "description": "A deep learning model from Stanford, trained on iRhythm wearable heart monitor recordings, that classifies heart rhythm problems from single-lead ECGs.",
+  "status": "active"
+}

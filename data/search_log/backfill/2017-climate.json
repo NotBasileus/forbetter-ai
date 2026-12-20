@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2017-10-01 to 2017-12-31",
+ "window": "2017-10-01 to 2017-12-31; then 2017-07-01 to 2017-09-30",
  "searches": [
   {
    "id": "bf-2017-climate-1",
@@ -16,6 +16,21 @@
   {
    "id": "bf-2017-climate-3",
    "query": "machine learning forest loss OR land use climate mapping 2017 study results accuracy satellite published",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-climate-4",
+   "query": "machine learning climate emissions OR deforestation OR methane 2017 results July August September study satellite",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-climate-5",
+   "query": "AI climate model OR carbon 2017 deep learning published results Global Forest Watch OR solar panels mapping 2017",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-climate-6",
+   "query": "machine learning extreme weather climate data detection 2017 neural network results cyclones atmospheric rivers paper",
    "results": 10
   }
  ],

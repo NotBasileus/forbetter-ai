@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2021-health-1",
+   "query": "AI deep learning clinical trial results October 2021 patients",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-health-2",
+   "query": "artificial intelligence hospital deployment study November 2021 reduced mortality OR detection",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-health-3",
+   "query": "machine learning screening study December 2021 Lancet OR Nature Medicine OR JAMA AI results",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Machine Learning for Workflow Applications in Screening Mammography: Systematic Review and Meta-Analysis (Radiology)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8717814",
+   "date": "2021-10-19",
+   "outcome": "lead",
+   "reason": "A pooled review; held with the colonoscopy meta-analysis lead for one decision on reviews.",
+   "found_by": [
+    "bf-2021-health-3"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "CHARTwatch reduces unanticipated deaths (University of Toronto)",
+   "url": "https://www.utoronto.ca/news/ai-tool-reduces-risk-unexpected-hospital-deaths-26-cent-study",
+   "date": "2024-09-16",
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2021-health-2"
+   ],
+   "category": "health"
+  }
+ ]
+}

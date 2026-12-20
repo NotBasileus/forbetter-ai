@@ -1,0 +1,38 @@
+{
+  "id": "2021-09-29-deepmind-dgmr-nowcasting-nature",
+  "date": "2021-09-29",
+  "added": "2026-12-20",
+  "title": "Met Office forecasters preferred AI rain nowcasts in 89% of cases: DeepMind",
+  "project": "deepmind-dgmr-nowcasting",
+  "category": "weather",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Preferred over standard nowcasts; size of accuracy gain not given",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google DeepMind with the UK Met Office, published in Nature.",
+  "in_short": "On past radar data, an AI model forecast rain for the next hour or two. Met Office meteorologists judged it the most useful of the methods they compared in most cases.",
+  "impact": "Per DeepMind and Fortune, 56 Met Office meteorologists rated the model their first choice in 89% of cases against two widely used nowcasting methods. DeepMind reports statistically significant gains on medium to heavy rain compared with methods including PySTEPS and a UNet model.",
+  "caveats": "Tested on past UK radar data, not in live forecasting; the Met Office was still considering how to use it. The meteorologists work for a partner in the research. The accuracy gains are not sized in the sources opened, so it is rated minor, as for NowcastNet. DeepMind notes that rare, intense events still need work.",
+  "in_detail": "The Deep Generative Model of Rain takes about 20 minutes of radar and produces several possible rain fields for the next 90 minutes, giving probabilistic nowcasts. It was trained on UK and US radar and judged both by verification scores and by an expert assessment.",
+  "sources": [
+    {
+      "title": "Nowcasting the next hour of rain (Google DeepMind)",
+      "url": "https://deepmind.google/blog/nowcasting-the-next-hour-of-rain/",
+      "kind": "primary"
+    },
+    {
+      "title": "Coverage of DeepMind's rainfall nowcasting model (Fortune)",
+      "url": "https://fortune.com/2021/09/29/deepmind-nowcasting-rainfall-ai/",
+      "kind": "independent"
+    }
+  ]
+}

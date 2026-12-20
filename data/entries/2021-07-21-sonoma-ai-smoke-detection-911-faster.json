@@ -1,0 +1,33 @@
+{
+  "id": "2021-07-21-sonoma-ai-smoke-detection-911-faster",
+  "date": "2021-07-21",
+  "added": "2026-12-20",
+  "title": "AI fire cameras flagged 14 fires in a month, but 911 calls usually came first: Sonoma",
+  "project": "sonoma-alchera-smoke-detection",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Earlier detection than 911, the aim, was usually not achieved",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "setback",
+  "who": "Sonoma County, California, with the visual AI company Alchera.",
+  "in_short": "A California county used AI to watch its wildfire cameras for smoke. Dispatchers responded to 14 fires it flagged in its first full month, but people calling 911 usually reported fires before the AI did.",
+  "impact": "Per Route Fifty, the system scanning 25 tower cameras went live in March 2021, was paused after issuing 18 alerts on its first day during burn season, mostly for permitted burns, and resumed on 1 May. In May, dispatchers responded to 14 fires it detected. The county found that 911 calls usually reached dispatch before the AI alert.",
+  "caveats": "Early figures from the county as reported by a news outlet; how detection times were compared is not stated. A person at the vendor checks each detection before dispatch is alerted. Rated a setback because the main hoped-for benefit, earlier warning than 911 calls, was usually not seen.",
+  "in_detail": "Alchera's model compares camera images with a training set of more than 10 million images to spot smoke plumes; verified alerts go to the county dispatch centre and about 32 fire and emergency contacts, and dispatchers use at least two cameras to locate the fire.",
+  "sources": [
+    {
+      "title": "AI sifts through video data to spot fires (Route Fifty)",
+      "url": "https://www.route-fifty.com/digital-government/2021/07/ai-sifts-through-video-data-to-spot-fires/316438/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2021-11-03-philadelphia-ai-road-imaging-pilot",
+  "date": "2021-11-03",
+  "added": "2026-12-20",
+  "title": "AI road imaging surveyed about 1,200 miles of Philadelphia streets in a pilot",
+  "project": "philadelphia-smartcityphl-ai-pilots",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Coverage count only; no measured change in repairs",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The City of Philadelphia's Office of Innovation and Technology and Streets Department, with GoodRoads and Zencity.",
+  "in_short": "Philadelphia inspectors drove with AI cameras that flag potholes, cracks and worn markings. The pilot imaged about half the city's road network to help plan repairs.",
+  "impact": "Per the City of Philadelphia, GoodRoads cameras on inspectors' vehicles captured images of about 1,200 miles of roadway in fall 2020, out of the city's 2,500 miles. The AI flags cracks, potholes, manhole covers, lane markings and signs, and the Streets Department uses the data to prioritise repair and resurfacing.",
+  "caveats": "The city reports coverage only: no count of repairs made, change in repair times or road condition is given. A second pilot using Zencity to analyse 311 reports and social media is described without figures. Reported by the city itself.",
+  "in_detail": "Inspectors mounted cameras on city vehicles; the AI classified road defects and assets in the images, and staff reviewed the findings to improve the model. The city says scaling up would let its fleet inspect all 2,500 miles.",
+  "sources": [
+    {
+      "title": "More data, more engagement: using tech to respond to resident concerns about Philadelphia streets (City of Philadelphia)",
+      "url": "https://phila.gov/2021-11-03-more-data-more-engagement-using-tech-to-respond-to-resident-concerns-about-philadelphia-streets",
+      "kind": "primary"
+    }
+  ]
+}

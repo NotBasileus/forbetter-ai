@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2021-public-services-1",
+   "query": "AI government services OR chatbot OR benefits 2021 results evaluation processing time call volume",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-public-services-2",
+   "query": "AI public sector 2021 pilot evaluation results court OR immigration OR social services OR translation measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-public-services-3",
+   "query": "AI benefits OR tax OR passport agency 2021 machine learning results backlog processing faster government report",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Illinois IDES Contact Center AI virtual agent (NASCIO 2021 award entry)",
+   "url": "https://www.nascio.org/wp-content/uploads/2021/08/20210526-IL-NASCIO-EIT-Chatbot.pdf",
+   "date": "2020-03",
+   "outcome": "lead",
+   "reason": "A 2020 result; held as a lead for the 2020 backfill.",
+   "found_by": [
+    "bf-2021-public-services-1"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Georgia COVID-19 and unemployment chatbot (NASCIO 2021 award entry)",
+   "url": "https://www.nascio.org/wp-content/uploads/2021/08/GA_2021_NASCIO-Chatbot.pdf",
+   "date": "2020-04-06",
+   "outcome": "lead",
+   "reason": "A 2020 result; held as a lead for the 2020 backfill.",
+   "found_by": [
+    "bf-2021-public-services-1"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Artificial Intelligence for Adjudication: The Social Security Administration and AI Governance (Stanford DHO)",
+   "url": "https://dho.stanford.edu/wp-content/uploads/SSA_Oxford.pdf",
+   "date": "2022-04",
+   "outcome": "lead",
+   "reason": "Already held as a lead.",
+   "found_by": [
+    "bf-2021-public-services-2"
+   ],
+   "category": "public-services"
+  }
+ ]
+}

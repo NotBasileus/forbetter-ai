@@ -1,0 +1,37 @@
+{
+  "id": "2021-09-14-pnnl-hurricane-intensity-deep-learning",
+  "date": "2021-09-14",
+  "added": "2026-12-20",
+  "title": "Deep learning beat three operational hurricane intensity models on past storms: PNNL",
+  "project": "pnnl-hurricane-intensity-dl",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Errors 5% to 22% lower than three operational models",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Pacific Northwest National Laboratory, a US Department of Energy lab, in Weather and Forecasting.",
+  "in_short": "On past Atlantic hurricanes, a deep learning model forecast storm strength a day ahead with smaller errors than three models forecasters use, and caught more cases of sudden strengthening.",
+  "impact": "Per PNNL, the model's 24-hour intensity forecasts for North Atlantic tropical cyclones had errors 5% to 22% lower than three operational models, and it predicted more rapid intensification events than any model studied. It was trained on data through 2018 and tested on the 2019 and 2020 seasons.",
+  "caveats": "A test on two past seasons, not live forecasting. The range of gains spans the rating levels, so it is rated on the lower end, minor. PNNL's news release gives only the upper figure, as much as 22%. The journal's online date was not found, so the result may be earlier than the date shown.",
+  "in_detail": "A multilayer perceptron took climate and storm factors such as ocean heat content, wind speed and air temperature and forecast 24-hour intensity change. It was scored against three operational intensity models on held-out seasons; it runs on a laptop.",
+  "sources": [
+    {
+      "title": "Increasing tropical cyclone intensity forecast accuracy with a deep learning-based model (PNNL)",
+      "url": "https://www.pnnl.gov/publications/increasing-tropical-cyclone-intensity-forecast-accuracy-deep-learning-based-model",
+      "kind": "primary"
+    },
+    {
+      "title": "Artificial intelligence brings better hurricane predictions (PNNL)",
+      "url": "https://www.pnnl.gov/news-media/artificial-intelligence-brings-better-hurricane-predictions",
+      "kind": "primary"
+    }
+  ]
+}

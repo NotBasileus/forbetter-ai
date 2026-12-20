@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2021-energy-1",
+   "query": "AI energy savings building OR grid OR wind 2021 deployment measured results percent November 2021",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-energy-2",
+   "query": "machine learning HVAC OR data center OR grid 2021 case study energy reduced measured October 2021",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-energy-3",
+   "query": "AI solar OR wind forecasting OR battery 2021 operational results improved accuracy utility machine learning deployed",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Advanced short-term power generation forecasting (ARENA)",
+   "url": "https://arena.gov.au/projects/advanced-short-term-power-generation",
+   "date": "2021-03-06",
+   "outcome": "skipped",
+   "reason": "Machine learning forecasts at a wind and a solar farm; the page gives no figures for the improvement.",
+   "found_by": [
+    "bf-2021-energy-3"
+   ],
+   "category": "energy"
+  }
+ ]
+}

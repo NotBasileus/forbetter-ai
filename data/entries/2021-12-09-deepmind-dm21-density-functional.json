@@ -1,0 +1,42 @@
+{
+  "id": "2021-12-09-deepmind-dm21-density-functional",
+  "date": "2021-12-09",
+  "added": "2026-12-20",
+  "title": "Neural network cut errors on a hard chemistry benchmark against standard methods: DM21",
+  "project": "deepmind-dm21",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Gains figured for one benchmark subset only; overall size not given",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google DeepMind, published in Science, with the code released openly.",
+  "in_short": "DeepMind trained a neural network to stand in for a key ingredient of the calculations chemists use to simulate molecules. In benchmark tests it avoided two long-known errors of standard methods.",
+  "impact": "In the Science paper, on the MB16-43 set of unusual molecules from the GMTKN55 benchmark, DM21's error was below 5 kcal/mol, against about 15 for the SCAN functional and over 30 for wB97X. DeepMind reports that it avoids delocalization error and spin symmetry breaking, two systematic faults of traditional functionals, and gives state-of-the-art results on other benchmarks without figures in the text.",
+  "caveats": "Benchmark tests by the team that built it. Numbers in the text cover one subset; other comparisons appear only in figures, so the entry is rated minor on the overall result. An outside group later questioned whether the bond-breaking test showed real generalization; see the follow-up entry.",
+  "in_detail": "DM21 is a neural network exchange-correlation functional for density functional theory, trained on accurate molecular data plus constraints from systems with fractional numbers of electrons. It was compared with established functionals such as B3LYP, SCAN and wB97X on standard benchmark sets.",
+  "sources": [
+    {
+      "title": "Simulating matter on the quantum scale with AI (Google DeepMind)",
+      "url": "https://deepmind.google/blog/simulating-matter-on-the-quantum-scale-with-ai/",
+      "kind": "primary"
+    },
+    {
+      "title": "Kirkpatrick et al., DM21 paper (Science, 2021; copy on gwern.net)",
+      "url": "https://www.Gwern.net/doc/ai/nn/2021-kirkpatrick.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Science release on DM21 (EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/936923",
+      "kind": "primary"
+    }
+  ]
+}

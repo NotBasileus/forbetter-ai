@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2021-climate-1",
+   "query": "machine learning climate OR emissions OR methane satellite study results November 2021 COP26",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-climate-2",
+   "query": "AI emissions reduction 2021 measured results industry OR shipping OR aviation machine learning cut fuel percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-climate-3",
+   "query": "AI deforestation OR forest monitoring OR wildfire emissions machine learning 2021 results published December",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "250,000 tonnes of shipping CO2 emissions saved thanks to machine learning insight (University of Southampton)",
+   "url": "https://www.southampton.ac.uk/news/2020/07/machine-learning-saves-co2.page",
+   "date": "2020-07",
+   "outcome": "lead",
+   "reason": "Not opened; a July 2020 item, held as a lead for the 2020 backfill.",
+   "found_by": [
+    "bf-2021-climate-2"
+   ],
+   "category": "climate"
+  }
+ ]
+}

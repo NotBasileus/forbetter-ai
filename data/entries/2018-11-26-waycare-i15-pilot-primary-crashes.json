@@ -1,0 +1,43 @@
+{
+  "id": "2018-11-26-waycare-i15-pilot-primary-crashes",
+  "date": "2018-11-26",
+  "added": "2026-12-20",
+  "title": "AI-guided patrols on an I-15 stretch saw 17% fewer crashes in a short pilot: Waycare",
+  "project": "waycare-southern-nevada-patrols",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Primary crashes per day fell 17% against the prior three months",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Waycare, an AI traffic-management startup, with the Nevada Highway Patrol, the Nevada Department of Transportation and the Regional Transportation Commission of Southern Nevada.",
+  "in_short": "On a short stretch of highway in Las Vegas, an AI system flagged likely crash times and places so troopers and warning signs could be sent there. In a one-month pilot, crashes fell by about a sixth compared with the months before.",
+  "impact": "GovTech reports primary crashes on a couple of miles of I-15 near Russell Road fell from 0.62 a day (57 in 92 days, May to July) to 0.52 a day (15 in 29 days, August and September), about 17%. Insurance Journal reports the transport commission said 91% of drivers over 65 mph slowed below it where measures were deployed. Crashes per day on the whole corridor barely changed between the same periods in 2017.",
+  "caveats": "Figures come from Waycare and its public partners; no outside check or peer review. The pilot lasted 29 days and counts are small, so chance alone could explain the drop. A nearby construction project and three Stanley Cup games in the earlier period may have shaped crash counts. Only primary crashes were counted. The AI's share is unknown, since it worked together with patrols and signs.",
+  "in_detail": "Waycare combined local traffic, road and event data to predict high-risk times and locations, and the Highway Patrol and transport agencies responded with stationed patrol cars and message signs. The comparison is a simple before-after of crash rates on the target segment, set against little change on the wider corridor a year earlier. Officials also said crashes were spotted about 12 minutes sooner than usual. A larger 2019 to 2020 study followed.",
+  "sources": [
+    {
+      "title": "AI cuts crashes 17 percent in Vegas, but there's a catch (GovTech)",
+      "url": "https://www.govtech.com/biz/data/AI-Cuts-Crashes-17-Percent-in-Vegas-But-Theres-a-Catch.html",
+      "kind": "independent"
+    },
+    {
+      "title": "AI Enhances Highway Safety in Las Vegas (Insurance Journal)",
+      "url": "https://www.insurancejournal.com/news/west/2018/11/26/510059.htm",
+      "kind": "independent"
+    },
+    {
+      "title": "Predictive Technology Helps Reduce Crashes on I-15 Corridor in Las Vegas (AASHTO Journal)",
+      "url": "https://aashtojournal.transportation.org/?p=1789",
+      "kind": "independent"
+    }
+  ]
+}

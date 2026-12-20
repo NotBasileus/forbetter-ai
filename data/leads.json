@@ -2429,13 +2429,6 @@
     "why": "The blog's update says the September 2019 result was published in Nature Medicine on 18 May 2020. Open the paper and add a confirmation entry updating 2019-09-13-google-skin-condition-differential-diagnosis."
   },
   {
-    "title": "AI Enhances Highway Safety in Las Vegas (Insurance Journal)",
-    "date": "2018-11-26",
-    "url": "https://www.insurancejournal.com/news/west/2018/11/26/510059.htm",
-    "category": "safety",
-    "why": "Waycare I-15 pilot crash results from November 2018; for the 2018 backfill, as the earlier entry for the Waycare project."
-  },
-  {
     "title": "Stanford researchers use AI to empower environmental regulators (Stanford Woods Institute)",
     "date": "2021-04-19",
     "url": "https://woods.stanford.edu/news/stanford-researchers-use-ai-empower-environmental-regulators",
@@ -2455,5 +2448,33 @@
     "url": "https://e360.yale.edu/digest/artificial-intelligence-can-identify-wildlife-as-accurately-as-humans",
     "category": "nature",
     "why": "June 2018 PNAS Snapshot Serengeti study: 96.6% accuracy, matching volunteers, hours instead of months. For the 2018 backfill."
+  },
+  {
+    "title": "How Facebook AI Helps Suicide Prevention (Meta)",
+    "date": "2018-09",
+    "url": "https://about.fb.com/news/2018/09/inside-feed-suicide-prevention-and-ai/",
+    "category": "safety",
+    "why": "Found by the Q4 2018 backfill; for Q3 2018. Not yet opened: check whether it reports wellness checks or other counts tied to the AI."
+  },
+  {
+    "title": "Review says Babylon's AI claims lack convincing evidence (Digital Health)",
+    "date": "2018-11-07",
+    "url": "https://www.digitalhealth.net/2018/11/lancet-review-babylons-ai/",
+    "category": "health",
+    "why": "Lancet letter (Fraser, Coiera, Wong) critiquing Babylon's June 2018 symptom-checker study. Decide in Q2 2018 together with the original claim (81% on MRCGP-style questions) whether either qualifies."
+  },
+  {
+    "title": "NBC News article on Rainforest Connection Guardian devices",
+    "date": "2018-04",
+    "url": "https://www.nbcnews.com/mach/science/these-tiny-guardians-are-helping-protect-world-s-forests-ncna873016",
+    "category": "nature",
+    "why": "Found by the Q4 2018 backfill; undated, apparently early April 2018. Chainsaw-sound detection led to two arrests in Tambopata, Peru. For Q2 2018: confirm the date and look for a dated primary source."
+  },
+  {
+    "title": "Freezing summer melt in its tracks: increasing college enrollment with AI (Brookings)",
+    "date": "2017-03",
+    "url": "https://www.brookings.edu/articles/freezing-summer-melt-in-its-tracks-increasing-college-enrollment-with-ai/",
+    "category": "education",
+    "why": "Georgia State Pounce chatbot randomized trial. For the 2017 backfill: the result was first reported March 2017, before the site start; check whether a later peer-reviewed paper or new result falls after June 2017."
   }
 ]

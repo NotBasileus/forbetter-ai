@@ -1,0 +1,37 @@
+{
+  "id": "2018-11-20-stanford-chexnext-chest-xray-14-conditions",
+  "date": "2018-11-20",
+  "added": "2026-12-20",
+  "title": "Chest X-ray AI matched radiologists on 10 of 14 conditions, trailed on 3: CheXNeXt",
+  "project": "stanford-chexnext",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Level with radiologists on 10 conditions, better on 1, worse on 3",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Stanford University researchers, with radiologists from several institutions.",
+  "in_short": "On past chest X-rays, an AI model read 14 conditions about as well as radiologists for most of them and far faster, but it did worse on three conditions, including an enlarged heart.",
+  "impact": "In the PLOS Medicine study on 420 X-rays, the model matched nine radiologists on 10 conditions, beat them on atelectasis (AUC 0.862 against 0.808) and fell short on cardiomegaly (0.831 against 0.888), emphysema (0.704 against 0.911) and hiatal hernia (0.851 against 0.985). The radiologists took about 240 minutes to read the images; the model took about 1.5 minutes.",
+  "caveats": "Tested on past images from one hospital system with a small test set; not used in clinics. The reference standard came from a panel of three radiologists. Stanford news gives about 3 hours for the radiologists, against 240 minutes in the paper; the paper is used here. Speed was measured for labeling a batch, not in a clinical workflow.",
+  "in_detail": "The model was trained on about 112,000 chest X-rays and compared with nine practicing radiologists on a held-out set of 420 images, scored by area under the ROC curve against a consensus panel. It was level or better on 11 conditions and worse on three. The authors framed it as a possible triage or support tool, not a replacement.",
+  "sources": [
+    {
+      "title": "CheXNeXt comparison with practicing radiologists (PLOS Medicine, November 2018)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/6245676",
+      "kind": "primary"
+    },
+    {
+      "title": "AI outperformed radiologists in screening X-rays for certain diseases (Stanford Medicine news)",
+      "url": "https://med.stanford.edu/news/all-news/2018/11/ai-outperformed-radiologists-in-screening-x-rays-for-certain-diseases.html",
+      "kind": "primary"
+    }
+  ]
+}

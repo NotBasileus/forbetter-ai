@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2018-10-01 to 2018-12-31",
+ "searches": [
+  {
+   "id": "bf-2018-safety-1",
+   "query": "Waycare Nevada Highway Patrol I-15 pilot 17 percent crash reduction 2018",
+   "results": 16
+  },
+  {
+   "id": "bf-2018-safety-2",
+   "query": "AI wildfire OR earthquake OR disaster response machine learning results 2018 damage assessment deployed",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-safety-3",
+   "query": "Facebook suicide prevention AI wellness checks first responders number 2018",
+   "results": 15
+  }
+ ],
+ "items": [
+  {
+   "title": "AI cuts crashes 17 percent in Vegas, but there's a catch (GovTech)",
+   "url": "https://www.govtech.com/biz/data/AI-Cuts-Crashes-17-Percent-in-Vegas-But-Theres-a-Catch.html",
+   "date": "2018-11-26",
+   "outcome": "entry",
+   "entry_id": "2018-11-26-waycare-i15-pilot-primary-crashes",
+   "found_by": [
+    "lead",
+    "bf-2018-safety-1"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "How Facebook AI Helps Suicide Prevention (Meta)",
+   "url": "https://about.fb.com/news/2018/09/inside-feed-suicide-prevention-and-ai/",
+   "date": "2018-09",
+   "outcome": "lead",
+   "reason": "September 2018 post; outside the Q4 window, kept as a lead for Q3 2018. Not yet opened; date approximate from the URL month.",
+   "found_by": [
+    "bf-2018-safety-3"
+   ],
+   "category": "safety"
+  }
+ ]
+}

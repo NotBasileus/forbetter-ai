@@ -1,0 +1,38 @@
+{
+  "id": "2018-10-12-google-lyna-pathologist-assist-micrometastases",
+  "date": "2018-10-12",
+  "added": "2026-12-20",
+  "title": "AI help let pathologists find small breast cancer spread faster: Google LYNA",
+  "project": "google-lyna",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Sensitivity for micrometastases rose from 83% to 91%; time roughly halved",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google researchers, with an independent test set of slides from the Naval Medical Center San Diego.",
+  "in_short": "Pathologists reviewing lymph node slides for breast cancer spread caught more small deposits and took about half as long when an AI highlighted suspect areas, in a test on past slides.",
+  "impact": "In the American Journal of Surgical Pathology study, six pathologists reviewed 70 digitized slides with and without the tool. Sensitivity for micrometastases rose from 83% to 91%, and review time per image fell from 116 to 61 seconds. Review time for slides without cancer fell from 137 to 111 seconds. A companion study reported the tool alone told slides with and without spread apart 99% of the time, per Google.",
+  "caveats": "A small simulated test: six pathologists, 70 slides and one slide per patient, while real cases often span several slides. Effects on clinical workflow and patient outcomes were not measured. Researchers were from Google, the builder. The papers may have appeared online slightly before the October 12, 2018 blog post used for the date.",
+  "in_detail": "The reader study compared the same pathologists reviewing the same slides with and without the assistant, which outlined regions the model judged likely to contain tumor. Assisted reads were more sensitive for micrometastases and faster, and assisted pathologists did better than either the unassisted pathologists or the model alone, per Google. A separate Archives of Pathology and Laboratory Medicine paper tested the model on Camelyon challenge slides and an independent Navy hospital set.",
+  "sources": [
+    {
+      "title": "Impact of Deep Learning Assistance on the Histopathologic Review of Lymph Nodes for Metastatic Breast Cancer (American Journal of Surgical Pathology)",
+      "url": "https://www.scienceopen.com/document_file/94109934-0730-4032-b423-ae8b554c462b/PubMedCentral/94109934-0730-4032-b423-ae8b554c462b.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Applying Deep Learning to Metastatic Breast Cancer Detection (Google Research blog)",
+      "url": "https://research.google/blog/applying-deep-learning-to-metastatic-breast-cancer-detection/",
+      "kind": "primary"
+    }
+  ]
+}

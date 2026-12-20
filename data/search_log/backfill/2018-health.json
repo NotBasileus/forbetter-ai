@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2018-10-01 to 2018-12-31",
+ "searches": [
+  {
+   "id": "bf-2018-health-1",
+   "query": "Google LYNA lymph node metastasis deep learning pathologists October 2018 study results",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-health-2",
+   "query": "CheXNeXt Stanford November 2018 PLOS Medicine radiologists 14 pathologies results",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-health-3",
+   "query": "deep learning study published December 2018 detects disease better than doctors journal results",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-health-4",
+   "query": "Babylon Health AI symptom checker MRCGP exam claim Lancet critique November 2018",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Applying Deep Learning to Metastatic Breast Cancer Detection (Google Research blog)",
+   "url": "https://research.google/blog/applying-deep-learning-to-metastatic-breast-cancer-detection/",
+   "date": "2018-10-12",
+   "outcome": "entry",
+   "entry_id": "2018-10-12-google-lyna-pathologist-assist-micrometastases",
+   "found_by": [
+    "bf-2018-health-1"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI outperformed radiologists in screening X-rays for certain diseases (Stanford Medicine news)",
+   "url": "https://med.stanford.edu/news/all-news/2018/11/ai-outperformed-radiologists-in-screening-x-rays-for-certain-diseases.html",
+   "date": "2018-11-20",
+   "outcome": "entry",
+   "entry_id": "2018-11-20-stanford-chexnext-chest-xray-14-conditions",
+   "found_by": [
+    "bf-2018-health-2",
+    "bf-2018-health-3"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Review says Babylon's AI claims lack convincing evidence (Digital Health)",
+   "url": "https://www.digitalhealth.net/2018/11/lancet-review-babylons-ai/",
+   "date": "2018-11-07",
+   "outcome": "lead",
+   "reason": "A Lancet letter critiquing the methods of Babylon's June 2018 study, with no new measurement. Kept as a lead to decide together with the original June 2018 claim in Q2 2018.",
+   "found_by": [
+    "bf-2018-health-4"
+   ],
+   "category": "health"
+  }
+ ]
+}

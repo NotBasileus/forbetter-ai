@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2017-10-01 to 2017-12-31",
+ "searches": [
+  {
+   "id": "bf-2017-accessibility-1",
+   "query": "AI helped blind OR deaf people app 2017 results users study Seeing AI first months",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-accessibility-2",
+   "query": "Microsoft Seeing AI 2017 users tasks completed milestone accessibility results December 2017",
+   "results": 18
+  },
+  {
+   "id": "bf-2017-accessibility-3",
+   "query": "speech recognition OR automatic captions accessibility deaf 2017 machine learning accuracy improvement results YouTube OR Microsoft",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Microsoft's Seeing AI app for the blind now reads handwriting (Engadget)",
+   "url": "https://www.engadget.com/2017/12/14/microsoft-seeing-ai-app-update/",
+   "date": "2017-12-14",
+   "outcome": "skipped",
+   "reason": "A feature update with no user or accuracy figures in the search results; not opened.",
+   "found_by": [
+    "bf-2017-accessibility-2"
+   ],
+   "category": "accessibility"
+  }
+ ]
+}

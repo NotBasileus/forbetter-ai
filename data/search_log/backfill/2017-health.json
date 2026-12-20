@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2017-10-01 to 2017-12-31",
+ "searches": [
+  {
+   "id": "bf-2017-health-1",
+   "query": "CheXNet Stanford November 2017 pneumonia radiologists F1 score preprint",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-health-2",
+   "query": "AI helped doctors patients late 2017 study results hospital machine learning October November December 2017",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-health-3",
+   "query": "\"2017\" deep learning cancer OR diabetic retinopathy screening study results published October November December 2017",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "CheXNet: Radiologist-Level Pneumonia Detection on Chest X-Rays with Deep Learning (arXiv)",
+   "url": "https://arxiv.org/abs/1711.05225v1",
+   "date": "2017-11-14",
+   "outcome": "skipped",
+   "reason": "The abstract and Stanford news claim it beat the average radiologist on F1 but give no figures; the copy of the paper opened gives only an AUROC of 0.788 with no radiologist figures. Its successor CheXNeXt is on the site.",
+   "found_by": [
+    "bf-2017-health-1"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Improving Palliative Care with Deep Learning (arXiv)",
+   "url": "https://arxiv.org/abs/1711.06402v1",
+   "date": "2017-11-17",
+   "outcome": "entry",
+   "entry_id": "2017-11-17-stanford-palliative-care-mortality-model",
+   "found_by": [
+    "bf-2017-health-2"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Development and Validation of a Deep Learning System for Diabetic Retinopathy and Related Eye Diseases Using Retinal Images From Multiethnic Populations With Diabetes (JAMA)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5820739",
+   "date": "2017-12-12",
+   "outcome": "entry",
+   "entry_id": "2017-12-12-singapore-retinopathy-deep-learning-jama",
+   "found_by": [
+    "bf-2017-health-3"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Artificial intelligence promising for CA, retinopathy diagnoses (Medical Xpress)",
+   "url": "https://medicalxpress.com/news/2017-12-artificial-intelligence-ca-retinopathy.amp",
+   "date": "2017-12-12",
+   "outcome": "skipped",
+   "reason": "Its second study, the CAMELYON16 lymph node challenge in JAMA (Ehteshami Bejnordi et al.), is reported only as an AUC range and a lesion-level comparison; not entered from this summary alone. Kept as a lead.",
+   "found_by": [
+    "bf-2017-health-3"
+   ],
+   "category": "health"
+  }
+ ]
+}

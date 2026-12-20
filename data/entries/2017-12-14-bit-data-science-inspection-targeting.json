@@ -1,0 +1,38 @@
+{
+  "id": "2017-12-14-bit-data-science-inspection-targeting",
+  "date": "2017-12-14",
+  "added": "2026-12-20",
+  "title": "Models found most failing GP practices and schools on past data: Behavioural Insights Team",
+  "project": "bit-inspection-targeting-models",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Compared with a public-data-only model, not current inspection targeting",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The Behavioural Insights Team, with Ofsted and one English local authority.",
+  "in_short": "On past records, machine learning models from the UK's Behavioural Insights Team ranked GP practices, schools and social care cases by risk, so inspecting a small share would have found most of the failing ones.",
+  "impact": "The report says the GP model would have found 95% of inadequate practices by inspecting one in five, against 30% for a model using only the regulator's public indicators. The school model placed 65% of schools rated requires improvement or inadequate in its riskiest 10%, and 87% in its riskiest 20%. A social care model flagged under 6% of cases holding nearly half of those that later returned.",
+  "caveats": "All results are on past data; Ofsted was not using the approach and no inspections had been triggered by it. The GP comparison is with a narrower model, not the regulator's actual targeting. The report is the builder's own. The school model used pre-2015 data.",
+  "in_detail": "Machine learning models were trained to predict past inspection outcomes from data available before each inspection, and a model using natural language processing of case notes plus structured data was trained on about 11,000 children's social care cases from one council. The report covers six of eight exemplar projects from a year-long data science program.",
+  "sources": [
+    {
+      "title": "Using Data Science in Policy (Behavioural Insights Team)",
+      "url": "https://www.bi.team/?p=5629",
+      "kind": "primary"
+    },
+    {
+      "title": "Using Data Science in Policy, full report (Behavioural Insights Team)",
+      "url": "https://www.bi.team/wp-content/uploads/2017/12/BIT_DATA-SCIENCE_WEB-READY.pdf",
+      "kind": "primary"
+    }
+  ]
+}

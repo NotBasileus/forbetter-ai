@@ -1,0 +1,33 @@
+{
+  "id": "2017-11-07-icrisat-microsoft-sowing-app-3000-farmers",
+  "date": "2017-11-07",
+  "added": "2026-12-20",
+  "title": "AI sowing advice for 3,000 farmers came with 10% to 30% yield gains: ICRISAT, Microsoft",
+  "project": "icrisat-microsoft-sowing-advisory",
+  "category": "food-water",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "research institute",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Yield gains reported with no stated comparison group or baseline",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "ICRISAT and Microsoft.",
+  "in_short": "More than 3,000 farmers in two Indian states got text messages from an AI model telling them when to sow. Microsoft reported yields 10% to 30% higher, depending on the crop.",
+  "impact": "Microsoft reports that in the 2017 rainy season more than 3,000 farmers in Andhra Pradesh and Karnataka received the sowing advisories, with yield gains of 10% to 30% depending on the crop, which included groundnut, ragi, maize, rice and cotton. A 2016 pilot with 175 farmers had reported 30% higher average yields.",
+  "caveats": "Figures come from Microsoft and ICRISAT, with no comparison group, baseline yields or measurement method described. The 2016 pilot result was first public in January 2017, before this site's coverage. Yield also depends on that season's rain. Whether incomes rose was not reported.",
+  "in_detail": "The text-message advisories gave each farmer an optimal sowing date along with soil-test-based fertilizer use and other guidance. The article also describes a pest-risk call service for cotton farmers and a crop price forecasting model, with no results reported yet.",
+  "sources": [
+    {
+      "title": "Microsoft India feature on AI in agriculture with ICRISAT and UPL (November 2017)",
+      "url": "https://news.microsoft.com/en-in/features/ai-agriculture-icrisat-upl-india/",
+      "kind": "primary"
+    }
+  ]
+}

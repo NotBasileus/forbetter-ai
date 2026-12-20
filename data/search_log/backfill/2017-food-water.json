@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2017-10-01 to 2017-12-31",
+ "searches": [
+  {
+   "id": "bf-2017-food-water-1",
+   "query": "Microsoft ICRISAT sowing app 2017 expansion 3,000 farmers yield 10 to 30 percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-food-water-2",
+   "query": "AI water OR crops OR fishing results 2017 machine learning farmers study Africa OR Asia late 2017",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-food-water-3",
+   "query": "machine learning crop yield OR water leak OR drought prediction results 2017 deployed reported percent",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Microsoft India feature on AI in agriculture with ICRISAT and UPL (November 2017)",
+   "url": "https://news.microsoft.com/en-in/features/ai-agriculture-icrisat-upl-india/",
+   "date": "2017-11-07",
+   "outcome": "entry",
+   "entry_id": "2017-11-07-icrisat-microsoft-sowing-app-3000-farmers",
+   "found_by": [
+    "lead",
+    "bf-2017-food-water-1"
+   ],
+   "category": "food-water"
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-# Backfill: past results from June 2017 onward
+# Backfill: past results from June 12, 2017 onward
 
 You are adding past results to For Better AI, one year in one category per run. Read `CLAUDE.md` first, especially "What qualifies", "Past results (backfill)", "Outcomes" and "Ratings". Past results meet the same wide bar as new ones.
 

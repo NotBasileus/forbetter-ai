@@ -1,0 +1,34 @@
+{
+  "id": "2017-12-14-google-astronet-kepler-90i",
+  "date": "2017-12-14",
+  "added": "2026-12-20",
+  "title": "Neural network found an eighth planet around Kepler-90 in old telescope data: Google, NASA",
+  "project": "google-astronet-kepler",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Test accuracy with no comparison to existing vetting methods given",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Google AI and the University of Texas at Austin, using NASA Kepler data.",
+  "in_short": "A neural network searched weak signals in archived Kepler telescope data and found two planets people had missed, including an eighth planet around the star Kepler-90.",
+  "impact": "NASA reports the network, trained on about 15,000 previously vetted Kepler signals, correctly told true planets from false positives 96% of the time on a test set. Searching 670 star systems with known multiple planets, it found Kepler-90i and Kepler-80g. The paper was accepted by The Astronomical Journal.",
+  "caveats": "The 96% figure is from a test set; the search itself produced many false positives that needed checking. Only 670 of Kepler's more than 150,000 stars were searched. No comparison with existing vetting methods is given on the page opened.",
+  "in_detail": "The network learned the shape of planetary transit signals from labeled Kepler candidates and was then run on weaker signals in multi-planet systems, judged the most likely places for missed planets. Candidates it flagged were then checked by the researchers before being confirmed as planets.",
+  "sources": [
+    {
+      "title": "NASA JPL news release on the AI discovery of an eighth planet around Kepler-90 (December 2017)",
+      "url": "https://www.jpl.nasa.gov/news/artificial-intelligence-nasa-data-used-to-discover-eighth-planet-circling-distant-star/",
+      "kind": "primary"
+    }
+  ]
+}

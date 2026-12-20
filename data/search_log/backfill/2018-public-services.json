@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30",
+ "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30",
  "searches": [
   {
    "id": "bf-2018-public-services-1",
@@ -11,6 +11,11 @@
   {
    "id": "bf-2018-public-services-2",
    "query": "2018 machine learning public sector results tax OR benefits OR court backlog reduced pilot government report",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-public-services-3",
+   "query": "2018 machine learning government service chatbot OR translation OR caseworkers results reported first half 2018 agency",
    "results": 10
   }
  ],
@@ -34,6 +39,17 @@
    "reason": "October 2019 report of UK councils (North Tyneside, Hackney) ending predictive tools after inaccuracies; a possible 2019 setback, kept as a lead to find the earlier Guardian report.",
    "found_by": [
     "bf-2018-public-services-2"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "How the Ministry of Justice explored using a chatbot (GOV.UK)",
+   "url": "https://www.gov.uk/government/case-studies/how-the-ministry-of-justice-explored-using-a-chatbot",
+   "date": "2020-04-03",
+   "outcome": "skipped",
+   "reason": "A scripted chatbot with no AI or machine learning.",
+   "found_by": [
+    "bf-2018-public-services-3"
    ],
    "category": "public-services"
   }

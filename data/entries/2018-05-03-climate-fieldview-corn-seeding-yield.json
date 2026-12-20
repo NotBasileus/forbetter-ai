@@ -1,0 +1,32 @@
+{
+  "id": "2018-05-03-climate-fieldview-corn-seeding-yield",
+  "date": "2018-05-03",
+  "added": "2026-12-20",
+  "title": "Planting advice lifted corn yields 5 bushels an acre, per its maker: Climate FieldView",
+  "project": "climate-fieldview-seeding-scripts",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Yield gain given without a baseline yield to size it",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The Climate Corporation, maker of the FieldView farm software.",
+  "in_short": "US corn growers who followed an AI tool's advice on how densely and where to plant got slightly higher yields in 2017 than farmers who drew up their own planting plans, according to the company.",
+  "impact": "Axios reports The Climate Corporation said growers using its FieldView planting advice in 2017 saw a yield lift of 5 bushels per acre compared with farmers who wrote their own planting plans.",
+  "caveats": "The figure is the company's own, quoted in a news article, with no study design, sample size or baseline yield given. Whether the gain covered seed or other costs was not reported. One season only.",
+  "in_detail": "Axios describes FieldView's planting advice as one of several AI tools in farming; it recommends corn seeding rate, density and placement within each field. The only comparison reported is with farmer-written planting plans in the 2017 season, and how growers were compared is not stated.",
+  "sources": [
+    {
+      "title": "Axios article on AI in agriculture (May 2018)",
+      "url": "https://www.axios.com/2018/05/03/artificial-intelligence-in-agriculture",
+      "kind": "independent"
+    }
+  ]
+}

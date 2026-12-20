@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30",
+ "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30",
  "searches": [
   {
    "id": "bf-2018-nature-1",
@@ -17,6 +17,16 @@
    "id": "bf-2018-nature-3",
    "query": "2018 AI conservation acoustic monitoring whales OR elephants OR birds neural network results published summer 2018",
    "results": 10
+  },
+  {
+   "id": "bf-2018-nature-4",
+   "query": "Norouzzadeh \"Automatically identifying wild animals in camera trap images with deep learning\" arXiv 1703.05830",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-nature-5",
+   "query": "Rainforest Connection Guardian 2018 Peru arrests chainsaw detection results date",
+   "results": 16
   }
  ],
  "items": [
@@ -61,6 +71,41 @@
    "reason": "A year-end roundup that re-reports other results without dates; the Snapshot Serengeti study it mentions is already a lead.",
    "found_by": [
     "bf-2018-nature-3"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Artificial Intelligence Can Identify Wildlife as Accurately as Humans (Yale Environment 360)",
+   "url": "https://e360.yale.edu/digest/artificial-intelligence-can-identify-wildlife-as-accurately-as-humans",
+   "date": "2018-06-05",
+   "outcome": "entry",
+   "entry_id": "2018-06-05-snapshot-serengeti-pnas-volunteer-accuracy",
+   "found_by": [
+    "lead",
+    "bf-2018-nature-4"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Automatically identifying, counting, and describing wild animals in camera-trap images with deep learning (arXiv v1)",
+   "url": "https://arxiv.org/abs/1703.05830v1",
+   "date": "2017-03-16",
+   "outcome": "skipped",
+   "reason": "The original preprint, dated March 2017, before the site's June 2017 start; its figures match the PNAS paper, which is entered as the peer-reviewed confirmation.",
+   "found_by": [
+    "bf-2018-nature-4"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "NBC News article on Rainforest Connection Guardian devices",
+   "url": "https://www.nbcnews.com/mach/science/these-tiny-guardians-are-helping-protect-world-s-forests-ncna873016",
+   "date": "2018-04",
+   "outcome": "lead",
+   "reason": "Still undated; a search found no dated primary source. Kept as a lead.",
+   "found_by": [
+    "lead",
+    "bf-2018-nature-5"
    ],
    "category": "nature"
   }

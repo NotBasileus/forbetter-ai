@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30",
+ "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30",
  "searches": [
   {
    "id": "bf-2018-food-water-1",
@@ -21,6 +21,11 @@
   {
    "id": "bf-2018-food-water-4",
    "query": "2018 AI irrigation OR water utility leak detection OR crop yield machine learning results reported percent savings",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-food-water-5",
+   "query": "April 2018 OR May 2018 AI results farmers OR water OR food machine learning pilot reported figures",
    "results": 10
   }
  ],
@@ -43,6 +48,17 @@
    "reason": "Undated reprint, apparently 2017; the only figure is an \"up to 98%\" accuracy with no field sample. The underlying PlantVillage cassava paper belongs to the 2017 backfill.",
    "found_by": [
     "bf-2018-food-water-3"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Axios article on AI in agriculture (May 2018)",
+   "url": "https://www.axios.com/2018/05/03/artificial-intelligence-in-agriculture",
+   "date": "2018-05-03",
+   "outcome": "entry",
+   "entry_id": "2018-05-03-climate-fieldview-corn-seeding-yield",
+   "found_by": [
+    "bf-2018-food-water-5"
    ],
    "category": "food-water"
   }

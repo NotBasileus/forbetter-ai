@@ -1,0 +1,34 @@
+{
+  "id": "2018-04-13-slac-ml-metallic-glass-three-new-systems",
+  "date": "2018-04-13",
+  "added": "2026-12-20",
+  "title": "Machine learning with rapid tests found three new metallic glass systems: SLAC",
+  "project": "slac-ml-metallic-glass-discovery",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "research institute",
+    "public agency",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Speed-up claimed against an unspecified earlier approach",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "SLAC National Accelerator Laboratory, NIST and Northwestern University, with other universities and Citrine Informatics.",
+  "in_short": "In lab work, researchers alternated machine learning predictions with rapid automated experiments and found three new metal mixtures that form metallic glass, two never used for this before.",
+  "impact": "SLAC reports that over three rounds of predictions and experiments, the share of samples that formed metallic glass rose from about 1 in 300 to 400 in the first round to about 1 in 2 to 3 in the last. The team made and screened 20,000 samples in a year and found three new glass-forming systems. SLAC describes the approach as 200 times faster than before. Published in Science Advances.",
+  "caveats": "The rising hit rate compares rounds of the same process, not the AI against usual methods, and the 200-fold figure is not explained on the page. Automated high-throughput experiments did much of the work, so the AI's share of the speed-up is unknown. Whether the new glasses are useful was not yet shown.",
+  "in_detail": "A model trained on historical data from about 6,000 metallic glass combinations tested over the previous 50 years predicted promising mixtures. Automated systems, able to analyse more than 2,000 samples a day, made and screened the candidates, and the results were fed back to the model for the next round.",
+  "sources": [
+    {
+      "title": "SLAC news release on machine learning for metallic glass discovery (April 2018)",
+      "url": "https://www6.slac.stanford.edu/news/2018-04-13-scientists-use-machine-learning-speed-discovery-metallic-glass",
+      "kind": "primary"
+    }
+  ]
+}

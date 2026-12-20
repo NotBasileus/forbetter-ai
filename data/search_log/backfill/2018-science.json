@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-07-01 to 2018-09-30",
+ "window": "2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30",
  "searches": [
   {
    "id": "bf-2018-science-1",
@@ -11,6 +11,11 @@
   {
    "id": "bf-2018-science-2",
    "query": "Cronin organic synthesis robot machine learning Nature July 2018 new reactions discovered results",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-science-3",
+   "query": "SLAC machine learning metallic glass discovery 200 times faster Science Advances April 2018",
    "results": 10
   }
  ],
@@ -23,6 +28,17 @@
    "entry_id": "2018-07-18-glasgow-robot-reactivity-prediction",
    "found_by": [
     "bf-2018-science-2"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "SLAC news release on machine learning for metallic glass discovery (April 2018)",
+   "url": "https://www6.slac.stanford.edu/news/2018-04-13-scientists-use-machine-learning-speed-discovery-metallic-glass",
+   "date": "2018-04-13",
+   "outcome": "entry",
+   "entry_id": "2018-04-13-slac-ml-metallic-glass-three-new-systems",
+   "found_by": [
+    "bf-2018-science-3"
    ],
    "category": "science"
   }

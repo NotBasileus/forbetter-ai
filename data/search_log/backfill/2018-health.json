@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30",
+ "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30",
  "searches": [
   {
    "id": "bf-2018-health-1",
@@ -51,6 +51,16 @@
   {
    "id": "bf-2018-health-10",
    "query": "2018 machine learning rat OR restaurant OR building inspections city results hit rate improvement study",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-health-11",
+   "query": "FDA permits marketing IDx-DR April 2018 sensitivity specificity 900 patients primary care",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-health-12",
+   "query": "FDA news release \"FDA permits marketing of artificial intelligence-based device to detect certain diabetes-related eye problems\"",
    "results": 10
   }
  ],
@@ -153,6 +163,51 @@
    "entry_id": "2018-11-06-google-finder-restaurant-inspections-chicago-las-vegas",
    "found_by": [
     "bf-2018-health-10"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "CNBC report on Babylon's RCGP exam claim (June 2018)",
+   "url": "https://www.cnbc.com/2018/06/28/babylon-claims-its-ai-can-diagnose-patients-better-than-doctors.html",
+   "date": "2018-06-28",
+   "outcome": "entry",
+   "entry_id": "2018-06-28-babylon-rcgp-exam-questions-82-percent",
+   "found_by": [
+    "lead"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Review says Babylon's AI claims lack convincing evidence (Digital Health)",
+   "url": "https://www.digitalhealth.net/2018/11/lancet-review-babylons-ai/",
+   "date": "2018-11-07",
+   "outcome": "skipped",
+   "reason": "A Lancet letter critiquing study methods with no new measurement, so not a result of its own; cited in the caveats of the June 2018 entry.",
+   "found_by": [
+    "lead"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "FDA permits marketing of artificial intelligence-based device to detect certain diabetes-related eye problems (FDA, via PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/fda-permits-marketing-of-artificial-intelligence-based-device-to-detect-certain-diabetes-related-eye-problems-300628218.html",
+   "date": "2018-04-11",
+   "outcome": "entry",
+   "entry_id": "2018-04-11-idx-dr-fda-autonomous-retinopathy-screening",
+   "found_by": [
+    "bf-2018-health-11",
+    "bf-2018-health-12"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "ScienceDaily release on the IDx-DR pivotal trial (August 2018)",
+   "url": "https://www.sciencedaily.com/releases/2018/08/180828085908.htm",
+   "date": "2018-08-28",
+   "outcome": "entry",
+   "entry_id": "2018-08-28-idx-dr-pivotal-trial-npj-digital-medicine",
+   "found_by": [
+    "bf-2018-health-11"
    ],
    "category": "health"
   }

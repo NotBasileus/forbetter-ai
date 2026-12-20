@@ -1,0 +1,44 @@
+{
+  "id": "2019-09-10-ciat-colombia-maize-guidelines",
+  "date": "2019-09-10",
+  "added": "2026-12-20",
+  "title": "Machine learning farm advice raised maize yields in on-farm trials: CIAT Colombia",
+  "project": "ciat-colombia-maize-data-driven-agronomy",
+  "category": "food-water",
+  "regions": [
+    "Colombia"
+  ],
+  "org_types": [
+    "research institute",
+    "nonprofit",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Recommended-practice plots out-yielded controls at most sites, e.g. 5.7 vs 4.4 t/ha",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "CIAT with FENALCE, Colombia's cereals and legumes growers' federation, the Ministry of Agriculture and the weather agency IDEAM.",
+  "in_short": "In Colombia, growing advice drawn by machine learning from farmers' own records raised maize harvests in on-farm trials compared with usual practice, with one trial site getting nearly a third more grain.",
+  "impact": "In on-farm trials, plots using the recommended practices out-yielded control plots at most sites; at Chima, 5.7 against 4.4 tonnes per hectare. Farmers using all five recommended practices averaged about 2.5 t/ha more than those using none. CIAT says full adopters went from 3.5 to more than 6 t/ha, a gain it also calls more than 40 percent. Per the Global Food Security paper and CIAT's release.",
+  "caveats": "The comparison of farmers using all or none of the practices is observational, so other differences between farmers may explain part of it. One trial site was lost to flooding, and the trials did not win at every site. The release gives two inconsistent figures for the gain. Fertilizer savings are claimed without a figure.",
+  "in_detail": "The team fitted machine learning models to records of maize cropping events in Córdoba matched to IDEAM weather data and soil information, with expert review; the second model, on more than 800 events, explained 66.5% of yield variation. The resulting site-specific guidelines on varieties, sowing dates and management were then tested in paired on-farm trials.",
+  "sources": [
+    {
+      "title": "A scalable scheme to implement data-driven agriculture for small-scale farmers (Global Food Security)",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2211912419300070",
+      "kind": "primary"
+    },
+    {
+      "title": "Artificial intelligence and farmer knowledge boost smallholder maize yields (Alliance of Bioversity International and CIAT)",
+      "url": "https://alliancebioversityciat.org/stories/artificial-intelligence-and-farmer-knowledge-boost-smallholder-maize-yields",
+      "kind": "primary"
+    },
+    {
+      "title": "ScienceDaily release on CIAT maize yield guidance",
+      "url": "https://www.sciencedaily.com/releases/2019/10/191015164654.htm",
+      "kind": "independent"
+    }
+  ]
+}

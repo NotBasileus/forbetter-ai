@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2019-climate-1",
@@ -17,6 +17,21 @@
    "id": "bf-2019-climate-3",
    "query": "Csillik Asner Peru forest carbon machine learning 2019",
    "results": 10
+  },
+  {
+   "id": "bf-2019-climate-4",
+   "query": "August 2019 AI emissions OR air quality OR methane machine learning result",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-climate-5",
+   "query": "2019 Global Forest Watch OR deforestation alerts machine learning results enforcement",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-climate-6",
+   "query": "September 2019 machine learning carbon OR emissions monitoring satellite study published results",
+   "results": 10
   }
  ],
  "items": [
@@ -29,6 +44,17 @@
    "found_by": [
     "lead",
     "bf-2019-climate-3"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Scientists turn to deep learning to improve air quality forecasts (Penn State)",
+   "url": "https://www.psu.edu/news/research/story/scientists-turn-deep-learning-improve-air-quality-forecasts",
+   "date": "2021-03-30",
+   "outcome": "skipped",
+   "reason": "A 2021 result with no accuracy figures or comparison on the page.",
+   "found_by": [
+    "bf-2019-climate-4"
    ],
    "category": "climate"
   }

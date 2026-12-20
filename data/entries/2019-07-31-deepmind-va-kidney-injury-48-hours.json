@@ -1,0 +1,38 @@
+{
+  "id": "2019-07-31-deepmind-va-kidney-injury-48-hours",
+  "date": "2019-07-31",
+  "added": "2026-12-20",
+  "title": "Model warned of acute kidney injury up to 48 hours early on past records: DeepMind",
+  "project": "deepmind-va-aki-prediction",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Beat a baseline model built by the same team; no in-use comparison",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "DeepMind with the US Department of Veterans Affairs.",
+  "in_short": "On past US veterans' health records, a deep learning model flagged more than half of hospital kidney injuries up to two days before they happened, with two false alarms for each correct warning.",
+  "impact": "Across records of 703,782 adults, the model predicted 55.8% of inpatient acute kidney injury episodes up to 48 hours ahead, at 2 false alerts per true alert, and 90.2% of cases that later needed dialysis. A gradient-boosted tree baseline caught 36.0% at the same precision. Per the Nature paper.",
+  "caveats": "Tested on past records, not in care. The baseline is a model built for the study, not current hospital practice. Women were 6.38% of patients and the model did worse for them. Two false alerts per true one could add to alarm fatigue in real use.",
+  "in_detail": "A deep learning model ran continuously over electronic health records from 172 inpatient and 1,062 outpatient VA sites, producing a risk score along with forecasts of future blood test results and the clinical factors behind each prediction. Performance was measured retrospectively at fixed precision against a gradient-boosted tree model.",
+  "sources": [
+    {
+      "title": "A clinically applicable approach to continuous prediction of future acute kidney injury (Nature)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6722431",
+      "kind": "primary"
+    },
+    {
+      "title": "Using AI to give doctors a 48-hour head start on life-threatening illness (Google DeepMind)",
+      "url": "https://deepmind.google/blog/using-ai-to-give-doctors-a-48-hour-head-start-on-life-threatening-illness/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2019-accessibility-1",
@@ -17,6 +17,21 @@
    "id": "bf-2019-accessibility-3",
    "query": "October 2019 machine translation low-resource language deployed results",
    "results": 10
+  },
+  {
+   "id": "bf-2019-accessibility-4",
+   "query": "July August September 2019 AI accessibility app blind OR deaf OR speech impaired results",
+   "results": 16
+  },
+  {
+   "id": "bf-2019-accessibility-5",
+   "query": "2019 Microsoft Seeing AI OR Google Lookout OR Be My Eyes study users results",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-accessibility-6",
+   "query": "2019 machine translation Africa languages OR sign language recognition results published",
+   "results": 10
   }
  ],
  "items": [
@@ -28,6 +43,17 @@
    "reason": "February 2019; to check in the Q1 2019 window.",
    "found_by": [
     "bf-2019-accessibility-2"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Google Parrotron speech conversion for people with speech impairments (TNW)",
+   "url": "https://thenextweb.com/news/google-ai-speech-impairment-help",
+   "date": "2019-07-18",
+   "outcome": "lead",
+   "reason": "The result comes from arXiv 1904.04169 (April 2019) and one deaf speaker; check in the Q2 2019 window.",
+   "found_by": [
+    "bf-2019-accessibility-4"
    ],
    "category": "accessibility"
   }

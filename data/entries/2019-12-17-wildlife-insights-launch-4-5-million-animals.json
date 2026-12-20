@@ -1,0 +1,34 @@
+{
+  "id": "2019-12-17-wildlife-insights-launch-4-5-million-animals",
+  "date": "2019-12-17",
+  "added": "2026-12-20",
+  "title": "Camera trap platform launched with AI that names 614 species: Wildlife Insights",
+  "project": "wildlife-insights",
+  "category": "nature",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company",
+    "research institute"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Speed figure is a best case; accuracy given only for selected species",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Conservation International with Google Earth Outreach, the Smithsonian, WWF, the Wildlife Conservation Society, the Zoological Society of London and others.",
+  "in_short": "Conservation groups opened a shared platform where researchers upload camera trap photos and an AI model sorts out empty frames and names the animals, a job people do by hand at a few hundred images an hour.",
+  "impact": "At launch the platform had mapped more than 4.5 million animals from camera trap photos. Its models cover 614 species and can classify up to 3.6 million photos an hour, against 300 to 1,000 an hour for human experts. For jaguars, white-lipped peccaries and African elephants, the chance of a correct label was 80 to 98.6 percent. Per Google and Conservation International.",
+  "caveats": "The builders report all figures, with no independent evaluation. The speed is a maximum, and accuracy is given only for a few well-known species; most species are likely harder. Time saved for researchers and any effect on conservation decisions were not measured.",
+  "in_detail": "Species classifiers trained with TensorFlow run on Google Cloud; images with no animal detected at high confidence are filtered out automatically. Users can collaborate on projects and map detections by species, country and year. The platform was built by Vizzuality.",
+  "sources": [
+    {
+      "title": "Using AI to find where the wild things are (Google)",
+      "url": "https://blog.google/products/earth/ai-finds-where-the-wild-things-are/",
+      "kind": "primary"
+    }
+  ]
+}

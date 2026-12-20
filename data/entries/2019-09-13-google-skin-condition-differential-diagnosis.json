@@ -1,0 +1,32 @@
+{
+  "id": "2019-09-13-google-skin-condition-differential-diagnosis",
+  "date": "2019-09-13",
+  "added": "2026-12-20",
+  "title": "Skin condition AI listed the right diagnosis more often than dermatologists: Google",
+  "project": "google-dermatology-ai",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Top-3 accuracy 90% against 75% for dermatologists on the same cases",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google Health researchers, using cases from a US teledermatology service.",
+  "in_short": "On past teledermatology cases, a Google system that reads skin photos and a short history included the right condition among its top three suggestions more often than dermatologists, family doctors or nurse practitioners did.",
+  "impact": "On a validation set of 3,756 cases covering 26 common skin conditions, the system's first suggestion matched the dermatologist panel 71% of the time and its top three 93%. On a subset also read by six clinicians per group, top-3 accuracy was 90% for the system, 75% for dermatologists, 60% for primary care physicians and 55% for nurse practitioners. Per Google's research blog.",
+  "caveats": "Tested on past cases from one teledermatology service, mostly referred by primary care; not used in care. Google built and reported it. The reference answers came from a dermatologist panel, and the clinicians' top-1 figures appear only in a chart. A Nature Medicine paper followed in May 2020.",
+  "in_detail": "A deep learning system taking one or more clinical photos plus up to 45 items of patient-reported history was trained on 2010 to 2017 cases and evaluated on 2017 to 2018 cases, out of 17,777 de-identified cases. Clinicians and the system gave ranked differential diagnoses on the same validation subset.",
+  "sources": [
+    {
+      "title": "Using Deep Learning to Inform Differential Diagnoses of Skin Diseases (Google Research)",
+      "url": "https://research.google/blog/using-deep-learning-to-inform-differential-diagnoses-of-skin-diseases/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2026-05-12-trews-sepsis-fda-clearance",
+  "date": "2026-05-12",
+  "added": "2026-12-20",
+  "title": "Johns Hopkins sepsis warning AI cleared by FDA: Bayesian Health",
+  "project": "trews-sepsis",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "A regulatory clearance for a result already on the site",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Bayesian Health and Johns Hopkins University, with health systems including Cleveland Clinic, University of Rochester Medicine and MemorialCare.",
+  "in_short": "The US regulator cleared the AI sepsis warning system first tested at Johns Hopkins, which health systems had already been using under a fast-track designation.",
+  "impact": "Per Johns Hopkins, the system had been deployed at several health systems since 2023 under FDA Breakthrough Designation and has cut deaths by nearly 20%. MedCity News reports a MemorialCare doctor citing 90% adoption in its emergency department.",
+  "caveats": "The clearance is reported by Johns Hopkins and trade press; the FDA decision and pathway were not seen. The mortality figure is not tied to a named study and is not rated. Rated as a status change on the 2022 result.",
+  "in_detail": "Johns Hopkins announced the clearance on 2026-05-12; MedCity News called Bayesian Health the first company cleared for AI continuous sepsis monitoring. Neither page names the regulatory pathway. Health systems named as users include Cleveland Clinic, Johns Hopkins Health System, University of Rochester Medicine and MemorialCare.",
+  "sources": [
+    {
+      "title": "FDA approves early warning system for sepsis (Johns Hopkins Engineering)",
+      "url": "https://engineering.jhu.edu/news/fda-approves-early-warning-system-for-sepsis/",
+      "kind": "primary"
+    },
+    {
+      "title": "Bayesian Health sepsis AI clearance (MedCity News)",
+      "url": "https://medcitynews.com/2026/05/bayesian-sepsis-ai/",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2022-07-21-trews-sepsis-nature-medicine"
+}

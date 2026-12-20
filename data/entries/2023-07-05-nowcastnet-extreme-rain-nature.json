@@ -1,0 +1,34 @@
+{
+  "id": "2023-07-05-nowcastnet-extreme-rain-nature",
+  "date": "2023-07-05",
+  "added": "2026-12-20",
+  "title": "Meteorologists ranked AI rain nowcasts first in about 70% of cases: NowcastNet",
+  "project": "tsinghua-nowcastnet",
+  "category": "weather",
+  "regions": [
+    "China",
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Preferred over other leading nowcast models; no size of gain",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Tsinghua University, UC Berkeley and the China Meteorological Administration, published in Nature.",
+  "in_short": "A model mixing physics and deep learning forecast heavy rain a few hours ahead from radar. Working meteorologists judging past events preferred its forecasts to other leading methods most of the time.",
+  "impact": "Per UC Berkeley, 62 meteorologists compared NowcastNet with several leading nowcasting models on extreme precipitation and ranked it first in about 70% of cases. Forecasts cover up to three hours ahead over regions 2,048 km across.",
+  "caveats": "Expert rankings on past events, not a measured change in warnings or harm. The comparison models are not named in the release. Released as open-source software; no agency use is described. A preprint may have appeared before the Nature date.",
+  "in_detail": "NowcastNet links a physical advection model with deep learning in one network trained on radar observations. The evaluation asked meteorologists to rank forecasts from several models for extreme rain events. A later outside evaluation in the US is on the site separately.",
+  "sources": [
+    {
+      "title": "Nowcasting model enables forecasting of extreme precipitation (UC Berkeley Engineering)",
+      "url": "https://engineering.berkeley.edu/news/2023/07/nowcasting-model-enables-forecasting-of-extreme-precipitation/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-safety-1",
@@ -16,6 +16,21 @@
   {
    "id": "bf-2022-safety-3",
    "query": "AI ship collision OR maritime safety 2022 results close encounters reduced",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-safety-4",
+   "query": "AI safety 2022 results wildfire camera detection OR earthquake early warning OR drowning OR workplace injuries machine learning deployed",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-safety-5",
+   "query": "AI traffic safety 2022 results near-miss OR pedestrian crashes reduced machine learning video analytics city intersection",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-safety-6",
+   "query": "AI fleet safety 2022 results driver monitoring camera crashes reduced study OR insurance data",
    "results": 10
   }
  ],
@@ -149,6 +164,105 @@
    "entry_id": "2026-04-15-orca-ai-northstandard-close-encounters",
    "found_by": [
     "bf-2022-safety-3"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "As the threat of wildfires rises, groups turn to AI (PBS NewsHour)",
+   "url": "https://www.pbs.org/newshour/science/as-the-threat-of-wildfires-rises-groups-tasked-with-fighting-them-turn-to-ai-for-help",
+   "date": "2023-09-24",
+   "outcome": "skipped",
+   "reason": "No measured figures; only an 'up to' claim.",
+   "found_by": [
+    "bf-2022-safety-4"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Creating a safety assurance case for an ML satellite wildfire alert system (arXiv)",
+   "url": "https://arxiv.org/abs/2211.04530",
+   "date": "2022-11-08",
+   "outcome": "skipped",
+   "reason": "A safety case method; no measured result.",
+   "found_by": [
+    "bf-2022-safety-4"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "California uses AI to rapidly detect and contain wildfires (OECD AI incidents)",
+   "url": "https://oecd.ai/en/incidents/2023-08-11-9c10",
+   "date": "2023-08-11",
+   "outcome": "skipped",
+   "reason": "An incident summary; ALERTCalifornia is covered from its own sources.",
+   "found_by": [
+    "bf-2022-safety-4"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Bellevue video analytics for near-crashes and speeding (USDOT ITS)",
+   "url": "https://www.itskrs.its.dot.gov/node/209828",
+   "date": "2021-02-12",
+   "outcome": "lead",
+   "reason": "Read: AI video analytics at 40 Bellevue intersections logged 20,000 critical conflicts in a week of 2019 footage; counts only. Source dated 2021-02-12, for the 2021 backfill.",
+   "found_by": [
+    "bf-2022-safety-5"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI for pedestrian and bicyclist safety: detecting near-miss collisions (MTI)",
+   "url": "https://scholarworks.sjsu.edu/mti_publications/517",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run.",
+   "found_by": [
+    "bf-2022-safety-5"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Transportation study: AI significantly reduces accidents (KeepTruckin, Business Wire)",
+   "url": "https://businesswire.com/news/home/20220317005203/en/Transportation-Study-AI-Significantly-Reduces-Accidents-and-Safety-Incidents",
+   "date": "2022-03-17",
+   "outcome": "entry",
+   "entry_id": "2022-03-17-keeptruckin-ai-dashcam-fleet-study",
+   "found_by": [
+    "bf-2022-safety-6"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Samsara study found customers' crashes and idling down after a year (FleetOwner)",
+   "url": "https://www.fleetowner.com/technology/article/21250030/samsara-study-found-customers-crashes-and-idling-down-utilization-up-after-year-of-adoption",
+   "date": "2022-09-07",
+   "outcome": "entry",
+   "entry_id": "2022-09-07-samsara-customer-crashes-first-year",
+   "found_by": [
+    "bf-2022-safety-6"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Samsara fleet safety report",
+   "url": "https://www.samsara.com/blog/fleet-safety-report",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-safety-6"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "AI emerging as key safety driver in commercial fleets (Diginomica)",
+   "url": "https://diginomica.com/ai-emerging-key-safety-driver-commercial-fleets-cut-crash-rates-73",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run.",
+   "found_by": [
+    "bf-2022-safety-6"
    ],
    "category": "safety"
   }

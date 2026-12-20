@@ -1,0 +1,6 @@
+{
+  "id": "trews-sepsis",
+  "name": "TREWS sepsis early warning (Bayesian Health)",
+  "description": "A machine learning system from Johns Hopkins, run by its spin-off Bayesian Health, that flags hospital patients at risk of sepsis and explains why.",
+  "status": "active"
+}

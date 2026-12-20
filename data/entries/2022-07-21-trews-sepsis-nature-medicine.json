@@ -1,0 +1,39 @@
+{
+  "id": "2022-07-21-trews-sepsis-nature-medicine",
+  "date": "2022-07-21",
+  "added": "2026-12-20",
+  "title": "Sepsis deaths 18.7% lower when doctors acted fast on AI alerts: TREWS, Johns Hopkins",
+  "project": "trews-sepsis",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "18.7% relative fall in deaths against alerts not confirmed in time",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Johns Hopkins University researchers and five hospitals, with the spin-off Bayesian Health, in three studies in Nature Medicine and a digital medicine journal.",
+  "in_short": "At five hospitals, a machine learning system warned clinicians of patients likely to have sepsis. Patients whose alert was confirmed quickly were less likely to die than those whose alert was not.",
+  "impact": "On the Nature Medicine paper, among 6,877 sepsis patients, deaths were 3.3 percentage points lower, an adjusted 18.7% relative fall, when a provider confirmed the alert within three hours than when not. Survivors' median stay fell 11.58 hours. Johns Hopkins reports detection nearly six hours earlier in the most severe cases.",
+  "caveats": "Not randomized: patients whose alerts were confirmed quickly may differ from others, though the analysis adjusted for this. The builders ran the studies. Five hospitals only. Johns Hopkins' accuracy comparison with older tools is worded unclearly and is not rated.",
+  "in_detail": "The system ran prospectively for over 590,000 patients, used by more than 4,000 clinicians over two years at two academic and three community hospitals. The primary analysis compared adjusted in-hospital mortality between patients whose alerts were confirmed by a provider within three hours and those whose alerts were not. The system shows clinicians why it flags each patient.",
+  "sources": [
+    {
+      "title": "TREWS sepsis early warning prospective multi-site study (Nature Medicine)",
+      "url": "https://www.nature.com/articles/s41591-022-01894-0",
+      "kind": "primary"
+    },
+    {
+      "title": "Artificial intelligence sepsis detection studies (Johns Hopkins Hub)",
+      "url": "https://hub.jhu.edu/2022/07/21/artificial-intelligence-sepsis-detection/",
+      "kind": "primary"
+    }
+  ]
+}

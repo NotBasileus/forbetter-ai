@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-food-water-1",
@@ -16,6 +16,21 @@
   {
    "id": "bf-2022-food-water-3",
    "query": "AI advisory farmers India OR Africa 2022 evaluation income OR yield machine learning randomized",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-food-water-4",
+   "query": "AI agriculture 2022 results machine learning irrigation OR crop yield OR fertilizer field trial farmers measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-food-water-5",
+   "query": "machine learning water 2022 results leak detection OR water quality OR flood utility deployment percent reduction summer 2022",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-food-water-6",
+   "query": "AI food waste OR food security 2022 results machine learning deployment measured reduction",
    "results": 10
   }
  ],
@@ -116,6 +131,116 @@
    "reason": "Logged by an earlier backfill run; already in leads.",
    "found_by": [
     "bf-2022-food-water-3"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Why bother with AI in agriculture? Because it can improve fertilisation management (GRDC)",
+   "url": "https://grdc.com.au/resources-and-publications/grdc-update-papers/tab-content/grdc-update-papers/2022/03/why-bother-with-artificial-intelligence-in-agriculture-because-it-can-improve-fertilisation-management",
+   "date": "2022-02-22",
+   "outcome": "entry",
+   "entry_id": "2022-02-22-csiro-ml-wheat-nitrogen-advice",
+   "found_by": [
+    "bf-2022-food-water-4"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Three ways machine learning can bring precision agriculture to small farms (CGIAR)",
+   "url": "https://www.cgiar.org/news-events/news/three-ways-that-machine-learning-can-bring-precision-agriculture-to-small-scale-farms",
+   "date": "2023-05-09",
+   "outcome": "skipped",
+   "reason": "Overview with 'up to' and 'could' figures and no baselines.",
+   "found_by": [
+    "bf-2022-food-water-4"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "AI on the cob (The Batch)",
+   "url": "https://www.deeplearning.ai/the-batch/ai-on-the-cob",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Not opened; a newsletter item summarising others' work, so the original would need finding.",
+   "found_by": [
+    "bf-2022-food-water-4"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "SES Water reduces leakage-related disruption during a cold snap (Haskoning Twinn)",
+   "url": "https://www.haskoning.com/en/twinn/impact-stories/ses-water-reduces-leakage-related-disruption-during-a-major-cold-snap",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Read: ML burst alarms from March 2022; in the December 2022 thaw, 79% of critical alarms were genuine and 84% of leaks found matched alarms. Page undated; find a dated source.",
+   "found_by": [
+    "bf-2022-food-water-5"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Technology from VODA.ai reduces water loss due to pipe failures (Esri)",
+   "url": "https://www.esri.com/about/newsroom/?p=378551",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "No measured break or loss figures; only a manager's accuracy claim.",
+   "found_by": [
+    "bf-2022-food-water-5"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "3 utilities achieve cleaner, more reliable water (Xylem)",
+   "url": "https://www.xylem.com/en-ca/making-waves/water-utilities-news/3-utilities-achieve-cleaner-more-reliable-water-for-their-communities-with-intelligent-solutions/",
+   "date": "2025-09-30",
+   "outcome": "skipped",
+   "reason": "Names no AI or machine learning part.",
+   "found_by": [
+    "bf-2022-food-water-5"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Using AI and machine learning to reduce wastewater flooding and pollution (Rockwell Automation)",
+   "url": "https://www.rockwellautomation.com/en-ca/company/news/press-releases/Using-AI-and-Machine-Learning-to-Reduce-Wastewater-Flooding-and-Pollution--.html",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Same Rockwell release dropped from leads in Q4: maximums and estimates only.",
+   "found_by": [
+    "bf-2022-food-water-5"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "PCFWC case study on AI for grocery food waste",
+   "url": "https://pacificcoastcollaborative.org/wp-content/uploads/2022/12/PCFWC-Case-Study_AI_Final.pdf",
+   "date": "2022-12-08",
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-food-water-6"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "ReFED 2026 AI report",
+   "url": "https://refed.org/uploads/2026-refed-ai-report-final.pdf",
+   "date": "2026",
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run; already in leads.",
+   "found_by": [
+    "bf-2022-food-water-6"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Move over ChatGPT, AI is coming for food waste too (WWF)",
+   "url": "https://www.worldwildlife.org/blogs/sustainability-works/posts/move-over-chatgpt-ai-is-coming-for-food-waste-too",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run.",
+   "found_by": [
+    "bf-2022-food-water-6"
    ],
    "category": "food-water"
   }

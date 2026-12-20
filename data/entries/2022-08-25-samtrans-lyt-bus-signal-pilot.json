@@ -1,0 +1,33 @@
+{
+  "id": "2022-08-25-samtrans-lyt-bus-signal-pilot",
+  "date": "2022-08-25",
+  "added": "2026-12-20",
+  "title": "AI bus signal priority cut intersection delays in East Palo Alto pilot: SamTrans and LYT",
+  "project": "samtrans-lyt-signal-priority",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Delays cut 19% to 45%; baseline not stated",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The San Mateo County Transit District (SamTrans) with the company LYT.",
+  "in_short": "A bus agency in California tested software that predicts when buses will reach traffic lights and asks the lights to stay green. Buses waited less at intersections on the route tested.",
+  "impact": "Per SamTrans' release, in the pilot from November 2021 to February 2022, intersection delays fell 45% northbound and 19% southbound, and bus travel time fell 18% northbound and 7% southbound.",
+  "caveats": "Reported by the agency that ran the pilot; the release does not say what period or route the cuts are measured against. One corridor over four months. Effects on riders' trips or ridership were not reported.",
+  "in_detail": "LYT's system uses machine learning on past travel times and live traffic to predict bus arrivals, then sends priority requests to signals over the existing network rather than new roadside hardware. The pilot ran in East Palo Alto.",
+  "sources": [
+    {
+      "title": "SamTrans completes transit signal prioritization pilot project in East Palo Alto (Mass Transit)",
+      "url": "https://www.masstransitmag.com/technology/miscellaneous/press-release/21278703/san-mateo-county-transit-district-samtrans-samtrans-completes-transit-signal-prioritization-pilot-project-in-east-palo-alto",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-education-1",
@@ -16,6 +16,21 @@
   {
    "id": "bf-2022-education-3",
    "query": "early warning system dropout machine learning school district 2022 results graduation",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-education-4",
+   "query": "AI education 2022 study results students learning machine learning tutoring OR grading evaluation August 2022",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-education-5",
+   "query": "2022 study automated essay feedback OR intelligent tutoring system results students randomized middle school math gains published 2022",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-education-6",
+   "query": "AI reading OR language learning app 2022 study results children literacy machine learning speech recognition evaluation",
    "results": 10
   }
  ],
@@ -83,6 +98,94 @@
    "reason": "Already on the site.",
    "found_by": [
     "bf-2022-education-1"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Systematic review of K-12 AI learning contexts (Journal of Research on Technology in Education, via NSF PAR)",
+   "url": "https://par.nsf.gov/servlets/purl/10561946",
+   "date": "2023",
+   "outcome": "skipped",
+   "reason": "A review with no pooled figures.",
+   "found_by": [
+    "bf-2022-education-4"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "StudentBench: AI and human tutoring yield equivalent GRE gains (arXiv)",
+   "url": "https://arxiv.org/pdf/2609.28470",
+   "date": "2026-09",
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run; already in leads.",
+   "found_by": [
+    "bf-2022-education-4"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Contributions to research on automated writing scoring and feedback systems (RAND)",
+   "url": "https://www.rand.org/pubs/research_briefs/RBA1062-1.html",
+   "date": "2022-06-22",
+   "outcome": "skipped",
+   "reason": "A brief re-reporting eRevise studies from 2019 to 2021; the 2021 fairness study (gender bias in scoring) could be a 2021 lead.",
+   "found_by": [
+    "bf-2022-education-5"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Strategy uptake in Writing Pal: adaptive feedback and instruction (Journal of Educational Computing Research, via NSF PAR)",
+   "url": "https://par.nsf.gov/servlets/purl/10344106",
+   "date": "2021",
+   "outcome": "lead",
+   "reason": "Read: single-group pre-post with 51 high school students, essay quality 3.2 to 3.5. Online in 2021; for the 2021 backfill once the exact date is found.",
+   "found_by": [
+    "bf-2022-education-5"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "FeedbackWriter randomized trial (arXiv)",
+   "url": "https://arxiv.org/html/2602.16820v1",
+   "date": "2026-02",
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-education-5"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "AI tutors are now common in early reading instruction. Do they work? (Education Week)",
+   "url": "https://www.edweek.org/technology/ai-tutors-are-now-common-in-early-reading-instruction-do-they-actually-work/2025/11?view=register",
+   "date": "2025-11-20",
+   "outcome": "lead",
+   "reason": "Read: cites an Amira quasi-experiment in Louisiana with small positive effects, a Dysolve randomized trial with positive effects, and a UT Austin test where AI decodable-text tools often missed the requested level. Open each study.",
+   "found_by": [
+    "bf-2022-education-6"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Speech recognition for child literacy through SoapBox Labs (CORDIS)",
+   "url": "https://cordis.europa.eu/article/id/421667-speech-recognition-for-100-child-literacy-through-soapbox-labs",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; check for measured accuracy for children's speech.",
+   "found_by": [
+    "bf-2022-education-6"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "An AI-powered reading tutor for every child (NVIDIA)",
+   "url": "https://www.nvidia.com/en-us/customer-stories/an-ai-powered-reading-tutor-for-every-child/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; vendor story, check for figures.",
+   "found_by": [
+    "bf-2022-education-6"
    ],
    "category": "education"
   }

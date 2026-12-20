@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-nature-1",
@@ -21,6 +21,21 @@
   {
    "id": "bf-2022-nature-4",
    "query": "Raynor Science 2025 marine protected areas dark vessels satellite radar industrial fishing nine times fewer",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-nature-5",
+   "query": "AI wildlife 2022 results bioacoustics OR camera traps OR drones machine learning July August September 2022 species detected study",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-nature-6",
+   "query": "AI conservation 2022 results anti-poaching OR protected area OR coral reef OR forest machine learning deployment rangers measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-nature-7",
+   "query": "machine learning invasive species OR biodiversity 2022 results deployed detection count study published September 2022",
    "results": 10
   }
  ],
@@ -88,6 +103,105 @@
    "entry_id": "2025-07-24-gfw-mpa-industrial-fishing-science",
    "found_by": [
     "bf-2022-nature-4"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Full-stack bioacoustics workshop report (arXiv 2210.07685)",
+   "url": "https://export.arxiv.org/pdf/2210.07685",
+   "date": "2022-08",
+   "outcome": "skipped",
+   "reason": "Workshop report; no measured comparison for the AI tools.",
+   "found_by": [
+    "bf-2022-nature-5"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Biodiversity surveys research compilation (Microsoft Research)",
+   "url": "https://www.microsoft.com/en-us/research/wp-json/wp/v2/msr-blog-post/825934",
+   "date": "2022-03-18",
+   "outcome": "skipped",
+   "reason": "A list of projects with no figures.",
+   "found_by": [
+    "bf-2022-nature-5"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Perspectives in machine learning for wildlife conservation (Nature Communications)",
+   "url": "https://authors.library.caltech.edu/records/vgd8f-d2r10/preview/s41467-022-27980-y.pdf",
+   "date": "2022",
+   "outcome": "skipped",
+   "reason": "A perspective article; logged in Q4.",
+   "found_by": [
+    "bf-2022-nature-5"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Bioacoustics is having its moment but the technology still needs tuning (Mongabay)",
+   "url": "https://news.mongabay.com/2022/08/hear-that-bioacoustics-is-having-its-moment-but-the-technology-still-needs-tuning/",
+   "date": "2022-08",
+   "outcome": "lead",
+   "reason": "Not opened; a feature that may cite measured tests.",
+   "found_by": [
+    "bf-2022-nature-5"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Stay ahead of poachers: PAWS field test evaluations (arXiv)",
+   "url": "https://arxiv.org/pdf/1903.06669",
+   "date": "2019",
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run.",
+   "found_by": [
+    "bf-2022-nature-6"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Tech for wildlife: how AI saves animals (FairPlanet)",
+   "url": "https://fairplanet.org/story/tech-for-wildlife-how-ai-saves-animals",
+   "date": "2022-09-24",
+   "outcome": "lead",
+   "reason": "Not opened; a feature that may cite measured deployments.",
+   "found_by": [
+    "bf-2022-nature-6"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Computer conservation (IUCN)",
+   "url": "https://www.iucn.org/story/202307/computer-conservation",
+   "date": "2023-07",
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run.",
+   "found_by": [
+    "bf-2022-nature-6"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Deep learning detector of invasive alien frogs on an island at the invasion front (bioRxiv)",
+   "url": "https://www.biorxiv.org/content/10.1101/2024.07.27.605431.full.pdf",
+   "date": "2024-07-27",
+   "outcome": "lead",
+   "reason": "Read: BirdNET-based detector, precision and recall 0.987 and 1 for the two alien frogs on wild calls. Page gave no authors or institutions; open the abstract page.",
+   "found_by": [
+    "bf-2022-nature-7"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Reevaluating automated wildlife species detection: a reproducibility study (arXiv)",
+   "url": "https://arxiv.org/pdf/2512.07305",
+   "date": "2025-12",
+   "outcome": "lead",
+   "reason": "Not opened; a replication check of a detector, possibly a setback.",
+   "found_by": [
+    "bf-2022-nature-7"
    ],
    "category": "nature"
   }

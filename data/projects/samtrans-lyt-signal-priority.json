@@ -1,0 +1,6 @@
+{
+  "id": "samtrans-lyt-signal-priority",
+  "name": "SamTrans transit signal priority (LYT)",
+  "description": "A transit signal priority pilot by the San Mateo County Transit District using LYT's machine learning bus arrival predictions to hold green lights for buses.",
+  "status": "active"
+}

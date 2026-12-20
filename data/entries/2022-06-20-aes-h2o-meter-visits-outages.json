@@ -1,0 +1,32 @@
+{
+  "id": "2022-06-20-aes-h2o-meter-visits-outages",
+  "date": "2022-06-20",
+  "added": "2026-12-20",
+  "title": "AI cut about 3,000 needless meter visits and outage time 10%: AES with H2O.ai",
+  "project": "aes-h2o-ai-operations",
+  "category": "energy",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "10% shorter outages; baseline not given",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The power company AES with the software vendor H2O.ai.",
+  "in_short": "A power company used machine learning to tell real smart meter faults from tampering and to plan tree trimming near lines. It said this avoided thousands of unneeded technician trips and shortened outages for customers.",
+  "impact": "Per H2O.ai's case study, the meter models eliminated about 3,000 non-essential truck rolls, which it values at about $1M a year, and vegetation management work cut average outage duration per customer (CAIDI) by 10%. Wind failure models were over 90% accurate, with no baseline given.",
+  "caveats": "A vendor case study with the operator's own figures; no starting values or periods are given. The page does not say which AES markets the figures come from. Its wind maintenance saving is an estimate and is not rated.",
+  "in_detail": "AES runs more than 150 models across 85 AI uses, including 35 wind turbine models in production. The meter model separates real faults from tampering to avoid technician visits. CAIDI is the customer average interruption duration index, a standard reliability measure.",
+  "sources": [
+    {
+      "title": "AES transforms its energy business with AI and H2O.ai (H2O.ai)",
+      "url": "https://h2o.ai/blog/aes-transforms-its-energy-business-with-ai-and-h2o-ai",
+      "kind": "primary"
+    }
+  ]
+}

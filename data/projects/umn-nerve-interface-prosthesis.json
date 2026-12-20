@@ -1,0 +1,6 @@
+{
+  "id": "umn-nerve-interface-prosthesis",
+  "name": "AI nerve interface prosthetic hand control (University of Minnesota)",
+  "description": "A recurrent neural network decoder that reads signals from nerve implants in amputees' arms to control a prosthetic hand's fingers and wrist.",
+  "status": "active"
+}

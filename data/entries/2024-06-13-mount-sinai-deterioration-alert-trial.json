@@ -1,0 +1,32 @@
+{
+  "id": "2024-06-13-mount-sinai-deterioration-alert-trial",
+  "date": "2024-06-13",
+  "added": "2026-12-20",
+  "title": "AI deterioration alerts raised care escalations 43% on hospital wards: Mount Sinai",
+  "project": "mount-sinai-deterioration-alerts",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "43% more likely to have care escalated than comparison units",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The Mount Sinai Hospital in New York, published in Critical Care Medicine.",
+  "in_short": "On hospital wards, a machine learning tool warned staff when patients were likely to get worse. Patients on units that received alerts had their care stepped up more often and were less likely to die.",
+  "impact": "Per Mount Sinai, among 2,740 adults on four medical-surgical units, patients on units that received alerts were 43% more likely to have their care escalated than those on units where alerts were generated but not sent. They were also significantly less likely to die in hospital and within 30 days; the release gives no mortality figures.",
+  "caveats": "Not randomized, and stopped early because of COVID-19. One hospital, four units. Mortality figures were not on the page opened, so the rating rests on escalations, a step from survival.",
+  "in_detail": "A non-randomized prospective clustered pragmatic trial split units into intervention units, where real-time deterioration alerts went to nurses, physicians or an ICU rapid response team, and comparison units where alerts were silent. Intervention patients also received more heart and circulation support drugs, read by the authors as earlier action.",
+  "sources": [
+    {
+      "title": "AI can help doctors make better decisions and save lives (Mount Sinai)",
+      "url": "https://www.mountsinai.org/about/newsroom/2024/ai-can-help-doctors-make-better-decisions-and-save-lives",
+      "kind": "primary"
+    }
+  ]
+}

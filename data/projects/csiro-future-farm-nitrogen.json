@@ -1,0 +1,6 @@
+{
+  "id": "csiro-future-farm-nitrogen",
+  "name": "CSIRO Future Farm nitrogen advice",
+  "description": "A machine learning model from CSIRO's Future Farm project that recommends mid-season nitrogen rates for wheat from on-farm crop sensing strips.",
+  "status": "active"
+}

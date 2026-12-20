@@ -1,0 +1,32 @@
+{
+  "id": "2022-07-27-jilin-ai-colonoscopy-adenoma-rct",
+  "date": "2022-07-27",
+  "added": "2026-12-20",
+  "title": "AI-assisted screening colonoscopy found more adenomas in randomized trial: Jilin, China",
+  "project": "jilin-colonoscopy-ai-rct",
+  "category": "health",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Adenoma detection 39.9% against 32.4% with standard colonoscopy",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Researchers at the First Hospital of Jilin University, published in Clinical Gastroenterology and Hepatology.",
+  "in_short": "In a randomized trial of screening colonoscopy in China, doctors using AI found precancerous growths in more patients than doctors working without it.",
+  "impact": "Per Healio's report of the trial, among 3,059 adults aged 45 to 75, the adenoma detection rate was 39.9% with AI against 32.4% with conventional colonoscopy. Expert endoscopists went from 32.8% to 42.3%, non-experts from 32.1% to 37.5%.",
+  "caveats": "One hospital. Detection is a step from fewer cancers, which were not measured. The AI product is not named. The journal's online date is not shown on the page opened, so the result may be earlier than the date given.",
+  "in_detail": "In a prospective parallel randomized trial, 1,519 people were assigned to AI-assisted colonoscopy and 1,540 to conventional colonoscopy. Participants were asymptomatic adults undergoing colorectal cancer screening by colonoscopy or faecal immunochemical test.",
+  "sources": [
+    {
+      "title": "AI-assisted colonoscopy bests conventional colonoscopy for adenoma detection (Healio)",
+      "url": "https://www.healio.com/news/gastroenterology/20220915/aiassisted-colonoscopy-bests-conventional-colonoscopy-for-adenoma-detection",
+      "kind": "independent"
+    }
+  ]
+}

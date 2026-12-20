@@ -707,13 +707,6 @@
     "why": "Found by the Q3 2023 backfill. 18,232 participants; 55% relative reduction in adenoma miss rate; small polyp detection up over 50% (NCI) but no gain in advanced adenomas. Likely mixed; independent of vendors? check authors."
   },
   {
-    "title": "TREWS sepsis early warning cut deaths (Johns Hopkins, Nature Medicine, July 2022)",
-    "date": "2022-07-21",
-    "url": "https://hub.jhu.edu/2022/07/21/artificial-intelligence-sepsis-detection/",
-    "category": "health",
-    "why": "Found by the Q3 2023 backfill; for the 2022 backfill. Check for an earlier preprint. Also check the later FDA clearance (engineering.jhu.edu/news/fda-approves-early-warning-system-for-sepsis/) for its date and any result."
-  },
-  {
     "title": "Real-time surveillance system for patient deterioration: cluster-randomized trial (PubMed 40175738)",
     "date": "2025",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40175738/",
@@ -1069,13 +1062,6 @@
     "url": "https://pubs.rsna.org/doi/abs/10.1148/rycan.260297",
     "category": "health",
     "why": "Found by the Q2 2023 backfill; not opened yet; carried in leads."
-  },
-  {
-    "title": "TREWS sepsis alert prospective study (Nature Medicine)",
-    "date": "2022-07",
-    "url": "https://www.nature.com/articles/s41591-022-01894-0",
-    "category": "health",
-    "why": "Found by the Q2 2023 backfill; 2022 result; for the 2022 backfill."
   },
   {
     "title": "PMC10280361",
@@ -1701,13 +1687,6 @@
     "why": "Found by the Q4 2022 backfill; not opened; likely a 2021 result, for the 2021 backfill."
   },
   {
-    "title": "Curb management data monetizes parking, boosts safety (Route Fifty)",
-    "date": "2022-07",
-    "url": "https://www.route-fifty.com/digital-government/2022/07/curb-management-data-monetizes-parking-boosts-safety/374737",
-    "category": "cities",
-    "why": "Found by the Q4 2022 backfill; for the Q3 2022 window; not opened."
-  },
-  {
     "title": "NoTraffic reduces road delays with NVIDIA AI (NVIDIA)",
     "date": null,
     "url": "https://blogs.nvidia.com/?p=77332",
@@ -1785,13 +1764,6 @@
     "why": "Found by the Q4 2022 backfill; read: 92% agreement with PCR and 98% correct negatives in a two-week test at Oxford. Find the Lancet Digital Health publication date; likely the 2020 or 2021 backfill."
   },
   {
-    "title": "Open-access paper e37188 (JMIR, August 2022)",
-    "date": "2022-08",
-    "url": "https://jmir.org/2022/8/e37188",
-    "category": "health",
-    "why": "Found by the Q4 2022 backfill; page came back empty; recheck in the Q3 window."
-  },
-  {
     "title": "AI roadway safety and work zone detection in Nevada uncovered 20% more crashes (USDOT ITS Deployment Evaluation)",
     "date": "2020-04-01",
     "url": "https://www.itskrs.its.dot.gov/2022-b01642",
@@ -1832,5 +1804,159 @@
     "url": "https://wadhwaniai.org/cottonace_k21",
     "category": "food-water",
     "why": "Found by the Q4 2022 backfill; read: Kharif 2021 field trial with 479 app users and 577 controls in five states; the pooled spray difference was not significant (p = 0.142), with gains only in Gujarat (sprays) and Telangana (damage, yield). The page is undated; Google's COP27 post (2022-11-02) cites 20% fewer sprays and 26% higher margins. Find a dated Wadhwani source; likely mixed."
+  },
+  {
+    "title": "AI-assisted colonoscopy increases adenoma detection rate (Healio)",
+    "date": "2022-03-21",
+    "url": "https://www.healio.com/news/gastroenterology/20220321/aiassisted-colonoscopy-increases-adenoma-detection-rate",
+    "category": "health",
+    "why": "Found by the Q3 2022 backfill; not opened; an AI colonoscopy trial report for the Q1 window."
+  },
+  {
+    "title": "AI to speed up lung cancer diagnosis deployed in NHS hospitals (GOV.UK)",
+    "date": null,
+    "url": "https://www.gov.uk/government/news/ai-to-speed-up-lung-cancer-diagnosis-deployed-in-nhs-hospitals",
+    "category": "health",
+    "why": "Found by the Q3 2022 backfill; not opened; check for measured figures and the date."
+  },
+  {
+    "title": "Strategy uptake in Writing Pal: adaptive feedback and instruction (Journal of Educational Computing Research, via NSF PAR)",
+    "date": "2021",
+    "url": "https://par.nsf.gov/servlets/purl/10344106",
+    "category": "education",
+    "why": "Found by the Q3 2022 backfill; read: single-group pre-post with about 51 high school students; holistic essay quality 3.2 to 3.5 (p = .006). Online in 2021 (DOI 10.1177/07356331211045304); find the exact date for the 2021 backfill."
+  },
+  {
+    "title": "eRevise scoring fairness study (cited in RAND brief RBA1062-1)",
+    "date": "2021",
+    "url": "https://www.rand.org/pubs/research_briefs/RBA1062-1.html",
+    "category": "education",
+    "why": "Found by the Q3 2022 backfill; the RAND brief (2022-06-22) cites Litman et al. 2021 finding gender bias in eRevise's scoring algorithm. Open the 2021 paper for the 2021 backfill; possibly a setback."
+  },
+  {
+    "title": "Brain-computer interface allows man with ALS to speak again (Brown University)",
+    "date": "2024-08-14",
+    "url": "https://www.brown.edu/news/2024-08-14/bic-speak-again",
+    "category": "accessibility",
+    "why": "Found by the Q3 2022 backfill; read: BrainGate and UC Davis, NEJM 2024-08-14; 97.5% word accuracy with a 125,000-word vocabulary, over 248 hours of use. Neither release names AI or machine learning for the decoder; check the NEJM abstract (10.1056/NEJMoa2314132) or other coverage before writing."
+  },
+  {
+    "title": "RIT helps Google develop technology that converts sign language into text (RIT)",
+    "date": null,
+    "url": "https://www.rit.edu/ai/news/rit-helps-google-develop-new-technology-converts-sign-language-text",
+    "category": "accessibility",
+    "why": "Found by the Q3 2022 backfill; not opened; check for a measured result and date."
+  },
+  {
+    "title": "8 new accessibility updates across Lookout, Google Maps and more (Google)",
+    "date": "2024-05",
+    "url": "https://blog.google/outreach-initiatives/accessibility/ai-accessibility-update-gaad-2024/",
+    "category": "accessibility",
+    "why": "Found by the Q3 2022 backfill; not opened; launch post, check for measured figures."
+  },
+  {
+    "title": "Automated pothole detection (Boston Analytics Team)",
+    "date": null,
+    "url": "https://boston.gov/departments/analytics-team/automated-pothole-detection-0",
+    "category": "cities",
+    "why": "Found by the Q3 2022 backfill; not opened; check for measured figures and date."
+  },
+  {
+    "title": "SES Water reduces leakage-related disruption during a cold snap (Haskoning Twinn)",
+    "date": null,
+    "url": "https://www.haskoning.com/en/twinn/impact-stories/ses-water-reduces-leakage-related-disruption-during-a-major-cold-snap",
+    "category": "food-water",
+    "why": "Found by the Q3 2022 backfill; read: Aquasuite Burst ML alarms in use from March 2022; during the December 2022 thaw, 79% of critical alarms were genuine and 84% of leaks found matched alarms. Page undated; find a dated source (CIWEM iDMA article may help)."
+  },
+  {
+    "title": "Bioacoustics is having its moment but the technology still needs tuning (Mongabay)",
+    "date": "2022-08",
+    "url": "https://news.mongabay.com/2022/08/hear-that-bioacoustics-is-having-its-moment-but-the-technology-still-needs-tuning/",
+    "category": "nature",
+    "why": "Found by the Q3 2022 backfill; not opened; a feature that may cite measured tests of AI sound classifiers."
+  },
+  {
+    "title": "Tech for wildlife: how AI saves animals (FairPlanet)",
+    "date": "2022-09-24",
+    "url": "https://fairplanet.org/story/tech-for-wildlife-how-ai-saves-animals",
+    "category": "nature",
+    "why": "Found by the Q3 2022 backfill; not opened; a feature that may cite measured deployments."
+  },
+  {
+    "title": "Deep learning detector of invasive alien frogs on an island at the invasion front (bioRxiv)",
+    "date": "2024-07-27",
+    "url": "https://www.biorxiv.org/content/10.1101/2024.07.27.605431.full.pdf",
+    "category": "nature",
+    "why": "Found by the Q3 2022 backfill; read: custom BirdNET classifier with precision and recall of 0.987 (P. leucomystax) and 1 (R. marina) on wild calls, lower on playback. The PDF text gave no authors or institutions; open the bioRxiv abstract page before writing (minor, method none)."
+  },
+  {
+    "title": "Reevaluating automated wildlife species detection: a reproducibility study (arXiv)",
+    "date": "2025-12",
+    "url": "https://arxiv.org/pdf/2512.07305",
+    "category": "nature",
+    "why": "Found by the Q3 2022 backfill; not opened; a reproducibility check of a wildlife detector, possibly a setback."
+  },
+  {
+    "title": "NAO report on DWP fraud and error, with the Universal Credit advances machine learning trial (via Public Law Project)",
+    "date": "2022-07-07",
+    "url": "https://publiclawproject.org.uk/latest/dwp-accounts-reveal-algorithm-used-to-stop-universal-credit-payments/",
+    "category": "public-services",
+    "why": "Found by the Q3 2022 backfill; the NAO report of 2022-07-07 on DWP's 2021-22 accounts describes the advances model trial. The model is on the site from 2025; open the NAO report for any measured 2021-22 figures, which would be the earlier result."
+  },
+  {
+    "title": "Bellevue video analytics identify near-crashes and speeding (USDOT ITS)",
+    "date": "2021-02-12",
+    "url": "https://www.itskrs.its.dot.gov/node/209828",
+    "category": "safety",
+    "why": "Found by the Q3 2022 backfill; read: AI video analytics at 40 Bellevue intersections logged 8.25 million road users and 20,000 critical conflicts from one week of 2019 footage, counts only (minor, method none). Source report dated 2021-02-12; for the 2021 backfill."
+  },
+  {
+    "title": "AlphaFold reveals the structure of the protein universe (Google DeepMind)",
+    "date": "2022-07-28",
+    "url": "https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe/",
+    "category": "science",
+    "why": "Found by the Q3 2022 backfill; not opened. Protein structure work is held for a separate review after an earlier safety filter; raise with the user before writing."
+  },
+  {
+    "title": "Can AI forecast the extremes? Probabilistic weather models on tropical cyclones (arXiv)",
+    "date": "2026-10",
+    "url": "https://arxiv.org/pdf/2610.22077",
+    "category": "weather",
+    "why": "Found by the Q3 2022 backfill; not opened; an outside evaluation that may show where AI models fail on cyclones."
+  },
+  {
+    "title": "AI improves detail, estimate of urban air pollution (Cornell)",
+    "date": "2023-01",
+    "url": "https://news.cornell.edu/stories/2023/01/ai-improves-detail-estimate-urban-air-pollution",
+    "category": "cities",
+    "why": "Found by the Q3 2022 backfill; not opened; check for measured accuracy against monitors."
+  },
+  {
+    "title": "Taking the strain out of parking in busy cities with AI (University of Bath)",
+    "date": null,
+    "url": "https://bath.ac.uk/announcements/taking-the-strain-out-of-parking-in-busy-cities-with-ai-technology",
+    "category": "cities",
+    "why": "Found by the Q3 2022 backfill; not opened; check for a measured result and date."
+  },
+  {
+    "title": "AI tutors are now common in early reading instruction. Do they work? (Education Week)",
+    "date": "2025-11-20",
+    "url": "https://www.edweek.org/technology/ai-tutors-are-now-common-in-early-reading-instruction-do-they-actually-work/2025/11?view=register",
+    "category": "education",
+    "why": "Found by the Q3 2022 backfill; read: cites an Amira Learning quasi-experiment in Louisiana (small significant K-3 gains), a Dysolve randomized trial led from the University of Delaware (positive), and a UT Austin test of six AI decodable-text tools that often produced text too hard (possible setback). Open each study."
+  },
+  {
+    "title": "Speech recognition for child literacy through SoapBox Labs (CORDIS)",
+    "date": null,
+    "url": "https://cordis.europa.eu/article/id/421667-speech-recognition-for-100-child-literacy-through-soapbox-labs",
+    "category": "education",
+    "why": "Found by the Q3 2022 backfill; not opened; check for measured accuracy on children's speech."
+  },
+  {
+    "title": "An AI-powered reading tutor for every child (NVIDIA)",
+    "date": null,
+    "url": "https://www.nvidia.com/en-us/customer-stories/an-ai-powered-reading-tutor-for-every-child/",
+    "category": "education",
+    "why": "Found by the Q3 2022 backfill; not opened; vendor story, check for figures."
   }
 ]

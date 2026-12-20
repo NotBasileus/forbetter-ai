@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-accessibility-1",
@@ -16,6 +16,26 @@
   {
    "id": "bf-2022-accessibility-3",
    "query": "brain implant OR neuroprosthesis 2022 results paralysed patient spelling OR typing speed AI decoder Nature Communications",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-accessibility-4",
+   "query": "AI accessibility 2022 results blind OR deaf OR speech impairment app evaluation users accuracy summer 2022",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-accessibility-5",
+   "query": "accessibility AI app 2022 launch results users sign language OR captions OR Project Relate OR Lookout measured",
+   "results": 16
+  },
+  {
+   "id": "bf-2022-accessibility-6",
+   "query": "machine learning prosthetic OR hearing aid OR brain-computer interface 2022 study results patients accuracy published August 2022",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-accessibility-7",
+   "query": "UC Davis Health brain-computer interface ALS Casey Harrell 97% accuracy NEJM artificial intelligence",
    "results": 10
   }
  ],
@@ -138,6 +158,127 @@
    "reason": "Not opened; likely a 2021 result, for the 2021 backfill.",
    "found_by": [
     "bf-2022-accessibility-3"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "User experience of assistive apps among people with visual impairment (Technology and Disability, via NSF PAR)",
+   "url": "https://par.nsf.gov/servlets/purl/10356195",
+   "date": "2022",
+   "outcome": "skipped",
+   "reason": "Ratings pool Seeing AI and TapTapSee with Be My Eyes, a volunteer video service; no AI-specific result.",
+   "found_by": [
+    "bf-2022-accessibility-4"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Blind users accessing their training images in teachable object recognizers (ASSETS, via NSF PAR)",
+   "url": "https://par.nsf.gov/biblio/10344780",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "No figures on the page.",
+   "found_by": [
+    "bf-2022-accessibility-4"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "AFB AI assistive technology report",
+   "url": "https://afb.org/AIAssistiveTech",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run.",
+   "found_by": [
+    "bf-2022-accessibility-4"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Accessibility evaluation of major assistive mobile apps for the visually impaired (arXiv)",
+   "url": "https://arxiv.org/pdf/2407.17496",
+   "date": "2024-07",
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run.",
+   "found_by": [
+    "bf-2022-accessibility-4"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "RIT helps Google develop technology that converts sign language into text (RIT)",
+   "url": "https://www.rit.edu/ai/news/rit-helps-google-develop-new-technology-converts-sign-language-text",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; check for a measured result and date.",
+   "found_by": [
+    "bf-2022-accessibility-5"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "8 new accessibility updates across Lookout, Google Maps and more (Google)",
+   "url": "https://blog.google/outreach-initiatives/accessibility/ai-accessibility-update-gaad-2024/",
+   "date": "2024-05",
+   "outcome": "lead",
+   "reason": "Not opened; launch post, check for any measured figures.",
+   "found_by": [
+    "bf-2022-accessibility-5"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "The tech industry still has a long way to go on accessibility (Engadget)",
+   "url": "https://www.engadget.com/accessibility-in-big-tech-companies-2022-report-2023-140007102.html",
+   "date": "2023",
+   "outcome": "skipped",
+   "reason": "Opinion and review piece.",
+   "found_by": [
+    "bf-2022-accessibility-5"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Artificial intelligence enables real-time and intuitive control of prostheses via nerve interface (University of Minnesota)",
+   "url": "https://experts.umn.edu/en/publications/artificial-intelligence-enables-real-time-and-intuitive-control-o/",
+   "date": "2022-10-01",
+   "outcome": "entry",
+   "entry_id": "2022-10-01-ai-nerve-interface-prosthesis-control",
+   "found_by": [
+    "bf-2022-accessibility-6"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Brain-computer interface allows man with ALS to speak again (Brown University)",
+   "url": "https://www.brown.edu/news/2024-08-14/bic-speak-again",
+   "date": "2024-08-14",
+   "outcome": "lead",
+   "reason": "Read: 97.5% word accuracy, 125,000-word vocabulary, 248 hours of use. Neither this nor UC Davis' release names AI or machine learning for the decoder; check the NEJM abstract.",
+   "found_by": [
+    "bf-2022-accessibility-6"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Brain-machine interface enables mind-controlled wheelchairs (Psychology Today)",
+   "url": "https://psychologytoday.com/gb/blog/the-future-brain/202211/brain-machine-interface-enables-mind-controlled-wheelchairs",
+   "date": "2022-11",
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run; already in leads.",
+   "found_by": [
+    "bf-2022-accessibility-6"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "New brain-computer interface allows man with ALS to speak again (UC Davis Health)",
+   "url": "https://health.ucdavis.edu/patients-visitors/news/headlines/new-brain-computer-interface-allows-man-with-als-to-speak-again/2024/08",
+   "date": "2024-08-14",
+   "outcome": "lead",
+   "reason": "Same result as the Brown release; AI not named.",
+   "found_by": [
+    "bf-2022-accessibility-7"
    ],
    "category": "accessibility"
   }

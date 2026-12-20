@@ -1,0 +1,32 @@
+{
+  "id": "2022-10-01-ai-nerve-interface-prosthesis-control",
+  "date": "2022-10-01",
+  "added": "2026-12-20",
+  "title": "AI decoder let amputees move prosthetic fingers through nerve implants: UMN",
+  "project": "umn-nerve-interface-prosthesis",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Accuracy reported with no comparison to other control methods",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers whose work is listed by the University of Minnesota, published in IEEE Transactions on Biomedical Engineering.",
+  "in_short": "Three people with amputations controlled individual fingers and the wrist of a prosthetic hand through an AI decoder reading signals from nerve implants, in lab tests over more than a year.",
+  "impact": "On the journal abstract, a recurrent neural network decoded six degrees of freedom at once, with individual finger and wrist movement accuracy of 97% to 98%, assessed over a 16-month implant period.",
+  "caveats": "Three participants in lab sessions. No comparison with standard prosthesis control is given in the abstract. Reaction time and throughput were measured but not stated in the summary. The issue date is shown; online publication was probably earlier.",
+  "in_detail": "The decoder translates peripheral nerve signals recorded by implanted electrodes into simultaneous movement commands for a prosthetic hand. Its predictive performance was tracked across the 16 months the implants were in place.",
+  "sources": [
+    {
+      "title": "Artificial intelligence enables real-time and intuitive control of prostheses via nerve interface (IEEE TBME, via University of Minnesota)",
+      "url": "https://experts.umn.edu/en/publications/artificial-intelligence-enables-real-time-and-intuitive-control-o/",
+      "kind": "primary"
+    }
+  ]
+}

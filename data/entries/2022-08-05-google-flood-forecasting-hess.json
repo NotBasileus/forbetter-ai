@@ -1,0 +1,35 @@
+{
+  "id": "2022-08-05-google-flood-forecasting-hess",
+  "date": "2022-08-05",
+  "added": "2026-12-20",
+  "title": "Peer review confirms Google's machine learning flood forecasts in India and Bangladesh",
+  "project": "google-flood-hub",
+  "category": "weather",
+  "regions": [
+    "India",
+    "Bangladesh"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google Research with the Hebrew University of Jerusalem.",
+  "in_short": "Google's account of its machine learning flood forecasts for India and Bangladesh, first posted as a preprint, was published after peer review with the same main figures.",
+  "impact": "On the Hydrology and Earth System Sciences paper, the thresholding flood maps averaged an F1 of 75.08% against 70.47% for the earlier physics-based model, and LSTM river forecasts scored a median persistent-NSE of 0.67 against 0.60 for a linear model. Over 100 million alerts were sent in the 2021 monsoon.",
+  "caveats": "A confirmation of the preprint, not a new measured gain. Accuracy is on past events; harm avoided was not measured.",
+  "in_detail": "The journal version describes the same LSTM stage forecasts and thresholding and manifold inundation models, covering about 470,000 square kilometres and over 350 million people in the 2021 monsoon.",
+  "sources": [
+    {
+      "title": "Flood forecasting with machine learning models in an operational framework (Hydrology and Earth System Sciences)",
+      "url": "https://hess.copernicus.org/articles/26/4013/2022/hess-26-4013-2022.pdf",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2021-11-04-google-flood-forecasting-operational-preprint"
+}

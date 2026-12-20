@@ -1,0 +1,32 @@
+{
+  "id": "2022-08-12-snad-11-anomalies-ztf",
+  "date": "2022-08-12",
+  "added": "2026-12-20",
+  "title": "Machine learning search of a million light curves found 11 new space anomalies: SNAD",
+  "project": "snad-anomaly-search",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "A count of objects found; no comparison with other searches",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "SNAD researchers, including at the University of Illinois Urbana-Champaign and HSE University, published in New Astronomy.",
+  "in_short": "Researchers used machine learning to sift about a million records of how stars and galaxies change in brightness. They confirmed 11 unusual objects, including likely supernovae.",
+  "impact": "Per Open Data Science's report, a nearest-neighbour search with machine learning over about one million Zwicky Transient Facility light curves picked over 105 candidates for visual checks, of which 11 were confirmed as anomalies: 7 supernova candidates and 4 active galactic nucleus candidates.",
+  "caveats": "No comparison with other ways of searching is given. Candidates still needed checking by eye. The study's own publication date is not on the page opened, so the result may be earlier than shown.",
+  "in_detail": "The team described seven simulated light curve models with 40 parameters, took the 15 nearest real neighbours of each in the 2018 ZTF data, and checked them visually. The authors frame it as preparation for much larger surveys such as LSST.",
+  "sources": [
+    {
+      "title": "Researchers use AI to discover 11 new anomalies in space (Open Data Science)",
+      "url": "https://opendatascience.com/researchers-use-ai-to-discover-11-new-anomalies-in-space/",
+      "kind": "independent"
+    }
+  ]
+}

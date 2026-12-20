@@ -1,0 +1,34 @@
+{
+  "id": "2022-05-25-skout-colonoscopy-rct-nyu",
+  "date": "2022-05-25",
+  "added": "2026-12-20",
+  "title": "AI polyp flags raised adenomas found per colonoscopy 22% in trial: Skout, NYU Langone",
+  "project": "iterative-scopes-skout",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Adenomas per colonoscopy 1.05 against 0.82 with standard exams",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Researchers led by NYU Grossman School of Medicine, in a trial funded by the device maker Iterative Scopes, published in Gastroenterology.",
+  "in_short": "In a randomized trial, doctors using an AI tool that marks possible polyps on the colonoscopy screen found more precancerous growths than doctors doing standard exams.",
+  "impact": "Per NYU Langone, in 1,440 patients, adenomas found per colonoscopy rose 22%, from 0.82 to 1.05, and adenoma detection in average-risk patients rose 27%. The share of removed polyps confirmed as true lesions did not fall.",
+  "caveats": "Funded by the maker. Detection is a step from fewer cancers; the authors say long-term follow-up is needed. The release's exact definitions of the 27% figure are not given.",
+  "in_detail": "The prospective multicentre randomized trial enrolled patients over 40 for screening or surveillance colonoscopy, treated by 22 gastroenterologists from January to September 2021. Skout analyses the live video feed and marks suspected polyps on the monitor. The paper was published online in Gastroenterology on 2022-05-25.",
+  "sources": [
+    {
+      "title": "Computer-assisted colonoscopy identifies more precancerous polyps compared to traditional colonoscopy (NYU Langone)",
+      "url": "https://nyulangone.org/news/node/26493",
+      "kind": "primary"
+    }
+  ]
+}

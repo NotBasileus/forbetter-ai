@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-science-1",
@@ -26,6 +26,26 @@
   {
    "id": "bf-2022-science-5",
    "query": "Science 2022 machine learning active learning high-entropy Invar alloys discovered Max Planck Rao",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-science-6",
+   "query": "machine learning discovery 2022 mathematics OR physics OR chemistry new result found by neural network published August 2022 OR September 2022",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-science-7",
+   "query": "AlphaFold OR machine learning science 2022 results July 2022 database 200 million OR new discoveries physics chemistry neural network",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-science-8",
+   "query": "machine learning materials discovery OR chemistry 2022 results new compounds synthesized experiments confirmed July 2022 OR August 2022",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-science-9",
+   "query": "AI astronomy OR particle physics 2022 results machine learning discovered OR detected summer 2022 telescope data",
    "results": 10
   }
  ],
@@ -148,6 +168,83 @@
    "entry_id": "2022-10-06-ml-high-entropy-invar-alloys-science",
    "found_by": [
     "bf-2022-science-5"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Advancing mathematics by guiding human intuition with AI (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34853458/",
+   "date": "2021-12",
+   "outcome": "lead",
+   "reason": "A December 2021 Nature result; already carried as a 2021 lead.",
+   "found_by": [
+    "bf-2022-science-6"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "AlphaFold reveals the structure of the protein universe (Google DeepMind)",
+   "url": "https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe/",
+   "date": "2022-07-28",
+   "outcome": "lead",
+   "reason": "Not opened in this run; protein structure work is held for a separate review after an earlier safety note.",
+   "found_by": [
+    "bf-2022-science-7"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Data-driven materials discovery and synthesis using machine learning (arXiv)",
+   "url": "https://arxiv.org/abs/2202.02380v2",
+   "date": "2022-01-25",
+   "outcome": "skipped",
+   "reason": "A review with no single result.",
+   "found_by": [
+    "bf-2022-science-8"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Google DeepMind new compounds in the Materials Project (Berkeley Lab)",
+   "url": "https://newscenter.lbl.gov/2023/11/29/google-deepmind-new-compounds-materials-project/",
+   "date": "2023-11-29",
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-science-8"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Researchers use AI to discover 11 new anomalies in space (Open Data Science)",
+   "url": "https://opendatascience.com/researchers-use-ai-to-discover-11-new-anomalies-in-space/",
+   "date": "2022-08-12",
+   "outcome": "entry",
+   "entry_id": "2022-08-12-snad-11-anomalies-ztf",
+   "found_by": [
+    "bf-2022-science-9"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Researchers focus AI on finding exoplanets (UGA)",
+   "url": "https://news.uga.edu/researchers-focus-ai-on-finding-exoplanets",
+   "date": "2023-02-07",
+   "outcome": "skipped",
+   "reason": "No counts or accuracy figures.",
+   "found_by": [
+    "bf-2022-science-9"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "AI reveals 800 cosmic anomalies in old Hubble images (Scientific American)",
+   "url": "https://www.scientificamerican.com/article/ai-reveals-800-never-before-seen-cosmic-anomalies-in-old-hubble-images/",
+   "date": "2025",
+   "outcome": "on-site",
+   "reason": "AnomalyMatch is already on the site.",
+   "found_by": [
+    "bf-2022-science-9"
    ],
    "category": "science"
   }

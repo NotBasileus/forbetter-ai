@@ -201,13 +201,13 @@
    "title": "Mammography expert finds deep learning AI may improve cancer detection (UMass Chan)",
    "url": "https://www.umassmed.edu/news/news-archives/2021/01/mammography-expert-finds-deep-learning-artificial-intelligence-may-improve-cancer-detection/",
    "date": "2021-01-11",
-   "outcome": "skipped",
-   "reason": "First public as an arXiv preprint on 2019-12-23, before the site's 2020 start; the Nature Medicine paper is its journal version. Raised in the run report.",
+   "outcome": "entry",
    "found_by": [
     "bf-2021-health-12",
     "bf-2021-health-13"
    ],
-   "category": "health"
+   "category": "health",
+   "entry_id": "2021-01-11-deephealth-mammography-reader-study"
   },
   {
    "title": "FDA clears first AI device to find possible cancerous hot spots during colonoscopies (AJMC)",

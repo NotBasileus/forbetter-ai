@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks; then 2020-01-01 to 2020-03-31 (Q1 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-climate-1",
@@ -47,6 +47,26 @@
    "id": "bf-2020-climate-9",
    "query": "2020 machine learning methane leak OR carbon capture OR emissions monitoring results spring 2020 company deployed reduced measured",
    "results": 10
+  },
+  {
+   "id": "bf-2020-climate-10",
+   "query": "early 2020 AI climate emissions result",
+   "results": 8
+  },
+  {
+   "id": "bf-2020-climate-11",
+   "query": "GLAD alerts OR forest monitoring AI deforestation 2020 results",
+   "results": 8
+  },
+  {
+   "id": "bf-2020-climate-12",
+   "query": "2020 machine learning cement OR aviation emissions cut",
+   "results": 8
+  },
+  {
+   "id": "bf-2020-climate-13",
+   "query": "Csillik Asner Peru forest carbon machine learning 2019",
+   "results": 10
   }
  ],
  "items": [
@@ -69,6 +89,29 @@
    "entry_id": "2020-05-13-toronto-cmu-co2-ethylene-catalyst",
    "found_by": [
     "bf-2020-climate-8"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "GLAD alerts reduce deforestation in Africa (Global Nature Watch)",
+   "url": "https://globalnaturewatch.org/blog/data/glad-alerts-reduce-deforestation-africa/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Already judged in the 2021 and 2022 logs; nothing new here.",
+   "found_by": [
+    "bf-2020-climate-11"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "New satellite system can map tropical forest carbon emissions (ASU)",
+   "url": "https://news.asu.edu/20191202-first-operational-mapping-system-high-resolution-tropical-forest-carbon-emissions-created",
+   "date": "2019-12-02",
+   "outcome": "lead",
+   "reason": "December 2019 Peru forest carbon mapping; kept for the 2019 backfill.",
+   "found_by": [
+    "bf-2020-climate-11",
+    "bf-2020-climate-13"
    ],
    "category": "climate"
   }

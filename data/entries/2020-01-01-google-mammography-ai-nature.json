@@ -1,0 +1,35 @@
+{
+  "id": "2020-01-01-google-mammography-ai-nature",
+  "date": "2020-01-01",
+  "added": "2026-12-20",
+  "title": "Mammography AI made fewer misses and false alarms than original readers: Google",
+  "project": "google-nhs-breast-screening-ai",
+  "category": "health",
+  "regions": [
+    "United Kingdom",
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "UK gains of 1.2 and 2.7 points; larger in US data",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google Health and DeepMind with Cancer Research UK Imperial Centre, Northwestern University and Royal Surrey County Hospital.",
+  "in_short": "On past screening mammograms from the UK and US, Google's AI missed fewer cancers and raised fewer false alarms than the specialists who first read the images.",
+  "impact": "Against the original readers' decisions, the AI cut false positives by 1.2 percentage points and false negatives by 2.7 points on UK data, and by 5.7 and 9.4 points on US data. In simulation, AI-assisted double reading was non-inferior to the UK system while needing 12% of the second reader's workload. Per Google DeepMind, on the Nature paper.",
+  "caveats": "Retrospective, on 25,856 UK women from two London sites and 3,097 US women from one academic centre. The workload saving is a simulation. Rated minor on the UK figures, the national screening setting, because the outcomes point to different levels and percentage-point gains are not given as shares of the original rates.",
+  "in_detail": "A deep learning system was compared with the historical decisions of radiologists in the UK double-reading programme and a US single-reader setting, with cancers confirmed within three years (UK) or two years (US). A model trained only on UK data also outperformed US readers on US data.",
+  "sources": [
+    {
+      "title": "International evaluation of an AI system for breast cancer screening (Google DeepMind)",
+      "url": "https://deepmind.google/blog/international-evaluation-of-an-ai-system-for-breast-cancer-screening/",
+      "kind": "primary"
+    }
+  ]
+}

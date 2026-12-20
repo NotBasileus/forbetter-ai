@@ -1,0 +1,32 @@
+{
+  "id": "2020-11-23-france-tax-ai-audit-hit-rate",
+  "date": "2020-11-23",
+  "added": "2026-12-20",
+  "title": "Tax fraud AI picked audits that recovered tax no more often than usual: France",
+  "project": "france-dgfip-cfvr",
+  "category": "public-services",
+  "regions": [
+    "France"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Audit hit rate about the same as traditional selection",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "France's tax authority (DGFiP), assessed in a French Senate report and reported by AlgorithmWatch.",
+  "in_short": "France's tax authority uses machine learning to pick businesses and households to audit, but a parliamentary report found its picks led to tax being recovered no more often than audits chosen the traditional way.",
+  "impact": "A July 2020 Senate report found that about 1 in 3 audits based on the system led to tax recovery, roughly the same as traditional methods. The government attributed 785 million euros of 2019 recoveries to data mining, out of about 12 billion in total, without separating the older rule-based tools. Data analytics scheduled 1 in 5 company audits and 1 in 10 household audits in 2019, and 1 in 3 in 2020. Per AlgorithmWatch.",
+  "caveats": "Dated to AlgorithmWatch's report of 23 November 2020; the Senate report is from July 2020, day not confirmed. The 785 million euros is the government's own figure, with no comparison. Inspectors told AlgorithmWatch that only 10% to 30% of flagged entities are audited.",
+  "in_detail": "CFVR, run by a team of about 30 data scientists since 2014, combines machine learning, pattern analysis of past audits and network analysis with older rule-based algorithms. The Senate comparison sets the share of system-selected audits that recovered tax against traditionally selected audits.",
+  "sources": [
+    {
+      "title": "French tax authority pushes for automated controls despite mixed results (AlgorithmWatch)",
+      "url": "https://algorithmwatch.org/en/france-tax-automated-dgfip/",
+      "kind": "independent"
+    }
+  ]
+}

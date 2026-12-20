@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks; then 2020-01-01 to 2020-03-31 (Q1 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-public-services-1",
@@ -47,6 +47,31 @@
    "id": "bf-2020-public-services-9",
    "query": "Georgia Department of Labor chatbot QnA Maker 2020 million questions answered Georgia Technology Authority news",
    "results": 10
+  },
+  {
+   "id": "bf-2020-public-services-10",
+   "query": "2020 government AI chatbot results",
+   "results": 8
+  },
+  {
+   "id": "bf-2020-public-services-11",
+   "query": "2020 AI court OR expungement OR records clearance results",
+   "results": 8
+  },
+  {
+   "id": "bf-2020-public-services-12",
+   "query": "2020 AI tax fraud detection results government",
+   "results": 8
+  },
+  {
+   "id": "bf-2020-public-services-13",
+   "query": "Illinois IDES virtual agent 2020 unemployment questions",
+   "results": 7
+  },
+  {
+   "id": "bf-2020-public-services-14",
+   "query": "Allegheny Family Screening Tool 2020 screener decisions study",
+   "results": 7
   }
  ],
  "items": [
@@ -136,6 +161,42 @@
    "reason": "A later Georgia Department of Labor AI virtual agent, reported 2023-02-06 with routing accuracy figures; for a later leads sweep.",
    "found_by": [
     "bf-2020-public-services-9"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Route Fifty report on state chatbots and voice assistants during COVID-19 (May 2020)",
+   "url": "https://www.route-fifty.com/management/2020/05/bots-voice-assistants-help-states-manage-covids-downstream-effects/291206",
+   "date": "2020-05-20",
+   "outcome": "entry",
+   "entry_id": "2020-05-20-illinois-ides-ai-virtual-agent",
+   "found_by": [
+    "lead",
+    "bf-2020-public-services-10",
+    "bf-2020-public-services-13"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "A Case for Humans-in-the-Loop: Decisions in the Presence of Erroneous Algorithmic Scores (arXiv)",
+   "url": "https://arxiv.org/abs/2002.08035",
+   "date": "2020-02-19",
+   "outcome": "entry",
+   "entry_id": "2020-02-19-allegheny-screening-tool-human-overrides",
+   "found_by": [
+    "lead",
+    "bf-2020-public-services-14"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "French tax authority pushes for automated controls despite mixed results (AlgorithmWatch)",
+   "url": "https://algorithmwatch.org/en/france-tax-automated-dgfip/",
+   "date": "2020-11-23",
+   "outcome": "entry",
+   "entry_id": "2020-11-23-france-tax-ai-audit-hit-rate",
+   "found_by": [
+    "bf-2020-public-services-12"
    ],
    "category": "public-services"
   }

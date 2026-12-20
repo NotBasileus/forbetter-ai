@@ -1,0 +1,35 @@
+{
+  "id": "2020-05-19-mount-sinai-covid-ct-ai-nature-medicine",
+  "date": "2020-05-19",
+  "added": "2026-12-20",
+  "title": "Peer review confirmed COVID-19 CT and clinical data AI: Mount Sinai",
+  "project": "mount-sinai-covid-ct-ai",
+  "category": "health",
+  "regions": [
+    "China",
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of the preprint result",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The Icahn School of Medicine at Mount Sinai with hospitals across China.",
+  "in_short": "The Mount Sinai COVID-19 detection model was published in Nature Medicine, now reporting higher sensitivity than radiologists on the same test patients.",
+  "impact": "The published study reports 84% sensitivity for the AI against 75% for radiologists on the 279-patient test set, a statistically significant difference, where the preprint described sensitivity as equal to a senior radiologist. It again detected 68% of PCR-positive patients whose scans radiologists read as negative. Per Mount Sinai.",
+  "caveats": "Still a retrospective test on patients admitted in China from 17 January to 3 March 2020. Mount Sinai gives no overall accuracy figure, saying only that it was as accurate as an experienced radiologist.",
+  "in_detail": "The journal version of the May 2020 preprint, published in the 19 May issue of Nature Medicine, with 905 patients (419 positive) from 18 centres in 13 Chinese provinces.",
+  "sources": [
+    {
+      "title": "Mount Sinai First in U.S. to Use Artificial Intelligence to Analyze Coronavirus (COVID-19) Patients (Mount Sinai)",
+      "url": "https://www.mountsinai.org/about/newsroom/2020/mount-sinai-first-in-us-to-use-artificial-intelligence-to-analyze-coronavirus-covid19-patients-pr",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2020-05-07-mount-sinai-covid-ct-ai-preprint"
+}

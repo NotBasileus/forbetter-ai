@@ -1,0 +1,32 @@
+{
+  "id": "2020-10-30-wadhwani-cotton-pest-app",
+  "date": "2020-10-30",
+  "added": "2026-12-20",
+  "title": "Pest-counting phone AI reached 18,500 cotton farmers in India: Wadhwani AI",
+  "project": "wadhwani-cottonace",
+  "category": "food-water",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "research institute"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Yield gain with no stated comparison group",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Wadhwani AI, an Indian research institute.",
+  "in_short": "Cotton farmers in India photograph pests caught in traps, and a phone AI counts them and advises whether to spray; more than 18,500 farmers were using it, and pilot farmers saw higher yields.",
+  "impact": "More than 18,500 farmers in parts of Gujarat, Maharashtra and Telangana were using the app. In a summer experiment, 150 farmers in Maharashtra saw a 25% gain in crop yield. Per TNW, reporting Wadhwani AI.",
+  "caveats": "Reported by the organization that built the app, via TNW. The source does not say what the yield gain was compared with or who measured it, and gives no figure for reduced spraying despite that aim. A later Wadhwani field trial found no significant pooled change in spraying.",
+  "in_detail": "The model identifies and counts bollworms in photos of pheromone traps and sends green, yellow or red advisories. It was compressed from 268 MB to 5 MB to run offline on low-end phones. Both states agreed to expand it for the next cotton season.",
+  "sources": [
+    {
+      "title": "TNW article on Wadhwani AI's cotton pest app (October 2020)",
+      "url": "https://thenextweb.com/news/how-ai-is-helping-indian-cotton-farmers-reduce-pesticide-use",
+      "kind": "independent"
+    }
+  ]
+}

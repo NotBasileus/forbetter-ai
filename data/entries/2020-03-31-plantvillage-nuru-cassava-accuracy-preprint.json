@@ -1,0 +1,33 @@
+{
+  "id": "2020-03-31-plantvillage-nuru-cassava-accuracy-preprint",
+  "date": "2020-03-31",
+  "added": "2026-12-20",
+  "title": "Phone AI diagnosed cassava disease better than extension agents and farmers: Nuru",
+  "project": "plantvillage-nuru",
+  "category": "food-water",
+  "regions": [
+    "Tanzania"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "About 1.5 times extension agents' accuracy, using six leaves",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Penn State's PlantVillage team with the International Institute of Tropical Agriculture (IITA) in Tanzania.",
+  "in_short": "On cassava plants in Tanzania, a phone app that uses AI to spot virus symptoms was about as accurate as cassava experts when it checked six leaves, and more accurate than extension agents and farmers.",
+  "impact": "Using six leaves per plant, Nuru recognised symptoms with 74% to 88% accuracy depending on the condition: similar to cassava experts, 1.5 times as accurate as agricultural extension agents and twice as accurate as farmers. Per the bioRxiv preprint.",
+  "caveats": "A preprint by the team that built the app. Accuracy on a single leaf was much lower. The earliest version confirmed is from 31 March 2020; an earlier version was posted in January 2020. Whether better diagnosis changed harvests was not measured.",
+  "in_detail": "The app runs an object detection model on the phone. Diagnoses of cassava mosaic and brown streak disease symptoms were compared with those of experts, extension agents and farmers on the same plants, with molecular tests as the reference.",
+  "sources": [
+    {
+      "title": "bioRxiv preprint on PlantVillage Nuru accuracy for cassava virus symptoms (version 3)",
+      "url": "https://www.biorxiv.org/content/10.1101/2020.01.26.919449v3.full.pdf+html",
+      "kind": "primary"
+    }
+  ]
+}

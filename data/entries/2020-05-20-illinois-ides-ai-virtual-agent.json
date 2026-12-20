@@ -1,0 +1,33 @@
+{
+  "id": "2020-05-20-illinois-ides-ai-virtual-agent",
+  "date": "2020-05-20",
+  "added": "2026-12-20",
+  "title": "AI chatbot handled 3.2 million unemployment questions in two weeks: Illinois",
+  "project": "illinois-ides-virtual-agent",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Use counts and an accuracy figure with no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Illinois Department of Employment Security with Google Cloud.",
+  "in_short": "As unemployment claims surged early in the pandemic, Illinois launched an AI chatbot that answered millions of questions online, which the state says it got right nine times in ten.",
+  "impact": "The Google virtual agent went live on 16 April 2020 and handled 3.2 million inquiries in its first two weeks with 90% accuracy, then about 140,000 web queries a day. A voice bot followed on 28 April. Per Route Fifty, reporting the department's figures.",
+  "caveats": "Figures come from the state agency. No benefit was measured: the source does not say whether waits, call backlogs or claim times improved, or how accuracy was judged. Claims had risen to 11.5 times the same period in 2019.",
+  "in_detail": "The department added a chatbot to its website and a voice bot to its phone lines during a surge from 40,000 to 50,000 daily page views to as many as 2 million, and from 10,000 to 15,000 calls a day to hundreds of thousands of attempts.",
+  "sources": [
+    {
+      "title": "Route Fifty report on state chatbots and voice assistants during COVID-19 (May 2020)",
+      "url": "https://www.route-fifty.com/management/2020/05/bots-voice-assistants-help-states-manage-covids-downstream-effects/291206",
+      "kind": "independent"
+    }
+  ]
+}

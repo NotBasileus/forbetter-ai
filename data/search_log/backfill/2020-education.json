@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks; then 2020-01-01 to 2020-03-31 (Q1 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-education-1",
@@ -51,6 +51,26 @@
   {
    "id": "bf-2020-education-10",
    "query": "2020 automated essay scoring OR reading assessment AI study accuracy teachers time saved published 2020 school district",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-education-11",
+   "query": "early 2020 AI education study results students",
+   "results": 8
+  },
+  {
+   "id": "bf-2020-education-12",
+   "query": "2020 AI teaching assistant OR automated grading study",
+   "results": 8
+  },
+  {
+   "id": "bf-2020-education-13",
+   "query": "2020 machine learning early warning dropout school results",
+   "results": 8
+  },
+  {
+   "id": "bf-2020-education-14",
+   "query": "REL Mid-Atlantic machine learning early warning system predict students at risk prior performance 2021",
    "results": 10
   }
  ],
@@ -108,6 +128,18 @@
    "entry_id": "2020-06-10-georgia-state-pounce-nudging-rct",
    "found_by": [
     "lead"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Identifying students at risk using prior performance versus a machine learning algorithm (REL Mid-Atlantic)",
+   "url": "https://ies.ed.gov/use-work/resource-library/report/descriptive-study/identifying-students-risk-using-prior-performance-versus-machine-learning-algorithm",
+   "date": "2021-09",
+   "outcome": "lead",
+   "reason": "Independent 2021 comparison of a machine-learning risk flag with prior performance; for the 2021 lead sweep.",
+   "found_by": [
+    "bf-2020-education-13",
+    "bf-2020-education-14"
    ],
    "category": "education"
   }

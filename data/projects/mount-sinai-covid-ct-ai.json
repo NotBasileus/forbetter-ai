@@ -1,0 +1,6 @@
+{
+  "id": "mount-sinai-covid-ct-ai",
+  "name": "Mount Sinai COVID-19 CT and clinical data AI",
+  "description": "A Mount Sinai deep learning model that combines chest CT scans with symptoms, age, blood tests and exposure history to detect COVID-19.",
+  "status": "active"
+}

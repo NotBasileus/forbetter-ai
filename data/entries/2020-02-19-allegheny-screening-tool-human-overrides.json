@@ -1,0 +1,33 @@
+{
+  "id": "2020-02-19-allegheny-screening-tool-human-overrides",
+  "date": "2020-02-19",
+  "added": "2026-12-20",
+  "title": "Child abuse hotline screeners shifted to higher-risk cases with risk tool: Allegheny",
+  "project": "allegheny-family-screening-tool",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Better targeting of the same screen-in rate; child outcomes not measured",
+  "evidence": "independent",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Carnegie Mellon University researchers, studying Allegheny County's hotline data.",
+  "in_short": "After Allegheny County began using a risk score for child maltreatment calls, screeners investigated about the same share of calls but more of the highest-risk ones, and they often overrode scores that were wrong.",
+  "impact": "The overall screen-in rate stayed about 45% before and after the tool, while screen-in of cases the tool assessed as mandatory rose from 58% to 71%. Cases accepted for services rose from 18% to 21%. When a software error showed scores that understated risk, screeners still screened in almost 60% of affected mid-range cases, against about 30% of others. Per the CHI 2020 paper.",
+  "caveats": "A before-and-after comparison on county data from August 2016 to December 2017, with no comparison county. It measures screening decisions, not whether children were safer. The study found no meaningful racial or poverty-based disparity in screen-in of mandatory cases.",
+  "in_detail": "An observational study of call-screening decisions around deployment of the Allegheny Family Screening Tool, which gives a 1 to 20 risk score and marks scores of 18 or more as mandatory screen-ins needing supervisor approval to screen out. A glitch that displayed wrong scores let the authors test whether screeners followed the algorithm or used other information.",
+  "sources": [
+    {
+      "title": "A Case for Humans-in-the-Loop: Decisions in the Presence of Erroneous Algorithmic Scores (arXiv)",
+      "url": "https://arxiv.org/abs/2002.08035",
+      "kind": "primary"
+    }
+  ]
+}

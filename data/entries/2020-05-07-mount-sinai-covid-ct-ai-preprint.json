@@ -1,0 +1,34 @@
+{
+  "id": "2020-05-07-mount-sinai-covid-ct-ai-preprint",
+  "date": "2020-05-07",
+  "added": "2026-12-20",
+  "title": "CT and clinical data AI matched a senior radiologist on COVID-19: Mount Sinai",
+  "project": "mount-sinai-covid-ct-ai",
+  "category": "health",
+  "regions": [
+    "China",
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Sensitivity equal to a senior radiologist; no efficiency figure",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The Icahn School of Medicine at Mount Sinai with hospitals across China.",
+  "in_short": "On past patients from China, an AI that reads chest CT scans together with symptoms and blood tests picked out COVID-19 as well as a senior chest radiologist, and caught some cases with normal-looking scans.",
+  "impact": "In a test set of 279 patients, the system had an AUC of 0.92 and sensitivity equal to a senior thoracic radiologist. Among 25 PCR-positive patients with normal CT scans, it identified 17 (68%), all of whom radiologists had read as negative. Per the medRxiv preprint.",
+  "caveats": "A preprint by the team that built the model, tested on past cases from hospitals in China admitted in early 2020. The earliest version confirmed is from 7 May 2020; an earlier version was probably posted in April. The normal-scan cases are a small subgroup.",
+  "in_detail": "The model combines a CT image network with clinical data (symptoms, age, blood work and exposure history), trained on 626 of 905 PCR-tested patients from 18 centres in 13 provinces and tested on the remaining 279.",
+  "sources": [
+    {
+      "title": "Artificial intelligence-enabled rapid diagnosis of COVID-19 patients (medRxiv)",
+      "url": "https://medrxiv.org/content/10.1101/2020.04.12.20062661v2.full.pdf+html",
+      "kind": "primary"
+    }
+  ]
+}

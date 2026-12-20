@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks; then 2020-01-01 to 2020-03-31 (Q1 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-weather-1",
@@ -47,6 +47,21 @@
    "id": "bf-2020-weather-9",
    "query": "2020 machine learning hail OR tornado OR tropical cyclone OR rainfall forecast study April May June 2020 results better than operational",
    "results": 10
+  },
+  {
+   "id": "bf-2020-weather-10",
+   "query": "early 2020 AI weather forecast result",
+   "results": 8
+  },
+  {
+   "id": "bf-2020-weather-11",
+   "query": "2020 machine learning lightning OR fog forecast",
+   "results": 8
+  },
+  {
+   "id": "bf-2020-weather-12",
+   "query": "2020 deep learning downscaling climate forecast",
+   "results": 8
   }
  ],
  "items": [
@@ -138,6 +153,18 @@
    "reason": "No figures; says only that the network significantly improved on updraft helicity forecasts.",
    "found_by": [
     "bf-2020-weather-9"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Google Research nowcasting and MetNet posts",
+   "url": "https://research.google/blog/using-machine-learning-to-nowcast-precipitation-in-high-resolution/",
+   "date": "2020-01-13",
+   "outcome": "skipped",
+   "reason": "Rechecked: benchmark claims against unnamed or operational baselines without figures we could confirm.",
+   "found_by": [
+    "lead",
+    "bf-2020-weather-10"
    ],
    "category": "weather"
   }

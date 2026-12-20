@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-food-water-1",
@@ -16,6 +16,21 @@
   {
    "id": "bf-2020-food-water-3",
    "query": "Jimenez Cock Global Food Security maize Córdoba Colombia machine learning yields 3.5 to 6 tons FENALCE CIAT",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-food-water-4",
+   "query": "2020 AI agriculture smallholder farmers app results yield OR income measured study July August September 2020 India OR Africa",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-food-water-5",
+   "query": "2020 AI water utility OR irrigation OR fisheries OR food bank machine learning results saved water percent July 2020 pilot",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-food-water-6",
+   "query": "2020 AI locust OR pest OR crop monitoring satellite results FAO OR farmers measured 2020 machine learning food security",
    "results": 10
   }
  ],
@@ -40,6 +55,39 @@
    "reason": "No measured result: no detection rate or leaks found, only that it runs at one utility.",
    "found_by": [
     "bf-2020-food-water-2"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Microsoft and ICRISAT AI sowing app (Microsoft News India)",
+   "url": "https://news.microsoft.com/en-in/features/ai-agriculture-icrisat-upl-india/",
+   "date": "2017-11-07",
+   "outcome": "lead",
+   "reason": "Article dated 2017-11-07 reports a 2016 sowing pilot and 2017 expansion with yield gains; for the 2017 backfill, check the earliest public date.",
+   "found_by": [
+    "bf-2020-food-water-4"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Nob Hill Water Association saves water and costs with VODA.ai machine learning (PR Newswire)",
+   "url": "https://prnewswire.com/news-releases/nob-hill-water-association-saves-water-and-costs-with-vodaais-machine-learning-301078136.html",
+   "date": "2020-06-17",
+   "outcome": "skipped",
+   "reason": "No measured result; the accuracy comparison is an unsourced claim.",
+   "found_by": [
+    "bf-2020-food-water-5"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Utility upgrades water infrastructure with machine learning (Esri ArcNews)",
+   "url": "https://www.esri.com/about/newsroom/arcnews/utility-upgrades-water-infrastructure-with-machine-learning",
+   "date": "2020-11-03",
+   "outcome": "skipped",
+   "reason": "Same Nob Hill deployment; no measured result.",
+   "found_by": [
+    "bf-2020-food-water-5"
    ],
    "category": "food-water"
   }

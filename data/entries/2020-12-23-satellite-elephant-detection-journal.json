@@ -1,0 +1,33 @@
+{
+  "id": "2020-12-23-satellite-elephant-detection-journal",
+  "date": "2020-12-23",
+  "added": "2026-12-20",
+  "title": "Peer review confirmed mixed satellite elephant counts against people: Oxford",
+  "project": "oxford-satellite-elephant-counting",
+  "category": "nature",
+  "regions": [
+    "Africa"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of the preprint figures",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "The University of Oxford, the University of Bath and the University of Twente.",
+  "in_short": "The satellite elephant-spotting model passed peer review with the preprint's figures unchanged: about as good as people in varied landscapes, worse on open ground.",
+  "impact": "The published abstract gives the same F2 scores as the preprint: 0.78 against 0.77 for human labellers in heterogeneous areas, and 0.73 against 0.80 in homogeneous areas. Per Remote Sensing in Ecology and Conservation, as listed on Oxford's research archive.",
+  "caveats": "Still tested on a small set of satellite images rather than used in a survey. Accepted on 4 December 2020.",
+  "in_detail": "The journal version of the September 2020 preprint, published online in Remote Sensing in Ecology and Conservation. It compares a convolutional neural network with several human annotators using the F2 score.",
+  "sources": [
+    {
+      "title": "Using very high resolution satellite imagery and deep learning to detect and count African elephants (Oxford University Research Archive)",
+      "url": "https://ora.ox.ac.uk/objects/uuid:76b6144f-7008-4244-886f-0e3a7a8afda2",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2020-09-10-satellite-elephant-detection-preprint"
+}

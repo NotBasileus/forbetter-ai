@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2020-health-1",
@@ -21,6 +21,36 @@
   {
    "id": "bf-2020-health-4",
    "query": "FDA clearance OR CE mark AI 2020 fourth quarter study results radiology OR pathology OR stroke clinicians faster accuracy October 2020",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-5",
+   "query": "July 2020 OR August 2020 AI COVID-19 diagnosis OR triage hospital deployed results study accuracy clinicians",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-6",
+   "query": "September 2020 FDA clearance AI device study results sensitivity OR randomized trial AI 2020 published results",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-7",
+   "query": "2020 Nature Medicine OR Lancet Digital Health AI study August September 2020 results outperformed radiologists OR pathologists",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-8",
+   "query": "Soltan Kouchaki Clifton medRxiv 2020 \"artificial intelligence driven assessment of routinely collected healthcare data\" COVID-19 screening emergency department",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-9",
+   "query": "McKinney Google \"International evaluation of an AI system for breast cancer screening\" Nature published January 1 2020 reduction false positives false negatives",
+   "results": 10
+  },
+  {
+   "id": "bf-2020-health-10",
+   "query": "Potash Ghani JAMA Network Open 2020 validation machine learning model predict childhood lead poisoning Chicago",
    "results": 10
   }
  ],
@@ -67,6 +97,53 @@
    "reason": "Clearance notice; snippet shows no reported result. Not opened.",
    "found_by": [
     "bf-2020-health-4"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Validation of a Machine Learning Model to Predict Childhood Lead Poisoning (JAMA Network Open)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7495240",
+   "date": "2020-09-16",
+   "outcome": "entry",
+   "entry_id": "2020-09-16-chicago-lead-poisoning-model-validation",
+   "found_by": [
+    "lead",
+    "bf-2020-health-10"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Artificial intelligence driven assessment of routinely collected healthcare data is an effective screening test for COVID-19 (medRxiv)",
+   "url": "https://www.medrxiv.org/content/10.1101/2020.07.07.20148361.full.pdf",
+   "date": "2020-07-08",
+   "outcome": "entry",
+   "entry_id": "2020-07-08-oxford-ai-covid-triage-preprint",
+   "found_by": [
+    "bf-2020-health-5",
+    "bf-2020-health-8"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Rapid triage for COVID-19 using routine clinical data for patients attending hospital (The Lancet Digital Health)",
+   "url": "https://eng.ox.ac.uk/media/7491/2020_ldh_as.pdf",
+   "date": "2020-12-11",
+   "outcome": "entry",
+   "entry_id": "2020-12-11-oxford-ai-covid-triage-lancet",
+   "found_by": [
+    "bf-2020-health-5"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "International evaluation of an AI system for breast cancer screening (Google DeepMind)",
+   "url": "https://deepmind.google/blog/international-evaluation-of-an-ai-system-for-breast-cancer-screening/",
+   "date": "2020-01-01",
+   "outcome": "lead",
+   "reason": "Nature paper dated 1 January 2020; for the Q1 2020 window.",
+   "found_by": [
+    "bf-2020-health-7",
+    "bf-2020-health-9"
    ],
    "category": "health"
   }

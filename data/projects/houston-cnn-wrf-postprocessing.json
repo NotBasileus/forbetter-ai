@@ -1,0 +1,6 @@
+{
+  "id": "houston-cnn-wrf-postprocessing",
+  "name": "University of Houston CNN forecast correction",
+  "description": "A University of Houston deep learning model that corrects the output of the WRF weather model.",
+  "status": "active"
+}

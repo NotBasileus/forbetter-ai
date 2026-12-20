@@ -1,0 +1,33 @@
+{
+  "id": "2020-07-08-oxford-ai-covid-triage-preprint",
+  "date": "2020-07-08",
+  "added": "2026-12-20",
+  "title": "AI screened hospital arrivals for COVID-19 from routine first-hour data: Oxford",
+  "project": "oxford-curial-covid-triage",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy against PCR only; no comparison with existing triage",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The University of Oxford and Oxford University Hospitals NHS Foundation Trust.",
+  "in_short": "Run in the background on real hospital patients, an AI model used routine clinical data from the first hour of a visit to rule out COVID-19, agreeing with later lab results in most cases.",
+  "impact": "In prospective validation from 20 April to 6 May 2020, the emergency department model was 92.3% accurate on 3,326 patients, with a negative predictive value of 97.6%, and the admissions model was 92.5% accurate on 1,715 patients, with 97.7%. Positive predictive values were 46.7% and 40.0%. Per the medRxiv preprint.",
+  "caveats": "A preprint by the team that built the models, at one hospital group; the authors say it should not guide practice. Checked against PCR results, not against clinical triage, so no gain over existing practice is measured. Fewer than half of positive flags were confirmed. The models ran on data, not in patient care.",
+  "in_detail": "Models were trained on retrospective Oxford hospital records, using data typically available within the first hour of presentation. They were set to 80% sensitivity on held-out data, then validated prospectively on emergency department attendances and admissions. The authors note PCR can take up to 48 hours for operational reasons.",
+  "sources": [
+    {
+      "title": "Artificial intelligence driven assessment of routinely collected healthcare data is an effective screening test for COVID-19 in patients presenting to hospital (medRxiv)",
+      "url": "https://www.medrxiv.org/content/10.1101/2020.07.07.20148361.full.pdf",
+      "kind": "primary"
+    }
+  ]
+}

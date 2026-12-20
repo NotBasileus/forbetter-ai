@@ -1,0 +1,40 @@
+{
+  "id": "2020-07-22-gfw-north-korea-dark-fleets",
+  "date": "2020-07-22",
+  "added": "2026-12-20",
+  "title": "Satellite AI found hundreds of untracked boats off North Korea: Global Fishing Watch",
+  "project": "gfw-north-korea-dark-fleets",
+  "category": "nature",
+  "regions": [
+    "North Korea",
+    "Russia"
+  ],
+  "org_types": [
+    "nonprofit",
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Counts of vessels found, with nothing to compare against",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Global Fishing Watch with the Korea Maritime Institute, UC Santa Cruz and the University of Wollongong.",
+  "in_short": "By combining several kinds of satellite data with machine learning, researchers found hundreds of Chinese-origin fishing boats likely breaking UN sanctions in North Korean waters, where the fleets had gone unseen.",
+  "impact": "The study found more than 900 Chinese-origin vessels in 2017 and 700 in 2018 that likely fished North Korean waters in breach of UN sanctions, and about 3,000 North Korean vessels fishing in Russian waters in 2018. Per Global Fishing Watch, on the Science Advances paper, with figures also reported by Mongabay.",
+  "caveats": "A research study on past satellite data, not an enforcement program, and no enforcement action is reported. The catch of over 160,000 tonnes of squid is an estimate. The sources do not say how much of the detection rests on machine learning rather than other satellite methods.",
+  "in_detail": "The team combined vessel tracking beacons (AIS), synthetic aperture radar, night-time VIIRS imagery and high-resolution optical images; Mongabay shows a neural network classifier picking out pair trawlers in satellite images. The study covered 2017 and 2018, after late-2017 UN Security Council sanctions barred fishing in North Korean waters.",
+  "sources": [
+    {
+      "title": "Report Exposes Rampant Illegal Fishing in North Korean Waters (Global Fishing Watch)",
+      "url": "https://globalfishingwatch.org/press-release/illegal-fishing-north-korea/",
+      "kind": "primary"
+    },
+    {
+      "title": "Study: Chinese dark fleets illegally defying sanctions by fishing in North Korean waters (Mongabay)",
+      "url": "https://news.mongabay.com/2020/07/study-chinese-dark-fleets-illegally-defying-sanctions-by-fishing-in-north-korean-waters/",
+      "kind": "independent"
+    }
+  ]
+}

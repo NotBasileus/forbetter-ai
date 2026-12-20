@@ -2,7 +2,7 @@
   "id": "2021-01-11-deephealth-mammography-reader-study",
   "date": "2021-01-11",
   "added": "2026-12-20",
-  "title": "Deep learning beat five breast radiologists on past mammograms: DeepHealth",
+  "title": "Peer review confirms deep learning beat five breast radiologists: DeepHealth",
   "project": "deephealth-breast-screening",
   "category": "health",
   "regions": [
@@ -15,15 +15,15 @@
     "hospital"
   ],
   "maturity": "early",
-  "significance": "moderate",
-  "significance_reason": "Sensitivity 14.2 points higher than radiologists at matched specificity",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
   "evidence": "peer-reviewed",
   "method": "controlled",
   "outcome": "advance",
   "who": "DeepHealth, a RadNet company, with UMass Memorial Medical Center, which provided the reader-study exams.",
-  "in_short": "In a test on past breast screening scans, a deep learning model found more cancers than five specialist radiologists, and also flagged cancers on scans from one to two years before they were diagnosed.",
+  "in_short": "The DeepHealth mammography model first shown in a 2019 preprint passed peer review in Nature Medicine. On past screening scans it found more cancers than five specialist radiologists, including cancers on scans from one to two years before diagnosis.",
   "impact": "In a reader study on 405 screening mammograms from a Massachusetts site, the model improved sensitivity by 14.2 percentage points at the radiologists' average specificity, and specificity by 24.0 points at their average sensitivity. On exams 12 to 24 months before diagnosis, read as negative at the time, sensitivity rose 17.5 points and specificity 16.2 points. Standalone AUCs ranged from 0.927 to 0.971 across UK, US and Chinese test sets. On the Nature Medicine paper (PMC).",
-  "caveats": "Past exams in a reader study, not live screening; enriched with cancers. Most authors work for DeepHealth or its parent RadNet, though the paper is peer reviewed. The result first appeared as an arXiv preprint on 2019-12-23, before the site's 2020 start, so the entry is dated to the journal version; the preprint gave a 14% average sensitivity gain.",
+  "caveats": "Past exams in a reader study, not live screening; enriched with cancers. Most authors work for DeepHealth or its parent RadNet, though the paper is peer reviewed. The December 2019 preprint gave a 14% average sensitivity gain; the paper reports 14.2 points at matched specificity.",
   "in_detail": "The model was trained on public and private mammography and tomosynthesis datasets using an annotation-efficient approach, then compared with five fellowship-trained breast radiologists on exams from a site not used in training. It was also tested on a UK public dataset, a US site and diagnostic exams from a Chinese hospital.",
   "sources": [
     {
@@ -35,6 +35,13 @@
       "title": "Mammography expert finds deep learning artificial intelligence may improve cancer detection (UMass Chan)",
       "url": "https://www.umassmed.edu/news/news-archives/2021/01/mammography-expert-finds-deep-learning-artificial-intelligence-may-improve-cancer-detection/",
       "kind": "primary"
+    }
+  ],
+  "updates": "2019-12-23-deephealth-mammography-preprint",
+  "corrections": [
+    {
+      "date": "2026-12-20",
+      "note": "Re-rated from moderate to minor as a peer-reviewed confirmation, and retitled, after the site's start moved to June 2017 and the December 2019 preprint was added as its own entry."
     }
   ]
 }

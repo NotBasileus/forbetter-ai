@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2019-food-water-1",
+   "query": "late 2019 AI agriculture farmers yields OR crop disease app results",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-food-water-2",
+   "query": "2019 machine learning water utility leak OR lead pipes OR water quality results",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-food-water-3",
+   "query": "November 2019 AI irrigation OR fisheries OR food security results smallholder",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "New AI app predicts climate change stress for farmers in Africa (Penn State)",
+   "url": "https://science.psu.edu/news/new-ai-app-predicts-climate-change-stress-farmers-in-africa",
+   "date": "2019-09-23",
+   "outcome": "skipped",
+   "reason": "No figures for the new crop productivity predictions; the diagnosis claim is a bare comparison already covered by the Nuru entries.",
+   "found_by": [
+    "bf-2019-food-water-1"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "CIAT machine-learning guidance raises Colombian maize yields (ScienceDaily)",
+   "url": "https://www.sciencedaily.com/releases/2019/10/191015164654.htm",
+   "date": "2019-09",
+   "outcome": "lead",
+   "reason": "The paper appeared in September 2019, so it belongs to the Q3 2019 window.",
+   "found_by": [
+    "lead"
+   ],
+   "category": "food-water"
+  }
+ ]
+}

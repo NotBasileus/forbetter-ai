@@ -1,0 +1,35 @@
+{
+  "id": "2019-10-18-stop-tb-three-xray-ai-tb-evaluation",
+  "date": "2019-10-18",
+  "added": "2026-12-20",
+  "title": "Three chest X-ray AI tools matched or beat radiologists at spotting TB: Stop TB",
+  "project": "stop-tb-chest-xray-ai-evaluations",
+  "category": "health",
+  "regions": [
+    "Nepal",
+    "Cameroon"
+  ],
+  "org_types": [
+    "intergovernmental",
+    "hospital",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Higher specificity than radiologists, but the abstract gives no figures",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The Stop TB Partnership with TB laboratories and hospitals in Cameroon, the International Organization for Migration in Nepal, and Brown University.",
+  "in_short": "On past chest X-rays from Nepal and Cameroon, three AI tools spotted tuberculosis about as well as or better than radiologists, which could let clinics save scarce lab tests for people most likely to have TB.",
+  "impact": "Across 1,196 adult outpatients, the area under the curve was 0.94 for Lunit INSIGHT and qXR and 0.92 for CAD4TB, against a lab test (Xpert MTB/RIF) as reference. At the radiologists' sensitivity, all but one tool had significantly higher specificity. The authors estimate AI triage could cut Xpert tests needed by 66% at 95% sensitivity. Per the Scientific Reports paper.",
+  "caveats": "A retrospective study on past images at two sites, not a test in clinics. The 66% fewer lab tests is an estimate, not a measured saving, and is not rated. A single cutoff score performed differently at each site, so each site may need its own setting. The abstract does not give the radiologists' specificity figures.",
+  "in_detail": "A retrospective diagnostic accuracy study of CAD4TB v6, qXR v2 and Lunit INSIGHT CXR v4.7.2 on 515 outpatients in Nepal and 681 in Cameroon, all with Xpert MTB/RIF as the reference standard. Specificity was compared with radiologists' reads at matched sensitivity, and the share of confirmatory tests avoidable at 95% sensitivity was modeled.",
+  "sources": [
+    {
+      "title": "Using artificial intelligence to read chest radiographs for tuberculosis detection: a multi-site evaluation of the diagnostic accuracy of three deep learning systems (Scientific Reports)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6802077",
+      "kind": "primary"
+    }
+  ]
+}

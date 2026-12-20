@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2019-safety-1",
+   "query": "late 2019 AI road safety OR crash prediction OR fire department results",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-safety-2",
+   "query": "2019 machine learning child abuse OR online exploitation OR phishing detection results deployed",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-safety-3",
+   "query": "2019 AI fraud OR scam detection bank OR telecom results reported losses prevented",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "Rethinking the detection of child sexual abuse imagery on the Internet (Google Research)",
+   "url": "https://research.google/pubs/rethinking-the-detection-of-child-sexual-abuse-imagery-on-the-internet/",
+   "date": "2019-05",
+   "outcome": "lead",
+   "reason": "A 2019 conference paper; check in the Q2 2019 window.",
+   "found_by": [
+    "bf-2019-safety-2"
+   ],
+   "category": "safety"
+  }
+ ]
+}

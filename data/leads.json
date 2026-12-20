@@ -546,13 +546,6 @@
     "why": "Seen in passing; not opened. Need journal, date, setting and accuracy against the reference standard. (Found 2026-12-20.)"
   },
   {
-    "title": "Using AI to read chest radiographs for TB detection: multi-site evaluation of three deep learning systems (PMC6802077)",
-    "date": "",
-    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6802077/",
-    "category": "health",
-    "why": "Seen in passing; not opened. Likely Scientific Reports 2019; need date, systems tested and accuracy figures. (Found 2026-12-20.)"
-  },
-  {
     "title": "Can AI accurately detect TB from chest X-rays? An evaluation of five AI products for TB screening and triaging (arXiv 2006.05509)",
     "date": "",
     "url": "https://arxiv.org/pdf/2006.05509",
@@ -2374,7 +2367,7 @@
   },
   {
     "title": "CIAT machine-learning guidance raises Colombian maize yields",
-    "date": "2019-10-15",
+    "date": "2019-09",
     "url": "https://www.sciencedaily.com/releases/2019/10/191015164654.htm",
     "category": "food-water",
     "why": "Global Food Security study with CIAT and FENALCE; ScienceDaily dates it 2019-10-15. Take up in the 2019 backfill; confirm figures on the paper or release."
@@ -2399,13 +2392,6 @@
     "url": "https://news.microsoft.com/en-in/features/ai-agriculture-icrisat-upl-india/",
     "category": "food-water",
     "why": "Read: 2016 pilot with 175 Andhra Pradesh farmers averaged 30% higher yield; 2017 expansion to over 3,000 farmers with 10% to 30% gains. For the 2017 backfill; check whether the 2016 pilot result was first public before June 2017."
-  },
-  {
-    "title": "Hindsight Analysis of the Chicago Food Inspection Forecasting Model (arXiv)",
-    "date": null,
-    "url": "https://arxiv.org/abs/1910.04906",
-    "category": "cities",
-    "why": "Outside evaluation of Chicago's food inspection model, from October 2019; for the 2019 backfill. Not opened yet."
   },
   {
     "title": "Machine learning for early detection of sepsis: an internal and temporal validation study (JAMIA Open, Duke)",
@@ -2443,24 +2429,52 @@
     "why": "2019 Nature Medicine lung CT screening study. For the 2019 backfill."
   },
   {
-    "title": "New satellite system can map tropical forest carbon emissions (ASU)",
-    "date": "2019-12-02",
-    "url": "https://news.asu.edu/20191202-first-operational-mapping-system-high-resolution-tropical-forest-carbon-emissions-created",
-    "category": "climate",
-    "why": "Peru forest carbon mapping with machine learning, Scientific Reports. For the 2019 backfill."
-  },
-  {
-    "title": "Traffic moves at speed of technology (Carnegie Mellon University)",
-    "date": "2019-10",
-    "url": "https://www.cmu.edu/news/stories/archives/2019/october/traffic-moves-at-speed-of-technology.html",
-    "category": "cities",
-    "why": "Surtrac account from 2019. Check for measured travel-time figures. For the 2019 backfill."
-  },
-  {
     "title": "Identifying students at risk using prior performance versus a machine learning algorithm (REL Mid-Atlantic)",
     "date": "2021-09",
     "url": "https://ies.ed.gov/use-work/resource-library/report/descriptive-study/identifying-students-risk-using-prior-performance-versus-machine-learning-algorithm",
     "category": "education",
     "why": "Independent comparison of a machine-learning risk flag with prior performance. Dated 2021; check whether it is already covered."
+  },
+  {
+    "title": "Real-time Continuous Transcription with Live Transcribe (Google Research)",
+    "date": "2019-02",
+    "url": "https://research.google/blog/real-time-continuous-transcription-with-live-transcribe/",
+    "category": "accessibility",
+    "why": "Live Transcribe launch; check for measured results in the Q1 2019 window."
+  },
+  {
+    "title": "AI can help us predict the size of the next forest wildfire (UC Irvine)",
+    "date": "2019-09-26",
+    "url": "https://ess.uci.edu/news/894",
+    "category": "weather",
+    "why": "Wildfire size prediction, PNAS; for the Q3 2019 window."
+  },
+  {
+    "title": "Tracking our progress on flood forecasting (Google)",
+    "date": "2019-09-19",
+    "url": "https://blog.google/technology/ai/tracking-our-progress-on-flood-forecasting/",
+    "category": "weather",
+    "why": "800,000 alerts and accuracy figures for the 2019 monsoon; for the Q3 2019 window. Would be the earlier entry for the 2020-09-01 Flood Hub expansion."
+  },
+  {
+    "title": "One neuron is more informative than a deep neural network for aftershock pattern forecasting (arXiv)",
+    "date": "2019-04",
+    "url": "https://arxiv.org/abs/1904.01983",
+    "category": "weather",
+    "why": "Challenge to a deep learning aftershock model, later in Nature; for the Q2 2019 window."
+  },
+  {
+    "title": "USAGov uses human-centered design to roll out AI chatbot (data.gov)",
+    "date": "2019-06-07",
+    "url": "https://strategy.data.gov/proof-points/2019/06/07/usagov-uses-human-centered-design-to-roll-out-ai-chatbot/",
+    "category": "public-services",
+    "why": "For the Q2 2019 window."
+  },
+  {
+    "title": "Rethinking the detection of child sexual abuse imagery on the Internet (Google Research)",
+    "date": "2019-05",
+    "url": "https://research.google/pubs/rethinking-the-detection-of-child-sexual-abuse-imagery-on-the-internet/",
+    "category": "safety",
+    "why": "2019 conference paper; for the Q2 2019 window."
   }
 ]

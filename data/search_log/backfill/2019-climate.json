@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2019-climate-1",
+   "query": "October November 2019 AI satellite methane OR deforestation OR emissions detection results",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-climate-2",
+   "query": "2019 machine learning cut industrial emissions OR air pollution measured result",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-climate-3",
+   "query": "Csillik Asner Peru forest carbon machine learning 2019",
+   "results": 10
+  }
+ ],
+ "items": [
+  {
+   "title": "New satellite system can map tropical forest carbon emissions (ASU News)",
+   "url": "https://news.asu.edu/20191202-first-operational-mapping-system-high-resolution-tropical-forest-carbon-emissions-created",
+   "date": "2019-11-28",
+   "outcome": "entry",
+   "entry_id": "2019-11-28-asu-peru-forest-carbon-map",
+   "found_by": [
+    "lead",
+    "bf-2019-climate-3"
+   ],
+   "category": "climate"
+  }
+ ]
+}

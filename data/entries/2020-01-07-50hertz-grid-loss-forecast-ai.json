@@ -1,0 +1,32 @@
+{
+  "id": "2020-01-07-50hertz-grid-loss-forecast-ai",
+  "date": "2020-01-07",
+  "added": "2026-12-20",
+  "title": "Neural network forecasts German grid losses about 7% more accurately: 50Hertz",
+  "project": "50hertz-grid-loss-forecasting",
+  "category": "energy",
+  "regions": [
+    "Germany"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "About 7% more accurate than the old forecasting method",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "50Hertz, the transmission system operator for northern and eastern Germany.",
+  "in_short": "A German grid operator switched to a neural network to forecast how much power its lines will lose each day, after a trial found it about 7% more accurate than its old method.",
+  "impact": "In a trial from the end of June 2019, the prototype forecast next-day grid losses about 7% more accurately than the old method of matching similar past days. It went into full operation on 9 December 2019. 50Hertz aims to cut the cost of buying energy to cover losses by up to 1%; that is a target, not a measured saving. Per T&D World.",
+  "caveats": "The operator is the only source, and the article gives no absolute error figures or test period length. No cost saving had been measured. Better loss forecasts lower purchasing costs; they do not reduce the losses themselves.",
+  "in_detail": "An artificial neural network predicts losses for each 15-minute interval of the next day from wind and solar feed-in, wind and sun strength, and temperatures at 70 locations. The old method used analogue days. In 2018 the grid lost 2.5 TWh of the 117 TWh it carried, and covering losses cost 70 million euros.",
+  "sources": [
+    {
+      "title": "Transmission system operator uses artificial intelligence to reduce costs (T&D World)",
+      "url": "https://tdworld.com/test-and-measurement/article/21119870/transmission-system-operator-uses-artificial-intelligence-to-reduce-costs",
+      "kind": "primary"
+    }
+  ]
+}

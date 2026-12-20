@@ -1,0 +1,33 @@
+{
+  "id": "2019-10-29-nyu-postop-icu-triage-pilot",
+  "date": "2019-10-29",
+  "added": "2026-12-20",
+  "title": "Model sorted surgery patients for intensive care more accurately than doctors: NYU",
+  "project": "nyu-postop-icu-triage-ml",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "82% correct triage against 70% for the best clinician group",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at NYU Langone in New York, presenting at the American College of Surgeons Clinical Congress.",
+  "in_short": "In a small pilot, a machine learning model chose the right level of care after surgery for more patients than surgeons, intensive care doctors or anaesthetists did, mainly by sending fewer patients to intensive care who did not need it.",
+  "impact": "Of 50 postoperative patients, the model triaged 41 (82%) correctly, against 70% for surgeons, 64% for intensivists and 58% for anaesthesiologists. Its overtriage was 6% against 20% to 40% for clinicians, while undertriage was 12% against 10% for surgeons. Per the American College of Surgeons release.",
+  "caveats": "A pilot of 50 patients at one hospital, presented at a conference and not peer reviewed; no significance tests are reported. The model did not guide care: its calls were compared with clinicians' answers on the same patients. It sent slightly more patients who needed intensive care to lower levels than surgeons did.",
+  "in_detail": "A random forest using 87 clinical variables was scored against 15 criteria for needing ICU care, such as reintubation, pressor use or return to theatre. Clinicians recorded their triage choice prospectively on a questionnaire. The model's positive predictive value was 50% and negative predictive value 86%.",
+  "sources": [
+    {
+      "title": "American College of Surgeons release on machine learning triage of postoperative patients (EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/708070",
+      "kind": "primary"
+    }
+  ]
+}

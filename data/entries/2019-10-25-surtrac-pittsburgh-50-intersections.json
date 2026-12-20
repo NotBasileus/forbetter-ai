@@ -1,0 +1,33 @@
+{
+  "id": "2019-10-25-surtrac-pittsburgh-50-intersections",
+  "date": "2019-10-25",
+  "added": "2026-12-20",
+  "title": "Smart signals at about 50 Pittsburgh intersections cut travel time 25%: Surtrac",
+  "project": "surtrac",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "25% shorter average travel time; under the efficiency threshold",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Carnegie Mellon University, which developed Surtrac, and Rapid Flow Technologies, which licenses it.",
+  "in_short": "Traffic lights that plan their own timing from the traffic they see were running at about 50 Pittsburgh intersections, where the university says average travel time fell by a quarter.",
+  "impact": "Carnegie Mellon says Surtrac cut average travel time by 25% and that cars idle up to 40% less. It ran at about 50 Pittsburgh intersections, which the article puts at 15% of the city's total, and was commercially deployed in four other cities. Per the university's own news article.",
+  "caveats": "The university that built it reports the figures and does not say when, where or how they were measured, or against what. The 40% idling figure is a best case and is not rated. Emissions cuts are claimed without a figure.",
+  "in_detail": "Surtrac treats each intersection as an agent that senses approaching vehicles, plans signal timing for the traffic it expects, and shares those plans with neighboring signals. It began at nine intersections in East Liberty in 2012; the city planned 150 more starting in late 2020.",
+  "sources": [
+    {
+      "title": "Traffic moves at speed of technology (Carnegie Mellon University News)",
+      "url": "https://www.cmu.edu/news/stories/archives/2019/october/traffic-moves-at-speed-of-technology.html",
+      "kind": "primary"
+    }
+  ]
+}

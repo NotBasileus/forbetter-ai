@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-20",
+ "model": "claude-opus-5-5",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks",
+ "searches": [
+  {
+   "id": "bf-2019-cities-1",
+   "query": "late 2019 AI traffic signals OR transit city results reduced delays",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-cities-2",
+   "query": "2019 machine learning building energy OR potholes OR road maintenance city results",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-cities-3",
+   "query": "November 2019 AI public transit OR parking OR ride-share city pilot results reduced",
+   "results": 19
+  }
+ ],
+ "items": [
+  {
+   "title": "Arlington concludes successful pilot program with Drive.ai (City of Arlington)",
+   "url": "https://arlingtontx.gov/news/my_arlington_t_x/news_stories/successful_pilot_program_concludes",
+   "date": "2019-05-23",
+   "outcome": "skipped",
+   "reason": "The page reports riders and trips for a driverless shuttle but never says what AI did; May 2019 in any case.",
+   "found_by": [
+    "bf-2019-cities-3"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Traffic moves at speed of technology (Carnegie Mellon University News)",
+   "url": "https://www.cmu.edu/news/stories/archives/2019/october/traffic-moves-at-speed-of-technology.html",
+   "date": "2019-10-25",
+   "outcome": "entry",
+   "entry_id": "2019-10-25-surtrac-pittsburgh-50-intersections",
+   "found_by": [
+    "lead"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "City of Memphis: detecting potholes for better citizen experiences (Google Cloud)",
+   "url": "https://cloud.google.com/customers/city-of-memphis",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Memphis pothole detection is already on the site.",
+   "found_by": [
+    "bf-2019-cities-2"
+   ],
+   "category": "cities"
+  }
+ ]
+}

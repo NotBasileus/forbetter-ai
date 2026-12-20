@@ -1,0 +1,33 @@
+{
+  "id": "2019-10-10-chicago-food-inspection-model-hindsight",
+  "date": "2019-10-10",
+  "added": "2026-12-20",
+  "title": "Outside review could not confirm Chicago food inspection model's benefit",
+  "project": "chicago-food-inspection-forecasting",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Questions a claimed week-earlier detection; tool not widely relied on",
+  "evidence": "independent",
+  "method": "before-after",
+  "outcome": "setback",
+  "who": "Researchers at the Illinois Institute of Technology, reviewing a model run by the Chicago Department of Public Health.",
+  "in_short": "An outside review found no clear evidence that Chicago's restaurant inspection model finds food safety problems sooner, and found its most influential input was which inspector had last visited, which can skew risk scores.",
+  "impact": "The department's 2015 simulation said the model found critical violations about 7 days earlier on average. The reviewers note this cannot be checked without knowing when inspections would otherwise have happened. Hit rates rose after the model began in January 2015 for both routine and complaint inspections, the opposite of what earlier detection predicts. Per the reviewers' paper.",
+  "caveats": "The reviewers compared hit rates before and after 2015 with no comparison group, and name other possible causes, such as inspector training and restaurants opening and closing. They did not show the model does harm, only that its benefit is unproven. Inspectors last visited by one cluster had 4.735 times the odds of a critical violation.",
+  "in_detail": "A hindsight analysis of the model, its data, predictor variables, metrics and assumptions, presented at the AAAI 2019 Fall Symposium on AI in Government and Public Sector. The authors found the time-invariance assumption shaky, with some temperature-related violations more common in summer, and recommend dropping inspector cluster as a predictor and replacing hit rate as the success measure.",
+  "sources": [
+    {
+      "title": "Hindsight Analysis of the Chicago Food Inspection Forecasting Model (arXiv)",
+      "url": "https://arxiv.org/abs/1910.04906",
+      "kind": "primary"
+    }
+  ]
+}

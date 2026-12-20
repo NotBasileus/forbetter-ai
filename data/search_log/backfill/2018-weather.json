@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31",
+ "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31; then 2018 extra pass (searches added so every quarter has at least three per category)",
  "searches": [
   {
    "id": "bf-2018-weather-1",
@@ -27,7 +27,65 @@
    "id": "bf-2018-weather-5",
    "query": "early 2018 machine learning climate OR weather forecast OR flood results published January February March 2018",
    "results": 10
+  },
+  {
+   "id": "bf-2018-weather-6",
+   "query": "machine learning weather forecasting OR flood prediction results early 2018 study improved accuracy",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-weather-7",
+   "query": "deep learning weather prediction OR storm detection paper early 2018 results accuracy compared numerical model",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-weather-8",
+   "query": "machine learning hurricane OR typhoon OR monsoon forecast 2018 results improved track OR intensity study April May June 2018",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-weather-9",
+   "query": "AI lightning OR hail OR tornado detection warning 2018 results forecasters operational test",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-weather-10",
+   "query": "DeVries Meade Nature August 2018 deep learning aftershock patterns Google Harvard AUC Coulomb",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-weather-11",
+   "query": "AI weather forecast OR flood warning late 2018 results Google flood forecasting India first alerts accuracy",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-weather-12",
+   "query": "machine learning weather OR climate model results December 2018 AGU deep learning forecast skill improved operational",
+   "results": 10
   }
  ],
- "items": []
+ "items": [
+  {
+   "title": "Deep learning of aftershock patterns following large earthquakes (Nature, via RePEc)",
+   "url": "https://ideas.repec.org/a/nat/nature/v560y2018i7720d10.1038_s41586-018-0438-y.html",
+   "date": "2018-08-30",
+   "outcome": "entry",
+   "entry_id": "2018-08-30-devries-aftershock-deep-learning-nature",
+   "found_by": [
+    "bf-2018-weather-10"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Keeping people safe with AI-enabled flood forecasting (Google India)",
+   "url": "https://india.googleblog.com/2018/09/keeping-people-safe-with-ai-enabled.html",
+   "date": "2018-09-25",
+   "outcome": "skipped",
+   "reason": "First flood alert in Patna, with no accuracy or reach figures; later Google flood results are on the site.",
+   "found_by": [
+    "bf-2018-weather-11"
+   ],
+   "category": "weather"
+  }
+ ]
 }

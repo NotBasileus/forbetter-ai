@@ -1,0 +1,38 @@
+{
+  "id": "2018-01-06-paws-uganda-poaching-field-test",
+  "date": "2018-01-06",
+  "added": "2026-12-20",
+  "title": "Patrols sent to AI-flagged areas found snares at three times the usual rate: PAWS, Uganda",
+  "project": "paws-poaching-prediction",
+  "category": "nature",
+  "regions": [
+    "Uganda"
+  ],
+  "org_types": [
+    "university",
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Three times historical snare finds, but only in flagged areas",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University researchers behind PAWS, with the Wildlife Conservation Society and rangers in Uganda's Queen Elizabeth National Park.",
+  "in_short": "In a field test in a Ugandan national park, rangers sent to areas a model rated likely for poaching found snares far more often per patrol than park patrols had before.",
+  "impact": "On the researchers' paper, a five-month test from November 2016 to March 2017 found snares at a rate of 0.12 per unit of patrol effort in high-prediction areas, against 0.04 park-wide a year earlier and 0.01 in low-prediction areas; 15 of 19 snare observations were in high-prediction areas. IEEE Spectrum reports a later eight-month test found about ten times as much poaching in high-probability areas as in low.",
+  "caveats": "Snare counts are small, so chance could explain part of the difference. The comparison with past patrols covers flagged areas only, not the park's overall catch. Figures come from the team that built the tool. The paper was presented at ECML PKDD 2017, so the result may have been public before the date used here, which is the earliest dated report found.",
+  "in_detail": "A controlled field test of a hybrid spatio-temporal poaching model: rangers patrolled cells the model rated high or low risk, and detections were measured as catch per unit effort against the park's historical rate. Further trials ran in Murchison Falls National Park, Malaysia and China.",
+  "sources": [
+    {
+      "title": "Taking it for a Test Drive: A Hybrid Spatio-temporal Model for Wildlife Poaching Prediction Evaluated through a Controlled Field Test (Teamcore, Harvard)",
+      "url": "https://projects.iq.harvard.edu/files/teamcore/files/project_paws_publication_07_teamcore_gholami_ford_ecml17.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "This AI Hunts Poachers (IEEE Spectrum)",
+      "url": "https://spectrum.ieee.org/this-ai-hunts-poachers",
+      "kind": "independent"
+    }
+  ]
+}

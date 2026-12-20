@@ -1,0 +1,33 @@
+{
+  "id": "2017-08-14-segler-neural-synthesis-planning-preprint",
+  "date": "2017-08-14",
+  "added": "2026-12-20",
+  "title": "Neural networks planned chemical syntheses 30 times faster than rule-based search: Münster",
+  "project": "segler-3n-mcts-synthesis-planning",
+  "category": "science",
+  "regions": [
+    "Germany",
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "About 30 times faster, solving almost twice as many molecules",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Marwin Segler, Mike Preuss and Mark Waller, working at the University of Münster.",
+  "in_short": "In benchmark tests, a system built on deep neural networks worked out ways to make target molecules much faster than the standard computer method, and chemists could not tell its plans from published ones.",
+  "impact": "On the arXiv preprint, the system solved almost twice as many molecules as the traditional rule-based search and was 30 times faster. In a blind test, chemists could not distinguish its routes from routes taken from the scientific literature.",
+  "caveats": "Benchmark results reported by the authors in their own preprint; the abstract gives no exact counts or preference figures. Planned routes were judged on paper, not made in the lab.",
+  "in_detail": "The method pairs Monte Carlo tree search with deep neural networks learned from published reactions, and is compared with a traditional rule-based search on the same target molecules, plus a double-blind comparison with literature routes.",
+  "sources": [
+    {
+      "title": "Learning to Plan Chemical Syntheses (arXiv)",
+      "url": "https://arxiv.org/abs/1708.04202",
+      "kind": "primary"
+    }
+  ]
+}

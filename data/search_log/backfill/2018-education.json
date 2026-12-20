@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31",
+ "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31; then 2018 extra pass (searches added so every quarter has at least three per category)",
  "searches": [
   {
    "id": "bf-2018-education-1",
@@ -32,6 +32,41 @@
    "id": "bf-2018-education-6",
    "query": "early 2018 machine learning study results education OR accessibility OR public safety published January February March 2018 AI tool evaluation",
    "results": 10
+  },
+  {
+   "id": "bf-2018-education-7",
+   "query": "2018 study AI chatbot OR adaptive learning students results improved grades OR retention university published early 2018",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-education-8",
+   "query": "intelligent tutoring system 2018 randomized controlled trial results math reading students effect size published",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-education-9",
+   "query": "AI teaching assistant OR tutoring chatbot 2018 results students study spring 2018 published",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-education-10",
+   "query": "machine learning predicts students at risk university 2018 intervention results graduation advisors",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-education-11",
+   "query": "AI education results fall 2018 study students learning app OR chatbot OR essay feedback improved",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-education-12",
+   "query": "\"Artificial Intelligence, Teacher Tasks and Individualized Pedagogy\" Ferman Lima Riva working paper 2021",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-education-13",
+   "query": "machine learning dropout OR graduation OR college enrollment nudges 2018 evaluation results text messages chatbot randomized",
+   "results": 10
   }
  ],
  "items": [
@@ -43,6 +78,18 @@
    "reason": "Georgia State Pounce chatbot trial; first reported March 2017, before the site start, but a later peer-reviewed paper may fall after June 2017. Kept as a lead for the 2017 backfill to check the paper date. Not yet opened.",
    "found_by": [
     "bf-2018-education-3"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "The Impact of Artificial Intelligence on Learning in Brazil (J-PAL)",
+   "url": "https://www.povertyactionlab.org/evaluation/impact-artificial-intelligence-learning-brazil?lang=en",
+   "date": "2020-11-05",
+   "outcome": "lead",
+   "reason": "Randomized trial of automated essay feedback in 178 schools; earliest version found is an MPRA paper deposited November 5, 2020. Taken up in the light-month pass.",
+   "found_by": [
+    "bf-2018-education-11",
+    "bf-2018-education-12"
    ],
    "category": "education"
   }

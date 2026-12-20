@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31",
+ "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31; then 2018 extra pass (searches added so every quarter has at least three per category)",
  "searches": [
   {
    "id": "bf-2018-cities-1",
@@ -21,6 +21,46 @@
   {
    "id": "bf-2018-cities-4",
    "query": "2018 machine learning cities transit OR parking OR potholes results January February March 2018 pilot reported",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-cities-5",
+   "query": "city AI traffic OR transit pilot results early 2018 machine learning reduced delays OR crashes reported",
+   "results": 19
+  },
+  {
+   "id": "bf-2018-cities-6",
+   "query": "machine learning building inspections OR potholes OR street maintenance city 2018 results predicted",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-cities-7",
+   "query": "city machine learning 2018 results transit ridership OR parking OR traffic signals April May June 2018 reduced",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-cities-8",
+   "query": "Bellevue Vision Zero video analytics machine learning near misses 2018 results",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-cities-9",
+   "query": "city AI 2018 results July August September traffic OR transit OR building permits machine learning pilot reported",
+   "results": 20
+  },
+  {
+   "id": "bf-2018-cities-10",
+   "query": "machine learning road maintenance OR pavement OR bus arrival prediction city 2018 results accuracy deployed",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-cities-11",
+   "query": "city AI pilot results late 2018 traffic OR waste collection OR street lighting machine learning reduced percent",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-cities-12",
+   "query": "machine learning city services 2018 results 311 OR code enforcement OR rodent OR lead inspections hit rate improved evaluation",
    "results": 10
   }
  ],

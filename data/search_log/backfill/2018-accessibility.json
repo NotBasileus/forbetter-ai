@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31",
+ "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31; then 2018 extra pass (searches added so every quarter has at least three per category)",
  "searches": [
   {
    "id": "bf-2018-accessibility-1",
@@ -27,6 +27,41 @@
    "id": "bf-2018-accessibility-5",
    "query": "2018 AI accessibility blind OR deaf app results January February March 2018 launch users study",
    "results": 10
+  },
+  {
+   "id": "bf-2018-accessibility-6",
+   "query": "AI app blind OR low vision OR deaf users 2018 results study launched Lookout OR Seeing AI OR Envision OR Aira numbers",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-accessibility-7",
+   "query": "speech recognition OR sign language AI accessibility tool 2018 study with disabled users results early 2018",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-accessibility-8",
+   "query": "Microsoft Translator RIT deaf hard of hearing students captions classroom 2018 results",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-accessibility-9",
+   "query": "accessibility AI 2018 April May June results deaf OR blind users app captions OR descriptions study measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-accessibility-10",
+   "query": "AI accessibility July August September 2018 results app blind deaf users study figures released",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-accessibility-11",
+   "query": "Microsoft Seeing AI OR Google accessibility machine learning feature 2018 launch results users helped figures",
+   "results": 17
+  },
+  {
+   "id": "bf-2018-accessibility-12",
+   "query": "Microsoft Soundscape OR Facebook automatic alt text OR Google Talkback machine learning 2018 accessibility results users measured",
+   "results": 10
   }
  ],
  "items": [
@@ -48,6 +83,50 @@
    "reason": "April 2018 research post on a face recognition app for blind and low-vision users; not opened. Kept as a lead to check for a user study with figures.",
    "found_by": [
     "bf-2018-accessibility-5"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "How Rochester Institute of Technology uses Microsoft Translator to scale accessibility support in its classrooms (Microsoft Translator blog)",
+   "url": "https://microsoft.com/en-us/translator/blog/2018/04/05/how-rochester-institute-of-technology-uses-microsoft-translator-to-scale-accessibility-support-in-its-classrooms",
+   "date": "2018-04-05",
+   "outcome": "entry",
+   "entry_id": "2018-04-05-rit-microsoft-translator-classroom-captions",
+   "found_by": [
+    "bf-2018-accessibility-8"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "UMD study of blind users and Be My AI (Digital Trends)",
+   "url": "https://digitaltrends.com/cool-tech/ai-apps-blind-users-umd-study",
+   "date": "2026-10-23",
+   "outcome": "lead",
+   "reason": "A 2026 study of 11 blind users found outside the window; needs the paper itself. Added to leads.",
+   "found_by": [
+    "bf-2018-accessibility-10"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Using AI to help people with visual impairments share images on Facebook (Facebook Research)",
+   "url": "https://research.facebook.com/blog/2018/11/using-ai-to-help-people-with-visual-impairments-share-images-on-facebook/",
+   "date": "2018-11-02",
+   "outcome": "entry",
+   "entry_id": "2018-11-02-facebook-ai-photo-sharing-blind-users-trial",
+   "found_by": [
+    "bf-2018-accessibility-12"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Designing a face recognition application for people with visual impairments (Facebook Research)",
+   "url": "https://research.facebook.com/blog/2018/4/designing-a-face-recognition-application-for-people-with-visual-impairments/",
+   "date": "2018-04-23",
+   "outcome": "entry",
+   "entry_id": "2018-04-23-facebook-face-recognition-blind-users-diary-study",
+   "found_by": [
+    "lead"
    ],
    "category": "accessibility"
   }

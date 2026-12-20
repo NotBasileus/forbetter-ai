@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31; then 2018-07-01 to 2018-09-30 (added pass)",
+ "window": "2018-10-01 to 2018-12-31; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31; then 2018-07-01 to 2018-09-30 (added pass); then 2018 extra pass (searches added so every quarter has at least three per category)",
  "searches": [
   {
    "id": "bf-2018-safety-1",
@@ -37,6 +37,41 @@
    "id": "bf-2018-safety-7",
    "query": "Facebook October 2018 8.7 million child nudity images removed machine learning 99% before reported newsroom Antigone Davis",
    "results": 20
+  },
+  {
+   "id": "bf-2018-safety-8",
+   "query": "machine learning fraud detection OR cybersecurity OR online child safety results early 2018 reported percent blocked",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-safety-9",
+   "query": "road safety OR police OR emergency response machine learning 2018 evaluation results crashes OR response times reduced",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-safety-10",
+   "query": "Carnegie Mellon Pittsburgh fire risk prediction model June 2018 inspections results",
+   "results": 15
+  },
+  {
+   "id": "bf-2018-safety-11",
+   "query": "YouTube Community Guidelines enforcement report April 2018 machines flagged 6.7 million videos before views",
+   "results": 18
+  },
+  {
+   "id": "bf-2018-safety-12",
+   "query": "Facebook Community Standards Enforcement Report May 2018 proactive detection rate terrorist propaganda 99.5% hate speech 38%",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-safety-13",
+   "query": "machine learning fraud OR scam calls OR phishing blocked 2018 results July August September reported numbers",
+   "results": 18
+  },
+  {
+   "id": "bf-2018-safety-14",
+   "query": "AI detects child abuse images OR online grooming OR fake accounts 2018 results removed numbers machine learning company report second half 2018",
+   "results": 17
   }
  ],
  "items": [
@@ -83,6 +118,61 @@
    "found_by": [
     "bf-2018-safety-6",
     "bf-2018-safety-7"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "MIT Technology Review on URLNet spotting risky websites (via SMU)",
+   "url": "https://computing.smu.edu.sg/sites/scis.smu.edu.sg/files/news/20180222-%2520MITTechRev-AI-spotting-risky-websites.pdf",
+   "date": "2018-02-22",
+   "outcome": "skipped",
+   "reason": "Says it beat other systems, with no figures.",
+   "found_by": [
+    "bf-2018-safety-8"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Carnegie Mellon news story on the Pittsburgh fire risk model (June 2018)",
+   "url": "https://www.cmu.edu/news/stories/archives/2018/june/fire-predicting-model.html",
+   "date": "2018-06-28",
+   "outcome": "entry",
+   "entry_id": "2018-06-28-pittsburgh-fire-risk-50-of-57-buildings",
+   "found_by": [
+    "bf-2018-safety-10"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "More information, faster removals, more people (YouTube Official Blog)",
+   "url": "https://blog.youtube/news-and-events/more-information-faster-removals-more/",
+   "date": "2018-04-23",
+   "outcome": "entry",
+   "entry_id": "2018-04-23-youtube-machine-flagged-removals-report",
+   "found_by": [
+    "bf-2018-safety-11"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Facebook's new transparency report now includes data on takedowns of bad content (TechCrunch)",
+   "url": "https://techcrunch.com/2018/05/15/facebooks-new-transparency-report-now-includes-data-on-takedowns-of-bad-content-including-hate-speech/",
+   "date": "2018-05-15",
+   "outcome": "skipped",
+   "reason": "Shares are credited to \"technology\" without separating machine learning from photo matching and other detection.",
+   "found_by": [
+    "bf-2018-safety-12"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Using AI to help organizations detect and report child sexual abuse material online (Google)",
+   "url": "https://blog.google/around-the-globe/google-europe/using-ai-help-organizations-detect-and-report-child-sexual-abuse-material-online/",
+   "date": "2018-09-03",
+   "outcome": "entry",
+   "entry_id": "2018-09-03-google-content-safety-api-csam-review",
+   "found_by": [
+    "bf-2018-safety-14"
    ],
    "category": "safety"
   }

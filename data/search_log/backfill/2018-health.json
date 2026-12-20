@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31",
+ "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31; then 2018 extra pass (searches added so every quarter has at least three per category)",
  "searches": [
   {
    "id": "bf-2018-health-1",
@@ -71,6 +71,26 @@
   {
    "id": "bf-2018-health-14",
    "query": "2018 Google AI retinal images cardiovascular risk Nature Biomedical Engineering February 2018 published",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-health-15",
+   "query": "deep learning diagnosis study published February March 2018 outperformed doctors OR radiologists results Nature OR JAMA OR Lancet",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-health-16",
+   "query": "Haenssle 2018 Annals of Oncology deep learning convolutional neural network dermatologists melanoma dermoscopic sensitivity specificity",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-health-17",
+   "query": "FDA OsteoDetect May 2018 wrist fracture artificial intelligence Imagen study readers sensitivity",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-health-18",
+   "query": "\"Man against machine\" Haenssle dermatologists neural network skin cancer news May 2018",
    "results": 10
   }
  ],
@@ -273,6 +293,29 @@
    "entry_id": "2018-02-19-google-retinal-cardiovascular-nature-bme",
    "found_by": [
     "bf-2018-health-14"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Man against machine: diagnostic performance of a deep learning convolutional neural network for dermoscopic melanoma recognition in comparison to 58 dermatologists (Annals of Oncology, PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29846502/",
+   "date": "2018-05-28",
+   "outcome": "entry",
+   "entry_id": "2018-05-28-heidelberg-cnn-melanoma-58-dermatologists",
+   "found_by": [
+    "bf-2018-health-16",
+    "bf-2018-health-18"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "FDA news release on permitting marketing of AI software for detecting wrist fractures (May 2018)",
+   "url": "https://www.fda.gov/newsevents/newsroom/pressannouncements/ucm608833.htm",
+   "date": "2018-05-24",
+   "outcome": "entry",
+   "entry_id": "2018-05-24-imagen-osteodetect-fda-wrist-fractures",
+   "found_by": [
+    "bf-2018-health-17"
    ],
    "category": "health"
   }

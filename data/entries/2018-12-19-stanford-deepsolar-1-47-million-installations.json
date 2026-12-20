@@ -1,0 +1,32 @@
+{
+  "id": "2018-12-19-stanford-deepsolar-1-47-million-installations",
+  "date": "2018-12-19",
+  "added": "2026-12-20",
+  "title": "Deep learning mapped 1.47 million US solar installations from satellite images: DeepSolar",
+  "project": "stanford-deepsolar",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Count and accuracy with no figures for the earlier estimates",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Stanford University.",
+  "in_short": "A Stanford system scanned satellite images of the lower 48 US states and built a public map of solar panels, counting more installations than earlier estimates.",
+  "impact": "Stanford reports the system analysed more than a billion satellite images and found 1.47 million solar installations, more than two widely used estimates. It correctly identified images with panels 93% of the time and missed about 10% of images that had them. The analysis took about a month.",
+  "caveats": "The page opened gives no figures for the earlier estimates or for how much faster this was than existing methods, so the comparison is not usable. Sparsely populated rural areas, which the authors estimate hold about 5% of installations, were skipped. A mapping result for planners and researchers, not a change in solar use.",
+  "in_detail": "The network was trained on about 370,000 labelled image tiles and run across the contiguous US, producing a public database. Published in Joule.",
+  "sources": [
+    {
+      "title": "Stanford news release on the DeepSolar solar panel inventory (December 2018)",
+      "url": "https://news.stanford.edu/2018/12/19/inventory-indicates-goes-solar/",
+      "kind": "primary"
+    }
+  ]
+}

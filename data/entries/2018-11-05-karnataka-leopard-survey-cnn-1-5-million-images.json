@@ -1,0 +1,34 @@
+{
+  "id": "2018-11-05-karnataka-leopard-survey-cnn-1-5-million-images",
+  "date": "2018-11-05",
+  "added": "2026-12-20",
+  "title": "AI sorted 1.5 million camera trap photos for a statewide leopard survey: Karnataka",
+  "project": "karnataka-leopard-camera-trap-ai",
+  "category": "nature",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "nonprofit",
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "About half the time three researchers took to sort images",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The Nature Conservation Foundation and the Karnataka Forest Department, with the startup Camera Commerce.",
+  "in_short": "A neural network sorted camera trap photos for a survey of leopards across an Indian state, helping researchers identify hundreds of individual leopards in roughly half the time manual sorting took.",
+  "impact": "Mongabay reports that the network screened about 1.5 million camera trap images, first removing empty frames and people or livestock, then picking out leopards; 363 individual leopards were identified from their rosettes. It processed up to 60,000 images in nearly half the time three full-time researchers had needed over three weeks, with about 90% accuracy for wild cats.",
+  "caveats": "Figures come from the people who built and used the system, as reported by Mongabay. The article does not say the AI made all 363 identifications. The population estimate of about 2,500 leopards is an extrapolation and is not credited to the AI.",
+  "in_detail": "A two-stage convolutional network trained on 1,000 to 2,000 images per species, labelling each new image in about half a second, used to prepare images for individual identification and density estimation in a multi-year statewide survey.",
+  "sources": [
+    {
+      "title": "AI simplifies statewide study of leopards in South India (Mongabay)",
+      "url": "https://news.mongabay.com/2018/11/ai-simplifies-statewide-study-of-leopards-in-south-india",
+      "kind": "independent"
+    }
+  ]
+}

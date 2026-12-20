@@ -1,0 +1,32 @@
+{
+  "id": "2018-09-03-google-content-safety-api-csam-review",
+  "date": "2018-09-03",
+  "added": "2026-12-20",
+  "title": "AI ranking let reviewers act on 700% more child abuse images: Google Content Safety API",
+  "project": "google-content-safety-api",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Eight times the abuse images actioned in the same time, efficiency",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Google, offering the tool free to NGOs and industry partners.",
+  "in_short": "Google released a free tool that puts the images most likely to show child sexual abuse at the front of reviewers' queues, and said reviewers using it could act on far more abuse material in the same time.",
+  "impact": "Google reports that with the classifier's ranking, a reviewer can find and take action on 700% more child sexual abuse material over the same time period. Unlike hash matching, it also flags material not previously confirmed as abuse.",
+  "caveats": "The 700% figure is Google's own, with no baseline, sample or method described, and no outside check. It measures reviewer throughput, not how many children were protected. Use by partner organisations is not confirmed on the page.",
+  "in_detail": "Deep neural networks for image classification prioritise likely abuse images for human review, extending detection beyond known hashes to new material. The API was offered free through Google's Content Safety programme.",
+  "sources": [
+    {
+      "title": "Using AI to help organizations detect and report child sexual abuse material online (Google)",
+      "url": "https://blog.google/around-the-globe/google-europe/using-ai-help-organizations-detect-and-report-child-sexual-abuse-material-online/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31; then 2018-10-01 to 2018-12-31 (added pass)",
+ "window": "2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31; then 2018-10-01 to 2018-12-31 (added pass); then 2018 extra pass (searches added so every quarter has at least three per category)",
  "searches": [
   {
    "id": "bf-2018-science-1",
@@ -27,6 +27,41 @@
    "id": "bf-2018-science-5",
    "query": "late 2018 machine learning scientific discovery results published October November December 2018 astronomy OR physics OR chemistry",
    "results": 10
+  },
+  {
+   "id": "bf-2018-science-6",
+   "query": "machine learning study results January February March 2018 published accuracy compared physicists OR chemists OR mathematicians discovery",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-science-7",
+   "query": "University of Toronto neural network lunar craters 2018 6,000 new craters identified Silburt",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-science-8",
+   "query": "machine learning discovers new material OR exoplanets OR particles April May June 2018 published result",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-science-9",
+   "query": "neural network chemistry synthesis planning OR retrosynthesis 2018 Nature results chemists preferred",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-science-10",
+   "query": "machine learning physics OR astronomy OR materials discovery July August September 2018 published result neural network found",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-science-11",
+   "query": "neural network science discovery October November December 2018 published result physics OR chemistry OR astronomy faster",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-science-12",
+   "query": "machine learning gravitational waves OR exoplanets OR new materials discovered November December 2018 result published",
+   "results": 10
   }
  ],
  "items": [
@@ -49,6 +84,61 @@
    "entry_id": "2018-04-13-slac-ml-metallic-glass-three-new-systems",
    "found_by": [
     "bf-2018-science-3"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Applying Machine Learning to the Universe's Mysteries (Brookhaven/Berkeley Lab)",
+   "url": "https://www.bnl.gov/newsroom/news.php?a=212731",
+   "date": "2018-01-30",
+   "outcome": "skipped",
+   "reason": "Only figure is an \"up to 95 percent\" best case on simulated collisions, with no comparison.",
+   "found_by": [
+    "bf-2018-science-6"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Lunar Crater Identification via Deep Learning (arXiv)",
+   "url": "https://arxiv.org/abs/1803.02192",
+   "date": "2018-03-06",
+   "outcome": "entry",
+   "entry_id": "2018-03-06-utoronto-lunar-crater-deep-learning",
+   "found_by": [
+    "bf-2018-science-7"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Learning to Plan Chemical Syntheses (arXiv)",
+   "url": "https://arxiv.org/abs/1708.04202",
+   "date": "2017-08-14",
+   "outcome": "entry",
+   "entry_id": "2017-08-14-segler-neural-synthesis-planning-preprint",
+   "found_by": [
+    "bf-2018-science-9"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "University of Münster news release on AI chemical synthesis planning (March 2018)",
+   "url": "https://www.uni-muenster.de/news/view.php?cmdid=9456&lang=en",
+   "date": "2018-03-29",
+   "outcome": "entry",
+   "entry_id": "2018-03-29-segler-synthesis-planning-nature",
+   "found_by": [
+    "bf-2018-science-9"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Machine learning could help search for gravitational waves (University of Glasgow)",
+   "url": "https://www.gla.ac.uk/news/headline_577739_en.html",
+   "date": "2018-04-09",
+   "outcome": "skipped",
+   "reason": "Says deep learning performed very similarly to matched filtering but gives no figures; speed gain only potential.",
+   "found_by": [
+    "bf-2018-science-12"
    ],
    "category": "science"
   }

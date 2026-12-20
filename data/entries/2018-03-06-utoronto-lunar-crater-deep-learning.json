@@ -1,0 +1,37 @@
+{
+  "id": "2018-03-06-utoronto-lunar-crater-deep-learning",
+  "date": "2018-03-06",
+  "added": "2026-12-20",
+  "title": "Neural network found about 6,000 uncatalogued Moon craters: University of Toronto",
+  "project": "utoronto-lunar-crater-cnn",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Recovered 92% of human-catalogued craters; new finds not checked by people",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The University of Toronto's Centre for Planetary Sciences and the Canadian Institute for Theoretical Astrophysics.",
+  "in_short": "A neural network trained on maps of the Moon's surface found most of the craters people had catalogued, plus about 6,000 that had not been recorded.",
+  "impact": "On the arXiv preprint, the network recovered 92% of craters in the human-made test catalogue and almost doubled the number of crater detections; 42% of craters it found in the test region were new. The University of Toronto puts the new finds at about 6,000. Prediction on tens of thousands of elevation maps took minutes.",
+  "caveats": "Precision against the human catalogue was 56%, partly because many detections were new craters that people have not checked. The figures come from the team's own preprint, and how many new craters are real was not independently confirmed in the pages opened.",
+  "in_detail": "A convolutional network was trained on digital elevation maps covering two thirds of the Moon and tested on the remaining third against human-generated crater catalogues, with post-processing to extract crater positions and sizes.",
+  "sources": [
+    {
+      "title": "Lunar Crater Identification via Deep Learning (arXiv)",
+      "url": "https://arxiv.org/abs/1803.02192",
+      "kind": "primary"
+    },
+    {
+      "title": "Using AI to count craters on the moon at U of T's Centre for Planetary Sciences (University of Toronto)",
+      "url": "https://www.utoronto.ca/news/using-ai-count-craters-moon-u-t-s-centre-planetary-sciences",
+      "kind": "primary"
+    }
+  ]
+}

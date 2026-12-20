@@ -1,0 +1,33 @@
+{
+  "id": "2018-04-23-youtube-machine-flagged-removals-report",
+  "date": "2018-04-23",
+  "added": "2026-12-20",
+  "title": "Machines flagged most of 8 million removed videos, most before any views: YouTube",
+  "project": "youtube-extremist-content-detection",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "moderate",
+  "significance_reason": "Extremist videos removed under 10 views: 8% before, over half after",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "YouTube, part of Google.",
+  "in_short": "In its first enforcement report, YouTube said machines flagged most of the videos it removed, and that far more violent extremist videos were taken down before more than a handful of people saw them.",
+  "impact": "YouTube reports it removed over 8 million videos from October to December 2017, of which 6.7 million were first flagged by machines; 76% of those were removed before any views. At the start of 2017, 8% of violent extremist videos it removed had fewer than 10 views; after machine flagging began in June 2017, more than half did.",
+  "caveats": "All figures come from YouTube itself, with no outside check. The share after machine flagging is given only as more than half. Speed of removal is measured, not whether harm from extremist content fell, and wrong removals are not counted.",
+  "in_detail": "The first quarterly Community Guidelines enforcement report, covering removals other than whole-channel takedowns. It compares the view counts of removed violent extremist videos before and after machine learning flagging was introduced.",
+  "sources": [
+    {
+      "title": "More information, faster removals, more people - an update on what we're doing to enforce YouTube's Community Guidelines (YouTube Official Blog)",
+      "url": "https://blog.youtube/news-and-events/more-information-faster-removals-more/",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2017-08-01-youtube-extremist-videos-removed-before-flags"
+}

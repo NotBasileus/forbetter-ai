@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks; then 2021-01-01 to 2021-03-31 (Q1 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-nature-1",
@@ -52,6 +52,21 @@
    "id": "bf-2021-nature-10",
    "query": "Duporge \"Using very high resolution satellite imagery and deep learning to detect and count African elephants\" bioRxiv September 2020",
    "results": 10
+  },
+  {
+   "id": "bf-2021-nature-11",
+   "query": "IdentiFlight eagle fatalities reduced 82% wind facility study 2021 McClure Global Ecology and Conservation",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-nature-12",
+   "query": "\"Robust ecological analysis of camera trap data labelled by a machine learning model\" Whytock 2021 Methods in Ecology and Evolution first published",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-nature-13",
+   "query": "bioRxiv \"High performance machine learning models can fully automate labeling of camera trap images for ecological analyses\"",
+   "results": 10
   }
  ],
  "items": [
@@ -97,6 +112,64 @@
    "found_by": [
     "bf-2021-nature-9",
     "bf-2021-nature-10"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Eagle fatalities are reduced by automated curtailment of wind turbines (Journal of Applied Ecology, USGS record)",
+   "url": "https://pubs.usgs.gov/publication/70219527",
+   "date": "2021-01-21",
+   "outcome": "entry",
+   "entry_id": "2021-01-21-identiflight-eagle-deaths-wyoming",
+   "found_by": [
+    "lead",
+    "bf-2021-nature-11"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Confirmation that eagle fatalities can be reduced by automated curtailment of wind turbines (USGS record)",
+   "url": "https://pubs.usgs.gov/publication/70236273",
+   "date": "2022-08-26",
+   "outcome": "entry",
+   "entry_id": "2022-08-26-identiflight-eagle-reanalysis-confirmation",
+   "found_by": [
+    "bf-2021-nature-11"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Reanalysis indicates little evidence of reduction in eagle mortality rate by automated curtailment of wind turbines (USGS record)",
+   "url": "https://www.usgs.gov/publications/reanalysis-indicates-little-evidence-reduction-eagle-mortality-rate-automated",
+   "date": "2023-08-30",
+   "outcome": "entry",
+   "entry_id": "2023-08-30-identiflight-eagle-reanalysis-little-evidence",
+   "found_by": [
+    "bf-2021-nature-11"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "AI system IdentiFlight reduces eagle deaths at wind farms by 82% (OECD AI incident record)",
+   "url": "https://oecd.ai/en/incidents/2021-01-28-085c",
+   "date": "2021-01-28",
+   "outcome": "on-site",
+   "reason": "Secondary record of the 2021 study; the study itself was used.",
+   "found_by": [
+    "lead"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Robust ecological analysis of camera trap data labelled by a machine learning model (Methods in Ecology and Evolution)",
+   "url": "https://dspace.stir.ac.uk/bitstream/1893/32410/1/2041-210X.13576.pdf",
+   "date": "2021-03-10",
+   "outcome": "lead",
+   "reason": "First public as a September 2020 bioRxiv preprint, so a 2020 result; held for the 2020 backfill.",
+   "found_by": [
+    "lead",
+    "bf-2021-nature-12",
+    "bf-2021-nature-13"
    ],
    "category": "nature"
   }

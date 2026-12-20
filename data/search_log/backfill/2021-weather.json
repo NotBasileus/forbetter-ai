@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks; then 2021-01-01 to 2021-03-31 (Q1 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-weather-1",
@@ -51,6 +51,21 @@
   {
    "id": "bf-2021-weather-10",
    "query": "deep learning precipitation nowcasting OR seasonal forecast 2021 paper outperformed operational model skill score percent published",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-weather-11",
+   "query": "machine learning weather forecasting 2021 study published January February March deep learning outperforms numerical model precipitation OR temperature OR tropical cyclone",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-weather-12",
+   "query": "AI wildfire detection cameras 2021 results fires detected first OR faster than 911 calls ALERTWildfire OR Pano AI OR Dryad early 2021",
+   "results": 18
+  },
+  {
+   "id": "bf-2021-weather-13",
+   "query": "machine learning drought OR heatwave OR El Nino forecast 2021 skill improved lead time study results months ahead deep learning published",
    "results": 10
   }
  ],
@@ -152,6 +167,39 @@
    "entry_id": "2021-11-18-microsoft-weather-ms-nowcasting",
    "found_by": [
     "bf-2021-weather-10"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Short-term precipitation prediction using deep learning (arXiv)",
+   "url": "https://arxiv.org/abs/2110.01843v1",
+   "date": "2021-10-05",
+   "outcome": "skipped",
+   "reason": "Claims to outperform unnamed state-of-the-art models with no figures in the abstract.",
+   "found_by": [
+    "bf-2021-weather-11"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Skillful Twelve Hour Precipitation Forecasts using Large Context Neural Networks (arXiv)",
+   "url": "https://arxiv.org/abs/2111.07470",
+   "date": "2021-11-14",
+   "outcome": "skipped",
+   "reason": "Greater skill than HRRR and HREF claimed with no figures in the abstract.",
+   "found_by": [
+    "bf-2021-weather-11"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Pano AI deploys successful wildfire detection technology pilot program in California's South Bay (Nasdaq press release)",
+   "url": "https://www.nasdaq.com/press-release/pano-ai-deploys-successful-wildfire-detection-technology-pilot-program-in-californias",
+   "date": "2021-11-17",
+   "outcome": "skipped",
+   "reason": "No pilot results given; Pano AI is already on the site.",
+   "found_by": [
+    "bf-2021-weather-12"
    ],
    "category": "weather"
   }

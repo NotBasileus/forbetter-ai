@@ -1,0 +1,33 @@
+{
+  "id": "2021-01-05-va-seven-retinopathy-ai-systems",
+  "date": "2021-01-05",
+  "added": "2026-12-20",
+  "title": "Only some of seven eye-screening AI systems matched human graders in VA test",
+  "project": "va-diabetic-retinopathy-ai-head-to-head",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "One of seven matched human graders; others fell short",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Researchers testing systems from five companies on screening images from the VA Puget Sound and Atlanta health care systems.",
+  "in_short": "Seven AI systems sold for spotting diabetic eye disease were tested side by side on past screening photos of US veterans. Only one was not worse than human graders on both catching disease and avoiding false alarms, and some performed much worse.",
+  "impact": "On 311,604 images from 23,724 veterans, sensitivity ranged from 50.98% to 85.90% and specificity from 60.42% to 83.69% across the seven algorithms. On an arbitrated subset, human graders reached 82.22% sensitivity and 84.36% specificity; only one algorithm, at 80.47% and 81.28%, was not significantly worse on both. Two had higher sensitivity than humans but lower specificity. On the Diabetes Care paper (PMC).",
+  "caveats": "Past images from two VA sites, not live screening; the companies were masked, so results cannot be tied to named products. Only one of the systems had FDA approval. The paper gives two different patient counts. Outcome is mixed because the systems held up against human graders in some cases and failed in others.",
+  "in_detail": "A multicentre non-interventional validation ran every algorithm on all teleretinal images from 2006 to 2018, without excluding poor-quality images. A subset was graded by arbitration to compare algorithms directly with the original human graders. For moderate disease or worse, three algorithms matched humans while three were significantly lower.",
+  "sources": [
+    {
+      "title": "Multicenter, head-to-head, real-world validation study of seven automated artificial intelligence diabetic retinopathy screening systems (Diabetes Care, PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8132324",
+      "kind": "primary"
+    }
+  ]
+}

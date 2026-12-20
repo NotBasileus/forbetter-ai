@@ -1078,13 +1078,6 @@
     "why": "Found by the Q2 2023 backfill; not opened yet; carried in leads."
   },
   {
-    "title": "AI system IdentiFlight reduces eagle deaths at wind farms by 82% (OECD AI incident record of the 2021 study)",
-    "date": "2021-01-28",
-    "url": "https://oecd.ai/en/incidents/2021-01-28-085c",
-    "category": "nature",
-    "why": "Found by the Q2 2023 backfill; 2021 result; for the 2021 backfill. Open the study itself."
-  },
-  {
     "title": "DHI and Silo AI build a computer vision application to protect birds from wind turbines (AMD)",
     "date": "2023",
     "url": "https://www.amd.com/en/blogs/2023/dhi-and-silo-ai-collaboration.html",
@@ -1761,7 +1754,7 @@
     "date": "2021",
     "url": "https://par.nsf.gov/servlets/purl/10344106",
     "category": "education",
-    "why": "Found by the Q3 2022 backfill; read: single-group pre-post with about 51 high school students; holistic essay quality 3.2 to 3.5 (p = .006). Online in 2021 (DOI 10.1177/07356331211045304); find the exact date for the 2021 backfill. Q3 2021 run: NSF PAR record shows JECR vol. 60, issue 3, pp. 696-721, with no date; still needs the online date."
+    "why": "Found by the Q3 2022 backfill; read: single-group pre-post with about 51 high school students; holistic essay quality 3.2 to 3.5 (p = .006). Online in 2021 (DOI 10.1177/07356331211045304); find the exact date for the 2021 backfill. Q3 2021 run: NSF PAR record shows JECR vol. 60, issue 3, pp. 696-721, with no date; still needs the online date. Q1 2021 run: NSF PAR biblio record also has no date; the issue (vol. 60, no. 3) suggests 2022 print. Still needs the online date."
   },
   {
     "title": "eRevise scoring fairness study (cited in RAND brief RBA1062-1)",
@@ -1839,13 +1832,6 @@
     "url": "https://publiclawproject.org.uk/latest/dwp-accounts-reveal-algorithm-used-to-stop-universal-credit-payments/",
     "category": "public-services",
     "why": "Found by the Q3 2022 backfill; the NAO report of 2022-07-07 on DWP's 2021-22 accounts describes the advances model trial. The model is on the site from 2025; open the NAO report for any measured 2021-22 figures, which would be the earlier result."
-  },
-  {
-    "title": "Bellevue video analytics identify near-crashes and speeding (USDOT ITS)",
-    "date": "2021-02-12",
-    "url": "https://www.itskrs.its.dot.gov/node/209828",
-    "category": "safety",
-    "why": "Found by the Q3 2022 backfill; read: AI video analytics at 40 Bellevue intersections logged 8.25 million road users and 20,000 critical conflicts from one week of 2019 footage, counts only (minor, method none). Source report dated 2021-02-12; for the 2021 backfill."
   },
   {
     "title": "AlphaFold reveals the structure of the protein universe (Google DeepMind)",
@@ -2013,7 +1999,7 @@
     "date": "2021-01",
     "url": "https://dspace.stir.ac.uk/bitstream/1893/32410/1/2041-210X.13576.pdf",
     "category": "nature",
-    "why": "Found by the Q4 2021 backfill; abstract read: ML labels for 26 Central African species gave species richness, activity and occupancy (3 of 4 species) equivalent to expert labels on 23,868 out-of-sample images. Accepted 25 January 2021; find the online date (Q1 2021 window). Same Stirling and Appsilon team as the 2023 Gabon entry."
+    "why": "Found by the Q4 2021 backfill; abstract read: ML labels for 26 Central African species gave species richness, activity and occupancy (3 of 4 species) equivalent to expert labels on 23,868 out-of-sample images. Accepted 25 January 2021; find the online date (Q1 2021 window). Same Stirling and Appsilon team as the 2023 Gabon entry. Q1 2021 run: the same result was first a bioRxiv preprint (10.1101/2020.09.12.294538, titled \"High performance machine learning models can fully automate labeling of camera trap images for ecological analyses\"); Utrecht's research portal dates v2 to 2020-09-24, and the journal version is dated 2021-03-10 on Oxford ORA. So it is a 2020 result: for the 2020 backfill, confirm the v1 posting day, then add it with the journal paper as a follow-up and link the 2023 Gabon entry."
   },
   {
     "title": "250,000 tonnes of shipping CO2 emissions saved thanks to machine learning insight (University of Southampton)",
@@ -2055,7 +2041,7 @@
     "date": "2020-08-25",
     "url": "https://fortune.com/2020/08/25/new-planets-identified-using-a-i-nasa-data/",
     "category": "science",
-    "why": "Found by the Q2 2021 backfill; not opened. A 2020 machine learning astronomy result, for the 2020 backfill. Open the primary paper."
+    "why": "Found by the Q2 2021 backfill; not opened. A 2020 machine learning astronomy result, for the 2020 backfill. Open the primary paper. The Warwick release (warwick.ac.uk/newsandevents/pressreleases/fifty_new_planets/) covers the same result."
   },
   {
     "title": "Using very-high-resolution satellite imagery and deep learning to detect and count African elephants (bioRxiv preprint; Remote Sensing in Ecology and Conservation)",
@@ -2077,5 +2063,54 @@
     "url": "https://news.ucar.edu/132793/neural-network-improves-forecasts-severe-storm-hazards",
     "category": "weather",
     "why": "Found by the Q2 2021 backfill; read: NCAR neural network for hail, tornado and wind probabilities, better than updraft-helicity guidance, run in NOAA Hazardous Weather Testbed in spring 2020 and 2021. The news page gives no figures; open the Weather and Forecasting paper for figures and its online date, which may be 2020."
+  },
+  {
+    "title": "GI Genius randomized trial in Italy (journal paper behind the 2021 FDA authorization)",
+    "date": null,
+    "url": "https://www.ajmc.com/view/fda-clears-first-ai-device-to-find-possible-cancerous-hot-spots-during-colonoscopies",
+    "category": "health",
+    "why": "Found by the Q1 2021 backfill; the 2021-04-09 GI Genius FDA entry rests on a 700-subject Italian RCT (adenoma or carcinoma detection 55.1% against 42.0% in the 263-patient primary analysis). The trial paper was not opened and its date is unknown; it is probably earlier than the authorization, possibly 2020. Find the paper and its online date, add it, and set the FDA entry's updates to it."
+  },
+  {
+    "title": "Astronomaly anomaly ranking finds the SAURON radio ring in MeerKAT data (UWC, from The Conversation; MNRAS stad074)",
+    "date": "2023-04-05",
+    "url": "https://www.uwc.ac.za/news-and-announcements/news/science-astronomers-used-machine-learning-to-mine-data-from-south-africas-meerkat-telescope",
+    "category": "science",
+    "why": "Found by the Q1 2021 backfill; read: Astronomaly ranked anomalies in MeerKAT Galaxy Cluster Legacy Survey data; reviewing the top 60 flagged images instead of about 6,000 led to the SAURON ring, which the authors call the first ML-made discovery in MeerKAT data. The Conversation article is dated 2023-04-05; check for an earlier arXiv preprint or MNRAS online date before adding (2023 cell)."
+  },
+  {
+    "title": "AI powered solar forecasting helps UK grid operator reduce balancing costs (pv magazine; Open Climate Fix and NESO PV Nowcasting)",
+    "date": "2025-11-07",
+    "url": "https://www.pv-magazine.com/2025/11/07/ai-powered-solar-forecasting-helps-uk-grid-operator-reduce-balancing-costs/",
+    "category": "energy",
+    "why": "Found by the Q1 2021 backfill; not read (redirected to http). Open Climate Fix machine learning solar nowcasts for the UK grid operator; check for measured forecast-error or balancing-cost results and earlier NESO reports (neso.energy PV Nowcasting project page)."
+  },
+  {
+    "title": "Accuracy of a smartphone-based object detection model, PlantVillage Nuru, in identifying cassava virus symptoms (Frontiers in Plant Science; bioRxiv 10.1101/2020.01.26.919449)",
+    "date": null,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7775399/",
+    "category": "food-water",
+    "why": "Found by the Q1 2021 backfill; not opened. Compares Nuru with extension agents and farmers on cassava disease diagnosis; a bioRxiv preprint exists from January 2020. For the 2020 backfill: confirm the preprint posting day and the figures."
+  },
+  {
+    "title": "Effectiveness of chatbots on COVID vaccine confidence and acceptance in Thailand, Hong Kong, and Singapore (npj Digital Medicine 6, 96, 2023)",
+    "date": null,
+    "url": "https://www.nature.com/articles/s41746-023-00843-6",
+    "category": "health",
+    "why": "Found by the Q1 2021 backfill; read: double-blind multisite RCT, February to June 2022, of vaccine-information chatbots (ChatSure, D24H); results mixed, with some arms showing lower confidence or acceptance among chatbot users. Likely a mixed or setback entry for 2023. Needs the exact publication date and confirmation of how the chatbots used AI."
+  },
+  {
+    "title": "Colorado AI chatbot for COVID-19 vaccine questions in five community health centers (PMC9989411)",
+    "date": null,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9989411",
+    "category": "health",
+    "why": "Found by the Q1 2021 backfill; read: NLP chatbot by text and web, April 2021 to March 2022, 2,479 users and 3,994 questions, intent-matching accuracy rising from 54% to 91.1%; no control. Page did not show title, journal or date; find them (likely 2023), then add as use counts (method none, minor)."
+  },
+  {
+    "title": "Automated Feedback to Peer Tutors Increases Their Talk Moves and Learner Reasoning but Not the Balance of Talk (arXiv 2611.07072; Stanford, Cornell, Schoolhouse.world)",
+    "date": null,
+    "url": "https://arxiv.org/pdf/2611.07072",
+    "category": "education",
+    "why": "Found by the Q1 2021 backfill; read: four-arm RCT with 1,030 volunteer tutors and 7,443 learners in SAT bootcamps (April to May 2024); GPT-4 Turbo feedback raised eliciting about 8%, uptake about 9% and learner reasoning about 15%, with no change in balance of talk and null learner attendance and test outcomes. Likely mixed. Confirm the arXiv submission date (November 2026) and check whether the nightly run has it."
   }
 ]

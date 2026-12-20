@@ -1,0 +1,35 @@
+{
+  "id": "2022-08-26-identiflight-eagle-reanalysis-confirmation",
+  "date": "2022-08-26",
+  "added": "2026-12-20",
+  "title": "Authors' reanalysis with more data again found fewer eagle deaths: IdentiFlight",
+  "project": "identiflight-eagle-curtailment",
+  "category": "nature",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Confirmation of a result already on the site, with wide uncertainty",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The same Peregrine Fund, Western EcoSystems Technology and USGS authors as the 2021 study.",
+  "in_short": "The team behind the 2021 Wyoming eagle study reanalysed it with more recent data and suggested methods, and again found fewer eagle deaths after the AI curtailment system was installed, though with much wider uncertainty.",
+  "impact": "Eagle fatalities were reduced by 85%, with a 95% highest density interval of 12% to 100%. The fatality rate fell by 4.91 eagles a year more at the treatment site than at the control site, with a 0.97 probability that the decline was real. On the Ecological Solutions and Evidence abstract (USGS record).",
+  "caveats": "The same authors and the same single treatment site as the original study. The interval runs from 12% to 100%, so the size of the effect is uncertain. The authors call for tests at other sites and with other species.",
+  "in_detail": "The authors applied five analytical suggestions from earlier feedback to the before-after-control-impact data and added more recent years, using a Bayesian model. The result confirms the direction of the 2021 finding.",
+  "sources": [
+    {
+      "title": "Confirmation that eagle fatalities can be reduced by automated curtailment of wind turbines (Ecological Solutions and Evidence, USGS record)",
+      "url": "https://pubs.usgs.gov/publication/70236273",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2021-01-21-identiflight-eagle-deaths-wyoming"
+}

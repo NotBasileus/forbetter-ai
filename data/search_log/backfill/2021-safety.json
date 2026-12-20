@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks; then 2021-01-01 to 2021-03-31 (Q1 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-safety-1",
@@ -46,6 +46,21 @@
   {
    "id": "bf-2021-safety-9",
    "query": "2021 AI fire detection OR flood sensors OR earthquake early warning OR lifeguard drowning system results detected alerts sent study",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-safety-10",
+   "query": "AI safety results 2021 early 2021 machine learning child abuse OR gun violence OR workplace injuries OR mine safety detection deployed measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-safety-11",
+   "query": "2021 AI fact-checking OR misinformation OR scam detection results measured study early 2021 machine learning flagged reduced fraud losses percent bank OR telecom",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-safety-12",
+   "query": "2021 AI road safety pilot results near-miss video analytics city crashes reduced after changes machine learning intersection study",
    "results": 10
   }
  ],
@@ -157,6 +172,28 @@
    "reason": "A prototype with no figures.",
    "found_by": [
     "bf-2021-safety-9"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Video-based advanced analytics can identify near-crashes (USDOT ITS)",
+   "url": "https://www.itskrs.its.dot.gov/node/209828",
+   "date": "2021-02-12",
+   "outcome": "entry",
+   "entry_id": "2020-07-15-bellevue-video-analytics-near-crashes",
+   "found_by": [
+    "lead"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "GeekWire report on the Bellevue traffic camera AI study",
+   "url": "https://www.geekwire.com/2020/pioneering-study-uses-traffic-cameras-ai-predict-future-promising-save-lives-money/",
+   "date": "2020-07-15",
+   "outcome": "on-site",
+   "reason": "Earlier report of the Bellevue result; the entry is dated to it.",
+   "found_by": [
+    "bf-2021-safety-12"
    ],
    "category": "safety"
   }

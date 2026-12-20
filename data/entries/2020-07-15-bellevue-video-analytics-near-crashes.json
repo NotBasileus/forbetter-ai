@@ -1,0 +1,40 @@
+{
+  "id": "2020-07-15-bellevue-video-analytics-near-crashes",
+  "date": "2020-07-15",
+  "added": "2026-12-20",
+  "title": "AI video analysis logged 20,000 near-crashes at 40 intersections: Bellevue",
+  "project": "bellevue-video-analytics",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "university",
+    "company",
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Counts of conflicts and speeding with nothing to compare them against",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The City of Bellevue, Washington, with the University of Washington and Transoft Solutions, which did the video analysis, funded by the nonprofit Together for Safer Roads.",
+  "in_short": "A city near Seattle used AI to analyse a week of traffic camera video at 40 intersections, finding near-crashes, speeding and which road users were most at risk without waiting for crashes to happen.",
+  "impact": "Cameras ran for one week in September 2019 at 40 intersections, capturing about 4,500 hours of footage per GeekWire (about 5,000 per the USDOT summary). Machine-vision analysis logged 8.25 million road user observations and about 20,000 critical conflicts. Cyclists were under 1% of road users but about 10 times more likely than motorists to be in a near miss, and over 10% of drivers were speeding. At one flagged intersection, a protected left-turn signal cut critical conflicts by 60%.",
+  "caveats": "Counts from one week of video, reported by the city and its partners. The 60% fall comes from a single intersection, so chance alone could explain it, and it is not rated. No accuracy check of the detections is given. No change in crashes was measured.",
+  "in_detail": "Machine-vision algorithms classified road users and detected conflicts within two seconds of a collision, speeding and lane violations across 40 intersections. The project began with Microsoft Research in 2015; the University of Washington joined in 2017. The city later published the findings in a report titled Accelerating Vision Zero with Advanced Video Analytics (February 2021).",
+  "sources": [
+    {
+      "title": "Video-Based Advanced Analytics Is Detailed Enough to Identify Near-Crashes, Classify Road User Types, and Detect Speeding and Lane Violations (USDOT ITS)",
+      "url": "https://www.itskrs.its.dot.gov/node/209828",
+      "kind": "primary"
+    },
+    {
+      "title": "GeekWire report on the Bellevue traffic camera AI study",
+      "url": "https://www.geekwire.com/2020/pioneering-study-uses-traffic-cameras-ai-predict-future-promising-save-lives-money/",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks; then 2021-01-01 to 2021-03-31 (Q1 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-accessibility-1",
@@ -46,6 +46,21 @@
   {
    "id": "bf-2021-accessibility-9",
    "query": "2021 AI app blind OR low vision OR deaf users study results speech recognition accessibility evaluation published",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-accessibility-10",
+   "query": "2021 AI accessibility results speech recognition disordered speech OR sign language OR blind navigation study users January February March 2021",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-accessibility-11",
+   "query": "Green 2021 arXiv \"Automatic Speech Recognition of Disordered Speech: Personalized models outperforming human listeners on short phrases\"",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-accessibility-12",
+   "query": "AI app for blind OR visually impaired 2021 launch results users Seeing AI OR Be My Eyes OR Envision study feedback",
    "results": 10
   }
  ],
@@ -93,6 +108,18 @@
    "reason": "Coverage of the BrainGate handwriting result by its title; not opened, the primary sources were used.",
    "found_by": [
     "lead"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Personalized ASR Models from a Large and Diverse Disordered Speech Dataset (Google Research blog)",
+   "url": "https://research.google/blog/personalized-asr-models-from-a-large-and-diverse-disordered-speech-dataset/",
+   "date": "2021-09-09",
+   "outcome": "entry",
+   "entry_id": "2021-09-09-google-euphonia-personalized-asr",
+   "found_by": [
+    "bf-2021-accessibility-10",
+    "bf-2021-accessibility-11"
    ],
    "category": "accessibility"
   }

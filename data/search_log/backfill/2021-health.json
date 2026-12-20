@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks; then 2021-01-01 to 2021-03-31 (Q1 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-health-1",
@@ -56,6 +56,31 @@
   {
    "id": "bf-2021-health-11",
    "query": "FDA authorizes software that can help identify prostate cancer Paige Prostate September 2021 7.3%",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-health-12",
+   "query": "AI study results January OR February OR March 2021 deep learning detection patients trial OR prospective hospital published Lancet Digital Health OR Nature Medicine",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-health-13",
+   "query": "arXiv Lotter \"annotation-efficient deep learning\" breast cancer detection mammography tomosynthesis 2019",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-health-14",
+   "query": "2021 FDA clearance AI OR machine learning device study results sensitivity improved clinicians February 2021 OR March 2021",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-health-15",
+   "query": "FDA authorizes marketing of first device that uses artificial intelligence to help detect potential signs of colon cancer GI Genius April 2021",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-health-16",
+   "query": "AI sepsis OR deterioration OR diabetic retinopathy screening 2021 deployment results real-world study published early 2021 patients screened",
    "results": 10
   }
  ],
@@ -169,6 +194,41 @@
    "entry_id": "2021-09-22-paige-prostate-fda-de-novo",
    "found_by": [
     "bf-2021-health-11"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Mammography expert finds deep learning AI may improve cancer detection (UMass Chan)",
+   "url": "https://www.umassmed.edu/news/news-archives/2021/01/mammography-expert-finds-deep-learning-artificial-intelligence-may-improve-cancer-detection/",
+   "date": "2021-01-11",
+   "outcome": "skipped",
+   "reason": "First public as an arXiv preprint on 2019-12-23, before the site's 2020 start; the Nature Medicine paper is its journal version. Raised in the run report.",
+   "found_by": [
+    "bf-2021-health-12",
+    "bf-2021-health-13"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "FDA clears first AI device to find possible cancerous hot spots during colonoscopies (AJMC)",
+   "url": "https://www.ajmc.com/view/fda-clears-first-ai-device-to-find-possible-cancerous-hot-spots-during-colonoscopies",
+   "date": "2021-04-09",
+   "outcome": "entry",
+   "entry_id": "2021-04-09-gi-genius-fda-de-novo",
+   "found_by": [
+    "bf-2021-health-14",
+    "bf-2021-health-15"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Multicenter, head-to-head, real-world validation study of seven automated AI diabetic retinopathy screening systems (Diabetes Care, PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8132324",
+   "date": "2021-01-05",
+   "outcome": "entry",
+   "entry_id": "2021-01-05-va-seven-retinopathy-ai-systems",
+   "found_by": [
+    "bf-2021-health-16"
    ],
    "category": "health"
   }

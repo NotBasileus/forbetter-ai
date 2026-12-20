@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks; then 2021-01-01 to 2021-03-31 (Q1 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-climate-1",
@@ -47,6 +47,21 @@
    "id": "bf-2021-climate-9",
    "query": "Climate TRACE launch September 2021 AI satellite emissions inventory results underreported",
    "results": 20
+  },
+  {
+   "id": "bf-2021-climate-10",
+   "query": "machine learning climate emissions 2021 January February March results deforestation alerts OR methane leaks found satellite AI study published",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-climate-11",
+   "query": "2021 AI industrial emissions reduction measured result company case study cement OR steel OR chemical plant energy cut percent early 2021",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-climate-12",
+   "query": "2021 machine learning aviation OR shipping fuel savings measured trial results airline OR shipping company percent CO2 cut",
+   "results": 10
   }
  ],
  "items": [
@@ -113,6 +128,50 @@
    "entry_id": "2021-09-16-climate-trace-first-inventory",
    "found_by": [
     "bf-2021-climate-9"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Mapping global methane emissions from space with deep learning (Google Research)",
+   "url": "https://research.google/blog/mapping-global-methane-emissions-from-space-with-deep-learning/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Later work outside the window; not opened.",
+   "found_by": [
+    "bf-2021-climate-10"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Artificial intelligence helps cut emissions and costs in cement plants (McKinsey)",
+   "url": "https://www.mckinsey.com/industries/chemicals/our-insights/artificial-intelligence-helps-cut-emissions-and-costs-in-cement-plants",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Consultancy article; not opened.",
+   "found_by": [
+    "bf-2021-climate-11"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "250,000 tonnes of shipping CO2 emissions saved thanks to machine learning insight (Southampton)",
+   "url": "https://www.southampton.ac.uk/news/2020/07/machine-learning-saves-co2.page",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Already held as a lead for the 2020 backfill.",
+   "found_by": [
+    "bf-2021-climate-12"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Alaska Airlines AI flight dispatch with Airspace Intelligence (Fortune)",
+   "url": "https://fortune.com/2021/07/27/alaska-airlines-ai-flight-dispatch-airspace-intelligence",
+   "date": "2021-07-27",
+   "outcome": "entry",
+   "entry_id": "2021-07-27-alaska-airlines-flyways-trial",
+   "found_by": [
+    "bf-2021-climate-12"
    ],
    "category": "climate"
   }

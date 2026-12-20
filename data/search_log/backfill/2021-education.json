@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks; then 2021-01-01 to 2021-03-31 (Q1 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-education-1",
@@ -51,6 +51,21 @@
   {
    "id": "bf-2021-education-10",
    "query": "2021 study AI chatbot OR predictive analytics college students retention OR enrollment results randomized Georgia State OR university nudges",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-education-11",
+   "query": "\"Writing Pal\" strategy uptake adaptive feedback Journal of Educational Computing Research 2021 10.1177/07356331211045304",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-education-12",
+   "query": "AI education 2021 study results January February March machine learning tutoring OR automated feedback OR early warning students randomized effect published",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-education-13",
+   "query": "2021 automated essay scoring OR AI reading tutor OR speech recognition reading app study results students improved early 2021 published",
    "results": 10
   }
  ],
@@ -152,6 +167,40 @@
    "reason": "Not opened; the title points to earlier summer-melt enrollment work, not a result in this window.",
    "found_by": [
     "bf-2021-education-10"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Strategy uptake in Writing Pal: adaptive feedback and instruction (NSF PAR)",
+   "url": "https://par.nsf.gov/servlets/purl/10344106",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Online date still not found; kept as a lead.",
+   "found_by": [
+    "lead",
+    "bf-2021-education-11"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Automated Feedback to Peer Tutors Increases Their Talk Moves and Learner Reasoning but Not the Balance of Talk (arXiv)",
+   "url": "https://arxiv.org/pdf/2611.07072",
+   "date": null,
+   "outcome": "lead",
+   "reason": "A 2026 randomized trial outside the window; the arXiv date was not on the page read. Held as a lead.",
+   "found_by": [
+    "bf-2021-education-12"
+   ],
+   "category": "education"
+  },
+  {
+   "title": "Can an AI tutor teach your child to read? (Hechinger Report)",
+   "url": "https://hechingerreport.org/can-an-ai-tutor-teach-your-child-to-read/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Later coverage outside the window; not opened.",
+   "found_by": [
+    "bf-2021-education-13"
    ],
    "category": "education"
   }

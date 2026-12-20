@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks; then 2021-01-01 to 2021-03-31 (Q1 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-public-services-1",
@@ -47,6 +47,21 @@
    "id": "bf-2021-public-services-9",
    "query": "2021 public agency chatbot OR virtual assistant results calls reduced OR wait times cut percent state OR city machine learning",
    "results": 18
+  },
+  {
+   "id": "bf-2021-public-services-10",
+   "query": "2021 government agency AI results early 2021 machine learning benefits processing OR fraud detection OR translation OR court backlog evaluation measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-public-services-11",
+   "query": "\"2021\" AI humanitarian OR disaster response results machine learning damage assessment satellite aid delivered faster WFP OR Red Cross evaluation",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-public-services-12",
+   "query": "early 2021 AI chatbot vaccine OR COVID helpline government results conversations answered calls diverted percent evaluation",
+   "results": 15
   }
  ],
  "items": [
@@ -148,6 +163,39 @@
     "bf-2021-public-services-9"
    ],
    "category": "public-services"
+  },
+  {
+   "title": "DEEP: Digital Engine for Emergency Photo-analysis (WFP Innovation)",
+   "url": "https://innovation.wfp.org/node/273",
+   "date": "2021-04-27",
+   "outcome": "skipped",
+   "reason": "No figures; speed gain described only in words.",
+   "found_by": [
+    "bf-2021-public-services-11"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Effectiveness of chatbots on COVID vaccine confidence and acceptance in Thailand, Hong Kong, and Singapore (npj Digital Medicine)",
+   "url": "https://www.nature.com/articles/s41746-023-00843-6",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Randomized trial with mixed and partly negative results; the page shows no exact date and does not state the chatbots' AI role. Held as a lead.",
+   "found_by": [
+    "bf-2021-public-services-12"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Colorado COVID-19 vaccine chatbot in community health centers (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9989411",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Use counts and intent-matching accuracy only, no control; title, journal and date not shown on the page. Held as a lead.",
+   "found_by": [
+    "bf-2021-public-services-12"
+   ],
+   "category": "health"
   }
  ]
 }

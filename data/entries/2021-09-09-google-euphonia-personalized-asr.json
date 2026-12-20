@@ -1,0 +1,37 @@
+{
+  "id": "2021-09-09-google-euphonia-personalized-asr",
+  "date": "2021-09-09",
+  "added": "2026-12-20",
+  "title": "Personalized speech recognition cut errors for people with speech disorders: Google",
+  "project": "google-personalized-asr-disordered-speech",
+  "category": "accessibility",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "major",
+  "significance_reason": "Word errors 4.6% against 31% for standard speech recognition",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google Research, through Project Euphonia.",
+  "in_short": "Google trained speech recognition models on recordings from individual people whose speech is hard to understand, such as people with ALS or cerebral palsy. In tests on their own recorded phrases, the personal models made far fewer errors than standard recognition, and fewer than expert human listeners.",
+  "impact": "Across 432 people with self-reported disordered speech who each recorded at least 300 short phrases, personalized models had a word error rate of 4.6% against 31% for speaker-independent models, per the Interspeech paper abstract. For severely impaired speech, median errors on short home-automation phrases fell from about 89% to 13%, per Google's blog. Personalized models also beat three speech professionals transcribing the same phrases.",
+  "caveats": "Google's own conference paper and blog; tested on held-out recordings of short phrases, not in daily use or conversation. Participants self-reported their speech disorders. Up-to figures in the blog are not rated. The papers were presented at Interspeech 2021, so the result may be public slightly before the blog date.",
+  "in_detail": "Speaker-independent recognition models were fine-tuned for each speaker on their own Project Euphonia recordings, holding out 10% of utterances for testing. Error rates were compared with the unadapted base model and with expert human transcription of 30 utterances per speaker. The Euphonia corpus held over 1 million utterances from 1,330 speakers by August 2021.",
+  "sources": [
+    {
+      "title": "Automatic Speech Recognition of Disordered Speech: Personalized models outperforming human listeners on short phrases (Google Research)",
+      "url": "https://research.google/pubs/automatic-speech-recognition-of-disordered-speech-personalized-models-outperforming-human-listeners-on-short-phrases/",
+      "kind": "primary"
+    },
+    {
+      "title": "Personalized ASR Models from a Large and Diverse Disordered Speech Dataset (Google Research blog)",
+      "url": "https://research.google/blog/personalized-asr-models-from-a-large-and-diverse-disordered-speech-dataset/",
+      "kind": "primary"
+    }
+  ]
+}

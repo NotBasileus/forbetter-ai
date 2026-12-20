@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks; then 2021-01-01 to 2021-03-31 (Q1 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-science-1",
@@ -46,6 +46,21 @@
   {
    "id": "bf-2021-science-9",
    "query": "\"2021\" AI helped scientists result physics OR chemistry OR mathematics deep learning \"for the first time\" June 2021 university news",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-science-10",
+   "query": "machine learning scientific discovery January February March 2021 published Nature OR Science AI found new results university news 2021",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-science-11",
+   "query": "Wagner \"Constructions in combinatorics via neural networks\" counterexample conjectures reinforcement learning 2021",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-science-12",
+   "query": "2021 machine learning astronomy OR physics discovery February 2021 neural network identified new objects announced university press release",
    "results": 10
   }
  ],
@@ -146,6 +161,39 @@
    "reason": "Already on the site (DeepMind AI-guided maths).",
    "found_by": [
     "bf-2021-science-9"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Constructions in combinatorics via neural networks (arXiv)",
+   "url": "https://arxiv.org/abs/2104.14516",
+   "date": "2021-04-29",
+   "outcome": "entry",
+   "entry_id": "2021-04-29-wagner-rl-counterexamples-combinatorics",
+   "found_by": [
+    "bf-2021-science-11"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Astronomers used machine learning to mine data from South Africa's MeerKAT telescope (UWC)",
+   "url": "https://www.uwc.ac.za/news-and-announcements/news/science-astronomers-used-machine-learning-to-mine-data-from-south-africas-meerkat-telescope",
+   "date": "2023-04-05",
+   "outcome": "lead",
+   "reason": "A 2023 result (MNRAS); the earliest date, possibly an arXiv preprint, is not confirmed. Held as a lead.",
+   "found_by": [
+    "bf-2021-science-12"
+   ],
+   "category": "science"
+  },
+  {
+   "title": "Warwick press release on fifty new planets",
+   "url": "https://warwick.ac.uk/newsandevents/pressreleases/fifty_new_planets/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Same 2020 result as the Fortune lead; held for the 2020 backfill. Not opened.",
+   "found_by": [
+    "bf-2021-science-12"
    ],
    "category": "science"
   }

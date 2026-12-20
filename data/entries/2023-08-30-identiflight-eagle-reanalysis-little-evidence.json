@@ -1,0 +1,33 @@
+{
+  "id": "2023-08-30-identiflight-eagle-reanalysis-little-evidence",
+  "date": "2023-08-30",
+  "added": "2026-12-20",
+  "title": "Reanalysis found little evidence the AI system cut eagle deaths: IdentiFlight",
+  "project": "identiflight-eagle-curtailment",
+  "category": "nature",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Challenges one site's result for a tool not widely relied on",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "Manuela Huso and Daniel Dalthorp, with the US Geological Survey Forest and Rangeland Ecosystem Science Center.",
+  "in_short": "Two scientists reanalysed the 2021 Wyoming study that credited an AI camera system with cutting eagle deaths at a wind farm by 82%. Correcting what they saw as errors, they found the data may not show any reduction at all.",
+  "impact": "The reanalysis estimates a 50% reduction with a confidence interval from -159% to 89%, so the data are consistent with no reduction. The authors name four problems in the original: ignoring yearly variation, causal claims from one treatment year at one site, an inflated effect size, and 7 of 42 fatalities left out. On the Journal of Applied Ecology abstract (USGS record).",
+  "caveats": "It reanalyses the original 2021 paper, not the authors' 2022 follow-up with more data, which the abstract does not address. It does not show the system fails; it shows one site's data cannot establish the size of the effect. Rated minor because the tool is not widely relied on.",
+  "in_detail": "The authors re-estimated the before-after-control-impact effect allowing for annual variation in fatality rates and including all recorded fatalities. The wide interval reflects a single treatment site with one year of treatment in the original analysis.",
+  "sources": [
+    {
+      "title": "Reanalysis indicates little evidence of reduction in eagle mortality rate by automated curtailment of wind turbines (Journal of Applied Ecology, USGS record)",
+      "url": "https://www.usgs.gov/publications/reanalysis-indicates-little-evidence-reduction-eagle-mortality-rate-automated",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2021-01-21-identiflight-eagle-deaths-wyoming"
+}

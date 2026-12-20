@@ -1,0 +1,37 @@
+{
+  "id": "2021-04-29-wagner-rl-counterexamples-combinatorics",
+  "date": "2021-04-29",
+  "added": "2026-12-20",
+  "title": "Reinforcement learning found counterexamples to open combinatorics conjectures: Wagner",
+  "project": "wagner-rl-combinatorics-counterexamples",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Claimed counterexamples to open problems; no outside check found",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Adam Zsolt Wagner of Tel Aviv University.",
+  "in_short": "A mathematician used a simple reinforcement learning method to search for objects that break unproven conjectures, and reported counterexamples to several open questions in graph theory and combinatorics.",
+  "impact": "Per the arXiv preprint, the deep cross-entropy method found constructions refuting a question of Brualdi and Cao on permanents of pattern-avoiding matrices and several problems about the adjacency and distance eigenvalues of graphs. The abstract does not give how many problems were refuted in total.",
+  "caveats": "A single-author preprint; no journal version or outside check was found in the pages opened, so it is capped at moderate. Counterexamples are explicit objects that others can check, but that check is not reported here.",
+  "in_detail": "The search for a counterexample was framed as a game for a reinforcement learning agent trained with the deep cross-entropy method, which produced explicit graphs and matrices. The paper targets problems on matrix permanents and on graph eigenvalues. Wagner presented the approach at a Georgia Tech graph theory seminar in November 2021.",
+  "sources": [
+    {
+      "title": "Constructions in combinatorics via neural networks (arXiv)",
+      "url": "https://arxiv.org/abs/2104.14516",
+      "kind": "primary"
+    },
+    {
+      "title": "Constructions in combinatorics via neural networks, graph theory seminar (Georgia Tech)",
+      "url": "https://math.gatech.edu/seminars-colloquia/series/graph-theory-seminar/adam-zsolt-wagner-20211130",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2017-10-01 to 2017-12-31; then 2017-07-01 to 2017-09-30",
+ "window": "2017-10-01 to 2017-12-31; then 2017-07-01 to 2017-09-30; then 2017-06-12 to 2017-06-30",
  "searches": [
   {
    "id": "bf-2017-education-1",
@@ -31,6 +31,21 @@
   {
    "id": "bf-2017-education-6",
    "query": "automated essay feedback OR intelligent tutoring system randomized trial 2017 results students learning gains published",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-education-7",
+   "query": "AI education June 2017 study results students adaptive learning OR tutor OR chatbot published",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-education-8",
+   "query": "early warning system machine learning students 2017 school district results graduation OR dropout evaluation",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-education-9",
+   "query": "language learning app OR math software machine learning 2017 randomized evaluation students results Duolingo OR ASSISTments OR Khan",
    "results": 10
   }
  ],

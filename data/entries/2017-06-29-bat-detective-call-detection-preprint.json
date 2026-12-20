@@ -1,0 +1,40 @@
+{
+  "id": "2017-06-29-bat-detective-call-detection-preprint",
+  "date": "2017-06-29",
+  "added": "2026-12-20",
+  "title": "Neural network found more bat calls in recordings than commercial tools: Bat Detective",
+  "project": "bat-detective-batdetect",
+  "category": "nature",
+  "regions": [
+    "United Kingdom",
+    "Romania",
+    "Bulgaria"
+  ],
+  "org_types": [
+    "university",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Bat passes counted about 8% higher than with a commercial tool",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University College London with the Zoological Society of London, the Bat Conservation Trust, the British Trust for Ornithology, Imperial College London and others.",
+  "in_short": "On past survey recordings, a neural network trained on volunteers' labels picked out more bat calls than the commercial software surveyors use, though counts of bat passes rose only a little.",
+  "impact": "On the bioRxiv preprint, both versions of the network beat every algorithm and commercial system tested on average precision and recall across three test sets. The commercial systems found at most 44 to 60% of known calls, and 25% on road transect recordings. On five years of road transect monitoring in Jersey, the fast version found 107.69 calls per sampling event against 64.95 for SonoBat, and 29.57 bat passes against 27.27.",
+  "caveats": "Results come from past recordings and were reported by the team that built the tool, in its own preprint. Counts of bat passes, the measure closest to what surveys track, rose only slightly. Training used 2,812 clips from Romania and Bulgaria, so performance elsewhere is not shown.",
+  "in_detail": "The team trained convolutional networks on citizen-science annotations of search-phase calls and compared them with SonoBat, SCAN'R, Kaleidoscope and two in-house baselines on held-out data from Romania and Bulgaria, UK road transects and a Norfolk static survey. The fast model processed a full transect in 24 seconds on an ordinary processor.",
+  "sources": [
+    {
+      "title": "Bat Detective: deep learning tools for bat acoustic signal detection (bioRxiv)",
+      "url": "https://www.biorxiv.org/content/10.1101/156869v1",
+      "kind": "primary"
+    },
+    {
+      "title": "Bat Detective preprint record (University of the Sunshine Coast research repository)",
+      "url": "https://research.usc.edu.au/esploro/outputs/preprint/Bat-Detective---Deep-Learning-Tools/99584906102621",
+      "kind": "primary"
+    }
+  ]
+}

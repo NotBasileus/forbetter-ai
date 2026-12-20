@@ -1,0 +1,37 @@
+{
+  "id": "2017-11-13-ibm-found-in-translation-reaction-prediction",
+  "date": "2017-11-13",
+  "added": "2026-12-20",
+  "title": "Translation-style model predicted chemical reaction products more often: IBM Research",
+  "project": "ibm-rxn-reaction-prediction",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Top-1 accuracy 80.3% against 74.0% for the best earlier method",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "IBM Research in Zurich.",
+  "in_short": "In benchmark tests on reactions from US patents, a model borrowed from language translation predicted the main product of a chemical reaction more often than the best earlier method.",
+  "impact": "On the authors' arXiv preprint, the model predicted the correct product for 80.3% of reactions in a standard US patent test set of about 40,000 reactions, against 74.0% for the best earlier method on the same set. On a larger, noisier patent dataset with no earlier benchmark it reached 65.4%.",
+  "caveats": "These are benchmark results on past patent records, reported by IBM in its own preprint. They measure prediction accuracy, not whether chemists work faster or make fewer failed experiments. The 65.4% figure has no comparison.",
+  "in_detail": "The team treated reactants and products as text strings and trained a sequence-to-sequence network, without hand-written reaction rules, on about 409,000 training reactions. It was compared with the Weisfeiler-Lehman Difference Network on the same test split, counting multi-product reactions as wrong, which the authors say makes the comparison conservative.",
+  "sources": [
+    {
+      "title": "\"Found in Translation\": Predicting Outcomes of Complex Organic Chemistry Reactions using Neural Sequence-to-Sequence Models (arXiv)",
+      "url": "https://arxiv.org/abs/1711.04810",
+      "kind": "primary"
+    },
+    {
+      "title": "Machine learning tool predicts products of organic reactions by treating chemistry like language (Chemistry World)",
+      "url": "https://www.chemistryworld.com/news/ai-translates-chemistry-to-predict-reaction-outcomes/3008397.article",
+      "kind": "independent"
+    }
+  ]
+}

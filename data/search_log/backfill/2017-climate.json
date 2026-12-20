@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2017-10-01 to 2017-12-31; then 2017-07-01 to 2017-09-30",
+ "window": "2017-10-01 to 2017-12-31; then 2017-07-01 to 2017-09-30; then 2017-06-12 to 2017-06-30",
  "searches": [
   {
    "id": "bf-2017-climate-1",
@@ -31,6 +31,21 @@
   {
    "id": "bf-2017-climate-6",
    "query": "machine learning extreme weather climate data detection 2017 neural network results cyclones atmospheric rivers paper",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-climate-7",
+   "query": "machine learning climate June 2017 results satellite deforestation OR emissions OR glaciers study",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-climate-8",
+   "query": "AI carbon emissions reduction 2017 measured results company OR city machine learning reported tonnes",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-climate-9",
+   "query": "deep learning climate science 2017 paper clouds OR sea ice OR ocean temperature results faster or more accurate",
    "results": 10
   }
  ],

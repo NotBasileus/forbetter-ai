@@ -1,0 +1,40 @@
+{
+  "id": "2017-11-01-dascena-ucsf-sepsis-randomized-trial",
+  "date": "2017-11-01",
+  "added": "2026-12-20",
+  "title": "Sepsis alert algorithm shortened ICU patients' stays in a trial: Dascena, UCSF",
+  "project": "dascena-insight-sepsis",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "hospital",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Hospital stay 20.6% shorter than with the existing sepsis detector",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "UCSF Medical Center and Dascena, with funding from the US National Science Foundation and National Institute of Nursing Research.",
+  "in_short": "In a small randomized trial in two intensive care units, patients whose nurses got machine learning sepsis warnings left hospital sooner and died less often than patients monitored with the hospital's existing sepsis alert.",
+  "impact": "On the BMJ Open Respiratory Research paper, average hospital stay was 10.3 days with the algorithm against 13.0 days with the existing electronic record sepsis detector, a 20.6% reduction. In-hospital mortality was 8.96% against 21.3%, and ICU stay 6.31 against 8.40 days. 142 patients were randomized.",
+  "caveats": "One centre, two ICUs, 142 patients and one season, as the authors note. The trial was open-label, and several authors work for, consult for or are funded by Dascena. Mortality was a secondary outcome. The exact online publication day was not confirmed; the date used is from repository metadata for November 2017.",
+  "in_detail": "A single-centre, open-label randomized controlled trial run from December 2016 to February 2017 in 32 ICU beds, with 1:1 computer-generated allocation. The control arm used the existing EHR severe sepsis detector; the intervention arm added the algorithm, which phoned the charge nurse when its risk score passed a threshold.",
+  "sources": [
+    {
+      "title": "Effect of a machine learning-based severe sepsis prediction algorithm on patient survival and hospital length of stay: a randomised clinical trial (BMJ Open Respiratory Research, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/5687546",
+      "kind": "primary"
+    },
+    {
+      "title": "Shimabukuro et al. 2017 trial paper (eScholarship, University of California)",
+      "url": "https://escholarship.org/content/qt47g9g8cj/qt47g9g8cj.pdf",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2017-10-25-dascena-cape-regional-sepsis-mortality"
+}

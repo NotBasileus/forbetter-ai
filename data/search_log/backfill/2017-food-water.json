@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2017-10-01 to 2017-12-31; then 2017-07-01 to 2017-09-30",
+ "window": "2017-10-01 to 2017-12-31; then 2017-07-01 to 2017-09-30; then 2017-06-12 to 2017-06-30",
  "searches": [
   {
    "id": "bf-2017-food-water-1",
@@ -31,6 +31,21 @@
   {
    "id": "bf-2017-food-water-6",
    "query": "PlantVillage cassava disease deep learning Frontiers 2017 Ramcharan accuracy transfer learning",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-food-water-7",
+   "query": "machine learning farmers OR crops OR water June 2017 results app pilot reported",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-food-water-8",
+   "query": "AI food security OR irrigation OR fisheries monitoring June 2017 machine learning study published results",
+   "results": 10
+  },
+  {
+   "id": "bf-2017-food-water-9",
+   "query": "machine learning crop yield OR pest detection OR food waste 2017 results deployed farmers percent",
    "results": 10
   }
  ],

@@ -1,0 +1,32 @@
+{
+  "id": "2023-03-23-pge-epic-transformer-failure-prediction",
+  "date": "2023-03-23",
+  "added": "2026-12-20",
+  "title": "Machine learning flagged failing transformers earlier but with lower precision: PG&E",
+  "project": "pge-transformer-failure-prediction",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Recall rose against the status quo while precision fell",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Pacific Gas and Electric Company, under California's EPIC research program.",
+  "in_short": "A California utility used machine learning on smart meter data to predict which neighbourhood transformers would fail, so crews could replace them first. In tests on past data it caught more failures than the utility's usual approach, though most warnings were still wrong.",
+  "impact": "On a held-out test set, the 30-day planning model scored an F1 of 0.029 per day against 0.007 for the status quo, with recall of 0.023 against 0.003 but precision of 0.039 against 0.114. Engineers reviewed more than 270 predictions between April 2021 and February 2022 and confirmed 64% as relevant transformer anomalies. Of 16 field interventions, 11 succeeded. Per PG&E's final report.",
+  "caveats": "PG&E's own report. The model still missed most failures and most daily warnings were false. The utility's usual method had higher precision, so the gain is in failures caught, not in accuracy of each warning. Outages avoided or customer minutes saved were not measured. Run as a demonstration, not yet an operational product.",
+  "in_detail": "Gradient-boosted tree models (XGBoost) combined smart meter voltage, asset, weather and load data to predict transformer failures on 30-day and 7-day horizons. Predictions were generated monthly and reviewed by engineers, and some transformers and meters were replaced proactively. A second part, predicting outages from meter events, stayed at an early stage.",
+  "sources": [
+    {
+      "title": "EPIC 3.20 Data Analytics for Predictive Maintenance, final report (PG&E)",
+      "url": "https://PGE.com/assets/pge/docs/about/corporate-responsibility-and-sustainability/PGE-EPIC-Project-3.20.pdf",
+      "kind": "primary"
+    }
+  ]
+}

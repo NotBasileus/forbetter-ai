@@ -1,0 +1,37 @@
+{
+  "id": "2021-05-06-mayo-ai-ecg-eagle-trial",
+  "date": "2021-05-06",
+  "added": "2026-12-20",
+  "title": "AI reading of routine ECGs found more weak hearts in primary care trial: Mayo Clinic",
+  "project": "mayo-ai-ecg-low-ejection-fraction",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "New low ejection fraction diagnoses 2.1% against 1.6% with usual care",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Mayo Clinic primary care teams and researchers, who developed the algorithm and ran the trial.",
+  "in_short": "In a large trial in primary care, doctors who were shown an AI reading of their patients' routine heart tracings diagnosed a weakened heart pump more often than doctors working as usual.",
+  "impact": "Among 22,641 adults without prior heart failure, new diagnoses of low ejection fraction within 90 days were 2.1% in the intervention arm against 1.6% with usual care (odds ratio 1.32). Among patients the AI flagged, about 6% of the cohort, diagnoses were 19.5% against 14.5%, and echocardiogram use was 49.6% against 38.1%. Overall echocardiogram use did not differ significantly. On the Nature Medicine abstract (PubMed).",
+  "caveats": "The measured outcome is diagnosis, a step before any health benefit; the trial did not report whether patients lived longer or felt better. One health system in the United States, and the algorithm was built by the same institution that ran the trial. Healthcare IT News reports five extra diagnoses per 1,000 patients screened.",
+  "in_detail": "A pragmatic cluster-randomized trial (EAGLE) assigned 120 primary care teams from 45 clinics or hospitals to receive AI-ECG results or usual care, covering 358 clinicians. The pre-specified primary endpoint, a new diagnosis of ejection fraction of 50% or less within 90 days of the ECG, was met.",
+  "sources": [
+    {
+      "title": "Artificial intelligence-enabled electrocardiograms for identification of patients with low ejection fraction: a pragmatic, randomized clinical trial (Nature Medicine, PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33958795/",
+      "kind": "primary"
+    },
+    {
+      "title": "Mayo Clinic trial signals potential for AI-guided heart disease detection (Healthcare IT News)",
+      "url": "https://healthcareitnews.com/node/548334",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2021-05-12-stanford-handwriting-bci-nature",
+  "date": "2021-05-12",
+  "added": "2026-12-20",
+  "title": "Peer review confirms handwriting brain implant at 90 characters a minute: BrainGate",
+  "project": "braingate-stanford-handwriting-bci",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Stanford University, Brown University, the Providence VA Medical Center and Massachusetts General Hospital, in the BrainGate trial.",
+  "in_short": "The handwriting brain implant first shown in a 2020 preprint passed peer review in Nature with the same main result: a paralyzed man wrote text by imagining handwriting, more than twice as fast as with earlier implants.",
+  "impact": "The Nature paper reports 90 characters per minute in copy-typing at 94.1% raw online accuracy, rising above 99% offline with a general-purpose autocorrect. Free typing reached 73.8 characters per minute. The best earlier intracortical cursor system peaked at about 40 characters per minute. The figures match the preprint.",
+  "caveats": "Still one participant in a research trial. The comparison is with earlier research devices, not his everyday tools. The paper gives 5.4% real-time character error in the text and 5.9% in a table.",
+  "in_detail": "A two-layer recurrent neural network decoded binned motor-cortex activity into probabilities for 31 characters every 100 milliseconds, with a one-second delay. An offline 50,000-word bigram language model further reduced errors. The NIH announcement compares the speed with smartphone typing by people of a similar age.",
+  "sources": [
+    {
+      "title": "High-performance brain-to-text communication via handwriting (Nature, PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8163299/",
+      "kind": "primary"
+    },
+    {
+      "title": "Composing thoughts: mental handwriting produces brain activity that can be turned into text (NINDS)",
+      "url": "https://www.ninds.nih.gov/news-events/news/press-releases/composing-thoughts-mental-handwriting-produces-brain-activity-can-be-turned-text",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2020-07-02-stanford-handwriting-bci-preprint"
+}

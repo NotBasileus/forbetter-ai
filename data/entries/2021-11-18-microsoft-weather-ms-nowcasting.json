@@ -1,0 +1,37 @@
+{
+  "id": "2021-11-18-microsoft-weather-ms-nowcasting",
+  "date": "2021-11-18",
+  "added": "2026-12-20",
+  "title": "Deep learning rain nowcasts beat physics and radar baselines by about a fifth: Microsoft",
+  "project": "microsoft-weather-ms-nowcasting",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "20-25% better than a physics model and optical flow, rated on 20%",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Microsoft, for its Microsoft Weather service.",
+  "in_short": "Microsoft built an AI model that predicts rain up to six hours ahead from radar images, and it now runs the rain forecasts in its weather service. On past data it was about a fifth more accurate than the standard methods it was compared with.",
+  "impact": "Per the authors' preprint, the model outperformed optical-flow extrapolation and the physics-based HRRR model by 20-25% on multiple metrics averaged over all lead times. It powers Microsoft Weather's operational precipitation nowcasting product.",
+  "caveats": "Reported by the company that built and runs it, in a workshop preprint; the metrics behind the 20-25% figure are not named in the abstract. The range is rated on its lower end. The abstract does not name the region; its HRRR baseline is a US model. Whether users got better warnings was not measured.",
+  "in_detail": "An encoder-forecaster convolutional LSTM takes a sequence of radar reflectivity mosaics with a large receptive field and predicts reflectivity up to six hours ahead, conditioned on HRRR forecasts. It was compared with optical flow and HRRR on the same cases. It was presented at the NeurIPS 2021 workshop on Tackling Climate Change with Machine Learning.",
+  "sources": [
+    {
+      "title": "MS-nowcasting: Operational Precipitation Nowcasting with Convolutional LSTMs at Microsoft Weather (arXiv)",
+      "url": "https://arxiv.org/abs/2111.09954",
+      "kind": "primary"
+    },
+    {
+      "title": "MS-nowcasting (Microsoft Research)",
+      "url": "https://microsoft.com/en-us/research/?p=816427",
+      "kind": "primary"
+    }
+  ]
+}

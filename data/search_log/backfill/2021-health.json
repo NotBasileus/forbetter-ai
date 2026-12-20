@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-health-1",
@@ -31,6 +31,31 @@
   {
    "id": "bf-2021-health-6",
    "query": "Epic sepsis model external validation JAMA Internal Medicine 2021 missed",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-health-7",
+   "query": "AI randomized trial results published 2021 April OR May OR June artificial intelligence improved patients outcome",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-health-8",
+   "query": "EAGLE trial AI-ECG low ejection fraction Mayo Clinic Yao 2021 medRxiv OR press release",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-health-9",
+   "query": "\"Clinical integration of machine learning for curative-intent radiation treatment of patients with prostate cancer\" Nature Medicine 2021",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-health-10",
+   "query": "AI deployed hospital 2021 study results reduced deaths OR readmissions OR time to treatment machine learning May 2021",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-health-11",
+   "query": "FDA authorizes software that can help identify prostate cancer Paige Prostate September 2021 7.3%",
    "results": 10
   }
  ],
@@ -98,6 +123,52 @@
    "reason": "Rechecked: a Q2 2021 result; kept for that window, after checking for a 2020 preprint.",
    "found_by": [
     "lead"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Artificial intelligence-enabled electrocardiograms for identification of patients with low ejection fraction (Nature Medicine, PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33958795/",
+   "date": "2021-05-06",
+   "outcome": "entry",
+   "entry_id": "2021-05-06-mayo-ai-ecg-eagle-trial",
+   "found_by": [
+    "bf-2021-health-7",
+    "bf-2021-health-8"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI outperforms humans in creating cancer treatments, but do doctors trust it? (UHN)",
+   "url": "https://www.uhn.ca/corporate/News/PressReleases/Pages/AI_outperforms_humans_in_creating_cancer_treatments_but_do_doctors_trust_it_It_depends.aspx",
+   "date": "2021-06-03",
+   "outcome": "entry",
+   "entry_id": "2021-06-03-princess-margaret-ml-radiotherapy-plans",
+   "found_by": [
+    "bf-2021-health-7",
+    "bf-2021-health-9"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI tool reduces risk of unexpected hospital deaths by 26 per cent (University of Toronto)",
+   "url": "https://www.utoronto.ca/news/ai-tool-reduces-risk-unexpected-hospital-deaths-26-cent-study",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "CHARTwatch is already on the site; outside the window.",
+   "found_by": [
+    "bf-2021-health-10"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "FDA Authorizes Software that Can Help Identify Prostate Cancer (FDA)",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-authorizes-software-can-help-identify-prostate-cancer",
+   "date": "2021-09-22",
+   "outcome": "entry",
+   "entry_id": "2021-09-22-paige-prostate-fda-de-novo",
+   "found_by": [
+    "bf-2021-health-11"
    ],
    "category": "health"
   }

@@ -1,0 +1,32 @@
+{
+  "id": "2022-03-17-georgia-state-perimeter-chatbot-rct",
+  "date": "2022-03-17",
+  "added": "2026-12-20",
+  "title": "AI chatbot texts nudged community college students to file aid forms: Georgia State",
+  "project": "georgia-state-ai-chatbot",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Early registration up 4.6%; other outcomes larger; rated on the lowest",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Georgia State University's Perimeter College, with researchers Katharine Meyer and Lindsay Page of Brown University's Annenberg Institute.",
+  "in_short": "At a mostly Black community college in Georgia, students who got texts from an AI chatbot were more likely to apply for financial aid, register early and stay enrolled than students who did not.",
+  "impact": "In a randomized trial with about 11,000 students in 2020-21, texted students were 16% more likely to file financial aid applications by January and 4.6% more likely to register early for spring. About 40% of invited students attended a support camp against 24% without texts. Students sent messages about unpaid balances were 36% less likely to be dropped for debts. Per Inside Higher Ed.",
+  "caveats": "Known only from news coverage of a conference presentation; no paper was opened. The outcomes are steps such as forms filed and registrations, not grades or graduation. The coverage describes it as Georgia State's trial, so it is treated as self-reported. Outcomes point to different levels, so it is rated on the smallest. The result may have been public before this date.",
+  "in_detail": "The chatbot sent personalised texts, at most three a week, about deadlines, aid, balances and campus services, and answered questions from a bank of thousands of prepared answers. Students were randomly assigned to receive messages, with non-texted students as the comparison. Results were presented at the Association for Education Finance and Policy conference.",
+  "sources": [
+    {
+      "title": "Inside Higher Ed report on Georgia State chatbot trials",
+      "url": "https://www.insidehighered.com/news/2022/03/18/new-study-explores-how-use-chat-bots-retain-students",
+      "kind": "primary"
+    }
+  ]
+}

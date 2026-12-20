@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-weather-1",
@@ -31,6 +31,26 @@
   {
    "id": "bf-2021-weather-6",
    "query": "AI weather OR climate 2021 September machine learning model published results subseasonal OR monsoon forecast improved",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-weather-7",
+   "query": "machine learning weather forecast 2021 operational OR study improved forecast skill rainfall OR hurricane OR heat April May June 2021 results",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-weather-8",
+   "query": "Sobash neural network severe weather hazard forecasts convection-allowing ensemble Weather and Forecasting abstract updraft helicity",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-weather-9",
+   "query": "AI flood OR wildfire OR landslide early warning 2021 deployed results warnings issued people evacuated machine learning",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-weather-10",
+   "query": "deep learning precipitation nowcasting OR seasonal forecast 2021 paper outperformed operational model skill score percent published",
    "results": 10
   }
  ],
@@ -98,6 +118,40 @@
    "reason": "A summary of several papers; held to date each result separately.",
    "found_by": [
     "bf-2021-weather-6"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "A neural network improves forecasts for severe storm hazards (UCAR)",
+   "url": "https://news.ucar.edu/132793/neural-network-improves-forecasts-severe-storm-hazards",
+   "date": "2021-05-25",
+   "outcome": "lead",
+   "reason": "No figures on the news page; the Weather and Forecasting paper was not found. Held as a lead.",
+   "found_by": [
+    "bf-2021-weather-7",
+    "bf-2021-weather-8"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "Tracking our progress on flood forecasting (Google)",
+   "url": "https://blog.google/innovation-and-ai/products/tracking-our-progress-on-flood-forecasting/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Google flood forecasting is already on the site.",
+   "found_by": [
+    "bf-2021-weather-9"
+   ],
+   "category": "weather"
+  },
+  {
+   "title": "MS-nowcasting: Operational Precipitation Nowcasting with Convolutional LSTMs at Microsoft Weather (arXiv)",
+   "url": "https://arxiv.org/abs/2111.09954",
+   "date": "2021-11-18",
+   "outcome": "entry",
+   "entry_id": "2021-11-18-microsoft-weather-ms-nowcasting",
+   "found_by": [
+    "bf-2021-weather-10"
    ],
    "category": "weather"
   }

@@ -1,0 +1,32 @@
+{
+  "id": "2022-03-17-georgia-state-course-chatbot-rct",
+  "date": "2022-03-17",
+  "added": "2026-12-20",
+  "title": "AI chatbot messages raised the share of students earning a B or higher: Georgia State",
+  "project": "georgia-state-ai-chatbot",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "16% more likely to earn a B or higher than the comparison half",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Researchers at Brown University, in a Georgia State University government course.",
+  "in_short": "In a college government course, students randomly chosen to get course-specific texts from an AI chatbot were more likely to earn a B or better than classmates who did not.",
+  "impact": "About 500 students in a fall 2021 Georgia State government course were randomized, half receiving course-specific chatbot messages. Those students were 16% more likely to earn a B or higher. Per Inside Higher Ed.",
+  "caveats": "One course in one semester, known only from news coverage; no paper was opened. Comparisons of first-generation students who interacted with the bot were not randomized and are left out. The coverage does not show the researchers are separate from the university and the vendor, so it is treated as self-reported. The result may have been public before this date.",
+  "in_detail": "The course version of the chatbot sent messages tied to coursework and campus support, and answered student questions. Random assignment of about half the class gives a direct comparison of grade outcomes. Coverage also reports that students with low high-school grades sought academic help more often when texted.",
+  "sources": [
+    {
+      "title": "Inside Higher Ed report on Georgia State chatbot trials",
+      "url": "https://www.insidehighered.com/news/2022/03/18/new-study-explores-how-use-chat-bots-retain-students",
+      "kind": "primary"
+    }
+  ]
+}

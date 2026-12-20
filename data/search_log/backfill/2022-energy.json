@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-energy-1",
@@ -16,6 +16,21 @@
   {
    "id": "bf-2022-energy-3",
    "query": "DeepMind OR Google AI data center cooling OR commercial building HVAC 2022 results energy saved trial",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-energy-4",
+   "query": "AI energy 2022 results battery OR grid OR wind farm machine learning increased output OR savings measured study summer 2022",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-energy-5",
+   "query": "AI building energy OR HVAC optimization case study 2022 results percent energy reduction verified measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-energy-6",
+   "query": "machine learning power grid utility 2022 results outage prediction OR wildfire shutoff OR demand forecasting measured improvement",
    "results": 10
   }
  ],
@@ -94,6 +109,127 @@
    "reason": "2016 result, before the site's 2020 start.",
    "found_by": [
     "bf-2022-energy-3"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Gridmatic releases 2022 annual energy storage report (Business Wire)",
+   "url": "https://www.businesswire.com/news/home/20230518005222/en",
+   "date": "2023-05-18",
+   "outcome": "skipped",
+   "reason": "The AI gain is what forecasting 'would have' earned in the company's own tests, not a measured result.",
+   "found_by": [
+    "bf-2022-energy-4"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "AES transforms its energy business with AI and H2O.ai",
+   "url": "https://h2o.ai/blog/aes-transforms-its-energy-business-with-ai-and-h2o-ai",
+   "date": "2022-06-20",
+   "outcome": "entry",
+   "entry_id": "2022-06-20-aes-h2o-meter-visits-outages",
+   "found_by": [
+    "bf-2022-energy-4"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Machine learning can boost the value of wind energy (Google)",
+   "url": "https://blog.google/technology/ai/machine-learning-can-boost-value-wind-energy/",
+   "date": "2019",
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run.",
+   "found_by": [
+    "bf-2022-energy-4"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Energy grids plug into AI (NVIDIA)",
+   "url": "https://blogs.nvidia.com/blog/2022/05/23/ai-energy-grids",
+   "date": "2022-05-23",
+   "outcome": "skipped",
+   "reason": "Overview of partners' work; no single measured result.",
+   "found_by": [
+    "bf-2022-energy-4"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Using AI to optimize HVAC systems in buildings (Schneider Electric)",
+   "url": "https://www.se.com/ww/en/insights/electricity-4-0/digitalization/using-ai-to-optimize-systems-in-buildings/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Overview article; no single measured result.",
+   "found_by": [
+    "bf-2022-energy-5"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "MIT AI building energy pilot update",
+   "url": "https://sustainability.mit.edu/article/ai-reduce-building-energy-use-pilot-program-update-and-next-steps",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-energy-5"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Deploying AI-driven smart control in Hong Kong's built environment (EurekAlert)",
+   "url": "https://www.eurekalert.org/news-releases/1139473",
+   "date": "2026-08-03",
+   "outcome": "entry",
+   "entry_id": "2026-08-03-polyu-edge-ai-hvac-test",
+   "found_by": [
+    "bf-2022-energy-5"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Study: AI-enabled BMS cuts HVAC energy use by up to 27% (ACHR News)",
+   "url": "https://www.achrnews.com/articles/166716-study-ai-enabled-bms-cuts-hvac-energy-use-by-up-to-27",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-energy-5"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Avista, PG&E, Ameren AI demonstrations (Yahoo News)",
+   "url": "https://www.yahoo.com/news/avista-pg-e-ameren-ai-091844645.html",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Logged by earlier runs.",
+   "found_by": [
+    "bf-2022-energy-6"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "ML model to predict power outage duration: a utility case study (PMC)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11244009/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run; already in leads.",
+   "found_by": [
+    "bf-2022-energy-6"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "AI, ML add resilience and safety to aging power grid (EE Power)",
+   "url": "https://eepower.com/tech-insights/ai-ml-add-resilience-safety-to-aging-power-grid/",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Overview article.",
+   "found_by": [
+    "bf-2022-energy-6"
    ],
    "category": "energy"
   }

@@ -1,0 +1,33 @@
+{
+  "id": "2022-12-27-brainomix-e-stroke-nhs-networks",
+  "date": "2022-12-27",
+  "added": "2026-12-20",
+  "title": "AI stroke scan reading cut transfer times in NHS networks: Brainomix e-Stroke",
+  "project": "brainomix-e-stroke",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Transfer time cut from 140 to 79 minutes; rated lower outcome",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The Department of Health and Social Care and NHS stroke networks in England, using Brainomix's e-Stroke software.",
+  "in_short": "AI software that reads brain scans was used for more than 111,000 suspected stroke patients in England. An early analysis linked it to faster transfers and more patients recovering without disability.",
+  "impact": "Per the government's release, an early analysis found door-in-door-out time fell from 140 to 79 minutes and time from arrival to treatment by over 60 minutes. The share of patients left with no or slight disability rose from 16% to 48%, which the release says was associated with the technology.",
+  "caveats": "An early analysis with no named design or analyst, reported by the department that funded it. Other changes in stroke care may explain part of the gains. Rated on transfer time, the lower of the outcomes; the disability figure alone would rate higher.",
+  "in_detail": "The software was deployed across 11 stroke networks, five funded through the first round of the AI in Health and Care Awards. In those five networks it was used for over 111,000 suspected stroke patients and helped detect over 4,500 large vessel occlusions.",
+  "sources": [
+    {
+      "title": "Artificial intelligence revolutionising NHS stroke care (GOV.UK)",
+      "url": "https://www.gov.uk/government/news/artificial-intelligence-revolutionising-nhs-stroke-care.",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "id": "tsinghua-nowcastnet",
+  "name": "NowcastNet",
+  "description": "A deep learning model from Tsinghua University, UC Berkeley and the China Meteorological Administration that combines physics with neural networks to forecast heavy rain up to three hours ahead from radar.",
+  "status": "active"
+}

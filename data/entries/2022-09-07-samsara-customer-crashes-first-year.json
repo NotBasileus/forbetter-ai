@@ -1,0 +1,33 @@
+{
+  "id": "2022-09-07-samsara-customer-crashes-first-year",
+  "date": "2022-09-07",
+  "added": "2026-12-20",
+  "title": "Fleets with AI dash cams and telematics report 63% fewer crashes in first year: Samsara",
+  "project": "samsara-ai-dash-cams",
+  "category": "safety",
+  "regions": [
+    "United States",
+    "Canada"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "moderate",
+  "significance_reason": "Crashes down 63% in customers' first year; baseline not defined",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Samsara, reporting data from its fleet customers.",
+  "in_short": "A fleet technology company said customers using its video safety system, including AI dash cams, with its vehicle tracking had far fewer crashes in their first year. The figures are the company's own.",
+  "impact": "Per FleetOwner, reporting Samsara's study of 395 US and Canadian fleets with 793 million miles, crashes fell 63% in the first 12 months for customers using both vehicle telematics and video-based safety. Across all customers, accidents fell 47% and idling 40%.",
+  "caveats": "Company figures with no comparison fleets and no stated baseline or method. The size of the group using video safety is not given. Telematics, AI cameras and coaching are counted together, so the AI's share is unknown. Customers who adopt and stay may differ from others.",
+  "in_detail": "The study covered fleets with at least 100 active devices that started using Samsara's products in 2018 or later, comparing their first 12 months of use. One customer, Chalk Mountain Services, credited AI dash cams with cutting accident costs 86%.",
+  "sources": [
+    {
+      "title": "Samsara study found customers crashes and idling down, utilization up after year of adoption (FleetOwner)",
+      "url": "https://www.fleetowner.com/technology/article/21250030/samsara-study-found-customers-crashes-and-idling-down-utilization-up-after-year-of-adoption",
+      "kind": "independent"
+    }
+  ]
+}

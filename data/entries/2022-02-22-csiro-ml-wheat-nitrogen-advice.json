@@ -1,0 +1,34 @@
+{
+  "id": "2022-02-22-csiro-ml-wheat-nitrogen-advice",
+  "date": "2022-02-22",
+  "added": "2026-12-20",
+  "title": "AI nitrogen advice came closer to the best rate than farmers did in wheat trials: CSIRO",
+  "project": "csiro-future-farm-nitrogen",
+  "category": "food-water",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "research institute",
+    "university",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "About $9 a hectare more than farmers' own choices",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "CSIRO's Future Farm project team, with universities and Agriculture Victoria, in a Grains Research and Development Corporation update paper.",
+  "in_short": "In wheat paddocks in Australia, a machine learning model suggested how much nitrogen fertiliser to add mid-season. On average its advice earned slightly more than the rates farmers chose, though farmers did better at some sites.",
+  "impact": "On the GRDC update paper, against the most profitable nitrogen rate found at each site, farmers' rates averaged $12 a hectare short of the best partial profit and the model's $3 short, an average gain of $9 a hectare. At one site the farmer did $200 a hectare better.",
+  "caveats": "Reported by the team that built the model, not peer reviewed. The model was trained on little data, and the authors found it adds little where yields vary little across a paddock. Profit is partial, counting nitrogen and yield only.",
+  "in_detail": "The model used vegetation indices from farmer, nitrogen-rich and nitrogen-free strips, with mid-season soil nitrogen, to recommend rates. Each site's optimum came from the measured response across rates in on-farm trials. Training data covered two seasons from one Western Australian paddock and one from South Australia.",
+  "sources": [
+    {
+      "title": "Why bother with artificial intelligence in agriculture? Because it can improve fertilisation management (GRDC)",
+      "url": "https://grdc.com.au/resources-and-publications/grdc-update-papers/tab-content/grdc-update-papers/2022/03/why-bother-with-artificial-intelligence-in-agriculture-because-it-can-improve-fertilisation-management",
+      "kind": "primary"
+    }
+  ]
+}

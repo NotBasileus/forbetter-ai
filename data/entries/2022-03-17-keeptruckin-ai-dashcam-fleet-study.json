@@ -1,0 +1,32 @@
+{
+  "id": "2022-03-17-keeptruckin-ai-dashcam-fleet-study",
+  "date": "2022-03-17",
+  "added": "2026-12-20",
+  "title": "Fleets with AI dashcams and coaching had 22% fewer accidents, maker says: KeepTruckin",
+  "project": "keeptruckin-ai-dashcams",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "moderate",
+  "significance_reason": "22% fewer accidents than customer fleets without dashcams or coaching",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "KeepTruckin, a fleet management technology company now called Motive, using data from its customers.",
+  "in_short": "A fleet technology company compared its customers over two years. Fleets that used its AI dashcams and coached drivers often had fewer accidents than fleets that did not.",
+  "impact": "Per KeepTruckin's release, across over 5,000 customer fleets with at least 20 vehicles tracked for two years, fleets using AI dashcams with frequent coaching had 22% fewer accidents and 56% fewer unsafe driving incidents than fleets without dashcams or coaching.",
+  "caveats": "The maker's own analysis; the full method was not seen. Fleets chose whether to use dashcams and coaching, so safer fleets may have been more likely to adopt them. The AI and the coaching are counted together. Baseline accident rates are not given.",
+  "in_detail": "The dashcams use AI to detect unsafe driving and alert drivers in real time, and coaching is delivered through the driver app. The comparison is between customer fleets with and without dashcams and coaching over the same two years, a matched-group design without stated controls.",
+  "sources": [
+    {
+      "title": "Transportation study: AI significantly reduces accidents and safety incidents (KeepTruckin, Business Wire)",
+      "url": "https://businesswire.com/news/home/20220317005203/en/Transportation-Study-AI-Significantly-Reduces-Accidents-and-Safety-Incidents",
+      "kind": "primary"
+    }
+  ]
+}

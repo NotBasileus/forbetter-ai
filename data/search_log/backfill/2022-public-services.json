@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2022-public-services-1",
@@ -17,6 +17,21 @@
    "id": "bf-2022-public-services-3",
    "query": "AI translation OR transcription court OR city services 2022 pilot results residents wait time",
    "results": 18
+  },
+  {
+   "id": "bf-2022-public-services-4",
+   "query": "government AI 2022 results public sector machine learning benefits fraud OR child welfare OR inspections evaluation July 2022",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-public-services-5",
+   "query": "AI chatbot government services 2022 results residents questions answered call center wait times reduced city OR state",
+   "results": 18
+  },
+  {
+   "id": "bf-2022-public-services-6",
+   "query": "machine learning courts OR legal aid OR immigration OR social services 2022 results evaluation time saved caseworkers",
+   "results": 10
   }
  ],
  "items": [
@@ -83,6 +98,116 @@
    "reason": "Read: court staff scored four vendors' transcription and translation on a 0 to 5 scale. For the 2020 backfill; check it clears the bar.",
    "found_by": [
     "bf-2022-public-services-3"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "DWP accounts reveal algorithm used to stop Universal Credit payments (Public Law Project)",
+   "url": "https://publiclawproject.org.uk/latest/dwp-accounts-reveal-algorithm-used-to-stop-universal-credit-payments/",
+   "date": "2022-07-11",
+   "outcome": "skipped",
+   "reason": "No figures; concerns only. The DWP model is on the site from 2025; the NAO report of 2022-07-07 is carried as a lead.",
+   "found_by": [
+    "bf-2022-public-services-4"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "DWP's AI fraud detection risks unfair denial of benefits (OECD AI incidents)",
+   "url": "https://oecd.ai/en/incidents/2022-07-11-7b87",
+   "date": "2022-07-11",
+   "outcome": "skipped",
+   "reason": "An incident summary of the same report.",
+   "found_by": [
+    "bf-2022-public-services-4"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Using AI and machine learning to reduce government fraud (Brookings)",
+   "url": "https://www.brookings.edu/articles/using-ai-and-machine-learning-to-reduce-government-fraud",
+   "date": "2021",
+   "outcome": "skipped",
+   "reason": "Policy essay.",
+   "found_by": [
+    "bf-2022-public-services-4"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Chatbots provided timely support (Digital Services Georgia)",
+   "url": "https://digital.georgia.gov/node/17416",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "No figures; the original bot was keyword matching, not named as AI.",
+   "found_by": [
+    "bf-2022-public-services-5"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Montgomery County Azure OpenAI story (Microsoft)",
+   "url": "https://www.microsoft.com/en/customers/story/23066-montgomery-county-azure-open-ai-service",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run; already in leads.",
+   "found_by": [
+    "bf-2022-public-services-5"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Denver utilizes AI bot to streamline help for residents (CBS Colorado)",
+   "url": "https://www.cbsnews.com/colorado/news/denver-ai-bot-streamline-help-residents",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run; already in leads.",
+   "found_by": [
+    "bf-2022-public-services-5"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "How AI is helping Westminster City Council (Microsoft UK)",
+   "url": "https://ukstories.microsoft.com/features/how-ai-is-helping-westminster-city-council-offer-better-service-to-residents/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run.",
+   "found_by": [
+    "bf-2022-public-services-5"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Incremental AI for fairer and more efficient justice (World Bank DIME)",
+   "url": "https://users.nber.org/~dlchen/papers/Incremental_AI_Case_Study_WB.pdf",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Measured results come from data dashboards, not AI models.",
+   "found_by": [
+    "bf-2022-public-services-6"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "AI and judicial productivity: MIDAS in Fortaleza courts (IDB)",
+   "url": "https://publications.iadb.org/publications/english/document/AI-and-Judicial-Productivity-The-Impact-of-MIDAS-on-the-Courts-of-Fortaleza-Brazil.pdf",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-public-services-6"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Colorado CDLE AI trial (Stanford RegLab)",
+   "url": "https://dho.stanford.edu/wp-content/uploads/CDLE.pdf",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2022-public-services-6"
    ],
    "category": "public-services"
   }

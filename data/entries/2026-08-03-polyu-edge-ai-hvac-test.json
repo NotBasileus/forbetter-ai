@@ -1,0 +1,32 @@
+{
+  "id": "2026-08-03-polyu-edge-ai-hvac-test",
+  "date": "2026-08-03",
+  "added": "2026-12-20",
+  "title": "Edge AI cooling control cut energy 7.66% in test rig: Hong Kong PolyU",
+  "project": "polyu-edge-ai-hvac",
+  "category": "energy",
+  "regions": [
+    "Hong Kong"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "7.66% less energy than fixed-setpoint control",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at The Hong Kong Polytechnic University, published in the journal Energy.",
+  "in_short": "Researchers ran AI cooling control on the control boxes already in buildings rather than on remote servers. In a test rig of a large cooling system, it used somewhat less energy than standard fixed settings.",
+  "impact": "Per PolyU's release on EurekAlert, the system cut total energy use 7.66% against a conventional fixed-setpoint baseline in a hardware-in-the-loop test of a large cooling system. Cooling water pump energy fell and seawater pump energy rose slightly.",
+  "caveats": "A testbed and simulation, not occupied buildings. The test period is not stated. Fixed setpoints are a simple baseline; many buildings use better control.",
+  "in_detail": "The framework runs inference and learning on smart control stations at the building automation level, with modules for data handling, task management and robustness. It was tested with hardware-in-the-loop simulation of a seawater-cooled system.",
+  "sources": [
+    {
+      "title": "Deploying AI-driven smart control for practical energy management in Hong Kong's built environment (EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1139473",
+      "kind": "primary"
+    }
+  ]
+}

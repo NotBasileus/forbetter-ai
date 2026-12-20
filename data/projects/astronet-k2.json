@@ -1,0 +1,6 @@
+{
+  "id": "astronet-k2",
+  "name": "AstroNet-K2",
+  "description": "A neural network that screens light curves from NASA's K2 mission to separate likely exoplanets from false signals.",
+  "status": "active"
+}

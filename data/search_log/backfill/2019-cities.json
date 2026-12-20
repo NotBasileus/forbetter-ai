@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks; then 2019-01-01 to 2019-03-31 (Q1 2019), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2019-cities-1",
@@ -46,6 +46,21 @@
   {
    "id": "bf-2019-cities-9",
    "query": "2019 machine learning road crash hotspots OR pedestrian safety city results reduced",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-cities-10",
+   "query": "January February March 2019 AI traffic OR transit OR buildings city results machine learning",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-cities-11",
+   "query": "2019 machine learning parking enforcement OR potholes OR street maintenance city results early 2019",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-cities-12",
+   "query": "2019 adaptive traffic signals deployment results city February March travel time",
    "results": 10
   }
  ],
@@ -113,6 +128,28 @@
    "reason": "Waycare I-15 pilot results from November 2018; for the 2018 backfill. The Waycare project is on the site.",
    "found_by": [
     "bf-2019-cities-8"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "How data science can help you beat traffic congestion (CSIRO)",
+   "url": "https://www.csiro.au/en/news/All/Articles/2019/March/how-data-science-can-help-you-beat-traffic-congestion",
+   "date": "2019-03-06",
+   "outcome": "skipped",
+   "reason": "No accuracy or delay figures; \"more accurate than traditional methods\" is unquantified.",
+   "found_by": [
+    "bf-2019-cities-10"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Embracing machine learning to keep us all moving (UK Industrial Strategy blog)",
+   "url": "https://industrialstrategy.blog.gov.uk/2019/02/08/embracing-machine-learning-to-keep-us-all-moving/",
+   "date": "2019-02-08",
+   "outcome": "skipped",
+   "reason": "No measured results; the only benefit figure is hypothetical.",
+   "found_by": [
+    "bf-2019-cities-10"
    ],
    "category": "cities"
   }

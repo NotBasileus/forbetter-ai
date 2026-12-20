@@ -1,0 +1,39 @@
+{
+  "id": "2019-01-03-flint-lead-pipe-hit-rate-without-model",
+  "date": "2019-01-03",
+  "added": "2026-12-20",
+  "title": "Flint found lead in 15% of digs after dropping its model, against 70% with it",
+  "project": "flint-lead-service-line-model",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company",
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Hit rate 70% with the model against about 15% without it",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The City of Flint and its contractor AECOM, using a model built by volunteer computer scientists, including from Georgia Tech and the University of Michigan, with Google funding.",
+  "in_short": "When Flint stopped using a machine learning model to choose which homes to dig up for lead pipes, crews found lead far less often; the city then brought the model back.",
+  "impact": "In 2017, with the model guiding selection, workers inspected 8,833 homes and replaced pipes at 6,228, a 70% rate. In 2018, after AECOM set the model aside, 1,567 of 10,531 properties explored by mid-December had lead, about 15%. A contract extension then restored the model, and Flint spent $19.4 million reburying copper lines dug up for no reason. Per Route Fifty and Water Online.",
+  "caveats": "A comparison between years with different homes left to dig, so the fall could partly reflect where lead remained. The 2018 digs were spread across all wards by the mayor's order, not only chosen by a rival method. Figures come from the city and contractor via news reports. Michigan Live reported a similar drop in October 2018, so the result may be earlier.",
+  "in_detail": "A before-and-after comparison of excavation hit rates in Flint's lead service line replacement programme. In 2018 AECOM dug most in wards the model predicted had little lead: 46 of 1,220 homes in the Second Ward had lead, against 156 of 163 in the Fifth Ward, where the model predicted about 80%.",
+  "sources": [
+    {
+      "title": "Route Fifty report on Flint's lead pipe prediction model (January 2019)",
+      "url": "https://www.route-fifty.com/health-human-services/2019/01/artificial-intelligence-lead-flint/153911/",
+      "kind": "independent"
+    },
+    {
+      "title": "Flint returns to machine learning solution for lead line replacement (Water Online)",
+      "url": "https://www.wateronline.com/doc/flint-returns-to-machine-learning-solution-for-lead-line-replacement-0001",
+      "kind": "independent"
+    }
+  ]
+}

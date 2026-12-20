@@ -1,0 +1,32 @@
+{
+  "id": "2019-02-26-deepmind-wind-value-20-percent",
+  "date": "2019-02-26",
+  "added": "2026-12-20",
+  "title": "Wind forecasts raised the value of Google wind power about 20%: DeepMind",
+  "project": "deepmind-wind-power-forecasting",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "About 20% more value; an efficiency gain under three times",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "DeepMind and Google.",
+  "in_short": "Forecasting wind farm output a day and a half ahead let Google commit its wind power to the grid in advance, which it says made that power about a fifth more valuable.",
+  "impact": "Applied to 700 megawatts of wind capacity in the central United States, a neural network forecast output 36 hours ahead and recommended hourly delivery commitments a day early. Google says this boosted the value of its wind energy by roughly 20 percent against making no time-based commitments. Per Google.",
+  "caveats": "Google alone reports the figure and gives no method or period. Value here means revenue for the power sold, not more clean energy produced or emissions cut. Whether the forecasts helped the grid rely less on fossil backup was not measured.",
+  "in_detail": "A neural network trained on weather forecasts and historical turbine data predicts output 36 hours ahead; a model then sets hourly commitments to the grid for the next day.",
+  "sources": [
+    {
+      "title": "Machine learning can boost the value of wind energy (Google)",
+      "url": "https://blog.google/innovation-and-ai/products/machine-learning-can-boost-value-wind-energy/",
+      "kind": "primary"
+    }
+  ]
+}

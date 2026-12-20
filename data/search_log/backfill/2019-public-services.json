@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks; then 2019-01-01 to 2019-03-31 (Q1 2019), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2019-public-services-1",
@@ -47,6 +47,21 @@
    "id": "bf-2019-public-services-9",
    "query": "2019 machine learning homelessness OR social services prediction county results deployed",
    "results": 10
+  },
+  {
+   "id": "bf-2019-public-services-10",
+   "query": "early 2019 government AI OR chatbot OR machine learning public services results",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-public-services-11",
+   "query": "2019 machine learning child welfare OR benefits fraud OR tax government results February March evaluation",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-public-services-12",
+   "query": "2019 AI legal aid OR court records OR translation government service results January February",
+   "results": 19
   }
  ],
  "items": [

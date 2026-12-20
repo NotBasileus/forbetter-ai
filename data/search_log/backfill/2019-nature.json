@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks; then 2019-01-01 to 2019-03-31 (Q1 2019), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2019-nature-1",
@@ -41,6 +41,21 @@
   {
    "id": "bf-2019-nature-8",
    "query": "May 2019 AI whale detection OR acoustic monitoring OR fisheries machine learning results",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-nature-9",
+   "query": "early 2019 AI wildlife OR conservation OR species identification results machine learning",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-nature-10",
+   "query": "2019 AI anti-poaching OR whale OR bird OR coral monitoring results February March",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-nature-11",
+   "query": "January 2019 machine learning camera traps OR acoustic OR satellite wildlife study results",
    "results": 10
   }
  ],
@@ -108,6 +123,28 @@
    "reason": "No measured results or comparisons on the page.",
    "found_by": [
     "bf-2019-nature-7"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "AI and public data identifies fishing behavior to protect hungry seabirds (Mongabay)",
+   "url": "https://news.mongabay.com/2019/02/ai-and-public-data-identifies-fishing-behavior-to-protect-hungry-seabirds/",
+   "date": "2019-02-22",
+   "outcome": "entry",
+   "entry_id": "2019-02-22-gfw-birdlife-longline-night-setting",
+   "found_by": [
+    "bf-2019-nature-10"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Artificial Intelligence Can Identify Wildlife as Accurately as Humans (Yale Environment 360)",
+   "url": "https://e360.yale.edu/digest/artificial-intelligence-can-identify-wildlife-as-accurately-as-humans",
+   "date": "2018-06-05",
+   "outcome": "lead",
+   "reason": "June 2018 PNAS Snapshot Serengeti result: 96.6% accuracy, same as volunteers; for the 2018 backfill.",
+   "found_by": [
+    "bf-2019-nature-9"
    ],
    "category": "nature"
   }

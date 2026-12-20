@@ -1,0 +1,33 @@
+{
+  "id": "2019-03-25-battery-lifetime-early-cycle-prediction",
+  "date": "2019-03-25",
+  "added": "2026-12-20",
+  "title": "Machine learning predicted battery lifetimes within 9% from early cycles: Stanford and MIT",
+  "project": "stanford-mit-tri-battery-lifetime-ml",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No baseline accuracy; time saving not quantified",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Stanford University, MIT and the Toyota Research Institute.",
+  "in_short": "In lab tests, a machine learning model predicted how many charging cycles battery cells would last from data on their first few cycles, which could save months of testing to the point of failure.",
+  "impact": "Predictions of total cycle life were within 9 percent of the cycles the cells actually lasted, for cells lasting 150 to 2,300 cycles. Sorting cells into long or short life from only the first five cycles was correct 95 percent of the time. Per Stanford's release on the Nature Energy paper.",
+  "caveats": "Lab cells from one chemistry and testing setup. The release gives no comparison with other prediction methods, and the \"order of magnitude\" cut in testing time is not given as a measured figure. Not yet used by battery makers.",
+  "in_detail": "Models were trained on voltage curves and other measurements from early charge and discharge cycles, with useful life defined as a 20 percent capacity loss. The standard alternative is cycling cells until they fail, which can take months or years.",
+  "sources": [
+    {
+      "title": "AI accurately predicts the useful life of batteries, Stanford and MIT researchers find (Stanford)",
+      "url": "https://news.stanford.edu/2019/03/25/ai-accurately-predicts-useful-life-batteries/",
+      "kind": "primary"
+    }
+  ]
+}

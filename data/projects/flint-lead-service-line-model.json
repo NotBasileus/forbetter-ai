@@ -1,0 +1,6 @@
+{
+  "id": "flint-lead-service-line-model",
+  "name": "Flint lead service line prediction model",
+  "description": "A machine learning model, developed with Google support, that predicts which Flint homes have lead water pipes so crews dig where lead is most likely.",
+  "status": "active"
+}

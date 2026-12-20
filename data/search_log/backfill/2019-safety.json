@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks; then 2019-01-01 to 2019-03-31 (Q1 2019), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2019-safety-1",
@@ -46,6 +46,21 @@
   {
    "id": "bf-2019-safety-9",
    "query": "2019 AI child safety OR missing children OR human trafficking tool results cases identified",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-safety-10",
+   "query": "early 2019 AI public safety OR road safety OR fraud machine learning results",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-safety-11",
+   "query": "2019 AI gunshot detection OR fire OR crash prediction city results evaluation February",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-safety-12",
+   "query": "2019 machine learning cyber defense OR phishing OR spam detection results reported early 2019 Gmail",
    "results": 10
   }
  ],
@@ -102,6 +117,17 @@
    "reason": "The abstract reports the growth of abuse imagery, not a result for a classifier.",
    "found_by": [
     "lead"
+   ],
+   "category": "safety"
+  },
+  {
+   "title": "Google Workspace blog post on TensorFlow spam filtering in Gmail (February 2019)",
+   "url": "https://workspace.google.com/blog/product-announcements/ridding-gmail-of-100-million-more-spam-messages-with-tensorflow",
+   "date": "2019-02-06",
+   "outcome": "entry",
+   "entry_id": "2019-02-06-gmail-tensorflow-100-million-spam",
+   "found_by": [
+    "bf-2019-safety-12"
    ],
    "category": "safety"
   }

@@ -1,0 +1,32 @@
+{
+  "id": "2019-02-12-guangzhou-pediatric-records-diagnosis",
+  "date": "2019-02-12",
+  "added": "2026-12-20",
+  "title": "Records-reading AI beat junior doctors but not seniors on child diagnoses: Guangzhou",
+  "project": "guangzhou-pediatric-diagnosis-ai",
+  "category": "health",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Beat junior paediatricians, trailed senior ones; no figures given",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "A team at a medical centre in Guangzhou, China.",
+  "in_short": "On past records from a children's hospital, an AI system diagnosed common childhood illnesses such as flu and hand, foot and mouth disease more accurately than junior paediatricians, though senior doctors still did better.",
+  "impact": "Trained and tested on records from 1.4 million visits by 567,498 patients under 18, the system diagnosed 55 diseases with 90% to 97% accuracy. In a comparison with 20 paediatricians it outperformed the junior doctors, while senior doctors had higher success rates. Per MIT Technology Review on the Nature Medicine paper.",
+  "caveats": "Tested on past records from one centre, not in care. The article gives no accuracy figures for the doctors, so the size of the gap is unknown. The publication date is from the news report and the paper may be slightly earlier.",
+  "in_detail": "A diagnostic system reading children's electronic health records, evaluated on past visits and compared with paediatricians grouped by experience. The diseases ranged from common infections to meningitis.",
+  "sources": [
+    {
+      "title": "An AI system can diagnose childhood diseases better than some doctors (MIT Technology Review)",
+      "url": "https://www.technologyreview.com/the-download/612937/an-ai-system-can-diagnose-childhood-diseases-better-than-some-doctors/",
+      "kind": "independent"
+    }
+  ]
+}

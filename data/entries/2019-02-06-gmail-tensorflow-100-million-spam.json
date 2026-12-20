@@ -1,0 +1,32 @@
+{
+  "id": "2019-02-06-gmail-tensorflow-100-million-spam",
+  "date": "2019-02-06",
+  "added": "2026-12-20",
+  "title": "New spam models blocked about 100 million more spam emails a day: Gmail",
+  "project": "gmail-spam-filtering-ml",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "A count of extra blocks with no baseline volume or error rate",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Google.",
+  "in_short": "Google added new machine learning models to Gmail that catch kinds of spam its older filters missed, such as image-based messages, and says they block about 100 million more spam emails a day.",
+  "impact": "Google says Gmail was blocking around 100 million additional spam messages every day with the new TensorFlow models, on top of existing protections that already stopped more than 99.9 percent of spam, phishing and malware. Gmail had 1.5 billion monthly users. Per Google.",
+  "caveats": "Google alone reports the figure, with no method, false-positive rate or total spam volume. Blocked spam is a count of things done, not a measured fall in scams or harm to users. Tests on phishing and malware detection were under way, with no results given.",
+  "in_detail": "TensorFlow models complement existing machine learning and rule-based filters, targeting hard cases: image-based spam, messages with hidden embedded content, and spam from newly created domains mixed into legitimate traffic.",
+  "sources": [
+    {
+      "title": "Google Workspace blog post on TensorFlow spam filtering in Gmail (February 2019)",
+      "url": "https://workspace.google.com/blog/product-announcements/ridding-gmail-of-100-million-more-spam-messages-with-tensorflow",
+      "kind": "primary"
+    }
+  ]
+}

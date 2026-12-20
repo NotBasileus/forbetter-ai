@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks; then 2019-01-01 to 2019-03-31 (Q1 2019), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2019-energy-1",
@@ -46,6 +46,21 @@
   {
    "id": "bf-2019-energy-9",
    "query": "June 2019 machine learning data center OR building cooling energy savings result",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-energy-10",
+   "query": "early 2019 AI energy efficiency OR smart grid OR solar results utility machine learning",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-energy-11",
+   "query": "2019 machine learning building energy OR HVAC OR battery storage savings study February March",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-energy-12",
+   "query": "January 2019 machine learning wind OR solar OR grid forecasting results announced",
    "results": 10
   }
  ],
@@ -102,6 +117,40 @@
    "entry_id": "2019-08-29-pnnl-grid-emergency-control-simulation",
    "found_by": [
     "bf-2019-energy-7"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "Machine learning can boost the value of wind energy (Google)",
+   "url": "https://blog.google/innovation-and-ai/products/machine-learning-can-boost-value-wind-energy/",
+   "date": "2019-02-26",
+   "outcome": "entry",
+   "entry_id": "2019-02-26-deepmind-wind-value-20-percent",
+   "found_by": [
+    "lead",
+    "bf-2019-energy-12"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "AI accurately predicts the useful life of batteries, Stanford and MIT researchers find (Stanford)",
+   "url": "https://news.stanford.edu/2019/03/25/ai-accurately-predicts-useful-life-batteries/",
+   "date": "2019-03-25",
+   "outcome": "entry",
+   "entry_id": "2019-03-25-battery-lifetime-early-cycle-prediction",
+   "found_by": [
+    "lead"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "New machine learning methods can slash energy bills in old homes (World Economic Forum)",
+   "url": "https://www.weforum.org/stories/2019/02/new-machine-learning-methods-can-slash-energy-bills-in-old-homes/",
+   "date": "2019-02-07",
+   "outcome": "skipped",
+   "reason": "Only an \"up to 10 percent\" figure from one building case study.",
+   "found_by": [
+    "bf-2019-energy-11"
    ],
    "category": "energy"
   }

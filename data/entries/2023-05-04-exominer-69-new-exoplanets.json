@@ -1,0 +1,38 @@
+{
+  "id": "2023-05-04-exominer-69-new-exoplanets",
+  "date": "2023-05-04",
+  "added": "2026-12-20",
+  "title": "Deep learning classifier validated 69 new exoplanets in Kepler data: NASA ExoMiner",
+  "project": "nasa-exominer",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "public agency",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "A count of planets validated; no comparison given",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at the Universities Space Research Association, NASA Ames Research Center and the SETI Institute.",
+  "in_short": "A neural network that sorts real planet signals from false alarms confirmed 69 more planets around other stars, from archived Kepler space telescope data.",
+  "impact": "Using ExoMiner V1.2 with a boost for systems that already have several candidate planets, the team validated 69 new exoplanets from Kepler data, per the arXiv preprint.",
+  "caveats": "The builders' own preprint, later accepted by the Astronomical Journal. No accuracy figures appear in the summary, and how many of these planets other methods would have validated is not given.",
+  "in_detail": "The multiplicity boost raises confidence that a transit signal is a planet when its star already hosts several Kepler Objects of Interest. The model is an improved version of the original ExoMiner classifier.",
+  "sources": [
+    {
+      "title": "Multiplicity Boost Of Transit Signal Classifiers: Validation of 69 New Exoplanets Using The Multiplicity Boost of ExoMiner (arXiv)",
+      "url": "https://arxiv.org/abs/2305.02470",
+      "kind": "primary"
+    },
+    {
+      "title": "Discovery of 69 new exoplanets using machine learning (Astrobiology.com)",
+      "url": "https://astrobiology.com/2023/05/23/discovery-of-69-new-exoplanets-using-machine-learning/",
+      "kind": "independent"
+    }
+  ]
+}

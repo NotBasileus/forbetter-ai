@@ -1,0 +1,32 @@
+{
+  "id": "2022-12-01-italy-ml-tax-audit-selection",
+  "date": "2022-12-01",
+  "added": "2026-12-20",
+  "title": "Model-chosen tax audits recovered more evasion on past records: Italian audit study",
+  "project": "italy-ml-tax-audit-selection",
+  "category": "public-services",
+  "regions": [
+    "Italy"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "29% more recovered evasion for the same audits; efficiency under three times",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Economists Marco Battaglini, Luigi Guiso, Chiara Lacava, Douglas L. Miller and Eleonora Patacchini, using Italian Revenue Agency data.",
+  "in_short": "On past records, a model that chose which small-business tax returns to audit would have uncovered more unpaid tax than the agency's own choices, for the same number of audits.",
+  "impact": "On the NBER working paper, swapping the 10% of audits the model rated least promising for model-chosen returns raised detected evasion by 38% and recovered evasion by 29% over the agency's selection. Dropping that 10% alone lost under 3% of detected evasion. Larger gains in the paper rest on model-imputed outcomes and are left out.",
+  "caveats": "A counterfactual on 2007 to 2012 records, not a change the agency made. The abstract describes the 38% as the most it reached. The paper gives only a month, so the result may be earlier than the date shown.",
+  "in_detail": "Random forests trained on about 19 million returns and 405,115 audits predicted evasion for sole proprietors. Replacement returns were drawn from files audited in later years, so their outcomes were observed rather than predicted. The design addresses the problem that outcomes are only seen for audited files.",
+  "sources": [
+    {
+      "title": "Refining Public Policies with Machine Learning: The Case of Tax Auditing (NBER Working Paper 30777)",
+      "url": "https://www.nber.org/system/files/working_papers/w30777/w30777.pdf",
+      "kind": "primary"
+    }
+  ]
+}

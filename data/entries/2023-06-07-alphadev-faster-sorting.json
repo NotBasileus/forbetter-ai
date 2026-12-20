@@ -1,0 +1,32 @@
+{
+  "id": "2023-06-07-alphadev-faster-sorting",
+  "date": "2023-06-07",
+  "added": "2026-12-20",
+  "title": "Reinforcement learning found faster sorting routines now in a standard library: AlphaDev",
+  "project": "deepmind-alphadev",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "About 1.7% faster on large sorts; larger gains only as maxima",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google DeepMind.",
+  "in_short": "An AI system discovered faster routines for sorting data. They were adopted into a widely used programming library, the first change to that part of it in over a decade.",
+  "impact": "On DeepMind's release with the Nature paper, the routines sorted sequences of three to five items up to 70% faster, and sequences over 250,000 items about 1.7% faster. A hashing routine was 30% faster for 9 to 16 byte inputs. The sorting routines were added to the LLVM libc++ library.",
+  "caveats": "Speed gains come from the builder's benchmarks, and the short-sequence figure is a maximum. DeepMind's claim of use trillions of times a day is an estimate and is left out. What the speedups save in energy or cost was not measured.",
+  "in_detail": "AlphaDev uses deep reinforcement learning to search for algorithms. The results were compared with the existing routines in the library, and a separate hashing routine was released in Google's Abseil library.",
+  "sources": [
+    {
+      "title": "AlphaDev discovers faster sorting algorithms (Google DeepMind)",
+      "url": "https://deepmind.google/discover/blog/alphadev-discovers-faster-sorting-algorithms/",
+      "kind": "primary"
+    }
+  ]
+}

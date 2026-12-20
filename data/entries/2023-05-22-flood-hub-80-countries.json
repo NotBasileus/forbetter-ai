@@ -1,0 +1,32 @@
+{
+  "id": "2023-05-22-flood-hub-80-countries",
+  "date": "2023-05-22",
+  "added": "2026-12-20",
+  "title": "AI river flood forecasts expanded to 80 countries and 460 million people: Google Flood Hub",
+  "project": "google-flood-hub",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Coverage expansion; no forecast or alert outcomes reported",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Google.",
+  "in_short": "Google extended its AI river flood forecasts to 80 countries, covering about 460 million people, with forecasts up to a week ahead instead of two days.",
+  "impact": "Google says Flood Hub expanded to 80 countries, adding areas in 60 new countries across Africa, Asia-Pacific, Europe and South and Central America, and covering 460 million people. Forecasts reach up to 7 days ahead, up from 48 hours the year before.",
+  "caveats": "Google's own figures on coverage, not on use or benefit. The release gives no forecast accuracy or count of alerts. A cited finding on volunteer alert networks concerns the offline networks, not the AI, and is left out.",
+  "in_detail": "A hydrologic model forecasts river flow from public data such as weather forecasts and satellite images, and an inundation model maps where water will spread and how deep. The 7-day horizon is the maximum lead time.",
+  "sources": [
+    {
+      "title": "Helping more people stay safe with flood forecasting (Google)",
+      "url": "https://blog.google/outreach-initiatives/sustainability/flood-hub-ai-flood-forecasting-more-countries/",
+      "kind": "primary"
+    }
+  ]
+}

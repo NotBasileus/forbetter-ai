@@ -1,0 +1,32 @@
+{
+  "id": "2023-09-05-performs-ai-mammogram-readers",
+  "date": "2023-09-05",
+  "added": "2026-12-20",
+  "title": "Commercial AI matched 552 human readers on NHS mammogram test sets: Nottingham",
+  "project": "nottingham-performs-ai-mammography",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Matched human readers' accuracy; no gain",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers led by Yan Chen at the University of Nottingham.",
+  "in_short": "On the tests used to check NHS breast screening readers, a commercial AI did as well as hundreds of trained human readers at spotting cancer, in a lab comparison.",
+  "impact": "On two PERFORMS test sets totalling 120 mammograms, 552 human readers averaged 90% sensitivity and 76% specificity, and the AI scored 91% and 77%, per RSNA News on the Radiology paper. There was no performance difference.",
+  "caveats": "A small, enriched test set used for quality assurance, not live screening. The AI product is not named in the article. Matching readers was the goal here, so the result holds steady rather than improving.",
+  "in_detail": "The test sets are the NHS Breast Screening Programme's quality-assurance assessment. Readers included 315 board-certified radiologists, 206 radiographers and 31 breast clinicians. Scores for the AI and readers were compared against known outcomes for 240 breasts.",
+  "sources": [
+    {
+      "title": "AI reads mammograms like humans (RSNA News)",
+      "url": "https://www.rsna.org/news/2023/september/ai-reads-mammograms-like-humans",
+      "kind": "independent"
+    }
+  ]
+}

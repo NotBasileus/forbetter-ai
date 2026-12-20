@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2023-climate-1",
@@ -31,6 +31,21 @@
   {
    "id": "bf-2023-climate-6",
    "query": "AI heat OR urban cooling OR climate adaptation tool 2023 results deployed measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-climate-7",
+   "query": "AI climate 2023 results methane OR deforestation OR emissions detection machine learning April May June 2023 study",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-climate-8",
+   "query": "Google contrails AI pilot American Airlines 2023 results 54% reduction",
+   "results": 16
+  },
+  {
+   "id": "bf-2023-climate-9",
+   "query": "machine learning carbon capture OR cement OR steel emissions reduced 2023 industrial deployment results",
    "results": 10
   }
  ],
@@ -186,6 +201,105 @@
    "reason": "Not opened. Added to leads.",
    "found_by": [
     "bf-2023-climate-6"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "AI automatically detects methane plumes from space (University of Oxford)",
+   "url": "https://www.ox.ac.uk/news/2023-11-23-ai-automatically-detects-methane-plumes-space-could-be-powerful-tool-combating",
+   "date": "2023-11-23",
+   "outcome": "entry",
+   "entry_id": "2023-11-23-starcop-hyperspectral-methane-plumes",
+   "found_by": [
+    "bf-2023-climate-7"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Autonomous detection of methane emissions in multispectral satellite data using deep learning (arXiv)",
+   "url": "https://arxiv.org/abs/2308.11003v1",
+   "date": "2023-08-21",
+   "outcome": "skipped",
+   "reason": "Abstract claims far fewer false positives with no figure; no checkable result in the summary.",
+   "found_by": [
+    "bf-2023-climate-7"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "AI is helping to detect and reduce methane emissions (WEF)",
+   "url": "https://www.weforum.org/stories/climate-action-and-waste-reduction/ai-is-helping-to-detect-methane-emissions-heres-how",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Overview article; not opened.",
+   "found_by": [
+    "bf-2023-climate-7"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "How AI is helping airlines mitigate the climate impact of contrails (Google)",
+   "url": "https://blog.google/technology/ai/ai-airlines-contrails-climate-change/",
+   "date": "2023-08-08",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2023-08-08-google-aa-contrail-test.",
+   "found_by": [
+    "bf-2023-climate-8"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "American Airlines participates in first-of-its-kind research on contrail avoidance",
+   "url": "https://news.aa.com/news/news-details/2023/American-Airlines-participates-in-first-of-its-kind-research-on-contrail-avoidance-CORP-OTH-08/default.aspx",
+   "date": "2023-08-08",
+   "outcome": "on-site",
+   "reason": "Same result as 2023-08-08-google-aa-contrail-test.",
+   "found_by": [
+    "bf-2023-climate-8"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Google and American Airlines use AI to reduce contrails 62% (PYMNTS)",
+   "url": "https://www.pymnts.com/artificial-intelligence-2/2026/google-and-american-airlines-use-ai-to-reduce-contrails-62/",
+   "date": "2026",
+   "outcome": "on-site",
+   "reason": "Randomized trial already on the site as 2026-03-06-aa-contrail-rct.",
+   "found_by": [
+    "bf-2023-climate-8"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Artificial intelligence helps cut emissions and costs in cement plants (McKinsey)",
+   "url": "https://www.mckinsey.com/industries/chemicals/our-insights/artificial-intelligence-helps-cut-emissions-and-costs-in-cement-plants",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Consultancy commentary; not opened.",
+   "found_by": [
+    "bf-2023-climate-9"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Heidelberg Materials adopts Carbon Re AI and ABB Ability for kiln operations (Cambridge Enterprise)",
+   "url": "https://www.enterprise.cam.ac.uk/news/heidelberg-materials-adopts-carbon-res-ai-and-abb-ability-for-improved-kiln-operations/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Project on the site; check whether this reports a new measured result.",
+   "found_by": [
+    "bf-2023-climate-9"
+   ],
+   "category": "climate"
+  },
+  {
+   "title": "Using AI to cut industrial carbon emissions (Bartlett Review, UCL)",
+   "url": "https://bartlett-review.ucl.ac.uk/using-ai-to-cut-industrial-carbon-emissions/index.html",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Feature on Carbon Re, already on the site; not opened.",
+   "found_by": [
+    "bf-2023-climate-9"
    ],
    "category": "climate"
   }

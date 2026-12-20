@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2023-accessibility-1",
@@ -36,6 +36,21 @@
   {
    "id": "bf-2023-accessibility-7",
    "query": "Willett high-performance speech neuroprosthesis bioRxiv preprint January 2023 62 words per minute",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-accessibility-8",
+   "query": "AI accessibility 2023 April May June results blind OR deaf users study speech recognition sign language measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-accessibility-9",
+   "query": "Project Relate OR Voiceitt OR Whisper dysarthric speech 2023 results accuracy users",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-accessibility-10",
+   "query": "brain-computer interface OR exoskeleton walking spinal cord injury May 2023 AI decoder results Nature",
    "results": 10
   }
  ],
@@ -225,6 +240,83 @@
    "reason": "Coverage of the preprint added as 2023-01-21-stanford-speech-bci-preprint; not opened.",
    "found_by": [
     "bf-2023-accessibility-7"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Assessment of sign language-based versus touch-based input for deaf users interacting with intelligent personal assistants (arXiv)",
+   "url": "https://arxiv.org/pdf/2404.14605",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-accessibility-8"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "AFB AI assistive technology report",
+   "url": "https://afb.org/sites/default/files/2026-08/Innovation%20for%20Access%20-%20AI%20Assistive%20Technology%20Report%20-%20Accessible.pdf",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; AFB survey work is partly on the site, this report may not be. Carried in leads.",
+   "found_by": [
+    "bf-2023-accessibility-8"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "arXiv 2601.15209",
+   "url": "https://arxiv.org/html/2601.15209",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-accessibility-8"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "JSLHR 2024 dysarthric speech paper",
+   "url": "https://pubs.asha.org/doi/10.1044/2024_JSLHR-24-00097",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Already in leads.",
+   "found_by": [
+    "bf-2023-accessibility-9"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Robust cross-etiology and speaker-independent dysarthric speech recognition (arXiv)",
+   "url": "https://arxiv.org/html/2501.14994v1",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-accessibility-9"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Walking naturally after spinal cord injury using a brain-spine interface (Nature, ORA)",
+   "url": "https://ora.ox.ac.uk/objects/uuid:8bea6319-adb6-4799-91bd-070cb81c3fd5",
+   "date": "2023-05-24",
+   "outcome": "entry",
+   "entry_id": "2023-05-24-brain-spine-interface-walking",
+   "found_by": [
+    "bf-2023-accessibility-10"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "Brain-spine interface coverage (IEEE Spectrum, Scientific American, Christopher Reeve Foundation)",
+   "url": "https://spectrum.ieee.org/amp/brain-spine-interface-2660724051",
+   "date": "2023-05-24",
+   "outcome": "on-site",
+   "reason": "Same result as 2023-05-24-brain-spine-interface-walking.",
+   "found_by": [
+    "bf-2023-accessibility-10"
    ],
    "category": "accessibility"
   }

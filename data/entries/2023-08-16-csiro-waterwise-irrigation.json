@@ -1,0 +1,33 @@
+{
+  "id": "2023-08-16-csiro-waterwise-irrigation",
+  "date": "2023-08-16",
+  "added": "2026-12-20",
+  "title": "Machine learning irrigation tool saved 35% of water on tomatoes in trials: CSIRO WaterWise",
+  "project": "csiro-waterwise",
+  "category": "food-water",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "research institute",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "35% less irrigation water in one season; under three times",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "CSIRO, Australia's national science agency, with sensor maker Goanna Ag; partly funded by the Cotton Research and Development Corporation.",
+  "in_short": "An irrigation tool that predicts how much water crops will need let tomato growers use about a third less water in early field trials. Its maker says most Australian cotton growers now use the sensors it runs on.",
+  "impact": "Early field trials found growers saved 35% of the water used on tomatoes in one season, per CSIRO. Trials also improved cotton yields, with no figure given. Goanna Ag says over 60% of Australian cotton growers use the technology. A commissioned evaluation's returns are projections and are left out.",
+  "caveats": "CSIRO's own account, with no trial sites, sample size or method. The usage share comes from the company selling it. Water saved for the same crop is treated as an efficiency gain, the lower reading, so it rates minor.",
+  "in_detail": "WaterWise uses machine learning on field sensor data to forecast crop water needs in real time and inform irrigation timing. It ships inside Goanna Ag's GoField sensors and has also been released in the United States.",
+  "sources": [
+    {
+      "title": "News article on WaterWise irrigation trials (CSIRO)",
+      "url": "https://www.csiro.au/en/news/All/Articles/2023/August/WaterWise-save-water",
+      "kind": "primary"
+    }
+  ]
+}

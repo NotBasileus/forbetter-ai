@@ -1,0 +1,39 @@
+{
+  "id": "2022-11-03-astronomaly-meerkat-ring-source",
+  "date": "2022-11-03",
+  "added": "2026-12-20",
+  "title": "Anomaly-finding software turned up an unusual radio ring in MeerKAT data: Astronomaly",
+  "project": "astronomaly",
+  "category": "science",
+  "regions": [
+    "South Africa",
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "One new object found; no comparison with a search by eye",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Michelle Lochner of the South African Radio Astronomy Observatory and the University of the Western Cape, with colleagues.",
+  "in_short": "Astronomers used machine learning to rank thousands of radio telescope images by how unusual they looked. Near the top of the list was a ring-shaped radio source unlike known objects.",
+  "impact": "Astronomaly ranked about 6,000 images from the MeerKAT Galaxy Cluster Legacy Survey, and people reviewed the top 200, per the lead author's article. The object, nicknamed SAURON, was among the first 60 flagged. The authors say it is the first discovery made with machine learning in MeerKAT data, to their knowledge.",
+  "caveats": "The builders' own preprint and article; the paper later appeared in a journal. One object, with no comparison against how long a search by eye would take. What the source is remains unsettled.",
+  "in_detail": "The framework gives each image an anomaly score and learns from a person's ratings which anomalies are interesting. The ring is about 175 kiloparsecs across, with two outer features 368 kiloparsecs apart, per the arXiv abstract.",
+  "sources": [
+    {
+      "title": "A unique, ring-like radio source with quadrilateral structure detected with machine learning (arXiv)",
+      "url": "https://arxiv.org/abs/2211.02062",
+      "kind": "primary"
+    },
+    {
+      "title": "Astronomers used machine learning to mine data from South Africa's MeerKAT telescope (University of the Western Cape)",
+      "url": "https://www.uwc.ac.za/news-and-announcements/news/science-astronomers-used-machine-learning-to-mine-data-from-south-africas-meerkat-telescope",
+      "kind": "primary"
+    }
+  ]
+}

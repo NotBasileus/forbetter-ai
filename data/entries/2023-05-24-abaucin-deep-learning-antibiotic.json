@@ -1,0 +1,34 @@
+{
+  "id": "2023-05-24-abaucin-deep-learning-antibiotic",
+  "date": "2023-05-24",
+  "added": "2026-12-20",
+  "title": "Deep learning screen found an antibiotic for a hospital superbug: MIT and McMaster",
+  "project": "mit-antibiotics-ai",
+  "category": "health",
+  "regions": [
+    "Canada",
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "9 actives among 240 tested; no comparison hit rate given",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "McMaster University and MIT, with the Broad Institute.",
+  "in_short": "A model trained on lab tests picked out compounds likely to kill Acinetobacter baumannii, a drug-resistant hospital germ. One treated wound infections in mice, in lab tests.",
+  "impact": "After training on about 7,500 compounds tested in the lab, the model screened 6,680 unseen ones. Of 240 hits tested, 9 were active, per MIT News on the Nature Chemical Biology paper. The lead compound, abaucin, treated wound infections in mice and spared several other bacteria.",
+  "caveats": "Lab and mouse results only; no human testing. The pages give no hit rate for a screen without the model, so the gain cannot be sized. A preprint may have appeared earlier.",
+  "in_detail": "The team trained a deep learning model on the lab results and applied it to the Broad Institute's Drug Repurposing Hub. Abaucin had no effect on three other bacteria tested, including Staphylococcus aureus.",
+  "sources": [
+    {
+      "title": "Using AI, scientists find a drug that could combat drug-resistant infections (MIT)",
+      "url": "https://computing.mit.edu/news/using-ai-scientists-find-a-drug-that-could-combat-drug-resistant-infections",
+      "kind": "primary"
+    }
+  ]
+}

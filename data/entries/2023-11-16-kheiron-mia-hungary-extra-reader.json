@@ -1,0 +1,38 @@
+{
+  "id": "2023-11-16-kheiron-mia-hungary-extra-reader",
+  "date": "2023-11-16",
+  "added": "2026-12-20",
+  "title": "AI as extra mammogram reader found 7% more cancers in live screening: Kheiron Mia",
+  "project": "kheiron-mia-hungary",
+  "category": "health",
+  "regions": [
+    "Hungary"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "7% more cancers found than double reading alone; under a tenth",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Kheiron Medical Technologies and Imperial College London, at four screening sites of MaMMa Klinika in Hungary.",
+  "in_short": "At four breast screening sites in Hungary, AI flagged mammograms that two doctors had passed, for a further check. This found more cancers, most of them invasive, with very few extra women called back.",
+  "impact": "On the Nature Medicine paper, the AI-assisted process found 0.7 to 1.6 extra cancers per 1,000 screens across three phases, 83.3% of them invasive. Imperial reports 24 extra cancers among 25,065 women, a 7% relative increase. Extra recalls were 0.16% to 0.30%, with 0% to 0.23% unnecessary.",
+  "caveats": "Follow-up was 2 to 9 months, and interval cancers were not assessed. The builder's staff wrote the paper. The paper's phase figures and overall totals do not fully agree. Rated on the overall 7%; the 13% headline is the best phase.",
+  "in_detail": "A prospective, postmarket evaluation ran in three phases from April 2021 to January 2023, ending in live use. Cases flagged by the AI after standard double reading had cleared them went to an extra arbitrator. Detection was compared with double reading alone on the same screens.",
+  "sources": [
+    {
+      "title": "Prospective implementation of AI-assisted screen reading to improve early detection of breast cancer (Nature Medicine, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10719086/",
+      "kind": "primary"
+    },
+    {
+      "title": "New AI tool detects up to 13% more breast cancers than humans alone (Imperial College London)",
+      "url": "https://www.imperial.ac.uk/news/249573/new-ai-tool-detects-13-more/",
+      "kind": "primary"
+    }
+  ]
+}

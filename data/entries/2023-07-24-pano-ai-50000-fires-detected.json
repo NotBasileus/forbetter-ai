@@ -1,0 +1,33 @@
+{
+  "id": "2023-07-24-pano-ai-50000-fires-detected",
+  "date": "2023-07-24",
+  "added": "2026-12-20",
+  "title": "AI camera network detected 50,000 fires over three seasons: Pano AI",
+  "project": "pano-ai-wildfire-detection",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Detection count only; no comparison with 911 reports",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Pano AI, with customers including Washington's Department of Natural Resources.",
+  "in_short": "A company running AI-watched cameras for fire agencies says its system has spotted tens of thousands of fires. How much sooner than callers it found them was not reported.",
+  "impact": "Pano AI has detected 50,000 fires over three fire seasons, not all of them vegetation fires, its chief executive told Axios.",
+  "caveats": "The company's own count, with no figures on how many were real wildfires or how much earlier than 911 calls they were found. Use is not benefit: no change in fire size or damage was measured.",
+  "in_detail": "The system applies AI to high-definition camera feeds to find fires. Axios reported at least seven states using such camera networks, including a Washington Department of Natural Resources pilot with Pano AI.",
+  "sources": [
+    {
+      "title": "How AI could help detect wildfires earlier (Axios)",
+      "url": "https://www.axios.com/2023/07/24/ai-wildfires-early-detection",
+      "kind": "independent"
+    }
+  ]
+}

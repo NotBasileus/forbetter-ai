@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks; then 2021-01-01 to 2021-03-31 (Q1 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-cities-1",
@@ -47,6 +47,21 @@
    "id": "bf-2021-cities-9",
    "query": "\"2021\" city deploys AI cameras OR sensors results first months reduced percent April 2021 OR May 2021 OR June 2021 municipal",
    "results": 16
+  },
+  {
+   "id": "bf-2021-cities-10",
+   "query": "AI traffic OR transit OR parking city 2021 results reduced travel time OR emissions percent machine learning pilot January 2021 OR February 2021",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-cities-11",
+   "query": "\"2021\" city machine learning results inspections OR code enforcement OR trash OR snow plow OR 311 requests predicted measured improvement report",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-cities-12",
+   "query": "2021 smart city AI pilot results announced evaluation report bus OR rail OR bike lanes OR pedestrians machine learning cameras city council results",
+   "results": 15
   }
  ],
  "items": [
@@ -113,6 +128,50 @@
    "reason": "Snippet gives only an estimated saving; not opened.",
    "found_by": [
     "bf-2021-cities-8"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Project Green Light's work to reduce urban emissions using AI (Google)",
+   "url": "https://blog.google/outreach-initiatives/sustainability/google-ai-reduce-greenhouse-emissions-project-greenlight/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Green Light is already on the site.",
+   "found_by": [
+    "bf-2021-cities-10"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Saving lives, time and money: using data to find unsafe and unhealthy buildings faster (Bloomberg Harvard City Leadership Initiative)",
+   "url": "https://cityleadership.harvard.edu/wp-content/uploads/2024/08/BHCLI_ActionInsights_Saving-Lives-Times-Money.pdf",
+   "date": "2021-03-19",
+   "outcome": "skipped",
+   "reason": "The Chelsea hit-rate gain is given only as what could be achieved, with no measured before-and-after figures.",
+   "found_by": [
+    "bf-2021-cities-11"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "Edmonton to explore smart signals despite pilot that showed slower traffic (Yahoo News Canada)",
+   "url": "https://ca.news.yahoo.com/edmonton-explore-smart-signals-despite-010413941.html",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Adaptive signal control with no AI or machine learning named.",
+   "found_by": [
+    "bf-2021-cities-12"
+   ],
+   "category": "cities"
+  },
+  {
+   "title": "City named innovative management practices winner for use of AI technology in transportation pilot (City of Hamilton)",
+   "url": "https://hamilton.ca/city-council/news-notices/news-releases/city-named-innovative-management-practices-winner-use-ai",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Award notice with no figures on the page.",
+   "found_by": [
+    "bf-2021-cities-12"
    ],
    "category": "cities"
   }

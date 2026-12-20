@@ -1,0 +1,32 @@
+{
+  "id": "2021-07-27-alaska-airlines-flyways-trial",
+  "date": "2021-07-27",
+  "added": "2026-12-20",
+  "title": "AI route suggestions saved about 5 minutes a flight in trial: Alaska Airlines",
+  "project": "alaska-airlines-flyways",
+  "category": "climate",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "About 5.3 minutes saved per flight; no flight-time baseline given",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Alaska Airlines and the startup Airspace Intelligence.",
+  "in_short": "Alaska Airlines tried AI software that suggests shorter, fuel-saving routes to its dispatchers. In a year-long trial on part of its schedule, the airline reported about five minutes saved per flight and less jet fuel burned.",
+  "impact": "Per Alaska Airlines and Airspace Intelligence, as reported by Fortune, the trial saved about 5.3 minutes of flying time per flight, about 480,000 gallons of jet fuel and about 4,600 tons of carbon emissions. Dispatchers accepted the suggested alternate route about a third of the time.",
+  "caveats": "Figures come from the airline and the vendor; the article does not say how fuel and emissions savings were calculated or how many flights were in the trial, so they may be estimates. No baseline flight time is given. The trial may have been announced before this article.",
+  "in_detail": "The software proposes routes that account for weather, winds, airspace restrictions, congestion and other aircraft's flight plans, and can update them in the two hours before take-off; dispatchers make the final decision. After the trial on a small part of the schedule, the airline said it was rolling the tool out to all flights in the lower 48 states.",
+  "sources": [
+    {
+      "title": "Alaska Airlines AI flight dispatch with Airspace Intelligence (Fortune)",
+      "url": "https://fortune.com/2021/07/27/alaska-airlines-ai-flight-dispatch-airspace-intelligence",
+      "kind": "primary"
+    }
+  ]
+}

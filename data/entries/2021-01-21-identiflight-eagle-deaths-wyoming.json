@@ -1,0 +1,39 @@
+{
+  "id": "2021-01-21-identiflight-eagle-deaths-wyoming",
+  "date": "2021-01-21",
+  "added": "2026-12-20",
+  "title": "Camera AI that slows wind turbines cut eagle deaths 82% at a Wyoming site: IdentiFlight",
+  "project": "identiflight-eagle-curtailment",
+  "category": "nature",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "major",
+  "significance_reason": "Eagle deaths 82% lower than at a control site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The Peregrine Fund, Western EcoSystems Technology and the US Geological Survey, at Duke Energy Renewables' Top of the World wind facility.",
+  "in_short": "At a Wyoming wind farm, a camera system that uses AI to spot eagles and slow nearby turbines was followed by far fewer eagle deaths than at a similar wind farm without it.",
+  "impact": "After correcting for carcass detection and scaling to turbine-years, eagle deaths at the treatment site fell 63% between periods while the control site rose 113%. Overall the fatality rate was 82% lower relative to the control (95% interval 75-89%), on the Journal of Applied Ecology abstract.",
+  "caveats": "One treatment site and one control site about 15 km apart; deaths were reduced, not eliminated. A 2023 reanalysis by other USGS scientists argued that errors inflated this estimate (see the later entry). The Peregrine Fund release does not say who funded the study.",
+  "in_detail": "A before-after-control-impact design compared carcass searches at the treatment facility, where the system detects and classifies flying objects and curtails individual turbines, with a control facility without automated curtailment. Fatality counts were adjusted for detection probability and scavenger removal. The authors call the system a useful tool but not a complete solution.",
+  "sources": [
+    {
+      "title": "Eagle fatalities are reduced by automated curtailment of wind turbines (Journal of Applied Ecology, USGS record)",
+      "url": "https://pubs.usgs.gov/publication/70219527",
+      "kind": "primary"
+    },
+    {
+      "title": "Research shows IdentiFlight camera technology greatly reduces wind turbine eagle fatalities (The Peregrine Fund)",
+      "url": "https://peregrinefund.org/news-release/research-shows-identiflight-camera-technology-greatly-reduces-wind-turbine-eagle",
+      "kind": "primary"
+    }
+  ]
+}

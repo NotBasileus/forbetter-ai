@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks; then 2021-01-01 to 2021-03-31 (Q1 2021), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2021-food-water-1",
@@ -46,6 +46,21 @@
   {
    "id": "bf-2021-food-water-9",
    "query": "AI food waste OR food bank OR hunger 2021 results machine learning reduced waste percent supermarket OR WFP measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-food-water-10",
+   "query": "AI agriculture OR water utility 2021 early 2021 results machine learning pest OR disease OR leak detection farmers OR utility measured outcome study",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-food-water-11",
+   "query": "PlantVillage Nuru OR Plantix OR Digital Green 2021 study results farmers yield cassava diagnosis accuracy extension agents",
+   "results": 10
+  },
+  {
+   "id": "bf-2021-food-water-12",
+   "query": "2021 AI food security OR fisheries OR food bank results machine learning measured crop yield forecast used by government early 2021 study",
    "results": 10
   }
  ],
@@ -124,6 +139,39 @@
    "entry_id": "2021-06-04-wasteless-spanish-retailer-pilot",
    "found_by": [
     "bf-2021-food-water-9"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "CottonAce (Wadhwani AI)",
+   "url": "https://www.wadhwaniai.org/?p=6145",
+   "date": null,
+   "outcome": "lead",
+   "reason": "CottonAce is already held as a lead.",
+   "found_by": [
+    "bf-2021-food-water-10"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Accuracy of a smartphone-based object detection model, PlantVillage Nuru, in identifying the foliar symptoms of the viral diseases of cassava (Frontiers in Plant Science)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7775399/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "A 2020 result (bioRxiv preprint from January 2020); not opened. Held for the 2020 backfill.",
+   "found_by": [
+    "bf-2021-food-water-11"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Yield prediction with machine learning (Statistics Canada Data Science Network)",
+   "url": "https://statcan.gc.ca/en/data-science/network/yield-prediction",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Undated and no figures; the new model was still in pre-production testing.",
+   "found_by": [
+    "bf-2021-food-water-12"
    ],
    "category": "food-water"
   }

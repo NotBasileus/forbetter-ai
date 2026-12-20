@@ -1,0 +1,39 @@
+{
+  "id": "2021-04-09-gi-genius-fda-de-novo",
+  "date": "2021-04-09",
+  "added": "2026-12-20",
+  "title": "FDA authorized the first AI aid for spotting possible colon cancer signs: GI Genius",
+  "project": "gi-genius-colonoscopy",
+  "category": "health",
+  "regions": [
+    "United States",
+    "Italy"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Regulatory authorization of an earlier published trial result",
+  "evidence": "independent",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Cosmo Artificial Intelligence and Medtronic, with the US Food and Drug Administration, which granted the authorization.",
+  "in_short": "US regulators allowed the sale of AI software that highlights possible polyps during colonoscopy, based on an Italian trial in which doctors using it found precancerous growths or cancers in more patients.",
+  "impact": "In the primary analysis of a 700-subject randomized trial in Italy, 263 patients were assigned to colonoscopy with GI Genius (136) or standard colonoscopy (127). Lab-confirmed adenomas or carcinomas were found in 55.1% with the AI against 42.0% without. There was a slight rise in biopsies of lesions that were not adenomas, with no adverse events reported. Per AJMC and News-Medical reports of the FDA release.",
+  "caveats": "The FDA release itself would not open; figures come from coverage of it. Detection is a step before any health benefit; cancer rates and deaths were not measured. Rated minor as a regulatory step on an earlier trial, which is held as a lead. The trial was run in Italy, not the United States.",
+  "in_detail": "The FDA granted the authorization through the De Novo pathway for new low- to moderate-risk devices without a legal predicate. The supporting evidence was a multicentre prospective randomized controlled trial in patients aged 40 to 80 having screening or surveillance colonoscopy.",
+  "sources": [
+    {
+      "title": "FDA clears first AI device to find possible cancerous hot spots during colonoscopies (AJMC)",
+      "url": "https://www.ajmc.com/view/fda-clears-first-ai-device-to-find-possible-cancerous-hot-spots-during-colonoscopies",
+      "kind": "primary"
+    },
+    {
+      "title": "FDA approves marketing of first AI-based device to assist clinicians during colon cancer screening (News-Medical)",
+      "url": "https://www.news-medical.net/news/20210409/FDA-approves-marketing-of-first-AI-based-device-to-assist-clinicians-during-colon-cancer-screening.aspx",
+      "kind": "independent"
+    }
+  ]
+}

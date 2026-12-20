@@ -1,0 +1,33 @@
+{
+  "id": "2017-10-16-mit-mgh-breast-lesion-surgery-model",
+  "date": "2017-10-16",
+  "added": "2026-12-20",
+  "title": "Model on past biopsies caught more breast cancers with fewer unneeded surgeries: MIT, MGH",
+  "project": "mit-mgh-high-risk-breast-lesion-model",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Caught 97% of cancers against 79%, with 30% fewer benign surgeries",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "MIT's Computer Science and Artificial Intelligence Laboratory with Massachusetts General Hospital and Harvard Medical School.",
+  "in_short": "Tested on past cases, a model that judges which risky breast lesions are likely to be cancer would have caught more cancers than the usual rule while sparing many women surgery on harmless lesions.",
+  "impact": "MIT reports, on the Radiology paper, that on 335 high-risk lesions the model correctly flagged 97% of breast cancers as malignant, against 79% for the traditional approach of operating only on certain lesion types, and cut surgeries on benign lesions by more than 30% compared with existing approaches.",
+  "caveats": "Tested on past records, not used to decide real surgeries. The comparison is with a rule for which lesions to remove, and the paper's full figures were not checked beyond the release.",
+  "in_detail": "A machine learning model trained on more than 600 existing high-risk lesions, evaluated on a held-out set of 335 lesions with surgical outcomes, and compared with a strategy of surgery only for traditional high-risk lesion types.",
+  "sources": [
+    {
+      "title": "Using artificial intelligence to improve early breast cancer detection (MIT News)",
+      "url": "https://news.mit.edu/2017/artificial-intelligence-early-breast-cancer-detection-1017",
+      "kind": "primary"
+    }
+  ]
+}

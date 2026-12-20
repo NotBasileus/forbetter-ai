@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks; then 2019-01-01 to 2019-03-31 (Q1 2019), at least three searches per category plus lead rechecks",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks; then 2019-01-01 to 2019-03-31 (Q1 2019), at least three searches per category plus lead rechecks; then light-month extra pass (Jul and Sep 2017; Jan, Jun and Nov 2019), 2026-12-20",
  "searches": [
   {
    "id": "bf-2019-cities-1",
@@ -61,6 +61,11 @@
   {
    "id": "bf-2019-cities-12",
    "query": "2019 adaptive traffic signals deployment results city February March travel time",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-cities-13",
+   "query": "June 2019 artificial intelligence deployment results reduced percent city OR utility OR conservation OR school study",
    "results": 10
   }
  ],

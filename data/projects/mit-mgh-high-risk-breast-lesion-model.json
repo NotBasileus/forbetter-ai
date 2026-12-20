@@ -1,0 +1,6 @@
+{
+  "id": "mit-mgh-high-risk-breast-lesion-model",
+  "name": "MIT and MGH high-risk breast lesion model",
+  "description": "A machine learning model from MIT and Massachusetts General Hospital that predicts which high-risk breast lesions found on biopsy will turn out to be cancer, to avoid unnecessary surgery.",
+  "status": "active"
+}

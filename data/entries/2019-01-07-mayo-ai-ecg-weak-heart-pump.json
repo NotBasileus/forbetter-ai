@@ -1,0 +1,37 @@
+{
+  "id": "2019-01-07-mayo-ai-ecg-weak-heart-pump",
+  "date": "2019-01-07",
+  "added": "2026-12-20",
+  "title": "Standard ECG reads flag weak heart pumps: Mayo Clinic AI-ECG",
+  "project": "mayo-ai-ecg-low-ejection-fraction",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy against heart ultrasound; no comparison with usual screening.",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Mayo Clinic researchers, who built and tested the model.",
+  "in_short": "On past records, an AI reading a routine 10-second heart tracing picked out most people with a weak heart pump, a condition that often has no symptoms. People it flagged who did not yet have the condition were about four times as likely to develop it.",
+  "impact": "On the Nature Medicine paper: trained on 44,959 patients and tested on 52,870, the model detected low ejection fraction with an area under the curve of 0.93, sensitivity of 86.3%, specificity of 85.7% and accuracy of 85.7%. Among patients without the condition, a positive screen carried a hazard ratio of 4.1 for developing it later. The Mayo Clinic release says 625,326 paired ECG and echocardiogram records were screened.",
+  "caveats": "Past records from one health system, judged against heart ultrasound. Mayo says accuracy compares favourably with other screening tests but the paper figures here give no side-by-side comparison, so no usable baseline. No patients were screened prospectively and no outcomes were measured.",
+  "in_detail": "A convolutional neural network was trained on paired ECGs and echocardiograms to flag low ejection fraction. It was validated on a held-out set of past Mayo patients, and its positive calls among patients with normal function were followed for later dysfunction.",
+  "sources": [
+    {
+      "title": "Screening for cardiac contractile dysfunction using an artificial intelligence-enabled electrocardiogram (Nature Medicine)",
+      "url": "https://dx.doi.org/10.1038/s41591-018-0240-2",
+      "kind": "primary"
+    },
+    {
+      "title": "Mayo Clinic research uses artificial intelligence to develop early detector of silent heart disease (Mayo Clinic News Network)",
+      "url": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-research-uses-artificial-intelligence-to-develop-inexpensive-widely-available-early-detector-of-silent-heart-disease",
+      "kind": "primary"
+    }
+  ]
+}

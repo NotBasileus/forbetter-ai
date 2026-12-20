@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks; then 2019-01-01 to 2019-03-31 (Q1 2019), at least three searches per category plus lead rechecks",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks; then 2019-04-01 to 2019-06-30 (Q2 2019), at least three searches per category plus lead rechecks; then 2019-01-01 to 2019-03-31 (Q1 2019), at least three searches per category plus lead rechecks; then light-month extra pass (Jul and Sep 2017; Jan, Jun and Nov 2019), 2026-12-20",
  "searches": [
   {
    "id": "bf-2019-food-water-1",
@@ -61,6 +61,11 @@
   {
    "id": "bf-2019-food-water-12",
    "query": "early 2019 machine learning lead pipes OR drinking water OR food safety results city",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-food-water-13",
+   "query": "November 2019 machine learning study results wildlife OR farmers OR energy OR students measured improvement published",
    "results": 10
   }
  ],
@@ -130,6 +135,17 @@
    "found_by": [
     "lead",
     "bf-2019-food-water-12"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "A better way to predict Australian wheat yields (Stanford news)",
+   "url": "https://sustainability.stanford.edu/news/better-way-predict-australian-wheat-yields/",
+   "date": "2019-05-13",
+   "outcome": "entry",
+   "entry_id": "2019-05-13-illinois-ml-australian-wheat-forecast",
+   "found_by": [
+    "bf-2019-food-water-13"
    ],
    "category": "food-water"
   }

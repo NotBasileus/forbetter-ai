@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31; then 2018 extra pass (searches added so every quarter has at least three per category)",
+ "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31; then 2018 extra pass (searches added so every quarter has at least three per category); then light-month extra pass (Jul and Sep 2017; Jan, Jun and Nov 2019), 2026-12-20",
  "searches": [
   {
    "id": "bf-2018-health-1",
@@ -91,6 +91,16 @@
   {
    "id": "bf-2018-health-18",
    "query": "\"Man against machine\" Haenssle dermatologists neural network skin cancer news May 2018",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-health-19",
+   "query": "Imperial College AI Clinician sepsis reinforcement learning Nature Medicine October 2018 mortality lowest when doctors' decisions matched",
+   "results": 10
+  },
+  {
+   "id": "bf-2018-health-20",
+   "query": "DeepGestalt Nature Medicine 2019 facial analysis genetic syndromes top-10 accuracy 91% 502 images",
    "results": 10
   }
  ],
@@ -316,6 +326,28 @@
    "entry_id": "2018-05-24-imagen-osteodetect-fda-wrist-fractures",
    "found_by": [
     "bf-2018-health-17"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI doctor could boost chance of survival (Imperial College London news)",
+   "url": "https://www.imperial.ac.uk/news/188705/ai-doctor-could-boost-chance-survival/",
+   "outcome": "skipped",
+   "reason": "Retrospective; no measured mortality figures, and the headline figure is model-estimated.",
+   "found_by": [
+    "bf-2018-health-19"
+   ],
+   "date": "2018-10-22",
+   "category": "health"
+  },
+  {
+   "title": "DeepGestalt - Identifying Rare Genetic Syndromes Using Deep Learning (arXiv)",
+   "url": "https://arxiv.org/abs/1801.07637",
+   "date": "2018-01-23",
+   "outcome": "entry",
+   "entry_id": "2018-01-23-fdna-deepgestalt-preprint",
+   "found_by": [
+    "bf-2018-health-20"
    ],
    "category": "health"
   }

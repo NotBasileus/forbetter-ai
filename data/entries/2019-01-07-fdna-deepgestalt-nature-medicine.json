@@ -1,0 +1,43 @@
+{
+  "id": "2019-01-07-fdna-deepgestalt-nature-medicine",
+  "date": "2019-01-07",
+  "added": "2026-12-20",
+  "title": "Facial photo syndrome model passes peer review: FDNA DeepGestalt",
+  "project": "fdna-deepgestalt",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site.",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "FDNA researchers and advisers, using images curated from Face2Gene users.",
+  "in_short": "The facial photo model from FDNA, first shared as a preprint, passed peer review. On 502 images from clinical practice, the right syndrome was among its top ten suggestions 91% of the time.",
+  "impact": "On the Nature Medicine abstract: trained on over 17,000 images covering more than 200 syndromes, the model reached 91% top-10 accuracy on 502 images in a clinical-setting test. STAT News reports that it named which of five gene mutations caused Noonan syndrome in 64% of cases, against about 20% expected by guessing.",
+  "caveats": "Several authors are FDNA employees or advisers. The paper says the model beat clinicians in three experiments, but the abstract gives no figures. STAT reports that the study used images of young children only, and an outside expert said genetic testing would still be needed. The preprint reported over 26,000 cases and over 215 syndromes; the paper reports over 17,000 images and more than 200 syndromes.",
+  "in_detail": "The peer-reviewed version of the 2018 preprint describes a convolutional network evaluated on several held-out test sets, including one drawn from clinical practice and one separating genetic subtypes of a single syndrome. Performance is reported as top-10 accuracy for the syndrome list.",
+  "sources": [
+    {
+      "title": "DeepGestalt study of facial analysis for genetic syndromes (Nature Medicine)",
+      "url": "https://www.nature.com/articles/s41591-018-0279-0",
+      "kind": "primary"
+    },
+    {
+      "title": "With just a photo, this algorithm can do more than spot a possible genetic condition (STAT News)",
+      "url": "https://www.statnews.com/2019/01/07/algorithm-spot-genetic-mutation-photo/",
+      "kind": "independent"
+    },
+    {
+      "title": "Face-Scanning AI Identifies Rare Genetic Disorders (IEEE Spectrum)",
+      "url": "https://spectrum.ieee.org/the-human-os/biomedical/diagnostics/face-scanning-ai-identifies-rare-genetic-disorders",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2018-01-23-fdna-deepgestalt-preprint"
+}

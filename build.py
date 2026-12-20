@@ -476,6 +476,8 @@ def build_about(site, tax, entries):
     cats = "".join(f'<tr><td>{esc(c["name"])}</td><td>{esc(c["covers"])}</td></tr>' for c in tax["categories"])
     first = min((e["date"] for e in entries), default=None)
     since = f' since {dt.date.fromisoformat(first).strftime("%B %Y")}' if first else ""
+    if first and first[:7] == "2017-06":
+        since += ' (when the paper "Attention Is All You Need" introduced the transformer design behind most of today\'s AI)'
     repo = site.get("repo_url")
     report = (f' To report a mistake, <a href="{esc(repo)}/issues">open an issue on GitHub</a>.' if repo else "")
     body = f"""<main id="main" class="band prose">
@@ -510,7 +512,7 @@ def build_about(site, tax, entries):
 <div class="scroll"><table class="key"><thead><tr><th>Category</th><th>Covers</th></tr></thead><tbody>{cats}</tbody></table></div>
 
 <h2>How entries are made</h2>
-<p>Every night, Claude, an AI model from Anthropic, searches for new results, opens the original sources, and checks every number against a page it links. Separate runs add past results back to June 12, 2017, when the transformer design behind most of today's AI was published.</p>
+<p>Every night, Claude, an AI model from Anthropic, searches for new results, opens the original sources, and checks every number against a page it links.</p>
 
 <h2 id="corrections">Corrections</h2>
 <p>Published entries are never changed quietly. When something is wrong, the entry is fixed and a dated correction note is added.{report}</p>

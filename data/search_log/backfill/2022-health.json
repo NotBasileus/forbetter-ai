@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks; then light-month extra pass (Jan, Apr and Jul 2022; Feb, Mar and Jun 2023), 2026-12-20",
  "searches": [
   {
    "id": "bf-2022-health-1",
@@ -76,6 +76,16 @@
   {
    "id": "bf-2022-health-15",
    "query": "machine learning sepsis OR stroke OR cancer screening deployment results March 2022",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-health-16",
+   "query": "UNC Zambia AI blind sweep ultrasound gestational age novice NEJM Evidence 2022 Stringer results mean absolute error",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-health-17",
+   "query": "January 2022 study artificial intelligence randomized trial results published patients OR students OR farmers improved Nature Medicine OR Lancet OR JAMA",
    "results": 10
   }
  ],
@@ -562,6 +572,17 @@
    "reason": "Already on the site (TREWS, July 2022).",
    "found_by": [
     "bf-2022-health-15"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "UNC and University of Zambia gestational age study (NEJM Evidence, via PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9980216",
+   "date": "2022-03-28",
+   "outcome": "entry",
+   "entry_id": "2022-03-28-unc-zambia-ai-gestational-age-blind-sweeps",
+   "found_by": [
+    "bf-2022-health-16"
    ],
    "category": "health"
   }

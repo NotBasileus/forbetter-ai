@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks; then light-month extra pass (Jan, Apr and Jul 2022; Feb, Mar and Jun 2023), 2026-12-20",
  "searches": [
   {
    "id": "bf-2022-accessibility-1",
@@ -71,6 +71,16 @@
   {
    "id": "bf-2022-accessibility-14",
    "query": "AI captioning OR sign language OR prosthetic OR hearing aid machine learning 2022 study users results improved",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-accessibility-15",
+   "query": "Meta No Language Left Behind NLLB-200 July 2022 200 languages 44% BLEU improvement Wikipedia translations",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-accessibility-16",
+   "query": "\"No Language Left Behind\" Meta announces NLLB-200 July 6 2022 news",
    "results": 10
   }
  ],
@@ -413,6 +423,29 @@
    "entry_id": "2024-04-18-innocaption-user-survey",
    "found_by": [
     "bf-2022-accessibility-14"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "NLLB-200 announcement (Meta AI blog)",
+   "url": "https://ai.meta.com/blog/nllb-200-high-quality-machine-translation/",
+   "date": "2022-07-06",
+   "outcome": "entry",
+   "entry_id": "2022-07-06-meta-nllb-200-release",
+   "found_by": [
+    "bf-2022-accessibility-15",
+    "bf-2022-accessibility-16"
+   ],
+   "category": "accessibility"
+  },
+  {
+   "title": "NLLB-200 paper (Nature, via PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11208141",
+   "date": "2024-06-05",
+   "outcome": "entry",
+   "entry_id": "2024-06-05-meta-nllb-200-nature",
+   "found_by": [
+    "bf-2022-accessibility-15"
    ],
    "category": "accessibility"
   }

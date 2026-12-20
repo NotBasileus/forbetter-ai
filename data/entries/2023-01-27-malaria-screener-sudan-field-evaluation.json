@@ -1,0 +1,34 @@
+{
+  "id": "2023-01-27-malaria-screener-sudan-field-evaluation",
+  "date": "2023-01-27",
+  "added": "2026-12-20",
+  "title": "Phone malaria screening app misses on specificity in field test: Sudan",
+  "project": "nlm-malaria-screener",
+  "category": "health",
+  "regions": [
+    "Sudan"
+  ],
+  "org_types": [
+    "public agency",
+    "nonprofit",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Below routine microscopy accuracy; no gain over standard practice.",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "FIND and the University of Khartoum's Institute of Endemic Diseases, testing an app from the US National Library of Medicine.",
+  "in_short": "In two rural Sudanese hospitals, a phone app that reads blood smears for malaria caught most infections but wrongly flagged many healthy patients. A revised scoring method did better, but still trailed trained microscopists.",
+  "impact": "On the Malaria Journal paper: with 190 patients enrolled, Malaria Screener had 100% sensitivity but 51.1% specificity against microscopy, and 89.6% and 48.7% against PCR. A revised patient-level method gave 92.5% and 91.1% against microscopy. A later deep learning model, PVF-Net, scored 81.1% and 80.8% against PCR. Trained WHO Level 1 microscopists reached about 94% accuracy against PCR.",
+  "caveats": "Two hospitals and a small sample; the app was assessed on 85 patients and PVF-Net on 189. The revised method was applied after the study. No patient outcomes were measured.",
+  "in_detail": "A field evaluation compared the semi-automated thick-smear app with expert microscopy and PCR as reference standards at two rural primary hospitals near Khartoum. Results were analysed at patient level rather than per image.",
+  "sources": [
+    {
+      "title": "Patient-level performance evaluation of a smartphone-based malaria diagnostic application (Malaria Journal, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9883923",
+      "kind": "primary"
+    }
+  ]
+}

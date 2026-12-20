@@ -1,0 +1,32 @@
+{
+  "id": "2022-12-26-google-med-palm-preprint",
+  "date": "2022-12-26",
+  "added": "2026-12-20",
+  "title": "Medical language model passes exam questions but trails clinicians: Google Med-PaLM",
+  "project": "google-med-palm",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Benchmark gain over other research models; behind clinicians on answers.",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Google researchers.",
+  "in_short": "In benchmark tests, a Google language model answered US medical licensing exam questions better than earlier AI models. Doctors reviewing its longer answers still judged it worse than clinicians.",
+  "impact": "On the arXiv preprint: Flan-PaLM reached 67.6% accuracy on MedQA, US medical licensing exam-style questions, more than 17% above the prior state of the art. The authors say human evaluation showed key gaps, and that the tuned Med-PaLM model remained inferior to clinicians.",
+  "caveats": "Google's own preprint. Exam questions and expert ratings are not use with patients. The abstract gives no figures for the clinician comparison.",
+  "in_detail": "The study evaluated Flan-PaLM on multiple-choice medical question sets and tuned a version, Med-PaLM, whose long-form answers were rated by clinicians alongside clinician-written answers.",
+  "sources": [
+    {
+      "title": "Large Language Models Encode Clinical Knowledge (arXiv)",
+      "url": "https://arxiv.org/abs/2212.13138v1",
+      "kind": "primary"
+    }
+  ]
+}

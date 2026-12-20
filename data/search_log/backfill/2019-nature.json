@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2019-nature-1",
@@ -17,6 +17,16 @@
    "id": "bf-2019-nature-3",
    "query": "December 2019 machine learning species identification OR bird OR acoustic monitoring results",
    "results": 10
+  },
+  {
+   "id": "bf-2019-nature-4",
+   "query": "August 2019 AI wildlife OR elephants OR whales OR coral conservation machine learning results",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-nature-5",
+   "query": "2019 Wildlife Insights OR camera trap AI launch results images processed",
+   "results": 20
   }
  ],
  "items": [
@@ -28,6 +38,28 @@
    "reason": "The page would not open for automated reading, so no figures could be checked.",
    "found_by": [
     "bf-2019-nature-1"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Using AI to find where the wild things are (Google)",
+   "url": "https://blog.google/products/earth/ai-finds-where-the-wild-things-are/",
+   "date": "2019-12-17",
+   "outcome": "entry",
+   "entry_id": "2019-12-17-wildlife-insights-launch-4-5-million-animals",
+   "found_by": [
+    "bf-2019-nature-5"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Using machine learning to accelerate ecological research (Google DeepMind)",
+   "url": "https://deepmind.google/blog/using-machine-learning-to-accelerate-ecological-research/",
+   "date": "2019-08-08",
+   "outcome": "skipped",
+   "reason": "Accuracy claimed as on par with human labellers with no figure; the time saving is an \"up to\" figure.",
+   "found_by": [
+    "bf-2019-nature-4"
    ],
    "category": "nature"
   }

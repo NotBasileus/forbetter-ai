@@ -1,0 +1,32 @@
+{
+  "id": "2019-07-03-berkeley-lab-word-embeddings-thermoelectrics",
+  "date": "2019-07-03",
+  "added": "2026-12-20",
+  "title": "Text mining old abstracts named thermoelectrics found years later: Berkeley Lab",
+  "project": "berkeley-lab-materials-text-mining",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Compared only with picking materials at random",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at Lawrence Berkeley National Laboratory.",
+  "in_short": "A model that learned from millions of materials science abstracts suggested materials for turning heat into electricity, and when trained only on older papers it named materials that researchers went on to report years later.",
+  "impact": "Trained on 3.3 million abstracts, the model's top 10 suggested thermoelectric materials all had computed power factors slightly above the average of known thermoelectrics, and the top three were above the 95th percentile. Trained on abstracts up to about 2000, its top picks turned up in later studies four times as often as random choices. Per Berkeley Lab's release on the Nature paper.",
+  "caveats": "The power factors are calculated, not measured in the lab, and the release does not give the count of later hits. Random choice is not a real baseline for how scientists pick candidates, so the gain over current practice is not shown. Two of the top five picks contain rare or toxic elements.",
+  "in_detail": "An unsupervised word2vec model turned about 500,000 distinct words from abstracts in more than 1,000 journals, 1922 to 2018, into 200-dimensional vectors. Candidate compounds were ranked by similarity to the word \"thermoelectric\", and historical validation used models trained only on earlier years.",
+  "sources": [
+    {
+      "title": "Machine learning algorithms can uncover hidden scientific knowledge (Berkeley Lab)",
+      "url": "https://newscenter.lbl.gov/2019/07/03/machine-learning-algorithms-can-uncover-hidden-scientific-knowledge/",
+      "kind": "primary"
+    }
+  ]
+}

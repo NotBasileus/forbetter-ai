@@ -1,0 +1,37 @@
+{
+  "id": "2019-09-23-nsw-phone-camera-trial-100000-drivers",
+  "date": "2019-09-23",
+  "added": "2026-12-20",
+  "title": "Phone detection camera trial caught over 100,000 drivers on phones: NSW",
+  "project": "nsw-mobile-phone-detection-cameras",
+  "category": "safety",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "A count of detections with nothing to compare it against",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Transport for NSW, the state transport agency of New South Wales.",
+  "in_short": "In a six-month trial, two roadside cameras in New South Wales that use AI to screen photos spotted more than 100,000 drivers holding their phones, ahead of a rollout across the state.",
+  "impact": "A six-month trial of two fixed cameras in 2019 checked 8.5 million vehicles and detected more than 100,000 drivers with their hands on phones. Per the Associated Press report of the NSW government announcement.",
+  "caveats": "Figures come from the state government via news reports, with no accuracy or false-alarm rates. The count shows phone use the cameras found, not a fall in phone use or crashes; no change in driver behaviour was measured in the trial.",
+  "in_detail": "The camera units use AI to discard images of drivers not touching a phone; images of suspected offences are checked by people before any fine. The state planned fixed and trailer-mounted cameras at 45 locations by the end of 2019.",
+  "sources": [
+    {
+      "title": "Associated Press report on NSW phone detection cameras (TechXplore)",
+      "url": "https://techxplore.com/news/2019-09-australia-technology-drivers.pdf",
+      "kind": "independent"
+    },
+    {
+      "title": "NSW to crack down on distracted driving (Bicycle Network)",
+      "url": "https://bicyclenetwork.com.au/newsroom/2019/09/23/nsw-to-crack-down-on-distracted-driving/",
+      "kind": "independent"
+    }
+  ]
+}

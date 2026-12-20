@@ -1,0 +1,37 @@
+{
+  "id": "2019-09-17-uci-alaska-wildfire-final-size",
+  "date": "2019-09-17",
+  "added": "2026-12-20",
+  "title": "Model predicted the final size class of Alaska wildfires at ignition half the time: UCI",
+  "project": "uci-wildfire-size-prediction",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No comparison with how fire managers now judge fire size",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at the University of California, Irvine.",
+  "in_short": "On past Alaska fires, a simple machine learning model guessed at the moment of ignition whether a fire would end up small, medium or large about half the time, which could help managers decide which fires to fight first.",
+  "impact": "Across past Alaska ignitions, the decision tree classified fires into small, medium or large final size with 50.4% (plus or minus 5.2%) accuracy, using weather and vegetation data near the ignition point. Random forests and neural networks did no better. Per the International Journal of Wildland Fire paper.",
+  "caveats": "Tested on past records from one region. The only comparisons are other machine learning models; no comparison with fire managers' own judgement or existing tools is given. No use by fire agencies is reported.",
+  "in_detail": "A classification study on Alaskan boreal fires using climate, atmospheric and vegetation predictors at the ignition location. The authors chose a simple decision tree because more complex classifiers did not improve accuracy.",
+  "sources": [
+    {
+      "title": "Machine learning to predict final fire size at the time of ignition (International Journal of Wildland Fire)",
+      "url": "https://www.publish.csiro.au/WF/WF19023",
+      "kind": "primary"
+    },
+    {
+      "title": "AI can help us predict the size of the next forest wildfire (UC Irvine)",
+      "url": "https://ess.uci.edu/news/894",
+      "kind": "primary"
+    }
+  ]
+}

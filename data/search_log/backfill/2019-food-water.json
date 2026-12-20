@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2019-food-water-1",
@@ -16,6 +16,21 @@
   {
    "id": "bf-2019-food-water-3",
    "query": "November 2019 AI irrigation OR fisheries OR food security results smallholder",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-food-water-4",
+   "query": "Jiménez CIAT Global Food Security 2019 maize Córdoba machine learning site-specific yields 3.5 6 tons",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-food-water-5",
+   "query": "July 2019 OR August 2019 AI farmers app yields OR water leak OR irrigation results",
+   "results": 20
+  },
+  {
+   "id": "bf-2019-food-water-6",
+   "query": "2019 machine learning lead service lines Flint excavations hit rate results",
    "results": 10
   }
  ],
@@ -39,6 +54,29 @@
    "reason": "The paper appeared in September 2019, so it belongs to the Q3 2019 window.",
    "found_by": [
     "lead"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "A scalable scheme to implement data-driven agriculture for small-scale farmers (Global Food Security)",
+   "url": "https://www.sciencedirect.com/science/article/pii/S2211912419300070",
+   "date": "2019-09-10",
+   "outcome": "entry",
+   "entry_id": "2019-09-10-ciat-colombia-maize-guidelines",
+   "found_by": [
+    "lead",
+    "bf-2019-food-water-4"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Flint returns to machine learning solution for lead line replacement (Water Online)",
+   "url": "https://www.wateronline.com/doc/flint-returns-to-machine-learning-solution-for-lead-line-replacement-0001",
+   "date": "2019-02-11",
+   "outcome": "lead",
+   "reason": "February 2019; for the Q1 2019 window with the Flint lead.",
+   "found_by": [
+    "bf-2019-food-water-6"
    ],
    "category": "food-water"
   }

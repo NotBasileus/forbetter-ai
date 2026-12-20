@@ -1,0 +1,32 @@
+{
+  "id": "2019-07-03-bidgely-rocky-mountain-power-41-gwh",
+  "date": "2019-07-03",
+  "added": "2026-12-20",
+  "title": "AI home energy reports credited with 41 GWh saved in under a year: Rocky Mountain Power",
+  "project": "bidgely-rocky-mountain-power-energy-reports",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "No baseline or comparison group given for the savings",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Rocky Mountain Power, serving Utah, Idaho and Wyoming, with the software company Bidgely.",
+  "in_short": "A utility replaced its home energy reports with ones that use machine learning to break a household's bill down by appliance, and the vendor credits them with 41 gigawatt-hours of savings in their first year.",
+  "impact": "Bidgely reports 41 GWh of energy savings from about 330,000 customers receiving reports, less than a year after the 2018 launch, at about 4 cents per kWh saved, which it puts at roughly 25% below conventional home energy reports. Program costs fell by nearly 25%. Per T&D World, reporting Bidgely's figures.",
+  "caveats": "The vendor is the only source, and the article does not say how savings were measured or against what; home energy report savings are usually measured against a control group, but none is named. The cost comparison with conventional reports is not explained.",
+  "in_detail": "Bidgely's disaggregation models, trained on smart meter data, estimate appliance-level consumption from monthly reads for customers without smart meters, and feed itemized paper and digital reports with personalized tips. All one million residential customers got dashboard access.",
+  "sources": [
+    {
+      "title": "Over 41 GWh of Energy Savings with AI Reporting Solution (T&D World)",
+      "url": "https://www.tdworld.com/smart-utility/article/20972815/over-41-gwh-of-energy-savings-with-ai-reporting-solution",
+      "kind": "primary"
+    }
+  ]
+}

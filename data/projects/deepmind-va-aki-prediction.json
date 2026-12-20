@@ -1,0 +1,6 @@
+{
+  "id": "deepmind-va-aki-prediction",
+  "name": "DeepMind and VA acute kidney injury prediction",
+  "description": "A DeepMind deep learning model, built with US Department of Veterans Affairs records, that predicts acute kidney injury up to 48 hours ahead.",
+  "status": "active"
+}

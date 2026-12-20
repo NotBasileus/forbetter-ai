@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks",
+ "window": "2019-10-01 to 2019-12-31 (Q4 2019), at least three searches per category plus lead rechecks; then 2019-07-01 to 2019-09-30 (Q3 2019), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2019-health-1",
@@ -16,6 +16,26 @@
   {
    "id": "bf-2019-health-3",
    "query": "2019 AI sepsis OR deterioration alert hospital implementation mortality results",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-health-4",
+   "query": "July OR August 2019 AI study results patients hospital clinical deployment",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-health-5",
+   "query": "September 2019 deep learning randomized trial OR prospective study results diagnosis",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-health-6",
+   "query": "2019 DeepMind acute kidney injury Streams OR Nature AKI prediction results",
+   "results": 10
+  },
+  {
+   "id": "bf-2019-health-7",
+   "query": "Tomašev \"A clinically applicable approach to continuous prediction of future acute kidney injury\" Nature abstract 55.8%",
    "results": 10
   }
  ],
@@ -61,6 +81,52 @@
    "reason": "A meta-analysis of many separate tools, not a result for one system.",
    "found_by": [
     "bf-2019-health-2"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "A clinically applicable approach to continuous prediction of future acute kidney injury (Nature)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6722431",
+   "date": "2019-07-31",
+   "outcome": "entry",
+   "entry_id": "2019-07-31-deepmind-va-kidney-injury-48-hours",
+   "found_by": [
+    "bf-2019-health-4",
+    "bf-2019-health-6",
+    "bf-2019-health-7"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Using Deep Learning to Inform Differential Diagnoses of Skin Diseases (Google Research)",
+   "url": "https://research.google/blog/using-deep-learning-to-inform-differential-diagnoses-of-skin-diseases/",
+   "date": "2019-09-13",
+   "outcome": "entry",
+   "entry_id": "2019-09-13-google-skin-condition-differential-diagnosis",
+   "found_by": [
+    "bf-2019-health-2"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Using AI to give doctors a 48-hour head start on life-threatening illness: Streams evaluation (Google DeepMind)",
+   "url": "https://deepmind.google/blog/using-ai-to-give-doctors-a-48-hour-head-start-on-life-threatening-illness/",
+   "date": "2019-07-31",
+   "outcome": "skipped",
+   "reason": "The Streams app evaluated at the Royal Free uses the national AKI rule, not AI, per the page.",
+   "found_by": [
+    "bf-2019-health-6"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Artificial intelligence may be as effective as health professionals at diagnosing disease (ScienceDaily)",
+   "url": "https://sciencedaily.com/releases/2019/09/190924225209.htm",
+   "date": "2019-09-25",
+   "outcome": "skipped",
+   "reason": "A meta-analysis of many separate tools, not a result for one system.",
+   "found_by": [
+    "bf-2019-health-5"
    ],
    "category": "health"
   }

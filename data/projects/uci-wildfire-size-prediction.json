@@ -1,0 +1,6 @@
+{
+  "id": "uci-wildfire-size-prediction",
+  "name": "UC Irvine wildfire size prediction",
+  "description": "A University of California, Irvine machine learning model that predicts, at the time a fire starts, whether it will grow small, medium or large.",
+  "status": "active"
+}

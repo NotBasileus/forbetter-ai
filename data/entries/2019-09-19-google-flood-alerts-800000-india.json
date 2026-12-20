@@ -1,0 +1,34 @@
+{
+  "id": "2019-09-19-google-flood-alerts-800000-india",
+  "date": "2019-09-19",
+  "added": "2026-12-20",
+  "title": "Flood forecasts sent over 800,000 alerts across 11,600 sq km of India: Google",
+  "project": "google-flood-hub",
+  "category": "weather",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "company",
+    "public agency",
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Alert counts and accuracy with no baseline comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Google with India's Central Water Commission and the nonprofit SEEDS.",
+  "in_short": "Google's flood forecasts for the Ganga and Brahmaputra rivers grew to twelve times the area of the year before and sent more than 800,000 alerts to people's phones during the 2019 monsoon.",
+  "impact": "Google says it sent over 800,000 alerts and covered 11,600 square kilometres, twelve times the previous year's area. It reports that the some-risk warning area covered well over 95% of the area that flooded, and that about 80% of the greatest-risk forecast area did flood. In Patna, SEEDS passed alerts to leaders in hundreds of villages. Per Google's blog.",
+  "caveats": "Google alone reports the figures and does not say how the flooded area was established or compare with the Central Water Commission's forecasts. The page combines AI with physics-based models and does not say which parts are machine learning. No measure of what people did with the alerts is given.",
+  "in_detail": "Forecasts combine river gauge data from the Central Water Commission with Google-built elevation maps and large numbers of inundation simulations run on TPUs. Accuracy is reported as recall of the some-risk area and precision of the greatest-risk area for the season.",
+  "sources": [
+    {
+      "title": "Tracking our progress on flood forecasting (Google)",
+      "url": "https://blog.google/technology/ai/tracking-our-progress-on-flood-forecasting/",
+      "kind": "primary"
+    }
+  ]
+}

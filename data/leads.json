@@ -2366,13 +2366,6 @@
     "why": "Found by the Q4 2020 backfill; read: EfficientNet model for 45 snake species, 84-87% accuracy on two large test sets and 72-73% on a hard set, where human experts scored higher (F1 0.76 against 0.53 across 45 classes). Aimed at snakebite care. Likely mixed, early, peer-reviewed. Check for an earlier preprint (AICrowd challenge) before adding."
   },
   {
-    "title": "CIAT machine-learning guidance raises Colombian maize yields",
-    "date": "2019-09",
-    "url": "https://www.sciencedaily.com/releases/2019/10/191015164654.htm",
-    "category": "food-water",
-    "why": "Global Food Security study with CIAT and FENALCE; ScienceDaily dates it 2019-10-15. Take up in the 2019 backfill; confirm figures on the paper or release."
-  },
-  {
     "title": "Squirrel AI adaptive learning randomized studies (SRI)",
     "date": "2020-08-31",
     "url": "https://sri.com/publication/education-learning-pubs/when-adaptive-learning-is-effective-learning-comparison-of-an-adaptive-learning-system-to-teacher-led-instruction",
@@ -2443,20 +2436,6 @@
     "why": "Live Transcribe launch; check for measured results in the Q1 2019 window."
   },
   {
-    "title": "AI can help us predict the size of the next forest wildfire (UC Irvine)",
-    "date": "2019-09-26",
-    "url": "https://ess.uci.edu/news/894",
-    "category": "weather",
-    "why": "Wildfire size prediction, PNAS; for the Q3 2019 window."
-  },
-  {
-    "title": "Tracking our progress on flood forecasting (Google)",
-    "date": "2019-09-19",
-    "url": "https://blog.google/technology/ai/tracking-our-progress-on-flood-forecasting/",
-    "category": "weather",
-    "why": "800,000 alerts and accuracy figures for the 2019 monsoon; for the Q3 2019 window. Would be the earlier entry for the 2020-09-01 Flood Hub expansion."
-  },
-  {
     "title": "One neuron is more informative than a deep neural network for aftershock pattern forecasting (arXiv)",
     "date": "2019-04",
     "url": "https://arxiv.org/abs/1904.01983",
@@ -2476,5 +2455,47 @@
     "url": "https://research.google/pubs/rethinking-the-detection-of-child-sexual-abuse-imagery-on-the-internet/",
     "category": "safety",
     "why": "2019 conference paper; for the Q2 2019 window."
+  },
+  {
+    "title": "Using Data Science in Policy (Behavioural Insights Team)",
+    "date": "2017-12-14",
+    "url": "https://www.bi.team/?p=5629",
+    "category": "public-services",
+    "why": "December 2017 report: a model found 95% of inadequate GP practices by inspecting one in five, against 30% for the regulator's system; school and social work referral models too. For the 2017 backfill."
+  },
+  {
+    "title": "Machine learning helps flag issues with police forces sooner (GOV.UK case study)",
+    "date": "2024-04-22",
+    "url": "https://www.gov.uk/government/case-studies/machine-learning-helps-flag-issues-with-police-forces-sooner",
+    "category": "public-services",
+    "why": "HMICFRS proof of concept predicting police inspection grades: about 60% exact, 90% within one grade. Found during the 2019 backfill."
+  },
+  {
+    "title": "Google Parrotron speech conversion for people with speech impairments (TNW)",
+    "date": "2019-04",
+    "url": "https://thenextweb.com/news/google-ai-speech-impairment-help",
+    "category": "accessibility",
+    "why": "arXiv 1904.04169; word error rate for one deaf speaker from 89% to 25%. For the Q2 2019 window."
+  },
+  {
+    "title": "AI accurately predicts the useful life of batteries, Stanford and MIT researchers find (Stanford)",
+    "date": "2019-03-25",
+    "url": "https://news.stanford.edu/2019/03/25/ai-accurately-predicts-useful-life-batteries/",
+    "category": "energy",
+    "why": "For the Q1 2019 window."
+  },
+  {
+    "title": "Flint returns to machine learning solution for lead line replacement (Water Online)",
+    "date": "2019-02-11",
+    "url": "https://www.wateronline.com/doc/flint-returns-to-machine-learning-solution-for-lead-line-replacement-0001",
+    "category": "food-water",
+    "why": "For the Q1 2019 window, with the existing Flint lead."
+  },
+  {
+    "title": "Google dermatology AI peer-reviewed in Nature Medicine (May 2020)",
+    "date": "2020-05-18",
+    "url": "https://research.google/blog/using-deep-learning-to-inform-differential-diagnoses-of-skin-diseases/",
+    "category": "health",
+    "why": "The blog's update says the September 2019 result was published in Nature Medicine on 18 May 2020. Open the paper and add a confirmation entry updating 2019-09-13-google-skin-condition-differential-diagnosis."
   }
 ]

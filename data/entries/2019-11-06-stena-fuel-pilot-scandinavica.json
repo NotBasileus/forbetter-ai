@@ -1,0 +1,33 @@
+{
+  "id": "2019-11-06-stena-fuel-pilot-scandinavica",
+  "date": "2019-11-06",
+  "added": "2026-12-20",
+  "title": "AI advice to ferry crew saves 2-3% fuel per trip: Stena Fuel Pilot",
+  "project": "stena-line-ai-fuel",
+  "category": "climate",
+  "regions": [
+    "Sweden",
+    "Germany"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "2-3% fuel saved per trip; method not stated.",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Stena Line.",
+  "in_short": "On a ferry between Gothenburg and Kiel, an AI that advises the captain and crew on the most fuel-efficient way to run the ship saved a small share of fuel on each trip, Stena Line says.",
+  "impact": "On Stena Line's release: Stena Fuel Pilot saved 2-3% of fuel per trip on the pilot vessel Stena Scandinavica on the Gothenburg–Kiel route, in a pilot begun in 2018.",
+  "caveats": "Stena's own figure; the release does not say how the saving was measured or against what, and marks it with an unexplained asterisk. One vessel and one route.",
+  "in_detail": "Stena Fuel Pilot predicts the most fuel-efficient way to operate the vessel and assists the bridge crew. It was built by Stena's own AI team, data scientists and officers.",
+  "sources": [
+    {
+      "title": "Successful AI-project saves fuel on Stena Line vessels (Stena Line, Cision)",
+      "url": "https://news.cision.com/stena-line/r/successful-ai-project-saves-fuel-on-stena-line-vessels,c2936109",
+      "kind": "primary"
+    }
+  ]
+}

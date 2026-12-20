@@ -1,0 +1,38 @@
+{
+  "id": "2026-02-18-umd-be-my-ai-blind-users-study",
+  "date": "2026-02-18",
+  "added": "2026-12-20",
+  "title": "Blind users find AI descriptions too long and hard to steer: Be My AI study",
+  "project": "be-my-ai",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No comparison; user-reported problems with a tool already in use.",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "University of Maryland researchers, studying Be My Eyes' Be My AI feature.",
+  "in_short": "Blind people who used Be My AI in daily life for ten days got help by breaking tasks into small questions. But more than half found its habit of opening with a long full-image description a significant problem, and it gave little help aiming the camera.",
+  "impact": "On the arXiv preprint and Digital Trends report: 11 blind participants used the app in a lab and then at home for 10 days, across 418 interactions. Their questions were about 10 to 20 words, while responses were more than ten times longer; conversations averaged three turns and reached up to 21. More than half saw the default full description as a significant problem.",
+  "caveats": "A small group of 11 users. The findings are the users' own accounts and the researchers' analysis of their sessions, not a measure of tasks completed. The system was also weak at judging distance and change over time.",
+  "in_detail": "A two-part study combined lab sessions with ten days of home use, then analysed interaction logs, participant reflections and interviews. The authors argue for user control over response length and style, such as prompt-based steering.",
+  "sources": [
+    {
+      "title": "Say It My Way: Exploring Control in Conversational Visual Question Answering with Blind Users (arXiv)",
+      "url": "https://arxiv.org/abs/2602.16930",
+      "kind": "primary"
+    },
+    {
+      "title": "University of Maryland study of blind users and Be My AI (Digital Trends)",
+      "url": "https://digitaltrends.com/cool-tech/ai-apps-blind-users-umd-study",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2024-09-01-be-my-ai-workplace-survey"
+}

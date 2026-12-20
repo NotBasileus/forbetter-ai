@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks; then light-month extra pass (Feb and May 2024) and carried-over leads, 2026-12-20",
  "searches": [
   {
    "id": "bf-2022-energy-1",
@@ -61,6 +61,11 @@
   {
    "id": "bf-2022-energy-12",
    "query": "AI building energy management OR smart thermostat OR EV charging 2022 study measured savings households",
+   "results": 10
+  },
+  {
+   "id": "bf-2022-energy-13",
+   "query": "McKinsey QuantumBlack Vistra heat rate optimizer Martin Lake case study 2 percent efficiency AI",
    "results": 10
   }
  ],
@@ -326,6 +331,18 @@
    "entry_id": "2022-03-30-vigilent-evoque-data-center-cooling",
    "found_by": [
     "bf-2022-energy-10"
+   ],
+   "category": "energy"
+  },
+  {
+   "title": "An AI power play: Fueling the next wave of innovation in the energy sector (McKinsey)",
+   "url": "https://www.mckinsey.com/business-functions/mckinsey-digital/how-we-help-clients/an-ai-power-play-fueling-the-next-wave-of-innovation-in-the-energy-sector",
+   "date": "2022-05-12",
+   "outcome": "entry",
+   "entry_id": "2022-05-12-vistra-heat-rate-optimizer-fleet",
+   "found_by": [
+    "lead",
+    "bf-2022-energy-13"
    ],
    "category": "energy"
   }

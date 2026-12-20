@@ -1,0 +1,37 @@
+{
+  "id": "2022-05-12-vistra-heat-rate-optimizer-fleet",
+  "date": "2022-05-12",
+  "added": "2026-12-20",
+  "title": "AI plant tuning lifts power plant efficiency about 1% across fleet: Vistra",
+  "project": "vistra-heat-rate-optimizer",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "About 1% efficiency gain on average across 67 units.",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Vistra, with McKinsey and its QuantumBlack AI unit.",
+  "in_short": "An AI tool that recommends how to run power plants made Vistra's Martin Lake plant over 2% more efficient within three months, and about 1% more efficient on average when extended to dozens of other units, McKinsey says.",
+  "impact": "On McKinsey's case study: Martin Lake became more than 2% more efficient after three months, worth about $4.5 million a year and 340,000 tons of carbon abated. Extended to 67 more units at 26 plants, the tool averaged about a 1% efficiency gain and over $23 million in savings. McKinsey says Vistra's AI work overall abates about 1.6 million tons of carbon a year; its larger targets are plans, not results.",
+  "caveats": "All figures come from McKinsey, which helped build the tool; the method and baseline are not described. Efficiency gains at fossil plants cut fuel and emissions per unit of power but not the plants' total emissions. The company-wide carbon figure covers other AI projects too.",
+  "in_detail": "The heat rate optimizer uses plant operating data to recommend control settings that reduce fuel burned per megawatt-hour. After a pilot at Martin Lake it was rolled out across Vistra's generation fleet.",
+  "sources": [
+    {
+      "title": "An AI power play: Fueling the next wave of innovation in the energy sector (McKinsey)",
+      "url": "https://www.mckinsey.com/business-functions/mckinsey-digital/how-we-help-clients/an-ai-power-play-fueling-the-next-wave-of-innovation-in-the-energy-sector",
+      "kind": "primary"
+    },
+    {
+      "title": "Coal plant's AI drives down emissions, boosts efficiency (Power Engineering)",
+      "url": "https://www.power-eng.com/om/plant-optimization/coal-plants-ai-drives-down-emissions-boosts-efficiency/",
+      "kind": "independent"
+    }
+  ]
+}

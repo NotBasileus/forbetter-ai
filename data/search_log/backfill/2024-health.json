@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks; then light-month extra pass (Feb and May 2024) and carried-over leads, 2026-12-20",
  "searches": [
   {
    "id": "bf-2024-health-1",
@@ -71,6 +71,11 @@
   {
    "id": "bf-2024-health-14",
    "query": "AI tool hospital study February 2024 reduced time OR deaths OR readmissions results journal",
+   "results": 10
+  },
+  {
+   "id": "bf-2024-health-15",
+   "query": "February 2024 AI study results published randomized OR deployment patients OR students OR farmers OR city measured percent improvement",
    "results": 10
   }
  ],
@@ -305,6 +310,16 @@
    "reason": "Already on the site as 2026-07-28-rwjbarnabas-deterioration-alerts-mortality.",
    "found_by": [
     "bf-2024-health-14"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI clinical copilot with Penda Health (OpenAI)",
+   "url": "https://openai.com/index/ai-clinical-copilot-penda-health",
+   "outcome": "on-site",
+   "reason": "Already recorded as 2025-07-22-penda-ai-consult-errors.",
+   "found_by": [
+    "bf-2024-health-15"
    ],
    "category": "health"
   }

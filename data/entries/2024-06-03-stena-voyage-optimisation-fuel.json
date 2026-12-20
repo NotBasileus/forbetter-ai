@@ -1,0 +1,34 @@
+{
+  "id": "2024-06-03-stena-voyage-optimisation-fuel",
+  "date": "2024-06-03",
+  "added": "2026-12-20",
+  "title": "Voyage optimisation AI cuts ferry fuel use 1-5%: Stena Line",
+  "project": "stena-line-ai-fuel",
+  "category": "climate",
+  "regions": [
+    "Sweden",
+    "Denmark"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "1-5% fuel reduction; method not stated.",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Stena Line.",
+  "in_short": "Stena Line says an AI system that plans voyages using wind, waves and depth cut fuel use by a small share on crossings such as Gothenburg to Frederikshavn.",
+  "impact": "On Stena Line's release: the Voyage Optimisation System reduced fuel consumption by 1-5%, tested on crossings between Gothenburg and Frederikshavn among others.",
+  "caveats": "Stena's own figure, given as a range, with no method or baseline described. The number of vessels using it is not stated.",
+  "in_detail": "The system analyses real-time data on conditions such as wind, waves and water depth to suggest how to run each crossing. Stena Line operates about 40 vessels.",
+  "sources": [
+    {
+      "title": "Stena Line's use of AI drives the development of sustainable shipping (Stena Line, Cision)",
+      "url": "https://news.cision.com/stena-line/r/stena-line-s-use-of-ai-drives-the-development-of-sustainable-shipping,c3991091",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2019-11-06-stena-fuel-pilot-scandinavica"
+}

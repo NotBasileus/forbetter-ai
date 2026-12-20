@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2023-food-water-1",
@@ -56,6 +56,21 @@
   {
    "id": "bf-2023-food-water-11",
    "query": "AI locust OR pest early warning OR fisheries OR livestock disease 2023 results deployment",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-food-water-12",
+   "query": "AI agriculture results early 2023 farmers yields OR water saved OR crop pest machine learning field trial January February March 2023",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-food-water-13",
+   "query": "machine learning drinking water OR wastewater treatment plant 2023 results chemical OR energy savings measured",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-food-water-14",
+   "query": "AI food waste OR food safety inspection OR grocery 2023 results reduced waste percent study",
    "results": 10
   }
  ],
@@ -377,6 +392,127 @@
    "reason": "Not opened; likely a 2022 article, for the 2022 backfill.",
    "found_by": [
     "bf-2023-food-water-11"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "How farmers harvest new insights with generative AI (SAP)",
+   "url": "https://www.sap.com/blogs/how-farmers-harvest-new-insights-with-generative-ai",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Vendor blog; not opened.",
+   "found_by": [
+    "bf-2023-food-water-12"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Chasing peak sugar: India's sugar cane farmers use AI (Microsoft)",
+   "url": "https://news.microsoft.com/source/asia/features/chasing-peak-sugar-indias-sugar-cane-farmers-use-ai-to-predict-weather-fight-pests-and-optimize-harvests/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Baramati result already on the site.",
+   "found_by": [
+    "bf-2023-food-water-12"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "npj Clean Water s41545-024-00307-8",
+   "url": "https://www.nature.com/articles/s41545-024-00307-8.pdf",
+   "date": "2024-02",
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-food-water-13"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "ISL Adapt: ML for cleaner, greener water treatment (Amii)",
+   "url": "https://www.amii.ca/case-studies/isl-adapt-ml-water-treatment",
+   "date": "2021-10-01",
+   "outcome": "skipped",
+   "reason": "Goals and a simulator only; no measured results.",
+   "found_by": [
+    "bf-2023-food-water-13"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Cutting costs, chemicals and carbon emissions with AI-enhanced dosing (State of Green)",
+   "url": "https://stateofgreen.com/en/solutions/cutting-costs-chemicals-and-carbon-emissions-with-ai-enhanced-dosing/",
+   "date": "2025-01-27",
+   "outcome": "entry",
+   "entry_id": "2025-01-27-otterup-ai-coagulant-dosing",
+   "found_by": [
+    "bf-2023-food-water-13"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Xylem Vue Stadtwerke Trier case study",
+   "url": "https://www.xylem.com/en-mk/resources/case-studies/xylem-vue-stadtwerke-trier/",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Trier results already on the site.",
+   "found_by": [
+    "bf-2023-food-water-13"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Operators are building trust in ML recommendations at wastewater plants (WWD)",
+   "url": "https://www.wwdmag.com/collection-systems/article/55374932/operators-are-building-trust-in-machine-learning-recommendations-at-wastewater-plants",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-food-water-13"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Argonne node 451736",
+   "url": "https://www.anl.gov/node/451736",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-food-water-13"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Using AI to reduce food waste in grocery retail: PCFWC case study (Afresh)",
+   "url": "https://www.afresh.com/resources/using-artificial-intelligence-to-reduce-food-waste-in-grocery-retail-pcfwc-case-study/blog",
+   "date": "2022-12-08",
+   "outcome": "on-site",
+   "reason": "Already on the site as 2022-12-08-pcfwc-ai-grocery-food-waste.",
+   "found_by": [
+    "bf-2023-food-water-14"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "Move over ChatGPT, AI is coming for food waste too (WWF)",
+   "url": "https://www.worldwildlife.org/blogs/sustainability-works/posts/move-over-chatgpt-ai-is-coming-for-food-waste-too",
+   "date": null,
+   "outcome": "skipped",
+   "reason": "Blog post by a WWF staff member; not opened. Likely covers the PCFWC result already on the site.",
+   "found_by": [
+    "bf-2023-food-water-14"
+   ],
+   "category": "food-water"
+  },
+  {
+   "title": "ReFED 2026 AI report",
+   "url": "https://refed.org/uploads/2026-refed-ai-report-final.pdf",
+   "date": "2026",
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-food-water-14"
    ],
    "category": "food-water"
   }

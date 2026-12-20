@@ -1,0 +1,32 @@
+{
+  "id": "2020-08-13-va-claims-mail-processing",
+  "date": "2020-08-13",
+  "added": "2026-12-20",
+  "title": "AI mail routing cut veterans' claims mail processing from 10 days to 1: VA",
+  "project": "va-vba-ai-mail-routing",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "moderate",
+  "significance_reason": "Processing time cut from 10 days to 1; efficiency gain",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The US Department of Veterans Affairs' Veterans Benefits Administration.",
+  "in_short": "The VA began using AI to read incoming benefits mail and send each document to the right staff member. Processing of incoming mail went from about ten days to one.",
+  "impact": "Processing time for incoming mail dropped from 10 days to 1 day, per the VA. The Veterans Benefits Administration receives more than 550,000 pieces of benefits mail a month on average.",
+  "caveats": "The VA's own figures, with no measurement period given. Whether veterans got decisions on their claims sooner overall was not reported.",
+  "in_detail": "The system reads the contents of incoming documents and routes each one automatically to the employee handling the next step of the claim. The comparison is before and after the change, with no comparison group.",
+  "sources": [
+    {
+      "title": "VA decreases mail processing time for claims intake (VA News)",
+      "url": "https://news.va.gov/press-room/va-decreases-mail-processing-time-for-claims-intake/",
+      "kind": "primary"
+    }
+  ]
+}

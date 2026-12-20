@@ -1,0 +1,34 @@
+{
+  "id": "2023-04-06-fengwu-10-day-forecast-preprint",
+  "date": "2023-04-06",
+  "added": "2026-12-20",
+  "title": "AI weather model kept forecasts skilful past 10 days on past data: FengWu",
+  "project": "fengwu-weather",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "research institute",
+    "university",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Compared only with another research model, not an operational forecast",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Shanghai Artificial Intelligence Laboratory with Chinese universities, the Institute of Atmospheric Physics and the Shanghai Meteorological Bureau.",
+  "in_short": "In tests on past weather, an AI model gave useful global forecasts for nearly 11 days ahead and beat another AI model on most measures, its makers reported.",
+  "impact": "On the arXiv preprint, FengWu kept skilful forecasts to 10.75 days (upper-air pressure anomaly correlation above 0.6) and beat GraphCast on 80% of 880 measures. Its 10-day upper-air pressure error was 651 against GraphCast's 733. Each step took 600 ms on one GPU.",
+  "caveats": "Tested on past weather by its builders in a preprint. The only comparison is GraphCast, a research model, not the forecasts people use, so the gap cannot be sized. The paper appeared in a journal in 2025.",
+  "in_detail": "The model was trained on 39 years of ERA5 reanalysis and predicts land and atmosphere at 37 levels on a quarter-degree grid. Skill is counted as an anomaly correlation above 0.6 for 500 hPa geopotential.",
+  "sources": [
+    {
+      "title": "FengWu: Pushing the Skillful Global Medium-range Weather Forecast beyond 10 Days Lead (arXiv)",
+      "url": "https://arxiv.org/abs/2304.02948v1",
+      "kind": "primary"
+    }
+  ]
+}

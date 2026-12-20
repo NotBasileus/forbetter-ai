@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2023-nature-1",
@@ -51,6 +51,21 @@
   {
    "id": "bf-2023-nature-10",
    "query": "AI whale OR bird collision OR wind turbine wildlife detection 2023 results reduced deaths",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-nature-11",
+   "query": "AI conservation results early 2023 machine learning species OR poaching OR forest monitoring January February March 2023 study",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-nature-12",
+   "query": "machine learning ocean OR coral OR fish identification 2023 results monitoring deployment study",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-nature-13",
+   "query": "AI invasive species OR biodiversity eDNA OR bioacoustics 2023 results new detections conservation agency",
    "results": 10
   }
  ],
@@ -438,6 +453,138 @@
    "reason": "Not opened yet; carried in leads.",
    "found_by": [
     "bf-2023-nature-10"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Groundbreaking AI wildlife camera developed to improve conservation (University of Stirling)",
+   "url": "https://stir.ac.uk/news/2023/january-2023-news/groundbreaking-ai-wildlife-camera-developed-to-improve-conservation",
+   "date": "2023-01-04",
+   "outcome": "entry",
+   "entry_id": "2023-01-04-stirling-ai-camera-trap-gabon",
+   "found_by": [
+    "lead"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Effectiveness of an AI-based system to curtail wind turbines to reduce eagle collisions (PLOS ONE)",
+   "url": "https://tethys.pnnl.gov/sites/default/files/publications/journal.pone_.0278754.pdf",
+   "date": "2023-01-26",
+   "outcome": "entry",
+   "entry_id": "2023-01-26-identiflight-california-eagle-identification",
+   "found_by": [
+    "lead"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "AI system to help conserve wildlife and prevent poaching in Africa (Fox News)",
+   "url": "https://noticias.foxnews.com/world/ai-system-help-conserve-wildlife-prevent-poaching-africa-report.print",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Already in leads.",
+   "found_by": [
+    "bf-2023-nature-11"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Computer conservation (IUCN)",
+   "url": "https://www.iucn.org/story/202307/computer-conservation",
+   "date": "2023-07",
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run.",
+   "found_by": [
+    "bf-2023-nature-11"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "New AI wildlife camera developed to improve conservation (phys.org)",
+   "url": "https://phys.org/news/2023-01-ai-wildlife-camera.html",
+   "date": "2023-01-04",
+   "outcome": "on-site",
+   "reason": "Added earlier in this backfill as 2023-01-04-stirling-ai-camera-trap-gabon.",
+   "found_by": [
+    "bf-2023-nature-11"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "AI-powered wildlife camera (Q42)",
+   "url": "https://q42.nl/en/work/ai-wildlife-camera",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-nature-11"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "AI to the rescue: protecting deep-sea coral (CSIRO)",
+   "url": "https://www.csiro.au/en/news/all/articles/2023/may/ai-to-the-rescue-protecting-deep-sea-coral",
+   "date": "2023-05-18",
+   "outcome": "entry",
+   "entry_id": "2023-05-18-csiro-deep-sea-coral-images",
+   "found_by": [
+    "bf-2023-nature-12"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Machine learning analysis reveals relationship between pomacentrid calls and environmental cues (PNNL)",
+   "url": "https://www.pnnl.gov/publications/machine-learning-analysis-reveals-relationship-between-pomacentrid-calls-and",
+   "date": "2023-01-13",
+   "outcome": "skipped",
+   "reason": "Research finding about fish behaviour, not a benefit result; not opened.",
+   "found_by": [
+    "bf-2023-nature-12"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Frontiers in Marine Science 2023.1150651",
+   "url": "https://frontiersin.org/articles/10.3389/fmars.2023.1150651/pdf",
+   "date": "2023",
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-nature-12"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Teaching AI to recognise possum calls (AUT)",
+   "url": "https://www.aut.ac.nz/news/stories/teaching-ai-to-recognise-possum-calls",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-nature-13"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "How Google AI is helping to monitor the sounds of wildlife (Google Australia)",
+   "url": "https://blog.google/intl/en-au/company-news/technology/ai-ecoacoustics/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-nature-13"
+   ],
+   "category": "nature"
+  },
+  {
+   "title": "Acoustic observatory tracks threatened species (JCU)",
+   "url": "https://www.jcu.edu.au/news/releases/2026/june/acoustic-observatory-tracks-threatened-species",
+   "date": "2026-06-19",
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2023-nature-13"
    ],
    "category": "nature"
   }

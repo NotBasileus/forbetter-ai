@@ -1,0 +1,32 @@
+{
+  "id": "2023-01-26-identiflight-california-eagle-identification",
+  "date": "2023-01-26",
+  "added": "2026-12-20",
+  "title": "Eagle-spotting AI found most eagles but over-triggered on other birds: IdentiFlight",
+  "project": "identiflight-eagle-curtailment",
+  "category": "nature",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Identification accuracy with no comparison; collisions not measured",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Bloom Biological and Bloom Research with Avangrid Renewables, which funded the study.",
+  "in_short": "At a California wind project, an AI camera system meant to slow turbines when eagles come near identified about three quarters of eagles. Other birds, mainly ravens, set off about six times as many slowdown orders as eagles did.",
+  "impact": "Over one year, the system correctly identified 77% of eagles and 85% of non-eagle targets, per the PLOS ONE paper. Non-eagle targets triggered 5,439 virtual curtailment orders against 850 for eagles, with misidentified common ravens a main cause.",
+  "caveats": "Curtailments were virtual, so turbines were not actually slowed and eagle collisions were not measured. Funded by the wind operator. Rated mixed because orders triggered by other birds far outnumbered those for eagles.",
+  "in_detail": "The study assessed identification and the curtailment orders the system would have issued over a year at one wind project. It names IdentiFlight as the system tested. The paper cites an earlier study at another site reporting fewer eagle collisions, which this study did not measure.",
+  "sources": [
+    {
+      "title": "Effectiveness of an artificial intelligence-based system to curtail wind turbines to reduce eagle collisions (PLOS ONE, via Tethys)",
+      "url": "https://tethys.pnnl.gov/sites/default/files/publications/journal.pone_.0278754.pdf",
+      "kind": "primary"
+    }
+  ]
+}

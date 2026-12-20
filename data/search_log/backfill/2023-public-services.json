@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2023-public-services-1",
@@ -47,6 +47,21 @@
    "id": "bf-2023-public-services-9",
    "query": "AI legal aid OR court OR immigration translation 2023 pilot results people helped",
    "results": 10
+  },
+  {
+   "id": "bf-2023-public-services-10",
+   "query": "government AI chatbot OR automation results early 2023 January February March measured calls answered OR processing time public agency",
+   "results": 18
+  },
+  {
+   "id": "bf-2023-public-services-11",
+   "query": "algorithm welfare benefits OR child protection risk model 2023 evaluation audit found bias OR errors",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-public-services-12",
+   "query": "AI document processing immigration OR veterans OR tax agency backlog 2023 results reduced processing time",
+   "results": 17
   }
  ],
  "items": [
@@ -509,6 +524,160 @@
    "reason": "Not opened yet; carried in leads.",
    "found_by": [
     "bf-2023-public-services-9"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "South Cambridgeshire contact centre chatbot to improve resident satisfaction (LGA)",
+   "url": "https://www.local.gov.uk/case-studies/south-cambridgeshire-contact-centre-chatbot-improve-resident-satisfaction",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-public-services-10"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Call center productivity (California GenAI)",
+   "url": "https://www.genai.ca.gov/ca-action/projects/call-center-productivity/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-public-services-10"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "In California, an AI assistant is helping collect taxes (GovTech)",
+   "url": "https://www.govtech.com/artificial-intelligence/in-california-an-ai-assistant-is-helping-collect-taxes",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-public-services-10"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Denver AI bot to streamline help for residents (CBS Colorado)",
+   "url": "https://www.cbsnews.com/colorado/news/denver-ai-bot-streamline-help-residents",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-public-services-10"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Sullivan County debuts generative AI chatbot (Google Cloud)",
+   "url": "https://cloud.google.com/blog/topics/public-sector/sullivan-county-debuts-generative-ai-chatbot-saige-to-answer-constituent-faqs",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Sullivan County result already on the site.",
+   "found_by": [
+    "bf-2023-public-services-10"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Microsoft transforming public sector services generative AI report",
+   "url": "https://wwps.microsoft.com/wp-content/uploads/2024/02/Transforming-Public-Sector-Services-Generative-AI-Report.pdf",
+   "date": "2024-02",
+   "outcome": "skipped",
+   "reason": "Vendor report; not opened.",
+   "found_by": [
+    "bf-2023-public-services-10"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Amsterdam fair welfare AI investigation (MIT Technology Review)",
+   "url": "https://www.technologyreview.com/2025/06/11/1118233/amsterdam-fair-welfare-ai-discriminatory-algorithms-failure/amp/",
+   "date": "2025-06-11",
+   "outcome": "entry",
+   "entry_id": "2025-06-11-amsterdam-smart-check-welfare-pilot-ended",
+   "found_by": [
+    "bf-2023-public-services-11"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Suspicion Machines methodology (Pulitzer Center, Lighthouse Reports)",
+   "url": "https://pulitzercenter.org/stories/suspicion-machines-methodology",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened; investigations of welfare risk models in other countries may each be a setback entry.",
+   "found_by": [
+    "bf-2023-public-services-11"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Open veins of algorithmic auditing (arXiv)",
+   "url": "https://arxiv.org/pdf/2607.21317",
+   "date": "2026-07",
+   "outcome": "skipped",
+   "reason": "Commentary on audit practice; not opened.",
+   "found_by": [
+    "bf-2023-public-services-11"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "VA decreases mail processing time for claims intake (VA)",
+   "url": "https://news.va.gov/press-room/va-decreases-mail-processing-time-for-claims-intake/",
+   "date": "2020-08-13",
+   "outcome": "entry",
+   "entry_id": "2020-08-13-va-claims-mail-processing",
+   "found_by": [
+    "bf-2023-public-services-12"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "AI-driven eFax fix reduces administrative work (VA News)",
+   "url": "https://news.va.gov/146452/ai-tool-va-process-community-care-faster/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-public-services-12"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "Scaling intelligent document processing at the VA (Booz Allen)",
+   "url": "https://www.boozallen.com/markets/civil-government/scaling-intelligent-document-processing-at-the-va.html",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Vendor case study; not opened.",
+   "found_by": [
+    "bf-2023-public-services-12"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "VA is increasingly looking to AI to enhance claims processing (Nextgov)",
+   "url": "https://nextgov.com/artificial-intelligence/2026/03/va-increasingly-looking-ai-enhance-claims-processing/411900",
+   "date": "2026-03",
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-public-services-12"
+   ],
+   "category": "public-services"
+  },
+  {
+   "title": "AI helping VA speed claims processing, Democrats worry about errors (GovExec)",
+   "url": "https://www.govexec.com/technology/2026/04/ai-helping-va-speed-claims-processing-dems-worry-about-errors/412916/",
+   "date": "2026-04",
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run.",
+   "found_by": [
+    "bf-2023-public-services-12"
    ],
    "category": "public-services"
   }

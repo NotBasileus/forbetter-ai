@@ -1,0 +1,33 @@
+{
+  "id": "2025-01-27-otterup-ai-coagulant-dosing",
+  "date": "2025-01-27",
+  "added": "2026-12-20",
+  "title": "Machine learning dosing cut coagulant use 23% at a Danish wastewater plant: VandCenter Syd",
+  "project": "otterup-softsensor-dosing",
+  "category": "food-water",
+  "regions": [
+    "Denmark"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "23% less coagulant than fixed dosing; under three times",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "VandCenter Syd with software maker Bionic System Solutions, at the Otterup plant.",
+  "in_short": "A small Danish wastewater plant let a machine learning tool set how much chemical it adds to remove phosphorus. It used about a quarter less chemical without letting more phosphorus through.",
+  "impact": "Coagulant dosing fell 23% a year against the earlier manual fixed-point dosing, saving EUR 6,300 (DKK 47,000) a year, per State of Green. Phosphorus in the treated water did not rise.",
+  "caveats": "The vendor's account on a Danish industry platform, after a few weeks of running from November 2024; the measurement window is not given, so the yearly figure may be extrapolated. A carbon figure is likely calculated and is left out. One plant serving 12,500 population equivalents.",
+  "in_detail": "The SoftSensor learns from historical and live plant sensor data to set iron-based coagulant dosing for phosphorus removal. It needs no new hardware and falls back to a fixed set point if data stops.",
+  "sources": [
+    {
+      "title": "Cutting costs, chemicals and carbon emissions with AI-enhanced dosing (State of Green)",
+      "url": "https://stateofgreen.com/en/solutions/cutting-costs-chemicals-and-carbon-emissions-with-ai-enhanced-dosing/",
+      "kind": "primary"
+    }
+  ]
+}

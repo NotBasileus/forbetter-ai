@@ -1,0 +1,6 @@
+{
+  "id": "echonet-ejection-fraction",
+  "name": "EchoNet",
+  "description": "A Stanford and Cedars-Sinai deep learning system that measures heart pumping strength (ejection fraction) from ultrasound videos.",
+  "status": "active"
+}

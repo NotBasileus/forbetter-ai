@@ -364,13 +364,6 @@
     "why": "Found by the Q1 2024 backfill. Independent evaluation of AI weather models on tropical cyclones; abstract has no figures, so open the full paper for them."
   },
   {
-    "title": "Be My Eyes app uses OpenAI GPT-4 to help visually impaired (The Next Web)",
-    "date": "2023-03-17",
-    "url": "https://thenextweb.com/news/be-my-eyes-app-uses-openai-gpt-4-help-visually-impaired",
-    "category": "accessibility",
-    "why": "Found by the Q4 2023 backfill. Be My AI beta launch; check for a reported result in the Q1 2023 window."
-  },
-  {
     "title": "Insights from blind users' interaction with large multimodal models (arXiv 2402.07919)",
     "date": "2024-02",
     "url": "https://arxiv.org/abs/2402.07919",
@@ -495,13 +488,6 @@
     "url": "https://www.diu.mil/latest/a-collaboration-between-the-defense-innovation-unit-global-fishing-watch-and",
     "category": "nature",
     "why": "Found by the Q4 2023 backfill; not opened."
-  },
-  {
-    "title": "Groundbreaking AI wildlife camera developed to improve conservation (University of Stirling)",
-    "date": "2023-01",
-    "url": "https://stir.ac.uk/news/2023/january-2023-news/groundbreaking-ai-wildlife-camera-developed-to-improve-conservation",
-    "category": "nature",
-    "why": "Found by the Q4 2023 backfill; for the Q1 2023 window."
   },
   {
     "title": "New records detail how AI helps government make quick, accurate decisions (GOV.UK)",
@@ -1141,13 +1127,6 @@
     "why": "Found by the Q2 2023 backfill; 2021 result; for the 2021 backfill. Open the study itself."
   },
   {
-    "title": "Effectiveness of an AI-based system to curtail wind turbines to reduce eagle collisions (Tethys record)",
-    "date": null,
-    "url": "https://tethys.pnnl.gov/publications/effectiveness-artificial-intelligence-based-system-curtail-wind-turbines-reduce-eagle",
-    "category": "nature",
-    "why": "Found by the Q2 2023 backfill; abstract read: 77% of eagles identified in one year at a California wind project. Needs the journal and publication date (likely PLOS ONE, early 2023) before writing."
-  },
-  {
     "title": "DHI and Silo AI build a computer vision application to protect birds from wind turbines (AMD)",
     "date": "2023",
     "url": "https://www.amd.com/en/blogs/2023/dhi-and-silo-ai-collaboration.html",
@@ -1307,5 +1286,411 @@
     "url": "https://blog.google/technology/ai/expanding-flood-forecasting-coverage-helping-partners/",
     "category": "weather",
     "why": "Found by the Q2 2023 backfill; not opened; may be a later expansion with new figures."
+  },
+  {
+    "title": "PMC11414824",
+    "date": null,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11414824",
+    "category": "accessibility",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "JMIR Rehabilitation 2026 e79073",
+    "date": null,
+    "url": "https://rehab.jmir.org/2026/1/e79073",
+    "category": "accessibility",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "FAU engineers prosthetic hand that learns and adapts to each user",
+    "date": "2026",
+    "url": "https://www.fau.edu/news/2026/custom-fit-ai-prosthetic-hand/",
+    "category": "accessibility",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Brain-machine interface enables mind-controlled wheelchairs (Psychology Today)",
+    "date": "2022-11",
+    "url": "https://psychologytoday.com/gb/blog/the-future-brain/202211/brain-machine-interface-enables-mind-controlled-wheelchairs",
+    "category": "accessibility",
+    "why": "Found by the Q1 2023 backfill; 2022 result; for the 2022 backfill. Open the study itself."
+  },
+  {
+    "title": "How one city is cutting down speeding in its municipal fleet (Route Fifty)",
+    "date": "2023-01",
+    "url": "https://www.route-fifty.com/infrastructure/2023/01/tech-keeps-citys-fleet-vehicles-within-speed-limits/381989/",
+    "category": "cities",
+    "why": "Found by the Q1 2023 backfill; not opened; may be speed governors with no AI part."
+  },
+  {
+    "title": "Cities turn to AI to speed housing permitting (Route Fifty, Stateline)",
+    "date": "2026-08",
+    "url": "https://www.route-fifty.com/artificial-intelligence/2026/08/cities-turn-ai-speed-housing-permitting/415564/",
+    "category": "cities",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Local governments turn to AI to streamline housing development (HousingWire)",
+    "date": null,
+    "url": "https://www.housingwire.com/articles/local-governments-turn-to-ai-to-streamline-housing-development/",
+    "category": "cities",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Microsoft Research 1110150",
+    "date": null,
+    "url": "https://www.microsoft.com/en-us/research/?p=1110150",
+    "category": "climate",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Frontiers in Education 2025.1574477",
+    "date": "2025",
+    "url": "https://www.frontiersin.org/articles/10.3389/feduc.2025.1574477/full",
+    "category": "education",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "arXiv 2305.02230",
+    "date": "2023-05",
+    "url": "https://arxiv.org/pdf/2305.02230v1",
+    "category": "education",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "ASEE paper 44826",
+    "date": null,
+    "url": "https://peer.asee.org/44826.pdf",
+    "category": "education",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Addressing the learning crisis with generative AI (World Bank blog)",
+    "date": null,
+    "url": "https://blogs.worldbank.org/en/developmenttalk/addressing-the-learning-crisis-with-generative-ai--lessons-from-",
+    "category": "education",
+    "why": "Found by the Q1 2023 backfill; not opened; may re-report the Nigeria trial."
+  },
+  {
+    "title": "World Bank document IDU-8de7bc9d",
+    "date": null,
+    "url": "https://documents1.worldbank.org/curated/en/099902106292633899/pdf/IDU-8de7bc9d-8bba-40a5-96eb-3f85f197d2c1.pdf",
+    "category": "education",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "AI shows promise for energy systems (SINTEF)",
+    "date": null,
+    "url": "https://www.sintef.no/en/publications/publication/0198cc4b12fa-26d7a037-dfc0-4bd2-bb96-95998ca9fba9/",
+    "category": "energy",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "AI-optimized building controls (NIST)",
+    "date": null,
+    "url": "https://www.nist.gov/programs-projects/ai-optimized-building-controls",
+    "category": "energy",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "arXiv 2503.05022",
+    "date": "2025-03",
+    "url": "https://www.arxiv.org/pdf/2503.05022",
+    "category": "energy",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Machine learning model to predict power outage duration: case study for electric utilities (PMC)",
+    "date": null,
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11244009/",
+    "category": "energy",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Improving asset health and grid resilience using machine learning (AWS)",
+    "date": null,
+    "url": "https://aws.amazon.com/blogs/machine-learning/improving-asset-health-and-grid-resilience-using-machine-learning",
+    "category": "energy",
+    "why": "Found by the Q1 2023 backfill; vendor blog; not opened."
+  },
+  {
+    "title": "Smokey the AI (IEEE Spectrum)",
+    "date": null,
+    "url": "https://spectrum.ieee.org/smokey-the-ai",
+    "category": "energy",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Utility provider reduces vegetation risk and inspects assets (Deloitte)",
+    "date": "2024",
+    "url": "https://www.deloitte.com/content/dam/assets-shared/docs/services/consulting/2024/utility-provider-reduces-vegetation-risk-and-inspects-assets.pdf",
+    "category": "energy",
+    "why": "Found by the Q1 2023 backfill; consultancy case study; not opened."
+  },
+  {
+    "title": "npj Clean Water s41545-024-00307-8",
+    "date": "2024-02",
+    "url": "https://www.nature.com/articles/s41545-024-00307-8.pdf",
+    "category": "food-water",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Operators are building trust in ML recommendations at wastewater plants (WWD)",
+    "date": null,
+    "url": "https://www.wwdmag.com/collection-systems/article/55374932/operators-are-building-trust-in-machine-learning-recommendations-at-wastewater-plants",
+    "category": "food-water",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Argonne node 451736",
+    "date": null,
+    "url": "https://www.anl.gov/node/451736",
+    "category": "food-water",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "ReFED 2026 AI report",
+    "date": "2026",
+    "url": "https://refed.org/uploads/2026-refed-ai-report-final.pdf",
+    "category": "food-water",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "PMC10993141",
+    "date": null,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10993141/",
+    "category": "health",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Feasibility and acceptance of AI-based diabetic retinopathy screening in Rwanda (BJO accepted manuscript)",
+    "date": "2023",
+    "url": "https://pureadmin.qub.ac.uk/ws/files/499456417/bjo-2022-322683_Rwanda_AI_Screening_BJO_Rev2_Clean.docx.pdf",
+    "category": "health",
+    "why": "Found by the Q1 2023 backfill; abstract read: 827 screened, 92% sensitivity against a human grader, 45.4% referral adherence. Needs the exact online date before writing."
+  },
+  {
+    "title": "PMC10586227",
+    "date": null,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10586227",
+    "category": "health",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "PMC10401245",
+    "date": null,
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10401245",
+    "category": "health",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "AI-powered wildlife camera (Q42)",
+    "date": null,
+    "url": "https://q42.nl/en/work/ai-wildlife-camera",
+    "category": "nature",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Frontiers in Marine Science 2023.1150651",
+    "date": "2023",
+    "url": "https://frontiersin.org/articles/10.3389/fmars.2023.1150651/pdf",
+    "category": "nature",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Teaching AI to recognise possum calls (AUT)",
+    "date": null,
+    "url": "https://www.aut.ac.nz/news/stories/teaching-ai-to-recognise-possum-calls",
+    "category": "nature",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "How Google AI is helping to monitor the sounds of wildlife (Google Australia)",
+    "date": null,
+    "url": "https://blog.google/intl/en-au/company-news/technology/ai-ecoacoustics/",
+    "category": "nature",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "South Cambridgeshire contact centre chatbot to improve resident satisfaction (LGA)",
+    "date": null,
+    "url": "https://www.local.gov.uk/case-studies/south-cambridgeshire-contact-centre-chatbot-improve-resident-satisfaction",
+    "category": "public-services",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Call center productivity (California GenAI)",
+    "date": null,
+    "url": "https://www.genai.ca.gov/ca-action/projects/call-center-productivity/",
+    "category": "public-services",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "In California, an AI assistant is helping collect taxes (GovTech)",
+    "date": null,
+    "url": "https://www.govtech.com/artificial-intelligence/in-california-an-ai-assistant-is-helping-collect-taxes",
+    "category": "public-services",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Denver AI bot to streamline help for residents (CBS Colorado)",
+    "date": null,
+    "url": "https://www.cbsnews.com/colorado/news/denver-ai-bot-streamline-help-residents",
+    "category": "public-services",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Suspicion Machines methodology (Pulitzer Center, Lighthouse Reports)",
+    "date": null,
+    "url": "https://pulitzercenter.org/stories/suspicion-machines-methodology",
+    "category": "public-services",
+    "why": "Found by the Q1 2023 backfill; not opened; investigations of welfare risk models in other countries may each be a setback entry."
+  },
+  {
+    "title": "AI-driven eFax fix reduces administrative work (VA News)",
+    "date": null,
+    "url": "https://news.va.gov/146452/ai-tool-va-process-community-care-faster/",
+    "category": "public-services",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Scaling intelligent document processing at the VA (Booz Allen)",
+    "date": null,
+    "url": "https://www.boozallen.com/markets/civil-government/scaling-intelligent-document-processing-at-the-va.html",
+    "category": "public-services",
+    "why": "Found by the Q1 2023 backfill; vendor case study; not opened."
+  },
+  {
+    "title": "VA is increasingly looking to AI to enhance claims processing (Nextgov)",
+    "date": "2026-03",
+    "url": "https://nextgov.com/artificial-intelligence/2026/03/va-increasingly-looking-ai-enhance-claims-processing/411900",
+    "category": "public-services",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Virginia Tech Transportation Institute and NEC demonstrate intersection safety",
+    "date": "2023-05",
+    "url": "https://news.vt.edu/content/news_vt_edu/en/articles/2023/05/vtti-nec-research-intersection-safety.html",
+    "category": "safety",
+    "why": "Found by the Q1 2023 backfill; not opened; may be a demonstration only."
+  },
+  {
+    "title": "USDOT report dot 77358",
+    "date": null,
+    "url": "https://rosap.ntl.bts.gov/view/dot/77358/dot_77358_DS1.pdf",
+    "category": "safety",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Rapid building damage estimates for the M7.8 Turkey earthquake sequence (USGS)",
+    "date": null,
+    "url": "https://www.usgs.gov/publications/rapid-building-damage-estimates-m78-turkey-earthquake-sequence-causality-informed",
+    "category": "safety",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Post-earthquake damage mapping via remote sensing: lessons from the 2023 Turkiye disaster (DLR)",
+    "date": null,
+    "url": "https://elib.dlr.de/220803/1/Post-Earthquake_Damage_Mapping_via_Remote_Sensing_Lessons_from_the_2023_Trkiye_Disaster.pdf",
+    "category": "safety",
+    "why": "Found by the Q1 2023 backfill; not opened; may compare AI damage maps with ground truth."
+  },
+  {
+    "title": "Remote sensing models for the 2023 Turkey earthquake (CrisisReady)",
+    "date": "2025-10-27",
+    "url": "https://www.crisisready.io/publications/remote-sensing-models-2023-earthquake-turkey/",
+    "category": "safety",
+    "why": "Found by the Q1 2023 backfill; not opened; may be an outside evaluation of AI damage maps."
+  },
+  {
+    "title": "Fusing AI and satellite image analysis to inform rapid response to floods (UN Global Pulse, ReliefWeb)",
+    "date": null,
+    "url": "https://reliefweb.int/report/world/fusing-ai-satellite-image-analysis-inform-rapid-response-floods-un-global-pulse",
+    "category": "safety",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "WFP innovation project 57",
+    "date": null,
+    "url": "https://innovation.wfp.org/node/57",
+    "category": "safety",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "New satellite mapping with AI can pinpoint hurricane damage (WEF)",
+    "date": "2022-10",
+    "url": "https://www.weforum.org/stories/2022/10/new-satellite-mapping-with-ai-can-quickly-pinpoint-hurricane-damage-across-an-entire-state-to-spot-where-people-may-be-trapped/",
+    "category": "safety",
+    "why": "Found by the Q1 2023 backfill; 2022 item; for the 2022 backfill."
+  },
+  {
+    "title": "arXiv 2303.17607",
+    "date": "2023-03",
+    "url": "https://arxiv.org/abs/2303.17607v2",
+    "category": "science",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Researchers use AI to read ancient Mesopotamian texts (Archaeology)",
+    "date": "2023-05-17",
+    "url": "https://archaeology.org/news/2023/05/18/230518-artificial-intelligence-cuneiform/",
+    "category": "science",
+    "why": "Found by the Q1 2023 backfill; release has no figures; the PNAS Nexus paper may give translation scores. Open it before writing."
+  },
+  {
+    "title": "Can artificial intelligence decipher cuneiform tablets? (Hamburg CSMC)",
+    "date": "2026-06-14",
+    "url": "https://www.csmc.uni-hamburg.de/publications/mesopotamia/2026-06-14.html",
+    "category": "science",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Accelerating research with AI-assisted experiments (MIT DMSE)",
+    "date": null,
+    "url": "https://dmse.mit.edu/?p=7735",
+    "category": "science",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "The rise of machine learning in weather forecasting (ECMWF)",
+    "date": null,
+    "url": "https://www.ecmwf.int/node/28765",
+    "category": "weather",
+    "why": "Found by the Q1 2023 backfill; not opened; may report ECMWF's own evaluation of AI models."
+  },
+  {
+    "title": "AI-driven weather forecasts enable anticipated attribution of extreme events (arXiv)",
+    "date": "2024-08",
+    "url": "https://arxiv.org/pdf/2408.16433",
+    "category": "weather",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "FuXi in npj Climate and Atmospheric Science",
+    "date": "2023-11",
+    "url": "https://www.nature.com/articles/s41612-023-00512-1.pdf",
+    "category": "weather",
+    "why": "Found by the Q1 2023 backfill; peer-reviewed version of FuXi; confirm the date and write a follow-up entry with updates."
+  },
+  {
+    "title": "EGUsphere preprint egusphere-2023-551",
+    "date": null,
+    "url": "https://egusphere.copernicus.org/preprints/2023/egusphere-2023-551",
+    "category": "weather",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "NHESS 24-133-2024",
+    "date": "2024",
+    "url": "https://nhess.copernicus.org/articles/24/133/2024/nhess-24-133-2024.pdf",
+    "category": "weather",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
+  },
+  {
+    "title": "Skillful thunderstorm forecasts learned directly from observations (arXiv)",
+    "date": "2026-01",
+    "url": "https://arxiv.org/pdf/2601.17268",
+    "category": "weather",
+    "why": "Found by the Q1 2023 backfill; not opened yet; carried in leads."
   }
 ]

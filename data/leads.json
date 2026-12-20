@@ -1,12 +1,5 @@
 [
   {
-    "title": "Pinal designs proteins from plain-language descriptions, open weights (bioRxiv 2024-08-01; Nature 2026)",
-    "date": "2024-08-01",
-    "url": "https://singularityhub.com/2026/11/02/scientists-can-now-ask-ai-to-design-proteins-using-plain-language/",
-    "category": "science",
-    "why": "Set aside by the 2024 backfill: checking this protein-design result tripped a safety filter. Left for a person to review rather than an automated run."
-  },
-  {
     "title": "StriMap screens bacterial peptides for immune-receptor lookalikes (Nature Communications)",
     "date": "2026-09-25",
     "url": "https://www.nature.com/articles/s41467-026-78063-1",
@@ -19,13 +12,6 @@
     "url": "https://research.google/pubs/prospective-multi-site-validation-of-ai-to-detect-tuberculosis-and-chest-x-ray-abnormalities/",
     "category": "health",
     "why": "research.google could not be opened from this run (fetch refused for URLs not surfaced by its own searches). Still needs the venue, date and measured accuracy; the site already has Qure.ai Philippines and Nexus AI TB entries to compare against."
-  },
-  {
-    "title": "AlphaProteo protein binder design (Google DeepMind)",
-    "date": "2024-09-05",
-    "url": "https://deepmind.google/blog/alphaproteo-generates-novel-proteins-for-biology-and-health-research/",
-    "category": "science",
-    "why": "Set aside by the 2024 backfill with the Pinal lead: protein-design results are left for a person to review rather than an automated run."
   },
   {
     "title": "Ambient AI scribes: physician burnout and usability (PubMed 39657021)",

@@ -1,0 +1,37 @@
+{
+  "id": "2023-05-08-m-powering-teachers-feedback-rct",
+  "date": "2023-05-08",
+  "added": "2026-12-20",
+  "title": "Automated feedback raised instructors' uptake of student ideas 13%: M-Powering Teachers",
+  "project": "m-powering-teachers",
+  "category": "education",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "13% more uptake of student ideas than instructors without feedback",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Researchers at Stanford University and Harvard Graduate School of Education.",
+  "in_short": "Volunteer instructors in a free online coding course got automated feedback on how often they built on what students said. Those who got it did so more often than those who did not.",
+  "impact": "In a randomized trial with 1,136 instructors, the feedback improved instructors' uptake of student contributions by 13%, per the working paper abstract. The authors report suggestive evidence of better student satisfaction and assignment completion, without figures in the summary.",
+  "caveats": "Uptake is a teaching practice, a step away from learning; student gains were only suggestive. Volunteer instructors in one five-week online course. The working paper may have been posted before the earliest date confirmed here.",
+  "in_detail": "Instructors teaching small sections of Stanford's Code in Place in spring 2021 were randomly assigned to receive feedback from transcripts of their sessions, or not. The tool measures uptake, meaning how a teacher acknowledges and builds on student contributions. The paper was published in Educational Evaluation and Policy Analysis.",
+  "sources": [
+    {
+      "title": "Can Automated Feedback Improve Teachers' Uptake of Student Ideas? Evidence From a Randomized Controlled Trial In a Large-Scale Online Course (EdWorkingPapers)",
+      "url": "https://edworkingpapers.com/ai21-483",
+      "kind": "primary"
+    },
+    {
+      "title": "Feedback from an AI-driven tool improves teaching, Stanford-led research finds (Stanford Report)",
+      "url": "https://news.stanford.edu/stories/2023/05/ai-feedback-tool-improves-teaching-practices",
+      "kind": "primary"
+    }
+  ]
+}

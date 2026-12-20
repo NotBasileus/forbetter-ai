@@ -1,0 +1,32 @@
+{
+  "id": "2022-09-09-loram-nauto-at-fault-accidents",
+  "date": "2022-09-09",
+  "added": "2026-12-20",
+  "title": "Fleet's at-fault accidents fell 79% after AI dashcams: Loram with Nauto",
+  "project": "loram-nauto-driver-safety",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "79% fewer at-fault accidents since 2018, with no start figures",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Loram, a road and rail maintenance company in Minnesota, using Nauto's AI dashcams.",
+  "in_short": "A rail maintenance company fitted its vehicles with AI dashcams aimed at distracted driving. It says at-fault accidents have fallen by more than three quarters since.",
+  "impact": "Loram's fleet manager told TechTarget that at-fault accidents fell 79% since the pilot began in 2018. He said tailgating and phone use dropped significantly, with no figures.",
+  "caveats": "The operator's own figure, with no accident counts, baseline period or comparison fleet; chance and other changes since 2018 could explain part of it. A change since the AI started without starting figures rates no higher than moderate.",
+  "in_detail": "Loram began a pilot of Nauto's AI dashcams in 2018 to cut distracted driving. The figure compares the company's own fleet over time, with no comparison group.",
+  "sources": [
+    {
+      "title": "How Loram reduces distracted driving with AI technology (TechTarget)",
+      "url": "https://www.techtarget.com/ai/news/252524791/How-Loram-reduces-distracted-driving-with-AI-technology",
+      "kind": "independent"
+    }
+  ]
+}

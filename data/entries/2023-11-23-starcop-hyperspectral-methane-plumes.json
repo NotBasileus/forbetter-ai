@@ -1,0 +1,34 @@
+{
+  "id": "2023-11-23-starcop-hyperspectral-methane-plumes",
+  "date": "2023-11-23",
+  "added": "2026-12-20",
+  "title": "Machine learning found large methane plumes in hyperspectral images: Oxford STARCOP",
+  "project": "starcop-methane-plume-detection",
+  "category": "climate",
+  "regions": [
+    "United States",
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Beat an unnamed earlier method; comparison not usable",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University of Oxford with Trillium Technologies, funded by the European Space Agency's Φ-lab.",
+  "in_short": "Researchers trained a model to spot methane leaks in detailed hyperspectral images, which carry far more data than people can check. In tests on past aerial images it found large plumes more accurately than an earlier method.",
+  "impact": "On the University of Oxford release, the model reached an F1 score of 81.96 on large plumes. It was 21.5% more accurate than the previous most accurate approach and cut false positives in tile classification by about 41.83%. It was trained on 167,825 aerial image tiles from the Four Corners area.",
+  "caveats": "Tested on past images from one region before being applied to other sensors; not in routine use. The earlier method is not named and the release does not say whether gains are relative or absolute, so the comparison is not usable and the result is rated minor. A preprint may have appeared earlier.",
+  "in_detail": "The models segment methane plumes in hyperspectral tiles from NASA's AVIRIS aircraft sensor, then were applied to data from NASA's EMIT instrument on the International Space Station. The annotated dataset and code were released openly. The paper appeared in Scientific Reports.",
+  "sources": [
+    {
+      "title": "News release on AI detection of methane plumes from space (University of Oxford)",
+      "url": "https://www.ox.ac.uk/news/2023-11-23-ai-automatically-detects-methane-plumes-space-could-be-powerful-tool-combating",
+      "kind": "primary"
+    }
+  ]
+}

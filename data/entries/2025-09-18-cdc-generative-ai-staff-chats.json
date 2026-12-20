@@ -1,0 +1,33 @@
+{
+  "id": "2025-09-18-cdc-generative-ai-staff-chats",
+  "date": "2025-09-18",
+  "added": "2026-12-20",
+  "title": "CDC staff logged 1.2 million chats with generative AI tools: CDC",
+  "project": "cdc-generative-ai-chat",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use counts and an estimate of hours saved; no baseline",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The US Centers for Disease Control and Prevention, using ChatGPT among other tools.",
+  "in_short": "The US public health agency made generative AI chat available to its staff in 2023. It reports heavy use and estimates the tool has saved staff tens of thousands of hours.",
+  "impact": "Roughly 10,000 CDC workers logged 1.2 million chats, according to the agency's acting chief AI officer, as reported by FedScoop. The agency estimates 41,000 hours saved, with no method given.",
+  "caveats": "The agency's own figures, given at a conference; how hours saved were estimated is not stated. Whether the saved time changed any public health service was not measured.",
+  "in_detail": "CDC opened ChatGPT to all workers in 2023, and the figures came from a review of what work was done with the tools. The agency also cited a return of more than 500% on its initial spending, without a method.",
+  "sources": [
+    {
+      "title": "CDC official says generative AI already saved agency workers 41,000 hours (FedScoop)",
+      "url": "https://fedscoop.com/cdc-official-says-generative-ai-already-saved-agency-workers-41000-hours/",
+      "kind": "independent"
+    }
+  ]
+}

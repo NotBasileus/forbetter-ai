@@ -1,0 +1,47 @@
+{
+  "id": "2023-05-24-brain-spine-interface-walking",
+  "date": "2023-05-24",
+  "added": "2026-12-20",
+  "title": "Brain-spine implant with AI decoder let a paralysed man walk by intent: EPFL and Clinatec",
+  "project": "clinatec-epfl-brain-spine-interface",
+  "category": "accessibility",
+  "regions": [
+    "Switzerland",
+    "France",
+    "Netherlands"
+  ],
+  "org_types": [
+    "university",
+    "research institute",
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Regained walking in one man; earlier abilities not given in summaries",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "EPFL, Lausanne University Hospital (CHUV) and UNIL with CEA's Clinatec in Grenoble; Onward Medical makes the spinal device.",
+  "in_short": "A man paralysed in a cycling accident more than a decade earlier stood, walked and climbed stairs by intending to move, using implants that link his brain to his spinal cord. After rehabilitation he could also walk with crutches with the system off.",
+  "impact": "On the Nature paper, the system was calibrated within a few minutes and stayed reliable for over a year, including use at home. The participant reported natural control of his legs to stand, walk, climb stairs and cross complex ground. Rehabilitation with the system improved recovery, and he walked overground with crutches even with it switched off.",
+  "caveats": "One participant. The summaries give no distances or clinical scores, nor what he could do with spinal stimulation alone beforehand, so it is rated moderate rather than major as the lower reading. The decoder is one part of a system that also needs two implants.",
+  "in_detail": "An implant above the brain records its signals, and adaptive machine learning decodes walking intentions in real time. These drive electrical stimulation of the spinal cord through a second implant, sent wirelessly. The study measured the same participant over time, with no comparison group.",
+  "sources": [
+    {
+      "title": "Walking naturally after spinal cord injury using a brain-spine interface (Nature, record at Oxford Research Archive)",
+      "url": "https://ora.ox.ac.uk/objects/uuid:8bea6319-adb6-4799-91bd-070cb81c3fd5",
+      "kind": "primary"
+    },
+    {
+      "title": "Brain Computer Interface (BCI) enables thought-controlled walking after spinal cord injury (CEA)",
+      "url": "https://www.cea.fr/english/Pages/News/brain-computer-interface-enables-thought-controlled-walking-after-spinal-cord-injury.aspx",
+      "kind": "primary"
+    },
+    {
+      "title": "AI-assisted brain and spine implants helped a paralyzed man control his legs again (Popular Science)",
+      "url": "https://www.popsci.com/health/brain-spine-implants-paralysis-walk/",
+      "kind": "independent"
+    }
+  ]
+}

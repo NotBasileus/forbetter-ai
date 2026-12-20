@@ -1,7 +1,7 @@
 {
  "date": "2026-12-20",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks",
  "searches": [
   {
    "id": "bf-2023-health-1",
@@ -41,6 +41,21 @@
   {
    "id": "bf-2023-health-8",
    "query": "AI colonoscopy OR skin cancer OR eye screening real-world 2023 study results detection published August",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-health-9",
+   "query": "AI mammography OR radiology randomized OR prospective study results 2023 April May June published detection rate",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-health-10",
+   "query": "machine learning sepsis OR deterioration alert hospital 2023 study mortality reduced results",
+   "results": 10
+  },
+  {
+   "id": "bf-2023-health-11",
+   "query": "AI discovered antibiotic OR drug candidate 2023 May June Nature results machine learning abaucin",
    "results": 10
   }
  ],
@@ -351,6 +366,127 @@
    "reason": "Newsletter summary of the same Annals studies; not opened.",
    "found_by": [
     "bf-2023-health-8"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Prospective implementation of AI-assisted screen reading (Nature Medicine)",
+   "url": "https://www.nature.com/articles/s41591-023-02625-9",
+   "date": "2023-11-16",
+   "outcome": "entry",
+   "entry_id": "2023-11-16-kheiron-mia-hungary-extra-reader",
+   "found_by": [
+    "bf-2023-health-9"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "AI reads mammograms like humans (RSNA News)",
+   "url": "https://www.rsna.org/news/2023/september/ai-reads-mammograms-like-humans",
+   "date": "2023-09-05",
+   "outcome": "entry",
+   "entry_id": "2023-09-05-performs-ai-mammogram-readers",
+   "found_by": [
+    "bf-2023-health-9"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "MASAI randomised trial release (EurekAlert)",
+   "url": "https://www.eurekalert.org/news-releases/997332",
+   "date": "2023-08-01",
+   "outcome": "on-site",
+   "reason": "Already on the site.",
+   "found_by": [
+    "bf-2023-health-9"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "RSNA press release 2453",
+   "url": "https://www.rsna.org/media/press/i/2453",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-health-9"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Radiology: Imaging Cancer rycan.260297",
+   "url": "https://pubs.rsna.org/doi/abs/10.1148/rycan.260297",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-health-9"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "TREWS sepsis alert prospective study (Nature Medicine)",
+   "url": "https://www.nature.com/articles/s41591-022-01894-0",
+   "date": "2022-07",
+   "outcome": "lead",
+   "reason": "2022 result; for the 2022 backfill.",
+   "found_by": [
+    "bf-2023-health-10"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "npj Digital Medicine s41746-023-00986-6",
+   "url": "https://www.nature.com/articles/s41746-023-00986-6.pdf",
+   "date": null,
+   "outcome": "on-site",
+   "reason": "Logged by an earlier backfill run.",
+   "found_by": [
+    "bf-2023-health-10"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Real-time surveillance system for patient deterioration: pragmatic cluster-randomized trial (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40175738/",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Already in leads.",
+   "found_by": [
+    "bf-2023-health-10"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "PMC10280361",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10280361",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-health-10"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Using AI, scientists find a drug that could combat drug-resistant infections (MIT)",
+   "url": "https://computing.mit.edu/news/using-ai-scientists-find-a-drug-that-could-combat-drug-resistant-infections",
+   "date": "2023-05-24",
+   "outcome": "entry",
+   "entry_id": "2023-05-24-abaucin-deep-learning-antibiotic",
+   "found_by": [
+    "bf-2023-health-11"
+   ],
+   "category": "health"
+  },
+  {
+   "title": "Nature Chemical Biology s41589-023-01448-6",
+   "url": "https://www.nature.com/articles/s41589-023-01448-6",
+   "date": null,
+   "outcome": "lead",
+   "reason": "Not opened yet; carried in leads.",
+   "found_by": [
+    "bf-2023-health-11"
    ],
    "category": "health"
   }

@@ -181,17 +181,17 @@
    "year": 2025,
    "category": "public-services",
    "status": "done",
-   "added": 13,
+   "added": 14,
    "last_run": "2026-12-19",
-   "notes": "All of 2025 searched (Q1 to Q4 windows). 4 added 2026-12-19 by the 2024 backfill (found outside its window)."
+   "notes": "All of 2025 searched (Q1 to Q4 windows). 4 added 2026-12-19 by the 2024 backfill (found outside its window). 1 added 2026-12-20 by the 2023 backfill (found outside its window)."
   },
   {
    "year": 2025,
    "category": "safety",
    "status": "done",
-   "added": 3,
+   "added": 4,
    "last_run": "2026-12-19",
-   "notes": "All of 2025 searched (Q1 to Q4 windows). 1 added 2026-12-19 by the 2024 backfill (found outside its window)."
+   "notes": "All of 2025 searched (Q1 to Q4 windows). 1 added 2026-12-19 by the 2024 backfill (found outside its window). 1 added 2026-12-20 by the 2023 backfill (found outside its window)."
   },
   {
    "year": 2024,
@@ -293,25 +293,25 @@
    "year": 2023,
    "category": "health",
    "status": "partial",
-   "added": 4,
+   "added": 7,
    "last_run": "2026-12-20",
-   "notes": "July to December 2023 searched (Q3 and Q4 windows). January to June 2023 not yet searched. Earlier: 1 added 2026-12-19 by the 2024 backfill (found outside its window)."
+   "notes": "April to December 2023 searched (Q2 to Q4 windows). January to March 2023 not yet searched. Earlier: 1 added 2026-12-19 by the 2024 backfill (found outside its window)."
   },
   {
    "year": 2023,
    "category": "science",
    "status": "partial",
-   "added": 5,
+   "added": 8,
    "last_run": "2026-12-20",
-   "notes": "July to December 2023 searched (Q3 and Q4 windows). January to June 2023 not yet searched."
+   "notes": "April to December 2023 searched (Q2 to Q4 windows). January to March 2023 not yet searched."
   },
   {
    "year": 2023,
    "category": "climate",
    "status": "partial",
-   "added": 2,
+   "added": 3,
    "last_run": "2026-12-20",
-   "notes": "July to December 2023 searched (Q3 and Q4 windows). January to June 2023 not yet searched."
+   "notes": "April to December 2023 searched (Q2 to Q4 windows). January to March 2023 not yet searched."
   },
   {
    "year": 2023,
@@ -319,15 +319,15 @@
    "status": "partial",
    "added": 1,
    "last_run": "2026-12-20",
-   "notes": "July to December 2023 searched (Q3 and Q4 windows). January to June 2023 not yet searched."
+   "notes": "April to December 2023 searched (Q2 to Q4 windows). January to March 2023 not yet searched."
   },
   {
    "year": 2023,
    "category": "weather",
    "status": "partial",
-   "added": 4,
+   "added": 5,
    "last_run": "2026-12-20",
-   "notes": "July to December 2023 searched (Q3 and Q4 windows). January to June 2023 not yet searched. Earlier: 2 added 2026-12-19 by the 2024 backfill (found outside its window)."
+   "notes": "April to December 2023 searched (Q2 to Q4 windows). January to March 2023 not yet searched. Earlier: 2 added 2026-12-19 by the 2024 backfill (found outside its window)."
   },
   {
    "year": 2023,
@@ -335,15 +335,15 @@
    "status": "partial",
    "added": 2,
    "last_run": "2026-12-20",
-   "notes": "July to December 2023 searched (Q3 and Q4 windows). January to June 2023 not yet searched."
+   "notes": "April to December 2023 searched (Q2 to Q4 windows). January to March 2023 not yet searched."
   },
   {
    "year": 2023,
    "category": "food-water",
    "status": "partial",
-   "added": 0,
+   "added": 1,
    "last_run": "2026-12-20",
-   "notes": "July to December 2023 searched (Q3 and Q4 windows). January to June 2023 not yet searched."
+   "notes": "April to December 2023 searched (Q2 to Q4 windows). January to March 2023 not yet searched."
   },
   {
    "year": 2023,
@@ -351,23 +351,23 @@
    "status": "partial",
    "added": 1,
    "last_run": "2026-12-20",
-   "notes": "July to December 2023 searched (Q3 and Q4 windows). January to June 2023 not yet searched."
+   "notes": "April to December 2023 searched (Q2 to Q4 windows). January to March 2023 not yet searched."
   },
   {
    "year": 2023,
    "category": "education",
    "status": "partial",
-   "added": 0,
+   "added": 1,
    "last_run": "2026-12-20",
-   "notes": "July to December 2023 searched (Q3 and Q4 windows). January to June 2023 not yet searched."
+   "notes": "April to December 2023 searched (Q2 to Q4 windows). January to March 2023 not yet searched."
   },
   {
    "year": 2023,
    "category": "accessibility",
    "status": "partial",
-   "added": 6,
+   "added": 7,
    "last_run": "2026-12-20",
-   "notes": "July to December 2023 searched (Q3 and Q4 windows). January to June 2023 not yet searched."
+   "notes": "April to December 2023 searched (Q2 to Q4 windows). January to March 2023 not yet searched."
   },
   {
    "year": 2023,
@@ -375,15 +375,15 @@
    "status": "partial",
    "added": 1,
    "last_run": "2026-12-20",
-   "notes": "July to December 2023 searched (Q3 and Q4 windows). January to June 2023 not yet searched."
+   "notes": "April to December 2023 searched (Q2 to Q4 windows). January to March 2023 not yet searched."
   },
   {
    "year": 2023,
    "category": "safety",
    "status": "partial",
-   "added": 2,
+   "added": 3,
    "last_run": "2026-12-20",
-   "notes": "July to December 2023 searched (Q3 and Q4 windows). January to June 2023 not yet searched."
+   "notes": "April to December 2023 searched (Q2 to Q4 windows). January to March 2023 not yet searched."
   },
   {
    "year": 2022,
@@ -397,9 +397,9 @@
    "year": 2022,
    "category": "science",
    "status": "todo",
-   "added": 0,
+   "added": 1,
    "last_run": null,
-   "notes": ""
+   "notes": "1 added 2026-12-20 by the 2023 backfill (found outside its window)."
   },
   {
    "year": 2022,
@@ -469,17 +469,17 @@
    "year": 2022,
    "category": "public-services",
    "status": "todo",
-   "added": 0,
+   "added": 1,
    "last_run": null,
-   "notes": ""
+   "notes": "1 added 2026-12-20 by the 2023 backfill (found outside its window)."
   },
   {
    "year": 2022,
    "category": "safety",
    "status": "todo",
-   "added": 0,
+   "added": 1,
    "last_run": null,
-   "notes": ""
+   "notes": "1 added 2026-12-20 by the 2023 backfill (found outside its window)."
   },
   {
    "year": 2021,

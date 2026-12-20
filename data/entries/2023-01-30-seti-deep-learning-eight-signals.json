@@ -1,0 +1,33 @@
+{
+  "id": "2023-01-30-seti-deep-learning-eight-signals",
+  "date": "2023-01-30",
+  "added": "2026-12-20",
+  "title": "Deep learning found eight radio signals an earlier search missed: Breakthrough Listen",
+  "project": "breakthrough-listen-ml-search",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Eight candidate signals where a classical search found none; none confirmed",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Peter Ma of the University of Toronto with the SETI Institute, Breakthrough Listen and other institutions.",
+  "in_short": "Researchers re-searched radio data from 820 nearby stars with a deep learning method. It flagged eight signals of interest that a 2017 search of the same data had not found.",
+  "impact": "Across 150 TB of data on 820 nearby stars, the method found eight previously unidentified signals of interest, per the SETI Institute release on the Nature Astronomy paper. A 2017 classical search of the same data had found no interesting signals.",
+  "caveats": "The signals are candidates, not detections; whether any is more than interference is not shown. A comparison of speed or false alarms is not given in the release.",
+  "in_detail": "The team combined deep learning with a classical search algorithm for narrow-band signals, then checked results by hand. The comparison is with the earlier search of the same dataset.",
+  "sources": [
+    {
+      "title": "Press release on a machine learning search for signals (SETI Institute)",
+      "url": "https://www.seti.org/press-release/will-machine-learning-help-us-find-extraterrestrial-life",
+      "kind": "primary"
+    }
+  ]
+}

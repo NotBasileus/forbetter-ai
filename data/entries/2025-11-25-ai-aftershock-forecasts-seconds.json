@@ -1,0 +1,37 @@
+{
+  "id": "2025-11-25-ai-aftershock-forecasts-seconds",
+  "date": "2025-11-25",
+  "added": "2026-12-20",
+  "title": "AI aftershock forecasts matched the standard model within seconds: Edinburgh and BGS",
+  "project": "edinburgh-ai-aftershock-forecasts",
+  "category": "safety",
+  "regions": [
+    "United States",
+    "New Zealand",
+    "Italy",
+    "Japan",
+    "Greece"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Similar accuracy to the standard model; speed gap given only as a maximum",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The University of Edinburgh, the British Geological Survey and the University of Padua.",
+  "in_short": "On past earthquake records, AI models forecast how many aftershocks would follow a quake about as well as the standard statistical model, and produced forecasts within seconds.",
+  "impact": "On the University of Edinburgh release about the Earth, Planets and Space paper, the AI models and the standard ETAS model performed similarly at forecasting aftershock counts in the 24 hours after magnitude 4 or larger quakes. The AI gave forecasts within seconds; ETAS can take up to several hours or days on one mid-range computer.",
+  "caveats": "Tested on past records, not in live forecasting. The release gives no accuracy scores, and the speed gap is stated only as a maximum, so the result is rated minor.",
+  "in_detail": "Models were trained on earthquake records from California, New Zealand, Italy, Japan and Greece and compared with the ETAS model, the standard statistical approach. The authors say the spread of training regions should let the tools forecast in most earthquake-prone areas.",
+  "sources": [
+    {
+      "title": "AI tools forecast aftershock risk in seconds (University of Edinburgh)",
+      "url": "https://www.ed.ac.uk/news/ai-tools-forecast-aftershock-risk-in-seconds",
+      "kind": "primary"
+    }
+  ]
+}

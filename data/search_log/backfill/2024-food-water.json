@@ -324,8 +324,9 @@
    "found_by": [
     "lead"
    ],
-   "outcome": "skipped",
-   "reason": "AI's part is a supporting component (support vector regression to extrapolate inputs) in a hydraulic optimization tool; result not the AI's"
+   "outcome": "on-site",
+   "reason": "Decided the same night by the nightly run, which wrote this entry from a fuller source; kept as is.",
+   "entry_id": "2024-09-12-waterwatch-moulton-niguel-pilot"
   },
   {
    "title": "Data-driven smart tools for countering emerging crop pests and diseases (CGIAR)",

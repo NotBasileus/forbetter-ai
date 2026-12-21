@@ -613,8 +613,9 @@
    "found_by": [
     "lead"
    ],
-   "outcome": "skipped",
-   "reason": "Deployment described without any figure: no detection counts or actions counted, only unquantified praise from users."
+   "outcome": "on-site",
+   "reason": "Decided the same night by the nightly run, which wrote this entry from a fuller source; kept as is.",
+   "entry_id": "2023-08-01-xview3-models-operational-use"
   },
   {
    "title": "AI system to help conserve wildlife and prevent poaching in Africa (Fox News)",

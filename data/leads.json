@@ -20,16 +20,6 @@
     "last_tried": "2026-12-21"
   },
   {
-    "title": "Do students learn from writing feedback from an AI teaching assistant? (Penn)",
-    "date": null,
-    "url": "https://learninganalytics.upenn.edu/ryanbaker/20_U Penn team - Do Students Learn from Writing Feedback from an AI Teaching Assistant.pdf",
-    "category": "education",
-    "why": "Opened the PDF: JeepyTA (Penn) feedback in two 2024 graduate courses; Course 1 scores 86.7 to 97.1 (p = 0.068), Course 2 80.6 to 82.9 (p = 0.625), no control group; cites a July 2025 arXiv paper, so posted after then. Find the first public date or venue (Baker's publications list or proceedings), then write as tested/minor/self-reported/before-after/mixed.",
-    "stop": "PDF carries no date or venue; Baker publications page fetch refused",
-    "tries": 2,
-    "last_tried": "2026-12-21"
-  },
-  {
     "title": "Seismologists deep earthquakes (phys.org, 2023-09)",
     "date": "2023-09",
     "url": "https://phys.org/news/2023-09-seismologists-deep-earthquakes.pdf",
@@ -56,16 +46,6 @@
     "category": "accessibility",
     "why": "slides (3 participants; proper-noun meaning loss about 70% to 24% with custom cards) have no date; the likely journal paper (doi 10.1044/2024_JSLHR-24-00097) and UCL repository were blocked by Cloudflare checks, so neither the date nor whether it is the same study could be confirmed",
     "stop": "slides undated; JSLHR paper behind bot check",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "How Moncton is using AI for bilingual communications (Bloomberg Cities)",
-    "date": null,
-    "url": "https://bloombergcities.jhu.edu/program/city-data-alliance/impact-stories/moncton",
-    "category": "public-services",
-    "why": "Bloomberg Cities impact story (quality score 88.7% to 92.1% over the untuned model, human review of all outputs) carries no date in text or metadata; it mentions 2025 training. Rule gap: no month to fall back on. Find a dated Moncton or Bloomberg source",
-    "stop": "no date on any page that opens",
     "tries": 1,
     "last_tried": "2026-12-21"
   },
@@ -106,16 +86,6 @@
     "category": "food-water",
     "why": "Find another copy of Dell's irrigation story or the farm it describes and check for measured figures",
     "stop": "page will not open (redirects to Dell home page)",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "Missouri Department of Social Services: improving benefits access for residents (Google Cloud case study)",
-    "date": null,
-    "url": "https://cloud.google.com/customers/missouridepartmentofsocialservices",
-    "category": "public-services",
-    "why": "Google Cloud and Genesys case studies give figures but no date; a 2023 govexec piece has different figures. Find a dated source for the virtual agent results. Rule gap: no date and no month anywhere",
-    "stop": "no dated source found",
     "tries": 1,
     "last_tried": "2026-12-21"
   },

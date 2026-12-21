@@ -1,0 +1,6 @@
+{
+  "id": "irs-ai-exam-case-selection",
+  "name": "IRS AI examination case selection models",
+  "description": "Machine learning models the IRS uses to classify and select tax returns for examination, including a Form 1040 classification model and large business and partnership models.",
+  "status": "active"
+}

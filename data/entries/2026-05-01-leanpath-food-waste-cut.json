@@ -1,0 +1,32 @@
+{
+  "id": "2026-05-01-leanpath-food-waste-cut",
+  "date": "2026-05-01",
+  "added": "2026-12-21",
+  "title": "AI food waste tracking cuts kitchen waste about half, company says: Leanpath",
+  "project": "leanpath-food-waste-tracking",
+  "category": "food-water",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "moderate",
+  "significance_reason": "Typical cut of about 50%; company figure",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Leanpath, a food waste technology company, as reported by the nonprofit ReFED.",
+  "in_short": "Kitchens log what they throw away with cameras that recognise the food, and an AI coach suggests changes. The company says clients typically cut food waste by about half.",
+  "impact": "On ReFED's 2026 report on AI and food waste: Leanpath says clients typically cut food waste by about 50% and that it has prevented over 120 million pounds of waste across more than 4,000 locations.",
+  "caveats": "The company's own figures, with no method or baseline published; ReFED notes they were not independently verified. The share due to the AI features, as against simply weighing waste, is not separated. The report gives only May 2026; the figure may have been published earlier by the company.",
+  "in_detail": "Cameras and computer vision with scales identify, weigh and log food placed in waste bins. A generative AI feature, CoachBot, picks out the main waste drivers and suggests kitchen-specific changes.",
+  "sources": [
+    {
+      "title": "ReFED 2026 report on AI and food waste (ReFED)",
+      "url": "https://refed.org/uploads/2026-refed-ai-report-final.pdf",
+      "kind": "independent"
+    }
+  ]
+}

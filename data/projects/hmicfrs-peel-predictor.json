@@ -1,0 +1,6 @@
+{
+  "id": "hmicfrs-peel-predictor",
+  "name": "HMICFRS police inspection grade predictor",
+  "description": "A machine learning proof of concept that estimates police forces' inspection grades for crime investigation from public data.",
+  "status": "active"
+}

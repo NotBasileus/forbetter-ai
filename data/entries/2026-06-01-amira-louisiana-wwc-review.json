@@ -1,0 +1,34 @@
+{
+  "id": "2026-06-01-amira-louisiana-wwc-review",
+  "date": "2026-06-01",
+  "added": "2026-12-21",
+  "title": "Federal evidence review accepted Amira's Louisiana study with reservations: Amira",
+  "project": "amira-reading-tutor",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Outside review confirming small effects already on the site",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2025-11-20-amira-louisiana-matched-comparison",
+  "who": "The What Works Clearinghouse of the US Institute of Education Sciences, reviewing a study of Amira Learning.",
+  "in_short": "The US government's education evidence clearinghouse reviewed the Louisiana study of an AI reading tutor. It found the study met its standards with reservations and confirmed small positive effects.",
+  "impact": "On the What Works Clearinghouse study page, the study meets standards with reservations and supports moderate (Tier 2) evidence for literacy. All six grade-level findings were statistically significant, with improvement index values of 1 to 4 percentile points.",
+  "caveats": "The review checks study design; it does not rerun the analysis. The page gives only the month, June 2026, so the date is set to the 1st and the review may be later in the month. Some listed group means look inconsistent with the positive indices.",
+  "in_detail": "The clearinghouse rated the quasi-experimental matched comparison of 79,084 K to 5 students in 12 districts. The improvement index is the expected percentile-rank change for an average comparison student given the program.",
+  "sources": [
+    {
+      "title": "Amira Learning in Louisiana Public Schools: ESSA Level II Study, study review (What Works Clearinghouse)",
+      "url": "https://ies.ed.gov/ncee/WWC/Study/95242",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2019-10-17-hackney-early-help-pilot-ended",
+  "date": "2019-10-17",
+  "added": "2026-12-21",
+  "title": "Council ended predictive child welfare pilot without expected benefits: Hackney",
+  "project": "hackney-early-help-profiling",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "A pilot ended; no figures",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "setback",
+  "who": "Hackney Council in London, with the supplier Xantura.",
+  "in_short": "A London council tested software to predict which children might need early help from social services. It dropped the system after the pilot because it did not deliver the expected benefits.",
+  "impact": "Per IT Pro, a Hackney spokesperson said the grant-funded Early Help Profiling System pilot had not realised the expected benefits, so it did not continue. Data was more limited than expected and of variable quality, so the system could not give useful enough insights to justify further investment.",
+  "caveats": "The council's own account, with no figures on accuracy or effects. Whether families were affected during the pilot is not reported.",
+  "in_detail": "The system combined data sets to predict risks such as school exclusion or domestic abuse, to help social workers identify children who might benefit from early help.",
+  "sources": [
+    {
+      "title": "Automated software proves faulty for councils (IT Pro)",
+      "url": "https://www.itpro.com/machine-learning/34645/automated-software-proves-faulty-for-councils",
+      "kind": "independent"
+    }
+  ]
+}

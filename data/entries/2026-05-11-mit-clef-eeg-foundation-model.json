@@ -1,0 +1,33 @@
+{
+  "id": "2026-05-11-mit-clef-eeg-foundation-model",
+  "date": "2026-05-11",
+  "added": "2026-12-21",
+  "title": "EEG model beats earlier AI models on 229 of 234 clinical tasks: MIT CLEF",
+  "project": "mit-clef-eeg-model",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Mean AUROC 0.65 to 0.74 against prior EEG models",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "MIT, Brigham and Women's Hospital, Massachusetts General Hospital and Harvard Medical School.",
+  "in_short": "Trained on routine hospital brain-wave recordings, an AI model detected diseases and drug effects better than earlier AI models of its kind, in tests on past records.",
+  "impact": "On the arXiv preprint posted May 11, 2026: CLEF beat prior EEG foundation models on 229 of 234 tasks, raising mean AUROC from 0.65 to 0.74 (0.737 against 0.646 for NeuroLM). It was trained on 260,604 recordings from 108,341 patients.",
+  "caveats": "The builders' own preprint, on past records from their hospitals; the comparison is with other AI models, not with neurologists. A later version accepted at NeurIPS 2026 reports 227 of 234 tasks.",
+  "in_detail": "A foundation model learns clinical meaning from EEG recordings paired with neurologist reports, then is tested on disease, medication and outcome tasks against earlier EEG models using linear probes.",
+  "sources": [
+    {
+      "title": "CLEF: EEG foundation model for learning clinical semantics (arXiv 2605.10817, via alphaXiv)",
+      "url": "https://www.alphaxiv.org/abs/2605.10817",
+      "kind": "primary"
+    }
+  ]
+}

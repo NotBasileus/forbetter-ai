@@ -1,0 +1,33 @@
+{
+  "id": "2020-04-11-duke-sepsis-deep-learning-validation",
+  "date": "2020-04-11",
+  "added": "2026-12-21",
+  "title": "Deep learning flagged sepsis earlier and more accurately than scores: Duke",
+  "project": "duke-sepsis-mgp-rnn",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "C-statistic 0.88 against 0.756 for SIRS, the bedside criteria",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Duke University Health System and Duke researchers, published in JAMIA Open.",
+  "in_short": "On past records from a large US hospital, a deep learning model spotted sepsis better than the scoring rules doctors use and other machine learning methods, a median of five hours before onset.",
+  "impact": "On the JAMIA Open abstract (Scholars@Duke): on 42,979 training and internal validation encounters, the C-statistic for sepsis within 4 hours was 0.88, against 0.756 for SIRS, 0.619 for NEWS and 0.481 for qSOFA. It detected sepsis a median of 5 hours ahead and stayed best on 39,786 later encounters.",
+  "caveats": "Tested on past records from one academic centre, with sepsis defined from record data. Written by the team that built it. Patient outcomes were not measured here.",
+  "in_detail": "A multi-output Gaussian process with a recurrent neural network was trained on 2014 to 2015 encounters and temporally validated on March to August 2018, against random forest, Cox regression, penalized logistic regression and three clinical scores.",
+  "sources": [
+    {
+      "title": "Machine learning for early detection of sepsis: an internal and temporal validation study (JAMIA Open, Scholars@Duke)",
+      "url": "https://scholars.duke.edu/publication/1436601",
+      "kind": "primary"
+    }
+  ]
+}

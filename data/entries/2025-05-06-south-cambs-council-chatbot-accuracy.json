@@ -1,0 +1,33 @@
+{
+  "id": "2025-05-06-south-cambs-council-chatbot-accuracy",
+  "date": "2025-05-06",
+  "added": "2026-12-21",
+  "title": "Council AI chatbot answered 93% of queries accurately, council says: South Cambridgeshire",
+  "project": "south-cambs-ai-contact-centre",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Accuracy and approval with no measured before figures",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "South Cambridgeshire District Council, with the vendor EBI, in a Local Government Association case study.",
+  "in_short": "An English district council uses an AI chatbot and voice assistants to answer routine questions from residents. It says the chatbot's answers are accurate more than nine times in ten and most users rate them well.",
+  "impact": "On the Local Government Association case study: the chatbot's accuracy was 93%, against the council's 90% target. Residents' thumbs-up ratings averaged 86% to 90%. The council reported fewer calls in the first three months than the year before, without figures.",
+  "caveats": "The council's own figures, with no method for judging accuracy and no count of ratings. The fall in calls is given without numbers. Whether residents got answers faster or more completely than before was not measured.",
+  "in_detail": "The chatbot, voicebots and AI phone menu were trained on the council's website and policies, with fixed flows for sensitive topics. They target routine information queries, which the council estimates make up about 27% of incoming calls.",
+  "sources": [
+    {
+      "title": "South Cambridgeshire contact centre chatbot to improve resident satisfaction (Local Government Association)",
+      "url": "https://www.local.gov.uk/case-studies/south-cambridgeshire-contact-centre-chatbot-improve-resident-satisfaction",
+      "kind": "primary"
+    }
+  ]
+}

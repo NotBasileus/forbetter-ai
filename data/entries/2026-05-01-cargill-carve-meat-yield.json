@@ -1,0 +1,32 @@
+{
+  "id": "2026-05-01-cargill-carve-meat-yield",
+  "date": "2026-05-01",
+  "added": "2026-12-21",
+  "title": "AI cameras on meat lines raise usable yield 3-5% per cut, company says: Cargill CarVe",
+  "project": "cargill-carve",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "3-5% yield gain per cut",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Cargill, as reported by the nonprofit ReFED.",
+  "in_short": "Cameras on meat processing lines show workers where usable meat is left on each cut. Cargill says this recovers a few percent more meat per cut.",
+  "impact": "On ReFED's 2026 report on AI and food waste: Cargill reports yield efficiency gains of 3% to 5% per cut, with thousands of pounds of meat recovered. No total waste figure is given.",
+  "caveats": "The company's own figures with no method or baseline. Plants, period and total amounts are not given. The report gives only May 2026; the figure may have been published earlier by the company.",
+  "in_detail": "Cameras analyse how much usable meat remains on each cut and give operators colour-coded feedback, tracking each worker's precision as a carving score.",
+  "sources": [
+    {
+      "title": "ReFED 2026 report on AI and food waste (ReFED)",
+      "url": "https://refed.org/uploads/2026-refed-ai-report-final.pdf",
+      "kind": "independent"
+    }
+  ]
+}

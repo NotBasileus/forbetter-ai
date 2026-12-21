@@ -1,0 +1,32 @@
+{
+  "id": "2025-06-01-enedis-ariia-interventions-avoided",
+  "date": "2025-06-01",
+  "added": "2026-12-21",
+  "title": "Language AI avoided 65,000 needless grid call-outs in a year: Enedis ARIIA",
+  "project": "enedis-ariia",
+  "category": "energy",
+  "regions": [
+    "France"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Count of call-outs avoided; no share of total given",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Enedis, France's main electricity distribution operator, reported through E.DSO.",
+  "in_short": "France's grid operator uses an AI that reads the notes on repair and visit requests and cancels or corrects ones filed in error, sparing tens of thousands of trips.",
+  "impact": "On E.DSO's success case: in 2023 ARIIA avoided about 65,000 unnecessary interventions, worth about 3.7 million euros and about 100 tonnes of CO2.",
+  "caveats": "Enedis's own figures through an association of grid operators it belongs to; how they were calculated is not stated, and the total number of requests is not given. The page shows no exact date; dated to the 1st of June 2025, when it was uploaded, so the result may be earlier.",
+  "in_detail": "Natural language processing models read the free-text French comments on field intervention requests and reclassify or cancel mislabelled ones before a crew is sent.",
+  "sources": [
+    {
+      "title": "ARIIA success case (E.DSO)",
+      "url": "https://www.edsoforsmartgrids.eu/success_cases/ariia",
+      "kind": "primary"
+    }
+  ]
+}

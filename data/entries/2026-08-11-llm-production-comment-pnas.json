@@ -1,0 +1,33 @@
+{
+  "id": "2026-08-11-llm-production-comment-pnas",
+  "date": "2026-08-11",
+  "added": "2026-12-21",
+  "title": "Critique of the AI writing productivity finding published in PNAS: Renault and colleagues",
+  "project": "llm-scientific-production-study",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a critique already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "setback",
+  "updates": "2026-08-03-llm-production-study-authors-reply",
+  "who": "Thomas Renault (Université Paris-Saclay), Antonin Bergeaud (HEC Paris) and Clément Bosquet (Université Paris 1 Panthéon-Sorbonne), in PNAS.",
+  "in_short": "The comment arguing that the reported jump in papers by researchers using AI writing tools is largely a statistical artifact was published in PNAS after peer review.",
+  "impact": "On the Crossref record: the comment, titled on outcome-triggered treatment timing and spurious event-study dynamics, was published online in PNAS on August 11, 2026. Its placebo-test findings are unchanged from the May 2026 preprint already recorded here.",
+  "caveats": "The journal page was not opened, so it was not checked whether any figures changed from the preprint. The original study's authors replied in August 2026 that a smaller association survives.",
+  "in_detail": "The peer-reviewed version of the comment on how adoption dates were set in the original event-study analysis of large language model use and publication counts.",
+  "sources": [
+    {
+      "title": "Scientific production in the era of large language models: Outcome-triggered treatment timing and spurious event-study dynamics (PNAS, Crossref record)",
+      "url": "https://doi.org/10.1073/pnas.2618638123",
+      "kind": "primary"
+    }
+  ]
+}

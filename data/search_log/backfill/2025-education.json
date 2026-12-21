@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2025-education-1",
@@ -258,6 +258,89 @@
     "bf-2025-education-11"
    ],
    "category": "education"
+  },
+  {
+   "title": "Teens' AI chatbot use and cognitive stunting: Technion fMRI study (EdSource, from the LA Times)",
+   "url": "https://sciety.org/articles/activity/10.1101/2025.11.07.687207",
+   "date": "2025-11-10",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Not a measure of AI's effect: the study compares children with adults while both use ChatGPT, with no non-AI condition; the 'fewer stories' claim is not in the preprint or the Cerebral Cortex paper"
+  },
+  {
+   "title": "The non-instructional ways schools are using AI (Stanford SCALE; SchoolAI teacher usage)",
+   "url": "https://scale.stanford.edu/research-in-action/how-k12-educators-engaging-with-ai",
+   "date": "2025-08-05",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-08-05-schoolai-teacher-adoption",
+   "reason": "Underlying SCALE brief dated 2025-08-05; use only (none, minor)"
+  },
+  {
+   "title": "ACL 2025 long paper 1502 (tutoring)",
+   "url": "https://preview.aclanthology.org/landing_page/2025.acl-long.1502.pdf",
+   "date": "2025-07-27",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-07-27-gpt4-homework-tutor-acl",
+   "reason": "Peer-reviewed version of on-site 2024-09-24 preprint; same data with one-sided tests changed p-values, outcome stays mixed. Dated to conference opening (only July 2025 given for proceedings)."
+  },
+  {
+   "title": "AI-based identification and support of at-risk students: Moroccan education system (arXiv)",
+   "url": "https://arxiv.org/html/2504.07160v1",
+   "date": "2025-04-09",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2025-04-09-morocco-dropout-prediction-model",
+   "reason": "Prediction accuracy on past records; intervention not evaluated. Written up the same night by the nightly run; that entry kept."
+  },
+  {
+   "title": "Frontiers in Education 2025.1574477",
+   "url": "https://www.frontiersin.org/articles/10.3389/feduc.2025.1574477/full",
+   "date": "2025-05-02",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-05-02-utc-chatgpt-classroom-year",
+   "reason": "Students own ratings count as the account of the people it is for; no learning measure, so minor. Dated by online date May 2."
+  },
+  {
+   "title": "Addressing the learning crisis with generative AI (World Bank blog)",
+   "url": "https://blogs.worldbank.org/en/developmenttalk/addressing-the-learning-crisis-with-generative-ai--lessons-from-",
+   "date": "2025-06-25",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2025-01-09-edo-nigeria-ai-tutor-trial",
+   "reason": "Re-reports the Edo, Nigeria ChatGPT tutoring trial already on site; no new result."
+  },
+  {
+   "title": "AI tutors are now common in early reading instruction. Do they work? (Education Week)",
+   "url": "https://explore.amiralearning.com/hubfs/Amira-Learning-Louisiana-Public-Schools-Research-Study.pdf",
+   "date": "2025-11-20",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-11-20-amira-louisiana-matched-comparison",
+   "reason": "Roundup of several studies. Also wrote 2026-06-01-amira-louisiana-wwc-review (WWC review), 2025-10-23-dysolve-randomized-trial (setback: +0.095 SD, p=.057, lower reading), 2025-06-30-ai-decodable-text-generators-test (mixed), 2025-10-03-ai-chatbot-shared-reading-adhd-trial (mixed). Not entered: the Chinese chatbot instructional-style trial (10.1080/09500782.2025.2501081), whose abstract compares chatbot styles with no AI-vs-control figure and whose full text is paywalled; SoapBox papers handled under the CORDIS lead. Amira report dated June 2025 only, dated by Education Week article"
   }
  ]
 }

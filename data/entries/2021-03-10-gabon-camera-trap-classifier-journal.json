@@ -1,0 +1,40 @@
+{
+  "id": "2021-03-10-gabon-camera-trap-classifier-journal",
+  "date": "2021-03-10",
+  "added": "2026-12-21",
+  "title": "Peer review confirmed camera trap AI matched experts on most measures: Stirling",
+  "project": "gabon-camera-trap-species-classifier",
+  "category": "nature",
+  "regions": [
+    "Gabon"
+  ],
+  "org_types": [
+    "university",
+    "public agency",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "updates": "2020-09-24-gabon-camera-trap-classifier-preprint",
+  "who": "The University of Stirling, Gabon's national parks agency and Appsilon, published in Methods in Ecology and Evolution.",
+  "in_short": "The camera trap AI from Gabon passed peer review. Its labels gave the same answers as experts for species richness and activity, and for occupancy in three of four species.",
+  "impact": "On the journal abstract (Crossref): tested on 23,868 images from 227 new camera stations, machine labels matched expert labels for species richness, activity patterns (4 species) and occupancy (3 of 4 species). Excluding uncertain labels improved activity and occupancy estimates but not richness.",
+  "caveats": "Same result as the preprint; one occupancy estimate did not match experts, so mixed. Published online 10 March 2021.",
+  "in_detail": "A classifier for 26 Central African forest mammal and bird species or groups, with a free offline interface for users.",
+  "sources": [
+    {
+      "title": "Robust ecological analysis of camera trap data labelled by a machine learning model (Methods in Ecology and Evolution, Crossref record)",
+      "url": "https://doi.org/10.1111/2041-210X.13576",
+      "kind": "primary"
+    },
+    {
+      "title": "Author manuscript (University of Stirling)",
+      "url": "https://dspace.stir.ac.uk/bitstream/1893/32410/1/2041-210X.13576.pdf",
+      "kind": "primary"
+    }
+  ]
+}

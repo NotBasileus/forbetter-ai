@@ -1,0 +1,32 @@
+{
+  "id": "2026-05-01-strella-ripening-sensors-food-saved",
+  "date": "2026-05-01",
+  "added": "2026-12-21",
+  "title": "AI ripening sensors roughly halved banana losses, company says: Strella",
+  "project": "strella-ripening-sensors",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Banana shrink roughly halved; company figure",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Strella Biotechnology, as reported by the nonprofit ReFED.",
+  "in_short": "Sensors in fruit storage rooms track a ripening gas, and AI predicts when fruit will spoil. The company says banana losses fell by about half and about 20 million pounds of apples were saved.",
+  "impact": "On ReFED's 2026 report on AI and food waste: Strella's chief executive said about 20 million pounds of apples were saved across more than 1,500 storage rooms. For bananas, losses were roughly halved and sales rose about 6%.",
+  "caveats": "Figures stated by the company's chief executive, with no method, baseline or customer named. How the apple figure was counted is not given. The report gives only May 2026; the figure may have been published earlier by the company.",
+  "in_detail": "Sensors measure ethylene in storage and ripening rooms; machine learning predicts ripening curves and flags chemical changes before spoilage, warning operators days or weeks ahead.",
+  "sources": [
+    {
+      "title": "ReFED 2026 report on AI and food waste (ReFED)",
+      "url": "https://refed.org/uploads/2026-refed-ai-report-final.pdf",
+      "kind": "independent"
+    }
+  ]
+}

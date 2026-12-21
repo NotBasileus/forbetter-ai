@@ -1,0 +1,39 @@
+{
+  "id": "2020-04-01-waycare-rtc-crash-detection-response",
+  "date": "2020-04-01",
+  "added": "2026-12-21",
+  "title": "AI traffic platform found 20% more crashes and sped response by 9 to 10 minutes: Waycare",
+  "project": "waycare-southern-nevada-patrols",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Detection and response gains given without baseline or period",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "updates": "2018-11-26-waycare-i15-pilot-primary-crashes",
+  "who": "The Regional Transportation Commission of Southern Nevada, with the Nevada Highway Patrol, the Nevada Department of Transportation and Waycare.",
+  "in_short": "Southern Nevada's transport commission reported that an AI traffic platform, after its first pilot, was finding more crashes than people reported and getting help to them faster. The commission expanded it to more highway sites in late 2019.",
+  "impact": "In the commission's Roads & Bridges article: Waycare's platform uncovered 20% more crashes than previously reported and cut average response times to crashes by 9 to 10 minutes. It repeats the earlier I-15 pilot result of 17% fewer primary crashes.",
+  "caveats": "Reported by the commission's chief executive about its own program; the article gives no baseline, period or method for the detection and response figures. USDOT's ITS evaluation database lists the summary but did not measure it. The AI's share is not separated from the patrols and signs it guided.",
+  "in_detail": "The platform combines data from in-vehicle navigation, roadside detectors, the Waze app and other telematics to report crash locations in real time and flag high-risk spots for patrols. Five more traffic management sites were added in October 2019, and the commission began testing real-time work zone detection.",
+  "sources": [
+    {
+      "title": "Leveraging technology to improve roadway and work zone safety in Nevada (Roads & Bridges)",
+      "url": "https://www.roadsbridges.com/work-zone-safety/article/10652623/leveraging-technology-to-improve-roadway-and-work-zone-safety-in-nevada",
+      "kind": "primary"
+    },
+    {
+      "title": "ITS Deployment Evaluation summary 2022-B01642 (USDOT)",
+      "url": "https://www.itskrs.its.dot.gov/2022-b01642",
+      "kind": "independent"
+    }
+  ]
+}

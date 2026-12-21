@@ -1,0 +1,32 @@
+{
+  "id": "2024-07-16-entergy-ami-outages-prevented",
+  "date": "2024-07-16",
+  "added": "2026-12-21",
+  "title": "Smart-meter AI prevented 536 unplanned outages in a year: Entergy",
+  "project": "entergy-ami-transformer-prediction",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Count of outages prevented; no baseline",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Entergy, a US electric utility.",
+  "in_short": "Entergy uses AI on data from smart electricity meters to spot transformers likely to fail, so crews can replace them first. The company says this prevented hundreds of unplanned outages in its first year.",
+  "impact": "On Entergy's blog: in one year since the AI application reached its reliability teams, it prevented 536 unplanned outages and avoided over 48,000 outage minutes.",
+  "caveats": "The utility's own figures, with no stated method for counting prevented outages and no comparison with earlier years. Planned maintenance outages replace some unplanned ones. The service area and period are not specified.",
+  "in_detail": "The application analyses advanced metering infrastructure data to predict distribution transformer failures, letting crews schedule proactive replacement. Entergy reports counts of prevented outages and avoided customer outage minutes.",
+  "sources": [
+    {
+      "title": "We're taking steps to advance reliability across our region (Entergy)",
+      "url": "https://www.entergy.com/blog/we-re-taking-steps-advance-reliability-across-our-region",
+      "kind": "primary"
+    }
+  ]
+}

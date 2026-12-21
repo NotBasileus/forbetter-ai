@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2026-energy-1",
@@ -373,6 +373,86 @@
    "outcome": "skipped",
    "reason": "A review that re-reports others' results; its EV charging trial is the AI in Charge lead.",
    "category": "energy"
+  },
+  {
+   "title": "PG&E monitoring hub with machine learning on smart meters: 17 potential ignitions intercepted, 12 million customer outage minutes avoided, about $6 million saved in 2025",
+   "url": "https://finviz.com/news/349866/pge-unveils-first-of-its-kind-monitoring-hub-that-helped-prevent-17-wildfires-and-over-a-thousand-outages",
+   "date": "2026-05-01",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-05-01-pge-monitoring-hub-ignitions-outages",
+   "reason": "Credits the monitoring programme; AI's share not separated (caveats)"
+  },
+  {
+   "title": "Exelon BGE drones with on-board AI cut inspection operation time (NVIDIA case study)",
+   "url": "https://www.nvidia.com/en-us/case-studies/exelon/",
+   "date": "",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Undated vendor page gives only a best case (up to an hour to as little as 30 seconds), listed under potential benefits; no typical measured figure"
+  },
+  {
+   "title": "Erna Fastigheter Siemens Building X Comfort AI: 6.4% energy cost savings",
+   "url": "https://www.siemens.com/en-gb/content/erna-fastigheter-ai-powered-hvac-optimization/",
+   "date": "",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead",
+   "reason": "Figures confirmed on the Siemens page (6.4% monthly energy cost savings over eight months; comfort 81% vs 53%), but no page carries any date or month."
+  },
+  {
+   "title": "arXiv 2601.02275",
+   "url": "https://arxiv.org/html/2601.02275v2",
+   "date": "2026-01-05",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-01-05-frontier-ml-cooling-waste",
+   "reason": "Recoverable savings are counterfactual estimates ('up to'); rated only on surrogate accuracy: minor."
+  },
+  {
+   "title": "AI-optimized building controls (NIST)",
+   "url": "https://www.nist.gov/programs-projects/ai-optimized-building-controls",
+   "date": "2026-02-19",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Program page describing research facilities; no measured result."
+  },
+  {
+   "title": "ETIP SNET/ISGAN paper: Endeavour Energy and Neara AI digital twin after 2021 Hawkesbury floods",
+   "url": "https://etipsnet-platform.eu/wp-content/uploads/2026/12/ETIP-SNET-ISGAN-Paper-on-AI-Applications-in-Smart-Grids.pdf",
+   "date": "2026-11-01",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "AI's part not stated: Neara's own case study describes a physics-enabled digital twin; only the compendium calls it AI"
+  },
+  {
+   "title": "ETIP SNET/ISGAN paper: JRC EV identification from AC charging data",
+   "url": "https://etipsnet-platform.eu/wp-content/uploads/2026/12/ETIP-SNET-ISGAN-Paper-on-AI-Applications-in-Smart-Grids.pdf",
+   "date": "2026-11-01",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-11-01-jrc-ev-identification-charging",
+   "reason": "Energy and AI paper behind a captcha; dated to the report"
   }
  ]
 }

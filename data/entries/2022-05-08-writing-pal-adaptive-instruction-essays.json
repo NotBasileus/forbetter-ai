@@ -1,0 +1,37 @@
+{
+  "id": "2022-05-08-writing-pal-adaptive-instruction-essays",
+  "date": "2022-05-08",
+  "added": "2026-12-21",
+  "title": "Adaptive AI writing tutor improved high schoolers' essays in a small study: Writing Pal",
+  "project": "writing-pal",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Holistic essay score up 0.3 on a 1-6 scale (about 0.3 SD)",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Reese Butterfuss, Rod Roscoe, Laura Allen, Kathryn McCarthy and Danielle McNamara, education researchers studying the Writing Pal tutor.",
+  "in_short": "High school students used an AI writing tutor that scores essays and gives each student lessons on their weakest areas. After four sessions their persuasive essays were rated somewhat better, especially for weaker readers.",
+  "impact": "On the Journal of Educational Computing Research paper: among 51 analysed students from an urban district in the southwestern US, holistic essay scores rose from 3.2 to 3.5 on a 1 to 6 scale (pretest SD 1.0; p = .006). Introductions, conclusions and structure improved; the body only marginally.",
+  "caveats": "A single group measured before and after, with no comparison group, so practice or other factors could explain some of the gain. Students were paid to take part, the sample was small, and it was one school district.",
+  "in_detail": "Writing Pal combines automated writing evaluation with an intelligent tutoring system. Students wrote a pretest essay, completed four training sessions with feedback and just-in-time strategy instruction targeted at each essay's weaknesses, revised, and wrote a posttest essay. Repeated-measures ANCOVAs controlled for reading skill.",
+  "sources": [
+    {
+      "title": "Strategy uptake in Writing Pal: adaptive feedback and instruction (Journal of Educational Computing Research)",
+      "url": "https://journals.sagepub.com/doi/10.1177/07356331211045304",
+      "kind": "primary"
+    },
+    {
+      "title": "NSF Public Access Repository copy",
+      "url": "https://par.nsf.gov/servlets/purl/10344106",
+      "kind": "primary"
+    }
+  ]
+}

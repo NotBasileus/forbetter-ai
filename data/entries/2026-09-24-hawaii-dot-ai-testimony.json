@@ -1,0 +1,32 @@
+{
+  "id": "2026-09-24-hawaii-dot-ai-testimony",
+  "date": "2026-09-24",
+  "added": "2026-12-21",
+  "title": "AI helped draft over 160 legislative testimonies in a few months: Hawaii DOT",
+  "project": "hawaii-dot-ai-testimony",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Output count with nothing to compare",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Hawaii Department of Transportation, reported in the Digital States Survey.",
+  "in_short": "Hawaii's transport department used an AI system to help write its formal comments on bills for the legislature, completing more than 160 in a few months.",
+  "impact": "On Government Technology's Digital States 2026 report: within a few months the system helped generate more than 160 completed testimonies.",
+  "caveats": "A count of documents from the state, with no time saved or quality measured.",
+  "in_detail": "Staff use the system to draft department testimony on proposed legislation; the figure counts finished testimonies.",
+  "sources": [
+    {
+      "title": "Digital States Survey 2026 (Government Technology)",
+      "url": "https://www.govtech.com/digitalstates2026",
+      "kind": "independent"
+    }
+  ]
+}

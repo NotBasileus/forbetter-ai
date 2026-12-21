@@ -1,0 +1,32 @@
+{
+  "id": "2026-09-24-michigan-dhhs-ai-document-hours",
+  "date": "2026-09-24",
+  "added": "2026-12-21",
+  "title": "AI document processing saves over 250 staff hours a week: Michigan DHHS",
+  "project": "michigan-dhhs-document-processing",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Hours saved with no share of total workload",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Michigan Department of Health and Human Services and its technology department, reported in the Digital States Survey.",
+  "in_short": "Michigan's benefits agency uses AI to process documents, and reports it has removed hundreds of hours of manual work each week.",
+  "impact": "On Government Technology's Digital States 2026 report: AI-enabled document processing eliminated more than 250 hours of manual work a week. A separate item says food assistance renewals reached 97% automation for digital submissions in 2025, cutting manual processing by about 266 hours a week.",
+  "caveats": "The state's own figures, which differ between two items in the same report; no total workload is given. Freed staff time may not have changed service for residents.",
+  "in_detail": "Documents submitted for benefits are read and processed automatically; the figures are weekly hours of manual handling removed.",
+  "sources": [
+    {
+      "title": "Digital States Survey 2026 (Government Technology)",
+      "url": "https://www.govtech.com/digitalstates2026",
+      "kind": "independent"
+    }
+  ]
+}

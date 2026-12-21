@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2024-safety-1",
@@ -311,6 +311,88 @@
     "bf-2024-safety-12"
    ],
    "category": "safety"
+  },
+  {
+   "title": "Google Ads safety report 2023",
+   "url": "https://blog.google/products/ads-commerce/google-ads-safety-report-2023/",
+   "date": "2024-03-27",
+   "category": "safety",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2024-03-27-google-ads-ml-publisher-enforcement",
+   "reason": "Enforcement counts with AI central to automated enforcement but its share not separated: minor, before-after vs 2022. Written up the same night by the nightly run; that entry kept."
+  },
+  {
+   "title": "PMC11416264",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11416264",
+   "date": "2024-07-31",
+   "category": "safety",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "narrative review; no result of its own"
+  },
+  {
+   "title": "PMC11548417",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11548417",
+   "date": "2024-10-30",
+   "category": "safety",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-10-30-ms-yolo-drowning-detection",
+   "reason": "Benchmark on simulated drownings in one indoor pool; minor."
+  },
+  {
+   "title": "As wildfires burn throughout the West, officials are turning to AI (Route Fifty)",
+   "url": "https://route-fifty.com/emerging-tech/2024/09/wildfires-burn-throughout-west-officials-are-turning-ai/399566",
+   "date": "2024-09-16",
+   "category": "safety",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-09-16-alertcalifornia-first-four-months-statewide",
+   "reason": "First figures after statewide expansion; updates the 2023 pilot entry; minor."
+  },
+  {
+   "title": "Artificial intelligence detects fires early (ASCE)",
+   "url": "https://www.asce.org/publications-and-news/civil-engineering-source/article/2024/11/14/artificial-intelligence-detects-fires-early-protecting-people-infrastructure",
+   "date": "2024-11-14",
+   "category": "safety",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Feature with one vendor anecdote (Pano, one fire 20-30 minutes sooner) and FireSat design targets; no new measured result."
+  },
+  {
+   "title": "QuakeFormer: earthquake ground motion prediction with masked transformers (arXiv)",
+   "url": "https://arxiv.org/abs/2412.00815",
+   "date": "2024-12-01",
+   "category": "safety",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-12-01-quakeformer-ground-motion",
+   "reason": "Magnitude better, location worse than ElarmS-3: mixed, rated on the lower reading (minor)."
+  },
+  {
+   "title": "Rapid building damage estimates for the M7.8 Turkey earthquake sequence (USGS)",
+   "url": "https://www.usgs.gov/publications/rapid-building-damage-estimates-m78-turkey-earthquake-sequence-causality-informed",
+   "date": "2024-11-19",
+   "category": "safety",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-11-19-turkey-quake-causal-bayesian-damage-maps",
+   "reason": "dated to Earthquake Spectra online date; no earlier preprint found; accuracy only, so minor, method none"
   }
  ]
 }

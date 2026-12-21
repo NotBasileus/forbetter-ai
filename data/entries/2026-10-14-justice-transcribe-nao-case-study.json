@@ -1,0 +1,43 @@
+{
+  "id": "2026-10-14-justice-transcribe-nao-case-study",
+  "date": "2026-10-14",
+  "added": "2026-12-21",
+  "title": "Probation officers report notes take 73% less time with AI: Justice Transcribe",
+  "project": "uk-probation-ai-notes",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "moderate",
+  "significance_reason": "Officers reported write-up time cut by 73%; not timed",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "updates": "2026-06-11-uk-probation-ai-150000-meetings",
+  "who": "The Ministry of Justice and HM Prison and Probation Service, in a case study by the National Audit Office.",
+  "in_short": "A National Audit Office case study names the AI tool behind probation meeting summaries, Justice Transcribe. In its pilot, officers said writing up notes took far less time. Actual time saved has still not been measured.",
+  "impact": "On the NAO case study: in a May to July 2025 pilot, 30 officers surveyed said write-up time fell 73% on average, to about 5 minutes of reviewing the summary. 25 of 30 reported better engagement with people on probation. About 11,000 officers were covered by the national rollout in early 2026. A review found inaccuracies, mostly misspelled names, in 20% of final records checked.",
+  "caveats": "The time saving is officers' own survey answers, not timed, and the national figure of 266,667 hours rests on an assumed 10 minutes per meeting. The NAO did not verify the results. Effects on supervision, staff retention and transcript accuracy are not yet measured. The pilot figures may have been public before this case study.",
+  "in_detail": "The NAO describes the tool's selection, testing and rollout across sentence management staff, at a planned cost of 7.9 million pounds from 2025-26 to 2028-29. An internal national evaluation, including an audit comparing transcripts, summaries and final records, was still under way. In-app ratings averaged 4.7 of 5 across 63,000 voluntary reviews.",
+  "sources": [
+    {
+      "title": "Productivity improvement: the Justice Transcribe AI-enabled transcription tool (National Audit Office)",
+      "url": "https://www.nao.org.uk/wp-content/uploads/2026/10/Productivity-improvement-the-Justice-Transcribe-AIenabled-transcription-tool.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Justice Transcribe in the courts (Ministry of Justice AI Unit)",
+      "url": "https://ai.justice.gov.uk/our-work/justice-transcribe-in-the-courts",
+      "kind": "primary"
+    },
+    {
+      "title": "Justice Transcribe data (GOV.UK)",
+      "url": "https://assets.publishing.service.gov.uk/media/699c4fac31713b50fd49c033/Justice-transcribe-report.pdf",
+      "kind": "primary"
+    }
+  ]
+}

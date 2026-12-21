@@ -1,0 +1,41 @@
+{
+  "id": "2022-06-16-proxima-csem-wind-turbine-anomalies",
+  "date": "2022-06-16",
+  "added": "2026-12-21",
+  "title": "AI flagged about 40 turbine anomalies in 18 months at BKW wind farms: Proxima",
+  "project": "proxima-csem-wind-turbine-maintenance",
+  "category": "energy",
+  "regions": [
+    "France",
+    "Germany",
+    "Italy",
+    "Switzerland"
+  ],
+  "org_types": [
+    "company",
+    "research institute"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Count of anomalies flagged, with nothing to compare it to",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Proxima Solutions, part of BKW Group, with the Swiss research centre CSEM.",
+  "in_short": "AI that learns how each wind turbine normally behaves now watches almost all of BKW's European wind farms. It warned of around 40 developing problems in its first year and a half.",
+  "impact": "Per CSEM's 2021 annual report, the system is in use at almost all of BKW's European wind farms and anticipated around 40 anomalous behaviours in its first 18 months. CSEM's 2021 news release says pilots in France, Germany, Italy and Switzerland helped prevent failures, without figures.",
+  "caveats": "Reported by the builders. Failures actually prevented, downtime avoided and energy gained are not measured. The annual report page is undated; it is dated by CSEM's 16 June 2022 release of its 2021 results, so it may be earlier.",
+  "in_detail": "One model acts as a digital twin, predicting each turbine's expected SCADA signals for current conditions; a second compares them with live readings, flags discrepancies and suggests likely causes, drawing on technicians' coded knowledge.",
+  "sources": [
+    {
+      "title": "Data powers wind turbine predictive maintenance (CSEM Annual Report 2021)",
+      "url": "https://www.csem.ch/en/annual-report/2021/proxima-solutions-data-powers-wind-turbine-predictive-maintenance/",
+      "kind": "primary"
+    },
+    {
+      "title": "AI predicts wind turbine failures before they occur (CSEM)",
+      "url": "https://www.csem.ch/en/news/ai-predicts-failures-in-wind-turbines/",
+      "kind": "primary"
+    }
+  ]
+}

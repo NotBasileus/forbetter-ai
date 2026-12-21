@@ -1,0 +1,34 @@
+{
+  "id": "2025-05-27-skylight-conkouati-douli-patrols",
+  "date": "2025-05-27",
+  "added": "2026-12-21",
+  "title": "Vessel-tracking AI informed 18 of 40 sea patrols in a Congo park: Skylight",
+  "project": "skylight-maritime",
+  "category": "nature",
+  "regions": [
+    "Republic of the Congo"
+  ],
+  "org_types": [
+    "nonprofit",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Counts of patrols and interceptions; no baseline",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2025-03-03-skylight-atlantes-vessel-model",
+  "who": "Conkouati-Douli National Park managers with Skylight, reported in a review in Frontiers in Ecology and Evolution.",
+  "in_short": "Rangers protecting the sea area of Conkouati-Douli National Park used Skylight's satellite vessel detection to plan patrols. Over eight months they detected 111 vessels at sea and intercepted 60.",
+  "impact": "On the Frontiers review: of 40 sea missions over eight months, Skylight data informed 18. Patrols detected 111 vessels and intercepted 60, 55 artisanal pirogues and five industrial trawlers. Nine industrial vessels were kept out by visible patrols, and Skylight identified two dark vessels in the park.",
+  "caveats": "Counts of things done from the park programme's own data, with no comparison period; the share due to Skylight is not separated. Published in a peer-reviewed review that cites no other source for the figures.",
+  "in_detail": "Skylight combines satellite and vessel-tracking data with machine learning to flag vessels, including those not broadcasting their location, and feeds EarthRanger for patrol planning. The review covers conservation technology against poaching more broadly.",
+  "sources": [
+    {
+      "title": "The rising tide of conservation technology (Frontiers in Ecology and Evolution, LJMU repository)",
+      "url": "https://researchonline.ljmu.ac.uk/id/eprint/26421/1/Lyman_etal_2025.pdf",
+      "kind": "primary"
+    }
+  ]
+}

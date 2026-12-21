@@ -1,0 +1,38 @@
+{
+  "id": "2018-06-10-flint-activeremediation-model",
+  "date": "2018-06-10",
+  "added": "2026-12-21",
+  "title": "Model found lead pipes in Flint with a 97% true positive rate: Michigan",
+  "project": "flint-lead-service-line-model",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "10% lower cost per replacement in the team's comparison",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University of Michigan and Georgia Tech researchers working with Flint's FAST Start pipe replacement programme.",
+  "in_short": "Researchers built a model that predicts which Flint homes have lead water pipes and used it to recommend homes for inspection and replacement. It was accurate on the city's records and cut wasted digs.",
+  "impact": "On the KDD 2018 paper (arXiv): the model scored an AUROC of nearly 0.92 and a 97% true positive rate for safe versus unsafe pipes. Compared with officials' protocol, it cut unnecessary replacements to 2%, lowering the effective cost per replacement by 10%. A 10 million dollar saving is given as potential, not measured.",
+  "caveats": "The builders' own analysis. The cost comparison is a model-based comparison with the existing protocol, not a measured trial. The city later set the model aside for a year, which is recorded in a later entry.",
+  "in_detail": "A statistical model of pipe material, updated as inspection data arrived, plus rules for choosing homes to inspect by hydrovac and to replace. In early digs, 165 of 171 excavations found lead in the public portion, against 40% expected from city records.",
+  "sources": [
+    {
+      "title": "ActiveRemediation: The Search for Lead Pipes in Flint, Michigan (arXiv)",
+      "url": "https://arxiv.org/abs/1806.10692v1",
+      "kind": "primary"
+    },
+    {
+      "title": "ActiveRemediation full text (ar5iv)",
+      "url": "https://ar5iv.labs.arxiv.org/html/1806.10692",
+      "kind": "primary"
+    }
+  ]
+}

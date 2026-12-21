@@ -1,0 +1,33 @@
+{
+  "id": "2024-01-31-garonne-ml-flood-forecast-preprint",
+  "date": "2024-01-31",
+  "added": "2026-12-21",
+  "title": "Two of three AI models beat the flood service's method for Toulouse forecasts: CERFACS",
+  "project": "cerfacs-garonne-ml-flood-forecast",
+  "category": "weather",
+  "regions": [
+    "France"
+  ],
+  "org_types": [
+    "research institute",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Skill score 0.87 against 0.83; one model scored lower",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "CERFACS with France's national flood forecasting service (SCHAPI) and DREAL Occitanie.",
+  "in_short": "On past flood events, researchers trained AI models to forecast Garonne River flows at Toulouse six hours ahead. Two of the three did slightly better than the empirical method the local flood service uses, and one did slightly worse.",
+  "impact": "On the EGUsphere preprint, for 6-hour forecasts on test events: linear regression and gradient boosting scored about 0.87 on a persistence-based skill score, against 0.83 for the operational Lag and Route model. A neural network scored 0.82. Gradient boosting reached 0.73 to 0.77 at 8 hours, where no operational model exists.",
+  "caveats": "Past data only: 36 flood events over 15 years. Reported by the model builders and the flood service, in a preprint under discussion. Rated mixed because one of the three models did worse than the current method.",
+  "in_detail": "Models were trained on about 40,000 discharge and rainfall data points upstream of Toulouse. The authors found that splitting learning and validation sets by date gave more robust results, and that time-averaged rainfall inputs worked best at longer lead times.",
+  "sources": [
+    {
+      "title": "Real-time flood forecasting with machine learning using scarce rainfall-runoff data (EGUsphere preprint)",
+      "url": "https://egusphere.copernicus.org/preprints/2024/egusphere-2023-2621/",
+      "kind": "primary"
+    }
+  ]
+}

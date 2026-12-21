@@ -1,0 +1,33 @@
+{
+  "id": "2024-10-28-trimet-lyt-red-light-waits",
+  "date": "2024-10-28",
+  "added": "2026-12-21",
+  "title": "AI bus signal priority cut red-light waits 80% on a Portland corridor, vendor says: LYT",
+  "project": "trimet-lyt-signal-priority",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Red-light waiting cut to a fifth, an efficiency gain",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The company LYT, working with TriMet, Portland's transit operator.",
+  "in_short": "On a busy Portland corridor where buses share the road with cars, AI-based signal priority cut the time buses spent waiting at red lights, according to the company that makes it.",
+  "impact": "Per LYT's chief executive, as reported by GovTech: buses in mixed traffic using LYT reduced red-light wait times by 80% over 15 miles, with 60% of that improvement coming from traffic signal optimization alone. The Capitol Highway corridor serves eight bus lines.",
+  "caveats": "The vendor's own figure, with no period, baseline or method given. Part of the gain is credited to signal retiming rather than the AI priority itself. Effects on total travel time and ridership were not reported, and the original date of the result may be earlier.",
+  "in_detail": "LYT uses GPS and artificial intelligence to optimize traffic management systems and signals for priority vehicles such as buses. On the Capitol Highway corridor the signals communicate with the bus to clear traffic ahead of it, in mixed traffic rather than a dedicated lane.",
+  "sources": [
+    {
+      "title": "GPS and AI Technology Help Buses Power Through Traffic (GovTech)",
+      "url": "https://govtech.com/transportation/gps-and-ai-technology-help-buses-power-through-traffic",
+      "kind": "independent"
+    }
+  ]
+}

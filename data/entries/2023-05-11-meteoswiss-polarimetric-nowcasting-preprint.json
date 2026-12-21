@@ -1,0 +1,32 @@
+{
+  "id": "2023-05-11-meteoswiss-polarimetric-nowcasting-preprint",
+  "date": "2023-05-11",
+  "added": "2026-12-21",
+  "title": "Extra radar data improved AI storm nowcasts for rain and lightning: MeteoSwiss",
+  "project": "meteoswiss-polarimetric-nowcasting",
+  "category": "weather",
+  "regions": [
+    "Switzerland"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Compared with the same AI on less data; no figure in summary",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Nathalie Rombeek, Jussi Leinonen and Ulrich Hamann, in a EUMETSAT fellowship hosted at MeteoSwiss, the Swiss weather service.",
+  "in_short": "Swiss weather researchers fed an AI storm-warning model extra radar measurements about the shape and size of raindrops and hail. On past Swiss storms, its short-term forecasts of heavy rain and lightning improved.",
+  "impact": "On the EGUsphere preprint's abstract: adding polarimetric radar variables and radar quality indices improved the accuracy of nowcasts of heavy precipitation and lightning up to 60 minutes ahead, with the largest gain for heavy precipitation. The summary gives no figures.",
+  "caveats": "Tested on past data by the weather service that built it. The comparison is with the same model using only standard radar data, not with forecasters' current tools. The summary does not report a result for hail.",
+  "in_detail": "A convolutional-recurrent neural network nowcasts hail, lightning and heavy rainfall at 5-minute steps from the five C-band radars of the Swiss network. Model runs with and without dual-polarization variables and quality indices were compared.",
+  "sources": [
+    {
+      "title": "Exploiting radar polarimetry for nowcasting thunderstorm hazards using deep learning (EGUsphere preprint)",
+      "url": "https://egusphere.copernicus.org/preprints/2023/egusphere-2023-551/",
+      "kind": "primary"
+    }
+  ]
+}

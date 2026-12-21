@@ -1,0 +1,32 @@
+{
+  "id": "2026-09-24-colorado-medicaid-ai-training-time",
+  "date": "2026-09-24",
+  "added": "2026-12-21",
+  "title": "AI training platform cut new call-centre staff classroom time 40%: Colorado Medicaid",
+  "project": "colorado-medicaid-ai-training",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Training time cut 40%; under three times",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The State of Colorado, reported in the Digital States Survey.",
+  "in_short": "New staff at Colorado's Medicaid help line spent less time in classroom training after the state added a generative AI training platform.",
+  "impact": "On Government Technology's Digital States 2026 report: the platform cut new-hire classroom training time by 40%.",
+  "caveats": "The state's own figure with no baseline or period; whether trainees served callers as well is not reported. It saves staff time, not a measured change for Medicaid members.",
+  "in_detail": "A generative AI platform simulates or supports training for member contact centre staff; the figure compares classroom hours with the earlier programme.",
+  "sources": [
+    {
+      "title": "Digital States Survey 2026 (Government Technology)",
+      "url": "https://www.govtech.com/digitalstates2026",
+      "kind": "independent"
+    }
+  ]
+}

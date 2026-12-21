@@ -1,0 +1,32 @@
+{
+  "id": "2024-07-29-iriomote-invasive-frog-call-detector-preprint",
+  "date": "2024-07-29",
+  "added": "2026-12-21",
+  "title": "Sound AI detected invasive frog calls near-perfectly in the wild: Kyoto University",
+  "project": "iriomote-invasive-frog-detector",
+  "category": "nature",
+  "regions": [
+    "Japan"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Precision and recall with no comparison method",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at Kyoto University.",
+  "in_short": "To catch invasive frogs and toads before they settle on a protected Japanese island, researchers trained a sound-recognition AI on calls from a nearby island where they are common. It found the calls reliably in wild recordings, though it missed more calls played back on the protected island.",
+  "impact": "On the bioRxiv preprint: precision and recall on wild sounds were both 0.987 for the Southeast Asian treefrog and 1 for the cane toad. On calls played back on Iriomote, recall fell to 0.629 and 0.906, with precision of 1 for both.",
+  "caveats": "Tested by its developers on recordings, not yet used to catch new arrivals. The aliens have been eradicated from Iriomote, so the field test used playback rather than real frogs. No comparison with human listening or other surveys.",
+  "in_detail": "A custom BirdNET classifier was trained on recordings from Ishigaki Island, 30 km away, where both species are established, plus native frog calls from Iriomote. Playback survey nights were still identifiable from detection counts despite lower recall.",
+  "sources": [
+    {
+      "title": "Deep learning-based detector of invasive alien frogs on an island at invasion front (bioRxiv)",
+      "url": "https://www.biorxiv.org/content/10.1101/2024.07.27.605431v1",
+      "kind": "primary"
+    }
+  ]
+}

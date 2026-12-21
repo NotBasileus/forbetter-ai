@@ -1,0 +1,38 @@
+{
+  "id": "2024-11-19-turkey-quake-causal-bayesian-damage-maps",
+  "date": "2024-11-19",
+  "added": "2026-12-21",
+  "title": "Satellite AI building damage maps for the 2023 Turkey quake scored AUC up to 0.99: USGS",
+  "project": "usgs-causal-bayesian-damage-mapping",
+  "category": "safety",
+  "regions": [
+    "Turkey"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy against ground reports; no comparison with other methods",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at Johns Hopkins University and the US Geological Survey, with co-authors at other institutions.",
+  "in_short": "Researchers built building-by-building damage maps for five Turkish provinces after the February 2023 earthquakes from satellite radar. Checked against early official damage reports, the maps sorted damaged from undamaged buildings with high accuracy.",
+  "impact": "On the Earthquake Spectra paper's abstract: against preliminary ground-truth data from civil authorities, area under the curve scores ranged from 0.9588 to 0.9931 across damage categories and regions, reaching 0.9931 for collapsed buildings in Hatay and Osmaniye. Classification accuracy was above 95% in every category.",
+  "caveats": "Tested after the event on one earthquake, against preliminary official data. The paper does not compare its maps with other rapid methods or say whether responders used them. The result may have appeared earlier than the journal's online date.",
+  "in_detail": "A variational causal Bayesian network combines radar change detection at about 30 metre resolution with ground failure models and building footprints. It jointly estimates landslides, liquefaction and building damage and attributes damage to each cause. Buildings were sorted into five damage levels, from none to collapse.",
+  "sources": [
+    {
+      "title": "Rapid building damage estimates from the M7.8 Turkey earthquake sequence (Earthquake Spectra)",
+      "url": "https://journals.sagepub.com/doi/10.1177/87552930241290501",
+      "kind": "primary"
+    },
+    {
+      "title": "USGS publication record",
+      "url": "https://www.usgs.gov/publications/rapid-building-damage-estimates-m78-turkey-earthquake-sequence-causality-informed",
+      "kind": "primary"
+    }
+  ]
+}

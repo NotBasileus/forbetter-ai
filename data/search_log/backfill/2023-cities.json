@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2023-cities-1",
@@ -527,6 +527,52 @@
     "bf-2023-cities-12"
    ],
    "category": "cities"
+  },
+  {
+   "title": "San Jose LYT transit signal priority 2023 two-route pilot",
+   "url": "https://lyt.ai/blog/lyts-transit-signal-prioritization-technology-reduced-red-light-wait-time-by-50-along-new-san-jose-routes-66-expands-transit-prioritization-to-include-rapid",
+   "date": "2023-06-12",
+   "category": "cities",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2023-06-12-san-jose-lyt-two-route-pilot",
+   "reason": "Halved red-light waits is under 3x efficiency: minor. Later 2026 San Jose reports (20% faster buses, Route Fifty/Smart Cities Dive) not checked here. Written up the same night by the nightly run; that entry kept."
+  },
+  {
+   "title": "arXiv 2312.02375",
+   "url": "https://arxiv.org/abs/2312.02375v1",
+   "date": "2023-12-04",
+   "category": "cities",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2023-12-04-citytft-urban-building-energy",
+   "reason": "Accuracy on simulated data with no baseline: minor, none."
+  },
+  {
+   "title": "How one city is cutting down speeding in its municipal fleet (Route Fifty)",
+   "url": "https://www.route-fifty.com/infrastructure/2023/01/tech-keeps-citys-fleet-vehicles-within-speed-limits/381989/",
+   "date": "2023-01-19",
+   "category": "cities",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "AI part not stated: intelligent speed assistance sets limits from maps; no AI role named."
+  },
+  {
+   "title": "Automated pothole detection (Boston Analytics Team)",
+   "url": "https://boston.gov/departments/analytics-team/automated-pothole-detection-0",
+   "date": "2023-01-01",
+   "category": "cities",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "AI part not stated (vehicle suspension data) and no figures"
   }
  ]
 }

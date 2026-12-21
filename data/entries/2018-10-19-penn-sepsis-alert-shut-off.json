@@ -1,0 +1,32 @@
+{
+  "id": "2018-10-19-penn-sepsis-alert-shut-off",
+  "date": "2018-10-19",
+  "added": "2026-12-21",
+  "title": "Hospital shut off its AI sepsis alert after no gain in care: Penn Medicine",
+  "project": "penn-sepsis-early-warning",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "One hospital's alert ended; no figures in the report",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "setback",
+  "who": "The Hospital of the University of Pennsylvania, as described to IEEE Spectrum.",
+  "in_short": "One of the first AI sepsis alerts used on hospital wards was switched off for good after a year. The hospital said it did not improve care or patient outcomes, partly because staff already knew about most flagged patients.",
+  "impact": "Per IEEE Spectrum, the system launched in early 2016 and was shut off in 2017. Penn's Craig Umscheid said it did not improve quality of care or outcomes, in part because it flagged probable sepsis patients staff were already watching.",
+  "caveats": "An account by the hospital's own clinician in a news feature, without figures; the measured results appeared in a 2019 paper, recorded separately.",
+  "in_detail": "The alert used electronic health record data to predict severe sepsis and septic shock in non-ICU patients.",
+  "sources": [
+    {
+      "title": "Hospitals Roll Out AI Systems to Keep Patients From Dying of Sepsis (IEEE Spectrum)",
+      "url": "https://spectrum.ieee.org/hospitals-roll-out-ai-systems-to-keep-patients-from-dying-of-sepsis",
+      "kind": "independent"
+    }
+  ]
+}

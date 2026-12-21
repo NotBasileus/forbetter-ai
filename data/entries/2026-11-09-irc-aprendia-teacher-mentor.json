@@ -1,0 +1,35 @@
+{
+  "id": "2026-11-09-irc-aprendia-teacher-mentor",
+  "date": "2026-11-09",
+  "added": "2026-12-21",
+  "title": "WhatsApp AI mentor reaches over 6,500 teachers in Nigeria: IRC aprendIA",
+  "project": "irc-aprendia",
+  "category": "education",
+  "regions": [
+    "Nigeria",
+    "Ecuador",
+    "Democratic Republic of the Congo",
+    "Niger"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use count only; no learning outcome measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The International Rescue Committee, with Nigeria's Ministry of Education.",
+  "in_short": "An AI teaching mentor that works over WhatsApp is now used by thousands of teachers in Nigeria, the aid group running it reports. Whether it improves teaching or learning has not been reported.",
+  "impact": "On the IRC's November 9, 2026 article: aprendIA is live with over 6,500 teachers in Nigeria and is also used in Ecuador, the Democratic Republic of the Congo and Niger. The IRC expects a national scale-up in 2027 that could reach 135,000 teachers a year; that is a projection.",
+  "caveats": "The IRC's own use count; no measure of teaching quality or children's learning is given. The launch date is not stated, so use may have been reported earlier.",
+  "in_detail": "The mentor gives teachers in crisis-affected areas coaching and lesson support through a chat app. The figure is a count of teachers using it, with no comparison group.",
+  "sources": [
+    {
+      "title": "How the IRC is using AI to reach more people in crisis (International Rescue Committee)",
+      "url": "https://www.rescue.org/article/how-irc-using-ai-reach-more-people-crisis",
+      "kind": "primary"
+    }
+  ]
+}

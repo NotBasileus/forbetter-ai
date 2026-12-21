@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-17-qxr-emergency-xray-peer-review",
+  "date": "2026-12-17",
+  "added": "2026-12-21",
+  "title": "AI second look at emergency chest X-rays led to 55 confirmed nodules: four hospitals",
+  "project": "uh-qxr-ln-lung-nodules",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Counts of nodules found after AI flags; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-12-17-uh-qxr-missed-nodules-retrospective",
+  "who": "Four US hospitals using Qure.ai's qXR software.",
+  "in_short": "An AI second look at more than 26,000 emergency department chest X-rays sent a small share for expert review, and the CT scans that followed confirmed dozens of lung nodules, including three early cancers.",
+  "impact": "On Imaging Technology News's report: qXR sent 847 of 26,362 consecutive emergency chest X-rays (3.2%) for expert review. Of 80 AI-flagged suspected nodules followed up with CT, 55 were confirmed, and three stage I lung cancers were diagnosed after an AI flag.",
+  "caveats": "Vendor-announced results presented at RSNA 2026, day not given; the hospitals are not named. There is no comparison with how many nodules would have been found without the AI, and the outcome of the remaining flags is not reported.",
+  "in_detail": "A retrospective multicenter review of consecutive emergency department radiographs in which qXR flags triggered expert peer review and CT follow-up. The counts are things found because of the AI, with no control period.",
+  "sources": [
+    {
+      "title": "Clinical studies show AI helps find missed lung nodules, early-stage lung cancers on routine chest X-rays (Imaging Technology News)",
+      "url": "https://www.itnonline.com/content/clinical-studies-show-ai-helps-find-missed-lung-nodules-early-stage-lung-cancers-routine",
+      "kind": "independent"
+    }
+  ]
+}

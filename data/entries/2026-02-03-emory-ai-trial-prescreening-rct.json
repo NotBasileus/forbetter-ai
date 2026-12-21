@@ -1,0 +1,38 @@
+{
+  "id": "2026-02-03-emory-ai-trial-prescreening-rct",
+  "date": "2026-02-03",
+  "added": "2026-12-21",
+  "title": "AI help made trial screening more accurate but not faster: Emory randomized test",
+  "project": "emory-ai-trial-prescreening",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Accuracy 76.5% against 71.1%; time unchanged",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Emory University's Winship Cancer Institute, in Nature Communications.",
+  "in_short": "Research staff checking cancer patients' records for clinical trial eligibility were a little more accurate with an AI language model's help, but the AI did not save them any time.",
+  "impact": "On the Nature Communications paper (355 patients with lung or colorectal cancer): chart-level accuracy was 76.5% with AI help against 71.1% for staff alone, meeting both non-inferiority and superiority. Average review time was unchanged, 37.4 against 37.8 minutes per chart.",
+  "caveats": "A randomized test on past records, not live screening; accuracy gains were modest and some criteria suffered from staff over-relying on the AI. More patients offered trials is a projection, not measured.",
+  "in_detail": "A randomized non-inferiority trial compared trained research staff alone with staff using a pre-trained neurosymbolic language model to abstract eligibility criteria from longitudinal charts. Gains were largest for biomarker, staging and response criteria.",
+  "sources": [
+    {
+      "title": "Human-AI teaming to improve accuracy and efficiency of eligibility criteria prescreening for oncology trials (Nature Communications)",
+      "url": "https://www.nature.com/articles/s41467-026-68873-8",
+      "kind": "primary"
+    },
+    {
+      "title": "Study shows AI can help identify more patients for cancer clinical trials (Winship Cancer Institute)",
+      "url": "https://winshipcancer.emory.edu/newsroom/articles/2026/study-shows-ai-can-help-identify-more-patients-for-cancer-clinical-trials.php",
+      "kind": "primary"
+    }
+  ]
+}

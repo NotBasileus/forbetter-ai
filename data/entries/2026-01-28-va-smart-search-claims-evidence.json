@@ -1,0 +1,43 @@
+{
+  "id": "2026-01-28-va-smart-search-claims-evidence",
+  "date": "2026-01-28",
+  "added": "2026-12-21",
+  "title": "AI search narrowed veterans' claim folders to about 10 pages: VA Smart Search",
+  "project": "va-smart-search-claims",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Speed gain stated by the vendor without a method",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The US Department of Veterans Affairs, with Booz Allen Hamilton.",
+  "in_short": "VA staff handling veterans' benefit claims use a tool built on machine-read documents to jump to the evidence they need. The vendor says it cuts each claim folder of over a thousand pages down to about ten.",
+  "impact": "On Booz Allen's case study and MeriTalk's report of it: a claim folder averages about 100 documents and 1,300 pages; Smart Search narrows this to about 10 pages, and reviewers find the right evidence roughly nine times faster. Booz Allen's blog puts the gain at up to nine times. The pipeline has extracted text from more than a billion documents.",
+  "caveats": "All figures come from the vendor; no method, period or outside check is given, and one page states the speed gain only as an upper bound. The AI's share of the VA's wider claims backlog fall is not separated. Accuracy of what the search misses was not reported. The case study page has since been taken down; the date is the vendor blog's.",
+  "in_detail": "Optical character recognition and machine learning, via Amazon Textract, turn scanned and handwritten claim documents into searchable text, and Smart Search lets staff filter by content. The case study also describes pre-filling toxic exposure memos, which take 60 to 90 minutes by hand, with about half the required questions answered automatically.",
+  "sources": [
+    {
+      "title": "Scaling intelligent document processing at the VA (Booz Allen)",
+      "url": "https://www.boozallen.com/markets/civil-government/scaling-intelligent-document-processing-at-the-va.html",
+      "kind": "primary"
+    },
+    {
+      "title": "3 AI solutions rapidly processing veterans' claims (Booz Allen)",
+      "url": "https://www.boozallen.com/insights/fast-tracking-results/3-ai-solutions-rapidly-processing-veterans-claims.html",
+      "kind": "primary"
+    },
+    {
+      "title": "How the VA leveraged AI to accelerate claims processing (MeriTalk)",
+      "url": "https://www.meritalk.com/articles/how-the-va-leveraged-ai-to-accelerate-claims-processing/",
+      "kind": "independent"
+    }
+  ]
+}

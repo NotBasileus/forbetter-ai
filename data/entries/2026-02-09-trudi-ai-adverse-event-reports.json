@@ -1,0 +1,32 @@
+{
+  "id": "2026-02-09-trudi-ai-adverse-event-reports",
+  "date": "2026-02-09",
+  "added": "2026-12-21",
+  "title": "Malfunction reports rose after AI was added to sinus surgery system: Reuters on TruDi",
+  "project": "trudi-navigation-ai",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Unconfirmed reports for one device; causes not established",
+  "evidence": "independent",
+  "method": "before-after",
+  "outcome": "setback",
+  "who": "A Reuters investigation of FDA reports on the TruDi Navigation System, sold by Acclarent, now part of Integra LifeSciences.",
+  "in_short": "After machine learning was added to a sinus surgery navigation system in 2021, reports to US regulators of malfunctions and injuries rose sharply, a Reuters investigation found. The maker says the reports do not show the AI caused harm.",
+  "impact": "On Reuters' February 9, 2026 report (via TimesLIVE): before AI there were about 7 unconfirmed malfunction reports and 1 injury report; since 2021 there have been at least 100 malfunctions and adverse events, and at least 10 people were injured between late 2021 and November 2025, mostly from wrong instrument location.",
+  "caveats": "FDA reports are unconfirmed and incomplete and do not establish cause; Integra says there is no credible evidence of a causal link. Use of the device may also have changed over the period. Two lawsuits are pending.",
+  "in_detail": "Reuters compared adverse-event and malfunction reports filed with the FDA before and after the AI software was added. Reported harms include a cerebrospinal fluid leak, a punctured skull base and two strokes from carotid injury.",
+  "sources": [
+    {
+      "title": "As AI enters the operating room, reports arise of botched surgeries and misidentified body parts (Reuters, via TimesLIVE)",
+      "url": "https://www.timeslive.co.za/news/2026-02-09-as-ai-enters-the-operating-room-reports-arise-of-botched-surgeries-and-misidentified-body-parts/",
+      "kind": "independent"
+    }
+  ]
+}

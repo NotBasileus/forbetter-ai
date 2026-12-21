@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks; then light-month extra pass (Feb and May 2024) and carried-over leads, 2026-12-20",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks; then light-month extra pass (Feb and May 2024) and carried-over leads, 2026-12-20; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2024-health-1",
@@ -322,6 +322,77 @@
     "bf-2024-health-15"
    ],
    "category": "health"
+  },
+  {
+   "title": "Physicians give AI scribes a thumbs up (Contemporary Pediatrics)",
+   "url": "https://www.contemporarypediatrics.com/view/physicians-give-ai-scribes-a-thumbs-up",
+   "date": "2024-12-05",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2024-12-05-stanford-dax-copilot-pilot",
+   "reason": "Re-reports Shah et al. JAMIA 2025 Stanford DAX Copilot pilot, already on site"
+  },
+  {
+   "title": "AI-based tool boosting incidental tuberculosis findings in India (Business Standard)",
+   "url": "https://www.business-standard.com/india-news/ai-based-tool-boosting-incidental-tuberculosis-findings-in-india-124030300292_1.html",
+   "date": "2024-03-05",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-03-05-qure-qxr-mumbai-incidental-tb",
+   "reason": "Mumbai MCGM qXR result; 12% notification rise on previous years rated moderate (before-after, self-reported); page shows last updated Mar 5, 2024"
+  },
+  {
+   "title": "STV-C8 RNA transporters: the original Research Square preprint (rs-5123765)",
+   "url": "https://www.researchsquare.com/article/rs-5123765/v1",
+   "date": "2024-10-14",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-10-14-stv-c8-rna-transporters-preprint",
+   "reason": "Preprint summary opened in browser (posted 14 Oct 2024). Minor to match the Nature entry. The Nature entry 2026-09-02-stv-c8-rna-transporters still has empty updates and should point to this one; not edited (not mine)"
+  },
+  {
+   "title": "PMC10993141",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10993141/",
+   "date": "2024-03-20",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Narrative review counting published studies; no new result for patients."
+  },
+  {
+   "title": "CMAJ E1027 article",
+   "url": "https://www.cmaj.ca/content/196/30/E1027",
+   "date": "2024-09-16",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2024-09-16-chartwatch-unanticipated-deaths",
+   "reason": "CMAJ 196(30):E1027 is the CHARTwatch study (cmaj.240132); CMAJ blocked by bot check, identified via search and on-site entry"
+  },
+  {
+   "title": "Harnessing artificial intelligence for health (UNDP)",
+   "url": "https://www.undp.org/stories/harnessing-artificial-intelligence-health",
+   "date": "2024-03-25",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-03-25-undp-ai-xray-tb-tajikistan",
+   "reason": "use and case-finding counts, method none, minor; AI share not separated from portable X-ray"
   }
  ]
 }

@@ -1,0 +1,6 @@
+{
+  "id": "mit-clef-eeg-model",
+  "name": "CLEF EEG foundation model",
+  "description": "An MIT and Mass General Brigham AI model trained on routine clinical EEG recordings to detect diseases and drug effects.",
+  "status": "active"
+}

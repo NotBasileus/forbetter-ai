@@ -1,0 +1,43 @@
+{
+  "id": "2026-08-07-ai-crop-protection-advice-bias",
+  "date": "2026-08-07",
+  "added": "2026-12-21",
+  "title": "Farm AI chatbots mostly gave sound pest advice but some pushed insecticides: study",
+  "project": "ai-farm-advisory-chatbots",
+  "category": "food-water",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "intergovernmental"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No figures or comparison given; mixed quality advice",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Kris Wyckhuys and colleagues, with funding from the Food and Agriculture Organization (FAO), in the Journal of Environmental Management.",
+  "in_short": "Researchers tested five AI advice tools used by farmers on 20 crop and pest problems. Most suggested sound preventive steps, but some recommended broad insecticides without good evidence, which could harm farms and nature.",
+  "impact": "On FAO's summary of the paper: five systems (ChatGPT, DeepSeek, NormAI, KissanAI and VirtualAgronomist) were asked about 20 crop-pest systems from five locations, between September and November 2025. Most advice followed integrated pest management. NormAI ranked chemical control higher. The authors flagged potentially harmful advice, including broad-spectrum insecticides for prevention without adequate evidence.",
+  "caveats": "No counts or rates of harmful advice were available on the pages opened; the journal page was blocked. The authors call the findings exploratory. Prompts were set by researchers, not farmers, and no effect on farm decisions was measured. Dated to the article's DOI registration (August 7, 2026); it may have appeared online slightly earlier.",
+  "in_detail": "A short communication comparing advice from general and agriculture-specific large language model tools against agroecological and integrated pest management principles. Structured prompts were submitted from several regions to capture location effects. The study reports qualitative patterns in which control options each system ranked first.",
+  "sources": [
+    {
+      "title": "Generative AI may bias crop protection advice away from agroecological approaches (Journal of Environmental Management)",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0301479726021298",
+      "kind": "primary"
+    },
+    {
+      "title": "Generative AI may bias crop protection advice away from agroecological approaches (FAO Agroecology Knowledge Hub)",
+      "url": "https://www.fao.org/agroecology/new-knowledge-module/germinate/detail/1681631/en",
+      "kind": "primary"
+    },
+    {
+      "title": "How AI assistants help farmers effectively manage their fields (CropLife)",
+      "url": "https://www.croplife.com/smart-tech/how-ai-assistants-help-farmers-effectively-manage-their-fields/",
+      "kind": "independent"
+    }
+  ]
+}

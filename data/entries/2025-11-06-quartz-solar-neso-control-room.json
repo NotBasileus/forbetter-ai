@@ -1,0 +1,39 @@
+{
+  "id": "2025-11-06-quartz-solar-neso-control-room",
+  "date": "2025-11-06",
+  "added": "2026-12-21",
+  "title": "AI solar forecast moved into Britain's grid control room: Open Climate Fix",
+  "project": "neso-ocf-solar-nowcasting",
+  "category": "energy",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "nonprofit",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "2.8 times more accurate within-day; an efficiency gain under three times",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "updates": "2024-07-19-neso-solar-nowcasting-error",
+  "who": "Open Climate Fix, a nonprofit, with Great Britain's National Energy System Operator (NESO).",
+  "in_short": "Britain's grid operator now uses an AI solar forecast in its control room every day. Its builder says it is much more accurate within the day than the tools used before.",
+  "impact": "Per Open Climate Fix, Quartz Solar is fully integrated into NESO operations, halved large errors and is 2.8 times more accurate within the day than NESO's previous solar forecasting tools. It estimates this avoids at least 30 million pounds a year in imbalance costs, an estimate rather than a measured saving.",
+  "caveats": "The builder's own figures; it does not say how accuracy was measured or over what period. Cost and carbon savings are modelled estimates. The step from pilot to routine use is the change recorded here.",
+  "in_detail": "The model combines satellite imagery in 12 spectral channels, ECMWF and Met Office weather data and PV Live generation data, updating every 15 minutes and giving probabilistic national and regional forecasts up to 36 hours ahead, per pv magazine.",
+  "sources": [
+    {
+      "title": "National Energy System Operator adopts AI solar forecasting (Open Climate Fix)",
+      "url": "https://www.openclimatefix.org/insights/neso-adopts-ai-solar-forecasting-control-room",
+      "kind": "primary"
+    },
+    {
+      "title": "AI powered solar forecasting helps UK grid operator reduce balancing costs (pv magazine)",
+      "url": "https://www.pv-magazine.com/2025/11/07/ai-powered-solar-forecasting-helps-uk-grid-operator-reduce-balancing-costs/",
+      "kind": "independent"
+    }
+  ]
+}

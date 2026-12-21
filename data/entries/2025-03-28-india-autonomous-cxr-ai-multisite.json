@@ -1,0 +1,32 @@
+{
+  "id": "2025-03-28-india-autonomous-cxr-ai-multisite",
+  "date": "2025-03-28",
+  "added": "2026-12-21",
+  "title": "Chest X-ray AI read 150,000 scans across 17 Indian health systems: preprint",
+  "project": "india-autonomous-cxr-ai-multisite",
+  "category": "health",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "No usable comparison; accuracy and use counts only",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The system's developers, in an arXiv preprint.",
+  "in_short": "An AI system that reads chest X-rays for 75 findings was used in 17 Indian healthcare systems, processing about 2,000 X-rays a day, with high accuracy at telling normal from abnormal scans in its developers' tests.",
+  "impact": "On the arXiv preprint: the system reached up to 98% precision and over 95% recall across findings, and 99.8% precision, 99.6% recall and 99.9% negative predictive value for normal versus abnormal. It processed over 150,000 scans in deployment, averaging 2,000 a day.",
+  "caveats": "The developers' own figures; no comparison with radiologists is given in the summary. The preprint says reporting times fell and accuracy improved but gives no figures for these.",
+  "in_detail": "The model was trained on over 5 million X-rays from Indian health systems and combines vision transformer, detection and segmentation models, with subgroup analyses by age, sex and equipment. Deployment covered diagnostic centres and large and government hospitals.",
+  "sources": [
+    {
+      "title": "Autonomous AI for Multi-Pathology Detection in Chest X-Rays: A Multi-Site Study in the Indian Healthcare System (arXiv)",
+      "url": "https://arxiv.org/abs/2504.00022",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2024-09-10-japan-municipal-daycare-chatbot",
+  "date": "2024-09-10",
+  "added": "2026-12-21",
+  "title": "City daycare chatbot found useful by half its testers but often lacked answers: CyberAgent",
+  "project": "cyberagent-municipal-daycare-chatbot",
+  "category": "public-services",
+  "regions": [
+    "Japan"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Small user test; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Researchers at CyberAgent and Keio University, in a Cochrane Global Evidence Summit abstract.",
+  "in_short": "A prototype AI chatbot answered visitors' questions about daycare applications at a Japanese city office. More than half of 25 testers found it useful, but tests against staff answers showed it often could not answer accurately.",
+  "impact": "On the conference abstract: of 25 municipal office visitors who tried it, more than half found the chatbot useful; only about a quarter had known AI chatbots beforehand. Testing against questions and answers collected from municipal staff showed limited accuracy, mainly because the city's public documents lacked the information.",
+  "caveats": "A conference poster with 25 testers and no accuracy figure. The developer ran the test. Dated to the first day of the summit (September 10, 2024); the abstract may have been posted earlier.",
+  "in_detail": "A retrieval-based prototype limited to the city website's documents on daycare application and admission, evaluated by visitor ratings and by an objective test set drawn from interviews with municipal employees.",
+  "sources": [
+    {
+      "title": "Can a generative AI chatbot answer citizens' questions on behalf of municipal employees? (Cochrane Colloquium Abstracts)",
+      "url": "https://abstracts.cochrane.org/2024-prague-global-evidence-summit/can-generative-ai-chatbot-answer-citizens-questions-behalf",
+      "kind": "primary"
+    },
+    {
+      "title": "Global Evidence Summit 10-13 September 2024 (Cochrane Sweden)",
+      "url": "https://sweden.cochrane.org/news/global-evidence-summit-10-13-september-2024",
+      "kind": "primary"
+    }
+  ]
+}

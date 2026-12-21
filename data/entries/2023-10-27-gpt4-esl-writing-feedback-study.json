@@ -1,0 +1,32 @@
+{
+  "id": "2023-10-27-gpt4-esl-writing-feedback-study",
+  "date": "2023-10-27",
+  "added": "2026-12-21",
+  "title": "GPT-4 essay feedback matched human tutors' for English learners: university study",
+  "project": "gpt4-esl-writing-feedback-study",
+  "category": "education",
+  "regions": [
+    "Not stated"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No difference from human tutor feedback; holding steady",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Juan Escalante, Austin Pack and Alex Barrett, in the International Journal of Educational Technology in Higher Education.",
+  "in_short": "University students learning English who got essay feedback from ChatGPT improved their writing as much as those who got feedback from a human tutor. In a second group, students were split almost evenly on which feedback they preferred.",
+  "impact": "On the journal article's abstract (via Crossref): in a six-week quasi-experiment with 48 university learners of English, the group given GPT-4 feedback showed no difference in learning outcomes from the group given human tutor feedback. Of 43 other learners who received both, preference was split nearly evenly.",
+  "caveats": "Small samples, not randomized, in one university program. No difference in outcomes is not proof of equivalence. Effects on cost or tutor time were not measured. The country of the study is not given in the abstract.",
+  "in_detail": "Study 1 used a repeated-measures quasi-experimental design comparing GPT-4 and human tutor feedback on essays over six weeks. Study 2 surveyed a separate group who received both kinds of feedback about which they preferred and why.",
+  "sources": [
+    {
+      "title": "AI-generated feedback on writing: insights into efficacy and ENL student preference (International Journal of Educational Technology in Higher Education)",
+      "url": "https://link.springer.com/article/10.1186/s41239-023-00425-2",
+      "kind": "primary"
+    }
+  ]
+}

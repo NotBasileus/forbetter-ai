@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2026-public-services-1",
@@ -333,6 +333,243 @@
    "outcome": "lead",
    "reason": "Independent test of chatbots on 22,000 public-service prompts; coverage gives no error rates. Open the ODI report for figures; likely a setback.",
    "category": "public-services"
+  },
+  {
+   "title": "How the IRC is using AI: Follow the Forecasts anticipatory cash, nearly 100,000 people in six responses",
+   "url": "https://www.rescue.org/article/how-irc-using-ai-reach-more-people-crisis",
+   "date": "2026-11-09",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "AI's part not stated (forecasting and vulnerability mapping, not described as AI); 'up to four times faster' is a best case"
+  },
+  {
+   "title": "Digital States 2026: Mississippi generative AI virtual assistant cut unemployment application processing time over 40%",
+   "url": "https://www.govtech.com/digitalstates2026",
+   "date": "2026-09-24",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-24-mississippi-ai-unemployment-processing"
+  },
+  {
+   "title": "Digital States 2026: Colorado generative AI agent in the unemployment call center cut wait times 50% over six months",
+   "url": "https://www.govtech.com/digitalstates2026",
+   "date": "2026-09-24",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-24-colorado-ai-agent-unemployment-waits"
+  },
+  {
+   "title": "Digital States 2026: Colorado generative AI training platform cut Medicaid contact-center new-hire classroom time 40%",
+   "url": "https://www.govtech.com/digitalstates2026",
+   "date": "2026-09-24",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-24-colorado-medicaid-ai-training-time"
+  },
+  {
+   "title": "Digital States 2026: Michigan DHHS AI document processing eliminates 250+ hours of manual work a week",
+   "url": "https://www.govtech.com/digitalstates2026",
+   "date": "2026-09-24",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-24-michigan-dhhs-ai-document-hours"
+  },
+  {
+   "title": "Digital States 2026: Michigan State Police firearms records OCR app eliminated 100,000+ manual reviews",
+   "url": "https://www.govtech.com/digitalstates2026",
+   "date": "2026-09-24",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Described only as an optical character recognition app; no AI role beyond plain OCR is stated"
+  },
+  {
+   "title": "Digital States 2026: Arizona Gemini for Workspace pilot, 93% positive feedback",
+   "url": "https://www.govtech.com/digitalstates2026",
+   "date": "2026-09-24",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Staff satisfaction share only; the 2.5 hours a week is a 'could' estimate"
+  },
+  {
+   "title": "Digital States 2026: Oregon AI tool for Medicaid and SNAP eligibility workers answered 300,000 questions in its first six months",
+   "url": "https://www.govtech.com/digitalstates2026",
+   "date": "2026-09-24",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-24-oregon-eligibility-ai-questions"
+  },
+  {
+   "title": "Digital States 2026: Hawaii DOT AI drafted 160+ legislative testimonies in a few months",
+   "url": "https://www.govtech.com/digitalstates2026",
+   "date": "2026-09-24",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-24-hawaii-dot-ai-testimony"
+  },
+  {
+   "title": "FedTech: VA GPT internal assistant, 95,000+ users report saving 2 to 3 hours a week",
+   "url": "https://fedtechmagazine.com/article/2026/05/amid-historic-staffing-lows-ai-augments-federal-workers",
+   "date": "2026-05-28",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-05-28-va-gpt-staff-time-saved"
+  },
+  {
+   "title": "FedTech: CMS AI fraud models return $14 per $1 in FY2024, nearly $2 billion saved in the fraud war room's first year",
+   "url": "https://fedtechmagazine.com/article/2026/05/amid-historic-staffing-lows-ai-augments-federal-workers",
+   "date": "2026-05-28",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "AI's share of CMS's program-wide fraud returns not separated; figures from a talk at a vendor summit with no method"
+  },
+  {
+   "title": "Ask Indiana chatbot feedback analysis",
+   "url": "https://www.in.gov/digital-state-survey/files/ask-indiana-feedback-analysis.pdf",
+   "date": "2026-05-28",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-05-28-ask-indiana-user-feedback",
+   "reason": "Users feedback 46% negative vs 41% positive: mixed Written up the same night by the nightly run; that entry kept."
+  },
+  {
+   "title": "Norfolk AI handles over 40% of non-emergency calls",
+   "url": "https://www.whro.org/local-government/2026-10-09/261009-npdaicalls-saunders",
+   "date": "2026-10-09",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-10-09-norfolk-e911-ai-non-emergency-calls",
+   "reason": "remio.ai lead source looks machine-written; used WHRO. Its figure is about a third fewer non-emergency calls for staff, not over 40% Written up the same night by the nightly run; that entry kept."
+  },
+  {
+   "title": "Meet Oak Parker: how one community is using AI (Granicus)",
+   "url": "https://granicus.com/blog/meet-oak-parker-how-one-community-is-using-ai-to-better-serve-its-residents/",
+   "date": "2026-07-14",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-08-14-oak-parker-early-use",
+   "reason": "Vendor blog with usage shares only: method none, minor (dated from page datePublished). Written up the same night by the nightly run; that entry kept."
+  },
+  {
+   "title": "Justice Transcribe (UK Ministry of Justice AI unit)",
+   "url": "https://www.gov.uk/government/publications/justice-transcribe/justice-transcribe-data-7-october-2025-to-14-september-2026",
+   "date": "2026-09-16",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-16-justice-transcribe-1-6-million-meetings",
+   "reason": "Use count only; the 10-minute saving is an assumption, left out. Dated to the release whose figures are used; earlier releases from 2026-02-24 not read."
+  },
+  {
+   "title": "Justice Transcribe in the courts",
+   "url": "https://www.nao.org.uk/insights/productivity-improvement-the-justice-transcribe-ai-enabled-transcription-tool/",
+   "date": "2026-10-14",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-10-14-justice-transcribe-nao-case-study",
+   "reason": "Lead page gives only use counts; NAO case study carries the pilot survey figures. Rated moderate on officers' reported 73% write-up cut, self-reported because NAO did not verify."
+  },
+  {
+   "title": "AI-driven eFax fix reduces administrative work (VA News)",
+   "url": "https://news.va.gov/146452/ai-tool-va-process-community-care-faster/",
+   "date": "2026-04-29",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-04-29-va-aieff-efax-processing-time",
+   "reason": "31% cut is under three times, so minor efficiency"
+  },
+  {
+   "title": "Scaling intelligent document processing at the VA (Booz Allen)",
+   "url": "https://www.boozallen.com/markets/civil-government/scaling-intelligent-document-processing-at-the-va.html",
+   "date": "2026-01-28",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-01-28-va-smart-search-claims-evidence",
+   "reason": "undated vendor page (now 404); dated by the Jan 28 2026 Booz Allen blog cited by MeriTalk; nine-times gain stated as up to on one page, so rated minor"
+  },
+  {
+   "title": "How Moncton is using AI for bilingual communications (Bloomberg Cities)",
+   "url": "https://bloombergcities.jhu.edu/program/city-data-alliance/impact-stories/moncton",
+   "date": "",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Missouri Department of Social Services: improving benefits access for residents (Google Cloud case study)",
+   "url": "https://cloud.google.com/customers/missouridepartmentofsocialservices",
+   "date": "",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "ETIP SNET/ISGAN paper: KEPCO smart-meter AI for checks on people living alone (section 4.8)",
+   "url": "https://etipsnet-platform.eu/wp-content/uploads/2026/12/ETIP-SNET-ISGAN-Paper-on-AI-Applications-in-Smart-Grids.pdf",
+   "date": "2026-11-01",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-11-01-kepco-smart-meter-welfare-checks",
+   "reason": "Report dated only November 2026; dated to the 1st"
   }
  ]
 }

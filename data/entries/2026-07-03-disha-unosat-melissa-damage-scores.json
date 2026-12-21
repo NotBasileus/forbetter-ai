@@ -1,0 +1,40 @@
+{
+  "id": "2026-07-03-disha-unosat-melissa-damage-scores",
+  "date": "2026-07-03",
+  "added": "2026-12-21",
+  "title": "AI damage maps now in routine UN use, scoring 385,000 buildings after Melissa: DISHA",
+  "project": "skai-unosat-damage-assessment",
+  "category": "weather",
+  "regions": [
+    "Jamaica",
+    "Global"
+  ],
+  "org_types": [
+    "intergovernmental",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Move into routine use; matched manual maps closely",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2024-10-17-skai-unosat-damage-assessment-tests",
+  "who": "UN Global Pulse's DISHA initiative and the UN Satellite Centre (UNOSAT), using Google Research models.",
+  "in_short": "The AI damage mapping tool tested earlier with the UN Satellite Centre moved into routine use in late 2025. After Hurricane Melissa it gave first damage scores for over 385,000 buildings in Jamaica, closely matching maps made by hand.",
+  "impact": "On DISHA's page: the tool has been used in 11 activations across 9 countries since entering operational use in late 2025. For Hurricane Melissa it covered 3,776 square kilometres and scored over 385,000 buildings. Its assessments had similarity scores of 0.84 to 0.94 against manually produced assessments. UNDP used the maps for a debris estimate produced within days instead of weeks.",
+  "caveats": "Reported by the UN bodies that run the tool. The comparison with manual maps covers parts of Jamaica, and the model mainly detects severe damage. The days-instead-of-weeks figure for UNDP's assessment is a claim with no measured baseline. Melissa figures may have been reported earlier than this page.",
+  "in_detail": "The DISHA pipeline combines Open Buildings footprints with Google's fine-tuned building damage models and SKAI to score damage from satellite images. UNOSAT compared outputs with damage maps from its own analysts and Copernicus Emergency Management Service using an r-squared similarity measure, reporting 0.91 for Saint Elizabeth Parish.",
+  "sources": [
+    {
+      "title": "DISHA's revamped AI-assisted Damage Assessment solution enters a new phase of growth and operational impact (UN Global Pulse DISHA)",
+      "url": "https://disha.unglobalpulse.org/dishas-revamped-ai-assisted-damage-assessment-solution-enters-a-new-phase-of-growth-and-operational-impact/",
+      "kind": "primary"
+    },
+    {
+      "title": "How Google supports the UN's Early Warnings for All (Google)",
+      "url": "https://blog.google/innovation-and-ai/technology/research/technology-global-crisis-resilience/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2024-10-14-stv-c8-rna-transporters-preprint",
+  "date": "2024-10-14",
+  "added": "2026-12-21",
+  "title": "AI-designed protein carriers beat standard RNA carriers in cells: Helmholtz Munich",
+  "project": "helmholtz-stv-rna-transporters",
+  "category": "health",
+  "regions": [
+    "Germany"
+  ],
+  "org_types": [
+    "research institute",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Said to beat standard carriers, but no figures given",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Helmholtz Munich and the Technical University of Munich, in a Research Square preprint.",
+  "in_short": "Researchers made more than a hundred RNA delivery carriers from AI-designed proteins. In lab tests the carriers got RNA into cells far better than the delivery methods in common use, the first public report of the work later published in Nature.",
+  "impact": "On the Research Square preprint summary: more than a hundred carriers were made, and they are reported to surpass the RNA transfer efficiency of widely used delivery vehicles by several orders of magnitude. The summary gives no figures for this. The carriers delivered therapeutic cargo including gene editors into a range of cell models, and one was used for a gene-editing approach to Duchenne muscular dystrophy in a pig.",
+  "caveats": "A preprint at this stage, by the group that made the carriers, with no numbers in the summary for the efficiency claim. Results are from cells and single animals, not patients. Rated minor to match the later Nature entry, whose sources also give no figures.",
+  "in_detail": "The work combines natural protein domains with synthetic protein assemblies produced by generative models to make carriers of sizes and shapes not found in nature, with targeting directed by computationally designed peptide binders. Biodistribution of one carrier was mapped in a mouse at close to single-cell resolution.",
+  "sources": [
+    {
+      "title": "Creating bottom-up RNA transfer vehicles from synthetic protein assemblies (Research Square preprint)",
+      "url": "https://www.researchsquare.com/article/rs-5123765/v1",
+      "kind": "primary"
+    }
+  ]
+}

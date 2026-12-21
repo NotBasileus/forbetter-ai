@@ -1,0 +1,32 @@
+{
+  "id": "2026-07-01-fau-personalized-prosthetic-hand",
+  "date": "2026-07-01",
+  "added": "2026-12-21",
+  "title": "AI trained on each user's muscles reads 19 hand gestures, in lab tests: FAU",
+  "project": "fau-personalized-prosthetic-hand",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Best-case accuracy only; no typical figure or comparison",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Engineers at Florida Atlantic University.",
+  "in_short": "In lab tests with ten people, including three who had lost part of an arm, an AI model trained on each person's own muscle signals controlled a robotic hand across 19 gestures.",
+  "impact": "On FAU's release about the IEEE Transactions on Neural Systems and Rehabilitation Engineering paper: 10 participants, three of them upper-limb amputees, used sensor arrays of 18 or 24 modules. In several cases participants topped 90% accuracy across multiple gestures, but only with sensors laid out for their own muscles. The hardware lasted more than 7,500 force cycles in durability tests.",
+  "caveats": "The release gives only best cases, not a typical accuracy, and no comparison with standard prosthetic controls. Lab tests, not daily use by amputees. The paper's own publication date was not found, so the result may be earlier than this release.",
+  "in_detail": "Instead of a model trained on pooled data, each user got an individual classifier for 19 hand and wrist gestures from muscle signals, driving a dexterous robotic hand in real time. The team released the dataset, which includes amputees and non-amputees.",
+  "sources": [
+    {
+      "title": "FAU engineers prosthetic hand that learns and adapts to each user (Florida Atlantic University)",
+      "url": "https://www.fau.edu/news/2026/custom-fit-ai-prosthetic-hand/",
+      "kind": "primary"
+    }
+  ]
+}

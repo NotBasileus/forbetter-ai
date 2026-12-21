@@ -1,0 +1,33 @@
+{
+  "id": "2020-11-30-alphafold-casp14-assessment",
+  "date": "2020-11-30",
+  "added": "2026-12-21",
+  "title": "Blind assessment found protein predictions near lab accuracy: AlphaFold",
+  "project": "alphafold",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "major",
+  "significance_reason": "Independent blind test judged a 50-year-old problem solved",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "DeepMind's AlphaFold, assessed by the organisers of the Critical Assessment of protein Structure Prediction (CASP).",
+  "in_short": "In a blind competition judged by outside scientists, DeepMind's AI predicted the shapes of proteins with accuracy close to laboratory methods. The organisers recognised it as a solution to a decades-old problem.",
+  "impact": "Per DeepMind's account of the CASP14 results: AlphaFold scored a median of 92.4 on the Global Distance Test across all targets and 87.0 on the hardest free-modelling targets. CASP's chair says about 90 is informally seen as competitive with experimental methods.",
+  "caveats": "Figures are quoted from DeepMind's blog; the assessment itself was run by CASP's independent organisers on targets not published in advance. Prediction accuracy is a research result; benefits for health or other fields come later.",
+  "in_detail": "CASP is a biennial blind test in which teams predict recently determined protein structures. GDT, from 0 to 100, roughly measures the share of the protein chain placed within a threshold distance of its true position.",
+  "sources": [
+    {
+      "title": "AlphaFold: a solution to a 50-year-old grand challenge in biology (Google DeepMind)",
+      "url": "https://deepmind.google/blog/alphafold-a-solution-to-a-50-year-old-grand-challenge-in-biology/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2025-12-01-seattle-dot-c3-ai-collision-analysis",
+  "date": "2025-12-01",
+  "added": "2026-12-21",
+  "title": "AI app cut collision analysis time by over 90%: Seattle DOT and C3 AI",
+  "project": "seattle-dot-c3-safety-analysis",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Analysis time cut by over 90%; no starting time given",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The Seattle Department of Transportation with C3 AI.",
+  "in_short": "Seattle's transport department uses an AI tool to study five years of crash and speed data across thousands of intersections, and the vendor reports the analysis now takes a small fraction of the time. Whether streets got safer was not measured.",
+  "impact": "On C3 AI's case study: collision analysis time fell by more than 90%, with no starting time given. The application combined five years of data on more than 250,000 collisions across 7,800 intersections and was production-ready 12 weeks after kickoff.",
+  "caveats": "The vendor's own figure with no baseline or method; it frees analyst time and does not show fewer crashes or injuries. The case study shows only the year 2025 and was uploaded in December 2025, so it is dated to the 1st of that month.",
+  "in_detail": "Tree-based machine learning models rank factors linked to collision severity, such as excessive speed and motorcycle involvement, alongside dashboards for planners. The findings are associations, not tested safety changes.",
+  "sources": [
+    {
+      "title": "C3 AI case study: Seattle Department of Transportation, C3 AI Safety Analysis (C3 AI)",
+      "url": "https://c3.ai/wp-content/uploads/2025/12/C3-AI-Case-Study-Seattle-Department-of-Transportation-C3-AI-Safety-Analysis.pdf",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31; then 2018 extra pass (searches added so every quarter has at least three per category)",
+ "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31; then 2018 extra pass (searches added so every quarter has at least three per category); lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2018-food-water-1",
@@ -107,6 +107,18 @@
     "bf-2018-food-water-11"
    ],
    "category": "food-water"
+  },
+  {
+   "title": "Flint lead service line prediction (University of Michigan): arXiv 1707.01591 (2017), later results, and the 2019 Atlantic report that the city stopped using the model",
+   "url": "https://arxiv.org/abs/1806.10692v1",
+   "date": "2018-06-10",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2018-06-10-flint-activeremediation-model",
+   "reason": "arXiv 1707.01591 (2017) predicts lead in residents' water tests, not service lines, and its abstract gives only 'weakly predicted' with no figure, so not entered. The service-line model result is ActiveRemediation (arXiv 1806.10692). The 2019 Flint entry has empty updates and could point to it (not edited: not my entry)"
   }
  ]
 }

@@ -1,0 +1,40 @@
+{
+  "id": "2023-01-11-astronomaly-ring-source-mnras",
+  "date": "2023-01-11",
+  "added": "2026-12-21",
+  "title": "Peer review confirmed AI-flagged radio ring in MeerKAT data: Astronomaly",
+  "project": "astronomaly",
+  "category": "science",
+  "regions": [
+    "South Africa",
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2022-11-03-astronomaly-meerkat-ring-source",
+  "who": "Michelle Lochner and colleagues, published in Monthly Notices of the Royal Astronomical Society.",
+  "in_short": "The ring-shaped radio source found by anomaly-ranking software in MeerKAT telescope images passed peer review and was published in a journal.",
+  "impact": "Per Crossref, the paper appeared online in MNRAS on 11 January 2023; the arXiv record notes the revised version was published there. The finding is unchanged: an unusual ring-like source picked out by Astronomaly's ranking.",
+  "caveats": "A single object; no comparison with how long a search by eye would take. The nature of the source remains unsettled.",
+  "in_detail": "The arXiv preprint of 3 November 2022 was revised on 8 February 2023 to the published version.",
+  "sources": [
+    {
+      "title": "A unique, ring-like radio source with quadrilateral structure detected with machine learning (arXiv, MNRAS version)",
+      "url": "https://arxiv.org/abs/2211.02062",
+      "kind": "primary"
+    },
+    {
+      "title": "Journal record for MNRAS stad074",
+      "url": "https://doi.org/10.1093/mnras/stad074",
+      "kind": "primary"
+    }
+  ]
+}

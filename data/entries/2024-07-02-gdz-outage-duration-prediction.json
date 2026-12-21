@@ -1,0 +1,33 @@
+{
+  "id": "2024-07-02-gdz-outage-duration-prediction",
+  "date": "2024-07-02",
+  "added": "2026-12-21",
+  "title": "AI predicts how long power cuts will last on past utility records: Gdz Electricity",
+  "project": "gdz-outage-duration-ml",
+  "category": "energy",
+  "regions": [
+    "Turkey"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Compared with other models, not the utility's usual estimates",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Dokuz Eylul University, Semafor Teknoloji and Gdz Electricity Distribution in Turkey.",
+  "in_short": "On a Turkish utility's past outage records, an AI model sorted power cuts into how long they would last, from under an hour to over four, with few mistakes.",
+  "impact": "On the Sensors paper: trained on 95,454 outage records from 2022 and tested on 2023 and 2024 records, the model put 98.433% of outages in the right duration class, against 95.620% for a decision tree, 81.452% for a random forest and 67.256% for nearest neighbours.",
+  "caveats": "Tested on past records, not shown changing what customers were told. The comparison is with other machine learning models, not the utility's existing estimates. Coarse four-band classes make high accuracy easier than predicting exact times.",
+  "in_detail": "An XGBoost classifier with minimum-redundancy feature selection used 26 features per outage and a 70/30 split, with later test sets from February to September 2023 and March 2024. The authors say the model runs as a service linked to the utility's systems, which reviewed results in each test round.",
+  "sources": [
+    {
+      "title": "Machine learning model development to predict power outage duration: a case study for electric utilities (Sensors)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11244009/",
+      "kind": "primary"
+    }
+  ]
+}

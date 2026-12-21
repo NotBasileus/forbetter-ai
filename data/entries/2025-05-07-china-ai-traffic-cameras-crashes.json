@@ -1,0 +1,43 @@
+{
+  "id": "2025-05-07-china-ai-traffic-cameras-crashes",
+  "date": "2025-05-07",
+  "added": "2026-12-21",
+  "title": "AI traffic cameras cut accidents 8% at intersections in a Chinese city: study",
+  "project": "china-ai-traffic-cameras",
+  "category": "safety",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Accidents fell 8.3% versus intersections without such cameras",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers from the London School of Economics, Sun Yat-sen University and the University of Wisconsin-Madison, in Management Science.",
+  "in_short": "Intersections in a large southern Chinese city saw fewer accidents after machine-learning traffic cameras were installed than places with no cameras or older cameras. Older cameras showed no clear effect, and the risk did not move to nearby roads.",
+  "impact": "On the accepted paper: total accidents near advanced machine-learning cameras fell by 8.3% on average, using 1,564 intersections over 36 months from 2014 to 2016. Conventional cameras showed no statistically significant reduction. LSE's summary gives a modelled estimate of about 1,190 accidents a year avoided if all signal-controlled intersections had the cameras; that is a projection, not a measured result.",
+  "caveats": "One city, unnamed, with data from 2014 to 2016. The effect bundles automated detection, continuous recording and driver deterrence. Dated to LSE's public summary of May 7, 2025; the accepted paper may have been posted earlier.",
+  "in_detail": "An event study with staggered camera installations, estimated by two-way fixed-effects difference-in-differences with Callaway and Sant'Anna robustness checks. Advanced cameras that detect many violations and record continuously were compared with conventional triggered cameras and with intersections without cameras.",
+  "sources": [
+    {
+      "title": "Automated enforcement and traffic safety (Management Science, LSE Research Online)",
+      "url": "https://researchonline.lse.ac.uk/id/eprint/127319",
+      "kind": "primary"
+    },
+    {
+      "title": "How AI traffic enforcement makes roads safer (LSE)",
+      "url": "https://www.lse.ac.uk/management/research/thought-leadership/how-ai-traffic-enforcement-makes-roads-safer",
+      "kind": "primary"
+    },
+    {
+      "title": "AI Traffic Enforcement Minimizes Crashes Without Shifting Risk, Study Finds (INFORMS)",
+      "url": "https://www.informs.org/News-Room/INFORMS-Releases/News-Releases/AI-Traffic-Enforcement-Minimizes-Crashes-Without-Shifting-Risk-Study-Finds",
+      "kind": "primary"
+    }
+  ]
+}

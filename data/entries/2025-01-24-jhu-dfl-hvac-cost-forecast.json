@@ -1,0 +1,37 @@
+{
+  "id": "2025-01-24-jhu-dfl-hvac-cost-forecast",
+  "date": "2025-01-24",
+  "added": "2026-12-21",
+  "title": "AI method made HVAC cost forecasts far more accurate in simulation: Johns Hopkins",
+  "project": "jhu-dfl-hvac-scheduling",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Cost underestimate cut from sixfold to 3% in simulation",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at the University of Mons and Johns Hopkins University.",
+  "in_short": "In a simulated office building, a model trained for the heating and cooling decisions it supports predicted the real cost of running the system far better than the standard approach.",
+  "impact": "On the arXiv preprint: for a simulated 15-zone building in Denver, a standard building model fitted to historical data gave an actual cost on average six times higher than it expected. The same model with parameters learned by the new method underestimated the actual cost by only 3%.",
+  "caveats": "Simulation of one building, reported by the researchers who built the method. It measures how well costs are forecast, not energy or money saved in a real building. Later published at the ACM e-Energy 2025 conference; those figures were not checked.",
+  "in_detail": "Decision-focused learning trains the parameters of a resistance-capacitance building model end to end inside a day-ahead convex HVAC scheduling problem, with pre-training on historical data. The comparison is with the same model fitted by conventional supervised learning.",
+  "sources": [
+    {
+      "title": "Decision-Focused Learning for Complex System Identification: HVAC Management System Application (arXiv 2501.14708)",
+      "url": "https://arxiv.org/abs/2501.14708",
+      "kind": "primary"
+    },
+    {
+      "title": "AI Model Slashes HVAC Energy Costs While Predicting Them with Precision (Johns Hopkins)",
+      "url": "https://engineering.jhu.edu/news/ai-model-slashes-hvac-energy-costs-while-predicting-them-with-precision/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-09-24-oregon-eligibility-ai-questions",
+  "date": "2026-09-24",
+  "added": "2026-12-21",
+  "title": "AI tool answered 300,000 eligibility workers' questions in six months: Oregon",
+  "project": "oregon-eligibility-ai-assistant",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use count only; no effect on cases measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The State of Oregon, reported in the Digital States Survey.",
+  "in_short": "Oregon's Medicaid and food-aid eligibility workers can ask an AI tool for quick policy answers, and used it heavily in its first months. Whether it sped up or improved decisions was not reported.",
+  "impact": "On Government Technology's Digital States 2026 report: the tool answered 300,000 questions in its first six months.",
+  "caveats": "A use count from the state; no benefit, such as faster or more accurate eligibility decisions, was measured. The launch date is not given.",
+  "in_detail": "Eligibility workers query an AI assistant for policy information during casework; the figure counts answers given.",
+  "sources": [
+    {
+      "title": "Digital States Survey 2026 (Government Technology)",
+      "url": "https://www.govtech.com/digitalstates2026",
+      "kind": "independent"
+    }
+  ]
+}

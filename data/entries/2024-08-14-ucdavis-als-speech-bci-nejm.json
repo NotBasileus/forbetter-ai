@@ -1,0 +1,39 @@
+{
+  "id": "2024-08-14-ucdavis-als-speech-bci-nejm",
+  "date": "2024-08-14",
+  "added": "2026-12-21",
+  "title": "Speech brain implant for a man with ALS held 97.5% accuracy in peer review: UC Davis",
+  "project": "ucdavis-braingate-als-speech-bci",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2023-12-26-ucdavis-als-speech-bci-preprint",
+  "who": "UC Davis researchers in the BrainGate2 clinical trial, with Stanford, Brown and other BrainGate partners.",
+  "in_short": "The UC Davis speech implant for a man with ALS passed peer review in a medical journal. The final paper adds that it kept about 97% word accuracy more than eight months after surgery, with far longer everyday use than first reported.",
+  "impact": "On the New England Journal of Medicine paper's preprint version 2 and Brown's release: after further training the system sustained 97.5% word accuracy beyond eight months after implantation, and the participant used it in self-paced conversation for over 248 hours, up from 32 in the first preprint. Early-day figures of 99.6% and 90.2% were unchanged.",
+  "caveats": "Still one participant in a clinical trial. Brown's release describes the 97% figure as up to 97%. The comparison with earlier implants is from the research literature.",
+  "in_detail": "The peer-reviewed version reports the same implant and decoding pipeline, with longer follow-up. Decoded words were shown on screen and spoken in a voice built from his pre-ALS samples.",
+  "sources": [
+    {
+      "title": "An accurate and rapidly calibrating speech neuroprosthesis (preprint version 2, PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11030484/",
+      "kind": "primary"
+    },
+    {
+      "title": "Brain-computer interface allows man with ALS to speak again (Brown University)",
+      "url": "https://www.brown.edu/news/2024-08-14/bci-speak-again",
+      "kind": "independent"
+    }
+  ]
+}

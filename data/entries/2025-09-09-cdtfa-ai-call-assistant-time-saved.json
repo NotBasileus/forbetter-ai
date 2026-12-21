@@ -1,0 +1,43 @@
+{
+  "id": "2025-09-09-cdtfa-ai-call-assistant-time-saved",
+  "date": "2025-09-09",
+  "added": "2026-12-21",
+  "title": "AI answer assistant saved tax call agents about 1.5% of call time: California CDTFA",
+  "project": "cdtfa-genai-call-center-assistant",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "About 1.5% of agents' call time saved",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "California's Department of Tax and Fee Administration, with the software firm SymSoft Solutions.",
+  "in_short": "California's tax agency gives its call center staff a generative AI tool that listens to a call and drafts an answer for the agent to check. An early analysis found it saved agents a small share of their time on calls.",
+  "impact": "Per the Sacramento Bee article republished by GovTech, the agency's initial analysis found the tool saves about 1.5% of agents' time on calls. The agency expects this could let it answer more than 10,000 extra calls a year; that is a projection, not a measurement. About a quarter of the center's agents had started using it.",
+  "caveats": "Figures come from the agency, via news coverage; the article does not say how the time saving was measured or over what period. The extra calls figure is an estimate. Answer accuracy and caller outcomes were not reported. A staff union said it had not been consulted enough.",
+  "in_detail": "The assistant transcribes the call, removes personal details, identifies the question, searches agency guidance and drafts a reply that the agent reviews before answering. It followed a pilot of about 10 months, after which the state kept it under a one-year contract of about $445,000. The center handles about 42,000 calls a month.",
+  "sources": [
+    {
+      "title": "In California, an AI assistant is helping collect taxes (GovTech, from The Sacramento Bee)",
+      "url": "https://www.govtech.com/artificial-intelligence/in-california-an-ai-assistant-is-helping-collect-taxes",
+      "kind": "independent"
+    },
+    {
+      "title": "CDTFA news release 25-04 on the call center GenAI tool",
+      "url": "https://cdtfa.ca.gov/news/25-04.htm",
+      "kind": "primary"
+    },
+    {
+      "title": "Call center productivity (California GenAI projects)",
+      "url": "https://www.genai.ca.gov/ca-action/projects/call-center-productivity/",
+      "kind": "primary"
+    }
+  ]
+}

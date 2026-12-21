@@ -1,0 +1,37 @@
+{
+  "id": "2025-10-03-ai-chatbot-shared-reading-adhd-trial",
+  "date": "2025-10-03",
+  "added": "2026-12-21",
+  "title": "AI chatbot reading beat parents on vocabulary but not comprehension in ADHD trial",
+  "project": "ai-chatbot-shared-reading-adhd",
+  "category": "education",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Gains reported as significant but not sized in the abstract",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Researchers working with Chinese kindergartens, published in Language and Education.",
+  "in_short": "In a 12-week trial with kindergarteners who have ADHD, an AI chatbot that led shared book reading improved vocabulary and reading interest more than reading with parents, but listening comprehension improved less.",
+  "impact": "On the Language and Education abstract: 153 children with ADHD were randomly assigned to four groups. The chatbot reading group gained more than the parent reading group in expressive vocabulary, character reading, syntax and reading interest, and less in listening comprehension. Receptive vocabulary gains were similar.",
+  "caveats": "The abstract gives no effect sizes, so the size of the gains cannot be judged. One study in Chinese kindergartens with a small sample. The full paper is paywalled. Long-term reading outcomes were not measured.",
+  "in_detail": "A four-arm randomized trial comparing chatbot-led shared book reading, parent-led shared reading and two reading-only controls, with pre- and post-tests of language skills, reading interest and reading anxiety.",
+  "sources": [
+    {
+      "title": "Does shared reading with AI chatbot promote language development in kindergarteners with ADHD (Language and Education)",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/09500782.2025.2560492",
+      "kind": "primary"
+    },
+    {
+      "title": "AI tutors are now common in early reading instruction. Do they actually work? (Education Week)",
+      "url": "https://www.edweek.org/technology/ai-tutors-are-now-common-in-early-reading-instruction-do-they-actually-work/2025/11",
+      "kind": "independent"
+    }
+  ]
+}

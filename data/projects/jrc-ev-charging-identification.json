@@ -1,0 +1,6 @@
+{
+  "id": "jrc-ev-charging-identification",
+  "name": "JRC EV identification from charging data",
+  "description": "A European Commission Joint Research Centre method that identifies an electric vehicle's model from how it draws current on a standard AC charger.",
+  "status": "active"
+}

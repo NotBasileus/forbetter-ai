@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-10-ville-evrard-tandem-ai-scribe",
+  "date": "2026-12-10",
+  "added": "2026-12-21",
+  "title": "Psychiatric hospital gives all doctors an AI note assistant after trial: Ville-Évrard",
+  "project": "tandem-health-ville-evrard",
+  "category": "health",
+  "regions": [
+    "France"
+  ],
+  "org_types": [
+    "hospital",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use counts only; no benefit measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "EPS Ville-Évrard, a public mental health hospital in Seine-Saint-Denis, with Tandem Health.",
+  "in_short": "A public psychiatric hospital near Paris rolled out an AI assistant that drafts consultation reports for all its doctors, after 20 doctors compared four tools. No time savings have been measured yet.",
+  "impact": "On the hospital's press release (in French): 20 doctors compared four AI tools over five weeks in September and October 2026. About 600 licences are planned over a three-year partnership. 26 practitioners have generated more than 1,000 reports so far.",
+  "caveats": "The hospital's own figures on use; the press release gives no measured time saving or satisfaction score. Doctors review and sign every report. Dated to the hospital's news page; the release itself is dated December 15, 2026.",
+  "in_detail": "The tool listens during consultations and drafts a report that the doctor edits and validates. Access covers all doctors and interns, with psychologists and coordinating nurses to follow.",
+  "sources": [
+    {
+      "title": "Psychiatrie publique : l'EPS Ville-Évrard déploie l'assistant d'IA médicale de Tandem Health (EPS Ville-Évrard, in French)",
+      "url": "https://www.eps-ville-evrard.fr/fileadmin/user_upload/Fichiers/DG_projets/CP_Tandem_EPSVE_2026-12-15.pdf",
+      "kind": "primary"
+    }
+  ]
+}

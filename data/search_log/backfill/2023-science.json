@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2023-science-1",
@@ -516,6 +516,76 @@
     "bf-2023-science-12"
    ],
    "category": "science"
+  },
+  {
+   "title": "Meet AI-Hilbert, a new algorithm for transforming scientific discovery (IBM)",
+   "url": "https://arxiv.org/abs/2308.09474v3",
+   "date": "2023-08-18",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2023-08-18-ai-hilbert-derives-known-laws-preprint",
+   "reason": "Also wrote the peer-reviewed status change 2024-07-14-ai-hilbert-nature-communications. Rated like the GNN orbital-mechanics rediscovery entry (minor, none). Written up the same night by the nightly run; that entry kept."
+  },
+  {
+   "title": "Machine learning unravels mysteries of atomic shapes (University of Nottingham)",
+   "url": "https://arxiv.org/abs/2309.05473",
+   "date": "2023-09-11",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2023-09-08-ml-fano-variety-dimension",
+   "reason": "arXiv v1 was the accepted peer-reviewed version, so one entry dated to it. Written up the same night by the nightly run; that entry kept."
+  },
+  {
+   "title": "AI scientist combines theory and data (TechXplore, 2023-04)",
+   "url": "https://techxplore.com/news/2023-04-ai-scientist-combines-theory-scientific.html",
+   "date": "2023-04-12",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2023-04-12-ai-descartes-nature-communications",
+   "reason": "AI-Descartes, not AI-Hilbert. Also added the earlier arXiv preprint as 2021-09-03-ai-descartes-rediscovers-laws-preprint."
+  },
+  {
+   "title": "arXiv 2303.17607",
+   "url": "https://arxiv.org/abs/2303.17607v2",
+   "date": "2023-03-18",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "rediscovers known physics laws; no measured result or benefit"
+  },
+  {
+   "title": "Researchers use AI to read ancient Mesopotamian texts (Archaeology)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10153418/",
+   "date": "2023-05-02",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2023-05-02-akkademia-akkadian-machine-translation",
+   "reason": "PNAS Nexus BLEU4 vs translation-memory baseline; not a wellbeing outcome and weak baseline, so minor"
+  },
+  {
+   "title": "Accelerating research with AI-assisted experiments (MIT DMSE)",
+   "url": "https://dmse.mit.edu/?p=7735",
+   "date": "2023-12-18",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "describes the CRESt lab assistant and a review paper with no measured figures"
   }
  ]
 }

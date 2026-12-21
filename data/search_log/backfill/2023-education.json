@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2023-education-1",
@@ -527,6 +527,76 @@
     "bf-2023-education-12"
    ],
    "category": "education"
+  },
+  {
+   "title": "Int J Educ Technol High Educ s41239-023-00425-2 (2023; page blocked)",
+   "url": "https://link.springer.com/article/10.1186/s41239-023-00425-2",
+   "date": "2023-10-27",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2023-10-27-gpt4-esl-writing-feedback-study",
+   "reason": "Springer page not opened; title, date and abstract read from Crossref. No difference from human tutor feedback = holding steady (advance), minor. Region not stated in abstract."
+  },
+  {
+   "title": "Student-AI collaborative feedback generation (arXiv 2311.12148)",
+   "url": "https://arxiv.org/pdf/2311.12148",
+   "date": "2023-11-20",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2023-11-20-umich-student-ai-hint-writing-trial",
+   "reason": "Primary outcome (hint quality) not significantly better: setback, minor. LAK 2024 version not added (not checked). Written up the same night by the nightly run; that entry kept."
+  },
+  {
+   "title": "Better feedback with AI (Harvard GSE)",
+   "url": "https://gse.harvard.edu/ideas/usable-knowledge/23/11/better-feedback-ai",
+   "date": "2023-11-17",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2023-11-17-harvard-gpt3-makerspace-feedback",
+   "reason": "Qualitative student accounts only; ISLS 2023 paper may be earlier but no dated copy opened."
+  },
+  {
+   "title": "Rescuing potential dropouts in Morocco: dropout early warning system (Stanford)",
+   "url": "https://purl.stanford.edu/dg848nc0394",
+   "date": "2023-06-09",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2023-06-09-stanford-morocco-dews-capstone",
+   "reason": "Dated to the repository's stated publication date; first deposited version is July 2025."
+  },
+  {
+   "title": "arXiv 2305.02230",
+   "url": "https://arxiv.org/abs/2305.02230",
+   "date": "2023-04-29",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "General-purpose model graded on a course exam; source describes no benefit for learners or teachers (capability test only)."
+  },
+  {
+   "title": "ASEE paper 44826",
+   "url": "https://peer.asee.org/44826.pdf",
+   "date": "2023-07-30",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Authors trying ChatGPT on course tasks themselves; no students and no measured outcome."
   }
  ]
 }

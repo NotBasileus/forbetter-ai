@@ -1,0 +1,34 @@
+{
+  "id": "2021-08-26-stop-tb-five-xray-ai-lancet-dh",
+  "date": "2021-08-26",
+  "added": "2026-12-21",
+  "title": "Five X-ray AI tools beat TB radiologists, two met WHO targets: Lancet Digital Health",
+  "project": "stop-tb-chest-xray-ai-evaluations",
+  "category": "health",
+  "regions": [
+    "Bangladesh"
+  ],
+  "org_types": [
+    "intergovernmental",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation with revised figures",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2020-06-09-stop-tb-five-xray-ai-dhaka-preprint",
+  "who": "The Stop TB Partnership and colleagues, in The Lancet Digital Health.",
+  "in_short": "The Stop TB comparison of five AI tools for reading TB X-rays passed peer review. All five still beat local radiologists, and in the final figures two tools, not one, met the WHO's minimum target.",
+  "impact": "On AuntMinnie's report of the Lancet Digital Health paper: all algorithms had higher specificity than the radiologists. qXR and CAD4TB met the WHO minimum triage target, with specificity of 74.3% and 72.9% at 90% sensitivity. The tools could cut the confirmatory molecular tests needed by half.",
+  "caveats": "Same Dhaka dataset as the preprint. The journal page was not opened; figures come from coverage. Dated to that coverage of August 26, 2021; the paper appeared in the September 2021 issue and may have been online earlier.",
+  "in_detail": "The peer-reviewed version revised the figures of the 2020 preprint; CAD4TB moved above the target threshold. Commentators noted that adjustable thresholds make comparisons between tools hard.",
+  "sources": [
+    {
+      "title": "AI could help diagnose TB in developing countries (AuntMinnie)",
+      "url": "https://www.auntminnie.com/clinical-news/article/15629136/ai-could-help-diagnose-tb-in-developing-countries",
+      "kind": "independent"
+    }
+  ]
+}

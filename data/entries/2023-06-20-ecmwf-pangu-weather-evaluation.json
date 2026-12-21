@@ -1,0 +1,43 @@
+{
+  "id": "2023-06-20-ecmwf-pangu-weather-evaluation",
+  "date": "2023-06-20",
+  "added": "2026-12-21",
+  "title": "ECMWF tests: AI matched its forecasts but underplayed storm winds: Pangu-Weather",
+  "project": "pangu-weather",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "intergovernmental"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Outside check confirming accuracy on par with ECMWF's model",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "updates": "2022-11-03-pangu-weather-preprint",
+  "who": "The European Centre for Medium-Range Weather Forecasts (ECMWF), evaluating Huawei's Pangu-Weather and NVIDIA's FourCastNet.",
+  "in_short": "Europe's main weather centre ran Huawei's AI forecast model alongside its own and found it about as accurate on standard scores and cyclone tracks. But the AI forecast weaker winds in a strong cyclone, and less intense extremes.",
+  "impact": "In ECMWF's own tests, Pangu-Weather's errors for day-6 forecasts over Europe in winter 2022/23 were comparable to ECMWF's high-resolution forecast, against analyses and observations. Its tropical cyclone track errors in 2018 matched ECMWF's over the first five days. For Cyclone Freddy in 2023 it placed the storm well but predicted much weaker winds.",
+  "caveats": "Figures are shown in charts, not given as numbers in the post. Extreme events were judged through case studies. ECMWF notes the AI models depend on its own data for training and starting conditions. The models were run from archives, not in operations.",
+  "in_detail": "ECMWF built a pipeline to run the public Pangu-Weather and FourCastNet models from its archived data and score them with its verification tools, including from the same starting conditions as its own model. RMSE, anomaly correlation and track errors were compared with the IFS high-resolution forecast. ECMWF attributes the weak extremes to training on RMSE.",
+  "sources": [
+    {
+      "title": "The rise of machine learning in weather forecasting (ECMWF science blog)",
+      "url": "https://www.ecmwf.int/en/about/media-centre/science-blog/2023/rise-machine-learning-weather-forecasting",
+      "kind": "independent"
+    },
+    {
+      "title": "The rise of data-driven weather forecasting (arXiv, ECMWF)",
+      "url": "https://arxiv.org/abs/2307.10128v1",
+      "kind": "primary"
+    },
+    {
+      "title": "Huawei's Pangu-Weather AI model released to the public for free (AAP press release)",
+      "url": "https://www.aap.com.au/aapreleases/cision20230804ae75410",
+      "kind": "primary"
+    }
+  ]
+}

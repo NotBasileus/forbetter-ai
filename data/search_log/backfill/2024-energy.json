@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2024-energy-1",
@@ -240,6 +240,89 @@
     "bf-2024-energy-12"
    ],
    "category": "energy"
+  },
+  {
+   "title": "Entergy Louisiana AI on smart-meter data: 536 outages prevented, over 48,000 outage minutes avoided (cited by INL)",
+   "url": "https://www.entergy.com/blog/we-re-taking-steps-advance-reliability-across-our-region",
+   "date": "2024-07-16",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-07-16-entergy-ami-outages-prevented",
+   "reason": "Entergy blog opened in browser; count of things done (none, minor)"
+  },
+  {
+   "title": "NREL AI work reveals benefits to the wind industry",
+   "url": "https://www.nature.com/articles/s41560-024-01516-8.pdf",
+   "date": "2024-04-22",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2024-05-07-nrel-ai-wake-steering-land-use",
+   "reason": "Land saving for the same output read as efficiency (lower reading): minor. Written up the same night by the nightly run; that entry kept."
+  },
+  {
+   "title": "Simulator-based reinforcement learning for data center cooling optimization (Meta Engineering)",
+   "url": "https://engineering.fb.com/2024/09/10/data-center-engineering/simulator-based-reinforcement-learning-for-data-center-cooling-optimization/",
+   "date": "2024-09-10",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2024-09-10-meta-data-center-cooling-rl-pilot",
+   "reason": "Written up the same night by the nightly run; that entry kept."
+  },
+  {
+   "title": "Engineers use AI to wrangle fusion power for the grid (Princeton)",
+   "url": "https://www.nature.com/articles/s41586-024-07024-9",
+   "date": "2024-02-21",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2024-02-21-princeton-diii-d-tearing-avoidance",
+   "reason": "Single AI-controlled discharge vs reference discharges: minor. Written up the same night by the nightly run; that entry kept."
+  },
+  {
+   "title": "Machine learning model to predict power outage duration: case study for electric utilities (PMC)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11244009/",
+   "date": "2024-07-02",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-07-02-gdz-outage-duration-prediction",
+   "reason": "Baselines are other ML models; no comparison with the utility practice: minor."
+  },
+  {
+   "title": "Utility provider reduces vegetation risk and inspects assets (Deloitte)",
+   "url": "https://www.deloitte.com/content/dam/assets-shared/docs/services/consulting/2024/utility-provider-reduces-vegetation-risk-and-inspects-assets.pdf",
+   "date": "2024",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Consultancy case study with no figures; unnamed utility; qualitative claims only."
+  },
+  {
+   "title": "Sun in their AIs: nonprofit forecasts solar energy for UK grid (NVIDIA)",
+   "url": "https://www.neso.energy/news/solar-nowcasting-innovation-project-improves-solar-forecasting",
+   "date": "2024-07-19",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-07-19-neso-solar-nowcasting-error",
+   "reason": "NVIDIA 3x claim had no metric; NESO post gives MAE 233 vs 650 MW; forecast accuracy treated as efficiency (under 3x), minor, consistent with other energy forecast entries"
   }
  ]
 }

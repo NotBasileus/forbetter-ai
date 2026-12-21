@@ -1,0 +1,6 @@
+{
+  "id": "entergy-ami-transformer-prediction",
+  "name": "Entergy smart-meter AI for transformer failures",
+  "description": "Entergy's AI application that uses smart-meter data to predict distribution transformer failures so crews can replace them before outages.",
+  "status": "active"
+}

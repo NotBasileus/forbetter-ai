@@ -1,0 +1,38 @@
+{
+  "id": "2021-08-24-shotspotter-chicago-inspector-general",
+  "date": "2021-08-24",
+  "added": "2026-12-21",
+  "title": "Few gunshot alerts led police to evidence of gun crime in Chicago: ShotSpotter",
+  "project": "shotspotter",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "One city's alert outcomes, 9.1% with gun-crime evidence; no comparison",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "setback",
+  "who": "The City of Chicago Office of Inspector General, reviewing the Chicago Police Department's use of ShotSpotter.",
+  "in_short": "Chicago's city watchdog found that police responses to automated gunshot alerts rarely turned up evidence of a gun crime, and that the alerts were changing how some officers treated people nearby.",
+  "impact": "On the inspector general's report summary: of 50,176 confirmed alerts from January 2020 to May 2021, 41,830 had a recorded outcome, and 4,556 found evidence of a gun-related offence, 9.1% of responses. A matching investigatory stop was recorded for 2.1% of responses.",
+  "caveats": "A descriptive analysis limited by police record-keeping; some stops may be missing. It does not measure accuracy at detecting gunshots. The AI's role, audio recognition reviewed by staff, comes from a later Clarkson University report. Rated minor like other single-city alert-accuracy setbacks on the site.",
+  "in_detail": "The inspector general matched emergency dispatch records for every alert with investigatory stop reports and searched stop narratives by keyword. A 2022 Clarkson University and TestPros report argued the system had never been tested under controlled conditions.",
+  "sources": [
+    {
+      "title": "OIG finds that ShotSpotter alerts rarely lead to evidence of a gun-related crime (City of Chicago Office of Inspector General)",
+      "url": "https://igchicago.org/2021/08/24/oig-finds-that-shotspotter-alerts-rarely-lead-to-evidence-of-a-gun-related-crime-and-that-presence-of-the-technology-changes-police-behavior/",
+      "kind": "independent"
+    },
+    {
+      "title": "The need for rigorous software verification and validation of ShotSpotter (Clarkson University and TestPros)",
+      "url": "https://lin-web.clarkson.edu/~jmatthew/publications/ShotSpotterReport_MatthewsMurrayDean_202208.pdf",
+      "kind": "independent"
+    }
+  ]
+}

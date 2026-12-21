@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2025-food-water-1",
@@ -229,6 +229,75 @@
     "bf-2025-food-water-10"
    ],
    "category": "food-water"
+  },
+  {
+   "title": "Can AI give small-scale producers the right advice? (World Bank blog): iSDA Virtual Agronomist yields 1.6 times, profits up to 4.7 times, 350,000 plots",
+   "url": "https://blogs.worldbank.org/en/agfood/can-ai-give-small-scale-producers-the-right-advice-",
+   "date": "2025-09-10",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Could not verify the figures: yield claims (1.6x, 50%, 60%) appear only as bare assertions with no study, sample or comparison on iSDA, IFA or World Bank pages"
+  },
+  {
+   "title": "FarmerChat: 2025 60 Decibels impact study, 70% applied advice within 30 days, 73% first-time users of digital advisory (Digital Green)",
+   "url": "https://60decibels.com/wp-content/uploads/2025/11/25.11.03_Digital-Green-Farmer.Chat_Report_Final_Updated.pdf",
+   "date": "2025-11-03",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-11-03-farmerchat-kenya-60-decibels",
+   "reason": "60 Decibels Kenya report (Sept 2025, file dated Nov 3); it gives 83% first-time, not 73%. updates set to 2024-09-13 entry; the later 2026-07-09 FarmerChat entry was not touched"
+  },
+  {
+   "title": "60 Decibels study of Farmer.Chat users in India (cited by CGAP)",
+   "url": "https://www.cgap.org/blog/beyond-chat-ai-powered-advice-for-women-farmers",
+   "date": "2025-03-17",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2025-03-17-farmerchat-60-decibels-india-survey",
+   "reason": "The 2024 India study itself was not found online (the 60 Decibels PDF found is the Kenya 2025 study, already on site); dated to the CGAP blog; users' own reports via an outside firm: independent, minor. Written up the same night by the nightly run; that entry kept."
+  },
+  {
+   "title": "Customised agricultural advice at scale: digital extension for Indian farmers (VoxDev)",
+   "url": "https://voxdev.org/topic/agriculture/customised-agricultural-advice-scale-how-digital-extension-helps-indian-farmers",
+   "date": "2025-07-02",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "AI's part not stated: digital advisory with no AI named"
+  },
+  {
+   "title": "AI to help forecast locust plagues (Australian Department of Agriculture)",
+   "url": "https://agriculture.gov.au/about/news/ai-help-forecast-locust-plagues",
+   "date": "2025-04-03",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "reason": "Decided the same night by the nightly run, which wrote this entry from a fuller source; kept as is.",
+   "entry_id": "2025-02-06-aplc-locust-forecast-models"
+  },
+  {
+   "title": "Argonne node 451736",
+   "url": "https://www.anl.gov/node/451736",
+   "date": "2025-03-31",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "AI only predicts recovered heat (R2 68%, no baseline); savings and payback are modelled projections, not measured."
   }
  ]
 }

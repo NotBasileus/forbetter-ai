@@ -1,0 +1,34 @@
+{
+  "id": "2021-07-22-alphafold-database-human-proteome",
+  "date": "2021-07-22",
+  "added": "2026-12-21",
+  "title": "Open database more than doubled accurate human protein models: AlphaFold",
+  "project": "alphafold",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "intergovernmental"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "More than doubled high-accuracy human protein models available",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "updates": "2021-07-15-alphafold-nature-paper",
+  "who": "DeepMind and the European Molecular Biology Laboratory's EMBL-EBI.",
+  "in_short": "DeepMind and EMBL released a free database of AI-predicted shapes for nearly every human protein, more than doubling the accurate models scientists can use. Research groups were already using it.",
+  "impact": "Per EMBL-EBI: the release covered more than 350,000 protein predictions, including all of about 20,000 human proteins and 20 other organisms. It more than doubled the number of high-accuracy human protein structures available to researchers.",
+  "caveats": "Figures from the partners themselves. Predictions are not experimental structures and vary in confidence. Benefits to research and medicine were not yet measured; use by early partners such as DNDi is described, not quantified.",
+  "in_detail": "Predicted models from AlphaFold were released openly through EMBL-EBI alongside a second Nature paper on the human proteome. The comparison is with the high-accuracy human structures available before the release.",
+  "sources": [
+    {
+      "title": "DeepMind and EMBL release the most complete database of predicted 3D structures of human proteins (EMBL-EBI)",
+      "url": "https://www.ebi.ac.uk/about/news/announcements/alphafold-database-launch",
+      "kind": "primary"
+    }
+  ]
+}

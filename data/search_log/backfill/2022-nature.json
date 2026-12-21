@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2022-nature-1",
@@ -355,6 +355,28 @@
     "bf-2022-nature-13"
    ],
    "category": "nature"
+  },
+  {
+   "title": "Bioacoustics is having its moment but the technology still needs tuning (Mongabay)",
+   "url": "https://news.mongabay.com/2022/08/hear-that-bioacoustics-is-having-its-moment-but-the-technology-still-needs-tuning/",
+   "date": "2022-08-01",
+   "category": "nature",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "feature article with no measured AI result; its only figures compare acoustic recorders with camera traps"
+  },
+  {
+   "title": "Tech for wildlife: how AI saves animals (FairPlanet)",
+   "url": "https://fairplanet.org/story/tech-for-wildlife-how-ai-saves-animals",
+   "date": "2022-09-24",
+   "category": "nature",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "feature re-reporting results; Mbaza already on site (2023-01-04-stirling-ai-camera-trap-gabon); Zambia poaching drop is credited to the camera fence, with AI added later, so not the AIs result"
   }
  ]
 }

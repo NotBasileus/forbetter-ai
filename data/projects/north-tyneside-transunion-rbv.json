@@ -1,0 +1,8 @@
+{
+  "id": "north-tyneside-transunion-rbv",
+  "name": "North Tyneside risk-based verification of benefit claims",
+  "description": "TransUnion predictive risk scoring used by North Tyneside Council to decide which housing and council tax benefit claims to check.",
+  "status": "ended",
+  "status_date": "2019-10-17",
+  "status_note": "The council stopped using it in September 2019 after claims were wrongly flagged as high risk and payments delayed."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2024-03-25-undp-ai-xray-tb-tajikistan",
+  "date": "2024-03-25",
+  "added": "2026-12-21",
+  "title": "AI-assisted X-rays screened 120,000 people for TB in Tajikistan: UNDP",
+  "project": "undp-ai-tb-xray-screening",
+  "category": "health",
+  "regions": [
+    "Tajikistan",
+    "South Sudan"
+  ],
+  "org_types": [
+    "intergovernmental",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Counts of people screened and cases found, with no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "UNDP and Tajikistan's National TB Programme, with the Global Fund, plus South Sudan's Ministry of Health.",
+  "in_short": "Portable X-ray machines with AI reading helped Tajikistan screen people at high risk of tuberculosis, including migrants and prisoners. The screening found a notable share of the country's reported cases in 2023.",
+  "impact": "Per UNDP: 15 AI-assisted digital X-ray machines screened nearly 120,000 people in Tajikistan in 2023, which led to diagnosis and treatment of 15% of the country's reported TB cases that year. In South Sudan, two machines installed in December 2023 had identified 10 people with TB at Torit.",
+  "caveats": "Reported by UNDP, which supplied the machines; no outside check. The AI's share is not separated from the portable X-ray and the screening drive. There is no comparison with cases found before, or by other screening.",
+  "in_detail": "Battery-powered portable X-ray units with automated image reading were used for targeted screening of high-risk groups, with confirmatory testing for flagged patients. More machines were planned for Tajikistan and South Sudan.",
+  "sources": [
+    {
+      "title": "Harnessing artificial intelligence for health (UNDP)",
+      "url": "https://www.undp.org/stories/harnessing-artificial-intelligence-health",
+      "kind": "primary"
+    }
+  ]
+}

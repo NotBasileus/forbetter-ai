@@ -1,0 +1,32 @@
+{
+  "id": "2023-02-14-chatgpt-algebra-hints-preprint",
+  "date": "2023-02-14",
+  "added": "2026-12-21",
+  "title": "ChatGPT algebra hints produced smaller learning gains than tutors' hints: UC Berkeley",
+  "project": "berkeley-chatgpt-math-hints",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Gains smaller than human tutor hints; not statistically significant",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "setback",
+  "who": "Zachary Pardos and Shreya Bhandari of the University of California, Berkeley.",
+  "in_short": "In an early experiment, learners given ChatGPT-written algebra hints learned less than those given hints written by human tutors. Three in ten ChatGPT hints failed quality checks.",
+  "impact": "On the arXiv preprint: with 77 participants across elementary and intermediate algebra, 70% of ChatGPT hints passed manual quality checks. Both hint types produced learning gains, but only the human tutor hints' gains were statistically significant, and they were significantly higher than ChatGPT's in both topics.",
+  "caveats": "A small study reported by its authors before peer review. Intermediate algebra participants given ChatGPT hints were near ceiling and not level with the control group at pre-test. A larger later version reached a different result (see the follow-up entry).",
+  "in_detail": "Participants were randomly assigned to hint conditions and their learning gains compared. The comparison is between hints authored by ChatGPT and by human tutors, with a control group; the problems and hints were released for replication.",
+  "sources": [
+    {
+      "title": "Learning gain differences between ChatGPT and human tutor generated algebra hints (arXiv 2302.06871)",
+      "url": "https://arxiv.org/abs/2302.06871",
+      "kind": "primary"
+    }
+  ]
+}

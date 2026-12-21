@@ -1,0 +1,33 @@
+{
+  "id": "2020-05-18-google-dermatology-nature-medicine",
+  "date": "2020-05-18",
+  "added": "2026-12-21",
+  "title": "Peer review confirmed skin AI matched dermatologists on top diagnosis: Google",
+  "project": "google-dermatology-ai",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation; top-1 0.66 against 0.63 for dermatologists",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2019-09-13-google-skin-condition-differential-diagnosis",
+  "who": "Google Health researchers, published in Nature Medicine.",
+  "in_short": "Google's skin condition AI passed peer review. On past teledermatology cases it matched dermatologists on the top diagnosis and did better than family doctors and nurse practitioners.",
+  "impact": "On the Nature Medicine abstract: on 963 validation cases, top-1 accuracy was 0.66 for the system, 0.63 for six dermatologists, 0.44 for six primary care physicians and 0.40 for six nurse practitioners. The system was non-inferior to dermatologists. Figures differ from the 2019 blog, which reported top-3 results on a different subset.",
+  "caveats": "Past cases from one teledermatology service; not used in care. Written by the builder. The reference standard was a dermatologist panel.",
+  "in_detail": "Trained and tested on 16,114 de-identified cases from a teledermatology practice serving 17 sites, covering 26 common conditions, with a secondary prediction over 419 conditions.",
+  "sources": [
+    {
+      "title": "A deep learning system for differential diagnosis of skin diseases (Nature Medicine)",
+      "url": "https://www.nature.com/articles/s41591-020-0842-3",
+      "kind": "primary"
+    }
+  ]
+}

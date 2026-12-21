@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2025-science-1",
@@ -264,6 +264,51 @@
     "bf-2025-science-14"
    ],
    "category": "science"
+  },
+  {
+   "title": "Complete male fruit fly brain and nerve cord map: 166,000 neurons, 125 million connections (Google and HHMI Janelia)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41279223/",
+   "date": "2025-10-09",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-10-09-janelia-male-cns-connectome-preprint",
+   "reason": "Preprint entry plus Cell status-change entry 2026-09-03-janelia-male-cns-connectome-cell"
+  },
+  {
+   "title": "AI nearly quadruples promising crystal designs for electronics on the same computing budget",
+   "url": "https://www.nature.com/articles/s42256-026-01334-5",
+   "date": "2025-11-05",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-11-05-matinvent-crystal-design-preprint",
+   "reason": "phys.org blocked; the 'four times' figure was not on the paper and is left out; peer review entry 2026-11-26-matinvent-nature-machine-intelligence"
+  },
+  {
+   "title": "University of Washington de novo proteases: 13 of 69 designs active; metalloproteases active in 36% of 135 designs (via Air Street, The Signal digest)",
+   "url": "https://nathanbenaich.substack.com/p/state-of-ai-november-2026",
+   "date": "2025-11-21",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI cracks archaeology secrets (Artnet)",
+   "url": "https://news.artnet.com/art-world/ai-cracks-archaeology-secrets-2637925",
+   "date": "2025-05-08",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Roundup that only re-reports older results (Nazca geoglyphs, Vesuvius scrolls, Akkadian translation already on site); its other items give no figures."
   }
  ]
 }

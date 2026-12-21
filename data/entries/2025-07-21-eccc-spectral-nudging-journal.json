@@ -1,0 +1,34 @@
+{
+  "id": "2025-07-21-eccc-spectral-nudging-journal",
+  "date": "2025-07-21",
+  "added": "2026-12-21",
+  "title": "Hybrid AI and physics forecast method passes peer review: Canada",
+  "project": "eccc-geml-hybrid",
+  "category": "weather",
+  "regions": [
+    "Canada",
+    "Global"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2024-07-08-eccc-spectral-nudging-preprint",
+  "who": "Environment and Climate Change Canada's Meteorological Research Division, in Weather and Forecasting.",
+  "in_short": "Canada's method of nudging its physics-based weather model towards an AI model's large-scale forecasts was published in a peer-reviewed journal.",
+  "impact": "On the journal abstract: the hybrid approach improves the prediction skill of the physics-based GEM model while keeping a full set of physically consistent forecast fields, and predicts tropical cyclone tracks more accurately without significant changes in intensity. The abstract gives no figures; the preprint's measured gains are recorded in the earlier entry.",
+  "caveats": "Only the abstract and the publication record were checked, so it was not confirmed whether the preprint's figures changed. Dated to the journal record of July 21, 2025; the issue is dated September 2025.",
+  "in_detail": "The peer-reviewed version of the hybrid system in which GEM's large-scale temperature and horizontal winds are spectrally nudged towards GraphCast predictions while GEM generates fine scales. The paper says work on operational use at the Canadian Meteorological Centre was under way.",
+  "sources": [
+    {
+      "title": "Leveraging Data-Driven Weather Models for Improving Numerical Weather Prediction Skill through Large-Scale Spectral Nudging (Weather and Forecasting, Crossref record)",
+      "url": "https://doi.org/10.1175/WAF-D-24-0139.1",
+      "kind": "primary"
+    }
+  ]
+}

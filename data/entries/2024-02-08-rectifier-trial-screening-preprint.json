@@ -1,0 +1,32 @@
+{
+  "id": "2024-02-08-rectifier-trial-screening-preprint",
+  "date": "2024-02-08",
+  "added": "2026-12-21",
+  "title": "GPT-4 tool checked trial eligibility more accurately than study staff: RECTIFIER",
+  "project": "mgb-rectifier-trial-screening",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Specificity 93.9% versus 83.6% for staff on past records",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at Mass General Brigham, with GPT-4 access donated by Microsoft.",
+  "in_short": "On past health records of 1,894 heart failure patients, a GPT-4 tool judged clinical trial eligibility at least as accurately as trained study staff, and better on the hardest criterion.",
+  "impact": "On the medRxiv preprint: against an expert clinician's review, RECTIFIER's accuracy ranged from 97.9% to 100% across criteria, and study staff's from 91.7% to 100%. For symptomatic heart failure it scored 97.9% against staff's 91.7%. Overall eligibility sensitivity was 92.3% against 90.1%, and specificity 93.9% against 83.6%.",
+  "caveats": "A test on past records from one trial at one health system, by the tool's developers. The authors advise a final clinician review before contacting patients.",
+  "in_detail": "A retrieval-augmented GPT-4 question-answering workflow was built on clinical notes from 100 patients, validated on 282 and tested on 1,894 screened for the COPILOT-HF trial. Sensitivity, specificity, accuracy and Matthews correlation coefficient were computed with bootstrapped confidence intervals.",
+  "sources": [
+    {
+      "title": "Retrieval Augmented Generation Enabled GPT-4 Performance for Clinical Trial Screening (medRxiv)",
+      "url": "https://www.medrxiv.org/content/10.1101/2024.02.08.24302376v1",
+      "kind": "primary"
+    }
+  ]
+}

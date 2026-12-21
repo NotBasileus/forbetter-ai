@@ -1,6 +1,6 @@
 {
-  "id": "2023-11-23-starcop-hyperspectral-methane-plumes",
-  "date": "2023-11-23",
+  "id": "2023-11-17-starcop-hyperspectral-methane-plumes",
+  "date": "2023-11-17",
   "added": "2026-12-20",
   "title": "Machine learning found large methane plumes in hyperspectral images: Oxford STARCOP",
   "project": "starcop-methane-plume-detection",
@@ -26,9 +26,20 @@
   "in_detail": "The models segment methane plumes in hyperspectral tiles from NASA's AVIRIS aircraft sensor, then were applied to data from NASA's EMIT instrument on the International Space Station. The annotated dataset and code were released openly. The paper appeared in Scientific Reports.",
   "sources": [
     {
+      "title": "Semantic segmentation of methane plumes with hyperspectral machine learning models (Scientific Reports)",
+      "url": "https://www.nature.com/articles/s41598-023-44918-6",
+      "kind": "primary"
+    },
+    {
       "title": "News release on AI detection of methane plumes from space (University of Oxford)",
       "url": "https://www.ox.ac.uk/news/2023-11-23-ai-automatically-detects-methane-plumes-space-could-be-powerful-tool-combating",
       "kind": "primary"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-21",
+      "note": "Date corrected from 2023-11-23 (the Oxford news release) to 2023-11-17, when the Scientific Reports paper was published; the id changed from 2023-11-23-starcop-hyperspectral-methane-plumes."
     }
   ]
 }

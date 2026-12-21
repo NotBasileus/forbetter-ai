@@ -1,0 +1,32 @@
+{
+  "id": "2024-12-01-quakeformer-ground-motion",
+  "date": "2024-12-01",
+  "added": "2026-12-21",
+  "title": "AI sizes quakes more closely but places them less precisely, in tests: QuakeFormer",
+  "project": "quakeformer",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Magnitude error halved but location error worse than published system",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Researchers at UC Berkeley and Tsinghua University.",
+  "in_short": "On past California earthquake records, a new AI model predicted ground shaking better than standard formulas. For early warning it estimated quake size more closely than a published system but placed quakes less accurately.",
+  "impact": "On the authors' arXiv preprint: tested on 2023 California events, the model's early-warning magnitude estimates had a median error of 0.16 within 4 seconds of the first wave, against 0.3 reported for the ElarmS-3 system. Its median location error was 6.81 km, against 2.78 km for ElarmS-3. Shaking residual spread was 0.57 at seen sites and 0.75 at unseen sites, against 0.97 in a published study.",
+  "caveats": "A preprint by the developers, not peer reviewed. The ElarmS-3 figures come from another study on different events, so the comparison is indirect. The model is not in use for warnings. Gains over standard formulas are shown mainly in charts, without exact figures in the text.",
+  "in_detail": "A multi-station transformer trained with masking on over 4 million records from about 200,000 California events (2000 to 2024) handles intensity forecasting, early warning and interpolation in one model. It was compared with the ASK14 ground motion model and a statistical interpolation method on held-out 2023 events.",
+  "sources": [
+    {
+      "title": "QuakeFormer: a uniform approach to earthquake ground motion prediction using masked transformers (arXiv)",
+      "url": "https://arxiv.org/abs/2412.00815",
+      "kind": "primary"
+    }
+  ]
+}

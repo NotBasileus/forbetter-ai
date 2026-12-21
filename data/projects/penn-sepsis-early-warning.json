@@ -1,0 +1,8 @@
+{
+  "id": "penn-sepsis-early-warning",
+  "name": "Penn Medicine sepsis early warning system",
+  "description": "A random-forest alert at the Hospital of the University of Pennsylvania that predicted severe sepsis and septic shock in ward patients.",
+  "status": "ended",
+  "status_date": "2018-10-19",
+  "status_note": "Reported in October 2018 as shut off for good in 2017 after it did not improve care or outcomes."
+}

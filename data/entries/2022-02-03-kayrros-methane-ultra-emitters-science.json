@@ -1,0 +1,40 @@
+{
+  "id": "2022-02-03-kayrros-methane-ultra-emitters-science",
+  "date": "2022-02-03",
+  "added": "2026-12-21",
+  "title": "Science paper confirmed satellite tally of 1,800 methane plumes: Kayrros",
+  "project": "kayrros-methane-ultra-emitters",
+  "category": "climate",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "research institute",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2021-04-28-kayrros-methane-ultra-emitters-preprint",
+  "who": "LSCE (CNRS, CEA, UVSQ), Kayrros, Carbon Mapper and Duke University, published in Science.",
+  "in_short": "The satellite survey of very large oil and gas methane releases passed peer review in Science. It mapped about 1,800 plumes, with most linked to fossil fuel extraction.",
+  "impact": "Per CNRS: two years of Sentinel-5P images gave 1,800 methane plumes, 1,200 attributed to fossil fuel extraction, together about 10% of the industry's estimated emissions. Kayrros's release says up to 150 plumes a month were seen and machine learning helped detect and quantify them.",
+  "caveats": "Only plumes above about 25 tonnes an hour are routinely visible. Emission and cost-benefit figures are model estimates. The study measured releases, not leaks fixed. The preprint gave the share as 8 to 12%.",
+  "in_detail": "The published study combines high-resolution atmospheric modelling and machine learning plume detection on TROPOMI data for 2019 and 2020, aggregates emissions by country, and adds climate model runs to value mitigation.",
+  "sources": [
+    {
+      "title": "Massive methane emissions by oil and gas industry detected from space (CNRS)",
+      "url": "https://www.cnrs.fr/en/massive-methane-emissions-oil-and-gas-industry-detected-space",
+      "kind": "primary"
+    },
+    {
+      "title": "Groundbreaking study in Science provides first statistical characterization of methane ultra-emitters from oil and gas (Kayrros, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/942247",
+      "kind": "primary"
+    }
+  ]
+}

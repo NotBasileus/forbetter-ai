@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2026-cities-1",
@@ -363,6 +363,50 @@
    "outcome": "lead",
    "reason": "Pilot result may have been public in 2023 or 2024; for those backfills, find the first report.",
    "category": "cities"
+  },
+  {
+   "title": "Greenville Water: 71M gallons saved by finding leaks (WaterWorld sponsored)",
+   "url": "https://www.waterworld.com/sponsored/whitepaper/55325780/greenville-water-71m-gallons-saved-by-finding-leaks",
+   "date": "",
+   "category": "cities",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "ITS JPO executive briefing on AI for adaptive traffic signal control (USDOT)",
+   "url": "https://www.itskrs.its.dot.gov/briefings/executive-briefing/artificial-intelligence-ai-and-machine-learning-ml-transportation",
+   "date": "",
+   "category": "cities",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "summary briefing that re-reports older results; its Florida ASCT item (ITS KRS 2021-01579, 9.36% travel time) now 404s and may merit its own check"
+  },
+  {
+   "title": "Forecasting 311 service requests for a proactive Toronto (City of Toronto)",
+   "url": "https://open.toronto.ca/?p=3762",
+   "date": "2026-01-15",
+   "category": "cities",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "rule gap: an unnamed individual guest author with no organization; org_types cannot be filled honestly. Otherwise an early, mixed result (over 90% variance explained for forestry, winter peaks missed)"
+  },
+  {
+   "title": "San Jose AI transit signal priority with LYT and VTA (StateScoop, February 2026)",
+   "url": "https://statescoop.com/san-jose-california-ai-streets-pilot-projects/",
+   "date": "2026-02-06",
+   "category": "cities",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-02-06-san-jose-ai-bus-priority-citywide",
+   "reason": "San Jose AI transit signal priority already on site, with the street hazard detection entry of the same date"
   }
  ]
 }

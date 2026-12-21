@@ -1,0 +1,34 @@
+{
+  "id": "2019-05-29-penn-sepsis-alert-clinician-views",
+  "date": "2019-05-29",
+  "added": "2026-12-21",
+  "title": "Most nurses and doctors found the AI sepsis alert unhelpful: Penn",
+  "project": "penn-sepsis-early-warning",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Survey of users with no comparison",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "setback",
+  "updates": "2018-10-19-penn-sepsis-alert-shut-off",
+  "who": "Penn Medicine researchers, published in Critical Care Medicine.",
+  "in_short": "Nurses and doctors who received Penn's AI sepsis alerts were surveyed. Few said the alert told them anything new, and fewer than half found it helpful.",
+  "impact": "On the Critical Care Medicine abstract (Europe PMC): for 362 alerts, 180 nurses and 107 providers answered. Only 24% of nurses and 13% of providers found new clinical findings; 30% of nurses and 9% of providers said it changed management; 42% of nurses and 16% of providers found it helpful at 6 hours.",
+  "caveats": "Response rates were 50% for nurses and 30% for providers, lower at follow-up. Perceptions, not outcomes. Dated to the day Europe PMC indexed it, ahead of the November 2019 print issue; it may have appeared online a little earlier.",
+  "in_detail": "A prospective survey over six weeks in November and December 2016, five months after alerts began, asking clinicians within 6 hours and again at 48 hours after each alert.",
+  "sources": [
+    {
+      "title": "Clinician Perception of a Machine Learning-Based Early Warning System Designed to Predict Severe Sepsis and Septic Shock (Critical Care Medicine, DOI)",
+      "url": "https://doi.org/10.1097/CCM.0000000000003803",
+      "kind": "primary"
+    }
+  ]
+}

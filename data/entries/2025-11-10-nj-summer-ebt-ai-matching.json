@@ -1,0 +1,42 @@
+{
+  "id": "2025-11-10-nj-summer-ebt-ai-matching",
+  "date": "2025-11-10",
+  "added": "2026-12-21",
+  "title": "AI record matching enrolled about 100,000 more children in summer food aid: New Jersey",
+  "project": "nj-summer-ebt-ai-matching",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "About 14% of enrollees added; no counterfactual method stated",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "New Jersey's Office of Innovation with the state departments of Agriculture, Human Services, Education, and Children and Families.",
+  "in_short": "New Jersey used AI to match records across state agencies and find children eligible for summer grocery benefits who had not signed up. About 100,000 more children got the help automatically, in each of 2024 and 2025.",
+  "impact": "On the state's 2025 Impact Report: AI identified about 100,000 additional eligible children in both 2024 and 2025 across state databases, about 14% of total enrollees and over $24 million in benefits, at $120 per child. StateScoop and Route Fifty reported the same figures.",
+  "caveats": "Reported only by the office that ran the work, which does not explain the matching method or how many children would have enrolled anyway. Rated minor because the share is of all enrollees, not a measured comparison. The report came out the week before November 10, 2025; the 2024 round may have been reported earlier. Call-centre gains in the report are not credited: AI was a small part of that work.",
+  "in_detail": "Data scientists linked records from SNAP and other programs across four departments to find children eligible for the federal Summer EBT program (SUN Bucks) who were not enrolled, and issued them benefit cards automatically. The program pays $120 per child for summer groceries.",
+  "sources": [
+    {
+      "title": "Impact Report 2025: Feeding Kids (New Jersey Office of Innovation)",
+      "url": "https://innovation.nj.gov/impact-report/2025/feeding-kids/",
+      "kind": "primary"
+    },
+    {
+      "title": "New Jersey's 'innovation report' shows expanded use of AI across agencies (StateScoop)",
+      "url": "https://statescoop.com/new-jerseys-innovation-report-shows-expanded-use-of-ai-across-agencies/",
+      "kind": "independent"
+    },
+    {
+      "title": "New Jersey uses AI as a tool to boost resident and staff experiences (Route Fifty)",
+      "url": "https://www.route-fifty.com/artificial-intelligence/2025/11/new-jersey-uses-ai-tool-boost-resident-and-staff-experiences/409636/",
+      "kind": "independent"
+    }
+  ]
+}

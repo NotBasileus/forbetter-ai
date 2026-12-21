@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2025-cities-1",
@@ -240,6 +240,42 @@
     "bf-2025-cities-12"
    ],
    "category": "cities"
+  },
+  {
+   "title": "Kyle, Texas AI agent for city services (Salesforce)",
+   "url": "https://www.salesforce.com/news/stories/kyle-texas-agentforce-city-government/",
+   "date": "2025-08-25",
+   "category": "cities",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2025-08-19-kyle-texas-ai-service-requests",
+   "reason": "Entry added by the nightly run of 2026-12-21."
+  },
+  {
+   "title": "Local governments turn to AI to streamline housing development (HousingWire)",
+   "url": "https://www.housingwire.com/articles/local-governments-turn-to-ai-to-streamline-housing-development/",
+   "date": "2025-11-25",
+   "category": "cities",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-11-25-hernando-county-ai-permit-feedback",
+   "reason": "Also 2025-11-25-altamonte-springs-ai-site-plan-review (pilot ended, vendor closed; reason not given so outcome stays advance). LA County Archistar figure is a projection, left out."
+  },
+  {
+   "title": "NoTraffic reduces road delays with NVIDIA AI (NVIDIA)",
+   "url": "https://blogs.nvidia.com/?p=77332",
+   "date": "2025-01-21",
+   "category": "cities",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2025-01-21-tucson-ai-signals-delay",
+   "reason": "this NVIDIA blog is already the source of the Tucson entry; its UBC figure is only an up-to with no baseline"
   }
  ]
 }

@@ -1,0 +1,33 @@
+{
+  "id": "2024-06-17-rectifier-nejm-ai",
+  "date": "2024-06-17",
+  "added": "2026-12-21",
+  "title": "GPT-4 trial screening result published after peer review: RECTIFIER",
+  "project": "mgb-rectifier-trial-screening",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of the preprint result",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2024-02-08-rectifier-trial-screening-preprint",
+  "who": "Researchers at Mass General Brigham, in NEJM AI.",
+  "in_short": "The finding that a GPT-4 tool judged trial eligibility from past records as accurately as study staff passed peer review in NEJM AI, with the headline accuracy unchanged.",
+  "impact": "On Mass General Brigham's release: in NEJM AI, RECTIFIER was 97.9% to 100% accurate against an expert clinician's assessment across 13 prompts, applied to 1,894 patients with an average of 120 notes each, and cost a fraction of manual screening.",
+  "caveats": "Same retrospective data as the preprint, at one health system. The release gives no cost figure that could be checked here.",
+  "in_detail": "The peer-reviewed version of the retrospective comparison of retrieval-augmented GPT-4 against trained research coordinators for COPILOT-HF heart failure trial screening.",
+  "sources": [
+    {
+      "title": "Artificial intelligence accurately screens heart failure patients for clinical trial eligibility (Mass General Brigham via EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1048529",
+      "kind": "primary"
+    }
+  ]
+}

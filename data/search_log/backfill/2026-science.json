@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2026-science-1",
@@ -554,6 +554,145 @@
    "outcome": "lead",
    "reason": "The Brookhaven result was first public as a March 2025 preprint; the January 2026 BNL story follows its Physical Review B publication, whose date is not confirmed. For the 2025 science backfill: enter the preprint, and the journal version if it falls in 2026.",
    "category": "science"
+  },
+  {
+   "title": "OpenAI posts claimed proof of the rank part of the Birch and Swinnerton-Dyer conjecture over Q, with Lean formalization",
+   "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+   "date": "2026-12-19",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-19-openai-bsd-rank-conjecture-claim"
+  },
+  {
+   "title": "Alpöge-Anonymous-Claude proofs: MIT check page says all 41 Lean proofs pass",
+   "url": "https://ai-tldr.dev/releases/alpoge-anon-claude-lean-proofs-verified/",
+   "date": "2026-12-12",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-12-alpoge-claude-41-lean-proofs",
+   "reason": "Dated to the proof release on Sutherland's page (Dec 12); the Dec 15 check is folded into the same entry, as with the Beal entry"
+  },
+  {
+   "title": "Google Deep Review gave pre-submission feedback on more than 16,000 manuscripts at four conferences",
+   "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+   "date": "2026-12-15",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-15-google-deep-review-manuscripts"
+  },
+  {
+   "title": "AI comes for quantum field theory, partially solving the Yang-Mills Millennium Problem (Quanta, Dec 9)",
+   "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+   "date": "2026-10-26",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-10-26-openai-yang-mills-construction",
+   "reason": "Two results in the article: also 2026-11-09-sussman-alpoge-yang-mills-proof"
+  },
+  {
+   "title": "MatScope benchmark: AI agents succeed on 13.5-19% of lab-facing materials science tasks (via Import AI 483)",
+   "url": "https://arxiv.org/abs/2611.12014",
+   "date": "2026-11-10",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-11-10-matscope-materials-agents-benchmark"
+  },
+  {
+   "title": "OpenAI posts its own claimed proof that VP is not VNP, hours after Anthropic's",
+   "url": "https://www.quantamagazine.org/update/169766/",
+   "date": "2026-11-23",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-11-23-openai-vp-vnp-proof",
+   "reason": "Dated by the preprint date Quanta gives; rated minor as a second proof of a result already on site"
+  },
+  {
+   "title": "AutoDNA robotic DNA lab matched expert synthesis yields across 11,000+ steps and validated a KRAS mutation (via Air Street, The Signal digest)",
+   "url": "https://www.nature.com/articles/s41586-026-11228-6",
+   "date": "2026-11-04",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-11-04-autodna-autonomous-lab"
+  },
+  {
+   "title": "Google AI co-scientist published in Nature",
+   "url": "https://www.nature.com/articles/s41586-026-10644-y",
+   "date": "2026-05-19",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-05-19-ai-co-scientist-nature",
+   "reason": "Peer-review status change, minor; abstract has no figures to compare"
+  },
+  {
+   "title": "Google Empirical Research Assistance (ERA) published in Nature",
+   "url": "https://www.nature.com/articles/s41586-026-10658-6",
+   "date": "2026-05-19",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-05-19-google-era-nature",
+   "reason": "Peer-review status change, minor; 40 and 14 counts unchanged"
+  },
+  {
+   "title": "A new proof that more than 2/3 of Riemann zeta zeros are simple and on the critical line (arXiv 2609.02882)",
+   "url": "https://arxiv.org/pdf/2609.02882",
+   "date": "2026-09-02",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-09-08-zeta-zeros-bound-independent-proof",
+   "reason": "Human independent new proof of the Claude bound; outside confirmation, minor (a bound improvement, not a long-open problem solved) Written up the same night by the nightly run; that entry kept."
+  },
+  {
+   "title": "Comment finding the LLM scientific-productivity result may be an artifact is published in PNAS (Renault, Bergeaud, Bosquet)",
+   "url": "https://api.crossref.org/works/10.1073/pnas.2618638123",
+   "date": "2026-08-11",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-08-11-llm-production-comment-pnas",
+   "reason": "PNAS publication date from Crossref (published-online 2026-08-11); journal page not opened; setback, minor"
+  },
+  {
+   "title": "Can artificial intelligence decipher cuneiform tablets? (Hamburg CSMC)",
+   "url": "https://www.csmc.uni-hamburg.de/publications/mesopotamia/2026-06-14.html",
+   "date": "2026-06-14",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "commentary re-reporting older results; its critique is cited in the Akkademia entry caveats"
   }
  ]
 }

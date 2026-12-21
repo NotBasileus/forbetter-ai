@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-23-openai-vp-vnp-proof",
+  "date": "2026-11-23",
+  "added": "2026-12-21",
+  "title": "AI model posts its own claimed proof that VP differs from VNP: OpenAI",
+  "project": "openai-math-release",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Second claimed proof of a result already on the site",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-10-25-openai-math-proofs",
+  "who": "OpenAI, using an unreleased internal model.",
+  "in_short": "Hours after Anthropic, OpenAI posted its own AI-written, computer-checked proof that settles Valiant's 1979 question about the limits of algebraic computing. No outside mathematician had checked either proof.",
+  "impact": "On Quanta Magazine's December 3, 2026 report: OpenAI's preprint is dated November 23, 2026, posted a few hours after Anthropic's; Quanta describes both proofs as Lean-verified. Lance Fortnow called the result the year's most important in computational complexity.",
+  "caveats": "Quanta does not describe how the Lean check was done or report any independent review; not peer-reviewed. Rated as a second proof of a result already on the site (2026-11-23-claude-vp-vnp-proof).",
+  "in_detail": "The claim is that the algebraic complexity classes VP and VNP are distinct, the algebraic analogue of P versus NP posed by Leslie Valiant. The two companies' proofs were posted independently on the same day.",
+  "sources": [
+    {
+      "title": "Update on AI proofs of VP versus VNP (Quanta Magazine)",
+      "url": "https://www.quantamagazine.org/update/169766/",
+      "kind": "independent"
+    }
+  ]
+}

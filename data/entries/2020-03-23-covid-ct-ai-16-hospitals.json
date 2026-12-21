@@ -1,0 +1,34 @@
+{
+  "id": "2020-03-23-covid-ct-ai-16-hospitals",
+  "date": "2020-03-23",
+  "added": "2026-12-21",
+  "title": "COVID-19 CT reading AI built in four weeks, used in 16 hospitals: Tsinghua",
+  "project": "covid-ct-ai-china",
+  "category": "health",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university",
+    "company",
+    "hospital"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Test accuracy with no comparison against radiologists",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Tsinghua University, Beijing Jingzhen Medical Technology and hospitals in Beijing and Wuhan.",
+  "in_short": "In the first weeks of the pandemic, a team built an AI system that reads chest CT scans for signs of COVID-19 pneumonia. It was soon screening over a thousand patients a day in 16 hospitals.",
+  "impact": "On the medRxiv preprint: trained on 1,136 cases (723 COVID-19 positive) from five hospitals, it reached a sensitivity of 0.974 and specificity of 0.922 on a test set with various lung diseases. It was deployed in 16 hospitals, running over 1,300 screenings a day.",
+  "caveats": "A preprint by a team including the company that built it. No comparison with radiologists, and no measure of time saved or patient outcomes. Test cases came from the same early-pandemic setting.",
+  "in_detail": "A deep learning system that detects COVID-19 pneumonia features on CT and highlights lesion regions, built by an interdisciplinary team of over 30 people in four weeks.",
+  "sources": [
+    {
+      "title": "AI-assisted CT imaging analysis for COVID-19 screening: Building and deploying a medical AI system in four weeks (medRxiv)",
+      "url": "https://www.medrxiv.org/content/10.1101/2020.03.19.20039354v1",
+      "kind": "primary"
+    }
+  ]
+}

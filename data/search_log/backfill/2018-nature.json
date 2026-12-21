@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31; then 2018 extra pass (searches added so every quarter has at least three per category)",
+ "window": "2018-10-01 to 2018-12-31; then 2018-07-01 to 2018-09-30; then 2018-04-01 to 2018-06-30; then 2018-01-01 to 2018-03-31; then 2018 extra pass (searches added so every quarter has at least three per category); lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2018-nature-1",
@@ -218,6 +218,18 @@
     "lead"
    ],
    "category": "nature"
+  },
+  {
+   "title": "NBC News article on Rainforest Connection Guardian devices",
+   "url": "https://www.actualidadambiental.pe/madre-de-dios-detienen-en-flagrancia-2-taladores-ilegales-dentro-de-concesion-de-comunidad-nativa-infierno/",
+   "date": "2018-03-15",
+   "category": "nature",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2018-03-15-rfcx-guardian-tambopata-arrests",
+   "reason": "NBC article is dated 11 May 2018 (seen in browser); the arrests were reported 15 March 2018 by Actualidad Ambiental, linked to RFCx Guardians by a 2019 article from the same outlet"
   }
  ]
 }

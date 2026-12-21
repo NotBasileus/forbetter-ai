@@ -1,0 +1,33 @@
+{
+  "id": "2023-07-27-givedirectly-mozambique-forecast-cash-missed",
+  "date": "2023-07-27",
+  "added": "2026-12-21",
+  "title": "Forecast-triggered cash went to villages that did not flood: GiveDirectly Mozambique",
+  "project": "givedirectly-flood-anticipatory-cash",
+  "category": "public-services",
+  "regions": [
+    "Mozambique"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "One pilot payment missed the flooding",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "setback",
+  "who": "GiveDirectly with Google Research's flood forecasts and Google.org funding.",
+  "in_short": "In a Mozambique pilot, GiveDirectly used AI river forecasts to pay 4,183 people days before expected cyclone flooding. Severe floods never came to the paid villages, while some nearby unenrolled villages did flood.",
+  "impact": "On GiveDirectly's review: forecasts during Cyclone Freddy's second landfall predicted dangerous river levels, so $225 transfers went to 4,183 people in 11 villages. Severe floods did not reach those villages, though some unenrolled nearby villages flooded. 90% of recipients had survived a significant flood the year before.",
+  "caveats": "The charity's own account. The forecast model was validated only on 50 years of government river-level data, and floods from rain were not covered. Communities said payments several days ahead were too late to use fully.",
+  "in_detail": "The pilot set payment triggers from Google's riverine flood forecasts. GiveDirectly concluded it needed more flexibility on where to pay and more than one forecast trigger.",
+  "sources": [
+    {
+      "title": "Sending cash to flood survivors: 4 things we got right and wrong (GiveDirectly)",
+      "url": "https://www.givedirectly.org/flood-pilots",
+      "kind": "primary"
+    }
+  ]
+}

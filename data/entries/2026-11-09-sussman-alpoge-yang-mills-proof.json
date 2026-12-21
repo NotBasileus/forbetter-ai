@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-09-sussman-alpoge-yang-mills-proof",
+  "date": "2026-11-09",
+  "added": "2026-12-21",
+  "title": "Physicist, mathematician and Claude post partial Yang-Mills proof: Sussman, Alpöge",
+  "project": "sussman-alpoge-yang-mills",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Partial progress on a Millennium problem; mass gap untouched",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Ethan Sussman of Northwestern University and Levent Alpöge of Anthropic, working with Claude.",
+  "in_short": "Two researchers used Claude to write a roughly 1,400-page proof that builds Yang-Mills theory at short distances. Like a rival OpenAI result, it does not solve the Millennium problem or its mass gap question.",
+  "impact": "On Quanta Magazine's December 9, 2026 report: the proof was posted on November 9, after Claude first wrote a 1,000-page outline, and a Lean version was added on November 20. It constructs a unique field at short distances but does not show uniqueness at long distances or a mass gap.",
+  "caveats": "Partial result. Quanta reports no independent check of the proof or its Lean version, and no peer review. Expert comments in the article address both constructions together.",
+  "in_detail": "The proof follows the lattice route to constructing four-dimensional Yang-Mills theory and covers the same first step as OpenAI's construction. How the work was split between the authors and Claude beyond the outline is not described.",
+  "sources": [
+    {
+      "title": "AI comes for quantum field theory, partially solving Yang-Mills Millennium problem (Quanta Magazine)",
+      "url": "https://quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209",
+      "kind": "independent"
+    }
+  ]
+}

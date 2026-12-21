@@ -1,0 +1,38 @@
+{
+  "id": "2021-04-19-stanford-brick-kiln-detection-bangladesh",
+  "date": "2021-04-19",
+  "added": "2026-12-21",
+  "title": "Satellite AI found most Bangladesh brick kilns illegally near schools: Stanford",
+  "project": "stanford-brick-kiln-detection",
+  "category": "climate",
+  "regions": [
+    "Bangladesh"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Counts of kilns found, with no measured comparison to manual mapping",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Stanford University, the University of Minnesota and icddr,b, published in PNAS.",
+  "in_short": "Researchers used AI on satellite images to map polluting brick kilns across Bangladesh. The map showed widespread breaches of rules on where kilns may be built.",
+  "impact": "Per Stanford's release: the method found that more than three quarters of kilns were illegally built within 1 kilometre of a school and almost 10% illegally close to health facilities. It also showed the government underreported kilns relative to regulations and overstated the share using cleaner technology.",
+  "caveats": "Accuracy figures are not given in the release; it says only that the method is highly accurate. Not yet used by regulators. No measured comparison with government mapping effort or cost.",
+  "in_detail": "A deep learning model that detects and locates kilns in images, joins kilns split across tiles, counts several per image and tells two kiln technologies apart by shape, one of them banned.",
+  "sources": [
+    {
+      "title": "Scalable deep learning to identify brick kilns and aid regulatory capacity (PNAS, Crossref record)",
+      "url": "https://doi.org/10.1073/pnas.2018863118",
+      "kind": "primary"
+    },
+    {
+      "title": "Stanford researchers use AI to empower environmental regulators (Stanford Woods Institute)",
+      "url": "https://woods.stanford.edu/news/stanford-researchers-use-ai-empower-environmental-regulators",
+      "kind": "primary"
+    }
+  ]
+}

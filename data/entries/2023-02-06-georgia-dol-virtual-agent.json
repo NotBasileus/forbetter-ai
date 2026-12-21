@@ -1,0 +1,32 @@
+{
+  "id": "2023-02-06-georgia-dol-virtual-agent",
+  "date": "2023-02-06",
+  "added": "2026-12-21",
+  "title": "AI virtual agent handled about 993,000 unemployment sessions: Georgia DOL",
+  "project": "gdol-virtual-agent",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Use counts and routing accuracy, with no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Georgia Department of Labor.",
+  "in_short": "Georgia's labour department uses an AI phone and web assistant for unemployment questions. It says nearly a million people have used it and most requests were routed correctly.",
+  "impact": "Per the department's release, carried by WBHF: the phone and chat virtual agent handled about 993,141 sessions, routing 97% of requests accurately. 64,775 people used the George A.I. chatbot, which identified requests correctly 99% of the time; over 62,451 callers and 4,812 chat users checked claim status.",
+  "caveats": "The department's own figures, with no outside check and no comparison with waits or outcomes before. Use counts show reach, not benefit. Accuracy definitions are not given.",
+  "in_detail": "The upgrade moved voice services to Cisco Cloud, added AI that handles voice and text in five languages, intelligent routing to live agents and self-service for common unemployment questions on a single number.",
+  "sources": [
+    {
+      "title": "GDOL Virtual Agent Improves Customer Experience (WBHF, Georgia Department of Labor release)",
+      "url": "https://wbhfradio.org/?p=14231",
+      "kind": "primary"
+    }
+  ]
+}

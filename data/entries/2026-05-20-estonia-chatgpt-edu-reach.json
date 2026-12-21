@@ -1,0 +1,33 @@
+{
+  "id": "2026-05-20-estonia-chatgpt-edu-reach",
+  "date": "2026-05-20",
+  "added": "2026-12-21",
+  "title": "ChatGPT Edu reaches over 20,000 students in Estonian schools: AI Leap",
+  "project": "estonia-ai-leap",
+  "category": "education",
+  "regions": [
+    "Estonia"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Use count only; no learning outcome measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Estonia's AI Leap programme with OpenAI.",
+  "in_short": "Estonia's national AI Leap programme has given ChatGPT Edu to more than 20,000 secondary school students and their teachers. No effect on learning has been reported yet.",
+  "impact": "On OpenAI's page of May 20, 2026: ChatGPT Edu reaches over 20,000 students and 4,600 teachers in Estonia. OpenAI says a study with the University of Tartu and Stanford is under way to measure how AI affects learning for these students.",
+  "caveats": "A count of people with access, reported by the company supplying the tool; it shows use, not benefit. No learning or teaching outcome was measured. The figures may have been reported earlier by the programme itself; this is the earliest dated page found.",
+  "in_detail": "AI Leap is a ministry-led programme that supplies AI accounts and teacher training to Estonian upper-secondary schools. The reach figure is a count of accounts issued or active, not of measured use. A classroom study with more than 20,000 students was announced, with findings to be published.",
+  "sources": [
+    {
+      "title": "The next phase of education for countries (OpenAI)",
+      "url": "https://openai.com/index/the-next-phase-of-education-for-countries/",
+      "kind": "primary"
+    }
+  ]
+}

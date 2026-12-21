@@ -1,0 +1,34 @@
+{
+  "id": "2025-12-12-rectifier-expansion-spinout",
+  "date": "2025-12-12",
+  "added": "2026-12-21",
+  "title": "AI record screening spreads to over 20 uses across a health system: RECTIFIER",
+  "project": "mgb-rectifier-trial-screening",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Local expansion of a result already on the site",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2025-02-17-rectifier-randomized-enrollment",
+  "who": "Mass General Brigham and its spinout company AIwithCare.",
+  "in_short": "Mass General Brigham's AI tool for checking trial eligibility moved into routine use across the health system, with more than 20 uses in research and patient care. A spinout company will offer it to other hospitals.",
+  "impact": "On Mass General Brigham's release: RECTIFIER had more than 20 active and onboarding use cases across cardiology, oncology, gastroenterology, neurology, pathology and psychiatry. Pediatric gastroenterologists use it for referral triage with 94.7% accuracy, and it identifies urgent labs and symptoms in notes with 98% accuracy.",
+  "caveats": "The health system's own figures; the triage accuracy figures give no comparison or sample size. A later undated Mass General Brigham page on more use cases could not be opened.",
+  "in_detail": "The release announces the AIwithCare spinout and lists clinical and operational uses of the retrieval-augmented tool beyond trial screening, such as referral triage and chart review for population health.",
+  "sources": [
+    {
+      "title": "Mass General Brigham announces new AI company to accelerate clinical trial screening and patient recruitment (EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1109426",
+      "kind": "primary"
+    }
+  ]
+}

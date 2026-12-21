@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2022-public-services-1",
@@ -317,6 +317,28 @@
     "bf-2022-public-services-11"
    ],
    "category": "public-services"
+  },
+  {
+   "title": "NAO report on DWP fraud and error, with the Universal Credit advances machine learning trial (via Public Law Project)",
+   "url": "https://publiclawproject.org.uk/latest/dwp-accounts-reveal-algorithm-used-to-stop-universal-credit-payments/",
+   "date": "2022-07-07",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "NAO describes the 2021-22 trial, planned use and savings targets (projection only); no measured results in coverage (PLP, UKAuthority); NAO PDF not opened (WebFetch budget exhausted)"
+  },
+  {
+   "title": "AI for adjudication: the Social Security Administration and AI governance (Oxford Handbook, via Stanford)",
+   "url": "https://dho.stanford.edu/wp-content/uploads/SSA_Oxford.pdf",
+   "date": "2022-04-20",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "no measured result for the AI: chapter (online 2022-04-20) says Insight evaluations are limited and gives its effects without figures; only figure is a hearing-level model that overpredicted allowances (about 10% vs 2.5-3%), with no measured benefit"
   }
  ]
 }

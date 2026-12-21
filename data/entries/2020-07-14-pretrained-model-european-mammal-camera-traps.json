@@ -1,0 +1,33 @@
+{
+  "id": "2020-07-14-pretrained-model-european-mammal-camera-traps",
+  "date": "2020-07-14",
+  "added": "2026-12-21",
+  "title": "Off-the-shelf AI named European mammals in camera trap photos 71% of the time",
+  "project": "erfurt-pretrained-camera-trap-classifier",
+  "category": "nature",
+  "regions": [
+    "Germany"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy on a test set with no comparison",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The University of Applied Sciences Erfurt, with ThüringenForst and the Hainich National Park administration.",
+  "in_short": "Researchers tested whether a freely available image AI, not trained for the task, could find and name wild mammals in German camera trap photos. It found the animal in most photos and named the right species in about seven of ten.",
+  "impact": "On the European Journal of Wildlife Research paper: the pretrained model found the right region of the image 94% of the time, named the correct species 71% of the time and the correct species or a higher group such as carnivore 93% of the time. It named the wrong species in 7% of cases.",
+  "caveats": "A short technical note on ten species from one area, with no comparison with manual sorting time. The model was not retrained on European species.",
+  "in_detail": "The FasterRCNN with Inception-ResNet V2 network from TensorFlow Hub was applied to colour and black-and-white infrared images of species such as wild boar, roe deer and red fox.",
+  "sources": [
+    {
+      "title": "Automated detection of European wild mammal species in camera trap images with an existing and pre-trained computer vision model (European Journal of Wildlife Research)",
+      "url": "https://link.springer.com/article/10.1007/s10344-020-01404-y",
+      "kind": "primary"
+    }
+  ]
+}

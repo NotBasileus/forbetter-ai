@@ -1,0 +1,37 @@
+{
+  "id": "2025-06-30-ai-decodable-text-generators-test",
+  "date": "2025-06-30",
+  "added": "2026-12-21",
+  "title": "AI text tools wrote usable passages, but too-hard texts for beginners: UT Austin",
+  "project": "ai-decodable-text-tools-evaluation",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Ratings of generated texts with no measured gain for readers",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Researchers at the University of Texas at Austin.",
+  "in_short": "Researchers asked six AI tools, including ChatGPT, to write practice texts for struggling readers. Ordinary passages were mostly fit for use, but texts meant for beginning readers were often too difficult or unnatural.",
+  "impact": "On the Learning Disabilities Research and Practice abstract: six AI tools were given simple, detailed and decodable-text prompts. Most outputs read above the grade level requested and were less simple in syntax than human-written science passages. Simple and detailed prompts gave texts largely free of odd content.",
+  "caveats": "Texts were rated by readability measures and the researchers, not tried with students. Tools and versions change quickly. Close call: decodable texts, a main task tested, failed while other prompts worked, so the outcome is mixed.",
+  "in_detail": "A comparison of AI-generated passages with human-written grade-level science reading materials on readability, text complexity and syntactic simplicity, plus holistic ratings. Prompts specified grade level, a science topic, or decodable text for beginning readers.",
+  "sources": [
+    {
+      "title": "Can Artificial Intelligence Tools Generate Text That is Useful for Reading Practice? (Learning Disabilities Research and Practice)",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/09388982251352564",
+      "kind": "primary"
+    },
+    {
+      "title": "AI tutors are now common in early reading instruction. Do they actually work? (Education Week)",
+      "url": "https://www.edweek.org/technology/ai-tutors-are-now-common-in-early-reading-instruction-do-they-actually-work/2025/11",
+      "kind": "independent"
+    }
+  ]
+}

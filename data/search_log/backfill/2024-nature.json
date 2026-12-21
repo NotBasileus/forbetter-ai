@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2024-nature-1",
@@ -293,6 +293,41 @@
     "bf-2024-nature-15"
    ],
    "category": "nature"
+  },
+  {
+   "title": "AI predicts whale movements to reduce deadly ship strikes (Earth.com)",
+   "url": "https://www.nature.com/articles/s41598-024-80084-z",
+   "date": "2024-11-25",
+   "category": "nature",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-11-25-rutgers-right-whale-presence-ml",
+   "reason": "Earth.com (2025-02-12) has no figures; entry from the Scientific Reports paper. Logistic regression baseline may not be standard practice, so minor (lower reading)."
+  },
+  {
+   "title": "Whale Safe (UCSB Benioff Ocean Science Lab)",
+   "url": "https://bosl.ucsb.edu/project/whale-safe",
+   "date": "2024-04-11",
+   "category": "nature",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Project page reports no result; the only figure found (ships slowed 59% of the time in 2023, KCBX) comes from AIS ship tracking, not the AI whale detection, so the AI's part in it is not stated."
+  },
+  {
+   "title": "Deep learning detector of invasive alien frogs on an island at the invasion front (bioRxiv)",
+   "url": "https://www.biorxiv.org/content/10.1101/2024.07.27.605431.full.pdf",
+   "date": "2024-07-29",
+   "category": "nature",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-07-29-iriomote-invasive-frog-call-detector-preprint",
+   "reason": "also wrote journal follow-up 2025-03-04-iriomote-invasive-frog-detector-journal (Biological Invasions; figures lower than preprint)"
   }
  ]
 }

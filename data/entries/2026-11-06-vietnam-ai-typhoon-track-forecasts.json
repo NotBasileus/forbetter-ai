@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-06-vietnam-ai-typhoon-track-forecasts",
+  "date": "2026-11-06",
+  "added": "2026-12-21",
+  "title": "AI forecasts cut typhoon track error 45% over a season: Viet Nam, Google, Weathernews",
+  "project": "vietnam-ai-typhoon-forecasts",
+  "category": "weather",
+  "regions": [
+    "Viet Nam"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Track error 45% below physics models over seven typhoons",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Viet Nam's National Meteorological and Hydrological Administration with Google and Weathernews.",
+  "in_short": "Viet Nam fed AI cyclone and flood forecasts into its national disaster dashboard before the 2025 typhoon season. Over the season's seven typhoons, the AI tracks were much closer than standard forecasts.",
+  "impact": "On the UNDRR, WMO, IFRC and ITU case study of November 6, 2026, citing Weathernews: across the season's seven typhoons, the AI models showed a 45% reduction in cyclone track error compared with numerical weather prediction.",
+  "caveats": "The figure comes from Weathernews, a partner, as cited in the case study; the models are not named and the reference is not given in full. Whether warnings or evacuations changed is not reported. The figure was likely first published in 2025.",
+  "in_detail": "AI-derived cyclone-track and flood forecasts were integrated into the national disaster management dashboard ahead of the 2025 season and compared with physics-based numerical prediction for the same storms.",
+  "sources": [
+    {
+      "title": "Leveraging AI to enhance multi-hazard early warning systems (PreventionWeb)",
+      "url": "https://www.preventionweb.net/quick/105392",
+      "kind": "primary"
+    }
+  ]
+}

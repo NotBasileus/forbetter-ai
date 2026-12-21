@@ -1,0 +1,32 @@
+{
+  "id": "2026-04-29-va-aieff-efax-processing-time",
+  "date": "2026-04-29",
+  "added": "2026-12-21",
+  "title": "AI fax sorting cut handling time per document by 31%: VA Bay Pines",
+  "project": "va-aieff-efax-routing",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Handling time per document fell from 4.5 to 3.1 minutes",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The Veterans Health Administration, at the C.W. Bill Young VA Medical Center in Bay Pines, Florida.",
+  "in_short": "A VA hospital in Florida uses AI to read incoming faxes about veterans' outside care and file them in the right part of the health record. Staff now spend about a third less time on each document than when they did it by hand.",
+  "impact": "On the VA News article: at Bay Pines, average handling time per document fell from 4.5 to 3.1 minutes, a 31% cut, saving about 560 minutes per 400 documents, or nearly 4,000 minutes a week at current volumes. The VA also reports fewer backlogs and rework, without figures.",
+  "caveats": "Reported by the VA about its own tool; the article does not say how or over what period the times were measured. Results are for one medical center since a late-2025 launch. It is not shown whether veterans' care was faster as a result, or whether only staff time was freed.",
+  "in_detail": "AIEFF reviews community care eFaxes, pulls out key details, renames the files and routes them to the right place in the record, work staff previously did by hand. The comparison is the manual average before launch. National results are described only as early and give no figures.",
+  "sources": [
+    {
+      "title": "AI tool helps VA process community care faster (VA News)",
+      "url": "https://news.va.gov/146452/ai-tool-va-process-community-care-faster/",
+      "kind": "primary"
+    }
+  ]
+}

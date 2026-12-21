@@ -1,0 +1,33 @@
+{
+  "id": "2022-08-24-consumer-reports-auto-caption-errors",
+  "date": "2022-08-24",
+  "added": "2026-12-21",
+  "title": "Automatic captions erred often, more for non-native speakers: Consumer Reports",
+  "project": "auto-caption-accuracy-study",
+  "category": "accessibility",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "nonprofit",
+    "university"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Error rates against human transcripts; no earlier baseline to compare",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "Consumer Reports with researchers at Northeastern University and Pomona College.",
+  "in_short": "A test of automatic captions on seven popular platforms, including Zoom and YouTube, found frequent mistakes, even on clear talks. Errors were higher for speakers whose first language was not English, which matters for deaf users.",
+  "impact": "Per Consumer Reports: nearly 850 TED Talks were run through seven platforms and compared with human transcripts. Some platforms got about 1 in 10 words wrong; Zoom ranged from 2 errors per 100 words to nearly 1 in 3. Its average gap between native and non-native speakers was 3.6 points, on top of roughly 8% of words wrong.",
+  "caveats": "TED Talks are clear, single-speaker audio, so real meetings may be worse. Funded by Consumer Reports; the study was under peer review. Close call: a finding of harm and bias in tools in wide use, rated a setback.",
+  "in_detail": "Captions from BlueJeans, Webex, Google Meet, Zoom, Microsoft Stream, Facebook and YouTube were scored against volunteer-made transcripts. Models controlling for age, gender, race and ethnicity, first language and speech rate found only gender and first language independently affected errors.",
+  "sources": [
+    {
+      "title": "Lost in Transcription: Auto-Captions Often Fall Short on Zoom, Facebook, Others (Consumer Reports)",
+      "url": "https://www.consumerreports.org/disability-rights/auto-captions-often-fall-short-on-zoom-facebook-and-others-a9742392879",
+      "kind": "independent"
+    }
+  ]
+}

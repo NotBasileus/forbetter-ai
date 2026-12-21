@@ -1,0 +1,37 @@
+{
+  "id": "2025-12-15-pennsylvania-dhs-document-ai-pilot",
+  "date": "2025-12-15",
+  "added": "2026-12-21",
+  "title": "AI document check cut illegible benefit papers by 80% in a pilot: Pennsylvania DHS",
+  "project": "pennsylvania-dhs-document-processing",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Illegible or wrong documents cut to a fifth",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The Pennsylvania Department of Human Services.",
+  "in_short": "Pennsylvania's benefits offices piloted an AI that checks documents people upload, such as pay slips, for blur and relevance. Far fewer unusable documents came in, and staff saved hundreds of hours.",
+  "impact": "On the department's December 15, 2025 announcement: in a two-month pilot from October, about 12,000 documents were scanned and 25% were flagged; illegible or incorrect documents fell by 80% and county assistance office staff saved more than 700 hours.",
+  "caveats": "The department's own figures from a short pilot; how the 80% and the hours were measured is not stated. Whether applicants got decisions faster is not reported. The tool does not decide eligibility.",
+  "in_detail": "Intelligent document processing screens uploads for image quality and relevance as applicants submit them, so problems can be fixed before a caseworker reviews the file. A separate SNAP case checker announced at the same time is not described as AI.",
+  "sources": [
+    {
+      "title": "Shapiro Administration launches new tools to improve customer experience (Pennsylvania DHS)",
+      "url": "https://www.pa.gov/agencies/dhs/newsroom/new-tools-to-improve-customer-experience",
+      "kind": "primary"
+    },
+    {
+      "title": "Government is complicated: these states are trying to make it simpler (Governing)",
+      "url": "https://www.governing.com/magazine/government-is-complicated-these-states-are-trying-to-make-it-simpler",
+      "kind": "independent"
+    }
+  ]
+}

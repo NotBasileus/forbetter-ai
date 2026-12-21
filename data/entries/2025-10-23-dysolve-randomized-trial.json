@@ -1,0 +1,38 @@
+{
+  "id": "2025-10-23-dysolve-randomized-trial",
+  "date": "2025-10-23",
+  "added": "2026-12-21",
+  "title": "AI reading games gave a small gain that missed significance in a trial: Dysolve",
+  "project": "dysolve",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Reading score effect of 0.095 SD, p = .057, against usual teaching",
+  "evidence": "independent",
+  "method": "randomized",
+  "outcome": "setback",
+  "who": "The University of Delaware's Center for Research in Education and Social Policy, evaluating Dysolve, with funding from EduNational.",
+  "in_short": "In a randomized trial with struggling readers in grades 3 to 8, students given an AI program of reading-related games scored only slightly higher than classmates, and the gap was not clearly beyond chance.",
+  "impact": "On the University of Delaware report, 848 students in 32 schools in 9 states were randomized. The intent-to-treat effect on reading scores was +0.095 standard deviations, with p = .057. Most treated students used the program for under 3 hours, against a recommended minimum of 9.",
+  "caveats": "Low use limits what the trial shows; a larger effect at full use is the authors' projection, not a measurement. Close call: the only main outcome missed the usual 5% significance level, so it is rated a setback rather than an advance. The trial ran partly during the pandemic.",
+  "in_detail": "A preregistered field trial over the 2022-23 to 2024-25 school years, randomizing within grade and school among students near the 10th percentile on prior state tests, mostly from low-income districts. Dysolve was added to regular instruction; treatment-on-treated analyses linked more use to larger gains.",
+  "sources": [
+    {
+      "title": "Results from a Randomized Trial of the Dysolve Program for Students with Reading Difficulties (University of Delaware CRESP)",
+      "url": "https://www.cresp.udel.edu/publication/dysolve-rct-results/",
+      "kind": "independent"
+    },
+    {
+      "title": "Dysolve Randomized Field Trial (University of Delaware CRESP)",
+      "url": "https://www.cresp.udel.edu/research-project/dysolve-randomized-field-trial/",
+      "kind": "independent"
+    }
+  ]
+}

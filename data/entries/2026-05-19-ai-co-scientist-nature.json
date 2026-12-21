@@ -1,0 +1,34 @@
+{
+  "id": "2026-05-19-ai-co-scientist-nature",
+  "date": "2026-05-19",
+  "added": "2026-12-21",
+  "title": "AI co-scientist's lab-validated hypotheses published in Nature: Google",
+  "project": "google-ai-co-scientist",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2025-02-19-ai-co-scientist-lab-validations",
+  "who": "Google and academic collaborators, in Nature.",
+  "in_short": "Google's AI co-scientist, which proposed research ideas later tested in the lab, passed peer review in Nature. The paper reports new drug-repurposing candidates for a blood cancer confirmed in lab dishes.",
+  "impact": "On the Nature abstract: the system helped identify new drug-repurposing candidates and synergistic combination therapies for acute myeloid leukaemia, validated in in vitro experiments. Automated evaluations showed hypothesis quality improving with more computing time. Validation covered drug repurposing, new target discovery and antimicrobial resistance mechanisms.",
+  "caveats": "Laboratory results only. The abstract gives no figures, so it was not checked whether numbers changed from the 2025 preprint.",
+  "in_detail": "The peer-reviewed version of the multi-agent Gemini system that generates, critiques and ranks hypotheses through a tournament process, with three biomedical validation studies.",
+  "sources": [
+    {
+      "title": "Accelerating scientific discovery with Co-Scientist (Nature)",
+      "url": "https://www.nature.com/articles/s41586-026-10644-y",
+      "kind": "primary"
+    }
+  ]
+}

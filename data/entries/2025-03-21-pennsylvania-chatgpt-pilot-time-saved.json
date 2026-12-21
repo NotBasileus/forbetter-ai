@@ -1,0 +1,38 @@
+{
+  "id": "2025-03-21-pennsylvania-chatgpt-pilot-time-saved",
+  "date": "2025-03-21",
+  "added": "2026-12-21",
+  "title": "State staff report saving 95 minutes a day with ChatGPT in a pilot: Pennsylvania",
+  "project": "pennsylvania-genai-pilot",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "About 95 minutes a day saved; under a third of work time",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The Commonwealth of Pennsylvania with OpenAI, with support from Carnegie Mellon University.",
+  "in_short": "State employees in a year-long ChatGPT pilot said it saved them time on routine work. Whether the public got faster or better service was not measured.",
+  "impact": "On Carnegie Mellon's March 21, 2025 report of the results: users in the 12-month pilot saved on average 95 minutes a day, and most participating employees reported positive experiences.",
+  "caveats": "The state's own figure, likely from participants' reports; the number of participants and how time was measured are not given here. It shows staff time freed, not a change in service to residents.",
+  "in_detail": "State employees in several agencies used ChatGPT Enterprise for writing, summarizing and research tasks during a pilot launched in 2024. The state then expanded generative AI tools to more staff.",
+  "sources": [
+    {
+      "title": "Shapiro unveils AI pilot program results at Carnegie Mellon (Carnegie Mellon University)",
+      "url": "https://www.cmu.edu/news/stories/archives/2025/march/shapiro-unveils-ai-pilot-program-results-at-carnegie-mellon",
+      "kind": "independent"
+    },
+    {
+      "title": "Digital States Survey 2026 (Government Technology)",
+      "url": "https://www.govtech.com/digitalstates2026",
+      "kind": "independent"
+    }
+  ]
+}

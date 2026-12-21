@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-19-openai-bsd-rank-conjecture-claim",
+  "date": "2026-12-19",
+  "added": "2026-12-21",
+  "title": "AI model posts claimed proof of the rank part of Birch and Swinnerton-Dyer: OpenAI",
+  "project": "openai-math-release",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Claimed proof of part of a Millennium Prize problem; unchecked",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-12-15-openai-beal-conjecture-claim",
+  "who": "OpenAI, using an unreleased internal model.",
+  "in_short": "OpenAI posted an AI-written proof of the rank part of the Birch and Swinnerton-Dyer conjecture, one of the $1 million Millennium Prize problems, with computer-checkable code. No one outside the company has checked it yet.",
+  "impact": "On The Next Web's report: OpenAI posted the materials on December 19, 2026, with 23,600 Lean files covering the rank result and related finiteness and Riemann-type results. An OpenAI staff member compared the six main theorem statements with reference versions and found all six matched, but did not run the proofs. The main manuscript is about 900 pages.",
+  "caveats": "No outside check had been reported, and the Clay Institute had not accepted it; its prize requires publication and two years of scrutiny. The claim leaves the conjecture's leading-coefficient formula open in general. OpenAI's repository warns that unformalised parts could have problems.",
+  "in_detail": "The posting claims the rank of an elliptic curve over the rationals equals the order of vanishing of its L-function, with three companion manuscripts posted the same day on Tate-Shafarevich finiteness, a Riemann hypothesis for these L-functions, and the Tate conjecture for divisors in positive characteristic. Only a statement comparison has been reported, not an independent replay of the formal proofs.",
+  "sources": [
+    {
+      "title": "OpenAI says its AI proved the Birch and Swinnerton-Dyer rank conjecture (The Next Web)",
+      "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
+      "kind": "independent"
+    }
+  ]
+}

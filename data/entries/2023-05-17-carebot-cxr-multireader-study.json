@@ -1,0 +1,33 @@
+{
+  "id": "2023-05-17-carebot-cxr-multireader-study",
+  "date": "2023-05-17",
+  "added": "2026-12-21",
+  "title": "Chest X-ray AI caught findings that some radiologists missed: Carebot",
+  "project": "carebot-ai-cxr",
+  "category": "health",
+  "regions": [
+    "Czech Republic"
+  ],
+  "org_types": [
+    "company",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Matched the best radiologist; no overall comparison figure",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Carebot and hospital radiologists, in an arXiv preprint.",
+  "in_short": "On 956 chest X-rays from a month of everyday hospital use, an AI tool spotted seven common findings about as well as the best of six radiologists, and better than the weakest.",
+  "impact": "On the arXiv preprint: the AI's sensitivity was 0.864 for consolidation, 0.953 for pleural effusion, 0.905 for lung lesions, 0.837 for an enlarged heart and 0.875 for collapsed lung. The lowest-scoring radiologists had 0.182, 0.400, 0.238, 0.347 and 0.375 on the same findings; the best matched or beat the AI.",
+  "caveats": "Run by the tool's maker at one hospital; confidence intervals are wide for rare findings. Specificity is not given in the summary. Rated on the typical comparison, not the weakest reader.",
+  "in_detail": "A multi-reader study comparing the deep learning detector with six individual radiologists on 956 X-rays collected during one month of clinical use, for atelectasis, consolidation, effusion, lesions, subcutaneous emphysema, cardiomegaly and pneumothorax.",
+  "sources": [
+    {
+      "title": "Can Deep Learning Reliably Recognize Abnormality Patterns on Chest X-rays? A Multi-Reader Study (arXiv)",
+      "url": "https://arxiv.org/abs/2305.10116",
+      "kind": "primary"
+    }
+  ]
+}

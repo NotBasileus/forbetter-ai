@@ -1,0 +1,42 @@
+{
+  "id": "2018-03-15-rfcx-guardian-tambopata-arrests",
+  "date": "2018-03-15",
+  "added": "2026-12-21",
+  "title": "Chainsaw-listening phones led to two logging arrests in Peru: Rainforest Connection",
+  "project": "rainforest-connection-guardian",
+  "category": "nature",
+  "regions": [
+    "Peru"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Two arrests in a pilot, with no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Rainforest Connection, the Infierno native community, SPDA and Peruvian environmental prosecutors.",
+  "in_short": "Listening devices that detect chainsaw sounds alerted an indigenous community in the Peruvian Amazon to illegal logging. Police caught two loggers in the act.",
+  "impact": "Per Actualidad Ambiental (in Spanish), on 14 March 2018 two illegal loggers were caught felling three trees in the Infierno community's concession, after its real-time detection system raised the alarm. A 2019 report confirms these were Rainforest Connection Guardians; NBC News describes the machine learning sound analysis.",
+  "caveats": "One pilot with two arrests; no measure of logging reduced. The 2018 report does not name the system, which is linked by a 2019 article from the same outlet. Reported by partners in the project.",
+  "in_detail": "Guardians are recycled phones with solar panels placed in trees, streaming forest sound for analysis that flags chainsaws, gunshots and trucks. Units were installed at about six sites in the Tambopata reserve buffer zone in 2018.",
+  "sources": [
+    {
+      "title": "Madre de Dios: Detienen en flagrancia a 2 taladores ilegales (Actualidad Ambiental, in Spanish)",
+      "url": "https://www.actualidadambiental.pe/madre-de-dios-detienen-en-flagrancia-2-taladores-ilegales-dentro-de-concesion-de-comunidad-nativa-infierno/",
+      "kind": "independent"
+    },
+    {
+      "title": "Madre de Dios: tecnologia promueve acciones contra actividades ilegales en Tambopata (Actualidad Ambiental, in Spanish)",
+      "url": "https://www.actualidadambiental.pe/madre-de-dios-tecnologia-promueve-acciones-contra-actividades-ilegales-en-tambopata/",
+      "kind": "independent"
+    },
+    {
+      "title": "These tiny guardians are helping protect the world's forests (NBC News)",
+      "url": "https://www.nbcnews.com/mach/science/these-tiny-guardians-are-helping-protect-world-s-forests-ncna873016",
+      "kind": "independent"
+    }
+  ]
+}

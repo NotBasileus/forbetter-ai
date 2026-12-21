@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2023-safety-1",
@@ -559,6 +559,61 @@
     "bf-2023-safety-14"
    ],
    "category": "safety"
+  },
+  {
+   "title": "Companies turn to AI to improve workplace safety (SHRM)",
+   "url": "https://www.shrm.org/resourcesandtools/hr-topics/technology/pages/companies-turn-ai-improve-workplace-safety.aspx",
+   "date": "2023-09-24",
+   "category": "safety",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "no measured result for any AI tool; only hypothetical figure"
+  },
+  {
+   "title": "Seismologists deep earthquakes (phys.org, 2023-09)",
+   "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2023GL103909",
+   "date": "2023-09",
+   "category": "safety",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Virginia Tech Transportation Institute and NEC demonstrate intersection safety",
+   "url": "https://news.vt.edu/content/news_vt_edu/en/articles/2023/05/vtti-nec-research-intersection-safety.html",
+   "date": "2023-06-05",
+   "category": "safety",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "demonstration on a test track with nothing measured"
+  },
+  {
+   "title": "WFP innovation project 57",
+   "url": "https://innovation.wfp.org/project/SKAI",
+   "date": "2023-03-01",
+   "category": "safety",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2023-03-01-wfp-skai-turkiye-earthquake-damage",
+   "reason": "undated WFP SKAI page; Turkiye 2023 deployment written up and dated to the 1st of the month after it (no dated source found); the page also lists Pakistan 2022, Hurricane Ian 2022 and 2025 Myanmar/Sri Lanka uses not yet written"
+  },
+  {
+   "title": "USDOT report dot 77358",
+   "url": "https://rosap.ntl.bts.gov/view/dot/77358/dot_77358_DS1.pdf",
+   "date": "2023-01-01",
+   "category": "safety",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "research brief analysing past crash data with ML; signal-control part gives no figures; no measured result"
   }
  ]
 }

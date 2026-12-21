@@ -1,0 +1,6 @@
+{
+  "id": "iriomote-invasive-frog-detector",
+  "name": "Iriomote invasive frog call detector",
+  "description": "A BirdNET-based sound classifier from Kyoto University researchers that listens for invasive frogs and toads on Iriomote Island, Japan.",
+  "status": "active"
+}

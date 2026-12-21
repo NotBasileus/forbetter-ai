@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-15-google-deep-review-manuscripts",
+  "date": "2026-12-15",
+  "added": "2026-12-21",
+  "title": "AI reviewer gave pre-submission feedback on 16,000+ manuscripts: Google Deep Review",
+  "project": "google-deep-review",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use count only; no effect on papers measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Google, with four computer science conferences.",
+  "in_short": "Four major computer science conferences let authors run their papers through Google's AI reviewer before submitting. Google reports wide use, but not whether the feedback improved the papers.",
+  "impact": "On Google Research's December 15, 2026 post: Deep Review gave pre-submission feedback to authors of more than 16,000 manuscripts at STOC 2026, ICML 2026, NeurIPS 2026 and ICLR 2027, and was offered to STOC 2027 reviewers. After a public release it had reviewed more than 80,000 documents.",
+  "caveats": "Google's own use counts; no benefit was measured, such as fewer errors, better reviews or acceptance rates. The post gives no launch dates, so use may have been reported earlier.",
+  "in_detail": "The tool reads a full manuscript and returns comments to the authors ahead of peer review. The figures are counts of manuscripts and documents processed, with no comparison group or quality measure.",
+  "sources": [
+    {
+      "title": "Asking bold questions, accelerating breakthroughs (Google Research)",
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+      "kind": "primary"
+    }
+  ]
+}

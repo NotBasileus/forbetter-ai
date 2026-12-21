@@ -1,0 +1,32 @@
+{
+  "id": "2025-08-22-fda-ai-device-early-recalls",
+  "date": "2025-08-22",
+  "added": "2026-12-21",
+  "title": "AI medical devices without clinical testing were recalled more often: JAMA Health Forum",
+  "project": "fda-cleared-ai-medical-devices",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "6.3% of devices recalled; early recalls about double typical",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "Researchers at Johns Hopkins University, Yale University and others, in JAMA Health Forum.",
+  "in_short": "Of 950 AI medical devices cleared in the US, 60 were linked to recalls, often for diagnostic or measurement errors. Over four in ten recalls came within a year of clearance, about double the usual rate, mostly for devices never tested on patients.",
+  "impact": "On the JAMA Health Forum paper: among 950 FDA-cleared AI devices, 60 (6.3%) were associated with 182 recall events. Diagnostic or measurement errors accounted for 109 recalls. 79 recalls (43.4%) came within 12 months of clearance, about double the rate reported for all 510(k) devices. Lack of clinical validation (odds ratio 2.8) and public company maker (odds ratio 5.9) were independently linked to recall.",
+  "caveats": "A cross-sectional study of recall records to November 2024; recalls show reported problems, not measured harm to patients. Recall-free survival was still 96.6% at one year. Validation status came from FDA summaries, which may be incomplete.",
+  "in_detail": "All FDA-cleared AI-enabled devices were matched to the Center for Devices and Radiological Health recall database. Kaplan-Meier analysis estimated recall-free survival, and multivariable logistic regression adjusted for validation status, maker type, clearance year and specialty. 108 recalls (59.3%) were unresolved at the study end.",
+  "sources": [
+    {
+      "title": "Early Recalls and Clinical Validation Gaps in Artificial Intelligence-Enabled Medical Devices (JAMA Health Forum, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12374217",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2023-03-01-wfp-skai-turkiye-earthquake-damage",
+  "date": "2023-03-01",
+  "added": "2026-12-21",
+  "title": "AI damage mapping assessed 600,000 buildings after the Türkiye earthquake: WFP SKAI",
+  "project": "wfp-skai",
+  "category": "safety",
+  "regions": [
+    "Turkey"
+  ],
+  "org_types": [
+    "intergovernmental",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "A count of buildings assessed, with no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The World Food Programme's Innovation Accelerator, with Google Research.",
+  "in_short": "After the 2023 earthquakes in Türkiye, a small World Food Programme team used an AI tool to scan satellite images for damaged buildings. Over about a month it assessed hundreds of thousands of buildings and found tens of thousands badly damaged.",
+  "impact": "On WFP Innovation's SKAI page: in a month-long deployment, a team of five assessed about 600,000 buildings with accuracy above 81%, identifying over 28,000 heavily damaged or destroyed structures. In under a week it covered 530 square kilometres of three cities, finding over 7,000 severely damaged structures among 265,000 buildings.",
+  "caveats": "Figures come from WFP's own undated project page; the date is the 1st of the month after the deployment and may be wrong. WFP says the effect on the response was hard to measure and not extensively verified. The page also reports uses after the 2022 Pakistan floods, Hurricane Ian and 2025 disasters, not covered here.",
+  "in_detail": "SKAI is an open-source tool that compares pre- and post-disaster satellite images to classify building damage at scale. How the 81% accuracy was measured is not stated. WFP says the damage data was shared to support relief planning.",
+  "sources": [
+    {
+      "title": "SKAI project page (WFP Innovation)",
+      "url": "https://innovation.wfp.org/project/SKAI",
+      "kind": "primary"
+    }
+  ]
+}

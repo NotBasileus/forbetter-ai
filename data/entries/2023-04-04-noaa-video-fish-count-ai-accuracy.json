@@ -1,0 +1,34 @@
+{
+  "id": "2023-04-04-noaa-video-fish-count-ai-accuracy",
+  "date": "2023-04-04",
+  "added": "2026-12-21",
+  "title": "AI matched manual fish counts for some species but only 7 of 23 reliably: NOAA",
+  "project": "noaa-gfisher-video-fish-counts",
+  "category": "nature",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Close to manual counts for few species; no time saving measured",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "NOAA's Southeast Fisheries Science Center, Mississippi State University, Kitware and partners.",
+  "in_short": "Fisheries scientists tested AI that counts fish in underwater survey videos against counts made by people. It did well for some species but was precise enough for only about a third of the 23 tested.",
+  "impact": "On the Frontiers in Marine Science paper: on 315 survey videos from 2021, counts for red snapper matched manual counts exactly 42.03% of the time and within one fish 79.22% of the time, with r2 of 0.944 and 7.1% false positives. Whitebone porgy matched exactly 86.96% of the time. Only 7 of 23 species had a coefficient of variation below 25%.",
+  "caveats": "Tested on past videos, not yet used in the survey's routine counts. Results vary widely by species. The authors' estimate that about 90% of red snapper reads at low-density stations could be automated is a projection, not measured.",
+  "in_detail": "Detection, tracking and classification models trained on 603,533 annotations across 146 classes produced maximum-count indices from baited remote underwater videos of the Gulf of Mexico survey. The authors propose a semi-automated workflow in which simple videos are automated with light quality checks.",
+  "sources": [
+    {
+      "title": "Estimating precision and accuracy of automated video post-processing for optics-based fish sampling (Frontiers in Marine Science)",
+      "url": "https://frontiersin.org/articles/10.3389/fmars.2023.1150651/pdf",
+      "kind": "primary"
+    }
+  ]
+}

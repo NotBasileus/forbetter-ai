@@ -1,0 +1,39 @@
+{
+  "id": "2022-10-28-memphis-ai-pothole-detection-75-percent-more",
+  "date": "2022-10-28",
+  "added": "2026-12-21",
+  "title": "Bus camera AI found 75% more potholes than before in three months: Memphis",
+  "project": "memphis-bus-camera-pothole-detection",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Potholes found up 75%; a throughput gain under three times",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "updates": "2020-10-14-memphis-ai-pothole-detection",
+  "who": "The City of Memphis with Google Cloud and its partner SpringML.",
+  "in_short": "Memphis uses AI on bus and code enforcement camera video to find potholes and overgrown or derelict properties. Within three months the city identified about three quarters more potholes than before, rather than waiting for residents to report them.",
+  "impact": "Per the Google Cloud article on the National League of Cities site: within three months, more than 800 potholes were approved for action, 75% more potholes identified than before. Over 100 potholes on state roads were referred to the Tennessee DOT. Google's January 2021 blog said the work helped Memphis repair 63,000 potholes in one year.",
+  "caveats": "A sponsored article by the technology provider, repeating the city's account; no period or method is given for the 75% comparison. Earlier, only about 20% of potholes were reported through 311. Effects on road safety or claims were not measured. The result may first have appeared before this article.",
+  "in_detail": "TensorFlow object detection models were trained on 30 days of city bus video and 360-degree video from a code enforcement vehicle, then combined with paving, property, tax and 311 data in BigQuery. Public works staff confirm detections before work tickets are raised.",
+  "sources": [
+    {
+      "title": "Using AI and machine learning to proactively address urban blight (National League of Cities)",
+      "url": "https://www.nlc.org/article/2022/10/28/using-ai-and-machine-learning-to-proactively-address-urban-blight",
+      "kind": "primary"
+    },
+    {
+      "title": "Using machine learning to improve road maintenance (Google Cloud blog)",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/video-intelligence-machine-learning-improves-pothole-detection",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2026-food-water-1",
@@ -296,6 +296,110 @@
    "outcome": "skipped",
    "reason": "September 2025 and no results yet; the system was not running.",
    "category": "food-water"
+  },
+  {
+   "title": "Chinese farmer loses 10 hectares of crops after following AI seed advice (Kompas, in Indonesian)",
+   "url": "https://www.thestar.com.my/news/nation/2026/08/11/ai-pest-control-advice-destroys-farmers-entire-sesame-crop",
+   "date": "2026-08-01",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-08-01-anhui-ai-herbicide-advice-sesame-loss",
+   "reason": "Kompas blocked; The Star (citing China Press) and the OECD incident record carry the details; dated to the earliest Chinese reports"
+  },
+  {
+   "title": "2026 Journal of Environmental Management study: five AI advisory systems incl. ChatGPT tested on 20 crop-and-pest scenarios; some advised broad-spectrum insecticides without evidence (cited by CropLife)",
+   "url": "https://www.fao.org/agroecology/new-knowledge-module/germinate/detail/1681631/en",
+   "date": "2026-08-07",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-08-07-ai-crop-protection-advice-bias",
+   "reason": "Dated by Crossref DOI registration; ScienceDirect blocked; mixed since most advice was sound"
+  },
+  {
+   "title": "2026 University of Florida evaluation of conversational geospatial AI tools for agriculture: of 13 found, 6 assessed, 3 had errors, none cited sources (cited by CropLife)",
+   "url": "https://ask.ifas.ufl.edu/publication/SS764",
+   "date": "2026-10-04",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-10-04-uf-geoai-farm-tools-review",
+   "reason": "Self-reported because the authors lab built Gaia Bot, one of two tools assessed; mixed"
+  },
+  {
+   "title": "Rewriting smallholder finance: how AI is changing the game (Microsoft, eSusFarm)",
+   "url": "https://news.microsoft.com/source/emea/features/ai-smallholder-farmer-finance-esusfarm/",
+   "date": "2026-05-19",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-05-19-esusfarm-smallholder-insurance-users",
+   "reason": "Use counts only (380,000 farmers engaged): method none, minor. Written up the same night by the nightly run; that entry kept."
+  },
+  {
+   "title": "Georgia city uses AI tech to target water line repairs (CRH)",
+   "url": "https://www.crh.com/?p=57686",
+   "date": "2026-05-06",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-01-27-civilsense-georgia-city-leaks",
+   "reason": "An Oldcastle copy may date from January 2026 but would not open; dated to the CRH page. Rated like the Hailey CivilSense entry. Written up the same night by the nightly run; that entry kept."
+  },
+  {
+   "title": "Operators are building trust in ML recommendations at wastewater plants (WWD)",
+   "url": "https://www.wwdmag.com/collection-systems/article/55374932/operators-are-building-trust-in-machine-learning-recommendations-at-wastewater-plants",
+   "date": "2026-05-08",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-05-08-jacobs-wastewater-ml-chemical-energy-cuts",
+   "reason": "Article by the operator firm engineers: self-reported, cited as primary; 49% best site not rated, typical 10-25% efficiency: minor."
+  },
+  {
+   "title": "ReFED 2026 AI report",
+   "url": "https://refed.org/uploads/2026-refed-ai-report-final.pdf",
+   "date": "2026-05-01",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-05-01-kitro-food-waste-five-sites",
+   "reason": "Report dated May 2026 only (1st of month). Also wrote 2026-05-01-winnow-vision-food-waste-cut, -leanpath-food-waste-cut, -strella-ripening-sensors-food-saved, -spoiler-alert-surplus-food, -mill-home-food-waste-decline, -cargill-carve-meat-yield. Afresh skipped (projections), UBI accuracy not a waste result. KITRO mixed (one of five sites no gain)."
+  },
+  {
+   "title": "CottonAce Kharif 2021 field report (Wadhwani AI)",
+   "url": "https://wadhwaniai.org/cottonace_k21",
+   "date": "",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Farmers use predictive analytics to optimize irrigation (Dell)",
+   "url": "https://www.dell.com/da-dk/perspectives/farmers-use-predictive-analytics-to-optimize-irrigation-amidst-climate-change/",
+   "date": "",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead"
   }
  ]
 }

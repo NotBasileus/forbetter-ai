@@ -1,0 +1,35 @@
+{
+  "id": "2023-01-03-gabon-ai-camera-trap-alerts-peer-reviewed",
+  "date": "2023-01-03",
+  "added": "2026-12-21",
+  "title": "Peer review confirms AI camera traps alerting Gabon rangers: Hack the Planet",
+  "project": "hack-the-planet-ai-camera-traps",
+  "category": "nature",
+  "regions": [
+    "Gabon"
+  ],
+  "org_types": [
+    "company",
+    "university",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2021-11-10-gabon-ai-camera-trap-satellite-alerts-preprint",
+  "who": "Hack the Planet, a venture of Q42, with the University of Stirling, Gabon's national parks agency, WWF and others.",
+  "in_short": "The Gabon pilot of AI cameras that alert rangers to elephants by satellite passed peer review in Methods in Ecology and Evolution.",
+  "impact": "On Q42's project page summarising the paper: over a 72-day pilot in Lope National Park, five cameras took more than 800 photos, 217 of them of elephants. The AI recognised elephants with 82% accuracy, and alerts reached rangers in about seven minutes on average.",
+  "caveats": "Figures come from the developer's summary of the paper; the journal article was not opened. No comparison with standard camera traps, and no measure of conflict or poaching avoided. The page says the system was later adapted for bears in Romania, with no results given.",
+  "in_detail": "The peer-reviewed version reports the same on-device classification and Iridium satellite alerting, tested in a rainforest setting. A linked application triggers sound and light deterrents when elephants are detected near villages.",
+  "sources": [
+    {
+      "title": "AI-powered wildlife camera (Q42)",
+      "url": "https://q42.nl/en/work/ai-wildlife-camera",
+      "kind": "primary"
+    }
+  ]
+}

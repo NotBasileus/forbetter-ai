@@ -1,0 +1,6 @@
+{
+  "id": "noaa-gfisher-video-fish-counts",
+  "name": "NOAA automated fish counts from survey videos",
+  "description": "NOAA Southeast Fisheries Science Center models, built with Kitware's VIAME tools, that detect, track and count fish in underwater survey videos in the Gulf of Mexico.",
+  "status": "active"
+}

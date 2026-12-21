@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks; then 2020-01-01 to 2020-03-31 (Q1 2020), at least three searches per category plus lead rechecks",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks; then 2020-01-01 to 2020-03-31 (Q1 2020), at least three searches per category plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2020-safety-1",
@@ -75,6 +75,18 @@
     "bf-2020-safety-5"
    ],
    "category": "safety"
+  },
+  {
+   "title": "AI roadway safety and work zone detection in Nevada uncovered 20% more crashes (USDOT ITS Deployment Evaluation)",
+   "url": "https://www.itskrs.its.dot.gov/2022-b01642",
+   "date": "2020-04-01",
+   "category": "safety",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2020-04-01-waycare-rtc-crash-detection-response",
+   "reason": "17% primary-crash figure already on site (2018-11-26 entry); new figures are 20% more crashes found and 9-10 min faster response, from the RTC Roads & Bridges article"
   }
  ]
 }

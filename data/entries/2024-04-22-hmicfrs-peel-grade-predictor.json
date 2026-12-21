@@ -1,0 +1,33 @@
+{
+  "id": "2024-04-22-hmicfrs-peel-grade-predictor",
+  "date": "2024-04-22",
+  "added": "2026-12-21",
+  "title": "Proof of concept predicted police inspection grades in 60% of cases: HMICFRS",
+  "project": "hmicfrs-peel-predictor",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy figure with no comparison method",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "His Majesty's Inspectorate of Constabulary and Fire and Rescue Services, the Home Office's Accelerated Capability Environment and The London Data Company.",
+  "in_short": "England and Wales's police inspectorate tested a machine learning tool that estimates how well each force investigates crime before inspectors visit, using public data, on past grades.",
+  "impact": "Per the GOV.UK case study: built in eight weeks from public data on 999 calls, crime levels and outcomes, the proof of concept predicted the right inspection grade for a force in around 60% of cases and was within one grade in around 90%.",
+  "caveats": "A proof of concept on past grades, not yet in use; no comparison with other ways of prioritising inspections. Reported by the government bodies involved. The number of forces tested is not given.",
+  "in_detail": "The tool covers one PEEL question, how well forces investigate crime, and is meant to help prioritise inspections. Deployment into live systems was planned over 18 months.",
+  "sources": [
+    {
+      "title": "Machine learning helps flag issues with police forces sooner (GOV.UK)",
+      "url": "https://www.gov.uk/government/case-studies/machine-learning-helps-flag-issues-with-police-forces-sooner",
+      "kind": "primary"
+    }
+  ]
+}

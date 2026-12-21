@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks; then 2021-01-01 to 2021-03-31 (Q1 2021), at least three searches per category plus lead rechecks; then light-month extra pass (Jan and Apr 2020; Feb, Mar, Aug and Oct 2021), 2026-12-20",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks; then 2021-01-01 to 2021-03-31 (Q1 2021), at least three searches per category plus lead rechecks; then light-month extra pass (Jan and Apr 2020; Feb, Mar, Aug and Oct 2021), 2026-12-20; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2021-energy-1",
@@ -135,6 +135,41 @@
     "bf-2021-energy-12"
    ],
    "category": "energy"
+  },
+  {
+   "title": "Battery research gets machine learning boost (Stanford HAI)",
+   "url": "https://hai.stanford.edu/news/battery-research-gets-machine-learning-boost",
+   "date": "2021-03-09",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "reason": "Decided the same night by the nightly run, which wrote this entry from a fuller source; kept as is.",
+   "entry_id": "2021-03-08-slac-scientific-ml-fast-charging-mechanism"
+  },
+  {
+   "title": "Smokey the AI (IEEE Spectrum)",
+   "url": "https://spectrum.ieee.org/smokey-the-ai",
+   "date": "2021-10-19",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2021-10-19-buzz-solutions-powerai-line-faults",
+   "reason": "Article by the vendor CTO, so cited as primary and self-reported; speed claim treated as bare assertion, rated on flagged counts (minor)."
+  },
+  {
+   "title": "ETIP SNET/ISGAN paper: Elia drones with AI defect detection",
+   "url": "https://etipsnet-platform.eu/wp-content/uploads/2026/12/ETIP-SNET-ISGAN-Paper-on-AI-Applications-in-Smart-Grids.pdf",
+   "date": "2021-01-01",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Savings come from drones replacing helicopter inspections; the AI defect detection's share is not separated and it is not the main element measured"
   }
  ]
 }

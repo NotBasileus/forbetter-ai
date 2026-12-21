@@ -1,0 +1,37 @@
+{
+  "id": "2026-10-04-uf-geoai-farm-tools-review",
+  "date": "2026-10-04",
+  "added": "2026-12-21",
+  "title": "Most farm satellite chat tools failed or could not be fully tested: UF/IFAS",
+  "project": "geoai-farm-chat-agents",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No usable comparison; usability check of six tools",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Researchers at the University of Florida's Institute of Food and Agricultural Sciences (UF/IFAS).",
+  "in_short": "University of Florida researchers tried six chat tools that answer farm questions from satellite maps. Only two could be fully assessed, three failed with errors, and none of them cited where their answers came from.",
+  "impact": "On the UF/IFAS Extension publication: 13 tools met the inclusion rule; seven were excluded for access, regional or technical limits; six were tested with three farm questions. Three could not be evaluated because of technical errors, one only partly because some features needed payment, and two (Gaia Bot and EOSDA Crop Monitoring) were fully assessed. Response times were about 3 to 11 seconds, except Xsupra at 37 to 50 seconds. No tool cited sources.",
+  "caveats": "A usability check, not an accuracy test: the authors did not compare outputs with ground truth. One of the two fully assessed tools, Gaia Bot, was built by the authors' own UF/IFAS lab. Three prompts on fields at one research centre.",
+  "in_detail": "An Extension review that screened geospatial AI agents for map processing, plain-language chat and free access, then tested them on three expert-written prompts about germination, freeze damage and soil pH over fields at the Southwest Florida Research and Education Center. Outputs were graded high, medium, low or not confirmed on access, functionality, transparency and response time.",
+  "sources": [
+    {
+      "title": "Using AI Chat and Satellite Maps for Farm Decisions: A Practical Evaluation of Available Tools (UF/IFAS EDIS)",
+      "url": "https://ask.ifas.ufl.edu/publication/SS764",
+      "kind": "primary"
+    },
+    {
+      "title": "How AI assistants help farmers effectively manage their fields (CropLife)",
+      "url": "https://www.croplife.com/smart-tech/how-ai-assistants-help-farmers-effectively-manage-their-fields/",
+      "kind": "independent"
+    }
+  ]
+}

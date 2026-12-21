@@ -1,0 +1,34 @@
+{
+  "id": "2025-10-10-genki-tamil-nadu-tb-case-finding",
+  "date": "2025-10-10",
+  "added": "2026-12-21",
+  "title": "AI X-ray reading doubled TB diagnoses in community screening: Tamil Nadu",
+  "project": "deeptek-genki-tamil-nadu-tb",
+  "category": "health",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "company",
+    "nonprofit",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "TB diagnoses 2.09 times those of conventional screening districts",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers with DeepTek and partners in Tamil Nadu's National TB Elimination Programme, in IJTLD Open.",
+  "in_short": "Mobile X-ray units in Tamil Nadu that used AI to read chest X-rays found about twice as many tuberculosis cases as districts screening the usual way, and the AI met the World Health Organization's accuracy targets.",
+  "impact": "On the IJTLD Open paper: the AI had sensitivity 0.93 and specificity 0.83 against sputum results, above the WHO minimum target profile. AI-assisted screening districts had 2.09 times as many TB diagnoses and a 2.86 times higher sputum positivity rate than five districts using conventional screening, from March 2023 to February 2024.",
+  "caveats": "A retrospective observational comparison between districts, not randomized; districts may differ in other ways. Co-authors include staff of the company that makes the software.",
+  "in_detail": "Genki v3.4.2 ran on site in mobile diagnostic units, scoring each X-ray for TB probability at a threshold of 0.22, with sputum testing as the reference. Five AI districts were compared with five control districts; only people aged 15 and over were included.",
+  "sources": [
+    {
+      "title": "AI-CAD enhances pulmonary TB detection and yield in active case finding (IJTLD Open, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12517255/",
+      "kind": "primary"
+    }
+  ]
+}

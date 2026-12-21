@@ -1,0 +1,43 @@
+{
+  "id": "2018-09-19-subseasonal-rodeo-ml-western-us",
+  "date": "2018-09-19",
+  "added": "2026-12-21",
+  "title": "Machine learning beat the US model on 2 to 6 week forecasts in the West: Microsoft",
+  "project": "microsoft-subseasonal-ml",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "First version claimed better skill with no figure",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Microsoft Research, Stanford and Atmospheric and Environmental Research, competing in a US Bureau of Reclamation and NOAA challenge.",
+  "in_short": "For a government forecasting challenge, researchers built machine learning models for temperature and rain two to six weeks ahead in the western US. On past and live forecasts they did better than the US operational model.",
+  "impact": "On the arXiv preprint: first version, 19 September 2018, said each model was significantly more accurate than the US CFSv2 model and the ensemble beat the top Rodeo competitor. The revised May 2019 version adds that, over 2011 to 2018, combining it with debiased CFSv2 raised skill 40 to 50% for temperature and 129 to 169% for precipitation.",
+  "caveats": "The builders' own figures. Rated on the first version, which gave no size; the sized gains appeared in a later revision. Skill at these lead times starts low, so large percentage gains are from a low base. Not used operationally.",
+  "in_detail": "An ensemble of two regression models: one selects predictors from many measurements and dynamical forecasts, the other uses nearest-neighbour features from past observations of the target. Tested in the year-long real-time Subseasonal Climate Forecast Rodeo and on 2011 to 2018 hindcasts.",
+  "sources": [
+    {
+      "title": "Improving Subseasonal Forecasting in the Western U.S. with Machine Learning (arXiv, version 1)",
+      "url": "https://arxiv.org/abs/1809.07394v1",
+      "kind": "primary"
+    },
+    {
+      "title": "Improving Subseasonal Forecasting in the Western U.S. with Machine Learning (arXiv, version 3)",
+      "url": "https://arxiv.org/abs/1809.07394v3",
+      "kind": "primary"
+    },
+    {
+      "title": "Improving subseasonal forecasting with machine learning (Microsoft Research)",
+      "url": "https://www.microsoft.com/en-us/research/blog/improving-subseasonal-forecasting-with-machine-learning/",
+      "kind": "primary"
+    }
+  ]
+}

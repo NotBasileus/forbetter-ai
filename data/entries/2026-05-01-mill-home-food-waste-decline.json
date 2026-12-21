@@ -1,0 +1,32 @@
+{
+  "id": "2026-05-01-mill-home-food-waste-decline",
+  "date": "2026-05-01",
+  "added": "2026-12-21",
+  "title": "Households put 20% less food in AI-tracked bins after a few months, company says: Mill",
+  "project": "mill-food-recycler",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "20% less discarded food after three to four months",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Mill, a home food recycler company, as reported by the nonprofit ReFED.",
+  "in_short": "A home kitchen bin uses sensors and AI to show families what food they throw away. The company says the amount going in fell by a fifth after a few months.",
+  "impact": "On ReFED's 2026 report on AI and food waste: Mill's devices showed a 20% decline in material put in bins after three to four months. In a follow-up, about 60% of respondents said they cooked differently and 50% changed how they shop.",
+  "caveats": "The company's own data from its users, with no comparison households; people who buy such a bin may already be keen to waste less. Survey answers are self-reported. The report gives only May 2026; the figure may have been published earlier by the company.",
+  "in_detail": "Sensors and AI in the recycler categorise what users discard and track patterns, which the companion app presents as personal waste data.",
+  "sources": [
+    {
+      "title": "ReFED 2026 report on AI and food waste (ReFED)",
+      "url": "https://refed.org/uploads/2026-refed-ai-report-final.pdf",
+      "kind": "independent"
+    }
+  ]
+}

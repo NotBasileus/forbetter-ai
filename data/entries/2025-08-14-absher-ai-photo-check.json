@@ -1,0 +1,32 @@
+{
+  "id": "2025-08-14-absher-ai-photo-check",
+  "date": "2025-08-14",
+  "added": "2026-12-21",
+  "title": "AI photo check cut ID photo matching time 60%: Absher, Saudi Arabia",
+  "project": "absher-ai-photo-check",
+  "category": "public-services",
+  "regions": [
+    "Saudi Arabia"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Matching time cut 60%; under threefold",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Saudi Arabia's Absher platform, as reported by the Digital Government Authority.",
+  "in_short": "Saudi Arabia's Absher government platform added an AI check of personal photos for national ID services in early 2025. The government says it cut the time to match photos by 60% and reduced errors.",
+  "impact": "On Al-Watan's report of the Digital Government Authority's 2025 digital experience statistics (in Arabic): Absher's AI photo-quality check, launched in early 2025, reduced matching time by 60% and reduced errors in issuing and renewing ID cards. No error figures were given.",
+  "caveats": "Government figures repeated by a newspaper; the authority's own report was not found. The baseline, period and method are not stated. The same report lists many other AI uses whose figures lack baselines or a clear AI role; they are not entered here.",
+  "in_detail": "The tool screens applicants' personal photos for quality before national ID issue or renewal. The figure is a time reduction reported among the authority's annual digital experience maturity statistics.",
+  "sources": [
+    {
+      "title": "Artificial intelligence speeds up Saudi services by 75% (Al-Watan, in Arabic)",
+      "url": "https://www.alwatan.com.sa/article/1168566",
+      "kind": "independent"
+    }
+  ]
+}

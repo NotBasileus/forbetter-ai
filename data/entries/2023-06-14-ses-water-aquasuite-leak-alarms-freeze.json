@@ -1,0 +1,32 @@
+{
+  "id": "2023-06-14-ses-water-aquasuite-leak-alarms-freeze",
+  "date": "2023-06-14",
+  "added": "2026-12-21",
+  "title": "ML leak alarms flagged 84% of leaks found in a winter thaw: SES Water",
+  "project": "ses-water-aquasuite-burst",
+  "category": "food-water",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Counts of alarms matched to leaks; no comparison with earlier methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The water company SES Water, using Haskoning's Aquasuite Burst software.",
+  "in_short": "A water company in southern England uses machine learning on flow sensors to raise alarms about possible leaks. During the sudden December 2022 thaw, most of the leaks crews found had already been flagged.",
+  "impact": "On Haskoning's case study: in December 2022 alarms were nearly 7 times the previous month, and 79% of critical alarms were labelled genuine. Of leaks found in the field between 9 and 30 December 2022, 84% matched Aquasuite alarms. Alarms peaked at about 350 a day on 19 December.",
+  "caveats": "A vendor case study with the client's figures; no outside check. It does not compare repair times or supply interruptions with past events or with the earlier manual checks. The page carries no visible date; the date is its publication metadata.",
+  "in_detail": "Machine learning models learn normal flow patterns from about 300 flow sensors across about 300 district metering areas and raise alarms, about 10 a day normally, with a size estimate that helps rank leaks. SES Water started using the system in March 2022, replacing daily manual checks of data trends.",
+  "sources": [
+    {
+      "title": "SES Water reduces leakage-related disruption during a major cold snap (Haskoning)",
+      "url": "https://www.haskoning.com/en/projects/ses-water-reduces-leakage-related-disruption-during-a-major-cold-snap",
+      "kind": "primary"
+    }
+  ]
+}

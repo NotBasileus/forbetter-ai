@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-04-schoolhouse-automated-tutor-feedback-rct",
+  "date": "2026-11-04",
+  "added": "2026-12-21",
+  "title": "AI feedback changed how volunteer tutors talked, not learner results: Schoolhouse",
+  "project": "schoolhouse-automated-tutor-feedback",
+  "category": "education",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Talk moves up 8 to 15%, learner outcomes unchanged; lower level taken",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Stanford University researchers with Schoolhouse.world, an online volunteer tutoring platform.",
+  "in_short": "In a randomized trial with over a thousand volunteer tutors, automated feedback partly written by AI led tutors to draw out learners' ideas more. But learners' attendance and practice test results did not change.",
+  "impact": "On the arXiv preprint: 1,030 tutors and 7,443 learners in two four-week SAT maths bootcamps. Feedback raised eliciting of learner ideas, uptake of their contributions and learner reasoning by 8 to 15%. Tutor talk time, 91.5% in the control group, did not change. The paper reports no change in attendance, measured learning or satisfaction.",
+  "caveats": "A preprint by researchers working with the platform. Four weeks only. Feedback sent to learners added nothing. Close call: discourse gains are a step towards learning, and the learning outcomes measured did not move, so the outcome is mixed.",
+  "in_detail": "A four-arm randomized trial: no feedback, feedback to tutors, or tutor feedback plus learner-facing participation feedback under two framings. Classifiers measured talk moves; GPT-4 Turbo wrote suggestions from each tutor's transcript. Interviews with 17 tutors and 13 learners explained the limits.",
+  "sources": [
+    {
+      "title": "Automated Feedback to Peer Tutors Increases Their Talk Moves and Learner Reasoning but Not the Balance of Talk (arXiv)",
+      "url": "https://arxiv.org/abs/2611.07072",
+      "kind": "primary"
+    },
+    {
+      "title": "Full text (arXiv HTML)",
+      "url": "https://arxiv.org/html/2611.07072v1",
+      "kind": "primary"
+    }
+  ]
+}

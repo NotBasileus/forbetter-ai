@@ -1,0 +1,38 @@
+{
+  "id": "2021-04-20-snake-species-id-vs-experts",
+  "date": "2021-04-20",
+  "added": "2026-12-21",
+  "title": "Photo AI named snake species well, but experts did better on hard images",
+  "project": "snake-species-identification-ai",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "F1 0.53 for AI against 0.76 for experts on hard images",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "University of Geneva and EPFL researchers with AIcrowd, which ran the challenge.",
+  "in_short": "A computer vision model trained to name 45 snake species from photos did well on ordinary images. On harder photos, human experts identified species more reliably, a gap that matters for snakebite care.",
+  "impact": "On the Frontiers in Artificial Intelligence full text (via Europe PMC): accuracy was 87% and 84% on two test sets. On a hard set of 248 images, the model scored F1 0.53 (accuracy 73%) across 45 classes, against F1 0.76 (accuracy 68%) for human experts; on 27 classes, 0.73 against 0.79.",
+  "caveats": "Tested on photos, not in clinics. Two authors run AIcrowd. Experts could choose among thousands of species, which affects the comparison. Close call: the AI matched or beat experts on accuracy but trailed on F1, so mixed.",
+  "in_detail": "The winning EfficientNet model from an AIcrowd snake identification challenge was tested on held-out, iNaturalist and hand-picked difficult images and compared with labels from online snake identification communities.",
+  "sources": [
+    {
+      "title": "Supervised Learning Computer Vision Benchmark for Snake Species Identification From Photographs (Frontiers in Artificial Intelligence, Europe PMC full text)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8093445/",
+      "kind": "primary"
+    },
+    {
+      "title": "PubMed record",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33959704/",
+      "kind": "primary"
+    }
+  ]
+}

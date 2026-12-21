@@ -1,0 +1,34 @@
+{
+  "id": "2020-06-09-stop-tb-five-xray-ai-dhaka-preprint",
+  "date": "2020-06-09",
+  "added": "2026-12-21",
+  "title": "Five commercial X-ray AI tools beat radiologists at spotting TB in Dhaka: Stop TB",
+  "project": "stop-tb-chest-xray-ai-evaluations",
+  "category": "health",
+  "regions": [
+    "Bangladesh"
+  ],
+  "org_types": [
+    "intergovernmental",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Could halve confirmatory tests; efficiency gain under threefold",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2019-10-18-stop-tb-three-xray-ai-tb-evaluation",
+  "who": "The Stop TB Partnership and icddr,b in Bangladesh.",
+  "in_short": "On chest X-rays from three TB screening centres in Dhaka, all five commercial AI tools tested spotted tuberculosis more accurately than local radiologists. Only one met the World Health Organization's accuracy target at first analysis.",
+  "impact": "On the arXiv preprint: areas under the curve were 90.81% for qXR, 90.34% for CAD4TB, 88.61% for Lunit INSIGHT CXR, 84.90% for InferReadDR and 84.89% for JF CXR-1. Only qXR met the target, with 74.3% specificity at 90% sensitivity. All five could cut confirmatory Xpert tests by 50% while keeping sensitivity above 90%.",
+  "caveats": "A comparison on X-rays read after the fact, not use in screening. All tools did worse for older people and those with past TB. The later journal version changed which tools met the target.",
+  "in_detail": "Consecutive adults at three Dhaka screening centres had X-rays read independently by three registered radiologists and five AI products, using a dataset not used to train any of them, with Xpert MTB/RIF as reference.",
+  "sources": [
+    {
+      "title": "Can artificial intelligence (AI) be used to accurately detect tuberculosis (TB) from chest X-rays? An evaluation of five AI products (arXiv)",
+      "url": "https://arxiv.org/abs/2006.05509",
+      "kind": "primary"
+    }
+  ]
+}

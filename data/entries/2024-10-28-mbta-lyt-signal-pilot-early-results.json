@@ -1,0 +1,33 @@
+{
+  "id": "2024-10-28-mbta-lyt-signal-pilot-early-results",
+  "date": "2024-10-28",
+  "added": "2026-12-21",
+  "title": "AI signal priority pilot saved buses 12 to 18 seconds a trip in early results: MBTA",
+  "project": "boston-mbta-transit-signal-priority",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Seconds saved per trip; no total trip time given",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The Massachusetts Bay Transportation Authority, with the company LYT.",
+  "in_short": "In a pilot at three hard-to-cross Boston intersections, giving buses green-light priority with an AI-based system shaved a few seconds off each trip in its first two months.",
+  "impact": "Per the MBTA, as reported by GovTech: after two months of observation at three intersections, outbound buses gained an average of 12 seconds per trip and inbound buses 18 seconds.",
+  "caveats": "Early figures from the transit agency, which called them early indications needing more robust analysis. Two months of data with no comparison corridor, so chance and traffic changes could explain them. Total trip times are not given, so the share saved is unknown.",
+  "in_detail": "A proof-of-concept integration of LYT's GPS and AI-based bus detection and signal requests with existing traffic signal control at three intersections. The MBTA already runs conventional transit signal priority at dozens of locations; this pilot tested LYT's approach.",
+  "sources": [
+    {
+      "title": "GPS and AI Technology Help Buses Power Through Traffic (GovTech)",
+      "url": "https://govtech.com/transportation/gps-and-ai-technology-help-buses-power-through-traffic",
+      "kind": "independent"
+    }
+  ]
+}

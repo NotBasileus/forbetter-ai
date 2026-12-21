@@ -1,0 +1,34 @@
+{
+  "id": "2026-01-07-qxr-tb-chhattisgarh-tribal",
+  "date": "2026-01-07",
+  "added": "2026-12-21",
+  "title": "X-ray AI screening raised TB case notifications 80% in tribal Chhattisgarh: qXR",
+  "project": "qure-qxr-chhattisgarh-tribal",
+  "category": "health",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "TB notifications up 80% on the same months a year earlier",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Piramal Swasthya's Tribal TB Initiative, Qure.ai and Chhattisgarh's TB program, in Open Forum Infectious Diseases.",
+  "in_short": "At three public clinics serving mainly tribal communities in central India, AI reading of every chest X-ray sent many more people for TB tests. Recorded TB cases rose by about four-fifths on the year before.",
+  "impact": "On the Open Forum Infectious Diseases paper (Europe PMC record): of 2,745 chest X-rays taken for any reason from August 2023 to March 2024, the AI flagged 363 people as possible TB, and 162 were confirmed (44.63%). 51 flagged people had no symptoms, and 20 of them had TB. TB case notifications rose 80.21% against August 2022 to March 2023.",
+  "caveats": "A before-after comparison with no comparison sites, over eight months, so other changes in the program could explain part of the rise. Several authors work at Qure.ai, which makes the tool. Treatment and patient outcomes were not reported.",
+  "in_detail": "A prospective study at three public health facilities, where qXR version 3 read all chest X-rays of people over 15 and flagged presumptive TB for sputum testing, with microbiological or clinical confirmation. Notifications were compared with the same eight months a year earlier.",
+  "sources": [
+    {
+      "title": "Evaluating the Usefulness of Artificial Intelligence-based Chest X-Ray Screening in Improving Tuberculosis Detection Among the High-Risk Tribal Population of Chhattisgarh, India (Open Forum Infectious Diseases, via Europe PMC)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12810203/",
+      "kind": "primary"
+    }
+  ]
+}

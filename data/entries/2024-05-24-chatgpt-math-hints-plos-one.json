@@ -1,0 +1,33 @@
+{
+  "id": "2024-05-24-chatgpt-math-hints-plos-one",
+  "date": "2024-05-24",
+  "added": "2026-12-21",
+  "title": "ChatGPT math hints matched human tutors' hints in a larger trial: UC Berkeley",
+  "project": "berkeley-chatgpt-math-hints",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Gains equal to tutor-written hints, holding steady",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "advance",
+  "updates": "2023-02-14-chatgpt-algebra-hints-preprint",
+  "who": "Zachary Pardos and Shreya Bhandari of the University of California, Berkeley, in PLOS ONE.",
+  "in_short": "In a larger follow-up experiment, ChatGPT-written math hints helped learners as much as hints written by human tutors. This reverses the smaller early study, though many raw hints still failed quality checks.",
+  "impact": "On the PLOS ONE paper (eScholarship copy): with 274 participants across four math subjects, only the ChatGPT condition gave statistically significant learning gains over a no-help control. Gains and time on task did not differ significantly from human tutor hints. ChatGPT hints failed quality checks on 32% of problems, cut to nearly 0% for algebra and 13% for statistics with a self-consistency check.",
+  "caveats": "Written by the study's designers. The earlier preprint, with 77 participants and two topics, found human hints better. Who the participants were and how long learning lasted are not stated in the abstract, and raw ChatGPT hints needed an extra check to be reliable.",
+  "in_detail": "A 3 by 4 randomized design assigned participants to control, human tutor or ChatGPT hints across elementary algebra, intermediate algebra, college algebra and statistics. Self-consistency, sampling several answers and keeping the consistent one, was tested as a way to reduce errors.",
+  "sources": [
+    {
+      "title": "ChatGPT-generated help produces learning gains equivalent to human tutor-authored help on mathematics skills (PLOS ONE, eScholarship)",
+      "url": "https://escholarship.org/uc/item/42x5f0tm",
+      "kind": "primary"
+    }
+  ]
+}

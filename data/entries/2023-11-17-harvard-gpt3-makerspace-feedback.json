@@ -1,0 +1,33 @@
+{
+  "id": "2023-11-17-harvard-gpt3-makerspace-feedback",
+  "date": "2023-11-17",
+  "added": "2026-12-21",
+  "title": "GPT-3 feedback helped instructors but felt curt to struggling students: Harvard",
+  "project": "harvard-gpt3-makerspace-feedback",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Qualitative findings with no figures or comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Researchers at the Harvard Graduate School of Education with Taskbase.",
+  "in_short": "In a graduate makerspace course, GPT-3 helped instructors write encouraging feedback and summarised students' project blogs well. But stressed or unhappy students sometimes found its feedback short and insensitive.",
+  "impact": "On the Harvard GSE article: GPT-3 used supportive language, recognised students' effort and valued their strategies, and its summaries of student reflections were accurate enough to paste into feedback emails. It failed to give helpful positive feedback to struggling students, who reported it as short and insensitive. No figures were reported.",
+  "caveats": "One course, reported by the researchers who built the tool. Findings are qualitative. The underlying conference paper (ISLS 2023) may have appeared earlier than this article.",
+  "in_detail": "The platform used GPT-3 to draft feedback and summarise blog posts on students' projects in a project-based makerspace. The authors found feedback quality depended on how much the model knew about each student, and plan to add location data and co-designed prompts.",
+  "sources": [
+    {
+      "title": "Better feedback with AI? (Harvard Graduate School of Education)",
+      "url": "https://gse.harvard.edu/ideas/usable-knowledge/23/11/better-feedback-ai",
+      "kind": "primary"
+    }
+  ]
+}

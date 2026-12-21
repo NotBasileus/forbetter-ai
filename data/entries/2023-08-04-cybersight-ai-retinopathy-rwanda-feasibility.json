@@ -1,0 +1,38 @@
+{
+  "id": "2023-08-04-cybersight-ai-retinopathy-rwanda-feasibility",
+  "date": "2023-08-04",
+  "added": "2026-12-21",
+  "title": "AI eye screening caught 92% of referable cases and won patient approval in Rwanda: Orbis",
+  "project": "cybersight-ai-retinopathy-rwanda",
+  "category": "health",
+  "regions": [
+    "Rwanda"
+  ],
+  "org_types": [
+    "nonprofit",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Accuracy against a human grader; no outcome compared with usual care",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Orbis International with Rwandan eye and diabetes services and international university partners.",
+  "in_short": "At four diabetes clinics in Rwanda, an AI read eye photos for signs of diabetes damage. It agreed closely with a human expert, and almost all patients were happy with it, though fewer than half of those referred went on to an eye clinic.",
+  "impact": "On the British Journal of Ophthalmology paper's accepted manuscript: 827 people were screened from March to June 2021 and 33.2% were referred. Against a human grader, the AI found 92% of referable cases with 85% specificity. 99.5% of participants were satisfied and 63.7% preferred AI to human grading. 45.4% of those referred attended follow-up.",
+  "caveats": "Accuracy was compared with one human grader, not a full reference standard, and the manuscript gives inconsistent intervals for specificity. Referral attendance had no comparison with usual screening. Clinics were in and around Kigali. The paper may have appeared online before this coverage-confirmed date.",
+  "in_detail": "A convolutional neural network graded retinal photos at the point of care, and referrals were made on the AI result. The study measured diagnostic agreement with a human grader, patient satisfaction and adherence to referral.",
+  "sources": [
+    {
+      "title": "Feasibility and acceptance of artificial intelligence-based diabetic retinopathy screening in Rwanda (British Journal of Ophthalmology, accepted manuscript)",
+      "url": "https://pureadmin.qub.ac.uk/ws/files/499456417/bjo-2022-322683_Rwanda_AI_Screening_BJO_Rev2_Clean.docx.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Study shows high patient satisfaction with AI eye screenings (Ophthalmology Times)",
+      "url": "https://www.ophthalmologytimes.com/view/study-shows-high-patient-satisfaction-with-ai-eye-screenings",
+      "kind": "independent"
+    }
+  ]
+}

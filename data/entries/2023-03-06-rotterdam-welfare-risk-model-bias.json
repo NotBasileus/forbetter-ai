@@ -1,0 +1,38 @@
+{
+  "id": "2023-03-06-rotterdam-welfare-risk-model-bias",
+  "date": "2023-03-06",
+  "added": "2026-12-21",
+  "title": "Welfare fraud model flagged migrants and mothers more, near random: Rotterdam",
+  "project": "rotterdam-welfare-risk-model",
+  "category": "public-services",
+  "regions": [
+    "Netherlands"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Exposes bias in a city model already on hold",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "The City of Rotterdam, which built the model with Accenture; investigated by Lighthouse Reports with WIRED and Dutch media partners.",
+  "in_short": "Rotterdam used a machine learning model to pick welfare recipients for fraud checks. Journalists who tested it found it scored people with weak Dutch, women and parents as riskier, and that it did little better than chance.",
+  "impact": "On Lighthouse Reports' methodology: city documents show the model was about 50% more accurate than random selection. People who had not met the Dutch language requirement were almost twice as likely to be flagged. Women were about 1.25 times as likely as men in the controlled test, and parents about 1.7 times as likely. Per Lighthouse, it scored about 30,000 recipients, with the top decile referred for investigation from 2017 to 2021.",
+  "caveats": "Findings come from journalists' own tests of the model and its training data, obtained through records requests, not from a study of the people investigated. The city had already put the model on hold in mid-2021. Rotterdam was the only city in the wider project to share this level of access, so other systems were not tested this way.",
+  "in_detail": "The model took 315 inputs, including age, gender, language skills and neighbourhood, and gave each recipient a risk score from 0 to 1. Reporters tested simple and controlled statistical parity across all inputs and scored sample profiles. A financially struggling mother scored almost three times as risky as the lowest-risk profile.",
+  "sources": [
+    {
+      "title": "Suspicion Machines: Rotterdam welfare algorithm investigation (Lighthouse Reports)",
+      "url": "https://www.lighthousereports.com/?p=1399",
+      "kind": "independent"
+    },
+    {
+      "title": "Suspicion Machines methodology (Pulitzer Center, Lighthouse Reports)",
+      "url": "https://pulitzercenter.org/stories/suspicion-machines-methodology",
+      "kind": "independent"
+    }
+  ]
+}

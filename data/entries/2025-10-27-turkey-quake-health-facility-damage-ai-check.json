@@ -1,0 +1,39 @@
+{
+  "id": "2025-10-27-turkey-quake-health-facility-damage-ai-check",
+  "date": "2025-10-27",
+  "added": "2026-12-21",
+  "title": "AI damage maps missed most damaged health facilities after Turkey quake: CrisisReady study",
+  "project": "microsoft-ai-for-good-damage-mapping",
+  "category": "safety",
+  "regions": [
+    "Turkey"
+  ],
+  "org_types": [
+    "university",
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Sensitivity 42.9% for both models; specificity above 93%",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "updates": "2023-02-16-microsoft-turkey-earthquake-damage-report",
+  "who": "CrisisReady with Direct Relief, Stanford University and the VA Palo Alto Health Care System, evaluating damage models from Microsoft and Google.",
+  "in_short": "Researchers checked two AI damage maps used after the 2023 Turkey earthquakes against which hospitals, dialysis centers and pharmacies were really damaged. Both maps rarely flagged undamaged sites, but each missed more than half of the damaged ones.",
+  "impact": "On the PLOS Digital Health paper: across 25 hospitals, 13 dialysis facilities and 454 pharmacies in three cities, both models had 42.9% sensitivity. Specificity was 93.6% for Microsoft's model and 96.8% for Google's. Agreement between them was fair (Cohen's kappa 0.32). Aggregating damage over small areas raised sensitivity to 71.4% and 57.1%.",
+  "caveats": "An after-the-fact check of maps from one disaster, on a modest number of facilities. Common errors were misidentified buildings and underestimated damage to destroyed ones. The authors conclude the maps cannot yet replace ground checks.",
+  "in_detail": "The team overlaid each model's building-level damage estimates on health facility locations and compared them with reference damage data, calculating agreement, sensitivity and specificity, and reviewed errors on satellite images. Estimated damage was 10.4% of facilities for the Microsoft model and 4.3% for Google's.",
+  "sources": [
+    {
+      "title": "Implementation of remote-sensing models to identify post-disaster health facility damage (PLOS Digital Health)",
+      "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001060",
+      "kind": "primary"
+    },
+    {
+      "title": "Remote sensing models for the 2023 Turkey earthquake (CrisisReady)",
+      "url": "https://www.crisisready.io/publications/remote-sensing-models-2023-earthquake-turkey/",
+      "kind": "primary"
+    }
+  ]
+}

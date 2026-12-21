@@ -1,0 +1,33 @@
+{
+  "id": "2026-05-06-civilsense-georgia-leaks",
+  "date": "2026-05-06",
+  "added": "2026-12-21",
+  "title": "AI acoustic sensors find 19 hidden leaks on a Georgia city's mains: CivilSense",
+  "project": "civilsense-georgia-utility",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Count of leaks found, with no measured water saving",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Oldcastle Infrastructure's CivilSense, with AI from FIDO Tech, for a water utility in a Georgia city (unnamed).",
+  "in_short": "A Georgia city losing water to unseen leaks put AI-analysed sound sensors on a key 20-mile stretch of pipe. The survey found 19 leaks no one knew about.",
+  "impact": "On CRH's case study: 202 acoustic sensors and 650 investigation sessions found 19 previously undetected leaks, the largest losing about 10 gallons a minute. The leaks were put at about 49.2 million gallons a year, worth 98,000 to 239,000 dollars in lost revenue.",
+  "caveats": "A vendor case study; the city is not named. The water loss figure is an estimate, and no figure after repairs was given, so the saving is unmeasured. A version on Oldcastle's site may date from January 2026 but would not open.",
+  "in_detail": "Sensors recorded sound on mains, valves, curb stops and hydrants, and FIDO Tech's AI compared the data to generate likely leak points that guided repairs. The 2023 state water audit had put the network's losses as high as 27%.",
+  "sources": [
+    {
+      "title": "Georgia City uses AI tech to target water line repairs (CRH)",
+      "url": "https://www.crh.com/projects/georgia-city-uses-ai-tech-to-target-water-line-repairs/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2024-04-26-ml-weather-models-extremes-preprint",
+  "date": "2024-04-26",
+  "added": "2026-12-21",
+  "title": "AI weather models beat a physics model on one extreme event, fell short on others",
+  "project": "google-deepmind-graphcast",
+  "category": "weather",
+  "regions": [
+    "United States",
+    "Canada",
+    "Bangladesh",
+    "India"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Mixed results across three events; no overall figure given",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "updates": "2023-11-14-graphcast-science",
+  "who": "Researchers separate from the model builders, led by Olivier Pasche and Sebastian Engelke, testing GraphCast, Pangu-Weather and FourCastNet.",
+  "in_short": "Outside researchers compared three AI weather models with Europe's leading physics forecast on three recent extremes. The AI models did better on a winter storm. They did worse overall on a record heatwave and underestimated the worst humid heat in Bangladesh.",
+  "impact": "On the arXiv preprint abstract: GraphCast, Pangu-Weather and FourCastNet matched ECMWF's HRES locally for the 2021 Pacific Northwest heatwave but did worse when errors were combined over space and time. They forecast the 2021 North American winter storm substantially better. For the 2023 South Asian humid heatwave they lacked key variables and underestimated the highest danger levels over Bangladesh.",
+  "caveats": "Three case studies on past events. The abstract gives no numerical scores, so no figure is rated. The study used a substitute variable for humid heat because the AI models do not produce the needed one.",
+  "in_detail": "The authors argue for impact-focused case studies beside standard benchmarks, which say little about rare extremes or compound metrics. They also describe structural differences in how errors build up in the AI models and in HRES before the winter storm.",
+  "sources": [
+    {
+      "title": "Validating deep learning weather forecast models on recent high-impact extreme events (arXiv)",
+      "url": "https://arxiv.org/abs/2404.17652",
+      "kind": "primary"
+    }
+  ]
+}

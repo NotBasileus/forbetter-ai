@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-18-radaibench-ct-report-errors",
+  "date": "2026-12-18",
+  "added": "2026-12-21",
+  "title": "Frontier AI models made major errors in most full CT reports: RadAIBench",
+  "project": "radaibench",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Benchmark shows 81-96% major error rates; no clinical tool overturned",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "setback",
+  "who": "RadAIBench, a public benchmark curated by radiologist Mark Bekhit.",
+  "in_short": "When leading general AI models wrote full reports on real CT scans, most reports had a major error such as a missed finding or an invented one. The test was on past scans, not in care.",
+  "impact": "On RadAIBench's article, updated December 18, 2026: across 70 paired CT scans (30 chest, 40 emergency abdominal), the share of reports with a major error was 81.4% for GPT-6.3 Astra, 88.6% for Claude Fable 5.2, 90.0% for GPT-6.2 Astra, 92.9% for Gemini 4 Neon and 95.7% for NVIDIA's NV-Reason-CT. A re-run with full 3D scans left major error rates at 71.4% to 88.6%.",
+  "caveats": "Errors were judged by another AI model against the original radiologist reports, not by radiologists. A small sample of 70 scans, and most models saw 48 slices rather than full scans at first. The article may have first appeared before this date.",
+  "in_detail": "Models wrote complete reports without seeing the original, and a clinical judge model scored missed actionable findings, fabricated abnormalities and wrong locations. This is an independent benchmark of general models, none of which is cleared for reporting CT scans.",
+  "sources": [
+    {
+      "title": "Why impressive radiology AI scores fall apart on real CT reports (RadAIBench)",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "kind": "primary"
+    }
+  ]
+}

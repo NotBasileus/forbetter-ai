@@ -1,0 +1,32 @@
+{
+  "id": "2026-10-26-openai-yang-mills-construction",
+  "date": "2026-10-26",
+  "added": "2026-12-21",
+  "title": "AI model builds Yang-Mills theory at short distances, not the mass gap: OpenAI",
+  "project": "openai-yang-mills",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Partial progress on a Millennium problem; mass gap untouched",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "who": "OpenAI's internal model, with Lean code and a summary posted by an independent committee of senior physicists.",
+  "in_short": "An OpenAI model produced a construction of Yang-Mills quantum field theory that experts call real progress at short distances. It does not solve the Millennium problem, and makes no progress on its central mass gap question.",
+  "impact": "On Quanta Magazine's December 9, 2026 report: OpenAI announced the result on October 26; a committee of physicists posted over 1 million lines of Lean code and a summary on November 10. The summary shows measurements settle to unique values at short distances, and stay bounded but are not shown to settle at long distances. Physicist Wojciech Dybalski called the short-distance progress quite substantial.",
+  "caveats": "Partial: the mass gap, the core of the prize problem, is untouched, and one expert called the long-distance approach soft. Quanta does not report any independent replay of the Lean code, and there is no peer review.",
+  "in_detail": "The construction works on a lattice and takes the spacing to zero, building on Tadeusz Balaban's 1980s work. OpenAI earlier fully solved a simpler sigma model in its October 6 batch of results.",
+  "sources": [
+    {
+      "title": "AI comes for quantum field theory, partially solving Yang-Mills Millennium problem (Quanta Magazine)",
+      "url": "https://quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209",
+      "kind": "independent"
+    }
+  ]
+}

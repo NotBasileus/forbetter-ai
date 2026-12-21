@@ -1,0 +1,32 @@
+{
+  "id": "2025-08-19-nj-ai-assistant-use",
+  "date": "2025-08-19",
+  "added": "2026-12-21",
+  "title": "About a fifth of New Jersey state staff use the state's AI assistant: NJ AI Assistant",
+  "project": "nj-ai-assistant",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use count only; no measured benefit",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "New Jersey's Office of Innovation, using OpenAI's GPT-4 through Microsoft Azure.",
+  "in_short": "New Jersey built its own AI chat tool for state employees, used for tasks such as summarising documents and public feedback. About a fifth of the state workforce uses it, but no benefit to the public has been measured.",
+  "impact": "In a Route Fifty interview, New Jersey's chief innovation officer said about 20% of the state workforce had become active users, some 14,000 users a month. The cost is about 1 dollar per user per month. He said rewriting benefit letter templates went from a couple of weeks to an hour each.",
+  "caveats": "Figures come from the state's own official in an interview; the time saving is an anecdote, not a measurement. A suggested saving of over 3 million dollars a year is a projection and is left out. Effects on residents were not measured.",
+  "in_detail": "The state built the chat interface and training in-house, tied to staff accounts, on a generally available GPT-4 model. Common uses are summarising reports and grouping themes in public comments on rules and policy.",
+  "sources": [
+    {
+      "title": "How New Jersey's AI assistant saves the state time and money (Route Fifty)",
+      "url": "https://www.route-fifty.com/artificial-intelligence/2025/08/how-new-jerseys-ai-assistant-saves-state-time-and-money/407538/",
+      "kind": "independent"
+    }
+  ]
+}

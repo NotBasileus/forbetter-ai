@@ -1,0 +1,37 @@
+{
+  "id": "2020-10-01-ncar-nn-severe-weather-guidance",
+  "date": "2020-10-01",
+  "added": "2026-12-21",
+  "title": "Neural network beat standard guidance for severe storm hazards: NCAR",
+  "project": "ncar-nn-severe-weather-guidance",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Brier skill gains of 0.04 to 0.11 with absolute levels not given",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "NCAR researchers, published in Weather and Forecasting.",
+  "in_short": "On six years of past storm days, a neural network gave more reliable next-day probabilities of hail, tornadoes and damaging wind than the standard model-based guidance.",
+  "impact": "On the paper (NOAA repository): over 469 events in 2011 to 2016, the network beat updraft-helicity guidance in Brier skill score by about 0.04 at 40 km and 0.11 at 120 km on average, significant at all forecast hours. Its ROC area was up to 0.2 higher by forecast hour.",
+  "caveats": "Tested on past forecasts. Absolute skill levels appear only in figures, so the size of the gain cannot be sized as a ratio. Dated to the 1st of the October 2020 issue; it may have appeared online earlier.",
+  "in_detail": "A feed-forward network took 174 predictors from 497 3-km convection-allowing forecasts and was verified against storm reports on an 80-km grid, compared with smoothed surrogate-severe forecasts from updraft helicity.",
+  "sources": [
+    {
+      "title": "A Comparison of Neural-Network and Surrogate-Severe Probabilistic Convective Hazard Guidance (Weather and Forecasting, NOAA repository)",
+      "url": "https://repository.library.noaa.gov/view/noaa/60435",
+      "kind": "primary"
+    },
+    {
+      "title": "A neural network improves forecasts for severe storm hazards (UCAR)",
+      "url": "https://news.ucar.edu/132793/neural-network-improves-forecasts-severe-storm-hazards",
+      "kind": "primary"
+    }
+  ]
+}

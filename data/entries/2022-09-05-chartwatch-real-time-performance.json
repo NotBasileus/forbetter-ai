@@ -1,0 +1,32 @@
+{
+  "id": "2022-09-05-chartwatch-real-time-performance",
+  "date": "2022-09-05",
+  "added": "2026-12-21",
+  "title": "Deterioration warning AI kept its accuracy in 19 months of live use: CHARTwatch",
+  "project": "chartwatch",
+  "category": "health",
+  "regions": [
+    "Canada"
+  ],
+  "org_types": [
+    "hospital"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Live accuracy matched testing; no comparison with usual care",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "St. Michael's Hospital, Unity Health Toronto, which built and runs CHARTwatch.",
+  "in_short": "A Toronto hospital put an AI early warning system for patients at risk of getting worse into daily use. Its accuracy in live use stayed close to what it showed in testing.",
+  "impact": "On the Frontiers in Digital Health paper (via PubMed), the model's AUC was 0.76 in real time over the first 19 months after deployment, against 0.79 on held-out test data during silent testing. The system stayed online more than 99% of the time in its first year.",
+  "caveats": "Written by the team that built it; the authors hold shares in a health AI company. It reports accuracy and uptime, not patient outcomes; those were still being evaluated. One hospital.",
+  "in_detail": "A deployment report describing the data pipeline, real-time alerts to physicians and nurses, and problems met during the pandemic, checked against 10 good machine learning practice principles. It recommends silent testing, downtime protocols and engaging end users.",
+  "sources": [
+    {
+      "title": "From compute to care: Lessons learned from deploying an early warning system into clinical practice (Frontiers in Digital Health, PubMed record)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36133802/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "2021-09-28-rel-pittsburgh-ml-early-warning",
+  "date": "2021-09-28",
+  "added": "2026-12-21",
+  "title": "Risk algorithm did little better than simple flags for most problems: REL",
+  "project": "pittsburgh-ml-early-warning",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "research institute",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "2 to 3 points better than prior-performance flags at the same cutoff",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "REL Mid-Atlantic at Mathematica, for the US Institute of Education Sciences, with Pittsburgh Public Schools data.",
+  "in_short": "In Pittsburgh, a machine learning model predicting which students would struggle did about as well as simple flags based on past problems. It helped most for rarer problems such as suspensions.",
+  "impact": "On the REL report (ERIC): at the same share flagged, the algorithm caught 57% of chronically absent students against 55% for flags, 75% against 72% for low grades, 57% against 55% for course failure, and 28% against 29% for suspension. A top-10% cutoff caught 43% of suspensions.",
+  "caveats": "Tested on 2016-17 records, not used to target support. Both methods made more wrong predictions for Black students, by 2 to 15 points. The same REL produced the algorithm. Close call: equal on most outcomes, better on some, so mixed.",
+  "in_detail": "A comparison of a prior-performance early warning system with a quarterly risk-score algorithm using school and Allegheny County human services data, at two cutoffs, on sensitivity and precision for four outcomes.",
+  "sources": [
+    {
+      "title": "Identifying Students At Risk Using Prior Performance Versus a Machine Learning Algorithm (REL Mid-Atlantic, ERIC full text)",
+      "url": "https://files.eric.ed.gov/fulltext/ED614901.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Report summary (Institute of Education Sciences)",
+      "url": "https://ies.ed.gov/use-work/resource-library/report/descriptive-study/identifying-students-risk-using-prior-performance-versus-machine-learning-algorithm",
+      "kind": "primary"
+    },
+    {
+      "title": "Identifying Students at Risk Using Prior Performance Versus a Machine Learning Algorithm (Education Research Report)",
+      "url": "https://educationresearchreport.blogspot.com/2021/09/identifying-students-at-risk-using.html",
+      "kind": "independent"
+    }
+  ]
+}

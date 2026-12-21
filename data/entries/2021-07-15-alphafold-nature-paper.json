@@ -1,0 +1,33 @@
+{
+  "id": "2021-07-15-alphafold-nature-paper",
+  "date": "2021-07-15",
+  "added": "2026-12-21",
+  "title": "Peer-reviewed paper confirmed near-lab protein predictions: AlphaFold",
+  "project": "alphafold",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2020-11-30-alphafold-casp14-assessment",
+  "who": "DeepMind researchers, published in Nature with open-source code.",
+  "in_short": "DeepMind published the method behind its protein prediction AI in Nature, with its code. The paper confirms accuracy competitive with laboratory methods in most cases in the blind CASP14 test.",
+  "impact": "On the Nature abstract: in CASP14 AlphaFold showed accuracy competitive with experimental structures in a majority of cases and greatly outperformed other methods. The abstract notes that experiments have so far determined around 100,000 unique protein structures.",
+  "caveats": "Confirms the earlier CASP14 result without new headline figures in the abstract. Written by the builder. Accuracy on proteins unlike its training data can be lower.",
+  "in_detail": "The paper describes a redesigned neural network that combines physical and biological knowledge with multiple sequence alignments, validated in the 14th CASP. It was published on 15 July 2021 with open-source code.",
+  "sources": [
+    {
+      "title": "Highly accurate protein structure prediction with AlphaFold (Nature)",
+      "url": "https://www.nature.com/articles/s41586-021-03819-2",
+      "kind": "primary"
+    }
+  ]
+}

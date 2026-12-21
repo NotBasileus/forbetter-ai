@@ -1,0 +1,34 @@
+{
+  "id": "2024-07-14-ai-hilbert-nature-communications",
+  "date": "2024-07-14",
+  "added": "2026-12-21",
+  "title": "Peer review confirms AI rederivation of known physics laws: AI-Hilbert",
+  "project": "ibm-ai-hilbert",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2023-08-18-ai-hilbert-rederives-physics-laws",
+  "who": "Researchers at Imperial College Business School, Samsung AI and the IBM Thomas J. Watson Research Center, in Nature Communications.",
+  "in_short": "The AI-Hilbert study, first posted as a preprint, passed peer review. It still shows the system rederiving known physics laws in tests, with no new discovery.",
+  "impact": "On the Nature Communications paper (via PubMed Central): the system derived Kepler's third law, the radiated gravitational wave power equation, Einstein's time dilation law and the Hagen-Poiseuille equation. The authors report it did best on a test set against data-driven methods such as AI Feynman and PySR, without a sized gap on the page read.",
+  "caveats": "The laws were already known, so this checks the method rather than producing new science. Written by the builders. The size of the advantage over other methods was not confirmed on the pages opened.",
+  "in_detail": "Published as article 5922 in volume 15, received September 2023 and accepted June 2024. The paper compares the approach with purely data-driven symbolic regression tools and with AI-Descartes, and says background theory reduces the data needed.",
+  "sources": [
+    {
+      "title": "Evolving scientific discovery by unifying data and background knowledge with AI Hilbert (Nature Communications, via PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11247103",
+      "kind": "primary"
+    }
+  ]
+}

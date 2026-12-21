@@ -1,0 +1,39 @@
+{
+  "id": "2025-02-03-unemployment-ml-targeted-nudges",
+  "date": "2025-02-03",
+  "added": "2026-12-21",
+  "title": "Risk-targeted honesty nudges worked only for high-risk claimants: US unemployment study",
+  "project": "unemployment-ml-targeted-nudges",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No overall effect; disclosure about doubled only in the highest-risk group",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Researchers at the University of Exeter, Deloitte Consulting and the University of Toronto, with a US state unemployment agency.",
+  "in_short": "Messages reminding unemployment claimants to report their earnings made no difference on average. Among claimants an algorithm rated as highest risk, the share who reported work roughly doubled.",
+  "impact": "On the Behavioural Public Policy paper: across 9,833 claimants, the average effect of the messages was not significant. In the highest risk band (scores 80 to 100), 7.07% of claimants who got a message reported work, against 3.52% of controls. In the lowest band, 3.91% against 4.52%.",
+  "caveats": "One state, three weeks in 2016. The risk algorithm is an off-the-shelf tool whose details are confidential. The authors' estimate of earnings disclosed is a rough calculation and is left out. Rated mixed because the overall effect was null and only one group improved.",
+  "in_detail": "A randomized field experiment assigned claimants each week to no message or to one of several messages on social norms, harm to others, audits or penalties. Effects were analysed by the agency's weekly risk score from 1 to 100. The interaction between treatment and risk score was significant, while a plain reminder had no effect.",
+  "sources": [
+    {
+      "title": "Catch me if you can: using machine learning and behavioral interventions to reduce unethical behavior (Behavioural Public Policy)",
+      "url": "https://www.cambridge.org/core/product/385176593C31CADBC8A05F223736AF46/core-reader",
+      "kind": "primary"
+    },
+    {
+      "title": "Record of the article (University of Exeter repository)",
+      "url": "https://ore.exeter.ac.uk/repository/handle/10871/137689?show=full",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2021-04-13-unosat-ai-flood-mapping-accuracy",
+  "date": "2021-04-13",
+  "added": "2026-12-21",
+  "title": "AI flood maps from satellite radar topped 97% accuracy in new regions: UNOSAT",
+  "project": "unosat-ai-flood-mapping",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "intergovernmental"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy against analysts' maps; no speed or quality comparison given",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The UN Satellite Centre (UNITAR-UNOSAT) and UN Global Pulse.",
+  "in_short": "UN satellite analysts trained an AI on their past flood maps so it could map flooded areas from satellite images automatically. Tested on regions it had not seen before, it closely matched the maps people had made.",
+  "impact": "Per UN Global Pulse's post on ReliefWeb: trained on satellite radar images and human-made maps from 15 past flood events in nine countries, the model scored above 97% accuracy on regions it had not been trained on.",
+  "caveats": "Reported by the UN bodies that built it. The accuracy measure is not defined in the summary, and high accuracy can be easy when most of an image is dry land. The post itself warns that results may not hold in places that look very different. No time saving was measured.",
+  "in_detail": "The model was trained on Copernicus Sentinel-1 radar images paired with UNOSAT's flood maps. UNOSAT responds to about 17 flood events a year and usually delivers maps within 2 days, using semi-automated methods the AI aims to speed up.",
+  "sources": [
+    {
+      "title": "Fusing AI into satellite image analysis to inform rapid response to floods (UN Global Pulse, ReliefWeb)",
+      "url": "https://reliefweb.int/report/world/fusing-ai-satellite-image-analysis-inform-rapid-response-floods-un-global-pulse",
+      "kind": "primary"
+    }
+  ]
+}

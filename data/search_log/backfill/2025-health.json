@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2025-health-1",
@@ -289,6 +289,125 @@
     "bf-2025-health-12"
    ],
    "category": "health"
+  },
+  {
+   "title": "NOHARM: physician-rated severe-harm rates of LLM medical advice, 8.9% to 24.5% for general models against 2.9% to 5.4% for clinician tools (arXiv 2512.01241v4, cited by Tech Policy Press)",
+   "url": "https://arxiv.org/abs/2512.01241",
+   "date": "2025-12-01",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-12-01-noharm-medical-llm-harm",
+   "reason": "Entry for v1 figures. v3 (2026-06-16) added a randomized study of 101 physicians (AI assistance improved performance) but the abstract gives no effect size; not entered separately"
+  },
+  {
+   "title": "Why some health clinics are turning to AI to screen for tuberculosis (NPR, via KUNC)",
+   "url": "https://www.kunc.org/2025-11-04/why-some-health-clinics-are-turning-to-ai-to-screen-for-tuberculosis",
+   "date": "2025-11-04",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Anecdote only (one family); Global Fund case-detection increase given with no figure; no measured result for a named clinic or tool"
+  },
+  {
+   "title": "JAMA Health Forum: 60 FDA-authorized AI devices linked to 182 recalls, 43% within a year (cited by Naked Capitalism)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12374217",
+   "date": "2025-08-22",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-08-22-fda-ai-device-early-recalls",
+   "reason": "Setback, minor (recalls uncommon; does not overturn a relied-on result)"
+  },
+  {
+   "title": "Mass General Brigham: RECTIFIER AI screening tool useful in an array of use cases",
+   "url": "https://www.eurekalert.org/news-releases/1109426",
+   "date": "2025-12-12",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-12-12-rectifier-expansion-spinout",
+   "reason": "Lead page now 404; wrote 4 entries: 2024-02-08-rectifier-trial-screening-preprint, 2024-06-17-rectifier-nejm-ai, 2025-02-17-rectifier-randomized-enrollment, 2025-12-12-rectifier-expansion-spinout. RCT doubling of enrollment rated minor (efficiency, under 3x)"
+  },
+  {
+   "title": "Published case of bromide poisoning after ChatGPT diet advice (mentioned by NPR)",
+   "url": "https://www.livescience.com/health/food-diet/man-sought-diet-advice-from-chatgpt-and-ended-up-with-bromide-intoxication",
+   "date": "2025-08-05",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-08-05-chatgpt-bromide-poisoning-case",
+   "reason": "Published case report (Annals of Internal Medicine: Clinical Cases, Aug 5, 2025) of harm in use; setback, minor; journal page not opened, details from Live Science"
+  },
+  {
+   "title": "AI-CAD enhances pulmonary TB detection and yield in active case finding (PMC12517255)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12517255/",
+   "date": "2025-10-10",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-10-10-genki-tamil-nadu-tb-case-finding",
+   "reason": "2.09x TB diagnoses vs control districts: moderate (under 3x); no earlier preprint checked"
+  },
+  {
+   "title": "Autonomous AI for multi-pathology detection in chest X-rays: a multi-site study in the Indian healthcare system (arXiv 2504.00022)",
+   "url": "https://arxiv.org/pdf/2504.00022",
+   "date": "2025-03-28",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-03-28-india-autonomous-cxr-ai-multisite",
+   "reason": "Developer benchmark plus use count; no comparison (none, minor)"
+  },
+  {
+   "title": "Physician Perspectives on Ambient AI Scribes (PubMed 40126477)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40126477/",
+   "date": "2025-03-03",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-03-03-stanford-ai-scribe-physician-interviews",
+   "reason": "Qualitative JAMA Netw Open study of the Stanford pilot already on site; mixed because accuracy/style views were largely negative"
+  },
+  {
+   "title": "Tampa General AI call center: shorter waits and about 17% more daily appointments",
+   "url": "https://www.healthcareitnews.com/news/tampa-generals-call-center-ai-drives-roi",
+   "date": "2025-12-17",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-12-17-tampa-general-aimee-call-centre",
+   "reason": "Healthcare IT News used instead of machine-written source; efficiency, minor"
+  },
+  {
+   "title": "Real-time surveillance system for patient deterioration: cluster-randomized trial (PubMed 40175738)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40175738/",
+   "date": "2025-04-02",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2025-04-02-concern-ews-nature-medicine",
+   "reason": "Same CONCERN Nature Medicine trial already on site."
   }
  ]
 }

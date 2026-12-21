@@ -1,0 +1,34 @@
+{
+  "id": "2024-06-01-khanmigo-puerto-rico-pilot",
+  "date": "2024-06-01",
+  "added": "2026-12-21",
+  "title": "Math attitudes fell in AI tutor pilot, unlinked to use: Khanmigo in Puerto Rico",
+  "project": "khanmigo",
+  "category": "education",
+  "regions": [
+    "Puerto Rico"
+  ],
+  "org_types": [
+    "university",
+    "public agency",
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No measured gain; attitude declines not tied to tutor use",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "setback",
+  "who": "Researchers at the University of Toronto with the Puerto Rico Department of Education, funded by the Gates Foundation, testing Khan Academy's Khanmigo.",
+  "in_short": "In a school-year pilot of the Khanmigo AI tutor at two San Juan schools, students' interest in math and sense of its importance fell. How much they used the tutor did not explain the change, and learning was not tested.",
+  "impact": "On the Estudia Khanmigo report: among 166 students surveyed in fall and spring, interest in math fell by 0.249 points and importance by 0.325 on a 1 to 5 scale, and self-efficacy by 0.117. The number of Khanmigo conversations did not predict any of these changes. 95 of the 166 used the tutor at least once in nine observed weeks.",
+  "caveats": "No comparison group, so the declines cannot be blamed on Khanmigo, as the authors say. Test scores were not measured, and teacher time savings were described only in interviews. The report is dated June 2024 only, so the 1st of the month is used. Co-authors include the education department running the pilot.",
+  "in_detail": "A mixed-methods pilot at a math and science middle school and a grades 6 to 12 Montessori school, with fall and spring surveys of math attitudes, usage logs over nine spring weeks, and interviews with 13 students and 3 teachers. Regression tested whether conversation counts predicted attitude change.",
+  "sources": [
+    {
+      "title": "Estudia Khanmigo: An equity-focused pilot exploration of artificial intelligence tutoring in Puerto Rican classrooms (Digital Promise)",
+      "url": "https://digitalpromise.org/wp-content/uploads/2024/09/SRM-Gates-Khanmigo-Report-Final.pdf",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2024-08-19-geominds-drone-ai-mango-pest-niger",
+  "date": "2024-08-19",
+  "added": "2026-12-21",
+  "title": "Drone AI pest spotting tied to 15% higher mango yields in Niger: GeoMinds Africa",
+  "project": "geominds-drone-pest-detection-niger",
+  "category": "food-water",
+  "regions": [
+    "Niger"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Yield and loss changes without a stated comparison",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "GeoMinds Africa, with 50 mango farmers in Gaya, Niger.",
+  "in_short": "Drones and an AI model helped spot early signs of a fruit moth on mango trees in Niger. The 50 farmers involved lost less of their crop and harvested more, the team reports.",
+  "impact": "On the paper at the IJCAI AI for Good Symposium in Africa: a random forest model trained on over 5,000 labelled drone images reached 92% accuracy in identifying early infestation. In field validation, 90% of the 50 farmers were satisfied, crop losses fell 20% and yields rose 15%.",
+  "caveats": "Reported by the company that deployed it, over three months in one town, without saying what the loss and yield changes were compared with. Spraying or other actions taken after detection are not described, so the AI's share of the gain is unclear.",
+  "in_detail": "Multispectral drone imagery was combined with weather data, pest records and vegetation indices such as NDRE. Random forest was chosen after comparison with support vector machines and gradient boosting; adding weather data raised detection accuracy by 10%.",
+  "sources": [
+    {
+      "title": "AI & Drone-Driven Solution to Improve Crop Yield via Precise Pest Control (IJCAI AI for Good Symposium in Africa 2024)",
+      "url": "https://ijcai.org/proceedings_aai4g/2024/5",
+      "kind": "primary"
+    }
+  ]
+}

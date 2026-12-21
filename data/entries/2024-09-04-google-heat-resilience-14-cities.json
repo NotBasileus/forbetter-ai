@@ -1,0 +1,33 @@
+{
+  "id": "2024-09-04-google-heat-resilience-14-cities",
+  "date": "2024-09-04",
+  "added": "2026-12-21",
+  "title": "AI heat mapping tool piloted by officials in 14 US cities: Google Heat Resilience",
+  "project": "google-heat-resilience-tool",
+  "category": "climate",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Pilot use only; no cooling or health outcome measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Google Research, with city and county governments including Miami-Dade County and Stockton, California.",
+  "in_short": "Google built a tool that uses AI on satellite and aerial images to show which neighborhoods are hottest and how much trees or cool roofs would help. City officials are trying it out, but no cooling has been measured.",
+  "impact": "Per Google: the tool is being piloted in 14 US cities, where officials use it to find the neighborhoods most exposed to extreme heat and plan responses. Stockton used an earlier version to gather data for potential heat projects.",
+  "caveats": "Google's own account. It reports pilot use only: no trees planted, roofs changed, temperatures lowered or health effects measured. Miami-Dade's plans for developer incentives are intentions, not results. The accuracy of its temperature estimates is not reported.",
+  "in_detail": "The tool uses object detection and other models on imagery to measure local features such as green space and roof reflectivity, then estimates surface temperature reductions from cooling interventions at neighborhood level.",
+  "sources": [
+    {
+      "title": "How we're using AI to help cities tackle extreme heat (Google)",
+      "url": "https://blog.google/outreach-initiatives/sustainability/google-ai-research-extreme-heat-resilience/",
+      "kind": "primary"
+    }
+  ]
+}

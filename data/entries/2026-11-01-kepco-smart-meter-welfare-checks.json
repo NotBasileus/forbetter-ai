@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-01-kepco-smart-meter-welfare-checks",
+  "date": "2026-11-01",
+  "added": "2026-12-21",
+  "title": "Smart-meter AI alerts helped rescue 15 people living alone: KEPCO, Korea",
+  "project": "kepco-ami-solitary-death-prevention",
+  "category": "public-services",
+  "regions": [
+    "South Korea"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Rescue count with no comparison; lower of two outcomes",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Korea Electric Power Corporation (KEPCO) with 136 local governments and seven institutions.",
+  "in_short": "In South Korea, an AI watches electricity use in homes of people living alone and alerts welfare officials when the pattern suddenly changes. The power company reports it has helped save lives and cut routine home visits.",
+  "impact": "On KEPCO researchers' section of the ETIP SNET and ISGAN report: as of December 2025, working with 136 local governments and 7 institutions, the service had helped rescue 15 people, cut welfare officials' routine wellness checks and home visits by about 86%, and saved about 690 billion won compared with installing IoT sensors.",
+  "caveats": "KEPCO's own figures; how the 86% and the savings were calculated is not stated, and there is no comparison of how many people would have been found without it. The report is dated only November 2026, so the date is the 1st; the service has run since a 2019 pilot and figures may have appeared earlier. Call: rated minor, the lower of the rescue count and the efficiency gain.",
+  "in_detail": "A multi-layer perceptron learns each household's normal 15-minute electricity pattern and flags anomalies, fused with mobile phone call activity, so officials can check on people without cameras or sensors in the home.",
+  "sources": [
+    {
+      "title": "International use cases of AI in smart energy systems (ETIP SNET and ISGAN, November 2026)",
+      "url": "https://etipsnet-platform.eu/wp-content/uploads/2026/12/ETIP-SNET-ISGAN-Paper-on-AI-Applications-in-Smart-Grids.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "KEPCO monitors well-being of single-person households using AI (Asia Economy)",
+      "url": "https://view.asiae.co.kr/en/article/2020092210393608982",
+      "kind": "independent"
+    }
+  ]
+}

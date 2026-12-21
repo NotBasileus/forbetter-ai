@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks; then light-month extra pass (Feb and May 2024) and carried-over leads, 2026-12-20",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks; then light-month extra pass (Feb and May 2024) and carried-over leads, 2026-12-20; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2022-energy-1",
@@ -345,6 +345,41 @@
     "bf-2022-energy-13"
    ],
    "category": "energy"
+  },
+  {
+   "title": "A methodology for evaluating operator usage of ML recommendations for power grid contingency analysis (Frontiers in Big Data, 2022)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9237339/",
+   "date": "2022-06-14",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Methodology paper with insights from a single pilot participant on an early-stage recommender; no measured result"
+  },
+  {
+   "title": "NREL report fy22osti 83236",
+   "url": "https://www.nrel.gov/docs/fy22osti/83236.pdf",
+   "date": "2022-08-01",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2022-08-01-nrel-nantum-gsa-building-validation",
+   "reason": "report dated August 2022 only, so 1st of month; savings were modeled, so rated on measured demand-forecast accuracy; payback target missed, so mixed"
+  },
+  {
+   "title": "CSEM wind turbine predictive maintenance (cited in Energy and AI 2022)",
+   "url": "https://www.csem.ch/en/annual-report/2021/proxima-solutions-data-powers-wind-turbine-predictive-maintenance/",
+   "date": "2022-06-16",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2022-06-16-proxima-csem-wind-turbine-anomalies",
+   "reason": "CSEM's own figure is about 40 anomalies in 18 months at almost all BKW farms; annual report undated, dated by CSEM's 16 June 2022 results release. The Energy and AI paper's 'nearly 200 turbines, about 40 failures' could not be reopened (fetch budget) and is not used"
   }
  ]
 }

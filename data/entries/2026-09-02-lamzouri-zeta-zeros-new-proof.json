@@ -1,0 +1,33 @@
+{
+  "id": "2026-09-02-lamzouri-zeta-zeros-new-proof",
+  "date": "2026-09-02",
+  "added": "2026-12-21",
+  "title": "Mathematician gives independent proof of AI's zeta zeros bound: Lamzouri",
+  "project": "claude-zeta-zeros-bound",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Outside confirmation of a result already on the site",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-08-10-claude-zeta-zeros-bound",
+  "who": "Mathematician Youness Lamzouri, in an arXiv preprint.",
+  "in_short": "A mathematician outside Anthropic posted a new, simpler proof of the bound on Riemann zeta zeros first proved by Claude, confirming it by a different route and adding two new results.",
+  "impact": "On the arXiv preprint: it proves unconditionally that more than 67.25% of the non-trivial zeros are simple and on the critical line, and that at least 83.62% are distinct, the bounds first produced by Claude. It adds that at least 88.76% are simple or on the critical line, and that the average of the two proportions is at least 83.62%.",
+  "caveats": "A preprint, not yet peer reviewed. It confirms the bound by a new proof rather than checking Claude's own argument line by line; the two new estimates are the author's, not the AI's.",
+  "in_detail": "The new proof replaces the finite-dimensional matrix framework of Claude's argument with a single Hilbert space inequality, allowing a direct use of Montgomery's pair correlation theorem in its unconditional form.",
+  "sources": [
+    {
+      "title": "A new proof that more than 2/3 of the zeros of the Riemann zeta function are simple and on the critical line (arXiv)",
+      "url": "https://arxiv.org/abs/2609.02882",
+      "kind": "primary"
+    }
+  ]
+}

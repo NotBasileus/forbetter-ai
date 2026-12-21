@@ -1,0 +1,33 @@
+{
+  "id": "2025-09-06-nauto-vtti-test-track-alerts",
+  "date": "2025-09-06",
+  "added": "2026-12-21",
+  "title": "AI dashcam alerted on all phone-use tests on a test track, institute finds: Nauto",
+  "project": "nauto-ai-dashcam",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Detection rates with no usable comparison figures",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Virginia Tech Transportation Institute, testing Nauto's AI dashcam system.",
+  "in_short": "In test-track trials with a truck, an AI dashcam warned drivers every time they used a handheld phone, texted or skipped a seat belt. It first missed half of tailgating cases, then caught all after an adjustment.",
+  "impact": "On IEEE Spectrum's report of the Virginia Tech Transportation Institute tests: in-cab alerts fired for 100% of handheld calls, outgoing texts, phone use in the lap and seat-belt violations, and for 95% of rolling stops. Tailgating alerts fired in 50% of first trials and 100% after adjustment. The institute said the system matched or beat three similar products it tested in 2023, with no figures given.",
+  "caveats": "Staged scenarios on a test track, not real fleet driving. False alarms were not measured. Whether crashes fell was not measured. The comparison with other products gives no figures. The test report may predate this coverage date.",
+  "in_detail": "The institute ran Nauto's system on the Virginia Smart Roads test tracks in a Class 8 tractor, reusing the scenarios of its 2023 benchmark of three comparable dashcams. Nauto separately says its alerts are accurate more than 90% of the time; that figure is the company's own.",
+  "sources": [
+    {
+      "title": "AI dashcams aim to make drivers safer (IEEE Spectrum)",
+      "url": "https://spectrum.ieee.org/ai-dashcam-driver-safety-nauto",
+      "kind": "independent"
+    }
+  ]
+}

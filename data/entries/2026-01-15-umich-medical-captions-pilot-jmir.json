@@ -1,0 +1,33 @@
+{
+  "id": "2026-01-15-umich-medical-captions-pilot-jmir",
+  "date": "2026-01-15",
+  "added": "2026-12-21",
+  "title": "Peer review confirms pilot of live AI captions for deaf patients in mock visits: U-M",
+  "project": "umich-medical-captions",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2025-06-14-umich-medical-captions-pilot-preprint",
+  "who": "Researchers at the University of Michigan Medical School and Computer Science and Engineering.",
+  "in_short": "The University of Michigan pilot of live captions for deaf and hard of hearing patients in mock doctor visits passed peer review, with the same headline ratings as the preprint.",
+  "impact": "On the JMIR Rehabilitation and Assistive Technologies paper: of 29 scenario ratings by 10 participants, 90% trusted caption accuracy, 90% found them easy to watch while talking, 86% not distracting and 76% were satisfied. Word error rate was 12.7% to 16.7% per participant and 12.2% to 22.8% per scenario. Nine of 10 called it easy to use.",
+  "caveats": "Staged visits with masked medical students, 10 participants and no comparison condition. The paper's own figures are not fully consistent: its discussion gives a different error range, and its text and table differ on how many identified as Deaf. Benefit in real appointments was not measured.",
+  "in_detail": "A convergent mixed-methods pilot: three mock outpatient scenarios per participant, with ratings and exit interviews merged afterward. Captions came from Google's speech-to-text service; large language models were proposed for future work but not tested.",
+  "sources": [
+    {
+      "title": "Assessing the role of medical caption technology to support physician-patient communication for patients with hearing loss (JMIR Rehabilitation and Assistive Technologies)",
+      "url": "https://rehab.jmir.org/2026/1/e79073",
+      "kind": "primary"
+    }
+  ]
+}

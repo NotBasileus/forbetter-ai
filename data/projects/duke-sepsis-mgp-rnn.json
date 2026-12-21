@@ -1,0 +1,6 @@
+{
+  "id": "duke-sepsis-mgp-rnn",
+  "name": "Duke deep learning sepsis model",
+  "description": "A Duke deep learning model (MGP-RNN) that uses hospital records to detect sepsis in adult inpatients early.",
+  "status": "active"
+}

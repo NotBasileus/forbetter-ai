@@ -1,0 +1,42 @@
+{
+  "id": "2023-05-02-akkademia-akkadian-machine-translation",
+  "date": "2023-05-02",
+  "added": "2026-12-21",
+  "title": "AI translated Akkadian cuneiform into English better than a lookup baseline: Akkademia",
+  "project": "akkademia-akkadian-translation",
+  "category": "science",
+  "regions": [
+    "Israel"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "BLEU4 36.5 against 27.1 for a translation-memory baseline",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "A team of computer scientists and Assyriologists from Tel Aviv, led by Gai Gutherz and Shai Gordin.",
+  "in_short": "Researchers trained an AI to translate ancient Akkadian texts, written in cuneiform, straight into English. In tests on held-out texts it scored better than a simple baseline, though translations are far from expert quality.",
+  "impact": "On the PNAS Nexus paper: the model scored 36.52 BLEU4 translating from cuneiform signs and 37.47 from transliterations, 9.43 and 13.96 points above a translation-memory baseline. It worked best on sentences of about 118 characters or fewer.",
+  "caveats": "Tested on held-out texts, not with scholars in their work; the baseline is a simple lookup method, not expert translators. A 2026 Hamburg commentary says the paper's human ratings of comprehension were only about 3.7 out of 10, and that the corpus is mostly stereotyped Assyrian royal and administrative texts.",
+  "in_detail": "Convolutional neural machine translation models were trained on about 8,000 texts from the Open Richly Annotated Cuneiform Corpus, translating from Unicode cuneiform and from transliteration. The authors intend it for a human-in-the-loop workflow in which scholars correct its output.",
+  "sources": [
+    {
+      "title": "Translating Akkadian to English with neural machine translation (PNAS Nexus, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10153418/",
+      "kind": "primary"
+    },
+    {
+      "title": "Researchers use AI to read ancient Mesopotamian texts (Archaeology)",
+      "url": "https://archaeology.org/news/2023/05/18/230518-artificial-intelligence-cuneiform/",
+      "kind": "independent"
+    },
+    {
+      "title": "Can artificial intelligence decipher cuneiform tablets? (Hamburg CSMC)",
+      "url": "https://www.csmc.uni-hamburg.de/publications/mesopotamia/2026-06-14.html",
+      "kind": "independent"
+    }
+  ]
+}

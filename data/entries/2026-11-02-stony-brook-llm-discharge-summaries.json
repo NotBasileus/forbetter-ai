@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-02-stony-brook-llm-discharge-summaries",
+  "date": "2026-11-02",
+  "added": "2026-12-21",
+  "title": "Doctors preferred AI-drafted discharge summaries in 95% of cases: Stony Brook",
+  "project": "stony-brook-llm-discharge-summaries",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Preferred in 95% of 60 stays; quality gaps not sized",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Stony Brook University and Stony Brook University Hospital, in npj Digital Medicine.",
+  "in_short": "Hospital doctors comparing discharge summaries for the same patients preferred the AI-drafted version almost every time, finding fewer missing details. Errors appeared in both kinds at similar severity.",
+  "impact": "On News-Medical's report of the npj Digital Medicine paper: for 60 internal medicine stays of 7 to 21 days, hospitalists and primary care doctors preferred the AI summaries in 95% of cases and rated them higher on quality, readability, accuracy and completeness. Both had errors, with no significant difference in estimated harm.",
+  "caveats": "A study on past records at one hospital, limited to longer stays; the model and the number of reviewers are not given. Time saved for doctors was not measured, and doctors must still check every draft.",
+  "in_detail": "Paired reviews compared summaries written by a large language model with those written by physicians for the same hospitalizations, scoring quality dimensions, missing details and potential harm.",
+  "sources": [
+    {
+      "title": "AI improves accuracy and completeness of hospital discharge summaries (News-Medical)",
+      "url": "https://www.news-medical.net/news/20261102/AI-improves-accuracy-and-completeness-of-hospital-discharge-summaries.aspx",
+      "kind": "independent"
+    }
+  ]
+}

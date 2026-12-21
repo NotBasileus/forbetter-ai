@@ -1,0 +1,38 @@
+{
+  "id": "2023-01-18-gfw-vessel-identity-unauthorized-fishing",
+  "date": "2023-01-18",
+  "added": "2026-12-21",
+  "title": "17% of high seas fishing may be unauthorized, vessel AI finds: Global Fishing Watch",
+  "project": "gfw-ais-fishing-effort",
+  "category": "nature",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "A first global estimate with nothing to compare against",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2018-02-22-gfw-global-fishing-footprint-science",
+  "who": "Global Fishing Watch researchers and colleagues, in Science Advances.",
+  "in_short": "Researchers used machine learning to match ship tracking signals with public vessel registries. This let them estimate how much fishing on the open ocean is done by boats that may not be authorized, and where.",
+  "impact": "On the Science Advances paper (Europe PMC record) and Eos: combining the identities of about 35,000 vessels with a decade of GPS data, the study found about 17% of high seas fishing was by potentially unauthorized or internationally unregulated vessels. Hot spots were in the west Indian and southwest Atlantic Oceans. Reflagging was concentrated in a few flag states.",
+  "caveats": "An analysis by the group that built the data and models; it maps possible illegal fishing but does not show any enforcement action or change in fishing. Vessels that switch off their trackers are not covered. Unauthorized is the study's own label for vessels not found on public authorization lists.",
+  "in_detail": "A machine learning model cross-referenced around a hundred billion AIS positions with more than 40 public vessel registries to build identity histories for 33,000 fishing vessels and 2,000 support vessels, according to Eos. The records track reflagging, foreign ownership and fishing outside listed authorizations.",
+  "sources": [
+    {
+      "title": "Tracking elusive and shifting identities of the global fishing fleet (Science Advances, via PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9848426/",
+      "kind": "primary"
+    },
+    {
+      "title": "Machine Learning Helps Researchers Track Illegal Fishing (Eos)",
+      "url": "https://eos.org/articles/machine-learning-helps-researchers-track-illegal-fishing",
+      "kind": "independent"
+    }
+  ]
+}

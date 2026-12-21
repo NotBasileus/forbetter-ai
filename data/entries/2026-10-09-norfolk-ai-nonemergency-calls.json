@@ -1,0 +1,32 @@
+{
+  "id": "2026-10-09-norfolk-ai-nonemergency-calls",
+  "date": "2026-10-09",
+  "added": "2026-12-21",
+  "title": "AI phone system took a third of non-emergency calls off 911 staff: Norfolk",
+  "project": "norfolk-ai-nonemergency-calls",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "About a third fewer non-emergency calls for staff",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The Norfolk Police Department's E911 division in Virginia.",
+  "in_short": "Norfolk's police emergency centre put an AI system on its non-emergency line in September 2026. Staff who answer both 911 and routine calls now handle about a third fewer routine calls, so they can focus on emergencies.",
+  "impact": "On WHRO's report: since the system went live at the end of September 2026, live operators have handled about a third fewer non-emergency calls. The AI answers routine questions such as how to file a police report or where storm shelters are, and passes anything needing police or fire response to an operator. Callers can ask for a person at any time.",
+  "caveats": "The division's own figure, days after launch, with no comparison period given. 911 calls are still answered by people. The centre was short 16 staff of 83 positions in August 2026, and officials say the system is not meant to cut staff. Whether callers got better answers was not measured.",
+  "in_detail": "Norfolk adopted the system after seeing it in Charleston County, South Carolina; Virginia Beach was the only other centre in the region using it. The centre already used AI to transcribe 911 calls in real time for supervisors.",
+  "sources": [
+    {
+      "title": "Calling Norfolk police for something that's not an emergency? An AI may answer the phone. (WHRO)",
+      "url": "https://www.whro.org/local-government/2026-10-09/261009-npdaicalls-saunders",
+      "kind": "independent"
+    }
+  ]
+}

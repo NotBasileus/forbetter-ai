@@ -1,0 +1,32 @@
+{
+  "id": "2025-05-19-tigta-irs-ai-exam-selection",
+  "date": "2025-05-19",
+  "added": "2026-12-21",
+  "title": "Watchdog finds IRS cannot show its AI audit-selection models beat old methods: TIGTA",
+  "project": "irs-ai-exam-case-selection",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Pilot raised dollars per hour but also no-change audits",
+  "evidence": "independent",
+  "method": "not-stated",
+  "outcome": "mixed",
+  "who": "The Treasury Inspector General for Tax Administration (TIGTA), reviewing the Internal Revenue Service.",
+  "in_short": "An inspector general reviewed the IRS's AI models for choosing tax returns to audit. Automating one step freed staff for audits. A selection model raised assessments per hour but also audits that found nothing, and the IRS cannot show the models beat older methods.",
+  "impact": "On the TIGTA report: automating Form 1040 classification let the IRS move 14 classifiers to examinations; the IRS estimated about 26 million dollars a year in added assessments from this. In pilot testing, the Form 1040 selection model gave a higher dollar assessment per examination hour but a higher no-change rate. A partnership model flagged 82 large partnerships later selected for audit, with results not yet in.",
+  "caveats": "Accuracy figures and many values are redacted, and the 26 million dollars is the IRS's estimate, not a measured result. The selection model had not been deployed. TIGTA found evaluation happened only before deployment. The report is dated May 2025 but may have been posted later.",
+  "in_detail": "TIGTA reviewed four models across the Small Business/Self-Employed and Large Business and International divisions. It found they were built on current return data rather than past examination results, and recommended feeding results back, adding ensemble methods, and a measurement plan. The IRS agreed with all three recommendations.",
+  "sources": [
+    {
+      "title": "The IRS could leverage examination results in artificial intelligence examination case selection models and improve processes to evaluate performance (TIGTA Report 2025-308-022)",
+      "url": "https://www.tigta.gov/sites/default/files/reports/2025-08/2025308022fr.pdf",
+      "kind": "independent"
+    }
+  ]
+}

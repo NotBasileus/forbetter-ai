@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2023-food-water-1",
@@ -515,6 +515,41 @@
     "bf-2023-food-water-14"
    ],
    "category": "food-water"
+  },
+  {
+   "title": "Artificial intelligence tackling global water shortages (FIDO and UWS, Smart Water Magazine): Murray Island restrictions lifted",
+   "url": "https://smartwatermagazine.com/news/university-west-scotland-uws/artificial-intelligence-tackling-global-water-shortages",
+   "date": "2023-12-07",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "AI a small piece of a larger result: the council account (AWA, 2022-07-08) credits manual acoustic surveys, smart meters, hydrophones and pressure valves and does not mention FIDO AI; no volumes"
+  },
+  {
+   "title": "Evaluation of smart spray technology for postemergence herbicide application in row middles of plasticulture production (Weed Technology)",
+   "url": "https://resolve.cambridge.org/core/journals/weed-technology/article/abs/evaluation-of-smart-spray-technology-for-postemergence-herbicide-application-in-row-middles-of-plasticulture-production/5A4F9405DAEF3EC2F3B8C23EC21D7F35",
+   "date": "2023-07-26",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2023-07-26-uf-smart-spray-row-middles-peppers",
+   "reason": "Different paper from 2025-04-14 entry (jalapeno, 2021-22 trials); minor to match other UF sprayer entries. It is now the earliest entry of the project; later entries not edited"
+  },
+  {
+   "title": "SES Water reduces leakage-related disruption during a cold snap (Haskoning Twinn)",
+   "url": "https://www.haskoning.com/en/projects/ses-water-reduces-leakage-related-disruption-during-a-major-cold-snap",
+   "date": "2023-06-14",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2023-06-14-ses-water-aquasuite-leak-alarms-freeze",
+   "reason": "date from the page publicationDate metadata (2023-06-14); no visible date"
   }
  ]
 }

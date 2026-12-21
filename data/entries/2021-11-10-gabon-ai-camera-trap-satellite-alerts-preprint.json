@@ -1,0 +1,34 @@
+{
+  "id": "2021-11-10-gabon-ai-camera-trap-satellite-alerts-preprint",
+  "date": "2021-11-10",
+  "added": "2026-12-21",
+  "title": "AI camera traps alerted rangers to elephants in 7 minutes in Gabon: Hack the Planet",
+  "project": "hack-the-planet-ai-camera-traps",
+  "category": "nature",
+  "regions": [
+    "Gabon"
+  ],
+  "org_types": [
+    "company",
+    "university",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Detection accuracy and alert speed with no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Hack the Planet with the University of Stirling, Gabon's national parks agency and other partners.",
+  "in_short": "In a field pilot in a Gabon rainforest park, cameras with built-in AI recognised elephants and sent alerts by satellite to rangers within minutes.",
+  "impact": "On the authors' bioRxiv preprint: five camera systems were tested, four analysed. They captured 814 images and sent 588 alerts. Image-level elephant precision was 82% and recall 86%; grouping images into events raised balanced accuracy to 98%. The median time from capture to alert was 7.35 minutes.",
+  "caveats": "A small pilot by the developers, with no comparison against regular camera traps or patrols. Whether alerts reduced crop raiding, conflict or poaching was not measured. Test periods were short, and one unit lost power after six days.",
+  "in_detail": "The cameras run an image classifier on the device and send results over the Iridium satellite network, so alerts work where there is no phone signal. Testing covered 72 combined days across locations, 18 of them in Gabon.",
+  "sources": [
+    {
+      "title": "Real-time alerts from AI-enabled camera traps using the Iridium satellite network: a case-study in Gabon, Central Africa (bioRxiv)",
+      "url": "https://www.biorxiv.org/content/10.1101/2021.11.10.468078v1.full",
+      "kind": "primary"
+    }
+  ]
+}

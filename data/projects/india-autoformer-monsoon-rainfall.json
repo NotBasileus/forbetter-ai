@@ -1,0 +1,6 @@
+{
+  "id": "india-autoformer-monsoon-rainfall",
+  "name": "Autoformer monsoon rainfall forecasts for India",
+  "description": "A research transformer model that forecasts daily summer monsoon rainfall across India one to three days ahead from historical rainfall records.",
+  "status": "active"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2024-10-30-ms-yolo-drowning-detection",
+  "date": "2024-10-30",
+  "added": "2026-12-21",
+  "title": "AI model spots simulated drowning in pool video more accurately: MS-YOLO",
+  "project": "ms-yolo-drowning-detection",
+  "category": "safety",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Detection score 86.4% against 73.4% for the base model",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Shenyang Aerospace University and the Shenyang Institute of Automation, Chinese Academy of Sciences.",
+  "in_short": "Volunteers acted out drowning in a pool for lab tests. A new AI model picked out swimmers in trouble more accurately than the standard model it was built from.",
+  "impact": "On the Sensors paper: on 1,445 test images, MS-YOLO reached a mean average precision of 86.4%, against 73.4% for YOLOv8n. Precision rose from 75.7% to 80.9% and recall from 71.7% to 77.8%.",
+  "caveats": "Drowning was acted out by four volunteers in one indoor pool under normal light. The baseline is a general detector, not lifeguards or a deployed alarm. The data and code are not public. No real-world use has been reported.",
+  "in_detail": "The authors adapted YOLOv8 for small, partly hidden swimmers and trained it on 6,594 images taken from above, from the poolside and at water level. They compared it with other detectors, including Faster R-CNN at 62.63% and YOLOv9n at 80.8% on the same test.",
+  "sources": [
+    {
+      "title": "MS-YOLO: a lightweight and high-precision YOLO model for drowning detection (Sensors, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11548417",
+      "kind": "primary"
+    }
+  ]
+}

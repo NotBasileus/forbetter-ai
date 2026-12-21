@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2024-accessibility-1",
@@ -263,6 +263,75 @@
     "bf-2024-accessibility-14"
    ],
    "category": "accessibility"
+  },
+  {
+   "title": "3Play Media state of automatic speech recognition 2024",
+   "url": "https://go.3playmedia.com/hubfs/WP%20PDFs/The%202024%20State%20of%20Automatic%20Speech%20Recognition%20Report_Final_Remediated-1.pdf",
+   "date": "2024-06-20",
+   "category": "accessibility",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-06-20-3play-asr-2024-benchmark",
+   "reason": "Dated to 3Play press release June 20, 2024; evidence independent (tester is not the engines builder or operator)"
+  },
+  {
+   "title": "Insights from blind users' interaction with large multimodal models (arXiv 2402.07919)",
+   "url": "https://arxiv.org/abs/2402.07919",
+   "date": "2024-02-02",
+   "category": "accessibility",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "arXiv 2402.07919 is an author's own qualitative tests of Be My AI plus ethical discussion; no measured result."
+  },
+  {
+   "title": "Speech recognition for atypical speech (JSLHR 2024)",
+   "url": "https://pubs.asha.org/doi/10.1044/2024_JSLHR-24-00045",
+   "date": "2024-07-04",
+   "category": "accessibility",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2024-07-04-personalized-asr-disordered-speech",
+   "reason": "Same JSLHR paper (Tobin et al.) already on site."
+  },
+  {
+   "title": "Assessment of sign language-based versus touch-based input for deaf users interacting with intelligent personal assistants (arXiv)",
+   "url": "https://arxiv.org/pdf/2404.14605",
+   "date": "2024-04-22",
+   "category": "accessibility",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Wizard-of-Oz study: a human, not AI, did the sign recognition"
+  },
+  {
+   "title": "Brain-computer interface allows man with ALS to speak again (Brown University)",
+   "url": "https://www.brown.edu/news/2024-08-14/bic-speak-again",
+   "date": "2024-08-14",
+   "category": "accessibility",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-08-14-ucdavis-als-speech-bci-nejm",
+   "reason": "AI part confirmed in the preprint (machine learning phoneme decoding plus language models); also wrote the earlier medRxiv preprint entry 2023-12-26-ucdavis-als-speech-bci-preprint (moderate, matching the Stanford speech BCI preprint rating)"
+  },
+  {
+   "title": "8 new accessibility updates across Lookout, Google Maps and more (Google)",
+   "url": "https://blog.google/outreach-initiatives/accessibility/ai-accessibility-update-gaad-2024/",
+   "date": "2024-05-16",
+   "category": "accessibility",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "launch post with nothing measured; the only figure (50 million places with accessibility info) comes from human contributions, not AI"
   }
  ]
 }

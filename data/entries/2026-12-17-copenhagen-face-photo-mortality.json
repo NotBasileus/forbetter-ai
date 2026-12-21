@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-17-copenhagen-face-photo-mortality",
+  "date": "2026-12-17",
+  "added": "2026-12-21",
+  "title": "Face photo improves emergency death-risk sorting on past records: Univ. of Copenhagen",
+  "project": "copenhagen-face-photo-mortality",
+  "category": "health",
+  "regions": [
+    "Denmark"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "34% better early-death risk sorting than the warning score",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The University of Copenhagen with Herlev Hospital, published in Nature Communications.",
+  "in_short": "On past hospital records, an AI reading a single photo of a patient's face sorted emergency patients by risk of dying soon better than the standard warning score. It is not ready for clinical use.",
+  "impact": "On the university's release via ScienceDaily: trained and tested on about 27,660 emergency department arrival photos from Herlev Hospital linked to national registries, the model improved classification of early-death risk by 34% compared with the Early Warning Score. Among patients rated low risk by staff, it found a group with more than 13 times the risk of death.",
+  "caveats": "A study on past records from one Danish hospital; the release does not define how the 34% was measured. The researchers say it needs testing in real care and better understanding of what it reads in faces before any use. No patient outcomes were changed.",
+  "in_detail": "A deep learning model estimated risk of death within a day, a week or a month from photos taken for identification at arrival, and was compared with the Early Warning Score, which combines breathing rate, heart rate, oxygen, blood pressure and consciousness. An additional check used public photos of celebrities with known death dates.",
+  "sources": [
+    {
+      "title": "AI predicts risk of death from one photo of a face (University of Copenhagen, via ScienceDaily)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
+      "kind": "primary"
+    }
+  ]
+}

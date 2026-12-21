@@ -1,0 +1,32 @@
+{
+  "id": "2026-01-21-gallaudet-llm-touch-assistant",
+  "date": "2026-01-21",
+  "added": "2026-12-21",
+  "title": "AI touch interface no easier than voice for deaf users of smart assistants",
+  "project": "llm-touch-assistant-dhh",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No significant difference between voice and AI touch options",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "Researchers Paige DeVries, Christian Vogler, Raja Kushalnagar, Abraham Glasser and colleagues, testing on an Amazon Echo Show.",
+  "in_short": "Deaf and hard of hearing people who speak tried three ways to control a home assistant. An AI-powered touch screen that suggests commands worked no better than speaking, and the authors say assistants need to understand deaf-accented speech.",
+  "impact": "On the arXiv preprint: in a mixed-methods study, usability showed no significant differences between spoken English with Alexa's speech recognition, spoken English re-spoken by a trained facilitator, and the LLM-assisted touch interface. Participants' views of each method varied.",
+  "caveats": "A small lab-style study on one device, by the team that built the touch interface. The abstract does not give the number of participants. Accepted at the CHI 2026 conference.",
+  "in_detail": "The touch method used an LLM 'task prompter' drawing on the user's history and smart home state to suggest commands. A Wizard-of-Oz condition, with a human re-speaking commands, stood in for ideal speech recognition. Quantitative usability scores were compared across the three conditions, with interviews for qualitative views.",
+  "sources": [
+    {
+      "title": "Deaf and hard of hearing access to intelligent personal assistants: comparison of voice-based options with an LLM-powered touch interface (arXiv)",
+      "url": "https://arxiv.org/abs/2601.15209v1",
+      "kind": "primary"
+    }
+  ]
+}

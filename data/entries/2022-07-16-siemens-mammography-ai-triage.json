@@ -1,0 +1,32 @@
+{
+  "id": "2022-07-16-siemens-mammography-ai-triage",
+  "date": "2022-07-16",
+  "added": "2026-12-21",
+  "title": "AI triage cut mammogram reading by 73% with equal cancer detection: Siemens",
+  "project": "siemens-mammography-ai-triage",
+  "category": "health",
+  "regions": [
+    "Europe"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "First reads cut to about a quarter, same detection rate, on past exams",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers from Siemens Healthineers, presenting at the European Congress of Radiology 2022.",
+  "in_short": "On past screening exams, letting an AI score decide which mammograms radiologists read would have cut their reading list by nearly three quarters, finding the same rate of cancers with fewer women called back.",
+  "impact": "Per AuntMinnie's report of the presentation: on 37,674 exams from 2012, AI triage cut initial reads from 37,674 to 10,112 (73% fewer) and consensus reads from 4,255 to 2,336 (45% fewer). Cancer detection stayed at 5.6 per 1,000 and recall fell from 4.4% to 3.2%.",
+  "caveats": "A conference presentation by the AI maker's staff, reported by trade press, on past exams; the authors call for prospective studies. The country of the exams is not given. Interval cancers among exams not read were not reported in detail.",
+  "in_detail": "A simulation against independent double reading with consensus. Exams with AI scores of 1 to 6 (73.2%) were not read, scores of 7 to 10 went to double reading, and the top 1% were recalled directly. The study had 210 screen-detected and 45 interval cancers.",
+  "sources": [
+    {
+      "title": "ECR: AI cuts radiologist workload by prioritizing mammography (AuntMinnie)",
+      "url": "https://www.auntminnie.com/clinical-news/womens-imaging/breast/article/15631456/ecr-ai-cuts-radiologist-workload-by-prioritizing-mammography",
+      "kind": "independent"
+    }
+  ]
+}

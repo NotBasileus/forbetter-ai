@@ -1,0 +1,37 @@
+{
+  "id": "2022-11-03-cornell-ml-traffic-pm25-nyc",
+  "date": "2022-11-03",
+  "added": "2026-12-21",
+  "title": "Machine learning estimated street-level traffic soot in New York: Cornell",
+  "project": "cornell-traffic-pm25-ml",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Error figures only against its own simpler models and a model reference",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Cornell University engineers, using traffic, weather and terrain data for New York City's five boroughs.",
+  "in_short": "Researchers trained machine learning models to estimate fine particle pollution from traffic, street by street, without running the usual chain of emissions and dispersion models. Tested on modelled data, not monitors.",
+  "impact": "On the Transportation Research Part D paper's abstract page, the best model (a ConvLSTM network) had a mean relative error of 38.9%, against 41.5%, 47.5% and 63.2% for three other machine learning designs. Training values came from a dispersion model, averaging 0.264 micrograms per cubic metre across 75,300 receptor points.",
+  "caveats": "Errors are measured against dispersion model output, not air monitors. The comparison is only between the team's own models; the claim of beating earlier methods has no figure. Computing savings are described but not measured. No use by a city is reported.",
+  "in_detail": "Four machine learning models were trained to map traffic-related PM2.5 directly from travel activity, topography and meteorology, skipping the EPA MOVES and AERMOD steps regulators normally run. A convolutional long short-term memory network, which handles spatially linked outputs, did best.",
+  "sources": [
+    {
+      "title": "Developing machine learning models for hyperlocal traffic related particulate matter concentration mapping (Transportation Research Part D)",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1361920922003315",
+      "kind": "primary"
+    },
+    {
+      "title": "AI improves detail, estimate of urban air pollution (Cornell Chronicle)",
+      "url": "https://news.cornell.edu/stories/2023/01/ai-improves-detail-estimate-urban-air-pollution",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2023-08-15-jf-cxr1-tb-screening-validation",
+  "date": "2023-08-15",
+  "added": "2026-12-21",
+  "title": "TB X-ray software matched radiologists in a six-hospital trial: JF CXR-1",
+  "project": "jf-cxr1-tb-screening",
+  "category": "health",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Agreed with radiologists 92.7% of the time; matching, not beating",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at six Chinese infectious disease hospitals, in Frontiers in Medicine.",
+  "in_short": "In a prospective study at six Chinese hospitals, tuberculosis screening software read chest X-rays of 1,161 people in close agreement with an expert radiologist panel, with no serious safety problems.",
+  "impact": "On the Frontiers in Medicine paper: against the radiologist panel, the software had sensitivity 94.2% and specificity 91.2%, a consistency rate of 92.7% (kappa 0.854) and an area under the curve of 0.98. 3 of 1,161 participants had adverse events unrelated to the software.",
+  "caveats": "The reference was radiologists' readings, not laboratory confirmation of TB. Hospital patients, some already suspected of TB, may not reflect community screening.",
+  "in_detail": "A prospective multicentre validation in which volunteers with and without suspected TB had chest X-rays scored by the convolutional neural network and read by a radiologist board. Sensitivity, specificity, consistency and safety events were measured.",
+  "sources": [
+    {
+      "title": "A prospective multicenter clinical research study validating the effectiveness and safety of a chest X-ray-based pulmonary tuberculosis screening software JF CXR-1 (Frontiers in Medicine, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10463041/",
+      "kind": "primary"
+    }
+  ]
+}

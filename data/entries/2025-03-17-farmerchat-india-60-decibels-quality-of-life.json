@@ -1,0 +1,34 @@
+{
+  "id": "2025-03-17-farmerchat-india-60-decibels-quality-of-life",
+  "date": "2025-03-17",
+  "added": "2026-12-21",
+  "title": "Most Indian Farmer.Chat users surveyed reported a better quality of life: 60 Decibels",
+  "project": "digital-green-farmerchat",
+  "category": "food-water",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "User-reported change with no comparison group",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2024-09-13-farmer-chat-four-countries",
+  "who": "Digital Green's Farmer.Chat, surveyed by the impact measurement firm 60 Decibels and reported by CGAP.",
+  "in_short": "In a 2024 survey by an outside firm, more than half of Indian farmers using the Farmer.Chat advice chatbot said their quality of life had improved within weeks. Women reported this slightly more often than men.",
+  "impact": "Per CGAP's blog, a 2024 60 Decibels study found that 61% of women and 55% of men using Farmer.Chat in India reported improved quality of life within 45 days. They cited more self-reliance, efficiency and better access to timely farm advice.",
+  "caveats": "Farmers' own reports, gathered by an outside firm, with no comparison group; harvests and income were not measured. The study itself was not found, so sample size and method are unknown, and the figures come from CGAP's summary. The study is dated only to 2024, so the result may have been public before this March 2025 blog.",
+  "in_detail": "The figure comes from a user survey by 60 Decibels, a firm separate from Digital Green, summarized in a CGAP blog series on technology for rural women. The same blog reports Digital Green's own usage data, with women in Kenya, India and Nigeria sending 11.41 messages on average against 9.75 for men.",
+  "sources": [
+    {
+      "title": "Beyond the Chat: AI-Powered Advice for Women Farmers (CGAP)",
+      "url": "https://www.cgap.org/blog/beyond-chat-ai-powered-advice-for-women-farmers",
+      "kind": "independent"
+    }
+  ]
+}

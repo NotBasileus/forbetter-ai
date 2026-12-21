@@ -1,0 +1,34 @@
+{
+  "id": "2026-10-22-global-nature-watch-forest-type-map",
+  "date": "2026-10-22",
+  "added": "2026-12-21",
+  "title": "Open AI map tells primary from planted forest at 90% accuracy: Global Nature Watch",
+  "project": "global-nature-watch-forest-typology",
+  "category": "nature",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "nonprofit",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "90.2% accuracy with no comparison map",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Google DeepMind and Google Research with the World Resources Institute and IIASA.",
+  "in_short": "An openly licensed AI map shows the world's forests at 10-metre detail, sorting primary, secondary and planted forest, which helps track protection of natural forests. Its makers report about 90% accuracy.",
+  "impact": "On the Global Nature Watch post of October 22, 2026: the 2020 map has an overall accuracy of 90.2%, with planted forest the least accurate class. It covers five forest types at 10-metre resolution.",
+  "caveats": "The makers' own accuracy check, with no comparison to earlier maps given. The post flags confusion between mature secondary and primary forest, and between shaded agroforestry and natural forest, and advises local checks before decisions on single farms. No use has been reported yet.",
+  "in_detail": "A deep learning model built on AlphaEarth Foundations embeddings was trained in three stages on about 1.7 million samples with expert visual review and active learning. Annual maps for 2017 to 2025 are in beta.",
+  "sources": [
+    {
+      "title": "New forest typology map (Global Nature Watch)",
+      "url": "https://globalnaturewatch.org/blog/data-and-tools/new-forest-typology-map/",
+      "kind": "primary"
+    }
+  ]
+}

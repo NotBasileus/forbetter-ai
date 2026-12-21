@@ -1,0 +1,33 @@
+{
+  "id": "2025-11-25-altamonte-springs-ai-site-plan-review",
+  "date": "2025-11-25",
+  "added": "2026-12-21",
+  "title": "AI cut site plan review from a week to minutes in an ended pilot: Altamonte Springs",
+  "project": "altamonte-springs-autoreview",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Review time from a week to minutes; efficiency only",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The city of Altamonte Springs, Florida, with AutoReview.AI.",
+  "in_short": "A Florida city tried AI to check developers' site plans in 2023. Its city manager says reviews that took a week took minutes, but the pilot ended and the company has closed.",
+  "impact": "On HousingWire's report: city manager Frank Martz said site plan review that used to take a week took three to four minutes in the 2023 pilot.",
+  "caveats": "A single official's account with no data or case count. Review quality and whether projects moved faster overall were not measured. The pilot ended and the vendor stopped operating; the article does not say why. The pilot result may have been reported before this 2025 article.",
+  "in_detail": "The software checked site plans against development codes during a 2023 pilot. No method for the timing comparison was given.",
+  "sources": [
+    {
+      "title": "Local governments turn to AI to streamline housing development (HousingWire)",
+      "url": "https://www.housingwire.com/articles/local-governments-turn-to-ai-to-streamline-housing-development/",
+      "kind": "independent"
+    }
+  ]
+}

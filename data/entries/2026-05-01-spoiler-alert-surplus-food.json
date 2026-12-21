@@ -1,0 +1,32 @@
+{
+  "id": "2026-05-01-spoiler-alert-surplus-food",
+  "date": "2026-05-01",
+  "added": "2026-12-21",
+  "title": "AI surplus matching lifted sell-through 36% for Campbell's: Spoiler Alert",
+  "project": "spoiler-alert-surplus-matching",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Sales and cost recovery gains; no measured food-waste comparison",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Spoiler Alert, with food makers Campbell's and Conagra, as reported by the nonprofit ReFED.",
+  "in_short": "An AI platform spots food stock close to expiring and finds discount buyers or food banks for it. Food makers using it say more of that stock was sold instead of wasted.",
+  "impact": "On ReFED's 2026 report on AI and food waste: Campbell's reported a 36% increase in sell-through and Conagra a 20% increase in cost recovery. The company indicates it has kept over $2 billion of food out of landfills.",
+  "caveats": "Company and customer figures with no method or baseline published. Sell-through and cost recovery are business measures, a step from tonnes of food saved, which were not given. The report gives only May 2026; the figure may have been published earlier by the company.",
+  "in_detail": "The platform flags at-risk inventory early and matches it to secondary buyers such as discount grocers and food banks before it expires.",
+  "sources": [
+    {
+      "title": "ReFED 2026 report on AI and food waste (ReFED)",
+      "url": "https://refed.org/uploads/2026-refed-ai-report-final.pdf",
+      "kind": "independent"
+    }
+  ]
+}

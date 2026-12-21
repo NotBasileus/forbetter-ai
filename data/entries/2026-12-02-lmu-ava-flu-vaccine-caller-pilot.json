@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-02-lmu-ava-flu-vaccine-caller-pilot",
+  "date": "2026-12-02",
+  "added": "2026-12-21",
+  "title": "AI phone counsellor did as well as nurses on flu-shot readiness in a pilot: AVA",
+  "project": "lmu-ava-vaccination-assistant",
+  "category": "health",
+  "regions": [
+    "Germany"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Readiness score about 0.3 SD above nurse calls; uncertain",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "LMU Munich and five German primary care practices, published in Scientific Reports.",
+  "in_short": "Older patients with mild memory problems who got a flu-vaccine counselling call from an AI voice assistant ended up at least as ready to get vaccinated as those called by practice nurses, in a small randomized pilot.",
+  "impact": "On the Scientific Reports paper (93 patients aged 60 to 85, mean age 74.9): the overall vaccination readiness score rose 0.32 points more with the AI calls than with nurse calls (95% CI 0.02 to 0.62); after adjusting for baseline scores the difference was 0.273 (95% CI -0.013 to 0.559). Flu vaccination rose from 34.1% to 48.8% in the AI group and from 51.2% to 62.8% in the nurse group, a difference of 3.0 percentage points.",
+  "caveats": "A small exploratory pilot by the tool's developers; the baseline-adjusted main result could be zero, and the vaccination comparison was descriptive. The groups started at different vaccination rates. A confirmatory trial is under way. Call: rated as holding level with nurse counselling, with the readiness gain given as measured.",
+  "in_detail": "Patients screened for mild cognitive impairment were individually randomized to a phone call from AVA, a voice agent built on a large language model with retrieval-augmented generation following shared decision making, or a call from a primary care nurse. Readiness was measured on the 7C scale six weeks later; the paper reports the largest exploratory change in the complacency dimension.",
+  "sources": [
+    {
+      "title": "AI-supported vaccination assistant (AVA) improves vaccination readiness in primary care patients: a randomized controlled pilot study (Scientific Reports)",
+      "url": "https://www.nature.com/articles/s41598-026-80800-x",
+      "kind": "primary"
+    }
+  ]
+}

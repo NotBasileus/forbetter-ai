@@ -1,0 +1,33 @@
+{
+  "id": "2021-10-19-buzz-solutions-powerai-line-faults",
+  "date": "2021-10-19",
+  "added": "2026-12-21",
+  "title": "AI flagged 5,500 faulty power line parts in utility pilots, maker says: Buzz Solutions",
+  "project": "buzz-solutions-powerai",
+  "category": "energy",
+  "regions": [
+    "United States",
+    "Canada"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Count of flagged faults with no accuracy or repair data",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Buzz Solutions, with utilities including Xcel Energy and Florida Power and Light testing it.",
+  "in_short": "A company's AI scans drone and aircraft photos of power lines for damage that can spark wildfires. In pilots with several utilities, it flagged thousands of faulty parts for crews to check.",
+  "impact": "On the company co-founder's article in IEEE Spectrum: since December 2019, pilots analyzed about 3,500 towers and flagged 5,500 faulty components among about 19,000 healthy ones. 65.2% of detections were rated high severity. The writer says the software handles tens of thousands of images in hours or days, against six to eight months for manual review.",
+  "caveats": "Written by the company's own executive, with no accuracy, false-alarm rate or count of repairs made. The speed comparison is a stated claim with no method. Whether fewer faults or fires followed was not measured.",
+  "in_detail": "A neural network classifies components such as insulators and conductors in images from drones, ground vehicles and aerial services, and rates severity. Pilots ran with unnamed utilities in New York, New England and Canada. A fault-prediction feature was described as in development.",
+  "sources": [
+    {
+      "title": "Smokey the AI (IEEE Spectrum)",
+      "url": "https://spectrum.ieee.org/smokey-the-ai",
+      "kind": "primary"
+    }
+  ]
+}

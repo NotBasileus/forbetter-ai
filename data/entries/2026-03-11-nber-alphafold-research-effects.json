@@ -17,6 +17,7 @@
   "evidence": "independent",
   "method": "controlled",
   "outcome": "mixed",
+  "updates": "2021-07-22-alphafold-database-human-proteome",
   "who": "Economists at Northwestern University's Kellogg School and the University of California, Berkeley, studying Google DeepMind's AlphaFold.",
   "in_short": "After AlphaFold made predicted protein shapes freely available, researchers studied proteins with no known shape more than before, compared with proteins already mapped. Early drug development on those proteins has not risen so far.",
   "impact": "On the NBER working paper, basic research on proteins with no known structure rose 15 to 40%, relative to proteins that had one. The comparison runs from July 2021, when AlphaFold's predictions became available. Experimental structure determination stayed almost unchanged. Early-stage drug development on the newly covered proteins showed no statistically significant rise.",

@@ -1,0 +1,32 @@
+{
+  "id": "2023-03-05-colorado-covid-vaccine-chatbot",
+  "date": "2023-03-05",
+  "added": "2026-12-21",
+  "title": "AI chatbot answered about 4,000 COVID vaccine questions in a pilot: Colorado",
+  "project": "colorado-covid-vaccine-chatbot",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Use counts and matching accuracy, with no comparison",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "University of Colorado researchers, deploying the chatbot in US health care settings.",
+  "in_short": "A chatbot that understood written questions answered people's COVID-19 vaccine questions by text and web in a year-long pilot. It got better at matching answers as staff added new content.",
+  "impact": "On the Digital Health abstract (via PubMed): from April 2021 to March 2022, 2,479 users sent 3,994 COVID-19 messages. The share of questions matched to the right answer ranged from 54% to 91.1%, dropping when new topics such as the Delta variant emerged.",
+  "caveats": "A feasibility pilot with no comparison group. Whether it changed vaccination was not measured. Accuracy depended on staff updating content.",
+  "in_detail": "A natural language processing chatbot with persuasive messages based on communication theory, offered by SMS and web. Staff regularly reviewed queries and reclassified responses to match intents.",
+  "sources": [
+    {
+      "title": "An artificially intelligent, natural language processing chatbot designed to promote COVID-19 vaccination (Digital Health, PubMed record)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36896332/",
+      "kind": "primary"
+    }
+  ]
+}

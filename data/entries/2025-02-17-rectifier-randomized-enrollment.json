@@ -1,0 +1,33 @@
+{
+  "id": "2025-02-17-rectifier-randomized-enrollment",
+  "date": "2025-02-17",
+  "added": "2026-12-21",
+  "title": "AI trial screening nearly doubled enrollment in a randomized trial: RECTIFIER",
+  "project": "mgb-rectifier-trial-screening",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Enrollment nearly doubled; efficiency gain under threefold",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "advance",
+  "updates": "2024-06-17-rectifier-nejm-ai",
+  "who": "Researchers at Mass General Brigham, in JAMA.",
+  "in_short": "In a randomized trial with 4,476 patients, screening with a GPT-4 tool found more eligible patients for a heart failure study than staff did by hand, and nearly twice as many enrolled.",
+  "impact": "On Mass General Brigham's release: over the same screening period, the AI arm found 458 eligible patients against 284 in the manual arm, and 35 patients enrolled against 19. No significant differences by race, gender or ethnicity were found among those enrolled.",
+  "caveats": "One trial at one health system, run by the tool's developers. Faster enrollment frees staff time; whether it changes patient outcomes was not measured.",
+  "in_detail": "A prospective, randomized, blinded comparison: patients were assigned to RECTIFIER screening with brief staff review, or to full manual chart review. Patient navigators who called eligible patients did not know which arm they came from.",
+  "sources": [
+    {
+      "title": "AI screening for heart failure clinical trial speeds up enrollment, study finds (Mass General Brigham via EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1073636",
+      "kind": "primary"
+    }
+  ]
+}

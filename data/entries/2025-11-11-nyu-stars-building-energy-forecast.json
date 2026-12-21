@@ -1,0 +1,37 @@
+{
+  "id": "2025-11-11-nyu-stars-building-energy-forecast",
+  "date": "2025-11-11",
+  "added": "2026-12-21",
+  "title": "AI forecasts next-day power use of buildings with about 12% error: NYU STARS",
+  "project": "nyu-stars-building-energy-forecast",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Error rates with no comparison method",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at NYU Tandon School of Engineering.",
+  "in_short": "A model trained on thousands of simulated buildings predicted next-day electricity use in real New York buildings that lack detailed meters. On past data its error was well inside industry guidance for a calibrated model.",
+  "impact": "On the NYU release: tested on actual use in 101 New York State buildings, STARS had 12.07% error in summer and 11.44% in winter. Industry guidelines treat about 30% as well calibrated.",
+  "caveats": "Tested on past records, with no other forecasting method compared. The 30% figure is a guideline threshold, not a baseline. Not yet used by a grid operator. The release's climate projections are estimates and are left out.",
+  "in_detail": "STARS uses transfer learning from the US Department of Energy's ComStock simulated building library to real buildings with only monthly bills. It was published at ACM BuildSys 2025. The forecasts are meant for day-ahead demand response, such as pre-cooling before peaks.",
+  "sources": [
+    {
+      "title": "Predicting the peak: new AI model prepares NYC's power grid for a warmer future (NYU Tandon)",
+      "url": "https://engineering.nyu.edu/news/predicting-peak-new-ai-model-prepares-nycs-power-grid-warmer-future",
+      "kind": "primary"
+    },
+    {
+      "title": "Sim-to-real transfer learning for large-scale short-term building energy forecasting (Crossref record, BuildSys 2025)",
+      "url": "https://doi.org/10.1145/3736425.3772006",
+      "kind": "primary"
+    }
+  ]
+}

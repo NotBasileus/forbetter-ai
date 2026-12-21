@@ -1,0 +1,33 @@
+{
+  "id": "2025-12-01-noharm-medical-llm-harm",
+  "date": "2025-12-01",
+  "added": "2026-12-21",
+  "title": "AI medical advice risked severe harm in up to a fifth of cases: NOHARM",
+  "project": "noharm-medical-llm-benchmark",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Best models beat generalist physicians by 9.7% on safety",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Researchers from Stanford, Harvard-affiliated hospitals and other US centres.",
+  "in_short": "In benchmark tests on 100 real specialist consultation cases, AI models' medical advice carried a risk of severe harm in up to about one case in five. The best models were safer than generalist doctors on the same cases.",
+  "impact": "On the first arXiv version: across 31 language models, severe harm occurred in up to 22.2% of cases, and harms of omission made up 76.6% of errors. Safety correlated only moderately (r = 0.61 to 0.64) with existing AI and medical knowledge benchmarks. The best models beat generalist physicians on safety by a mean 9.7%, and a multi-agent approach cut harm by a mean 8.0% compared with single models.",
+  "caveats": "A benchmark on past consultation cases scored by expert annotators, not a measure of harm to real patients. Not peer reviewed at first posting. Later versions (June and July 2026) changed the model list and figures, added clinical AI tools, and added a randomized study with 101 physicians; this entry records the first version.",
+  "in_detail": "NOHARM uses 100 primary-care-to-specialist consultation cases across 10 specialties, with 12,747 expert annotations of 4,249 management options, to score how often and how badly model recommendations could harm patients. Models were compared with generalist physicians on the same cases. Severe harm rates are reported with 95% confidence intervals.",
+  "sources": [
+    {
+      "title": "First, do NOHARM: towards clinically safe large language models (arXiv, v1)",
+      "url": "https://arxiv.org/abs/2512.01241v1",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-05-28-va-gpt-staff-time-saved",
+  "date": "2026-05-28",
+  "added": "2026-12-21",
+  "title": "Staff assistant has 95,000 users who report saving 2 to 3 hours a week: VA GPT",
+  "project": "va-gpt",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Self-reported 2-3 hours a week; a small share of work time",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The US Department of Veterans Affairs, reported by FedTech Magazine.",
+  "in_short": "Tens of thousands of Veterans Affairs staff use an internal AI assistant and say it saves them a few hours a week. Whether veterans got better or faster service was not measured.",
+  "impact": "On FedTech Magazine's May 28, 2026 report: VA GPT has over 95,000 users, who report saving two to three hours a week.",
+  "caveats": "Users' own estimates with no period or method stated; the source of the figure is not cited. Freed staff time may not reach veterans.",
+  "in_detail": "VA GPT is a general generative AI assistant for VA staff, used for drafting and summarizing. The figure is self-reported time savings.",
+  "sources": [
+    {
+      "title": "Amid historic staffing lows, AI augments federal workers (FedTech Magazine)",
+      "url": "https://fedtechmagazine.com/article/2026/05/amid-historic-staffing-lows-ai-augments-federal-workers",
+      "kind": "independent"
+    }
+  ]
+}

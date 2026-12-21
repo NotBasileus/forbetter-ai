@@ -1,0 +1,45 @@
+{
+  "id": "2025-10-09-janelia-male-cns-connectome-preprint",
+  "date": "2025-10-09",
+  "added": "2026-12-21",
+  "title": "First complete wiring map of a male fly's brain and nerve cord: Janelia and Google",
+  "project": "janelia-male-cns-connectome",
+  "category": "science",
+  "regions": [
+    "United States",
+    "United Kingdom"
+  ],
+  "org_types": [
+    "research institute",
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "A map produced; no comparison measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "HHMI Janelia, Google Research, the MRC Laboratory of Molecular Biology, Cambridge and other groups.",
+  "in_short": "Researchers posted the first complete wiring map of a male fruit fly's brain and nerve cord, with AI tracing the neurons and people checking the result. It lets scientists compare male and female fly brains cell by cell.",
+  "impact": "On the bioRxiv preprint's PubMed record: the map covers 166,691 neurons of 11,691 types, of which 114 brain types differ between the sexes, 262 are male-only and 69 female-only. Google reports the neurons were reconstructed with its flood-filling neural networks before Janelia experts proofread them.",
+  "caveats": "A research resource by the teams that built it, not yet peer reviewed at this date. No figure shows how much time or effort the AI saved over manual tracing.",
+  "in_detail": "The nervous system was imaged by electron microscopy, about 7.5 million images were aligned into one volume, and convolutional flood-filling networks segmented the neurons, followed by human proofreading and annotation. The preprint compares cell types with the earlier female connectome.",
+  "sources": [
+    {
+      "title": "Sexual dimorphism in the complete connectome of the Drosophila male central nervous system (bioRxiv, PubMed record)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41279223/",
+      "kind": "primary"
+    },
+    {
+      "title": "A connectomics milestone: mapping the complete male fruit fly brain (Google Research)",
+      "url": "https://research.google/blog/a-connectomics-milestone-mapping-the-complete-male-fruit-fly-brain/",
+      "kind": "primary"
+    },
+    {
+      "title": "Preprint activity (Sciety)",
+      "url": "https://sciety.org/articles/activity/10.1101/2025.10.09.680999",
+      "kind": "independent"
+    }
+  ]
+}

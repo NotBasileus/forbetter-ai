@@ -1,0 +1,33 @@
+{
+  "id": "2025-12-08-camera-trap-pretrained-model-reproduction",
+  "date": "2025-12-08",
+  "added": "2026-12-21",
+  "title": "Repeat test of off-the-shelf camera trap AI got 62% accuracy, weak on many species",
+  "project": "erfurt-pretrained-camera-trap-classifier",
+  "category": "nature",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "An outside check of a result already on the site",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "updates": "2020-07-14-pretrained-model-european-mammal-camera-traps",
+  "who": "Tobias Abraham Haider, in an independent reproducibility study.",
+  "in_short": "An outside researcher repeated the 2020 test of an off-the-shelf image AI for camera trap photos on a new, larger set of species. Overall accuracy came out a little lower, and many species were poorly recognized.",
+  "impact": "On the arXiv preprint: on 900 images spanning 90 species, overall classification accuracy was 62%, against 71% in the original study. The macro F1 score was 0.28, showing large differences between species.",
+  "caveats": "A different dataset was used because the original images are no longer available, so the numbers are not a like-for-like repeat. Not peer reviewed. The author's affiliation is not given on the abstract page.",
+  "in_detail": "The experiment was rebuilt from scratch with open resources, mapping the model's ImageNet labels to species. The author concludes that pretrained networks give a practical baseline but need species-specific training for consistent results.",
+  "sources": [
+    {
+      "title": "Reevaluating automated wildlife species detection: a reproducibility study on a custom image dataset (arXiv)",
+      "url": "https://arxiv.org/abs/2512.07305",
+      "kind": "independent"
+    }
+  ]
+}

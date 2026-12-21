@@ -1,0 +1,32 @@
+{
+  "id": "2023-12-04-citytft-urban-building-energy",
+  "date": "2023-12-04",
+  "added": "2026-12-21",
+  "title": "AI model estimates city building heating and cooling demand in simulation: CityTFT",
+  "project": "citytft-urban-building-energy",
+  "category": "cities",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy reported with no comparison method",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers Ting-Yu Dai, Dev Niyogi and Zoltan Nagy.",
+  "in_short": "In simulation, an AI model predicted when city buildings would need heating or cooling under climates it had not seen. It is meant as a faster stand-in for slow physics models in urban energy planning.",
+  "impact": "On the arXiv preprint: CityTFT predicted heating and cooling triggers in unseen climate conditions with an F1 score of 99.98%, and an error (RMSE) of 13.57 kWh on loads.",
+  "caveats": "Tested on simulated data only. The abstract gives no comparison with physics models or other methods, and no measured speed gain. Reported by its authors.",
+  "in_detail": "CityTFT applies a temporal fusion transformer with an added loss term to urban building energy modelling. Physics-based models are slow to run across many climate scenarios, which the authors aim to avoid.",
+  "sources": [
+    {
+      "title": "CityTFT: temporal fusion transformer for urban building energy modeling (arXiv)",
+      "url": "https://arxiv.org/abs/2312.02375v1",
+      "kind": "primary"
+    }
+  ]
+}

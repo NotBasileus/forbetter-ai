@@ -1,0 +1,38 @@
+{
+  "id": "2024-02-22-leduc-ai-organics-contamination",
+  "date": "2024-02-22",
+  "added": "2026-12-21",
+  "title": "AI cart cameras and mailers cut organics contamination by half: Leduc",
+  "project": "leduc-organics-ai",
+  "category": "cities",
+  "regions": [
+    "Canada"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Contaminated carts fell from about 20% to under 10%",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The City of Leduc, Alberta, with Prairie Robotics and TELUS.",
+  "in_short": "A small Alberta city used cameras on garbage trucks to spot plastic in compost carts and mailed each household a photo of its mistake. Contamination fell by about half during the pilot.",
+  "impact": "Per the City of Leduc, as reported by Taproot Edmonton: about 20% of collected organics carts were contaminated when the program began in June 2023. A later waste audit found the rate had dropped to under 10%. The city sent about 900 mailers in the first eight months, from about 10,000 homes.",
+  "caveats": "The city's own figures, under a year of data and with no comparison area, so chance and seasonal change could explain part of the drop; the city notes fewer carts go out in winter. The effect comes from the mailers and app as well as the AI, which only spots contaminants for a human to confirm.",
+  "in_detail": "Cameras on collection trucks photograph organics as carts are tipped; a computer vision model flags plastic film and other targeted items, a person confirms them, and GPS links the cart to an address for an educational postcard. Contamination was measured by waste audit before and after the program began.",
+  "sources": [
+    {
+      "title": "How Leduc uses AI to keep plastic out of organics carts (Taproot Edmonton)",
+      "url": "https://edmonton.taproot.news/news/2024/02/22/how-leduc-uses-ai-to-keep-plastic-out-of-organics-carts",
+      "kind": "independent"
+    },
+    {
+      "title": "Using AI in municipal waste management (Alberta Municipalities)",
+      "url": "https://www.abmunis.ca/news/using-ai-municipal-waste-management",
+      "kind": "independent"
+    }
+  ]
+}

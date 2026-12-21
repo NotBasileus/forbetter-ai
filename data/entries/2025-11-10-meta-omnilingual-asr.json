@@ -1,0 +1,32 @@
+{
+  "id": "2025-11-10-meta-omnilingual-asr",
+  "date": "2025-11-10",
+  "added": "2026-12-21",
+  "title": "Open speech recognition models for more than 1,600 languages: Meta Omnilingual ASR",
+  "project": "meta-omnilingual-asr",
+  "category": "accessibility",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No named baseline; error rate figure only",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Meta's Fundamental AI Research team, with language community partners.",
+  "in_short": "Meta released free speech-to-text models for more than 1,600 languages, including about 500 that no AI had transcribed before. In Meta's own benchmark tests, most languages were transcribed with fewer than one character in ten wrong.",
+  "impact": "On Meta's announcement: the largest model achieved a character error rate below 10 for 78% of the 1,600+ languages. Meta also released a corpus of transcribed speech in 350 underserved languages. Models range from 300 million to 7 billion parameters under an open license.",
+  "caveats": "Figures are Meta's own benchmark results; no comparison with other systems is given on the page. Accuracy for the 500 newly covered languages is not reported separately. No test with speakers of these languages was reported.",
+  "in_detail": "The suite scales a self-supervised wav2vec 2.0 encoder to 7 billion parameters with either a CTC decoder or a transformer decoder. The transformer variant can add new languages from a few paired audio-text examples given in context, though Meta says this falls short of fully trained models.",
+  "sources": [
+    {
+      "title": "Omnilingual ASR: Advancing Automatic Speech Recognition for 1,600+ Languages (Meta AI)",
+      "url": "https://ai.meta.com/blog/omnilingual-asr-advancing-automatic-speech-recognition/",
+      "kind": "primary"
+    }
+  ]
+}

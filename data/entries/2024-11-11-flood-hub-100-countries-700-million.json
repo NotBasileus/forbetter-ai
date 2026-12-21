@@ -1,0 +1,33 @@
+{
+  "id": "2024-11-11-flood-hub-100-countries-700-million",
+  "date": "2024-11-11",
+  "added": "2026-12-21",
+  "title": "AI flood forecasts expand to over 100 countries and 700 million people: Google Flood Hub",
+  "project": "google-flood-hub",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Coverage expansion; new model matches old accuracy two days earlier",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "updates": "2024-03-20-flood-hub-global-forecasts-nature",
+  "who": "Google, with partners including Brazil's geological survey SGB and World Vision Brazil.",
+  "in_short": "Google widened its AI river flood forecasts from 80 to over 100 countries, covering about 700 million people. It says an improved model gives week-ahead forecasts as accurate as its earlier five-day ones.",
+  "impact": "On Google's announcement: coverage grew from 80 to over 100 countries and from 460 million to 700 million people. The improved model's accuracy at 7 days ahead matched the previous model's at 5 days. Training used three times as many locations. About 250,000 forecast points were added for researchers across more than 150 countries.",
+  "caveats": "Google's own figures on coverage and accuracy, with no accuracy measure or method given in the announcement. Coverage is not use: no count of alerts acted on or harm avoided. Partner examples in Brazil give no measured comparison.",
+  "in_detail": "The update retrained the hydrologic forecasting model on more gauged basins and added virtual gauges in ungauged areas, plus a historical reanalysis dataset back to 1981. In Rio Grande do Sul, Brazil, more than 200 new monitored locations were added with SGB after the 2024 floods.",
+  "sources": [
+    {
+      "title": "How we are helping partners with improved and expanded AI-based flood forecasting (Google)",
+      "url": "https://blog.google/technology/ai/expanding-flood-forecasting-coverage-helping-partners/",
+      "kind": "primary"
+    }
+  ]
+}

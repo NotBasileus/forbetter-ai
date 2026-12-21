@@ -1,0 +1,39 @@
+{
+  "id": "2022-09-21-adaptive-bias-correction-subseasonal-preprint",
+  "date": "2022-09-21",
+  "added": "2026-12-21",
+  "title": "AI correction raised ECMWF 3 to 6 week forecast skill 40 to 90%: Microsoft",
+  "project": "microsoft-subseasonal-ml",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Skill up 60 to 90% (temperature) and 40 to 69% (rain) over ECMWF",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2018-09-19-subseasonal-rodeo-ml-western-us",
+  "who": "Microsoft Research with MIT and Atmospheric and Environmental Research.",
+  "in_short": "A machine learning method that corrects the errors of physics-based forecasts made temperature and rain forecasts two to six weeks ahead much more skilful across the US, in tests on past forecasts.",
+  "impact": "On the arXiv preprint abstract: applied to Europe's leading subseasonal model (ECMWF), adaptive bias correction improved temperature forecasting skill by 60 to 90% and precipitation skill by 40 to 69% in the contiguous US. Microsoft's blog says it doubles or triples the skill of US and European models.",
+  "caveats": "The builders' own preprint. Tested on past forecasts, not in operational use. Baseline skill at these lead times is low, so the absolute gains are small. The blog's doubling claim is not used for the rating.",
+  "in_detail": "An ensemble of three low-cost models that learn site- and date-specific corrections to dynamical, climatological and persistence forecasts from past data. A Cohort Shapley workflow explains where gains come from and flags higher-skill windows.",
+  "sources": [
+    {
+      "title": "Adaptive Bias Correction for Improved Subseasonal Forecasting (arXiv)",
+      "url": "https://arxiv.org/abs/2209.10666v1",
+      "kind": "primary"
+    },
+    {
+      "title": "Improving subseasonal forecasting with machine learning (Microsoft Research)",
+      "url": "https://www.microsoft.com/en-us/research/blog/improving-subseasonal-forecasting-with-machine-learning/",
+      "kind": "primary"
+    }
+  ]
+}

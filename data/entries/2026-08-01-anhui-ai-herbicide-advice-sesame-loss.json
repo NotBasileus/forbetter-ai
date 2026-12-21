@@ -1,0 +1,37 @@
+{
+  "id": "2026-08-01-anhui-ai-herbicide-advice-sesame-loss",
+  "date": "2026-08-01",
+  "added": "2026-12-21",
+  "title": "Farmer lost a 10-hectare sesame crop after following AI app's herbicide advice: Anhui",
+  "project": "anhui-ai-farm-advice-sesame-loss",
+  "category": "food-water",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "One farm's crop lost; tool not widely relied on",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "setback",
+  "who": "An unnamed AI farming app company; reported by Chinese newspapers and compiled by The Star.",
+  "in_short": "A farmer in China asked an AI app how to clear weeds and pests, sprayed the herbicide it recommended, and lost his whole sesame crop. Technicians later found the chemical was unsuitable for sesame.",
+  "impact": "On The Star's August 11, 2026 report, citing China Press: the app recommended a drone herbicide plan using fomesafen; all seedlings on the 10-hectare farm died, an estimated loss of 150,000 yuan. The OECD AI incident monitor lists Chinese reports from August 1, 2026.",
+  "caveats": "One case reported in the news from the farmer's account; the app is not named and no investigation result is public. Loss estimates differ between reports. The company said the AI relies on public internet information.",
+  "in_detail": "The case is harm in use from an AI advice tool of a kind farmers are being urged to use. The company said it would review the sources behind the advice.",
+  "sources": [
+    {
+      "title": "AI pest control advice destroys farmer's entire sesame crop (The Star)",
+      "url": "https://www.thestar.com.my/news/nation/2026/08/11/ai-pest-control-advice-destroys-farmers-entire-sesame-crop",
+      "kind": "independent"
+    },
+    {
+      "title": "AI-generated pesticide advice destroys sesame crop in Anhui (OECD AI incidents)",
+      "url": "https://oecd.ai/en/incidents/2026-08-01-90d7",
+      "kind": "independent"
+    }
+  ]
+}

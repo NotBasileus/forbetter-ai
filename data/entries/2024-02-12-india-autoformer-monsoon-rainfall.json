@@ -1,0 +1,32 @@
+{
+  "id": "2024-02-12-india-autoformer-monsoon-rainfall",
+  "date": "2024-02-12",
+  "added": "2026-12-21",
+  "title": "AI beats leading weather models on Indian monsoon rain, on past data: Autoformer study",
+  "project": "india-autoformer-monsoon-rainfall",
+  "category": "weather",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "ECMWF HRES error 22% higher than AI at one day",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers Apoorva Narula, Aastha Jain, Jatin Batra, M. N. Rajeevan and Sandeep Juneja.",
+  "in_short": "On past monsoon seasons, an AI model trained on Indian rainfall records forecast daily rain one and three days ahead with smaller errors than two leading physics-based forecast models.",
+  "impact": "On the authors' arXiv preprint: against the European centre's high-resolution forecast (HRES), HRES had about 22% higher error than the model at one day ahead and over 27% higher at three days. The US NCEP forecast had about 43% higher error at one day and over 66% at three days.",
+  "caveats": "A preprint by the developers, tested on past data, not in forecasting use. The comparison uses the authors' chosen error measure across India; local results vary by city. Whether forecasts changed decisions by farmers or officials was not measured.",
+  "in_detail": "Autoformer transformer models were trained on India Meteorological Department gridded rainfall from 1901 to 2023, at 0.25 and 1 degree, with ECMWF reanalysis fields such as humidity, soil moisture and wind as extra inputs. They were compared with ECMWF HRES at 0.25 degree, NCEP at 1 degree and climatological baselines, nationwide and for major cities.",
+  "sources": [
+    {
+      "title": "Comparing skill of historical rainfall data based monsoon rainfall prediction in India with NWP forecasts (arXiv)",
+      "url": "https://arxiv.org/abs/2402.07851",
+      "kind": "primary"
+    }
+  ]
+}

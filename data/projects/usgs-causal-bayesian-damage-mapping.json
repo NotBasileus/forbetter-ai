@@ -1,0 +1,6 @@
+{
+  "id": "usgs-causal-bayesian-damage-mapping",
+  "name": "Variational causal Bayesian network for earthquake damage",
+  "description": "A machine learning method from Johns Hopkins and USGS researchers that estimates building damage, landslides and liquefaction from satellite radar after earthquakes.",
+  "status": "active"
+}

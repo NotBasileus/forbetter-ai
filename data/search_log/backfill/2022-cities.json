@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2022-cities-1",
@@ -383,6 +383,41 @@
     "bf-2022-cities-10"
    ],
    "category": "cities"
+  },
+  {
+   "title": "Using AI and machine learning to proactively address urban blight (NLC)",
+   "url": "https://nlc.org/article/2022/10/28/using-ai-and-machine-learning-to-proactively-address-urban-blight",
+   "date": "2022-10-28",
+   "category": "cities",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2022-10-28-memphis-ai-pothole-detection-75-percent-more",
+   "reason": "new figure (75% more potholes) for a project on site; sponsored vendor article, so self-reported"
+  },
+  {
+   "title": "AI improves detail, estimate of urban air pollution (Cornell)",
+   "url": "https://www.sciencedirect.com/science/article/abs/pii/S1361920922003315",
+   "date": "2022-11-03",
+   "category": "cities",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2022-11-03-cornell-ml-traffic-pm25-nyc",
+   "reason": "Cornell release has no figures; paper abstract page gives mean relative errors against dispersion-model output; minor, no usable baseline"
+  },
+  {
+   "title": "Taking the strain out of parking in busy cities with AI (University of Bath)",
+   "url": "https://bath.ac.uk/announcements/taking-the-strain-out-of-parking-in-busy-cities-with-ai-technology",
+   "date": "2022-05-30",
+   "category": "cities",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "launch with nothing measured: Bath/Chipside partnership announcement gives no simulation or real-world result"
   }
  ]
 }

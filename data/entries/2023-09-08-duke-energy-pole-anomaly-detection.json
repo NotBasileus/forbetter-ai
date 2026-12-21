@@ -1,0 +1,32 @@
+{
+  "id": "2023-09-08-duke-energy-pole-anomaly-detection",
+  "date": "2023-09-08",
+  "added": "2026-12-21",
+  "title": "AI spots about 8 in 10 damaged poles in aerial images, in tests: Duke Energy with AWS",
+  "project": "duke-energy-pole-anomaly-detection",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Detection rates with no comparison to human inspection",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Duke Energy, with the AWS Machine Learning Solutions Lab.",
+  "in_short": "Duke Energy and Amazon trained AI to find damage on wooden power poles in drone and aircraft images. In tests it caught about four in five problem poles.",
+  "impact": "On the AWS blog: on about 62,000 image samples, 20,000 with anomalies, the best balanced model caught 78% of anomalies with 81% precision; another caught 80% with 73% precision. A first filter that picks out pole images was 96% precise. Recall rose from below 30% to 78% during the project.",
+  "caveats": "Figures from the builders on held-out images, not field use. There was no comparison with human inspectors. Fewer truck rolls, lower costs and fewer outages are stated as goals, not measured.",
+  "in_detail": "Aerial images were cut into 224-pixel patches, filtered to keep pole patches, then classified by several models: a self-distilled vision transformer, AutoGluon and Amazon Rekognition Custom Labels. Each trained in under two hours on one GPU instance.",
+  "sources": [
+    {
+      "title": "Improving asset health and grid resilience using machine learning (AWS)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/improving-asset-health-and-grid-resilience-using-machine-learning",
+      "kind": "primary"
+    }
+  ]
+}

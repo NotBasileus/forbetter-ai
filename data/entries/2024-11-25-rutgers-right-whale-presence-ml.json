@@ -1,0 +1,37 @@
+{
+  "id": "2024-11-25-rutgers-right-whale-presence-ml",
+  "date": "2024-11-25",
+  "added": "2026-12-21",
+  "title": "Machine learning predicted right whale presence better than a standard model: Rutgers",
+  "project": "rutgers-right-whale-presence-ml",
+  "category": "nature",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Beat logistic regression on past data; baseline may not be standard practice",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at Rutgers University-New Brunswick, in Scientific Reports.",
+  "in_short": "Using past ocean glider and satellite data, machine learning models picked out times and places where endangered right whales were present far better than a simpler statistical model. They have not yet been used to steer ships or wind farm work.",
+  "impact": "On the Scientific Reports paper: on a test set with 200 whale detections, a random forest model correctly predicted 118, against 42 for logistic regression. Accuracy across nine models ranged from 88.5% to 98.7%, which the authors caution is inflated because whale detections are rare in the data.",
+  "caveats": "Tested on past records from nine glider deployments in one region, by the model's builders. Logistic regression is one simple comparison, not necessarily the habitat model agencies use. No ship strikes avoided or changes to operations are reported, although coverage framed it around ship strikes.",
+  "in_detail": "Tree and ensemble classifiers, including random forest, AdaBoost and XGBoost, were trained on glider-based acoustic detections with glider and satellite oceanographic covariates. Models using satellite inputs alone generally outperformed glider-only inputs.",
+  "sources": [
+    {
+      "title": "Machine learning for modeling North Atlantic right whale presence to support offshore wind energy development in the U.S. Mid-Atlantic (Scientific Reports)",
+      "url": "https://www.nature.com/articles/s41598-024-80084-z",
+      "kind": "primary"
+    },
+    {
+      "title": "AI predicts whale movements to reduce deadly ship strikes (Earth.com)",
+      "url": "https://www.earth.com/animals/ai-predicts-whale-movements-to-reduce-deadly-ship-strikes/",
+      "kind": "independent"
+    }
+  ]
+}

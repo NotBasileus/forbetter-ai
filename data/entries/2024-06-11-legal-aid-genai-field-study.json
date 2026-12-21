@@ -1,0 +1,38 @@
+{
+  "id": "2024-06-11-legal-aid-genai-field-study",
+  "date": "2024-06-11",
+  "added": "2026-12-21",
+  "title": "Nine in ten legal aid staff in AI pilot report higher productivity: Berkeley study",
+  "project": "berkeley-legal-aid-genai-pilot",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Self-reported productivity gain with no measured baseline",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at UC Berkeley's Center for Law and Technology, with legal aid professionals recruited partly through the State Bar of California and the Legal Services Corporation.",
+  "in_short": "Legal aid workers who serve low-income people tried paid AI writing and research tools for up to two months. Nearly all said it made them more productive, and most planned to keep using it.",
+  "impact": "On the Loyola of Los Angeles Law Review paper: 91 legal aid professionals began the November 2023 pilot and 81 finished. 90% reported some increase in productivity, and 25% a medium or significant one. 75% of those answering the second survey intended to keep using the tools. A randomly chosen group given extra support did better than the rest on five of nine outcomes, three of them after adjusting for prior use.",
+  "caveats": "Productivity was reported by participants, not measured, and there was no group without the AI tools. The randomized part compared extra support, not AI against no AI. Whether clients got more or better help was not measured. A draft was posted on SSRN before this June 2024 date, so the result may be earlier.",
+  "in_detail": "Participants got one to two months of access to paid generative AI tools; a randomly selected subset also got peer use cases, office hours and help. A baseline survey covered 202 legal aid professionals. Women were far less likely than men to use the tools beforehand but ended statistically indistinguishable on the outcomes measured. The authors also published 100 worked use cases.",
+  "sources": [
+    {
+      "title": "Generative AI and Legal Aid: Results from a Field Study and 100 Use Cases (Loyola of Los Angeles Law Review)",
+      "url": "https://digitalcommons.lmu.edu/llr/vol57/iss4/2",
+      "kind": "primary"
+    },
+    {
+      "title": "Results from the first field study of AI for legal aid (Legal Services Corporation)",
+      "url": "https://lsc.gov/press-release/results-first-field-study-ai-legal-aid",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2024-07-19-neso-solar-nowcasting-error",
+  "date": "2024-07-19",
+  "added": "2026-12-21",
+  "title": "AI solar forecast cut national error to about a third for the grid: NESO, Open Climate Fix",
+  "project": "neso-ocf-solar-nowcasting",
+  "category": "energy",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency",
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Forecast error 2.8 times lower; an efficiency gain under three times",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Great Britain's National Energy System Operator (NESO) with the nonprofit Open Climate Fix.",
+  "in_short": "Britain's grid operator worked with a nonprofit to forecast solar power over the next few hours with deep learning on satellite images. The new forecast was about three times more accurate than the operator's previous one, which can mean less backup power held in reserve.",
+  "impact": "Per NESO: for forecasts up to two hours ahead, the best national solar forecast from the project had a mean absolute error of 233 MW, against 650 MW for NESO's existing forecast, 2.8 times better. A first operational version was delivered to the control room in December 2022.",
+  "caveats": "Figures come from the grid operator and its partner; no outside check. The post does not say over what period the errors were measured. Savings in reserve power, costs or emissions are not given. NVIDIA's blog of February 2023 already described the models as about three times better, without a metric, so the result may be earlier.",
+  "in_detail": "The deep learning model takes recent satellite image sequences and numerical weather predictions and produces probabilistic nowcasts for solar systems across Great Britain, calibrated with live generation data. It was trained across the whole satellite footprint, including areas without solar panels.",
+  "sources": [
+    {
+      "title": "Solar NowCasting innovation project improves solar forecasting (NESO)",
+      "url": "https://www.neso.energy/news/solar-nowcasting-innovation-project-improves-solar-forecasting",
+      "kind": "primary"
+    },
+    {
+      "title": "Sun in their AIs: nonprofit forecasts solar energy for UK grid (NVIDIA)",
+      "url": "https://blogs.nvidia.com/blog/ai-forecasts-solar-energy-uk/",
+      "kind": "independent"
+    }
+  ]
+}

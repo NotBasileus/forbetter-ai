@@ -1,0 +1,32 @@
+{
+  "id": "2026-08-22-saudi-icu-deterioration-model",
+  "date": "2026-08-22",
+  "added": "2026-12-21",
+  "title": "AI predicts ICU patients' deterioration on past records: Saudi universities",
+  "project": "saudi-icu-deterioration-model",
+  "category": "health",
+  "regions": [
+    "Saudi Arabia"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Discrimination score 0.87 with no comparison",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Al-Majmaah, Qassim, Imam Muhammad ibn Saud and Princess Nourah universities, with researchers in Malaysia and Turkey, in Scientific Reports.",
+  "in_short": "On past records from an international intensive care database, an AI model picked out patients likely to need blood-pressure drugs or die within three days. It has not been used in hospitals.",
+  "impact": "On Okaz's report of the Scientific Reports paper (in Arabic): the model scored 0.87 on the standard discrimination measure (AUROC) and 0.81 on a second measure balancing detection against false alarms.",
+  "caveats": "A computer study on past records; the database and sample size are not given in the report, and no comparison with existing ICU scores is reported. The authors say outside validation is needed before clinical use.",
+  "in_detail": "The model combines structured data, physiological changes in the first 24 hours and how often the care team ordered tests to predict vasopressor start or in-hospital death within 72 hours.",
+  "sources": [
+    {
+      "title": "Saudi universities develop AI model to predict ICU deterioration (Okaz, in Arabic)",
+      "url": "https://www.okaz.com.sa/local/na/2262718",
+      "kind": "independent"
+    }
+  ]
+}

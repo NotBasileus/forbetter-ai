@@ -1,0 +1,32 @@
+{
+  "id": "2026-01-05-frontier-ml-cooling-waste",
+  "date": "2026-01-05",
+  "added": "2026-12-21",
+  "title": "AI model pinpoints wasted cooling energy at a supercomputer on past data: Frontier",
+  "project": "frontier-ml-cooling-waste",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Model accuracy only; savings are counterfactual estimates",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers Shrenik Jadhav and Zheng Liu, using operating data from the Frontier supercomputer.",
+  "in_short": "Researchers built an AI model of the Frontier supercomputer's cooling plant from a year of operating data. They used it to find when cooling used more power than needed. The savings have not been tried on the real system.",
+  "impact": "On the arXiv preprint: the model predicted facility accessory power with a mean error of 0.026 MW and predicted power usage effectiveness within 0.01 of measured values for 98.7% of test samples. It estimated about 85 MWh a year of excess cooling energy.",
+  "caveats": "Analysis of past data; no setpoint changes were made on the real system. The excess energy and the share recoverable are model estimates, so the entry rates only model accuracy. Reported by the authors.",
+  "in_detail": "A monotonicity-constrained gradient boosting surrogate maps coolant flows, temperatures and server power to accessory power, using 10-minute data. It then serves as a baseline to locate excess energy by month, hour and regime, and to test small guarded setpoint changes.",
+  "sources": [
+    {
+      "title": "Machine learning guided cooling optimization for data centers (arXiv)",
+      "url": "https://arxiv.org/abs/2601.02275v1",
+      "kind": "primary"
+    }
+  ]
+}

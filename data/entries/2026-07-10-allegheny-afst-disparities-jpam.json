@@ -1,0 +1,34 @@
+{
+  "id": "2026-07-10-allegheny-afst-disparities-jpam",
+  "date": "2026-07-10",
+  "added": "2026-12-21",
+  "title": "Finding that a child abuse risk tool cut racial gaps passes peer review: Allegheny",
+  "project": "allegheny-family-screening-tool",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "advance",
+  "updates": "2024-05-31-allegheny-afst-racial-disparities",
+  "who": "Katherine Rittenhouse, Emily Putnam-Hornstein and Rhema Vaithianathan, in the Journal of Policy Analysis and Management.",
+  "in_short": "The research finding that Allegheny County's child abuse screening tool narrowed racial gaps in investigations and removals was published after peer review. It also found children of both groups were better off.",
+  "impact": "On the journal abstract: the tool reduced disparities in screening decisions and home removal rates for referrals involving Black versus White children. An analysis of false positive and false negative rates suggested this came with improved welfare for both groups.",
+  "caveats": "The abstract gives no figures, so it was not checked whether they changed from the county's 2024 summary. One author helped build the tool.",
+  "in_detail": "The peer-reviewed version uses the tool's implementation to study how giving screeners a predictive risk model affects racial disparities, published open access in volume 45, issue 4.",
+  "sources": [
+    {
+      "title": "Algorithms, Humans, and Racial Disparities in Child Protection Systems: Evidence From the Allegheny Family Screening Tool (Journal of Policy Analysis and Management, AUT repository)",
+      "url": "https://openrepository.aut.ac.nz/items/d2128c94-e824-4873-849f-73348cb13caf/full",
+      "kind": "primary"
+    }
+  ]
+}

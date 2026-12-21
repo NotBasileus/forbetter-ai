@@ -1,0 +1,33 @@
+{
+  "id": "2026-05-19-google-era-nature",
+  "date": "2026-05-19",
+  "added": "2026-12-21",
+  "title": "AI that writes expert-level science software published in Nature: Google ERA",
+  "project": "google-era-empirical-software",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation with unchanged headline figures",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2025-09-09-google-ai-empirical-software",
+  "who": "Google, in Nature.",
+  "in_short": "Google's system that writes scientific software passed peer review in Nature, with the same headline results as its 2025 preprint on cell data analysis and COVID-19 hospital forecasts, in benchmark tests.",
+  "impact": "On the Nature abstract: the system found 40 new single-cell data analysis methods that beat the top human methods on a public leaderboard, and 14 models that beat the CDC ensemble and all other individual models for forecasting COVID-19 hospitalisations. These counts match the preprint.",
+  "caveats": "Benchmark and leaderboard results, not use by scientists in their own work. Only the abstract was checked.",
+  "in_detail": "The peer-reviewed version of a large language model combined with tree search that rewrites code to maximise a task's quality metric, also applied to geospatial analysis, zebrafish neural activity prediction and numerical integrals.",
+  "sources": [
+    {
+      "title": "An AI system to help scientists write expert-level empirical software (Nature)",
+      "url": "https://www.nature.com/articles/s41586-026-10658-6",
+      "kind": "primary"
+    }
+  ]
+}

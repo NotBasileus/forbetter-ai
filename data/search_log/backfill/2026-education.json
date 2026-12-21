@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2026-education-1",
@@ -410,6 +410,121 @@
    "outcome": "entry",
    "entry_id": "2026-03-04-chatgpt-study-mode-exam-trial",
    "category": "education"
+  },
+  {
+   "title": "How the IRC is using AI to reach more people in crisis: aprendIA teacher mentor (and CREST, Kenya)",
+   "url": "https://www.rescue.org/article/how-irc-using-ai-reach-more-people-crisis",
+   "date": "2026-11-09",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-11-09-irc-aprendia-teacher-mentor",
+   "reason": "CREST in the same article left out: AI is one part of a climate-financing program and the reach is not the AI's"
+  },
+  {
+   "title": "Estonia ChatGPT Edu reaches over 20,000 students and 4,600 teachers (OpenAI education plugins page)",
+   "url": "https://openai.com/index/the-next-phase-of-education-for-countries/",
+   "date": "2026-05-20",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-05-20-estonia-chatgpt-edu-reach",
+   "reason": "Use count only (none, minor); earliest dated page found is OpenAI May 20, 2026"
+  },
+  {
+   "title": "Connecticut CCERC AI pilot project report (October 2026)",
+   "url": "https://portal.ct.gov/ccerc/-/media/ccerc/reports/ai-pilot-project-october-2026.pdf",
+   "date": "2026-10-01",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-10-01-connecticut-ai-pilot-evaluation",
+   "reason": "Report dated only October 2026; dated the 1st. Perception surveys of the people the tools are for, no learning measure: minor, method none."
+  },
+  {
+   "title": "Can an AI tutor help students improve at math? UTM study investigates",
+   "url": "https://www.nber.org/papers/w35621",
+   "date": "2026-08-17",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-08-17-numi-ai-tutor-mastery-trial",
+   "reason": "Delayed-test gain only marginal and only with mastery: mixed, minor."
+  },
+  {
+   "title": "StudentBench: AI and human tutoring yield equivalent GRE learning gains (arXiv)",
+   "url": "https://arxiv.org/abs/2609.28470",
+   "date": "2026-09-23",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-23-studentbench-ai-tutoring-gre",
+   "reason": "Equivalent learning at about 918 times lower cost: moderate efficiency. Platform builders ran the study, so self-reported."
+  },
+  {
+   "title": "Do students learn from writing feedback from an AI teaching assistant? (Penn)",
+   "url": "https://learninganalytics.upenn.edu/ryanbaker/20_U Penn team - Do Students Learn from Writing Feedback from an AI Teaching Assistant.pdf",
+   "date": "",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "World Bank document IDU-8de7bc9d",
+   "url": "https://documents1.worldbank.org/curated/en/099902106292633899/pdf/IDU-8de7bc9d-8bba-40a5-96eb-3f85f197d2c1.pdf",
+   "date": "2026-06-01",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "AI part not stated: Dominican Republic RCT of ALEKS adaptive math (0.29 SD) describes it only as predictive algorithms, never AI or machine learning; took the lower reading."
+  },
+  {
+   "title": "Speech recognition for child literacy through SoapBox Labs (CORDIS)",
+   "url": "https://cordis.europa.eu/article/id/421667-speech-recognition-for-100-child-literacy-through-soapbox-labs",
+   "date": "",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "CORDIS article gives only bare accuracy and efficacy assertions and a client count; SoapBox's Interspeech 2023 paper is a demo with no figures; its SLaTE 2025 paper is a challenge benchmark on learners' English against the challenge baseline, not a children's literacy result"
+  },
+  {
+   "title": "An AI-powered reading tutor for every child (NVIDIA)",
+   "url": "https://www.nvidia.com/en-us/customer-stories/an-ai-powered-reading-tutor-for-every-child/",
+   "date": "",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "vendor story with bare assertions only (hours to minutes, improves reading levels) and no figures"
+  },
+  {
+   "title": "Automated Feedback to Peer Tutors Increases Their Talk Moves and Learner Reasoning but Not the Balance of Talk (arXiv 2611.07072; Stanford, Cornell, Schoolhouse.world)",
+   "url": "https://arxiv.org/pdf/2611.07072",
+   "date": "2026-11-04",
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-11-04-schoolhouse-automated-tutor-feedback-rct",
+   "reason": "Not on site before; GPT-4 Turbo role and null learner outcomes confirmed in arXiv HTML; mixed, minor (lower of the two levels)"
   }
  ]
 }

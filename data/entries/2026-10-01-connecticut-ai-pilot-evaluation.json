@@ -1,0 +1,38 @@
+{
+  "id": "2026-10-01-connecticut-ai-pilot-evaluation",
+  "date": "2026-10-01",
+  "added": "2026-12-21",
+  "title": "Students and teachers report mostly positive use of classroom AI: Connecticut AI pilot",
+  "project": "connecticut-ai-pilot-program",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Survey ratings only; no learning measure or baseline",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Center for Connecticut Education Research Collaboration, with researchers from UConn and Southern Connecticut State University, for the Connecticut State Department of Education.",
+  "in_short": "In a state pilot of AI classroom tools, most teachers said the tools helped them plan lessons and supported learning. Students rated the help as moderately useful, and fewer teachers saw gains in judging sources.",
+  "impact": "On the CCERC final report: students (n=735) rated whether AI improved the quality of their final product at a mean of 3.8 on a 1 to 5 scale. Of 58 teachers surveyed, 85% used AI for lesson planning and 68% agreed it supported learning in their subject. 78% saw students improve at using AI meaningfully, but only 40% saw gains in judging sources for credibility or bias.",
+  "caveats": "Surveys and focus groups only: there was no test of student learning and no comparison group, and time savings were described but not measured. Student response rates ranged from 3.4% to 89.9% by district. The report is dated only October 2026, so the 1st of the month is used and the result may be later in the month.",
+  "in_detail": "A mixed-methods evaluation of the 2024-25 pilot in five public districts and one charter school, using approved tools including MagicSchoolAI and SchoolAI. Data came from student and teacher surveys and focus groups in spring and fall 2025, with no classroom observation. The evaluators are university researchers separate from the tool makers and the districts.",
+  "sources": [
+    {
+      "title": "Connecticut AI Pilot Program Evaluation: Final Report (CCERC, October 2026)",
+      "url": "https://portal.ct.gov/ccerc/-/media/ccerc/reports/ai-pilot-project-october-2026.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Understanding AI in Connecticut Schools and AI Pilot Program Evaluation (CCERC)",
+      "url": "https://portal.ct.gov/ccerc/current-projects/understanding-ai-in-connecticut-schools-and-ai-pilot-program-evaluation",
+      "kind": "primary"
+    }
+  ]
+}

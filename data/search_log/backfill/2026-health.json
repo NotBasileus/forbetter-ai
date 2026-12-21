@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2026-health-1",
@@ -932,6 +932,245 @@
    "outcome": "entry",
    "entry_id": "2026-02-10-oxford-chatbot-medical-advice-nature-medicine",
    "category": "health"
+  },
+  {
+   "title": "EmbeddingGemma for Biomedicine: open health embedding model; beat MedSigLIP on 26 of 27 benchmarks (The Neuron digest)",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "date": "2026-12-17",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-17-embeddinggemma-biomedicine-release"
+  },
+  {
+   "title": "AI predicts risk of death from one photo of a face",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
+   "date": "2026-12-17",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-17-copenhagen-face-photo-mortality"
+  },
+  {
+   "title": "RadAIBench: frontier AI makes major errors in 81-93% of full CT reports",
+   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "date": "2026-12-18",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-18-radaibench-ct-report-errors",
+   "reason": "Dated Dec 18, the earliest date shown on the opened page; Dec 9 could not be confirmed"
+  },
+  {
+   "title": "OpenAI Public Benefit Impact Report 2026",
+   "url": "https://openai.com/index/pbc-impact-report-2026/",
+   "date": "2026-12-01",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Usage counts of a general-purpose product only (weekly users, health questions already on site); no benefit described with figures"
+  },
+  {
+   "title": "AI flu-shot caller (AVA voice agent) randomized pilot in German GP practices, Scientific Reports",
+   "url": "https://www.nature.com/articles/s41598-026-80800-x",
+   "date": "2026-12-02",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-02-lmu-ava-flu-vaccine-caller-pilot"
+  },
+  {
+   "title": "AI spots cancer in tissue frozen during surgery in hospital tests (medicalxpress)",
+   "url": "https://medicalxpress.com/news/2026-12-ai-cancer-tissue-frozen-surgery.html",
+   "date": "2026-12-09",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-09-10-crisp-nature-medicine",
+   "reason": "Page blocked by a bot check; the December frozen-section story matches HKUST's Dec 9 release on CRISP, already on site"
+  },
+  {
+   "title": "UH retrospective study 'Beyond Human Detection': qXR localized 38 of 100 missed lung nodules (RSNA 2026)",
+   "url": "https://www.itnonline.com/content/clinical-studies-show-ai-helps-find-missed-lung-nodules-early-stage-lung-cancers-routine",
+   "date": "2026-12-17",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-17-uh-qxr-missed-nodules-retrospective",
+   "reason": "RSNA day not given; dated to the ITN report"
+  },
+  {
+   "title": "Multicenter ED study 'AI-Assisted Peer Review for Pulmonary Nodules on Chest Radiographs': 847 of 26,362 flagged, 55 of 80 CT-confirmed (RSNA 2026)",
+   "url": "https://www.itnonline.com/content/clinical-studies-show-ai-helps-find-missed-lung-nodules-early-stage-lung-cancers-routine",
+   "date": "2026-12-17",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-17-qxr-emergency-xray-peer-review",
+   "reason": "Counts credited to the AI: the CT follow-ups were of AI-flagged nodules"
+  },
+  {
+   "title": "How the IRC is using AI: Sightline smartphone mpox screening app, 95% accuracy in initial field testing",
+   "url": "https://www.rescue.org/article/how-irc-using-ai-reach-more-people-crisis",
+   "date": "2026-11-09",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-11-09-irc-sightline-mpox-screening"
+  },
+  {
+   "title": "Study: AI outperforms doctors at writing discharge summaries (Stony Brook, npj Digital Medicine; Al Mamlaka, in Arabic)",
+   "url": "https://www.news-medical.net/news/20261102/AI-improves-accuracy-and-completeness-of-hospital-discharge-summaries.aspx",
+   "date": "2026-11-02",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-11-02-stony-brook-llm-discharge-summaries"
+  },
+  {
+   "title": "Saudi universities' AI model predicts ICU deterioration (Okaz; Scientific Reports, in Arabic)",
+   "url": "https://www.okaz.com.sa/local/na/2262718",
+   "date": "2026-08-22",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-08-22-saudi-icu-deterioration-model"
+  },
+  {
+   "title": "AI a promising assistant in emergency departments (Al Ittihad opinion, citing a Science paper; in Arabic)",
+   "url": "https://www.aletihad.ae/news/الذكاء-الاصطناعي/4665031/الذكاء-الاصطناعي-مساعد-واعد-في-أقسام-الطوارئ",
+   "date": "2026-04-30",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-04-30-o1-er-diagnosis-science"
+  },
+  {
+   "title": "CLEF EEG foundation model spots diseases and drug effects from routine EEG (MIT CSAIL, arXiv 2605.10817, NeurIPS 2026)",
+   "url": "https://www.alphaxiv.org/abs/2605.10817",
+   "date": "2026-05-11",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-05-11-mit-clef-eeg-foundation-model",
+   "reason": "v1 figures (229 of 234) used; v2 differs slightly"
+  },
+  {
+   "title": "UH ARRS 2026 retrospective: FDA-approved AI flagged some missed lung cancers on chest X-rays (Qure.ai page)",
+   "url": "https://qure.ai/news_press_coverages/FDA-cleared-chest-x-ray-AI-shows-great-promise-in-missed-lung-cancer-detection",
+   "date": "2026-04-28",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Could not verify the figures: vendor page gives rates without denominators and inconsistent timing; the group's RSNA retrospective is on site with full counts"
+  },
+  {
+   "title": "Study shows AI can help identify more patients for cancer clinical trials (Emory Winship, Nature Communications)",
+   "url": "https://www.nature.com/articles/s41467-026-68873-8",
+   "date": "2026-02-03",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-02-03-emory-ai-trial-prescreening-rct",
+   "reason": "Mixed: primary accuracy improved, secondary time endpoint unchanged"
+  },
+  {
+   "title": "Reuters: AI enters operating room; reports of botched surgeries and misidentified body parts (TruDi navigation system)",
+   "url": "https://www.timeslive.co.za/news/2026-02-09-as-ai-enters-the-operating-room-reports-arise-of-botched-surgeries-and-misidentified-body-parts/",
+   "date": "2026-02-09",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-02-09-trudi-ai-adverse-event-reports",
+   "reason": "Treated unconfirmed FDA reports as harm reported in use: setback, minor, with causation caveat"
+  },
+  {
+   "title": "AI tools have limits when interpreting medical research (medicalxpress, December 2026)",
+   "url": "https://medicalxpress.com/news/2026-12-ai-tools-limits-medical.html",
+   "date": "2026-12-01",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Ville-Évrard hospital rolls out Tandem Health AI scribe to all doctors (in French)",
+   "url": "https://www.eps-ville-evrard.fr/fileadmin/user_upload/Fichiers/DG_projets/CP_Tandem_EPSVE_2026-12-15.pdf",
+   "date": "2026-12-10",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-10-ville-evrard-tandem-ai-scribe",
+   "reason": "Use only (none, minor); ActuIA digest not cited; dated to hospital news page 10/12/2026, release itself dated 15 Dec"
+  },
+  {
+   "title": "AI cuts patient call wait times by up to 90% at University Hospitals Sussex",
+   "url": "https://www.digitalhealth.net/2026/04/ai-cuts-patient-call-wait-times-by-up-to-90-at-uhsussex/",
+   "date": "2026-04-01",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI chest X-ray TB screening among the tribal population of Chhattisgarh (PMC12810203)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12810203/",
+   "date": "2026-01-07",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-01-07-qxr-tb-chhattisgarh-tribal",
+   "reason": "PMC behind a bot check; read the record from the Europe PMC API. Notifications up 80% vs the same months a year before: moderate, before-after."
+  },
+  {
+   "title": "Radiology: Imaging Cancer rycan.260297",
+   "url": "https://pubs.rsna.org/doi/abs/10.1148/rycan.260297",
+   "date": "2026-11-27",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-11-27-ai-mammography-pathways-network-meta-analysis",
+   "reason": "Outcomes point different ways by pathway: mixed, minor (lower level)."
   }
  ]
 }

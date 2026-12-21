@@ -1,0 +1,37 @@
+{
+  "id": "2026-09-16-justice-transcribe-1-6-million-meetings",
+  "date": "2026-09-16",
+  "added": "2026-12-21",
+  "title": "AI note tool summarised 1.6 million probation meetings: Justice Transcribe",
+  "project": "moj-justice-transcribe",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Use count only; time saved is an assumption, not measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The UK Ministry of Justice and HM Prison and Probation Service.",
+  "in_short": "Probation officers in England and Wales now use an AI tool that writes up their supervision meetings. It has summarised well over a million meetings, but how much time or quality it adds has not been measured.",
+  "impact": "Per Ministry of Justice transparency data: over 1,600,000 meetings were summarised with Justice Transcribe between 7 October 2025 and 14 September 2026. The Justice AI Unit says the tool has been scaled to over 12,000 probation officers.",
+  "caveats": "The ministry's own usage counts. A saving of about 10 minutes per meeting is an operational assumption, which the ministry says is not a formal estimate, so it is not used here. Effects on record quality, officers' time with people on probation or outcomes were not measured. Earlier usage releases began in February 2026.",
+  "in_detail": "The tool uses speech recognition and language models to transcribe, summarise and structure records of probation supervision sessions, which officers review. Counts come from product analytics, and a version for pre-sentence report interviews is being piloted in courts.",
+  "sources": [
+    {
+      "title": "Justice Transcribe data: 7 October 2025 to 14 September 2026 (GOV.UK)",
+      "url": "https://www.gov.uk/government/publications/justice-transcribe/justice-transcribe-data-7-october-2025-to-14-september-2026",
+      "kind": "primary"
+    },
+    {
+      "title": "Case Studies: Justice Transcribe (MOJ Justice AI Unit)",
+      "url": "https://ai.justice.gov.uk/our-work/justice-transcribe",
+      "kind": "primary"
+    }
+  ]
+}

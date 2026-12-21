@@ -1,0 +1,43 @@
+{
+  "id": "2025-08-05-schoolai-teacher-adoption",
+  "date": "2025-08-05",
+  "added": "2026-12-21",
+  "title": "Over 40% of new teachers became regular users of an AI platform: SchoolAI",
+  "project": "schoolai-platform",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Use figures only; no teaching or learning outcome",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Stanford University's SCALE Initiative, using usage data from SchoolAI.",
+  "in_short": "Stanford researchers followed more than 9,000 US teachers new to the SchoolAI platform. Over 40% became regular or heavy users within about three months. The study measured use, not whether teaching or learning improved.",
+  "impact": "On the SCALE research brief: of more than 9,000 teachers who first used SchoolAI between August 1 and September 15, 2024, over 40% became regular or power users by November 24. SchoolAI's release of the findings says 42% reached 8 or more days of active use and over 50% used it on 5 or more days in 90 days.",
+  "caveats": "Usage counts only; no benefit to teachers' time or students' learning was measured. Data came from the company's own logs, analysed by Stanford researchers. Teachers who sign up for an AI tool may not be typical.",
+  "in_detail": "The first of a series of SCALE briefs analysing platform logs from 59,650 US teachers who used SchoolAI from September 2023 to November 2024. It tracks one cohort of new users through their first school term, classing them by days of activity and by use of student chatbots, teacher productivity tools and teacher chatbot assistants.",
+  "sources": [
+    {
+      "title": "How K-12 Educators Are Actually Engaging with AI: Early Findings from an EdTech Platform (Stanford SCALE)",
+      "url": "https://scale.stanford.edu/research-in-action/how-k12-educators-engaging-with-ai",
+      "kind": "primary"
+    },
+    {
+      "title": "Independent Stanford Research Shows SchoolAI Drives Consistent and Deep Teacher Adoption of AI Tools (GlobeNewswire via SCALE)",
+      "url": "https://scale.stanford.edu/news/independent-stanford-research-shows-schoolai-drives-consistent-and-deep-teacher-adoption-ai",
+      "kind": "primary"
+    },
+    {
+      "title": "The non-instructional ways schools are using AI (District Administration via SCALE)",
+      "url": "https://scale.stanford.edu/news/non-instructional-ways-schools-are-using-ai",
+      "kind": "independent"
+    }
+  ]
+}

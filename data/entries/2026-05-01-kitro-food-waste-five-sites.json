@@ -1,0 +1,34 @@
+{
+  "id": "2026-05-01-kitro-food-waste-five-sites",
+  "date": "2026-05-01",
+  "added": "2026-12-21",
+  "title": "AI waste cameras cut food waste at four of five kitchens, one saw no gain: KITRO",
+  "project": "kitro-food-waste-camera",
+  "category": "food-water",
+  "regions": [
+    "Germany",
+    "Greece",
+    "Switzerland"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "23-51% less waste per meal at four sites",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "mixed",
+  "who": "KITRO, with researchers in a 2025 study by Sigala and colleagues, as reported by the nonprofit ReFED.",
+  "in_short": "Five hotel and catering kitchens used AI cameras that classify food waste. Four cut waste per meal by about a quarter to a half; one Swiss hotel did not improve.",
+  "impact": "On ReFED's 2026 report, citing a 2025 peer-reviewed study by Sigala and colleagues: four of five foodservice sites in Germany, Greece and Switzerland cut food waste per meal by 23% to 51%, and avoidable waste cost per meal fell by up to 39%. One Swiss hotel did not improve. KITRO itself reports average cuts of 30%.",
+  "caveats": "Figures come from ReFED's summary; the study itself was not opened, and its exact date may be earlier than this report date. Five sites only, measured before and after with no comparison kitchens. The AI's share, as against staff attention to waste, is not separated.",
+  "in_detail": "A camera and scale device classifies and weighs discarded food in real time, broken down by food group, source and cost. The study compared each site's waste per meal over time.",
+  "sources": [
+    {
+      "title": "ReFED 2026 report on AI and food waste (ReFED)",
+      "url": "https://refed.org/uploads/2026-refed-ai-report-final.pdf",
+      "kind": "independent"
+    }
+  ]
+}

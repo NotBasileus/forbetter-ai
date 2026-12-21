@@ -1,0 +1,6 @@
+{
+  "id": "ncar-nn-severe-weather-guidance",
+  "name": "NCAR neural network severe weather guidance",
+  "description": "A neural network from NCAR that turns convection-allowing model output into probabilities of hail, tornadoes and severe wind.",
+  "status": "active"
+}

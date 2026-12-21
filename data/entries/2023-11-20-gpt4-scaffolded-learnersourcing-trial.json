@@ -1,0 +1,32 @@
+{
+  "id": "2023-11-20-gpt4-scaffolded-learnersourcing-trial",
+  "date": "2023-11-20",
+  "added": "2026-12-21",
+  "title": "Revising GPT-4 drafts did not improve students' peer hints in trial: U. of Michigan",
+  "project": "umich-gpt4-learnersourced-hints",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No significant difference in hint quality",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "setback",
+  "who": "Researchers at the University of Michigan and KAIST.",
+  "in_short": "In a graduate data science course, students who edited hints drafted by GPT-4 did not write clearly better hints for classmates than students who wrote their own, and they showed no clear preference for the AI support.",
+  "impact": "On the arXiv preprint: in a randomized experiment with 72 master's students, hints written with a GPT-4 draft had higher mean usability, but the difference was not statistically significant. Phrasing was somewhat better with the draft, a marginal result, and students showed no clear preference for either way of working.",
+  "caveats": "Small study in one course, reported by its designers; the authors note low statistical power. Later published at the LAK 2024 conference; that version was not checked. Learning gains from writing hints were not measured.",
+  "in_detail": "Students were randomly assigned to write hints for reflection exercises independently or by revising a GPT-4 hint. Hint accuracy, phrasing and utility were rated and analysed with mixed-effects models alongside students' course performance.",
+  "sources": [
+    {
+      "title": "Bridging Learnersourcing and AI: Exploring the Dynamics of Student-AI Collaborative Feedback Generation (arXiv 2311.12148)",
+      "url": "https://arxiv.org/abs/2311.12148",
+      "kind": "primary"
+    }
+  ]
+}

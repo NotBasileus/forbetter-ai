@@ -1,0 +1,39 @@
+{
+  "id": "2023-04-12-ai-descartes-nature-communications",
+  "date": "2023-04-12",
+  "added": "2026-12-21",
+  "title": "Peer review confirms AI that rederives known laws from data: AI-Descartes",
+  "project": "ai-descartes",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2021-09-03-ai-descartes-rediscovers-laws-preprint",
+  "who": "IBM Research, Samsung AI and the University of Maryland, Baltimore County.",
+  "in_short": "The AI system that recovered three known scientific laws from data, first posted as a preprint in 2021, passed peer review in Nature Communications.",
+  "impact": "On TechXplore's report of the Nature Communications paper: the system reproduced part of Langmuir's 1918 adsorption equations, rediscovered Kepler's third law and closely approximated Einstein's time-dilation law. The team said it gave reliable results with as few as ten data points.",
+  "caveats": "The laws were already known, so this tests the method, not a new discovery. The report gives no measured comparison with other tools such as AI Feynman. Figures come from coverage of the paper, not the paper itself.",
+  "in_detail": "The peer-reviewed version presents the same combination of symbolic regression and automated reasoning against background theory, applied to astronomy, relativity and adsorption data, including noisy real measurements.",
+  "sources": [
+    {
+      "title": "Combining data and theory for derivable scientific discovery with AI-Descartes (Nature Communications)",
+      "url": "https://www.nature.com/articles/s41467-023-37236-y",
+      "kind": "primary"
+    },
+    {
+      "title": "AI scientist combines theory and data to discover scientific equations (TechXplore)",
+      "url": "https://techxplore.com/news/2023-04-ai-scientist-combines-theory-scientific.html",
+      "kind": "independent"
+    }
+  ]
+}

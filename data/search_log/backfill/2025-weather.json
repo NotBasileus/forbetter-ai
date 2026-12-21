@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2025-weather-1",
@@ -295,6 +295,29 @@
     "bf-2025-weather-13"
    ],
    "category": "weather"
+  },
+  {
+   "title": "ECCC spectral nudging paper peer-reviewed in Weather and Forecasting (DOI 10.1175/WAF-D-24-0139.1)",
+   "url": "https://api.crossref.org/works/10.1175/WAF-D-24-0139.1",
+   "date": "2025-07-21",
+   "category": "weather",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-07-21-eccc-spectral-nudging-journal",
+   "reason": "Dated by Crossref created date (issue Sept 2025); abstract read via Crossref, no figures given"
+  },
+  {
+   "title": "Post-earthquake damage mapping via remote sensing: lessons from the 2023 Turkiye disaster (DLR)",
+   "url": "https://elib.dlr.de/220803/1/Post-Earthquake_Damage_Mapping_via_Remote_Sensing_Lessons_from_the_2023_Trkiye_Disaster.pdf",
+   "date": "2025-12-01",
+   "category": "weather",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "A review article synthesising other studies; no new result of its own"
   }
  ]
 }

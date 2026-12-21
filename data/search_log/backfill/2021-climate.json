@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks; then 2021-01-01 to 2021-03-31 (Q1 2021), at least three searches per category plus lead rechecks; then light-month extra pass (Jan and Apr 2020; Feb, Mar, Aug and Oct 2021), 2026-12-20",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks; then 2021-01-01 to 2021-03-31 (Q1 2021), at least three searches per category plus lead rechecks; then light-month extra pass (Jan and Apr 2020; Feb, Mar, Aug and Oct 2021), 2026-12-20; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2021-climate-1",
@@ -195,6 +195,30 @@
     "bf-2021-climate-14"
    ],
    "category": "climate"
+  },
+  {
+   "title": "Massive methane emissions by oil and gas industry detected from space (CNRS; Science, Lauvaux et al.)",
+   "url": "https://www.cnrs.fr/en/massive-methane-emissions-oil-and-gas-industry-detected-space",
+   "date": "2021-04-28",
+   "category": "climate",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2021-04-28-kayrros-methane-ultra-emitters-preprint",
+   "reason": "Also wrote 2022-02-03-kayrros-methane-ultra-emitters-science. ML role confirmed by Kayrros's EurekAlert release of the Science paper; CNRS release and arXiv abstract do not describe it"
+  },
+  {
+   "title": "Stanford researchers use AI to empower environmental regulators (Stanford Woods Institute)",
+   "url": "https://woods.stanford.edu/news/stanford-researchers-use-ai-empower-environmental-regulators",
+   "date": "2021-04-19",
+   "category": "climate",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2021-04-19-stanford-brick-kiln-detection-bangladesh",
+   "reason": "Stanford release dated 19 April; PNAS online 22 April per Crossref. Accuracy not given in the release"
   }
  ]
 }

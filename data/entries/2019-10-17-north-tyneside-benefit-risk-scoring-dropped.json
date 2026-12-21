@@ -1,0 +1,38 @@
+{
+  "id": "2019-10-17-north-tyneside-benefit-risk-scoring-dropped",
+  "date": "2019-10-17",
+  "added": "2026-12-21",
+  "title": "Council dropped benefit risk scoring after it delayed low-risk claims",
+  "project": "north-tyneside-transunion-rbv",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "One council ended a tool; no figures",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "setback",
+  "who": "North Tyneside Council, which used TransUnion's risk-based verification.",
+  "in_short": "An English council stopped using predictive software to score benefit claims for fraud risk. Its own report found the tool wrongly marked low-risk claims as high risk, delaying payments.",
+  "impact": "Per IT Pro, citing The Guardian and the council's report: North Tyneside stopped using the TransUnion software in September 2019. The report said reasons for high-risk ratings could not be established in most cases and claims were delayed with no reason to withhold payment. About 140 of 408 councils had bought such software.",
+  "caveats": "No error rates are given. The vendor says the score only guides checks and was tested with the DWP before a 2011 circular. The Guardian report may be a few days earlier. Sunderland also stopped, without details.",
+  "in_detail": "Risk-based verification assigns housing and council tax benefit claims a risk band that sets how much evidence staff check. The council's review found the high-risk flags unexplained.",
+  "sources": [
+    {
+      "title": "Automated software proves faulty for councils (IT Pro)",
+      "url": "https://www.itpro.com/machine-learning/34645/automated-software-proves-faulty-for-councils",
+      "kind": "independent"
+    },
+    {
+      "title": "The Guardian: a third of councils using unreliable algorithms to make welfare decisions (Big Brother Watch)",
+      "url": "https://bigbrotherwatch.org.uk/2019/10/the-guardian-a-third-of-councils-using-unreliable-algorithms-to-make-welfare-decisions/",
+      "kind": "independent"
+    }
+  ]
+}

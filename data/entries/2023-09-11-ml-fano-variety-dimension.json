@@ -1,0 +1,42 @@
+{
+  "id": "2023-09-11-ml-fano-variety-dimension",
+  "date": "2023-09-11",
+  "added": "2026-12-21",
+  "title": "Neural network reads a geometric shape's dimension from its fingerprint: Fano varieties",
+  "project": "ml-fano-variety-dimension",
+  "category": "science",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "98% accuracy with no earlier method to compare",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Mathematicians at Imperial College London and the University of Nottingham, published in Nature Communications.",
+  "in_short": "Mathematicians used machine learning to show that a numerical fingerprint of certain basic shapes carries their dimension. The pattern it found then guided a rigorous proof for one class of shapes.",
+  "impact": "On the arXiv copy of the Nature Communications paper: a simple neural network determined the dimension from the fingerprint with 98% accuracy. On the journal page, a support vector machine reached 99.99% on weighted projective spaces, and a network reached 97.7% on one class of toric varieties.",
+  "caveats": "Tested on computed examples of particular classes of shapes, not all Fano varieties. There was no earlier method to compare with. The proof covers one class only.",
+  "in_detail": "The quantum period is a sequence of integers conjectured to identify a Fano variety uniquely. The team trained classifiers on features of its growth and then proved asymptotics that recover dimension for that class. The arXiv version posted on this date was already accepted after peer review.",
+  "sources": [
+    {
+      "title": "Machine learning the dimension of a Fano variety (arXiv)",
+      "url": "https://arxiv.org/abs/2309.05473",
+      "kind": "primary"
+    },
+    {
+      "title": "Machine learning the dimension of a Fano variety (Nature Communications)",
+      "url": "https://www.nature.com/articles/s41467-023-41157-1",
+      "kind": "primary"
+    },
+    {
+      "title": "Machine learning unravels mysteries of atomic shapes (University of Nottingham)",
+      "url": "https://nottingham.ac.uk/news/machine-learning-unravels-mysteries-of-atomic-shapes",
+      "kind": "primary"
+    }
+  ]
+}

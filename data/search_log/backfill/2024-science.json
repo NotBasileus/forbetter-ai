@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2024-science-1",
@@ -295,6 +295,41 @@
     "bf-2024-science-14"
    ],
    "category": "science"
+  },
+  {
+   "title": "Outside critiques of GNoME novelty and A-Lab synthesis claims",
+   "url": "https://www.404media.co/google-says-it-discovered-millions-of-new-materials-with-ai-human-researchers/",
+   "date": "2024-04-11",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-04-11-gnome-novelty-critique-chem-mater",
+   "reason": "Also wrote 2024-01-16-a-lab-new-materials-claim-disputed. Primary pages (PMC, ACS, chemRxiv, APS) behind bot checks; figures from 404 Media and Chemistry World. Setbacks rated minor: claims not relied on in practice. PRX Energy journal version of the A-Lab critique not added (date not confirmed)."
+  },
+  {
+   "title": "New gravitational wave discoveries enabled by machine learning (arXiv)",
+   "url": "https://arxiv.org/abs/2407.07820",
+   "date": "2024-07-10",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-07-10-aresgw-new-gravitational-wave-candidates",
+   "reason": "Unconfirmed candidates and research result not aimed at wellbeing: took lower reading, minor."
+  },
+  {
+   "title": "arXiv 2401.07406",
+   "url": "https://arxiv.org/abs/2401.07406",
+   "date": "2024-01-15",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Review chapter summarizing earlier work; no new result of its own (re-reports older results)."
   }
  ]
 }

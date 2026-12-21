@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-10-matscope-materials-agents-benchmark",
+  "date": "2026-11-10",
+  "added": "2026-12-21",
+  "title": "AI models and agents solved under a fifth of materials-lab reasoning tasks: MatScope",
+  "project": "matscope-benchmark",
+  "category": "science",
+  "regions": [
+    "China",
+    "Singapore"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Low success; agents' literature tools added little",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "setback",
+  "who": "Shanghai Jiao Tong University and Nanyang Technological University.",
+  "in_short": "In a benchmark built from real materials-science lab work, leading AI models got only a small share of tasks right, and giving them research tools barely helped.",
+  "impact": "On Import AI's summary of the arXiv paper: on 200 tasks with 1,124 prediction targets, models succeeded on 13.5% to 19%. With agent tools for knowledge transfer, Astra rose from 17.82% to 19.42% and Fable from 15.19% to 19.41%. The paper's abstract says fine-grained estimates and comparisons between similar states remain substantially weaker.",
+  "caveats": "A benchmark on alloy research tasks, not a test with working scientists. Figures are from a newsletter summary of the paper; the abstract opened gives no numbers.",
+  "in_detail": "MatScope tests unaided condition-specific reasoning across ten research functions on aluminium and high-entropy alloys, agent-assisted knowledge transfer, and forecasting with revisions as observations arrive (MatEvoBench-20).",
+  "sources": [
+    {
+      "title": "Benchmarking language models and agents for scientific reasoning in evolving materials laboratories (arXiv 2611.12014)",
+      "url": "https://arxiv.org/abs/2611.12014",
+      "kind": "independent"
+    },
+    {
+      "title": "Import AI 483",
+      "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2025-05-28-calbar-ai-translation-pilot",
+  "date": "2025-05-28",
+  "added": "2026-12-21",
+  "title": "AI translation of complaints raised staff productivity about 40%: State Bar of California",
+  "project": "calbar-ai-translation-pilot",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "About 40% productivity gain; efficiency gain under three times",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The State Bar of California, using Anthropic's Claude model with human review.",
+  "in_short": "California's State Bar tried AI to translate complaints written in Spanish, with staff checking the results. It says staff got through the work about 40% faster.",
+  "impact": "On the State Bar's May 2025 workshop slides: about 50 documents, from 1 to 30 pages, were translated in the pilot, which began in early March 2025. The Bar reported productivity up about 40%. It found handwritten documents translated better than expected, and that errors, major and minor, appeared consistently.",
+  "caveats": "The Bar's own figures from a short pilot, with no stated method or error rate. Errors still occurred, so human review remained needed. Whether complainants got faster answers was not measured; the gain may only free staff time.",
+  "in_detail": "The pilot used a generative AI model, procured through the Bar's process, to translate non-English complaints from witnesses and to draft communications, with Spanish as the first language. Results were presented at a Tech and AI in Legal Aid workshop on May 28, 2025.",
+  "sources": [
+    {
+      "title": "AI Translation Project presentation, May 2025 (State Bar of California)",
+      "url": "https://lajtc.calbar.ca.gov/hubfs/AI-Translation-Project-Presentation_May-2025.pdf?hsLang=en",
+      "kind": "primary"
+    }
+  ]
+}

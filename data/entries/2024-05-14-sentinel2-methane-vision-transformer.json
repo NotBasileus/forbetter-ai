@@ -1,0 +1,38 @@
+{
+  "id": "2024-05-14-sentinel2-methane-vision-transformer",
+  "date": "2024-05-14",
+  "added": "2026-12-21",
+  "title": "AI spotted small methane plumes in free satellite images: Kyoto University and Geolabe",
+  "project": "geolabe-sentinel2-methane-vit",
+  "category": "climate",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Gain over unnamed state of the art; comparison not usable",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Bertrand Rouet-Leduc of Kyoto University and Claudia Hulbert of Geolabe, in Nature Communications.",
+  "in_short": "A deep learning model found much smaller methane leaks in widely available satellite images than earlier methods could, checked against measurements from aircraft. It has not yet been used to get leaks fixed.",
+  "impact": "On the Nature Communications paper (Europe PMC record): compared with airborne methane measurement campaigns, the model detected point sources in Sentinel-2 data down to plumes of 0.01 square km, about 200 to 300 kg of methane an hour. The authors report an order of magnitude improvement over the state of the art.",
+  "caveats": "Written by the model's builders. The state-of-the-art method compared against is not named in the abstract, so the size of the gain cannot be checked. Detection only: no leaks found or fixed in practice are reported. An EGU conference abstract in March 2024 described the work without figures.",
+  "in_detail": "A vision transformer was trained to pick out methane plumes in Sentinel-2 multispectral imagery, whose coarse spectral resolution normally makes methane maps noisy. Detections were validated against thousands of catalogued leaks from AVIRIS-NG and GAO airborne campaigns.",
+  "sources": [
+    {
+      "title": "Automatic detection of methane emissions in multispectral satellite imagery using a vision transformer (Nature Communications)",
+      "url": "https://www.nature.com/articles/s41467-024-47754-y.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Global automatic detection of methane emissions in Sentinel 2 data using deep learning (EGU24-6681)",
+      "url": "https://meetingorganizer.copernicus.org/EGU24/EGU24-6681.html",
+      "kind": "primary"
+    }
+  ]
+}

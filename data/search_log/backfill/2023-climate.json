@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2023-climate-1",
@@ -224,7 +224,7 @@
    "url": "https://www.ox.ac.uk/news/2023-11-23-ai-automatically-detects-methane-plumes-space-could-be-powerful-tool-combating",
    "date": "2023-11-23",
    "outcome": "entry",
-   "entry_id": "2023-11-23-starcop-hyperspectral-methane-plumes",
+   "entry_id": "2023-11-17-starcop-hyperspectral-methane-plumes",
    "found_by": [
     "bf-2023-climate-7"
    ],
@@ -406,6 +406,18 @@
     "bf-2023-climate-12"
    ],
    "category": "climate"
+  },
+  {
+   "title": "Oxford computer science news item 2218",
+   "url": "https://www.cs.ox.ac.uk/news/2218-full.html",
+   "date": "2023-11-17",
+   "category": "climate",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2023-11-17-starcop-hyperspectral-methane-plumes",
+   "reason": "Oxford CS news item is the STARCOP methane result already on site. Conflict: this page is dated 17 November 2023 and says the paper was published that day, while the entry is dated 2023-11-23; entry needs a date check and correction (not edited: not my entry)"
   }
  ]
 }

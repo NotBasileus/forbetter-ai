@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-01-jrc-ev-identification-charging",
+  "date": "2026-11-01",
+  "added": "2026-12-21",
+  "title": "AI identified electric car models from charging data in 86% of real sessions: JRC",
+  "project": "jrc-ev-charging-identification",
+  "category": "energy",
+  "regions": [
+    "Italy"
+  ],
+  "org_types": [
+    "intergovernmental"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Accuracy with no comparison; enables flexibility estimates",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The European Commission's Joint Research Centre at Ispra.",
+  "in_short": "A machine learning method recognises which electric car is plugged into an ordinary charger from how it draws power, so grid operators can estimate how much energy parked cars could store or return. It worked in most sessions in a two-week field test.",
+  "impact": "On the JRC's section of the ETIP SNET and ISGAN report: in a two-week real-world deployment, identification was 86% accurate across 217 spontaneous charging sessions, including some vehicles not seen in training. Lab tests covered 65 EV models; accuracy on the 10 top-selling European EVs was 96%.",
+  "caveats": "The builders' own results at their own lab site. The method was published in Energy and AI in 2025 but that paper could not be opened, so the date is the report's (November 2026, set to the 1st) and the result may be earlier. Benefits for grid operation were shown only in a 12-hour demonstration.",
+  "in_detail": "A classifier reads the current response of standard 7.2 kW AC chargers to identify the EV model without extra hardware or data from the car, giving bounds on stored energy and vehicle-to-grid flexibility. Models sharing a platform and battery can be confused.",
+  "sources": [
+    {
+      "title": "International use cases of AI in smart energy systems (ETIP SNET and ISGAN, November 2026)",
+      "url": "https://etipsnet-platform.eu/wp-content/uploads/2026/12/ETIP-SNET-ISGAN-Paper-on-AI-Applications-in-Smart-Grids.pdf",
+      "kind": "primary"
+    }
+  ]
+}

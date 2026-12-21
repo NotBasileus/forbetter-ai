@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks; then light-month extra pass (Jan, Apr and Jul 2022; Feb, Mar and Jun 2023), 2026-12-20",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks; then light-month extra pass (Jan, Apr and Jul 2022; Feb, Mar and Jun 2023), 2026-12-20; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2023-nature-1",
@@ -592,6 +592,98 @@
     "bf-2023-nature-13"
    ],
    "category": "nature"
+  },
+  {
+   "title": "Machine learning helps researchers track illegal fishing (Eos)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9848426/",
+   "date": "2023-01-18",
+   "category": "nature",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2023-01-18-gfw-vessel-identity-unauthorized-fishing",
+   "reason": "Eos (2023-03-01) covers the Science Advances paper of 2023-01-18 (Park et al.); dated to the paper, read via Europe PMC."
+  },
+  {
+   "title": "Collaboration between DIU, Global Fishing Watch and partners (xView3)",
+   "url": "https://www.diu.mil/latest/a-collaboration-between-the-defense-innovation-unit-global-fishing-watch-and",
+   "date": "2023-08-02",
+   "category": "nature",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Deployment described without any figure: no detection counts or actions counted, only unquantified praise from users."
+  },
+  {
+   "title": "AI system to help conserve wildlife and prevent poaching in Africa (Fox News)",
+   "url": "https://noticias.foxnews.com/world/ai-system-help-conserve-wildlife-prevent-poaching-africa-report.print",
+   "date": "2023-01-04",
+   "category": "nature",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2023-01-04-stirling-ai-camera-trap-gabon",
+   "reason": "Fox (2023-05-13) re-reports the Stirling/Hack the Planet Gabon camera pilot already on site."
+  },
+  {
+   "title": "PMC10645515",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10645515",
+   "date": "2023-11-15",
+   "category": "nature",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "review article; no result of its own"
+  },
+  {
+   "title": "DHI and Silo AI build a computer vision application to protect birds from wind turbines (AMD)",
+   "url": "https://www.amd.com/en/blogs/2023/dhi-and-silo-ai-collaboration.html",
+   "date": "2023-01-30",
+   "category": "nature",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "claims of benefit with no figure; bare assertion"
+  },
+  {
+   "title": "AI-powered wildlife camera (Q42)",
+   "url": "https://q42.nl/en/work/ai-wildlife-camera",
+   "date": "2023-01-03",
+   "category": "nature",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2023-01-03-gabon-ai-camera-trap-alerts-peer-reviewed",
+   "reason": "Also added the earlier bioRxiv preprint as 2021-11-10-gabon-ai-camera-trap-satellite-alerts-preprint (dated by DOI posting date)."
+  },
+  {
+   "title": "Frontiers in Marine Science 2023.1150651",
+   "url": "https://frontiersin.org/articles/10.3389/fmars.2023.1150651/pdf",
+   "date": "2023-04-04",
+   "category": "nature",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2023-04-04-noaa-video-fish-count-ai-accuracy",
+   "reason": "Held up for some species, not others: mixed."
+  },
+  {
+   "title": "How Google AI is helping to monitor the sounds of wildlife (Google Australia)",
+   "url": "https://blog.google/intl/en-au/company-news/technology/ai-ecoacoustics/",
+   "date": "2023-06-13",
+   "category": "nature",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Release with no measured result (only an unquantified claim that faint calls are caught)."
   }
  ]
 }

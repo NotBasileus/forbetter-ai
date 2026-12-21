@@ -1,0 +1,34 @@
+{
+  "id": "2025-11-03-farmerchat-kenya-60-decibels",
+  "date": "2025-11-03",
+  "added": "2026-12-21",
+  "title": "Seven in ten Kenyan farmers surveyed had applied AI chatbot advice: FarmerChat",
+  "project": "digital-green-farmerchat",
+  "category": "food-water",
+  "regions": [
+    "Kenya"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Farmers' own reports; no comparison group",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2024-09-13-farmer-chat-four-countries",
+  "who": "60 Decibels, an impact measurement firm, for Digital Green.",
+  "in_short": "A phone survey of 450 Kenyan farmers who used Digital Green's AI farm chatbot found most had acted on its advice and felt their farming had improved. Most had never had a similar advice service before.",
+  "impact": "On the 60 Decibels report: 70% of 450 surveyed users had applied FarmerChat advice in the last 30 days, and 66% had acted on a response. 83% had no prior access to a similar service. 96% said their farming had improved. The Net Promoter Score was 63, against 60 Decibels' East Africa benchmark of 35. 10% reported challenges, mainly technical problems.",
+  "caveats": "Farmers' own reports, sampled from Digital Green's user list with a 19% response rate; no yield or income figures. Of those who acted, 20% did something that did not match the advice. The report is dated September 2025; it is dated here by its November 3, 2025 file and may have been public earlier.",
+  "in_detail": "60 Decibels' Lean Data method: 40-minute phone interviews in local languages with a random sample from 7,131 Kenyan contacts who had used the chatbot since January 2025, fielded July to August 2025. Results are reported with about a 4% margin of error.",
+  "sources": [
+    {
+      "title": "Lean Data Insights for Digital Green: Farmer.Chat (60 Decibels)",
+      "url": "https://60decibels.com/wp-content/uploads/2025/11/25.11.03_Digital-Green-Farmer.Chat_Report_Final_Updated.pdf",
+      "kind": "independent"
+    }
+  ]
+}

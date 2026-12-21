@@ -1,0 +1,33 @@
+{
+  "id": "2026-10-30-nvidia-stormscope-thunderstorm-nowcasts",
+  "date": "2026-10-30",
+  "added": "2026-12-21",
+  "title": "AI storm nowcasts beat NOAA's next model for strong echoes by 45-75%: StormScope",
+  "project": "nvidia-stormscope",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Compared with a NOAA system not yet in operational use",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "NVIDIA, with researchers at NOAA's National Severe Storms Laboratory.",
+  "in_short": "An AI trained only on satellite, radar and lightning data forecast US thunderstorms over the next two hours. On past cases it beat the forecast model NOAA plans to use next, including for storms that formed after the forecast started.",
+  "impact": "On the revised arXiv preprint: across more than 900 forecasts, StormScope's skill for strong radar echoes exceeded NOAA's forthcoming operational numerical system by about 75% at 30 minutes and 45% at 2 hours. It also surpassed a leading AI nowcasting model for intense precipitation.",
+  "caveats": "A developers' preprint with NOAA co-authors; not peer reviewed. The baseline is a NOAA system not yet in operation, so the gain over current tools is unknown. Operational meteorologists in NOAA's 5-week 2026 Spring Forecasting Experiment preferred it to another AI model; those are subjective ratings. A January 2026 first version gave no such figures.",
+  "in_detail": "StormScope is a generative model that learns storm-scale evolution from geostationary satellite, radar and lightning observations over the continental US, with no numerical model for training or starting conditions. It gives calibrated uncertainty over a 0 to 2 hour nowcasting window.",
+  "sources": [
+    {
+      "title": "Skillful thunderstorm forecasts learned directly from observations (arXiv, v2)",
+      "url": "https://arxiv.org/abs/2601.17268",
+      "kind": "primary"
+    }
+  ]
+}

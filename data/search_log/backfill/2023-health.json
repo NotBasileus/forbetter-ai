@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks; then light-month extra pass (Jan, Apr and Jul 2022; Feb, Mar and Jun 2023), 2026-12-20",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks; then light-month extra pass (Jan, Apr and Jul 2022; Feb, Mar and Jun 2023), 2026-12-20; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2023-health-1",
@@ -673,6 +673,154 @@
     "bf-2023-health-17"
    ],
    "category": "health"
+  },
+  {
+   "title": "Prospective multicenter study validating chest X-ray TB screening software JF CXR-1 (PMC10463041)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10463041/",
+   "date": "2023-08-15",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2023-08-15-jf-cxr1-tb-screening-validation"
+  },
+  {
+   "title": "Can deep learning reliably recognize abnormality patterns on chest X-rays? One month of AI implementation in everyday radiology (arXiv 2305.10116)",
+   "url": "https://arxiv.org/pdf/2305.10116",
+   "date": "2023-05-17",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2023-05-17-carebot-cxr-multireader-study",
+   "reason": "Maker-run multi-reader study; rated minor as AI matched best radiologist, not the weakest-reader gap"
+  },
+  {
+   "title": "JMIR 2023 e51603 (title unknown; page gave no text)",
+   "url": "https://www.jmir.org/2023/1/e51603/",
+   "date": "2023-12-05",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Viewpoint article ('How Can the Clinical Aptitude of AI Assistants Be Assayed?'): opinion piece, no result."
+  },
+  {
+   "title": "Meta-analysis of 21 RCTs of computer-aided detection in colonoscopy (Annals of Internal Medicine)",
+   "url": "https://www.eurekalert.org/news-releases/999255",
+   "date": "2023-08-28",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2023-08-28-colonoscopy-cade-21-trial-meta-analysis",
+   "reason": "Mentioned only in the CADILLAC entry's caveats; now its own entry. Mixed: miss rate down, advanced adenomas not; rated on the lower outcome (minor)."
+  },
+  {
+   "title": "RSNA press release 2453",
+   "url": "https://www.rsna.org/media/press/i/2453",
+   "date": "2023-09-05",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2023-09-05-performs-ai-mammogram-readers"
+  },
+  {
+   "title": "PMC10280361",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10280361",
+   "date": "2023-05-12",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "systematic review and framework paper; re-reports earlier studies"
+  },
+  {
+   "title": "Nature Chemical Biology s41589-023-01448-6",
+   "url": "https://www.nature.com/articles/s41589-023-01448-6",
+   "date": "2023-10-11",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2023-05-24-abaucin-deep-learning-antibiotic",
+   "reason": "News & Views commentary on the abaucin result already on site"
+  },
+  {
+   "title": "Feasibility and acceptance of AI-based diabetic retinopathy screening in Rwanda (BJO accepted manuscript)",
+   "url": "https://pureadmin.qub.ac.uk/ws/files/499456417/bjo-2022-322683_Rwanda_AI_Screening_BJO_Rev2_Clean.docx.pdf",
+   "date": "2023-08-04",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2023-08-04-cybersight-ai-retinopathy-rwanda-feasibility",
+   "reason": "Online-first date from Ophthalmology Times; journal issue may imply earlier online date (caveat). Referral adherence measured without comparison, so stays advance."
+  },
+  {
+   "title": "PMC10586227",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10586227",
+   "date": "2023-09-19",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Systematic review of modelled cost-effectiveness studies; figures are model projections and re-report earlier work."
+  },
+  {
+   "title": "PMC10401245",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10401245",
+   "date": "2023-08-02",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Scoping review summarizing earlier studies (Google Thailand results already on site); no new result."
+  },
+  {
+   "title": "AI to speed up lung cancer diagnosis deployed in NHS hospitals (GOV.UK)",
+   "url": "https://www.gov.uk/government/news/ai-to-speed-up-lung-cancer-diagnosis-deployed-in-nhs-hospitals",
+   "date": "2023-10-30",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "funding announcement with expected benefits only; its Brainomix figures re-report earlier studies"
+  },
+  {
+   "title": "Effectiveness of chatbots on COVID vaccine confidence and acceptance in Thailand, Hong Kong, and Singapore (npj Digital Medicine 6, 96, 2023)",
+   "url": "https://www.nature.com/articles/s41746-023-00843-6",
+   "date": "2023-05-25",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "AI's part not stated: the npj Digital Medicine RCT describes FAQ and free-text chatbots and says operation relies heavily on human analysis, never what any AI did"
+  },
+  {
+   "title": "Colorado AI chatbot for COVID-19 vaccine questions in five community health centers (PMC9989411)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36896332/",
+   "date": "2023-03-05",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2023-03-05-colorado-covid-vaccine-chatbot",
+   "reason": "Digital Health 2023; use counts and intent-matching accuracy, method none, minor"
   }
  ]
 }

@@ -1,0 +1,32 @@
+{
+  "id": "2026-09-24-mississippi-ai-unemployment-processing",
+  "date": "2026-09-24",
+  "added": "2026-12-21",
+  "title": "AI assistant helped cut unemployment application processing time 40%: Mississippi",
+  "project": "mississippi-unemployment-virtual-assistant",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Processing time cut over 40%; under three times",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The State of Mississippi, reported in the Center for Digital Government's Digital States Survey.",
+  "in_short": "A generative AI assistant on Mississippi's state portal helped people through unemployment applications, and the state reports processing now takes much less time.",
+  "impact": "On Government Technology's Digital States 2026 report: the assistant helped cut unemployment application processing times by over 40%. No period or starting figure is given.",
+  "caveats": "The state's own figure in a survey response; the baseline, period and how much of the cut came from the assistant rather than other changes are not stated. The launch date is not given.",
+  "in_detail": "The assistant sits on the central state web portal and guides applicants. The figure is a before-and-after change reported without starting values.",
+  "sources": [
+    {
+      "title": "Digital States Survey 2026 (Government Technology)",
+      "url": "https://www.govtech.com/digitalstates2026",
+      "kind": "independent"
+    }
+  ]
+}

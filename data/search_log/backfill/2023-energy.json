@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks",
+ "window": "2023-10-01 to 2023-12-31 (Q4 2023), at least three searches per category plus lead rechecks; then 2023-07-01 to 2023-09-30 (Q3 2023), at least three searches per category plus lead rechecks; then 2023-04-01 to 2023-06-30 (Q2 2023), at least three searches per category plus lead rechecks; then 2023-01-01 to 2023-03-31 (Q1 2023), at least three searches per category plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2023-energy-1",
@@ -515,6 +515,63 @@
     "bf-2023-energy-12"
    ],
    "category": "energy"
+  },
+  {
+   "title": "New Sun Road AI-powered performance optimization with EPRI",
+   "url": "https://newsunroad.com/blog/new-sun-road-delivers-ai-powered-performance-optimization-with-epri-and-incubatenergy-labs/",
+   "date": "2023-12-05",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2023-12-05-new-sun-road-microgrid-grid-services-sim",
+   "reason": "Baseline is no battery, so the AI's own share is not isolated: minor. Dated to the blog's datePublished; Demo Day may be earlier."
+  },
+  {
+   "title": "Wind Forecast Improvement Project saves millions for utilities and customers (DOE)",
+   "url": "https://www.energy.gov/cmei/systems/articles/wind-forecast-improvement-project-saves-millions-utilities-and-customers",
+   "date": "2023-10-17",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "AI's part not stated: savings come from physics model (HRRR) upgrades"
+  },
+  {
+   "title": "AI shows promise for energy systems (SINTEF)",
+   "url": "https://www.sintef.no/en/publications/publication/0198cc4b12fa-26d7a037-dfc0-4bd2-bb96-95998ca9fba9/",
+   "date": "2023-03-20",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Interview listing with no abstract or measured result."
+  },
+  {
+   "title": "Improving asset health and grid resilience using machine learning (AWS)",
+   "url": "https://aws.amazon.com/blogs/machine-learning/improving-asset-health-and-grid-resilience-using-machine-learning",
+   "date": "2023-09-08",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2023-09-08-duke-energy-pole-anomaly-detection",
+   "reason": "Vendor blog, held-out images: early, self-reported, minor."
+  },
+  {
+   "title": "CEC-500-2023-025 report (California Energy Commission)",
+   "url": "https://www.energy.ca.gov/sites/default/files/2023-05/CEC-500-2023-025.pdf",
+   "date": "2023-05-01",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2023-05-01-epri-ml-solar-irradiance-forecast"
   }
  ]
 }

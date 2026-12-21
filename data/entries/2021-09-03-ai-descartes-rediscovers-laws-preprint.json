@@ -1,0 +1,33 @@
+{
+  "id": "2021-09-03-ai-descartes-rediscovers-laws-preprint",
+  "date": "2021-09-03",
+  "added": "2026-12-21",
+  "title": "AI rederives three known scientific laws from data, in preprint: AI-Descartes",
+  "project": "ai-descartes",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Recovered known laws; no measured comparison with other methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "IBM Research, with researchers who later joined Samsung AI and the University of Maryland, Baltimore County.",
+  "in_short": "An AI system that checks candidate formulas against known theory recovered three established scientific laws from data, in tests on known cases.",
+  "impact": "On the authors' arXiv preprint: the system recovered Kepler's third law of planetary motion, Einstein's time-dilation law and Langmuir's adsorption theory. The authors say it can find laws from few data points by using reasoning to choose among formulas that fit the data about equally well.",
+  "caveats": "A preprint by the developers. The laws were already known, so this tests the method, not a new discovery. The abstract gives no figures and no measured comparison with other formula-finding tools.",
+  "in_detail": "The method pairs symbolic regression, which proposes candidate equations, with automated logical reasoning that tests whether a candidate can be derived from background axioms. It was shown on three textbook cases from astronomy, physics and surface chemistry.",
+  "sources": [
+    {
+      "title": "AI Descartes: combining data and theory for derivable scientific discovery (arXiv)",
+      "url": "https://arxiv.org/abs/2109.01634v2",
+      "kind": "primary"
+    }
+  ]
+}

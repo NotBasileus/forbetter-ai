@@ -1,0 +1,33 @@
+{
+  "id": "2026-05-08-jacobs-wastewater-ml-chemical-energy-cuts",
+  "date": "2026-05-08",
+  "added": "2026-12-21",
+  "title": "AI dosing advice cut chemicals and aeration power 10-25% at US wastewater plants: Jacobs",
+  "project": "jacobs-wastewater-ml-recommendations",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Typical 10-25% chemical and energy cuts; efficiency under three times",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Engineering firm Jacobs, with treatment plants in Pima County, Arizona; Woonsocket, Rhode Island; Vancouver, Washington; Clovis, California; and the Woodland Davis Clean Water Agency.",
+  "in_short": "Operators at several US wastewater plants get AI suggestions on their phones for chemical doses and air blower settings. The firm behind it says plants used 10% to 25% less chemicals or power while staying within permits.",
+  "impact": "On a Water and Wastes Digest article by two Jacobs engineers: Pima County cut disinfection chemical feed 49% with permit compliance kept, and blower power 10% to 20% in the first month. Woonsocket cut ferric chloride dosing 15%, Vancouver polymer dosing 10% against over $600,000 a year of spending, and Clovis aeration power 15% to 25%. Woodland Davis reported 10% to 15% chemical savings.",
+  "caveats": "Written by engineers at the firm that runs the system, with baselines mostly not stated and no comparison plants. Wilmington, Delaware's $250,000 a year saving is a projection and is left out of the rating. The article gives inconsistent aeration figures in places.",
+  "in_detail": "Models trained on each plant's SCADA, lab, influent, weather and maintenance records recommend setpoints; operators accept or decline, and adoption is tracked. Acceptance ranged from about 40% at first in Woonsocket to 90% or more at Pima County. The system does not control plants on its own.",
+  "sources": [
+    {
+      "title": "Operators are building trust in machine learning recommendations at wastewater plants (Water and Wastes Digest)",
+      "url": "https://www.wwdmag.com/collection-systems/article/55374932/operators-are-building-trust-in-machine-learning-recommendations-at-wastewater-plants",
+      "kind": "primary"
+    }
+  ]
+}

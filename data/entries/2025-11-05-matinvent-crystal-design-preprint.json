@@ -1,0 +1,37 @@
+{
+  "id": "2025-11-05-matinvent-crystal-design-preprint",
+  "date": "2025-11-05",
+  "added": "2026-12-21",
+  "title": "AI crystal generator needs far fewer costly calculations to hit targets: MatInvent",
+  "project": "matinvent",
+  "category": "science",
+  "regions": [
+    "Switzerland"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "About twice the useful-structure rate of MatterGen's method",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "EPFL's Laboratory of Artificial Chemical Intelligence.",
+  "in_short": "In computer tests, a method that trains an AI crystal generator by trial and reward found new candidate materials with chosen properties using far fewer expensive simulations than the leading conditional method.",
+  "impact": "On the Nature Machine Intelligence paper, first posted on arXiv on November 5, 2025: MatInvent needed 1,600 quantum-chemistry (DFT) calculations for 100 training rounds, far fewer than the labelled data MatterGen's conditional generation needs, and produced about twice the share of stable, unique and novel structures. Single targets were reached within about 1,000 property evaluations.",
+  "caveats": "Computer results only; no material was made or tested in the lab. The comparison is with one rival method on the authors' own tasks.",
+  "in_detail": "MatInvent fine-tunes a pretrained MatterGen diffusion model with policy-gradient reinforcement learning, reward-weighted regularization, experience replay and diversity filters, for electronic, magnetic, mechanical and thermal targets, including low-supply-risk magnets.",
+  "sources": [
+    {
+      "title": "Accelerating inverse materials design using generative diffusion models with reinforcement learning (arXiv 2511.03112)",
+      "url": "https://arxiv.org/abs/2511.03112",
+      "kind": "primary"
+    },
+    {
+      "title": "Accelerating inverse materials design using generative diffusion models with reinforcement learning (Nature Machine Intelligence)",
+      "url": "https://www.nature.com/articles/s42256-026-01334-5",
+      "kind": "primary"
+    }
+  ]
+}

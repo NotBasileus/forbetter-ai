@@ -1,0 +1,33 @@
+{
+  "id": "2025-07-27-gpt4-homework-tutor-acl",
+  "date": "2025-07-27",
+  "added": "2026-12-21",
+  "title": "Peer review: GPT-4 homework tutor lifted interest, not overall learning: ETH Zurich",
+  "project": "eth-gpt4-homework-tutor-verona",
+  "category": "education",
+  "regions": [
+    "Italy"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation; overall learning gain not significant",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "mixed",
+  "updates": "2024-09-24-gpt4-homework-tutor-italy-trial",
+  "who": "Alessandro Vanzo, Sankalan Pal Chowdhury and Mrinmaya Sachan of ETH Zurich, at the ACL 2025 conference.",
+  "in_short": "The GPT-4 homework tutor trial in Italian high school English classes passed peer review. Students found homework more interesting, but overall learning did not improve significantly; with one-sided tests, third-year students now showed a significant gain.",
+  "impact": "On the ACL 2025 paper: with 76 students, the overall learning gain was d = 0.251 (p = 0.156, one-sided), not significant. Third-year students gained d = 0.603 (p = 0.044) and fifth-year students about zero. Tutor students rated homework more interesting (d = 0.593), and 32 of 35 respondents wanted to keep using it.",
+  "caveats": "The same data as the preprint, now with one-sided tests, which is why the third-year gain became significant (p = 0.087 before) and the overall p-value changed from 0.314. Small sample in four classes, run by the tutor's builders. Dated to the conference's opening; the proceedings may have appeared a little earlier.",
+  "in_detail": "A randomized controlled trial replaced traditional homework with GPT-4 interactive sessions for the treatment group, with pre- and post-tests of multiple-choice questions and weekly questionnaires. Group differences on survey changes did not survive false discovery rate correction.",
+  "sources": [
+    {
+      "title": "GPT-4 as a Homework Tutor Can Improve Student Engagement and Learning Outcomes (ACL 2025)",
+      "url": "https://aclanthology.org/2025.acl-long.1502/",
+      "kind": "primary"
+    }
+  ]
+}

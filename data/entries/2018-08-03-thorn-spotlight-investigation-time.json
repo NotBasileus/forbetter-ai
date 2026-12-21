@@ -1,0 +1,33 @@
+{
+  "id": "2018-08-03-thorn-spotlight-investigation-time",
+  "date": "2018-08-03",
+  "added": "2026-12-21",
+  "title": "Image AI cut child trafficking investigation time by 65%: Thorn Spotlight",
+  "project": "thorn-spotlight",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Investigation time cut 65%; an efficiency gain under three times",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Thorn, a nonprofit, using Amazon Rekognition in its Spotlight tool for law enforcement.",
+  "in_short": "Thorn's Spotlight tool uses image analysis to help investigators sift the many online sex ads for trafficked children. Thorn says it cut investigation time by about two thirds.",
+  "impact": "Per Amazon's blog quoting Thorn: using Amazon Rekognition, Spotlight brought a 65% reduction in investigation time. Thorn's tools overall had been used to identify 5,894 child sex trafficking victims. About 150,000 such ads are posted daily.",
+  "caveats": "Figures from Thorn, in a vendor's marketing blog; how time was measured is not stated. The victim count covers all of Thorn's tools, not only the AI. Facial recognition raises accuracy and privacy concerns not assessed here.",
+  "in_detail": "Spotlight ingests data from online ads; Rekognition provides image and video analysis that helps link ads and identify victims so investigators can build cases.",
+  "sources": [
+    {
+      "title": "Thorn collaborates with Amazon Rekognition to help fight child sexual abuse and trafficking (AWS)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/thorn-partners-with-amazon-rekognition-to-help-fight-child-sexual-abuse-and-trafficking",
+      "kind": "primary"
+    }
+  ]
+}

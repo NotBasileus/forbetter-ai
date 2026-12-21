@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks; then 2021-01-01 to 2021-03-31 (Q1 2021), at least three searches per category plus lead rechecks; then light-month extra pass (Jan and Apr 2020; Feb, Mar, Aug and Oct 2021), 2026-12-20",
+ "window": "2021-10-01 to 2021-12-31 (Q4 2021), at least three searches per category plus lead rechecks; then 2021-07-01 to 2021-09-30 (Q3 2021), at least three searches per category plus lead rechecks; then 2021-04-01 to 2021-06-30 (Q2 2021), at least three searches per category plus lead rechecks; then 2021-01-01 to 2021-03-31 (Q1 2021), at least three searches per category plus lead rechecks; then light-month extra pass (Jan and Apr 2020; Feb, Mar, Aug and Oct 2021), 2026-12-20; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2021-health-1",
@@ -326,6 +326,30 @@
     "bf-2021-health-22"
    ],
    "category": "health"
+  },
+  {
+   "title": "Machine Learning for Workflow Applications in Screening Mammography: Systematic Review and Meta-Analysis (Radiology)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/34665034/",
+   "date": "2021-10-19",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2021-10-19-mammography-ai-workflow-meta-analysis",
+   "reason": "Call made: pooled reviews of a kind of tool are entered as their own result (first meta-analysis entry on the site); matching readers treated as holding steady, so advance, minor"
+  },
+  {
+   "title": "Snake species identification from photos against human experts (Frontiers in Artificial Intelligence, 2021-04-20, PMC8093445)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8093445",
+   "date": "2021-04-20",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2021-04-20-snake-species-id-vs-experts",
+   "reason": "Figures from Europe PMC full text (PMC and Frontiers blocked); no earlier preprint found; mixed"
   }
  ]
 }

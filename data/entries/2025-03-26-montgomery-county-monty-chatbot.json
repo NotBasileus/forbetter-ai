@@ -1,0 +1,33 @@
+{
+  "id": "2025-03-26-montgomery-county-monty-chatbot",
+  "date": "2025-03-26",
+  "added": "2026-12-21",
+  "title": "County chatbot cut unanswered questions to 10-15% from 35-45%: Montgomery County",
+  "project": "montgomery-county-monty-chatbot",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Unanswered share fell; comparison point and method not stated",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Montgomery County, Maryland, with Zammo.ai and Microsoft.",
+  "in_short": "A county near Washington, DC, rebuilt its resident chatbot with generative AI to cover thousands of topics in many languages. It now leaves far fewer questions unanswered, though only half of users said they were satisfied.",
+  "impact": "Per a Microsoft customer story: since its beta began in March 2024, Monty 2.0 has handled more than 20,000 conversations with a 50% customer satisfaction rate. Unanswered queries fell from 35% to 45% to 10% to 15%. It covers more than 3,000 topics, up from 20 in the earlier chatbot.",
+  "caveats": "Figures from Microsoft and the county; the story does not say what period or version the unanswered rate is compared with, or how it was measured. Whether answers were accurate was not reported. Satisfaction of 50% means half of rated conversations were not satisfactory.",
+  "in_detail": "A retrieval-augmented chatbot answers only from the county's knowledge base and GIS data, with automatic translation into 140 languages. It went through a seven-month beta with a resident focus group before full launch in late 2024.",
+  "sources": [
+    {
+      "title": "Montgomery County revolutionizes constituent experiences with an AI chatbot powered by Microsoft Azure OpenAI Service (Microsoft Customer Stories)",
+      "url": "https://www.microsoft.com/en/customers/story/23066-montgomery-county-azure-open-ai-service",
+      "kind": "primary"
+    }
+  ]
+}

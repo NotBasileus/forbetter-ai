@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-04-autodna-autonomous-lab",
+  "date": "2026-11-04",
+  "added": "2026-12-21",
+  "title": "AI-run lab matched expert results and ran protocols 3.2 times faster: AutoDNA",
+  "project": "autodna-lab",
+  "category": "science",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Expert-level yields with 3.2-fold faster concurrent runs",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Shanghai Jiao Tong University, in Nature.",
+  "in_short": "An AI system ran a molecular biology lab largely on its own, matching results tuned by experts and running several experiments at once more than three times faster. People only restocked supplies and maintained the machines.",
+  "impact": "On the Nature paper published November 4, 2026: AutoDNA coordinated over 20 types of instruments across more than 11,000 steps, matched expert-optimized yields, sped up concurrent protocol execution 3.2-fold, completed a data-storage cycle with exact recovery, and confirmed a clinically detected cancer mutation.",
+  "caveats": "Demonstrations in the builders' own engineered lab; no comparison with other labs or measure of cost is given.",
+  "in_detail": "The system links planning agents to laboratory instruments in a multi-user framework and was tested on four applications against expert-run baselines.",
+  "sources": [
+    {
+      "title": "An AI-native experimental laboratory for autonomous biomolecular operations (Nature)",
+      "url": "https://www.nature.com/articles/s41586-026-11228-6",
+      "kind": "primary"
+    }
+  ]
+}

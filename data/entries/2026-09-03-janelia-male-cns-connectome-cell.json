@@ -1,0 +1,36 @@
+{
+  "id": "2026-09-03-janelia-male-cns-connectome-cell",
+  "date": "2026-09-03",
+  "added": "2026-12-21",
+  "title": "Male fly brain and nerve cord wiring map published in Cell: Janelia and Google",
+  "project": "janelia-male-cns-connectome",
+  "category": "science",
+  "regions": [
+    "United States",
+    "United Kingdom"
+  ],
+  "org_types": [
+    "research institute",
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2025-10-09-janelia-male-cns-connectome-preprint",
+  "who": "HHMI Janelia, Google Research and partners, in Cell.",
+  "in_short": "The AI-assisted complete wiring map of the male fruit fly's nervous system, first posted as a preprint in 2025, passed peer review in Cell.",
+  "impact": "On Google Research's September 3, 2026 post: the published map covers over 166,000 neurons and 125 million synaptic connections, the largest brain map by neuron count so far.",
+  "caveats": "The date is Google's announcement; the Cell paper may have appeared a little earlier. No figure shows how much effort the AI saved.",
+  "in_detail": "The Cell paper reports the connectome reconstructed with flood-filling networks and Google's PATHFINDER system, trained partly on synthetic neurons, then proofread by Janelia experts.",
+  "sources": [
+    {
+      "title": "A connectomics milestone: mapping the complete male fruit fly brain (Google Research)",
+      "url": "https://research.google/blog/a-connectomics-milestone-mapping-the-complete-male-fruit-fly-brain/",
+      "kind": "primary"
+    }
+  ]
+}

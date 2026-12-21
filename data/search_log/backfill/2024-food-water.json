@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2024-food-water-1",
@@ -292,6 +292,63 @@
     "bf-2024-food-water-13"
    ],
    "category": "food-water"
+  },
+  {
+   "title": "AI and drone-driven precise pest control (IJCAI AI4Good 2024)",
+   "url": "https://ijcai.org/proceedings_aai4g/2024/5",
+   "date": "2024-08-19",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-08-19-geominds-drone-ai-mango-pest-niger",
+   "reason": "Dated to the symposium's opening day (Crossref event start; proceedings given only as August 2024). Comparison for the yield/loss changes not stated: minor, not-stated."
+  },
+  {
+   "title": "Can AI be integrated into pest monitoring schemes? (Agricultural and Forest Entomology 2024)",
+   "url": "https://eprints.whiterose.ac.uk/id/eprint/212650/1/Agri%20and%20Forest%20Entomology%20-%202024%20-%20Leybourne%20-%20Can%20artificial%20intelligence%20be%20integrated%20into%20pest%20monitoring%20schemes%20to.pdf",
+   "date": "2024-05-16",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Perspective/review proposing criteria; no result measured."
+  },
+  {
+   "title": "CEC-500-2024-096 (California Energy Commission report)",
+   "url": "https://www.energy.ca.gov/sites/default/files/2024-09/CEC-500-2024-096.pdf",
+   "date": "2024-09-01",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "AI's part is a supporting component (support vector regression to extrapolate inputs) in a hydraulic optimization tool; result not the AI's"
+  },
+  {
+   "title": "Data-driven smart tools for countering emerging crop pests and diseases (CGIAR)",
+   "url": "https://www.cgiar.org/initiative-result/data-driven-smart-tools-for-countering-emerging-crop-pests-and-diseases-in-africa-asia-and-latin-america",
+   "date": "2024-05-17",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-05-17-cgiar-banana-ai-mapping",
+   "reason": "Annual results page; only the 80% banana-mapping accuracy is an AI figure."
+  },
+  {
+   "title": "npj Clean Water s41545-024-00307-8",
+   "url": "https://www.nature.com/articles/s41545-024-00307-8",
+   "date": "2024-02",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Benchmarking analysis of plant efficiency; only potential savings (projections), no measured change and no AI comparison."
   }
  ]
 }

@@ -1,0 +1,32 @@
+{
+  "id": "2024-09-10-meta-rl-data-center-cooling",
+  "date": "2024-09-10",
+  "added": "2026-12-21",
+  "title": "AI cooling control cut fan energy 20% and water 4% in data centers: Meta",
+  "project": "meta-rl-data-center-cooling",
+  "category": "energy",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "20% less fan energy and 4% less water",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Meta's data center engineering team.",
+  "in_short": "Meta uses AI trained on a simulator to decide how much outside air to push through its data centers. At one pilot region, cooling fans used a fifth less energy and water use fell slightly.",
+  "impact": "On Meta's engineering blog: since 2021, simulator-based reinforcement learning has cut supply fan energy at one pilot region by 20% on average and water use by 4%, across various weather conditions.",
+  "caveats": "Reported by Meta; the blog does not say what the savings were compared against or over what period. One pilot region. Effects on total data center energy are not given.",
+  "in_detail": "The agent sets supply airflow in outside-air, evaporative-cooled buildings, trained offline on historical sensor data augmented by a physics-based thermal simulator. Training offline avoids the thermal and service risks of letting an online agent experiment on live halls.",
+  "sources": [
+    {
+      "title": "Simulator-based reinforcement learning for data center cooling optimization (Engineering at Meta)",
+      "url": "https://engineering.fb.com/2024/09/10/data-center-engineering/simulator-based-reinforcement-learning-for-data-center-cooling-optimization/",
+      "kind": "primary"
+    }
+  ]
+}

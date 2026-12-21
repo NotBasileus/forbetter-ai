@@ -1,0 +1,32 @@
+{
+  "id": "2026-05-28-ask-indiana-chatbot-feedback",
+  "date": "2026-05-28",
+  "added": "2026-12-21",
+  "title": "More users rated Indiana's state AI chatbot negatively than positively: Ask Indiana",
+  "project": "ask-indiana-chatbot",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Small feedback sample; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "The State of Indiana, analysing feedback on its own chatbot.",
+  "in_short": "Indiana's analysis of feedback on its Ask Indiana AI chatbot found slightly more users had a negative experience than a positive one. Complaints included outdated information, wrong agency details and broken links.",
+  "impact": "On the state's feedback analysis, covering June 21, 2024 to May 30, 2026: of 94 responses, 39 (41%) were positive, 12 (13%) neutral and 43 (46%) negative. 42 (45%) said they would use it again and 39 (41%) would not. Reported problems included outdated seasonal information, incorrect agency details, broken links and generic answers.",
+  "caveats": "Only 94 responses from people who chose to give feedback over about two years, so not representative of all users. Counts of each problem were not given.",
+  "in_detail": "A summary of free-text and rating feedback, with about 8 spam or test entries identified, on a chatbot answering questions on licensing, parks, benefits, taxes and records.",
+  "sources": [
+    {
+      "title": "Ask Indiana feedback analysis (State of Indiana)",
+      "url": "https://www.in.gov/digital-state-survey/files/ask-indiana-feedback-analysis.pdf",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks; then light-month extra pass (Jan, Apr and Jul 2022; Feb, Mar and Jun 2023), 2026-12-20",
+ "window": "2022-10-01 to 2022-12-31 (Q4 2022), at least three searches per category plus lead rechecks; then 2022-07-01 to 2022-09-30 (Q3 2022), at least three searches per category plus lead rechecks; then 2022-04-01 to 2022-06-30 (Q2 2022), at least three searches per category plus lead rechecks; then 2022-01-01 to 2022-03-31 (Q1 2022), at least three searches per category plus lead rechecks; then light-month extra pass (Jan, Apr and Jul 2022; Feb, Mar and Jun 2023), 2026-12-20; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2022-accessibility-1",
@@ -448,6 +448,42 @@
     "bf-2022-accessibility-15"
    ],
    "category": "accessibility"
+  },
+  {
+   "title": "Brain-machine interface enables mind-controlled wheelchairs (Psychology Today)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9801246",
+   "date": "2022-11-18",
+   "category": "accessibility",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2022-11-18-ut-austin-bmi-wheelchair-tetraplegia",
+   "reason": "One of three participants did not learn: mixed. No comparison with usual controls: minor."
+  },
+  {
+   "title": "Trace Center UMD post 1699",
+   "url": "https://www.trace.umd.edu/news/blind-users-training-images-summary/",
+   "date": "2022-10-19",
+   "category": "accessibility",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2022-10-19-umd-mycam-blind-users-training-images",
+   "reason": "ASSETS conference paper counted as self-reported, not journal peer review"
+  },
+  {
+   "title": "Auto-captions often fall short on Zoom, Facebook and others (Consumer Reports, with Northeastern University and Pomona College)",
+   "url": "https://www.consumerreports.org/disability-rights/auto-captions-often-fall-short-on-zoom-facebook-and-others-a9742392879",
+   "date": "2022-08-24",
+   "category": "accessibility",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2022-08-24-consumer-reports-auto-caption-errors",
+   "reason": "Rated setback (harm and bias found in tools in wide use) rather than mixed, taking the lower reading; peer-reviewed paper not chased"
   }
  ]
 }

@@ -1,0 +1,32 @@
+{
+  "id": "2024-07-10-aresgw-new-gravitational-wave-candidates",
+  "date": "2024-07-10",
+  "added": "2026-12-21",
+  "title": "Deep learning search finds 8 new gravitational-wave candidates in past data: AresGW",
+  "project": "aresgw",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "42 detections versus 37 for the best pipeline; candidates unconfirmed",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at Aristotle University of Thessaloniki and the Swiss Data Science Center at ETH Zurich.",
+  "in_short": "An AI search of past detector data turned up eight possible signals from colliding black holes that earlier searches had not reported. They are candidates, not confirmed events.",
+  "impact": "On the authors' arXiv preprint: in data from the third observing run (O3), the code found 8 new candidates with an astrophysical probability of at least 0.5, all with false alarm rates well under one per year. Within its mass range it confirmed 34 of 43 known events, rising to 42 with the new ones, against 36 for the combined standard catalog pipelines and 37 for the Open Gravitational-wave Catalog.",
+  "caveats": "A preprint by the developers. The new events are candidates assessed by the authors, not confirmed by the detector collaborations. On known events alone it found fewer than the best existing searches. It covers only a limited range of black hole masses.",
+  "in_detail": "AresGW is a ResNet-based classifier, here extended with hierarchical classification of triggers using different noise and frequency filters. Significance was set with a logarithmic ranking statistic and injections into O3 data, and results were compared with published catalog searches on the same data.",
+  "sources": [
+    {
+      "title": "New gravitational wave discoveries enabled by machine learning (arXiv)",
+      "url": "https://arxiv.org/abs/2407.07820",
+      "kind": "primary"
+    }
+  ]
+}

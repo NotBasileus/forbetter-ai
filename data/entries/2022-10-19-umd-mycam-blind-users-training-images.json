@@ -1,0 +1,32 @@
+{
+  "id": "2022-10-19-umd-mycam-blind-users-training-images",
+  "date": "2022-10-19",
+  "added": "2026-12-21",
+  "title": "Blind users taught a phone AI their own objects with photo feedback: MYCam study",
+  "project": "umd-mycam-teachable-recognizer",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Average accuracy of 0.65 with no comparison group",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at the University of Maryland's iSchool and Trace Center.",
+  "in_short": "Twelve blind people at home trained a phone app to recognize three similar snacks from their own photos, helped by automatic feedback on blur, framing and hands in the shot. Several retook photos after the feedback, and most said training was not hard.",
+  "impact": "Per the Trace Center summary of the ASSETS 2022 paper: average recognition accuracy on new photos was 0.65 (standard deviation 0.24). Five of 12 participants retrained at least one object after reviewing feedback, with fewer cropped, hand-covered or blurred photos; two of them ended with more accurate models.",
+  "caveats": "A small remote study of 12 participants, run by the app's developers, with a few test photos each. There was no comparison with the app without feedback. Participants' views on ease of use are their own reports.",
+  "in_detail": "MYCam, an open-source screen-reader accessible iOS app, uses computer vision to describe each training photo and each photo set, such as background variation and distance. Participants took 30 photos of each of three snacks of similar size and texture, then tested recognition and edited their training data.",
+  "sources": [
+    {
+      "title": "Blind users accessing their training images in teachable object recognizers (Trace Center summary)",
+      "url": "https://www.trace.umd.edu/news/blind-users-training-images-summary/",
+      "kind": "primary"
+    }
+  ]
+}

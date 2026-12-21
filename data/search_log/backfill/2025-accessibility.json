@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2025-accessibility-1",
@@ -209,6 +209,42 @@
     "bf-2025-accessibility-13"
    ],
    "category": "accessibility"
+  },
+  {
+   "title": "Meta expands AI speech recognition to 1,600+ languages: Omnilingual ASR (TechRepublic)",
+   "url": "https://ai.meta.com/blog/omnilingual-asr-advancing-automatic-speech-recognition/",
+   "date": "2025-11-10",
+   "category": "accessibility",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-11-10-meta-omnilingual-asr",
+   "reason": "Meta page opened in browser; TechRepublic not cited (possibly machine-written)"
+  },
+  {
+   "title": "Healio: AI tools help people with vision loss complete tasks (study, March 2025)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11721483/",
+   "date": "2025-01-08",
+   "category": "accessibility",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2025-01-08-ai-vision-aids-daily-tasks",
+   "reason": "Same NYU/Lighthouse study already on site"
+  },
+  {
+   "title": "Robust cross-etiology and speaker-independent dysarthric speech recognition (arXiv)",
+   "url": "https://arxiv.org/html/2501.14994v1",
+   "date": "2025-01-25",
+   "category": "accessibility",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-01-25-whisper-dysarthric-speech-recognition",
+   "reason": "Error rates with no baseline in abstract: method none, minor; conference acceptance not counted as journal peer review."
   }
  ]
 }

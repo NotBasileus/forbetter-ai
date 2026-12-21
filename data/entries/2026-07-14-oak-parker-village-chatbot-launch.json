@@ -1,0 +1,33 @@
+{
+  "id": "2026-07-14-oak-parker-village-chatbot-launch",
+  "date": "2026-07-14",
+  "added": "2026-12-21",
+  "title": "Village chatbot handles resident questions, half outside office hours: Oak Park",
+  "project": "oak-park-oak-parker-chatbot",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Usage patterns only; no benefit measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Village of Oak Park, Illinois, with Granicus.",
+  "in_short": "A Chicago-area village launched an AI chatbot that answers residents' questions at any hour. Early use showed nearly half of questions came outside office hours, but no effect on calls or service was measured.",
+  "impact": "Per Granicus's blog: the chatbot handled dozens of resident interactions in its first weekend. Nearly half of interactions came on weekends or after hours, more than 40% were from residents trying to complete a task, and 43% concerned parking, permits and payments.",
+  "caveats": "The vendor's own account, with no total count of interactions and no accuracy figures. Expected falls in calls and emails are hopes, not measured. Staff and a citizen commission reported strong performance in testing without figures.",
+  "in_detail": "The agent answers from the village's website content and was launched in about four weeks after a user acceptance test of 250 to 500 tailored questions. Reviewing how it read real questions led the village to revise hundreds of web pages.",
+  "sources": [
+    {
+      "title": "Meet 'Oak Parker': How one community is using AI to better serve its residents (Granicus)",
+      "url": "https://granicus.com/blog/meet-oak-parker-how-one-community-is-using-ai-to-better-serve-its-residents/",
+      "kind": "primary"
+    }
+  ]
+}

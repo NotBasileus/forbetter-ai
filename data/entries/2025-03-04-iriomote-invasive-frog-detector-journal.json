@@ -1,0 +1,33 @@
+{
+  "id": "2025-03-04-iriomote-invasive-frog-detector-journal",
+  "date": "2025-03-04",
+  "added": "2026-12-21",
+  "title": "Invasive frog call AI passed peer review with lower accuracy figures: Kyoto University",
+  "project": "iriomote-invasive-frog-detector",
+  "category": "nature",
+  "regions": [
+    "Japan"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2024-07-29-iriomote-invasive-frog-call-detector-preprint",
+  "who": "Researchers at Kyoto University.",
+  "in_short": "The invasive frog call detector for Iriomote Island was published in a peer-reviewed journal. The final figures are lower than in the preprint, especially for cane toads, but the authors still judge it adequate.",
+  "impact": "On the Biological Invasions paper: precision and recall on wild sounds were 0.972 and 0.906 for the treefrog, and 0.899 and 0.705 for the cane toad, down from 0.987 and 1 in the preprint. Playback nights were identifiable when detection thresholds were adjusted.",
+  "caveats": "Detection failed to pick out playback nights on one night with dense choruses of a native frog. Still tested only on recordings and playback.",
+  "in_detail": "The journal version keeps the BirdNET approach trained on Ishigaki recordings and reports revised evaluation figures. It was received in July 2024 and accepted in February 2025.",
+  "sources": [
+    {
+      "title": "Deep learning-based detector of invasive alien frogs on an island at invasion front (Biological Invasions)",
+      "url": "https://link.springer.com/article/10.1007/s10530-025-03553-0",
+      "kind": "primary"
+    }
+  ]
+}

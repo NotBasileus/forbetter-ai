@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks; then light-month extra pass (Feb and May 2024) and carried-over leads, 2026-12-20",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks; then light-month extra pass (Feb and May 2024) and carried-over leads, 2026-12-20; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2024-cities-1",
@@ -305,6 +305,41 @@
    ],
    "date": "2025-02-18",
    "category": "cities"
+  },
+  {
+   "title": "Using AI in municipal waste management (Alberta Municipalities)",
+   "url": "https://edmonton.taproot.news/news/2024/02/22/how-leduc-uses-ai-to-keep-plastic-out-of-organics-carts",
+   "date": "2024-02-22",
+   "category": "cities",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-02-22-leduc-ai-organics-contamination",
+   "reason": "Alberta Municipalities page (2024-01-30) has no result; the result first appears in Taproot on 2024-02-22. Contamination is a waste/ecosystem outcome halved: moderate; mailers are part of the program, AI central."
+  },
+  {
+   "title": "GPS and AI technology help buses power through traffic (GovTech)",
+   "url": "https://govtech.com/transportation/gps-and-ai-technology-help-buses-power-through-traffic",
+   "date": "2024-10-28",
+   "category": "cities",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-10-28-mbta-lyt-signal-pilot-early-results",
+   "reason": "Also wrote 2024-10-28-trimet-lyt-red-light-waits (vendor CEO figure, not-stated method). The MBTA pilot's later result 2025-01-27-mbta-brighton-ave-signal-priority has empty updates and should point to 2024-10-28-mbta-lyt-signal-pilot-early-results (not edited: not my entry). San Jose 50% figure already covered by on-site San Jose LYT entries."
+  },
+  {
+   "title": "AssetAI road defect detection (Transport for NSW)",
+   "url": "https://www.nsw.gov.au/assetai",
+   "date": "2024-06-24",
+   "category": "cities",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Case study gives only a targeted 10% backlog reduction; projection only, no measured result."
   }
  ]
 }

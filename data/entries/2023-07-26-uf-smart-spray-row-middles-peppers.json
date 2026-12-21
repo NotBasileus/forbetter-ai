@@ -1,0 +1,32 @@
+{
+  "id": "2023-07-26-uf-smart-spray-row-middles-peppers",
+  "date": "2023-07-26",
+  "added": "2026-12-21",
+  "title": "AI sprayer cut herbicide 26% to 42% between pepper beds: UF/IFAS",
+  "project": "uf-ifas-plasticulture-smart-sprayer",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Herbicide volume 26% to 42% below banded spraying",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University of Florida Institute of Food and Agricultural Sciences researchers, in Weed Technology.",
+  "in_short": "In field trials in Florida jalapeno peppers, a University of Florida sprayer that uses AI to spot weeds sprayed herbicide only where weeds were, using less herbicide with the same weed control and yield.",
+  "impact": "On the Weed Technology abstract: the smart sprayer cut herbicide volume by 26% in fall and 42% in spring compared with banded spraying, with no difference in weed density, crop damage or pepper yield. Weed detection precision was 0.92 and 0.89, and spray actuation precision 0.86 and 1.",
+  "caveats": "Two seasons at one research centre, with two herbicides. Researchers ran the trials, not growers.",
+  "in_detail": "Field experiments at the Gulf Coast Research and Education Center in fall 2021 and spring 2022 compared banded and targeted post-emergence diquat and glyphosate in plastic-mulch row middles.",
+  "sources": [
+    {
+      "title": "Evaluation of smart spray technology for postemergence herbicide application in row middles of plasticulture production (Weed Technology)",
+      "url": "https://www.cambridge.org/core/journals/weed-technology/article/abs/evaluation-of-smart-spray-technology-for-postemergence-herbicide-application-in-row-middles-of-plasticulture-production/5A4F9405DAEF3EC2F3B8C23EC21D7F35",
+      "kind": "primary"
+    }
+  ]
+}

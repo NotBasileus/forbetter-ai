@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2024-climate-1",
@@ -262,6 +262,64 @@
     "bf-2024-climate-12"
    ],
    "category": "climate"
+  },
+  {
+   "title": "Nature Communications s41467-024-47754-y (methane)",
+   "url": "https://www.nature.com/articles/s41467-024-47754-y.pdf",
+   "date": "2024-05-14",
+   "category": "climate",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-05-14-sentinel2-methane-vision-transformer",
+   "reason": "An EGU24 abstract (updated 2024-03-08) came earlier but gave no figures, so dated to the paper. 'State of the art' unnamed: minor, like STARCOP."
+  },
+  {
+   "title": "How we're using AI to help cities tackle extreme heat (Google)",
+   "url": "https://blog.google/outreach-initiatives/sustainability/google-ai-research-extreme-heat-resilience/",
+   "date": "2024-09-04",
+   "category": "climate",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-09-04-google-heat-resilience-14-cities",
+   "reason": "Pilot coverage only (14 cities): method none, minor; maturity early since no outcome measured in the pilot."
+  },
+  {
+   "title": "AI tool analyses Melbourne and Brisbane hot spots",
+   "url": "https://architectureanddesign.com.au/news/ai-tool-analyses-melbourne-and-brisbane-hot-spots",
+   "date": "2024-03-08",
+   "category": "climate",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Arup UHeat analysis describes city heat (up to 6C hotter); no benefit or measured tool performance, and no use by the people it is for."
+  },
+  {
+   "title": "Heidelberg Materials adopts Carbon Re AI and ABB Ability for kiln operations (Cambridge Enterprise)",
+   "url": "https://www.enterprise.cam.ac.uk/news/heidelberg-materials-adopts-carbon-res-ai-and-abb-ability-for-improved-kiln-operations/",
+   "date": "2024-10-08",
+   "category": "climate",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2024-10-08-carbon-re-mokra-cement-kiln",
+   "reason": "Same Mokra result already on site"
+  },
+  {
+   "title": "Microsoft Research 1110150",
+   "url": "https://arxiv.org/abs/2407.12447v1",
+   "date": "2024-07-17",
+   "category": "climate",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "AI is a small piece: ML emulators give only the ocean sink; the headline land-sink decline comes from process models and inversions, and emulator skill is not measured."
   }
  ]
 }

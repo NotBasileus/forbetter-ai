@@ -1,0 +1,32 @@
+{
+  "id": "2023-08-28-colonoscopy-cade-21-trial-meta-analysis",
+  "date": "2023-08-28",
+  "added": "2026-12-21",
+  "title": "Colonoscopy AI cut missed adenomas but did not find more advanced ones: 21-trial review",
+  "project": "cade-colonoscopy-rct-meta-analysis",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No gain in advanced adenomas, the outcome closest to cancer",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Researchers from Humanitas University, in Annals of Internal Medicine.",
+  "in_short": "Pooling 21 trials, AI polyp detection during colonoscopy meant fewer precancerous growths were missed and more polyps removed. But it did not find more of the advanced growths most likely to become cancer, and it led to removing more harmless polyps.",
+  "impact": "Per the Annals of Internal Medicine release: across 21 randomized trials with 18,232 participants, computer-aided detection was linked to a 55% relative reduction in the adenoma miss rate. It did not increase detection of advanced adenomas, and it raised removal of non-neoplastic polyps and slightly lengthened inspection time.",
+  "caveats": "The trials mostly involved experienced gastroenterologists; the tools may help less experienced doctors more, as the authors note. An accompanying editorial warns that results in trials may not carry over to routine practice. Cancer rates and deaths were not measured.",
+  "in_detail": "A systematic review and meta-analysis of randomized controlled trials comparing colonoscopy with and without computer-aided detection, pooling detection, miss-rate and polyp-removal outcomes. It was published alongside the CADILLAC trial.",
+  "sources": [
+    {
+      "title": "Two studies demonstrate the benefits and limitations of artificial intelligence in colonoscopy (Annals of Internal Medicine, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/999255",
+      "kind": "primary"
+    }
+  ]
+}

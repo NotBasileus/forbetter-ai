@@ -1,0 +1,6 @@
+{
+  "id": "meteoswiss-polarimetric-nowcasting",
+  "name": "MeteoSwiss polarimetric radar thunderstorm nowcasting",
+  "description": "A deep learning model that nowcasts hail, lightning and heavy rain in Switzerland from the national weather radar network.",
+  "status": "active"
+}

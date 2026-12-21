@@ -1,0 +1,32 @@
+{
+  "id": "2021-10-19-mammography-ai-workflow-meta-analysis",
+  "date": "2021-10-19",
+  "added": "2026-12-21",
+  "title": "Pooled studies found mammography AI matched human readers: Cambridge review",
+  "project": "mammography-ml-workflow-meta-analysis",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Sensitivity 75.4% against 73.0% for readers, difference not significant",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University of Cambridge researchers and colleagues, published in Radiology.",
+  "in_short": "A review pooling past studies found that AI reading screening mammograms on its own spotted cancers about as well as radiologists, and could take many normal scans off their lists, in tests on past exams.",
+  "impact": "On the Radiology abstract (PubMed): across 185,252 cases from three countries, pooled sensitivity was 75.4% for AI against 73.0% for readers, specificity 90.6% against 88.6%, and AUC 0.89 against 0.85. Triage studies said 17% to 91% of normal exams could be handled by adapted screening, missing an estimated 0% to 7% of cancers.",
+  "caveats": "Built on 15 retrospective studies, mostly small in number; the differences were not statistically significant. The authors call for independent prospective testing. Close call: a review of many tools is entered as its own result; matching readers is treated as holding steady.",
+  "in_detail": "A PROSPERO-registered systematic review and bivariate meta-analysis of stand-alone AI for screening detection (8 studies) and triage (7 studies) published 2012 to 2020, quality-assessed with QUADAS-2 and PROBAST and taking the top algorithm per study.",
+  "sources": [
+    {
+      "title": "Machine Learning for Workflow Applications in Screening Mammography: Systematic Review and Meta-Analysis (Radiology, PubMed record)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34665034/",
+      "kind": "primary"
+    }
+  ]
+}

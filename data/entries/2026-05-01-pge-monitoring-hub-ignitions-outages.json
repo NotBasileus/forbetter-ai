@@ -1,0 +1,32 @@
+{
+  "id": "2026-05-01-pge-monitoring-hub-ignitions-outages",
+  "date": "2026-05-01",
+  "added": "2026-12-21",
+  "title": "Monitoring hub using machine learning caught 17 potential ignitions in 2025: PG&E",
+  "project": "pge-continuous-monitoring-center",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Counts of faults caught; no comparison period",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Pacific Gas and Electric Company.",
+  "in_short": "PG&E's grid monitoring centre, which uses machine learning on smart-meter and sensor data, sent crews to fix faults before they started fires or outages. The utility credits it with heading off 17 possible ignitions in a year.",
+  "impact": "On PG&E's May 1, 2026 release, for 2025: 17 potential ignitions intercepted in high fire-risk areas, 12 million minutes of unplanned customer outages avoided, 2,620 hours cut from emergency outage response and about $6 million saved in operating costs.",
+  "caveats": "PG&E's own figures; how intercepted ignitions and avoided outage minutes were counted is not explained. The hub combines staff, sensors and machine learning, and the AI's share is not separated.",
+  "in_detail": "Models scan data from tens of thousands of grid sensors and about 5.5 million smart meters for anomalies, and experts dispatch crews to check flagged equipment. The counts have no control period.",
+  "sources": [
+    {
+      "title": "PG&E unveils first-of-its-kind monitoring hub that helped prevent 17 wildfires and over a thousand outages (PG&E, via Finviz)",
+      "url": "https://finviz.com/news/349866/pge-unveils-first-of-its-kind-monitoring-hub-that-helped-prevent-17-wildfires-and-over-a-thousand-outages",
+      "kind": "primary"
+    }
+  ]
+}

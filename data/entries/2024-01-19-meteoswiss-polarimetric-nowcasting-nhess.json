@@ -1,0 +1,33 @@
+{
+  "id": "2024-01-19-meteoswiss-polarimetric-nowcasting-nhess",
+  "date": "2024-01-19",
+  "added": "2026-12-21",
+  "title": "Extra radar data helped AI storm nowcasts for rain, not hail, in review: MeteoSwiss",
+  "project": "meteoswiss-polarimetric-nowcasting",
+  "category": "weather",
+  "regions": [
+    "Switzerland"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation; gains similar in size to training noise",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "updates": "2023-05-11-meteoswiss-polarimetric-nowcasting-preprint",
+  "who": "Nathalie Rombeek, Jussi Leinonen and Ulrich Hamann, in a EUMETSAT fellowship hosted at MeteoSwiss, the Swiss weather service.",
+  "in_short": "The Swiss study of adding detailed radar data to an AI storm-warning model passed peer review. The final paper confirms gains for heavy rain and lightning, but finds no clear gain for hail.",
+  "impact": "On the Natural Hazards and Earth System Sciences paper: using both polarimetric variables and quality indices improved nowcasts of heavy precipitation and lightning, most for precipitation. No improvement was achieved for the probability of hail.",
+  "caveats": "Tested on past data. The authors note that differences between input sets were of a similar size to differences between repeated training runs, especially for lightning, so the gains should be read with care. The comparison is with the same model on less data.",
+  "in_detail": "Runs with single-polarization radar only were compared with runs adding polarimetric variables, quality indices or both, using training loss, critical success index, precision-recall and Shapley values. Each version was trained three times to test robustness.",
+  "sources": [
+    {
+      "title": "Exploiting radar polarimetry for nowcasting thunderstorm hazards using deep learning (NHESS)",
+      "url": "https://nhess.copernicus.org/articles/24/133/2024/",
+      "kind": "primary"
+    }
+  ]
+}

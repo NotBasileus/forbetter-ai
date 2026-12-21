@@ -1,0 +1,39 @@
+{
+  "id": "2025-11-20-amira-louisiana-matched-comparison",
+  "date": "2025-11-20",
+  "added": "2026-12-21",
+  "title": "AI reading tutor users scored slightly higher in 12 Louisiana districts: Amira",
+  "project": "amira-reading-tutor",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Effects of 0.03 to 0.11 SD against matched non-users",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2022-06-03-amira-brewbaker-reading-proficiency",
+  "who": "Instructure researchers, under contract with Amira Learning, using 2023-24 data from 12 Louisiana school districts.",
+  "in_short": "Across 12 Louisiana districts, children who used an AI reading tutor scored slightly higher on reading tests than similar children who did not. The gains were small, and smallest in the upper grades.",
+  "impact": "On the commissioned report, 39,542 users in grades K to 5 were matched with the same number of non-users. Effect sizes for all users were 0.11 in kindergarten, 0.10 in grade 1, 0.08 in grade 2, 0.05 in grade 3, 0.03 in grade 4 and 0.04 in grade 5, all statistically significant. Heavier users showed larger effects.",
+  "caveats": "Paid for by the maker, so rated self-reported; not randomized, so other differences between users and non-users may remain. The report is dated June 2025 with no day; dated here by Education Week's 20 November 2025 coverage, so it may be earlier. Close call: two grades reach 0.1 SD, the typical figure does not.",
+  "in_detail": "A quasi-experimental matched-comparison study designed for ESSA Level II evidence, using DIBELS for K to 3 and the state LEAP English test for grades 4 and 5, fall or spring 2023 to spring 2024. Amira listens to children read aloud, screens them and assigns practice.",
+  "sources": [
+    {
+      "title": "Amira Learning in Louisiana Public Schools: ESSA Level II Study 2023-24 (Instructure for Amira Learning)",
+      "url": "https://explore.amiralearning.com/hubfs/Amira-Learning-Louisiana-Public-Schools-Research-Study.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "AI tutors are now common in early reading instruction. Do they actually work? (Education Week)",
+      "url": "https://www.edweek.org/technology/ai-tutors-are-now-common-in-early-reading-instruction-do-they-actually-work/2025/11",
+      "kind": "independent"
+    }
+  ]
+}

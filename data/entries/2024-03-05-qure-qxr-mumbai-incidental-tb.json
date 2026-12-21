@@ -1,0 +1,34 @@
+{
+  "id": "2024-03-05-qure-qxr-mumbai-incidental-tb",
+  "date": "2024-03-05",
+  "added": "2026-12-21",
+  "title": "AI X-ray screening found a third of TB cases in non-TB patients: Mumbai hospitals",
+  "project": "qure-qxr-mumbai-tb",
+  "category": "health",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "company",
+    "nonprofit",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "TB notifications up 12% on previous years",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Qure.ai, India Health Fund and the Municipal Corporation of Greater Mumbai.",
+  "in_short": "Mumbai's municipal hospitals used AI to read chest X-rays taken for any reason and flag likely tuberculosis. About a third of confirmed cases came from patients seen for other problems, and TB notifications rose on earlier years.",
+  "impact": "On Business Standard's report: over 100,000 people were screened across seven municipal hospitals. In a sample of over 1,000 patients at four hospitals, 141 had confirmed TB, of whom 50 (35%) came through non-TB routes such as orthopaedics or pre-surgery X-rays. About 26% of people flagged by the AI were confirmed. Peripheral hospitals saw a 12% rise in TB notifications on previous years, Qure.ai said.",
+  "caveats": "Figures come from Qure.ai and India Health Fund, repeated by the newspaper; no independent check. The period and baseline for the 12% rise are not given, and other changes in TB programmes may contribute. The result may have been reported earlier.",
+  "in_detail": "qXR reads chest X-rays at peripheral municipal hospitals and a mobile van, flagging presumptive TB for confirmatory testing, including X-rays ordered for unrelated care. The reported figures are counts of confirmed cases by referral pathway and a before-after change in notifications.",
+  "sources": [
+    {
+      "title": "Artificial intelligence game changer in tracking cases of tuberculosis (Business Standard)",
+      "url": "https://www.business-standard.com/india-news/ai-based-tool-boosting-incidental-tuberculosis-findings-in-india-124030300292_1.html",
+      "kind": "independent"
+    }
+  ]
+}

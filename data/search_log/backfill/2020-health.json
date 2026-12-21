@@ -1,7 +1,7 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks; then 2020-01-01 to 2020-03-31 (Q1 2020), at least three searches per category plus lead rechecks; then light-month extra pass (Jan and Apr 2020; Feb, Mar, Aug and Oct 2021), 2026-12-20",
+ "window": "2020-10-01 to 2020-12-31 (Q4 2020), at least three searches per category plus lead rechecks; then 2020-07-01 to 2020-09-30 (Q3 2020), at least three searches per category plus lead rechecks; then 2020-04-01 to 2020-06-30 (Q2 2020), at least three searches per category plus lead rechecks; then 2020-01-01 to 2020-03-31 (Q1 2020), at least three searches per category plus lead rechecks; then light-month extra pass (Jan and Apr 2020; Feb, Mar, Aug and Oct 2021), 2026-12-20; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2020-health-1",
@@ -480,6 +480,54 @@
     "bf-2020-health-31"
    ],
    "category": "health"
+  },
+  {
+   "title": "Can AI accurately detect TB from chest X-rays? An evaluation of five AI products for TB screening and triaging (arXiv 2006.05509)",
+   "url": "https://arxiv.org/pdf/2006.05509",
+   "date": "2020-06-09",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2020-06-09-stop-tb-five-xray-ai-dhaka-preprint",
+   "reason": "Also wrote journal version 2021-08-26-stop-tb-five-xray-ai-lancet-dh (dated by AuntMinnie coverage; journal page not opened; CAD4TB now also met the WHO target)"
+  },
+  {
+   "title": "Machine learning for early detection of sepsis: an internal and temporal validation study (JAMIA Open, Duke)",
+   "url": "https://scholars.duke.edu/publication/1436601",
+   "date": "2020-04-11",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2020-04-11-duke-sepsis-deep-learning-validation",
+   "reason": "Online date from Crossref; C-statistic 0.88 vs 0.756 for SIRS treated as a health research result, moderate"
+  },
+  {
+   "title": "Deep learning CT system for COVID-19 deployed in 16 hospitals in China (medRxiv preprint)",
+   "url": "https://medrxiv.org/content/10.1101/2020.03.19.20039354v1.full",
+   "date": "2020-03-23",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2020-03-23-covid-ct-ai-16-hospitals",
+   "reason": "posted 23 March 2020; no comparison with radiologists, minor"
+  },
+  {
+   "title": "Google dermatology AI peer-reviewed in Nature Medicine (May 2020)",
+   "url": "https://www.nature.com/articles/s41591-020-0842-3",
+   "date": "2020-05-18",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2020-05-18-google-dermatology-nature-medicine",
+   "reason": "Peer-review confirmation; figures differ from the 2019 blog and are given as published"
   }
  ]
 }

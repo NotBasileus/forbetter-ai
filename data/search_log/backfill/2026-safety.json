@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28",
+ "window": "2026-01-01 to 2026-10-27, in nine windows (2026-09-28 to 10-27, 08-28 to 09-27, 08-01 to 08-27, July, June, May, April, March, then January to February); backfill of the weeks before the earlier sweeps, which start 2026-10-28; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2026-safety-1",
@@ -364,6 +364,50 @@
    "outcome": "entry",
    "entry_id": "2026-02-04-highway-7-ai-camera-crashes",
    "category": "safety"
+  },
+  {
+   "title": "AI traffic cameras deployed in Sussex to detect dangerous driving (OECD AI incidents; BBC, The Argus)",
+   "url": "https://www.sussex.police.uk/news/sussex/news/news/video-ai-cameras-detect-more-than-2000-offences/",
+   "date": "2026-06-03",
+   "category": "safety",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-06-03-sussex-ai-cameras-2294-offences"
+  },
+  {
+   "title": "AI wildfire detection cameras (Fast Company)",
+   "url": "https://www.fastcompany.com/91536312/ai-wildfire-detection-cameras",
+   "date": "2026-05-04",
+   "category": "safety",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Fast Company carries the AP article already on site (2026-05-04-aps-ai-wildfire-cameras-arizona); Pano detection count of 725 is a company use figure, not a material new result for a project on site."
+  },
+  {
+   "title": "How AI helps spot wildfires before 911 calls (Axios Portland)",
+   "url": "https://www.axios.com/local/portland/2026/06/08/ai-wildfire-detection-cameras-satellites-west",
+   "date": "2026-06-08",
+   "category": "safety",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Re-reports others: 900+ California ignitions figure is from WBUR and ALERTCalifornia shares are on site; no Oregon or Washington figure."
+  },
+  {
+   "title": "AI for road infrastructure safety management (ITF-OECD)",
+   "url": "https://www.itf-oecd.org/sites/default/files/docs/artificial-intelligence-road-infrastructure-safety-management.pdf",
+   "date": "",
+   "category": "safety",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "no measured AI result: ITF-OECD roundtable report lists AI road-safety deployments with only use counts or none; no crash, accuracy or cost figure for any AI tool"
   }
  ]
 }

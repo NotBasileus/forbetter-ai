@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2024-public-services-1",
@@ -367,6 +367,88 @@
     "bf-2024-public-services-10"
    ],
    "category": "public-services"
+  },
+  {
+   "title": "Cochrane Evidence Summit 2024: can a generative AI chatbot answer citizens' questions",
+   "url": "https://abstracts.cochrane.org/2024-prague-global-evidence-summit/can-generative-ai-chatbot-answer-citizens-questions-behalf",
+   "date": "2024-09-10",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-09-10-japan-municipal-daycare-chatbot",
+   "reason": "Abstract undated; dated to summit start Sept 10, 2024"
+  },
+  {
+   "title": "Allegheny County evaluation findings on predictive risk models in child welfare",
+   "url": "https://analytics.alleghenycounty.us/2024/05/31/predictive-risk-models-in-child-welfare/",
+   "date": "2024-05-31",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-05-31-allegheny-afst-racial-disparities",
+   "reason": "Also wrote 2026-07-10-allegheny-afst-disparities-jpam (peer review). Self-reported: county operator plus developer co-author; underlying working paper not opened (may be earlier, presented at AEA 2024). Moderate as lower reading"
+  },
+  {
+   "title": "US Treasury machine learning check fraud recovery, fiscal 2024 (NBC News; page blocked)",
+   "url": "https://www.nbcnews.com/business/consumer/how-ai-artificial-intelligence-fights-taxpayer-fraud-treasury-dept-rcna175916",
+   "date": "2024-10-17",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2024-10-17-us-treasury-ai-fraud-recovery",
+   "reason": "Same fiscal 2024 Treasury announcement already on site."
+  },
+  {
+   "title": "New records detail how AI helps government make quick, accurate decisions (GOV.UK)",
+   "url": "https://www.gov.uk/government/news/new-records-detail-how-ai-helps-government-make-quick-accurate-decisions-to-boost-trade-speed-up-responses-and-more",
+   "date": "2024-12-17",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Announcement of transparency records; no reported result on the page."
+  },
+  {
+   "title": "Results from the first field study of AI for legal aid (LSC)",
+   "url": "https://digitalcommons.lmu.edu/llr/vol57/iss4/2",
+   "date": "2024-06-11",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-06-11-legal-aid-genai-field-study",
+   "reason": "SSRN draft would not open; dated by LSC page, earlier SSRN date noted in caveats. Self-reported productivity of users, method none."
+  },
+  {
+   "title": "Gen AI shows promise and peril for pro se litigants (Law360)",
+   "url": "https://law.stanford.edu/press/gen-ai-shows-promise-and-peril-for-pro-se-litigants/",
+   "date": "2024-05-03",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Commentary piece (opinion); Stanford Law copy of the Law360 article holds no measured result."
+  },
+  {
+   "title": "Machine learning helps flag issues with police forces sooner (GOV.UK case study)",
+   "url": "https://www.gov.uk/government/case-studies/machine-learning-helps-flag-issues-with-police-forces-sooner",
+   "date": "2024-04-22",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-04-22-hmicfrs-peel-grade-predictor",
+   "reason": "proof of concept on past grades, method none, minor"
   }
  ]
 }

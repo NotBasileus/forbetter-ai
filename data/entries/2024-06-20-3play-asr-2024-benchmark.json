@@ -1,0 +1,32 @@
+{
+  "id": "2024-06-20-3play-asr-2024-benchmark",
+  "date": "2024-06-20",
+  "added": "2026-12-21",
+  "title": "Best speech recognition engine made about 7 errors per 100 words: 3Play Media",
+  "project": "3play-asr-benchmark",
+  "category": "accessibility",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No comparison with human captioning or earlier year",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "3Play Media, a captioning company, testing ten commercial speech recognition engines.",
+  "in_short": "A captioning company tested ten automatic speech recognition engines on the same 158 hours of video. The most accurate got about 7 words in 100 wrong, which is still short of the accuracy captioning standards ask for.",
+  "impact": "On the 2024 State of ASR report: across 700 video files, 158 hours and 1.3 million words, word error rates were 7.47% for AssemblyAI, 8.15% for Speechmatics, 9.4% for Whisper Large V2 and 9.46% for Microsoft. The newer Whisper Large V3 scored 19.3%, worse than V2.",
+  "caveats": "Run by a company that sells human-reviewed captioning, so it has an interest in showing machine limits; it does not build or run the engines tested. The report gives no average across engines and no comparison with the previous year's error rates or with human transcription.",
+  "in_detail": "The annual benchmark scores engines on the same video dataset drawn from several industries, reporting word error rate by engine and by content type. 3Play says its own captioning needs 99% accuracy.",
+  "sources": [
+    {
+      "title": "The 2024 State of Automatic Speech Recognition Report (3Play Media)",
+      "url": "https://go.3playmedia.com/hubfs/WP%20PDFs/The%202024%20State%20of%20Automatic%20Speech%20Recognition%20Report_Final_Remediated-1.pdf",
+      "kind": "primary"
+    }
+  ]
+}

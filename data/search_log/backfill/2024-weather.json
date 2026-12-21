@@ -1,7 +1,7 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2024-10-01 to 2024-12-31 (Q4 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-07-01 to 2024-09-30 (Q3 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-04-01 to 2024-06-30 (Q2 2024), at least three searches per category across the quarter plus lead rechecks; then 2024-01-01 to 2024-03-31 (Q1 2024), at least three searches per category across the quarter plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2024-weather-1",
@@ -296,6 +296,114 @@
     "bf-2024-weather-12"
    ],
    "category": "weather"
+  },
+  {
+   "title": "Evaluation of tropical cyclone track and intensity forecasts from AI weather prediction models (DeMaria et al.)",
+   "url": "https://www.arxiv.org/abs/2409.06735",
+   "date": "2024-09-08",
+   "category": "weather",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-09-08-cira-ai-weather-cyclone-evaluation",
+   "reason": "Mixed like the INRIA/AXA cyclone test. Journal version (AIES vol 4 issue 4, 2025) exists but only the year could be confirmed, so it was not added as a separate entry yet."
+  },
+  {
+   "title": "AI accurately forecasts extreme weather up to 23 days ahead (NVIDIA blog)",
+   "url": "https://arxiv.org/abs/2406.05019",
+   "date": "2024-06-07",
+   "category": "weather",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-06-07-graphcast-heatwave-predictability-preprint",
+   "reason": "Also wrote 2024-10-03-graphcast-heatwave-predictability-grl (peer review). Hindsight sensitivity study, not a usable forecast gain: minor."
+  },
+  {
+   "title": "arXiv 2404.17652",
+   "url": "https://arxiv.org/abs/2404.17652",
+   "date": "2024-04-26",
+   "category": "weather",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-04-26-ml-weather-models-extremes-preprint",
+   "reason": "Also wrote 2024-12-03-ml-weather-models-extremes-aies (journal; dated to DOI registration). Mixed across three events; no figures in abstract so minor."
+  },
+  {
+   "title": "EGUsphere preprint egusphere-2023-2621",
+   "url": "https://egusphere.copernicus.org/preprints/2024/egusphere-2023-2621/",
+   "date": "2024-01-31",
+   "category": "weather",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-01-31-garonne-ml-flood-forecast-preprint",
+   "reason": "Two of three models beat the operational method, one did worse: mixed, minor. No journal version found."
+  },
+  {
+   "title": "Four-hour thunderstorm nowcasting using a deep diffusion model of satellite data (arXiv)",
+   "url": "https://arxiv.org/abs/2404.10512",
+   "date": "2024-04-16",
+   "category": "weather",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-04-16-ddms-satellite-thunderstorm-nowcasting",
+   "reason": "Baselines are research methods, not operational forecasts: no usable comparison with what forecasters had, minor."
+  },
+  {
+   "title": "Comparing skill of historical rainfall data based monsoon prediction in India with NWP forecasts (arXiv)",
+   "url": "https://arxiv.org/abs/2402.07851",
+   "date": "2024-02-12",
+   "category": "weather",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-02-12-india-autoformer-monsoon-rainfall",
+   "reason": "Error ratio vs HRES ~1.22 = at least a tenth better on a safety/livelihood forecast: moderate. Author affiliations not on the abs page; org_types university is a best reading."
+  },
+  {
+   "title": "How we are helping partners with improved and expanded AI-based flood forecasting (Google)",
+   "url": "https://blog.google/technology/ai/expanding-flood-forecasting-coverage-helping-partners/",
+   "date": "2024-11-11",
+   "category": "weather",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-11-11-flood-hub-100-countries-700-million",
+   "reason": "Expansion plus self-reported lead-time gain (5 to 7 days at equal accuracy): minor, like the 80-country entry."
+  },
+  {
+   "title": "AI-driven weather forecasts enable anticipated attribution of extreme events (arXiv)",
+   "url": "https://arxiv.org/pdf/2408.16433",
+   "date": "2024-08-29",
+   "category": "weather",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-08-29-ai-forecast-extreme-event-attribution",
+   "reason": "method demonstration on three past events; no comparison, so minor, method none"
+  },
+  {
+   "title": "NHESS 24-133-2024",
+   "url": "https://nhess.copernicus.org/articles/24/133/2024/",
+   "date": "2024-01-19",
+   "category": "weather",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2024-01-19-meteoswiss-polarimetric-nowcasting-nhess",
+   "reason": "journal version of the EGUsphere preprint; no gain for hail, so mixed"
   }
  ]
 }

@@ -1,0 +1,33 @@
+{
+  "id": "2025-12-17-tampa-general-aimee-call-centre",
+  "date": "2025-12-17",
+  "added": "2026-12-21",
+  "title": "AI voice agent cut call wait times by more than half: Tampa General Hospital",
+  "project": "tampa-general-aimee-voice-agent",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Wait cut 58%; efficiency gain under threefold",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Tampa General Hospital with Hyro.",
+  "in_short": "Tampa General Hospital put an AI voice agent at the front of its scheduling phone lines. Waits and hang-ups fell sharply, and staff booked more appointments a day.",
+  "impact": "On Healthcare IT News's report of the hospital's figures: since phased deployment began on September 24, ambulatory queue abandonment fell 56% and specialty queues improved 35%. Average waits fell 58% in ambulatory scheduling queues and 29% for specialty clinics. Daily appointments scheduled rose 17%.",
+  "caveats": "The hospital's own before-and-after figures over a few months, with no comparison group; chance and seasonal changes could explain part of it. Shorter waits reached patients; whether care improved was not measured.",
+  "in_detail": "The agent authenticates callers, retrieves data and completes routine transactions, routing complex calls to staff in the hospital's experience centre.",
+  "sources": [
+    {
+      "title": "In Tampa General's call center, AI drives ROI (Healthcare IT News)",
+      "url": "https://www.healthcareitnews.com/news/tampa-generals-call-center-ai-drives-roi",
+      "kind": "independent"
+    }
+  ]
+}

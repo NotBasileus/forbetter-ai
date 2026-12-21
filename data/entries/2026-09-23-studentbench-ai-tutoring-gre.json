@@ -1,0 +1,32 @@
+{
+  "id": "2026-09-23-studentbench-ai-tutoring-gre",
+  "date": "2026-09-23",
+  "added": "2026-12-21",
+  "title": "AI tutors matched human tutors on GRE learning at far lower cost: StudentBench",
+  "project": "studentbench",
+  "category": "education",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Same learning gains at about 918 times lower cost",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The StudentBench team, led by Curtis Northcutt and Jonas Mueller.",
+  "in_short": "In tests with over 2,000 people practising GRE questions, AI tutoring produced learning gains statistically equivalent to expert human tutoring. The best AI tutor did so at a tiny fraction of the cost.",
+  "impact": "On the arXiv preprint: across 2,383 participants given AI tutoring, human tutoring or none, AI tutoring was statistically equivalent to expert human tutoring for GRE gains (p = .015). One AI tutor matched human gains (p = .044) at 0.0052 dollars per percentage point gained, against 4.81 dollars for a human tutor. In five of seven GRE areas the best AI tutor beat the human tutor on average.",
+  "caveats": "Short online sessions on GRE questions, not school or long-term learning. Run and reported by the platform's builders in a preprint. The abstract does not say how participants were assigned. The cost comparison is per point gained.",
+  "in_detail": "StudentBench collected over 175,000 student-AI messages and compared several large language models as tutors with expert humans. A second study had expert tutors judge AI lesson plans and practice problems in 2,028 pairwise comparisons. Faster AI replies were linked to more practice and larger gains in quantitative sessions.",
+  "sources": [
+    {
+      "title": "StudentBench: AI and human tutoring yield equivalent GRE learning gains (arXiv)",
+      "url": "https://arxiv.org/abs/2609.28470v1",
+      "kind": "primary"
+    }
+  ]
+}

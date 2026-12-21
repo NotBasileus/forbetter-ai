@@ -1,0 +1,33 @@
+{
+  "id": "2025-11-25-hernando-county-ai-permit-feedback",
+  "date": "2025-11-25",
+  "added": "2026-12-21",
+  "title": "AI permit review cut applicant feedback from 30 days to 2, county says: Hernando County",
+  "project": "hernando-county-swiftgov-permits",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Feedback time cut from 30 days to 2; efficiency only",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Hernando County, Florida, using SwiftGov's AI review software.",
+  "in_short": "A Florida county using AI to review building and zoning applications says applicants now hear back in about two days instead of a month.",
+  "impact": "On HousingWire's report: feedback to applicants averaged 2 days after the county adopted the tool, down from 30 days before. A county spokesperson confirmed zoning review times fell significantly, in some cases by several weeks.",
+  "caveats": "Figures from the county and vendor as reported by a trade outlet, with no published data, case counts or period. Faster feedback is not the same as faster approvals or more homes built, which were not measured. Other process changes may have contributed.",
+  "in_detail": "The software checks submitted applications against local codes and returns comments to applicants. The comparison is the county's own average before and after adoption, with no comparison jurisdiction.",
+  "sources": [
+    {
+      "title": "Local governments turn to AI to streamline housing development (HousingWire)",
+      "url": "https://www.housingwire.com/articles/local-governments-turn-to-ai-to-streamline-housing-development/",
+      "kind": "independent"
+    }
+  ]
+}

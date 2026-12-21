@@ -1,0 +1,32 @@
+{
+  "id": "2026-08-24-mobilio-blind-navigation-trial",
+  "date": "2026-08-24",
+  "added": "2026-12-21",
+  "title": "Navigation app cut obstacle collisions 41% for blind walkers in tests: Harvard Mobilio",
+  "project": "harvard-mobilio-navigation",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Route 13% faster; collisions 41% lower, the lower reading taken",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Harvard's John A. Paulson School of Engineering and Applied Sciences, in Nature Biomedical Engineering.",
+  "in_short": "Harvard researchers built a phone app that guides people who are blind or have low vision with directional beeps. In tests with 14 volunteers, it cut bumps into obstacles and sped up an outdoor route compared with Google Maps.",
+  "impact": "On Harvard's report of the paper: 14 volunteers from the Carroll Center for the Blind walked an outdoor route and an indoor obstacle course with a cane plus Google Maps, and with a cane plus Mobilio. With Mobilio they finished the outdoor route about 13% faster and had about 41% fewer contacts with obstacles. Reliability in reaching the destination was comparable to a human guide.",
+  "caveats": "Fourteen participants on set courses, run by the app's developers, who are pursuing commercialisation. The app is not yet available to download. Rated minor because the speed gain, an efficiency outcome, is small; the 41% fewer collisions alone would rate higher.",
+  "in_detail": "Mobilio runs on the phone, using camera, GPS, motion sensors and LiDAR where present, with a segmentation model trained on pedestrian-view images to find walkable paths. Directional beeps are tuned to each user by human-in-the-loop optimisation. The design followed a survey of more than 100 blind and low-vision people.",
+  "sources": [
+    {
+      "title": "A Smartphone Navigation App for People with Blindness and Low Vision (Harvard SEAS)",
+      "url": "https://seas.harvard.edu/news/smartphone-navigation-app-people-blindness-and-low-vision",
+      "kind": "primary"
+    }
+  ]
+}

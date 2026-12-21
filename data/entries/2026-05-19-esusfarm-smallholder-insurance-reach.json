@@ -1,0 +1,33 @@
+{
+  "id": "2026-05-19-esusfarm-smallholder-insurance-reach",
+  "date": "2026-05-19",
+  "added": "2026-12-21",
+  "title": "AI crop-risk platform reaches 380,000 smallholder farmers: eSusFarm",
+  "project": "esusfarm-ai-insurance",
+  "category": "food-water",
+  "regions": [
+    "Southern Africa",
+    "East Africa"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use counts only; no benefit measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "eSusFarm, an African agri-fintech company, running on Microsoft Azure.",
+  "in_short": "A platform that uses AI to judge crop and weather risk offers smallholder farmers insurance that pays out automatically after bad weather. It has reached hundreds of thousands of farmers, but no gain for them has been measured.",
+  "impact": "Per Microsoft's feature story: eSusFarm has engaged over 380,000 smallholder farmers and has more than 20,000 insurance and advisory users in parts of Southern and East Africa.",
+  "caveats": "Counts show use, not benefit: no payout totals, recovery after shocks, credit access or income were measured. Figures come from the company and Microsoft, which supplies its cloud and ran accelerator programs it joined. The aim of one million households is a target.",
+  "in_detail": "Farmers register through USSD on basic phones. AI models combine satellite imagery, weather data and historical climate patterns to assess crop and yield risk for parametric insurance, which pays out by mobile money when preset weather thresholds are crossed.",
+  "sources": [
+    {
+      "title": "Rewriting smallholder finance: How AI is changing the game (Microsoft Source EMEA)",
+      "url": "https://news.microsoft.com/source/emea/features/ai-smallholder-farmer-finance-esusfarm/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2024-02-21-diii-d-rl-tearing-avoidance",
+  "date": "2024-02-21",
+  "added": "2026-12-21",
+  "title": "AI controller kept a fusion plasma clear of a disruptive instability: DIII-D",
+  "project": "diii-d-rl-tearing-avoidance",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "One AI-controlled run against reference runs; no sized comparison",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Princeton University and the Princeton Plasma Physics Laboratory, at the DIII-D National Fusion Facility, published in Nature.",
+  "in_short": "In experiments on a real fusion reactor, an AI controller adjusted heating power and plasma shape to keep a common instability from forming. A comparable run under traditional control developed the instability and ended in a disruption.",
+  "impact": "On the Nature paper: in AI-controlled discharge 193280 the predicted tearing likelihood stayed below the set threshold to the end. Reference discharge 193273, under traditional feedback control, developed a large tearing instability at 2.6 seconds and disrupted at 3.1 seconds. The Princeton release says the model forecasts instabilities up to 300 milliseconds ahead.",
+  "caveats": "A proof-of-concept on a research tokamak, with few experimental runs; the authors say more experiments and tuning are needed. The 300 milliseconds is a best case. Not yet shown on a power-producing reactor.",
+  "in_detail": "The reinforcement learning controller was trained in a learned dynamic model that predicts tearing likelihood from multiple diagnostics. It ran in DIII-D's plasma control system at low safety factor and low torque, similar to ITER's baseline scenario, controlling beam power and triangularity.",
+  "sources": [
+    {
+      "title": "Avoiding fusion plasma tearing instability with deep reinforcement learning (Nature)",
+      "url": "https://www.nature.com/articles/s41586-024-07024-9",
+      "kind": "primary"
+    },
+    {
+      "title": "Engineers use AI to wrangle fusion power for the grid (Princeton)",
+      "url": "https://mae.princeton.edu/about-mae/news/engineers-use-ai-wrangle-fusion-power-grid",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-26-matinvent-nature-machine-intelligence",
+  "date": "2026-11-26",
+  "added": "2026-12-21",
+  "title": "AI crystal design method passes peer review in Nature Machine Intelligence: MatInvent",
+  "project": "matinvent",
+  "category": "science",
+  "regions": [
+    "Switzerland"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2025-11-05-matinvent-crystal-design-preprint",
+  "who": "EPFL, in Nature Machine Intelligence.",
+  "in_short": "EPFL's reinforcement-learning method for AI crystal design, first posted as a preprint in 2025, was published after peer review with the same conclusion: similar or better results with far fewer costly simulations.",
+  "impact": "On the paper published November 26, 2026: the method reached single property targets within about 1,000 evaluations and gave about twice the share of stable, unique and novel structures of MatterGen's conditional generation, using 1,600 DFT calculations for 100 rounds.",
+  "caveats": "Still computer results only, with no lab synthesis. News reports of nearly four times more promising designs could not be confirmed on the paper and are left out.",
+  "in_detail": "Peer-reviewed version of the arXiv preprint, adding multi-objective designs such as high-dielectric materials and magnets with low supply-chain risk.",
+  "sources": [
+    {
+      "title": "Accelerating inverse materials design using generative diffusion models with reinforcement learning (Nature Machine Intelligence)",
+      "url": "https://www.nature.com/articles/s42256-026-01334-5",
+      "kind": "primary"
+    }
+  ]
+}

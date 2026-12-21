@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-09-irc-sightline-mpox-screening",
+  "date": "2026-11-09",
+  "added": "2026-12-21",
+  "title": "Phone app screened mpox lesions with 95% accuracy in early field tests: IRC Sightline",
+  "project": "irc-sightline-mpox",
+  "category": "health",
+  "regions": [
+    "Democratic Republic of the Congo",
+    "Burundi"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Accuracy figure with no sample or comparison",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The International Rescue Committee.",
+  "in_short": "Health workers photograph skin lesions and an offline phone app checks them for mpox. The aid group behind it reports high accuracy in its first field tests.",
+  "impact": "On the IRC's November 9, 2026 article: initial field testing of Sightline showed 95% accuracy. The app was built from over 50,000 open-source images refined with local data.",
+  "caveats": "The IRC's own figure with no sample size, comparison, test sites or dates given; how accuracy was measured is not stated. Plans for more diseases and countries are projections.",
+  "in_detail": "An image classifier runs on older smartphones without a connection so health workers can screen suspected mpox cases in the field. No sensitivity, specificity or reference standard is reported.",
+  "sources": [
+    {
+      "title": "How the IRC is using AI to reach more people in crisis (International Rescue Committee)",
+      "url": "https://www.rescue.org/article/how-irc-using-ai-reach-more-people-crisis",
+      "kind": "primary"
+    }
+  ]
+}

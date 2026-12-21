@@ -1,0 +1,6 @@
+{
+  "id": "gdz-outage-duration-ml",
+  "name": "GDZ power outage duration prediction",
+  "description": "A machine learning model built with the Turkish distributor Gdz Electricity Distribution to predict how long power outages will last.",
+  "status": "active"
+}

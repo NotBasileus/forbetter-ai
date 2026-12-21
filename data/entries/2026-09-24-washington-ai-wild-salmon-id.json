@@ -1,0 +1,32 @@
+{
+  "id": "2026-09-24-washington-ai-wild-salmon-id",
+  "date": "2026-09-24",
+  "added": "2026-12-21",
+  "title": "Computer vision identifies wild salmon with 91% accuracy: Washington State",
+  "project": "washington-wild-salmon-vision",
+  "category": "nature",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Accuracy figure with no comparison",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The State of Washington, reported in the Digital States Survey.",
+  "in_short": "Washington uses computer vision to pick out wild salmon, which helps protect threatened runs. The state reports high accuracy.",
+  "impact": "On Government Technology's Digital States 2026 report: AI and computer vision identified wild salmon with 91% accuracy.",
+  "caveats": "The state's own figure; how accuracy was tested, on how many fish, and against what method are not stated.",
+  "in_detail": "An image model distinguishes wild from other salmon; no comparison with manual identification is given.",
+  "sources": [
+    {
+      "title": "Digital States Survey 2026 (Government Technology)",
+      "url": "https://www.govtech.com/digitalstates2026",
+      "kind": "independent"
+    }
+  ]
+}

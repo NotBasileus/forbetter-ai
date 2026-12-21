@@ -1,0 +1,33 @@
+{
+  "id": "2023-05-01-epri-ml-solar-irradiance-forecast",
+  "date": "2023-05-01",
+  "added": "2026-12-21",
+  "title": "Machine learning sunlight forecasts beat persistence in early tests: EPRI for California",
+  "project": "epri-california-solar-forecasting",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "nonprofit",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Preliminary results on a small dataset; gap not sized",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The Electric Power Research Institute, Sonoma Technology and UL, for the California Energy Commission.",
+  "in_short": "In preliminary tests at one California site, machine learning models forecast cloud cover and sunlight for solar power more accurately than assuming current conditions would continue.",
+  "impact": "On the California Energy Commission report CEC-500-2023-025 (May 2023): random forest and XGBoost models for cloudiness and solar irradiance at Fremont reached forecast accuracy above 95%, compared with a persistence model; XGBoost did slightly better.",
+  "caveats": "The researchers call the machine learning work preliminary, on a small dataset of 7,358 records from one site; the size of the gain over persistence is in a table that was not read. Dated to the 1st of the report month.",
+  "in_detail": "Tree-based models were trained on local weather data and compared with a persistence forecast, alongside physics-based WRF model improvements from data assimilation that are not credited here.",
+  "sources": [
+    {
+      "title": "Development, implementation, and integration of a holistic solar forecasting system for California (CEC-500-2023-025)",
+      "url": "https://www.energy.ca.gov/sites/default/files/2023-05/CEC-500-2023-025.pdf",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2019-08-08-penn-sepsis-alert-outcomes",
+  "date": "2019-08-08",
+  "added": "2026-12-21",
+  "title": "AI sepsis alert changed some tests but not deaths or ICU transfers: Penn",
+  "project": "penn-sepsis-early-warning",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "No significant change in mortality against a silent period",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "setback",
+  "updates": "2018-10-19-penn-sepsis-alert-shut-off",
+  "who": "Penn Medicine researchers, published in Critical Care Medicine.",
+  "in_short": "A peer-reviewed study of Penn's ward sepsis alert found it caught only a quarter of cases. It slightly increased some tests and fluids but did not reduce deaths or ICU transfers.",
+  "impact": "On the Critical Care Medicine abstract (Europe PMC): the alert had 26% sensitivity, 98% specificity and a 29% positive predictive value. Comparing a silent period (22,280 patients) with alerts (32,184), lactate testing and IV fluids rose slightly; mortality, discharge disposition and ICU transfer did not change significantly.",
+  "caveats": "A pre-post comparison in one hospital system. Dated to the day Europe PMC indexed it, ahead of the November 2019 print issue; it may have appeared online a little earlier. Time to ICU transfer fell, a secondary measure.",
+  "in_detail": "A random-forest classifier derived on 162,212 non-ICU admissions (2011 to 2014) and validated on 10,448 (late 2015) was run silently, then with alerts to clinical teams, from January 2016 to February 2017.",
+  "sources": [
+    {
+      "title": "A Machine Learning Algorithm to Predict Severe Sepsis and Septic Shock: Development, Implementation, and Impact on Clinical Practice (Critical Care Medicine, DOI)",
+      "url": "https://doi.org/10.1097/CCM.0000000000003891",
+      "kind": "primary"
+    }
+  ]
+}

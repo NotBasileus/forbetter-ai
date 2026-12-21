@@ -1,0 +1,6 @@
+{
+  "id": "cornell-traffic-pm25-ml",
+  "name": "Cornell traffic PM2.5 machine learning models",
+  "description": "Machine learning models from Cornell that estimate street-level fine particle pollution from traffic, weather and terrain data.",
+  "status": "active"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-12-alpoge-claude-41-lean-proofs",
+  "date": "2026-12-12",
+  "added": "2026-12-21",
+  "title": "Mathematician and Claude release Lean proofs of 41 conjectures, abc included: Alpöge",
+  "project": "alpoge-anonymous-claude-proofs",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Claimed proofs of long-open problems; formal checks pass, statement match open",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Levent Alpöge of Anthropic with an anonymous researcher and an internal version of Claude, with checks by MIT mathematician Andrew Sutherland.",
+  "in_short": "Proofs of 41 long-open number theory statements, including the abc conjecture, were released as computer-checkable code made with Claude. An outside mathematician's checks all passed, but experts have not yet confirmed the statements say what was intended.",
+  "impact": "On Sutherland's MIT check page: 14 proof archives were received on December 12, 2026 and checked from December 12 to 16. In the final run every proof file passed eight checks (448 in all), all 50 whole-library replays passed, and every result rests only on Lean's three standard axioms. Some independent checkers had stopped on parts of the release as received; after 12 edits that changed no statements, all checks passed.",
+  "caveats": "The checks show the code is a valid proof of the formal statements; the page says they do not settle whether those statements match the intended mathematics. No person has yet reviewed the arguments, and no journal has. The statements were posted on December 7, before the proofs.",
+  "in_detail": "The statements cover the abc inequality, Vojta's conjecture, effective Mordell and Faltings results, Szpiro's conjecture, Zilber-Pink and others, stated in Lean. Sutherland replayed the proofs with Lean's standard and paranoid kernels and several independently written checkers, and published logs so others can repeat the checks. Sixty further standalone theorems also passed.",
+  "sources": [
+    {
+      "title": "Verification of the Alpöge-Anonymous-Claude Lean proofs (Andrew Sutherland, MIT)",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+      "kind": "independent"
+    },
+    {
+      "title": "Sutherland reports Lean proofs for 41 Alpöge-Claude statements (Magica)",
+      "url": "https://magica.com/news/sutherland-independent-lean-checks-alpoge-anonymous-claude-statements",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2025-06-27-givedirectly-kogi-flood-early-cash",
+  "date": "2025-06-27",
+  "added": "2026-12-21",
+  "title": "Flood forecasts let a charity pay 3,250 Nigerians before floods peaked: GiveDirectly",
+  "project": "givedirectly-flood-anticipatory-cash",
+  "category": "public-services",
+  "regions": [
+    "Nigeria"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Recipients' income roughly doubled; lower of outcomes reported",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "GiveDirectly with Google's Flood Hub forecasts and JBA Global Resilience.",
+  "in_short": "GiveDirectly used AI flood forecasts to send cash to families in Kogi, Nigeria, weeks before floods peaked in 2024. Recipients reported higher incomes and far less food shortage afterwards, though the AI's own share of these gains is unknown.",
+  "impact": "On GiveDirectly's report: 3,250 people got a first payment between August 29 and October 6, 2024, before the October 21 flood peak; another 1,400 were paid on October 24, after it. Among recipients, weekly income rose from 4,500 to 10,000 naira, savings from 7% to 56%, and the share facing food shortages fell from 97% to 7%.",
+  "caveats": "Charity's own survey of recipients, with no comparison group; the gains come from the cash, and the forecasts' share is not separated. A later investigation found many flood-hit people were left out. GiveDirectly updated this page in July 2026.",
+  "in_detail": "Wards were chosen from Google's historical flood data, wealth indicators and national hydrology advice. Payment triggers were set at 20% of a community's area forecast to flood, using Flood Hub forecasts through JBA's inundation maps, with daily community checks. Recipients were enrolled by text message and verified by phone and in person.",
+  "sources": [
+    {
+      "title": "How AI helped send cash just before floods hit in Nigeria (GiveDirectly)",
+      "url": "https://www.givedirectly.org/flood-forecast-ai",
+      "kind": "primary"
+    }
+  ]
+}

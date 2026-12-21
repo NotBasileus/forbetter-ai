@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2025-public-services-1",
@@ -366,6 +366,195 @@
     "bf-2025-public-services-12"
    ],
    "category": "public-services"
+  },
+  {
+   "title": "Government is complicated: Pennsylvania SNAP Case Check cut illegible documents 80% and saved 700 staff hours (Governing, AWS-sponsored)",
+   "url": "https://www.pa.gov/agencies/dhs/newsroom/new-tools-to-improve-customer-experience",
+   "date": "2025-12-15",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-12-15-pennsylvania-dhs-document-ai-pilot",
+   "reason": "The AI tool is intelligent document processing (DHS release, Dec 15, 2025); the SNAP case checker is not described as AI"
+  },
+  {
+   "title": "Digital States 2026: Pennsylvania enterprise generative AI pilot, 95 minutes a day average time saved",
+   "url": "https://www.cmu.edu/news/stories/archives/2025/march/shapiro-unveils-ai-pilot-program-results-at-carnegie-mellon",
+   "date": "2025-03-21",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-03-21-pennsylvania-chatgpt-pilot-time-saved",
+   "reason": "First reported March 21, 2025; dated there"
+  },
+  {
+   "title": "New Jersey uses AI to boost resident and staff experiences: SUN Bucks matching found about 100,000 more eligible children; call waits 40 minutes to under 2 (Route Fifty)",
+   "url": "https://innovation.nj.gov/impact-report/2025/feeding-kids/",
+   "date": "2025-11-10",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-11-10-nj-summer-ebt-ai-matching",
+   "reason": "Dated to StateScoop Nov 10 (report released the week before). Call-centre figures not credited to AI (AI a small part). Minor as lower reading"
+  },
+  {
+   "title": "Columnist summary of Saudi Digital Government Authority 2025 AI statistics (Al-Watan, in Arabic)",
+   "url": "https://www.alwatan.com.sa/article/1168566",
+   "date": "2025-08-14",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-08-14-absher-ai-photo-check",
+   "reason": "Only the Absher photo check entered (clear AI role, a time figure); other listed figures (Mutasel 98% accuracy, Nama, Balady, Qiwa) lack baselines or a clear AI share; DGA report itself not found"
+  },
+  {
+   "title": "GiveDirectly used Flood Hub forecasts to pay 3,250+ Kogi households 48-72 hours before peak flooding; recipients reported 90% drop in food insecurity (case study)",
+   "url": "https://www.givedirectly.org/flood-forecast-ai",
+   "date": "2025-06-27",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-06-27-givedirectly-kogi-flood-early-cash",
+   "reason": "Moderate as lower of outcomes (income ~2x vs food shortage 97% to 7%); AI share unknown. 2026-08-31 setback entry has empty updates and should point here (not edited: not my entry). GiveDirectly 2023 Mozambique forecast-triggered payment where floods never came (givedirectly.org/flood-pilots, 2023-07-27) not entered: possible separate setback"
+  },
+  {
+   "title": "UK government says AI has been successful so far, but retires one tool (Neowin)",
+   "url": "https://www.neowin.net/amp/uk-government-says-ai-has-been-successful-so-far-but-retires-one-tool/",
+   "date": "2025-10-16",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2025-10-16-consult-water-commission-responses",
+   "reason": "Neowin re-reports the GOV.UK Consult water-commission result already on site. Redbox retirement not added: retired as redundant with bought Microsoft tools, no measured result (only 'thousands' of users)."
+  },
+  {
+   "title": "Montgomery County Azure OpenAI chatbot (Microsoft customer story)",
+   "url": "https://www.microsoft.com/en/customers/story/23066-montgomery-county-azure-open-ai-service",
+   "date": "2025-03-26",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-03-26-montgomery-county-monty-chatbot",
+   "reason": "Rated like the Aberdeen AB-1 chatbot entry (minor, not-stated): baseline for the unanswered-rate fall not explained."
+  },
+  {
+   "title": "Catch me if you can: machine learning and behavioral interventions to reduce unethical behavior",
+   "url": "https://www.cambridge.org/core/product/385176593C31CADBC8A05F223736AF46/core-reader",
+   "date": "2025-02-03",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-02-03-unemployment-ml-targeted-nudges",
+   "reason": "Untargeted average effect null, targeted effect only in high-risk group: mixed, minor (typical figure, not best subgroup)."
+  },
+  {
+   "title": "How New Jersey's AI assistant saves the state time and money (Route Fifty)",
+   "url": "https://www.route-fifty.com/artificial-intelligence/2025/08/how-new-jerseys-ai-assistant-saves-state-time-and-money/407538/",
+   "date": "2025-08-19",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-08-19-nj-ai-assistant-use",
+   "reason": "Use count only; the $3M saving is a projection and left out of rating."
+  },
+  {
+   "title": "How an AI agent can help caseworkers maintain the human relationship (Route Fifty)",
+   "url": "https://www.route-fifty.com/artificial-intelligence/2025/12/how-ai-agent-can-help-caseworkers-maintain-human-relationship-clients/410310/",
+   "date": "2025-12-01",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "prototype; caseworker time savings reported with no figure"
+  },
+  {
+   "title": "TIGTA report 2025308022",
+   "url": "https://www.tigta.gov/sites/default/files/reports/2025-08/2025308022fr.pdf",
+   "date": "2025-05-19",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-05-19-tigta-irs-ai-exam-selection",
+   "reason": "Dated to report issue date (May 19, 2025); posted in an August 2025 folder, so public release may be later. Mixed: pilot raised dollars per hour and no-change rate."
+  },
+  {
+   "title": "AI Translation Project presentation (California State Bar, May 2025)",
+   "url": "https://lajtc.calbar.ca.gov/hubfs/AI-Translation-Project-Presentation_May-2025.pdf?hsLang=en",
+   "date": "2025-05-28",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-05-28-calbar-ai-translation-pilot",
+   "reason": "40% productivity gain is efficiency under 3x: minor."
+  },
+  {
+   "title": "South Cambridgeshire contact centre chatbot to improve resident satisfaction (LGA)",
+   "url": "https://www.local.gov.uk/case-studies/south-cambridgeshire-contact-centre-chatbot-improve-resident-satisfaction",
+   "date": "2025-05-06",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-05-06-south-cambs-council-chatbot-accuracy",
+   "reason": "Accuracy vs target only: minor, method none."
+  },
+  {
+   "title": "Call center productivity (California GenAI)",
+   "url": "https://www.genai.ca.gov/ca-action/projects/call-center-productivity/",
+   "date": "2025-09-09",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "project page with nothing measured; the measured result (GovTech) is entry 2025-09-09-cdtfa-ai-call-assistant-time-saved"
+  },
+  {
+   "title": "In California, an AI assistant is helping collect taxes (GovTech)",
+   "url": "https://www.govtech.com/artificial-intelligence/in-california-an-ai-assistant-is-helping-collect-taxes",
+   "date": "2025-09-09",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-09-09-cdtfa-ai-call-assistant-time-saved",
+   "reason": "1.5% time saved, method not stated; extra-calls figure labelled a projection"
+  },
+  {
+   "title": "Denver AI bot to streamline help for residents (CBS Colorado)",
+   "url": "https://www.cbsnews.com/colorado/news/denver-ai-bot-streamline-help-residents",
+   "date": "2025-04-26",
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "launch with nothing measured: only languages and pages covered, no use or benefit figures"
   }
  ]
 }

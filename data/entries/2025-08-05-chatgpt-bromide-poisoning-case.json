@@ -1,0 +1,32 @@
+{
+  "id": "2025-08-05-chatgpt-bromide-poisoning-case",
+  "date": "2025-08-05",
+  "added": "2026-12-21",
+  "title": "Man poisoned himself with bromide after consulting ChatGPT on salt: case report",
+  "project": "chatgpt-health-questions",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "A single documented case of harm",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "setback",
+  "who": "Doctors who treated the patient, in Annals of Internal Medicine: Clinical Cases.",
+  "in_short": "A 60-year-old man replaced table salt with sodium bromide after consulting ChatGPT, and was hospitalised with bromide poisoning, paranoia and hallucinations. When his doctors asked ChatGPT a similar question, it also suggested bromide without a health warning.",
+  "impact": "On Live Science's report of the case: after three months of taking sodium bromide in place of table salt, the man came to the emergency department believing a neighbour was poisoning him. He developed hallucinations, was held for psychiatric care and treated with fluids, electrolytes and an antipsychotic over about three weeks. His doctors' own test of ChatGPT 3.5 returned bromide as a chloride substitute without a specific health warning.",
+  "caveats": "One case. The doctors did not see the man's conversation log, so ChatGPT's exact answer is unknown; the model version (3.5 or 4) is inferred from the timeline. The journal page was not opened; details come from news coverage of it.",
+  "in_detail": "A clinical case report of bromism, presenting with pseudohyperchloremia from bromide interfering with chloride assays, diagnosed with Poison Control. The authors reproduced the query in ChatGPT 3.5 and noted it did not ask why the question was asked, as a clinician would.",
+  "sources": [
+    {
+      "title": "Man sought diet advice from ChatGPT and ended up with dangerous 'bromism' syndrome (Live Science)",
+      "url": "https://www.livescience.com/health/food-diet/man-sought-diet-advice-from-chatgpt-and-ended-up-with-bromide-intoxication",
+      "kind": "independent"
+    }
+  ]
+}

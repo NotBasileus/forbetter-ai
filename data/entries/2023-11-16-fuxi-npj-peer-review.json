@@ -1,0 +1,33 @@
+{
+  "id": "2023-11-16-fuxi-npj-peer-review",
+  "date": "2023-11-16",
+  "added": "2026-12-21",
+  "title": "AI 15-day forecasts matched Europe's ensemble average in peer review: FuXi",
+  "project": "fuxi-weather",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2023-06-22-fuxi-15-day-forecast-preprint",
+  "who": "Fudan University's Artificial Intelligence Innovation and Incubation Institute, with the Shanghai Qi Zhi Institute.",
+  "in_short": "The FuXi AI weather model's 15-day forecasts, first reported in a June 2023 preprint, passed peer review. On past weather they matched the average of Europe's ensemble forecast and stayed useful days longer than its main single forecast.",
+  "impact": "On the npj Climate and Atmospheric Science paper's abstract: FuXi's 15-day forecasts were comparable to the ECMWF ensemble mean. It extended the skilful lead time beyond ECMWF's high-resolution forecast from 9.25 to 10.5 days for 500 hPa geopotential height and from 10 to 14.5 days for 2-metre temperature.",
+  "caveats": "Tested on past weather by its builders. The comparison is on standard scores; extremes and real-time use are not covered in the summary.",
+  "in_detail": "FuXi cascades models tuned to different lead times, trained on 39 years of ERA5 reanalysis, at 6-hour and 0.25-degree resolution. An ensemble is made by perturbing starting conditions and model parameters. The paper was received in September 2023 and published on 16 November 2023.",
+  "sources": [
+    {
+      "title": "FuXi: a cascade machine learning forecasting system for 15-day global weather forecast (npj Climate and Atmospheric Science)",
+      "url": "https://www.nature.com/articles/s41612-023-00512-1",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2024-05-31-allegheny-afst-racial-disparities",
+  "date": "2024-05-31",
+  "added": "2026-12-21",
+  "title": "Child abuse screening tool narrowed racial gaps in investigations: Allegheny County",
+  "project": "allegheny-family-screening-tool",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Disparity gaps cut 73% to 83%; screening outcome unsized",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "updates": "2020-02-19-allegheny-screening-tool-human-overrides",
+  "who": "Allegheny County Department of Human Services, summarising research by Katherine Rittenhouse, Emily Putnam-Hornstein and Rhema Vaithianathan.",
+  "in_short": "After Allegheny County began using a risk score to help screen child abuse calls, the racial gap in which families were investigated, and in which children were removed from home, narrowed sharply, according to the county's summary of research.",
+  "impact": "On the county's evaluation summary: the tool cut the racial disparity in investigation rates for the highest-risk referrals by 83%, from 10.6% to 1.8%. The researchers estimated it cut the Black-White gap in removal rates of screened-in referrals by 73%, from 4.3% to 1.2%. Investigations shifted from low-risk to high-risk referrals.",
+  "caveats": "Reported by the county that runs the tool, from research co-authored by its developer; the working paper itself was not opened. Rated on the disparity figures; the screening change was not sized. Later peer-reviewed in 2026.",
+  "in_detail": "The research compares screening and removal decisions before and after the 2016 introduction of the Allegheny Family Screening Tool, by race and predicted risk, and examines false positive and false negative rates.",
+  "sources": [
+    {
+      "title": "Evaluation Findings on the Use of Predictive Risk Models in Child Welfare (Allegheny Analytics)",
+      "url": "https://analytics.alleghenycounty.us/2024/05/31/predictive-risk-models-in-child-welfare/",
+      "kind": "primary"
+    }
+  ]
+}

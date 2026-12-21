@@ -1,0 +1,38 @@
+{
+  "id": "2026-06-03-sussex-ai-cameras-2294-offences",
+  "date": "2026-06-03",
+  "added": "2026-12-21",
+  "title": "AI cameras flagged 2,294 phone and seatbelt offences in four weeks: Sussex Police",
+  "project": "sussex-police-ai-road-cameras",
+  "category": "safety",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Offence counts; no effect on crashes measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Sussex Police, using cameras from Acusensus.",
+  "in_short": "In a four-week trial on one Sussex road, AI cameras caught thousands of drivers on their phones or without seatbelts, far more than officers on patrol found. Effects on crashes were not measured.",
+  "impact": "On Sussex Police's June 3, 2026 report: from April 13 to May 10 on the A283, the cameras detected 2,294 offences: 459 phone use, 1,823 seatbelt and 12 not in proper control. Officers on patrol across the force detected 73 phone and 190 seatbelt offences in April.",
+  "caveats": "The force's own counts from one road; officers review every flagged image. The patrol figures cover different areas, so they are not a like-for-like comparison. No crash or casualty data; the force says the effect on behaviour cannot truly be measured.",
+  "in_detail": "AI identifies likely offences in camera images of passing vehicles and officers confirm them before enforcement or an education course. Offences fell week on week during the trial, which the force attributes to driver awareness.",
+  "sources": [
+    {
+      "title": "Video: AI cameras detect more than 2,000 offences (Sussex Police)",
+      "url": "https://www.sussex.police.uk/news/sussex/news/news/video-ai-cameras-detect-more-than-2000-offences/",
+      "kind": "primary"
+    },
+    {
+      "title": "New AI cameras to detect traffic offences (Sussex Police)",
+      "url": "https://www.sussex.police.uk/news/sussex/news/force-news/new-ai-cameras-to-detect-traffic-offences/",
+      "kind": "primary"
+    }
+  ]
+}

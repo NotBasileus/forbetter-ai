@@ -1,0 +1,34 @@
+{
+  "id": "2022-11-18-ut-austin-bmi-wheelchair-tetraplegia",
+  "date": "2022-11-18",
+  "added": "2026-12-21",
+  "title": "Two of three paralyzed men learned to steer a wheelchair by thought: UT Austin",
+  "project": "ut-austin-bmi-wheelchair",
+  "category": "accessibility",
+  "regions": [
+    "Italy",
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No comparison with the users' usual controls; mixed learning",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "mixed",
+  "who": "UT Austin with the University of Padova, University of Essex, Bergmannsheil hospital in Bochum, EPFL and the Wyss Center.",
+  "in_short": "Three men with severe paralysis trained for months to drive a wheelchair by imagining movements, read from a cap of brain sensors. Two improved a lot and navigated a cluttered room; the third never learned to control it.",
+  "impact": "On the iScience paper: one participant's decoder accuracy rose from 45% in the first session to 95% in the last, and another's from 43.3% to 74%. The third stayed near 68% with no clear learning and reached the hardest waypoint in 0% of tries, against 80% for the best participant and 20% for the next. Average time per waypoint was about 58, 95 and 106 seconds.",
+  "caveats": "Only three participants, measured across their own training sessions, so chance could explain part of it. Obstacle avoidance on the chair helped a great deal; without it, simulated success fell sharply. There was no comparison with their usual wheelchair controls. Tests were in a clinical setting, not daily life.",
+  "in_detail": "A self-paced motor-imagery interface decoded EEG rhythms with a Gaussian classifier, rarely recalibrated, and accumulated evidence before sending left or right commands. Shared control blended these with onboard obstacle avoidance. Training lasted about two to five months; brain connectivity changed only in the two who learned.",
+  "sources": [
+    {
+      "title": "Learning to control a BMI-driven wheelchair for people with severe tetraplegia (iScience)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9801246",
+      "kind": "primary"
+    }
+  ]
+}

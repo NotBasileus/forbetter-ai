@@ -1,0 +1,32 @@
+{
+  "id": "2025-06-14-umich-medical-captions-pilot-preprint",
+  "date": "2025-06-14",
+  "added": "2026-12-21",
+  "title": "Most deaf and hard of hearing users trusted live AI captions in mock visits: U-M pilot",
+  "project": "umich-medical-captions",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "User ratings with no comparison condition",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at the University of Michigan Medical School and Computer Science and Engineering.",
+  "in_short": "Deaf and hard of hearing adults tried live speech-to-text captions in mock doctor visits with masked doctors. Most found them easy to follow and trusted them.",
+  "impact": "On the authors' preprint: 10 deaf and hard of hearing adults took part in 29 mock outpatient scenarios. 90% said the captions were easy to follow and trustworthy, 86% found them not distracting and 76% were satisfied. Word error rates were 12.7% to 22.8% against professional live transcripts.",
+  "caveats": "A small pilot by the developers, in staged visits with medical students as doctors, not real appointments. There was no comparison with lip reading, interpreters or no captions. Whether patients understood or recalled more was not measured.",
+  "in_detail": "The system used a commercial speech-to-text service shown on two tablets facing patient and mock doctor. The mixed-methods pilot combined ratings and interviews within each session, and compared caption text with professional CART transcripts.",
+  "sources": [
+    {
+      "title": "Assessing the role of medical caption technology for patients with hearing loss (JMIR Preprints)",
+      "url": "https://preprints.jmir.org/preprint/79073",
+      "kind": "primary"
+    }
+  ]
+}

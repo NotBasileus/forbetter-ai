@@ -19,6 +19,7 @@
   "evidence": "self-reported",
   "method": "before-after",
   "outcome": "advance",
+  "updates": "2018-06-10-flint-activeremediation-model",
   "who": "The City of Flint and its contractor AECOM, using a model built by volunteer computer scientists, including from Georgia Tech and the University of Michigan, with Google funding.",
   "in_short": "When Flint stopped using a machine learning model to choose which homes to dig up for lead pipes, crews found lead far less often; the city then brought the model back.",
   "impact": "In 2017, with the model guiding selection, workers inspected 8,833 homes and replaced pipes at 6,228, a 70% rate. In 2018, after AECOM set the model aside, 1,567 of 10,531 properties explored by mid-December had lead, about 15%. A contract extension then restored the model, and Flint spent $19.4 million reburying copper lines dug up for no reason. Per Route Fifty and Water Online.",

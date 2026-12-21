@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "model": "claude-opus-5-5",
- "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks",
+ "window": "2025-10-01 to 2025-12-31 (Q4 2025), worked by month (October, November, December) with at least three searches per category across the quarter, plus rechecks of carried-over leads; results outside the window were added when they passed every rule; then 2025-07-01 to 2025-09-30 (Q3 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-04-01 to 2025-06-30 (Q2 2025), at least three searches per category across the quarter plus lead rechecks; then 2025-01-01 to 2025-03-31 (Q1 2025), at least three searches per category across the quarter plus lead rechecks; lead backlog pass, 2026-12-21",
  "searches": [
   {
    "id": "bf-2025-energy-1",
@@ -240,6 +240,87 @@
     "bf-2025-energy-14"
    ],
    "category": "energy"
+  },
+  {
+   "title": "ETIP SNET/ISGAN paper: Enedis ARIIA language AI flags unnecessary interventions",
+   "url": "https://www.edsoforsmartgrids.eu/success_cases/ariia",
+   "date": "2025-06-01",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-06-01-enedis-ariia-interventions-avoided",
+   "reason": "Sourced to E.DSO's own success case; no exact date, dated to the month it was uploaded"
+  },
+  {
+   "title": "Rhizome risk model: unnamed Texas utility cut storm-induced outages 72%, per Rhizome (Business Insider)",
+   "url": "https://www.aol.com/news/utilities-tiptoeing-ai-climate-change-140441383.html",
+   "date": "2025-07-03",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Bare vendor assertion: unnamed utility, no period, baseline or method; no Rhizome case study found"
+  },
+  {
+   "title": "AI model slashes HVAC energy costs while predicting them with precision (Johns Hopkins)",
+   "url": "https://arxiv.org/abs/2501.14708",
+   "date": "2025-01-24",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-01-24-jhu-dfl-hvac-cost-forecast",
+   "reason": "JHU release (2025-07-24) has no figures; figures and date from the earlier arXiv preprint. Forecast accuracy read as efficiency: sixfold gap to 3% = moderate. E-Energy 2025 version not added (figures not opened)."
+  },
+  {
+   "title": "Predicting the peak: new AI model prepares NYC power grid (NYU)",
+   "url": "https://engineering.nyu.edu/news/predicting-peak-new-ai-model-prepares-nycs-power-grid-warmer-future",
+   "date": "2025-11-11",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-11-11-nyu-stars-building-energy-forecast",
+   "reason": "Dated to BuildSys paper online date; the 30% figure is a guideline threshold, not a baseline: method none."
+  },
+  {
+   "title": "AI in action: saving energy and keeping data centers cool (NTT Data)",
+   "url": "https://www.nttdata.com/en-us/insights/blog/ai-in-action-saving-energy-cutting-costs-and-keeping-data-centers-cool",
+   "date": "2025-11-18",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-11-18-ntt-etalytics-chiller-energy"
+  },
+  {
+   "title": "arXiv 2503.05022",
+   "url": "https://arxiv.org/abs/2503.05022",
+   "date": "2025-03-06",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "Review of earlier field studies pooling model predictive control (not AI) with reinforcement learning; the AI share of the 13-16% savings is not separated."
+  },
+  {
+   "title": "AI powered solar forecasting helps UK grid operator reduce balancing costs (pv magazine; Open Climate Fix and NESO PV Nowcasting)",
+   "url": "https://www.openclimatefix.org/insights/neso-adopts-ai-solar-forecasting-control-room",
+   "date": "2025-11-06",
+   "category": "energy",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-11-06-quartz-solar-neso-control-room",
+   "reason": "Reused project neso-ocf-solar-nowcasting and set updates to 2024-07-19-neso-solar-nowcasting-error. 2.8x accuracy treated as efficiency, so minor like other energy forecasting entries. The ETIP SNET/ISGAN figure was not used"
   }
  ]
 }

@@ -1,0 +1,38 @@
+{
+  "id": "2024-01-16-a-lab-new-materials-claim-disputed",
+  "date": "2024-01-16",
+  "added": "2026-12-21",
+  "title": "Outside chemists find no new materials in robotic lab's claimed discoveries: A-Lab",
+  "project": "berkeley-lab-a-lab",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Disputes a lab claim that was not yet relied on in practice",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "setback",
+  "updates": "2023-11-29-a-lab-autonomous-synthesis-nature",
+  "who": "Researchers including Leslie Schoop of Princeton University and Robert Palgrave of University College London, separate from the Berkeley Lab team.",
+  "in_short": "Outside chemists re-examined the robotic lab's reported new compounds and concluded that none of them were actually new materials, pointing to errors in how the products were analysed.",
+  "impact": "Per Chemistry World and 404 Media: the critique went through all 43 reported synthetic products and named four common shortfalls in the analysis, concluding that no new materials were discovered in the work.",
+  "caveats": "Dated to Chemistry World's 16 January 2024 report; the critique first appeared as a chemRxiv preprint, which may be a few days earlier, and was later published in PRX Energy. The original authors' reply was not checked. The critique questions the novelty and identification of products, not the robot's ability to run experiments.",
+  "in_detail": "The analysis re-examined how each product reported by the autonomous lab was identified and whether the targets were new compounds. It found experimental and computational issues and was covered in specialist and technology press.",
+  "sources": [
+    {
+      "title": "New analysis raises doubts over autonomous lab's materials 'discoveries' (Chemistry World)",
+      "url": "https://www.chemistryworld.com/news/new-analysis-raises-doubts-over-autonomous-labs-materials-discoveries/4018791.article",
+      "kind": "independent"
+    },
+    {
+      "title": "Is Google's AI Actually Discovering 'Millions of New Materials?' (404 Media)",
+      "url": "https://www.404media.co/google-says-it-discovered-millions-of-new-materials-with-ai-human-researchers/",
+      "kind": "independent"
+    }
+  ]
+}

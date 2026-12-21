@@ -1,0 +1,34 @@
+{
+  "id": "2024-09-16-alertcalifornia-first-four-months-statewide",
+  "date": "2024-09-16",
+  "added": "2026-12-21",
+  "title": "AI cameras flagged 190 of 278 fires by first 911 call in late 2023: ALERTCalifornia",
+  "project": "alert-california",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Count of early detections; no comparison of fire outcomes",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2023-09-12-alertcalifornia-ai-pilot-beats-911",
+  "who": "Cal Fire and UC San Diego's ALERTCalifornia camera network.",
+  "in_short": "After California's AI fire cameras went statewide, Cal Fire says they flagged about two thirds of the fires crews were sent to before or as the first emergency call came in.",
+  "impact": "On Route Fifty's report: from September 1 to December 31, 2023, responders went to 278 wildland fires, and the AI flagged 190 before or at the same time as a 911 call, per Cal Fire. At least six fires had no 911 call and were all kept under 1 acre. ALERTCalifornia said the AI alerted managers before 911 calls more than 30% of the time over the past year.",
+  "caveats": "Figures stated by the operators, with no published data. The 190 count includes fires flagged at the same time as a call, not only earlier. Whether earlier alerts reduced burned area or damage was not measured. The six small fires are examples, not a measured effect.",
+  "in_detail": "About 1,200 cameras feed the AI, which flags possible smoke for staff at all 21 Cal Fire dispatch centers. This entry records the first figures reported for the months after the statewide expansion in September 2023.",
+  "sources": [
+    {
+      "title": "As wildfires burn throughout the West, officials are turning to AI (Route Fifty)",
+      "url": "https://route-fifty.com/emerging-tech/2024/09/wildfires-burn-throughout-west-officials-are-turning-ai/399566",
+      "kind": "independent"
+    }
+  ]
+}

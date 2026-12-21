@@ -1,0 +1,33 @@
+{
+  "id": "2024-08-29-ai-forecast-extreme-event-attribution",
+  "date": "2024-08-29",
+  "added": "2026-12-21",
+  "title": "AI forecasts linked three extreme events to warming before they peaked: IGEO study",
+  "project": "ai-forecast-climate-attribution",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "research institute",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No comparison of speed or accuracy with standard methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at Spain's Institute of Geosciences (IGEO, CSIC and Complutense University of Madrid), using NVIDIA's FourCastNet model.",
+  "in_short": "Researchers ran an AI weather model in today's climate and in a preindustrial one to tell, ahead of time, how much global warming was worsening an extreme event. On three past events, the forecasts showed warming's mark, in line with earlier studies.",
+  "impact": "On the arXiv preprint: the AI forecasts predicted the three events, sometimes more than 4 to 5 days ahead, though they generally underestimated their strength. The method found warming made the 2018 Iberian heatwave about 1.5 °C hotter, and Hurricane Florence stronger and moister. A one-year global forecast takes 13 minutes on a single GPU.",
+  "caveats": "A method test on three past events by its developers; not peer reviewed in this version. Results are described as consistent with earlier attribution studies, but no side-by-side comparison of speed or accuracy is given. The AI model underestimates extremes, which may affect the size of the warming signal.",
+  "in_detail": "The hybrid method adds physics-based estimates of human-made climate change from climate models to the starting conditions of FourCastNet forecasts, comparing factual and counterfactual worlds. It was applied to the 2018 Iberian heatwave, Hurricane Florence and Storm Ciarán.",
+  "sources": [
+    {
+      "title": "AI-driven weather forecasts enable anticipated attribution of extreme events to human-made climate change (arXiv)",
+      "url": "https://arxiv.org/abs/2408.16433",
+      "kind": "primary"
+    }
+  ]
+}

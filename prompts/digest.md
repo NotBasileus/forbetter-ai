@@ -16,10 +16,12 @@ For each of those entries:
 - Check that each entry is dated to the result's first public appearance; if an earlier preprint or announcement exists, add the original as its own entry and link this one to it with `updates` and a correction note. Finding newer results is the nightly run's job, not this one's.
 - Merge or remove nothing; if two entries cover the same result, keep the earlier one and add a correction to the later one saying it duplicates the earlier entry.
 
+Then check the leads: count those in `data/leads.json`, and those added and closed since the last check (from the search logs). Name any lead with no `stop` that was added since the last check, and any at 2 or more tries.
+
 Then review the searching: run `python3 tools/search_stats.py`, which rewrites `data/search_report.md` from the nightly logs.
 
 Run `python3 build.py --check`, then commit and push any fixes and the search report (the report carries today's date, so there is always a commit for the next check to find) with the message `Digest check (YYYY-MM-DD)`.
 
 ## 3. Report
 
-Finish with a short message: the model you ran on, how many entries were checked, any corrections made, how many searches `data/search_report.md` flags for review, and the categories with the most results left out.
+Finish with a short message: the model you ran on, how many entries were checked, any corrections made, the lead counts and any lead named above, how many searches `data/search_report.md` flags for review, and the categories with the most results left out.

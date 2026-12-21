@@ -6,7 +6,7 @@ You are adding new entries to For Better AI, a public feed of real-world results
 
 - Run `python3 build.py --check` to confirm the repository is valid before you change anything.
 - List every entry in `data/entries/` (its `id`, `date`, `project`, `title` and source URLs) and every project in `data/projects/`. You will use these to avoid duplicates and to reuse existing projects.
-- Open `data/leads.json`. These are qualifying results an earlier run found but did not finish. Work through them first, whatever their date, removing each one as you write it up or rule it out.
+- Open `data/leads.json`. These are results an earlier run could not finish because of a hard stop. Before searching, take each one, oldest first and whatever its date, to a decision under `CLAUDE.md` "Leads": write it up, or log it as `skipped` with its reason and remove it. Keep it only if the same hard stop holds again, with `tries` and `last_tried` updated. Close it at 3 tries.
 - Read the last few files in `data/search_log/`. Their items are what earlier runs already considered. Do not re-judge an item that was left out there (same URL or same result) unless something new has appeared, such as a paper, a lab result or a deployment that was missing before; then judge it again from scratch.
 - Tonight's search window starts 3 days before the date of the most recent search log (to catch late coverage) and ends today. If there is no log yet, use the last 7 days. The window tells you where to look, not what to keep: a qualifying result you meet outside it is still added, under the rules in `CLAUDE.md`.
 
@@ -26,7 +26,7 @@ Run `python3 tools/search_plan.py` for tonight's searches. It lists every search
 
 Keep what qualifies under `CLAUDE.md` ("What qualifies", "What counts as a result" and "Outcomes"). Look for setbacks too: failed or null trials, withdrawn or reversed rollouts, and harm found in use, for any AI tool or kind of tool people use or are urged to use. A journal paper for a preprint, or any other change of status, is covered by "Dates and status changes", which may mean two entries.
 
-There is no quota and no cap. Zero entries is a normal outcome on a quiet night, and dozens is normal on a busy one. Never lower the bar to add something, and never drop a qualifying result to keep the count down. If you run short of time or room before writing them all, add each unfinished one to `data/leads.json` as `{title, date, url, category, why}` and commit that file with the entries.
+There is no quota and no cap. Zero entries is a normal outcome on a quiet night, and dozens is normal on a busy one. Never lower the bar to add something, and never drop a qualifying result to keep the count down. Finish every result you find. Add one to `data/leads.json` only for a hard stop as `CLAUDE.md` "Leads" defines it: a page you need will not open and no other page carries it, a tool or filter refuses it, or the run itself is ending. Never add one because there are many results, a date is uncertain or a rating is a close call; the rules decide those. Record each lead as `CLAUDE.md` describes, `stop` included, and commit that file with the entries.
 
 ## 4. Verify and write
 
@@ -39,7 +39,7 @@ Before committing, reread each new entry against its sources once: numbers, name
 Write `data/search_log/YYYY-MM-DD.json` in the format at the top of `tools/search_stats.py`. It is the only record of what you considered. Set `model` to the model you ran on, and record both:
 
 - each search run: its `id`, the `query` as sent, and the number of `results`;
-- each candidate item (anything you opened, or whose search result described an AI result in one of the categories): its `title`, `url`, `date` (when the news first became public), `category`, `found_by` (the ids of every search that surfaced it tonight, or `lead` or `followed`) and its `outcome`: `entry`, `lead` (qualifies, carried over), `skipped` (left out) or `on-site` (already an entry). Add `entry_id` for `entry` and `on-site`, and for `skipped` a one-line `reason` naming the rule it failed, for example "usage counts only", "launch with nothing measured" or "could not verify the figures".
+- each candidate item (anything you opened, or whose search result described an AI result in one of the categories): its `title`, `url`, `date` (when the news first became public), `category`, `found_by` (the ids of every search that surfaced it tonight, or `lead` or `followed`) and its `outcome`: `entry`, `lead` (carried over for a hard stop), `skipped` (left out) or `on-site` (already an entry). Add `entry_id` for `entry` and `on-site`, and for `skipped` a one-line `reason` naming the rule it failed, for example "usage counts only", "launch with nothing measured" or "could not verify the figures".
 
 Search results that are plainly off-topic need no record. Then run `python3 tools/search_stats.py --check`.
 

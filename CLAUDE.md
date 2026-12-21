@@ -12,7 +12,7 @@ Most coverage of AI focuses on harms. This site exists to record the measurable 
 | `data/projects/*.json` | One small record per project: name, one-line description, status. Every entry belongs to a project. |
 | `data/taxonomy.json` | Categories, rating scales, outcomes, project statuses and organization types. The single source of truth for allowed values. |
 | `data/backfill.json` | The year-by-category checklist for adding past results (June 12, 2017 onward). |
-| `data/leads.json` | Qualifying results a run found but could not finish writing; the next run works through them first. Not published. |
+| `data/leads.json` | Results a run could not finish because of a hard stop (see Leads); the next run decides each one first. Not published. |
 | `data/search.json` | The nightly search plan: queries by category, the sites to search, deep-dive and language rotations. Each search has a stable id. Not published. |
 | `data/search_log/` | One file per night: which searches ran, and every result considered with what became of it. The only record of what was left out. Not published. |
 | `data/search_report.md` | Which searches are finding results and which are flagged for review, from `tools/search_stats.py`. Not published. |
@@ -223,9 +223,23 @@ The site covers results from June 12, 2017 onward, the day "Attention Is All You
 
 The RSS feed only carries entries whose `date` is within 60 days of their `added` date, so past results never flood subscribers.
 
+## Leads
+
+A run finishes every result it finds, however many there are. Each one ends as an entry or as a logged `skipped` with its reason. A lead in `data/leads.json` is only for a result that a hard stop kept the run from deciding. These are never reasons for a lead: the number of results, wanting to publish sooner, a missing exact date, or a close call on a rating, outcome or whether it qualifies. Those have rules: date by the earliest confirmed date or, failing that, the reporting article's date; take the lower reading; leave out a figure you cannot confirm.
+
+A hard stop is one of:
+
+- the page that holds a figure or date the entry needs will not open (blocked, paywalled, timing out), and no other page you can open carries it;
+- a tool or safety filter refuses to read the source or write the entry;
+- the run itself is ending, because its time or working memory is about to run out. Stop at a finished entry and carry the rest.
+
+Each lead is `{title, date, url, category, why, stop, tries, last_tried}`. `stop` names the hard stop in a few words, `why` says what is left to do, `tries` counts the runs that have attempted it (1 when the lead is created) and `last_tried` is that date.
+
+Any run that opens a lead takes it to a decision: write it up, or log it as `skipped` with its reason and remove it. A lead stays only if the same hard stop holds again; then add 1 to `tries` and update `last_tried`. A lead that reaches 3 tries is closed: log it as `skipped` with the reason "could not be checked after 3 tries", naming the stop. A lead with no `stop` was carried over under an older rule: decide it on its first attempt. It stays only if a hard stop is actually met, and then it gets `stop`, with `tries` set to 1. Work leads oldest first. Leads a run did not reach stay unchanged.
+
 ## Don'ts
 
 - Never invent or round a number away from its source. Never fill a gap from memory.
 - Never change an entry's `id` (except with a corrected `date`, as above), or delete a published entry; add a correction instead.
 - Never pad: a night with no qualifying results adds nothing.
-- Never cap a run. Add every result that qualifies, however many or few, and carry over in `data/leads.json` any you cannot finish.
+- Never cap a run. Add every result that qualifies, however many or few. Leave a lead in `data/leads.json` only for a hard stop (see Leads), never to finish sooner.

@@ -1,6 +1,6 @@
 {
-  "id": "2024-08-01-pinal-text-to-protein",
-  "date": "2024-08-01",
+  "id": "2024-08-02-pinal-text-to-protein",
+  "date": "2024-08-02",
   "added": "2026-12-19",
   "title": "AI designs protein sequences from plain-language prompts: Pinal",
   "project": "pinal",
@@ -27,6 +27,17 @@
       "title": "Toward De Novo Protein Design from Natural Language (preprint)",
       "url": "https://www.biorxiv.org/content/10.1101/2024.08.01.606258v1",
       "kind": "primary"
+    },
+    {
+      "title": "Toward De Novo Protein Design from Natural Language: version history (Sciety)",
+      "url": "https://sciety.org/articles/activity/10.1101/2024.08.01.606258",
+      "kind": "independent"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-21",
+      "note": "Date moved from 2024-08-01 to 2024-08-02, and the id from 2024-08-01-pinal-text-to-protein: the preprint's version history gives August 2. Ratings unchanged."
     }
   ]
 }

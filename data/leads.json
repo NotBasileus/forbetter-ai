@@ -1,15 +1,5 @@
 [
   {
-    "title": "University of Washington de novo proteases: 13 of 69 designs active; metalloproteases active in 36% of 135 designs (via Air Street, The Signal digest)",
-    "date": "2026-11",
-    "url": "https://nathanbenaich.substack.com/p/state-of-ai-november-2026",
-    "category": "science",
-    "why": "Papers found: Nature s41586-026-11143-w and s41586-026-11167-2 (both 14 Oct 2026), bioRxiv preprints posted 21 and 22 Nov 2025 (10.1101/2025.11.20.689622, 2025.11.21.689808). A safety filter stopped the write-up on 2026-12-21. Try again with outcome figures only (success rates), no design detail.",
-    "stop": "safety filter stopped the write-up",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
     "title": "AI tools have limits when interpreting medical research (medicalxpress, December 2026)",
     "date": "2026-12-01",
     "url": "https://medicalxpress.com/news/2026-12-ai-tools-limits-medical.html",
@@ -66,16 +56,6 @@
     "category": "education",
     "why": "AIED 2021 chapter (first online 2021-06-11, doi 10.1007/978-3-030-78292-4_21) abstract finds gender, race and income bias across scoring model types but gives no figures; Springer full text is paywalled and no open version was found. Decide whether a qualitative setback entry is enough, or find figures",
     "stop": "paper paywalled; no open copy with figures",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "AlphaFold reveals the structure of the protein universe (Google DeepMind)",
-    "date": "2022-07-28",
-    "url": "https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe/",
-    "category": "science",
-    "why": "not attempted: the lead says protein structure work is held for a separate review and must be raised with the user before writing",
-    "stop": "held for user review after an earlier safety filter",
     "tries": 1,
     "last_tried": "2026-12-21"
   },

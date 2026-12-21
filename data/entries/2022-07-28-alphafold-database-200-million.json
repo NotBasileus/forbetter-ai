@@ -1,0 +1,44 @@
+{
+  "id": "2022-07-28-alphafold-database-200-million",
+  "date": "2022-07-28",
+  "title": "Free database grows to over 200 million predicted protein shapes: AlphaFold",
+  "project": "alphafold",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "intergovernmental"
+  ],
+  "maturity": "at-scale",
+  "significance": "moderate",
+  "significance_reason": "From nearly 1 million to over 200 million predicted structures",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "updates": "2021-07-22-alphafold-database-human-proteome",
+  "who": "DeepMind and the European Molecular Biology Laboratory's EMBL-EBI.",
+  "in_short": "A free database of AI-predicted protein shapes grew from nearly 1 million to over 200 million. Scientists can now look up a predicted shape for most known proteins instead of starting from nothing.",
+  "impact": "Per DeepMind and EMBL-EBI: the database went from nearly 1 million to over 200 million structures, covering about 1 million species. More than 500,000 researchers from 190 countries had used it since launch. Nature's news team reported that about 35% of the predictions are deemed highly accurate and another 45% good enough for many uses.",
+  "caveats": "The size and use figures are DeepMind's own. About a fifth of predictions fall below the level considered useful for many applications. More structures is not the same as more discoveries, and no benefit to research or medicine was measured here. It is rated moderate for that reason, despite the large increase.",
+  "in_detail": "The comparison is the database's own size before the release. For scale, DeepMind counts about 190,000 structures determined by experiment. Predictions were made for sequences in the UniProt catalog and can be downloaded in bulk. Protein interactions and many microbial proteins found only in environmental samples are not covered.",
+  "sources": [
+    {
+      "title": "AlphaFold reveals the structure of the protein universe (Google DeepMind)",
+      "url": "https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe/",
+      "kind": "primary"
+    },
+    {
+      "title": "AlphaFold database expansion to over 200 million structures (EMBL-EBI)",
+      "url": "https://www.ebi.ac.uk/about/news/technology-and-innovation/alphafold-200-million/",
+      "kind": "primary"
+    },
+    {
+      "title": "'The entire protein universe': AI predicts shape of nearly every known protein (Nature news)",
+      "url": "https://media.nature.com/original/magazine-assets/d41586-022-02083-2/d41586-022-02083-2.pdf",
+      "kind": "independent"
+    }
+  ],
+  "added": "2026-12-21"
+}

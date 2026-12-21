@@ -1,0 +1,44 @@
+{
+  "id": "2024-03-07-a-lab-reanalysis-prx-energy",
+  "date": "2024-03-07",
+  "added": "2026-12-21",
+  "title": "Outside reanalysis found the robot lab likely made no new materials: A-Lab",
+  "project": "berkeley-lab-a-lab",
+  "category": "science",
+  "regions": [
+    "United States",
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Overturns a lab result that was not yet widely relied on",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "Josh Leeman, Leslie Schoop and colleagues at Princeton University, with Robert Palgrave of University College London, in PRX Energy.",
+  "in_short": "Outside chemists re-examined the X-ray data behind the AI-guided robot lab's claim of 41 new materials and concluded it had made none. Most samples were misidentified, and the few made correctly were compounds already known.",
+  "impact": "Of the 43 targets A-Lab reported as made in full or in part, the data in at least 40 suggest the predicted material was not made. Only 3 of 58 targets, about 5%, were judged correctly made, and all 3 had been reported before, against the 41 of 58 (71%) A-Lab claimed. Among the 36 claimed successes, 18 had poor fits to the X-ray patterns and 24 lacked evidence for the claimed ordering of atoms. On the PRX Energy paper.",
+  "caveats": "A reanalysis of the published data, not a repeat of the experiments. A-Lab's leader, Gerbrand Ceder, answered early criticism in December 2023 with extra data he said shows the compounds were made, while agreeing a person could refine the X-ray data better. Concerns were first raised that month and a preprint appeared on ChemRxiv in early 2024, so the result may be earlier than this date.",
+  "in_detail": "The team re-refined the powder X-ray diffraction data for every full and partial success in the Nature paper. They argue that A-Lab's targets, like GNoME's predictions, ignore compositional disorder; per Chemistry World, about two-thirds of the predictions were ordered versions of compounds already known to be disordered. The authors add that under a stricter definition none of the materials counts as a discovery.",
+  "sources": [
+    {
+      "title": "Challenges in High-Throughput Inorganic Materials Prediction and Autonomous Synthesis (PRX Energy, NSF public access copy)",
+      "url": "https://par.nsf.gov/servlets/purl/10532478",
+      "kind": "primary"
+    },
+    {
+      "title": "New analysis raises doubts over autonomous lab's materials discoveries (Chemistry World)",
+      "url": "https://chemistryworld.com/news/new-analysis-raises-doubts-over-autonomous-labs-materials-discoveries/4018791.article",
+      "kind": "independent"
+    },
+    {
+      "title": "Coverage of outside critiques of GNoME and A-Lab (404 Media)",
+      "url": "https://www.404media.co/email/61cb80f0-b46f-4875-86d7-08e09d9ed884/",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2023-11-29-a-lab-autonomous-synthesis-nature"
+}

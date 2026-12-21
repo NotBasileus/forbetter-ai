@@ -1,0 +1,33 @@
+{
+  "id": "2026-10-08-r-speak-aphasia-app-jmir",
+  "date": "2026-10-08",
+  "added": "2026-12-21",
+  "title": "App that turns aphasic speech into clear sentences rated usable in early tests: R-SPEAK",
+  "project": "r-speak",
+  "category": "accessibility",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Usability score only, with no comparison to other aids",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Sheffield Hallam University with the universities of Sheffield and Nottingham and several NHS trusts.",
+  "in_short": "Four people with aphasia tried an early app that uses AI to turn their halting speech into clear sentences, and rated it usable. The study, first posted as a preprint in February 2026, is now peer reviewed.",
+  "impact": "On the Journal of Medical Internet Research paper: four people with expressive aphasia gave the web prototype a mean System Usability Scale score of 75 (range 62.5 to 85). The authors treat scores above 70 as acceptable. Among 12 small models scored on 30 dialogues, Qwen2.5:3B did best at 0.814, with 0.6-second responses. Models under 1.5 billion parameters hallucinated markedly.",
+  "caveats": "A small, exploratory co-design study by the app's developers; each person with aphasia answered eight preset questions in one session. Clinicians were more cautious than patients, and both raised concerns about speed, accuracy, cost and users with other impairments. Not yet used in daily life. The February 2026 preprint could not be opened, so its figures were not compared.",
+  "in_detail": "The team used a three-phase participatory design with stroke survivors, carers and therapists. Experts compared eight large language models on AphasiaBank transcripts by vote, choosing Mixtral 8x7B for the prototype. Lightweight models for on-phone use were then scored with an LLM-as-judge method, and interviews and a focus group were analysed against the technology acceptance model.",
+  "sources": [
+    {
+      "title": "R-SPEAK, an AI-Based Smartphone App to Enhance Communication in People With Expressive Aphasia: Qualitative Acceptability and Usability Study (Journal of Medical Internet Research)",
+      "url": "https://www.jmir.org/2026/1/e93518",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2025-11-15-hfar-tandem-ai-scribe-adopted",
+  "date": "2025-11-15",
+  "added": "2026-12-21",
+  "title": "AI scribe adopted after a pilot of over 1,500 consultations: Fondation Rothschild",
+  "project": "hfar-tandem-ai-scribe",
+  "category": "health",
+  "regions": [
+    "France"
+  ],
+  "org_types": [
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Consultation count only; no time or quality figures",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Hôpital Fondation Adolphe de Rothschild in Paris, with the AI company Tandem Health.",
+  "in_short": "A Paris hospital tested an AI assistant that listens to consultations and drafts the medical report, then adopted it. The hospital reported how much it was used, not how much doctors' time it saved.",
+  "impact": "Per the hospital's release, the pilot covered more than 1,500 consultations across six departments, including neurosurgery, neurology, cardiology and ophthalmology. The hospital named time saved and care quality among its evaluation criteria but published no results for them.",
+  "caveats": "A hospital release that shows use, not benefit: no time saved, accuracy or patient outcome was reported. The vendor's claim of up to 80% less documentation time is a general one, not measured here. One doctor says he no longer types during visits, though consultations still last 30 minutes. How widely it is now used is not stated. Rated as tested, since routine use after adoption is not confirmed.",
+  "in_detail": "After a pilot that began in June 2025, the hospital chose Tandem Health's assistant, which drafts reports in real time from the doctor-patient conversation without typing or dictation. The evaluation was to look at participants, reports generated, relevance of the AI output, ease of adoption, time saved and effect on care quality.",
+  "sources": [
+    {
+      "title": "Hôpital Fondation Adolphe de Rothschild and Tandem Health press release (in French, PDF)",
+      "url": "https://www.fo-rothschild.fr/sites/default/files/2025-11/CP%20-%20HFAR%20Tandem.pdf",
+      "kind": "primary"
+    }
+  ]
+}

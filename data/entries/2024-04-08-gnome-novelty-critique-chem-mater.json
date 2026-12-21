@@ -1,0 +1,38 @@
+{
+  "id": "2024-04-08-gnome-novelty-critique-chem-mater",
+  "date": "2024-04-08",
+  "added": "2026-12-21",
+  "title": "Outside check found GNoME's sampled crystals were mostly variants of known ones: GNoME",
+  "project": "google-deepmind-gnome",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Questions the novelty of predictions not yet widely relied on",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "setback",
+  "who": "Anthony Cheetham and Ram Seshadri of the University of California, Santa Barbara, in a perspective in Chemistry of Materials.",
+  "in_short": "Two materials chemists checked samples of the crystals GNoME predicted and found little that was both new and useful. Many were small variations on known compounds, though the predicted make-ups were broadly plausible.",
+  "impact": "All 10 compounds drawn at random from GNoME's stable structure database of 384,870 entries had a recognisable known counterpart in the main database of known inorganic crystals (ICSD). A review of the first 250 of 2,047 GNoME Explorer entries found no strikingly new compounds. No use has been shown for any of the 384,870, and tens of thousands contain radioactive elements, such as 18,138 with promethium, actinium or protactinium. On the Chemistry of Materials perspective.",
+  "caveats": "A small sample and an expert review, not a full re-test: the authors did not test stability itself, and they expect a few truly new compounds exist. DeepMind stands by its results, saying hundreds of the predicted materials have been made by others, per 404 Media. Rated a setback because the check did not confirm the claim of many new materials.",
+  "in_detail": "The authors compared sampled predictions with known structures and looked at symmetry statistics across the database: the common Pnma space group makes up 1.56% of GNoME's stable structures against about 8% of known crystals. They argue the entries should be called compounds, not materials, until a use is shown, and they see the overall approach as sound.",
+  "sources": [
+    {
+      "title": "Artificial Intelligence Driving Materials Discovery? Perspective on the Article: Scaling Deep Learning for Materials Discovery (Chemistry of Materials, PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11044265",
+      "kind": "primary"
+    },
+    {
+      "title": "Coverage of outside critiques of GNoME and A-Lab (404 Media)",
+      "url": "https://www.404media.co/email/61cb80f0-b46f-4875-86d7-08e09d9ed884/",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2023-11-29-gnome-stable-crystals-nature"
+}

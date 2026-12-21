@@ -1,0 +1,32 @@
+{
+  "id": "2026-10-07-bioinvestgpt-trial-forecasts",
+  "date": "2026-10-07",
+  "added": "2026-12-21",
+  "title": "AI virtual trials called five of six big drug trial results in advance: BioinvestGPT",
+  "project": "bioinvestgpt-trial-simulation",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Five of six forecasts right; no comparison with other forecasters",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "who": "BioinvestGPT, a Copenhagen AI start-up founded in 2024; its forecasts were shared with and checked by Reuters.",
+  "in_short": "An AI start-up that runs virtual trials on simulated patients forecast six major drug trial results before they were announced. Five came out as it predicted.",
+  "impact": "In July 2026 the company gave Reuters detailed forecasts for six high-profile trials before their results were known. Five proved right, including that Novartis's del-desiran would show no significant benefit; that late-stage trial missed its goal in September. It wrongly predicted success for Novartis's pelacarsen, which did not lower the risk of heart attack or stroke (Reuters via KSL.com).",
+  "caveats": "Six forecasts are too few to judge accuracy, and there is no comparison with analysts or other methods. The method is not published; a later analysis found it missed genetic variation in lipoprotein size for pelacarsen. No change to how trials are run is shown. The check is Reuters holding the forecasts in advance. Four more forecasts were pending.",
+  "in_detail": "It simulates people who fit a trial's entry criteria from DNA sequence data, then runs a virtual trial with a model of the drug. Other correct calls were success for Moderna and Merck's melanoma vaccine and a weak benefit for AstraZeneca and Ionis's Wainua. It also called a failed first trial for Novo Nordisk's ziltivekimab and success for Vaxcyte's pneumococcal vaccine. Pending forecasts said two Biogen lupus trials and two Takeda bowel disease trials would fail.",
+  "sources": [
+    {
+      "title": "AI companies run virtual drug trials, aim to improve success of human studies (Reuters, via KSL.com)",
+      "url": "https://www.ksl.com/article/51633346/",
+      "kind": "independent"
+    }
+  ]
+}

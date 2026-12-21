@@ -1,0 +1,32 @@
+{
+  "id": "2026-10-12-chainguard-athena-findings",
+  "date": "2026-10-12",
+  "added": "2026-12-21",
+  "title": "AI findings led to 14 disclosed library flaws, already fixed: Chainguard Athena",
+  "project": "chainguard-athena",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Counts of findings and fixes; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The software supply-chain security company Chainguard; reported by TechTarget.",
+  "in_short": "The security company Chainguard uses AI to find flaws in open-source libraries and ship fixed versions. It has publicly disclosed its first 14 previously unreported flaws, all already fixed in newer versions.",
+  "impact": "Between July and October 2026, Chainguard reports more than 21,000 validated findings and has disclosed 14 flaws that were fixed in newer versions but never reported, including one in the jjwt library. It says it has fixed many more than it has disclosed (TechTarget).",
+  "caveats": "Chainguard's own figures, with no outside check reported and no definition of a validated finding. No count of fixes is given beyond the 14 disclosed.",
+  "in_detail": "Athena feeds AI-generated findings into Chainguard's work rebuilding and patching open-source packages. Chainguard became a CVE Numbering Authority in September 2026, after most of Athena's early runs.",
+  "sources": [
+    {
+      "title": "AI security projects deliver first fixes for vulnerable Java libraries (TechTarget)",
+      "url": "https://www.techtarget.com/it-infrastructure/news/366651908/AI-security-projects-deliver-first-fixes-for-vulnerable-Java-libraries",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2023-12-05-storm-ciaran-ai-forecasts-preprint",
+  "date": "2023-12-05",
+  "added": "2026-12-21",
+  "title": "AI forecasts caught Storm Ciarán's track but not its peak winds: University of Reading",
+  "project": "reading-storm-ciaran-ai-evaluation",
+  "category": "weather",
+  "regions": [
+    "Europe"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Matched physics models on track; peak winds far too weak",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Meteorologists at the University of Reading, the National Centre for Atmospheric Science and the National Centre for Earth Observation, who did not build the models they tested.",
+  "in_short": "In tests run after Storm Ciarán, a deadly 2023 windstorm in northern Europe, an outside team compared four AI weather models with physics-based forecasts. Two days ahead, the AI models placed the storm about as well, but all forecast its strongest winds far too weak.",
+  "impact": "On the arXiv preprint, the AI models matched the physics models on the storm's track and lowest pressure: final central pressure of 951-955 hPa, against 950-953 hPa for the physics models and 954 hPa in the analysis. Their peak 10-metre winds 48 hours ahead were 25-26 m/s, against 34 m/s in ECMWF's analysis and 36 m/s in its HRES forecast. At 850 hPa they ran 4 to 8 m/s below the analysis.",
+  "caveats": "One storm, so it says nothing about average skill. The models were research versions run after the event, not used for warnings. The wind shortfall holds even against the coarser ERA5 reanalysis (30 m/s), so the authors say it is not only a matter of resolution. Only some AI models captured the storm's warm core and none the sharp bent-back warm front. A preprint, not yet peer reviewed.",
+  "in_detail": "The study compared FourCastNet, FourCastNet-v2, Pangu-Weather and GraphCast with ECMWF's operational IFS HRES and the control members of the UK Met Office, Japan Meteorological Agency and NCEP ensembles. It assessed track, central pressure, 10-metre and 850 hPa winds, and the storm's structure: cloud head, warm sector and warm conveyor belt jet. Large-scale structure was well captured; the finer detail that matters for wind warnings was not.",
+  "sources": [
+    {
+      "title": "Do AI models produce better weather forecasts than physics-based models? A quantitative evaluation case study of Storm Ciarán (arXiv)",
+      "url": "https://arxiv.org/abs/2312.02658v1",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "id": "princeton-diii-d-tearing-rl",
+  "name": "Princeton tearing instability controller (DIII-D)",
+  "description": "A reinforcement learning controller from Princeton and PPPL researchers that adjusts fusion plasmas on the DIII-D tokamak to avoid tearing instabilities.",
+  "status": "active"
+}

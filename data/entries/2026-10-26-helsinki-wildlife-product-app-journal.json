@@ -1,0 +1,34 @@
+{
+  "id": "2026-10-26-helsinki-wildlife-product-app-journal",
+  "date": "2026-10-26",
+  "added": "2026-12-21",
+  "title": "Peer review confirms phone AI spots ivory, pangolin and tiger products in tests: Helsinki",
+  "project": "helsinki-wildlife-product-detection",
+  "category": "nature",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of the preprint's accuracy figures",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The University of Helsinki, with the International Fund for Animal Welfare, which supplied images of wildlife products.",
+  "in_short": "A study of an AI app that spots products from threatened animals in photos passed peer review. Its accuracy matched the 2025 preprint, and it is still a prototype that enforcement agencies do not yet use.",
+  "impact": "In Conservation Biology, the best model, trained on nearly 40,000 images, was 84% accurate overall and above 90% for tiger and pangolin products. The prototype app reached 91.3% accuracy in screening tests (University of Helsinki release). These match the preprint.",
+  "caveats": "Figures come from the university's release; the paper itself was not opened. Still a prototype tested on images, with no comparison with human reviewers. It has not yet been piloted with conservation groups or online platforms, and legality decisions stay with authorities.",
+  "in_detail": "The journal version reports the same object-recognition models as the preprint, which flag likely wildlife products in images for expert review. The release describes the phone app as a research prototype and gives no new field tests.",
+  "updates": "2025-09-08-helsinki-wildlife-product-app-preprint",
+  "sources": [
+    {
+      "title": "Smartphone app uses AI to identify illegal wildlife products (University of Helsinki, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1153406",
+      "kind": "primary"
+    }
+  ]
+}

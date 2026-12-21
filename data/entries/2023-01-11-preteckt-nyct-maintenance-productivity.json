@@ -1,0 +1,34 @@
+{
+  "id": "2023-01-11-preteckt-nyct-maintenance-productivity",
+  "date": "2023-01-11",
+  "added": "2026-12-21",
+  "title": "Bus-fault AI raised maintenance productivity 75% in a demonstration, NYCT says: Preteckt",
+  "project": "preteckt",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Productivity up 75%, costs down 24%; baseline not stated",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "New York City Transit's maintenance team, reporting on its demonstration of Preteckt's system.",
+  "in_short": "In a demonstration, a bus-fault prediction system made New York City Transit's maintenance more productive and cut parts spending, the agency told its board.",
+  "impact": "On Metro Magazine's report: New York City Transit's maintenance team presented a 75% increase in maintenance productivity and 24% lower material costs to the MTA board. About 50 buses were sent to depots with repair plans during the last six months of the demonstration on 326 buses.",
+  "caveats": "Figures from the agency running the demonstration, with no baseline or method given. No figures on breakdowns avoided or service reliability were reported, so the benefit to riders is not shown. Saved time and money went to the maintenance side.",
+  "in_detail": "The maintenance team presented some findings of the multi-year demonstration to the MTA board. The system reads data from bus sensors to predict part failures and suggest repairs before a breakdown.",
+  "sources": [
+    {
+      "title": "Preteckting buses: AI company uses tech to help NYCT buses (Metro Magazine)",
+      "url": "https://www.metro-magazine.com/articles/preteckting-buses-ai-company-uses-tech-to-help-nyct-buses",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2022-11-28-preteckt-nyct-bus-demonstration"
+}

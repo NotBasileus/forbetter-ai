@@ -1,0 +1,6 @@
+{
+  "id": "meta-data-center-cooling-rl",
+  "name": "Meta data center cooling reinforcement learning",
+  "description": "A reinforcement learning controller, trained in a physics-based simulator, that sets the supply airflow for cooling in Meta's data centers.",
+  "status": "active"
+}

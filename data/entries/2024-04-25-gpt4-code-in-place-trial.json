@@ -1,0 +1,42 @@
+{
+  "id": "2024-04-25-gpt4-code-in-place-trial",
+  "date": "2024-04-25",
+  "added": "2026-12-21",
+  "title": "Offering GPT-4 in a free coding course cut exam-taking, with no score gain: Stanford",
+  "project": "stanford-code-in-place-gpt4-trial",
+  "category": "education",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Exam participation fell 4.3 points; no significant score change",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "setback",
+  "who": "Researchers at Stanford University, who run the Code in Place course and built the GPT-4 interface.",
+  "in_short": "In a free online coding course, students offered an AI chat helper were less likely to sit the exam, and scores did not rise. The few who used it scored higher, but not reliably so.",
+  "impact": "In the spring 2023 course, 44.1% of students offered GPT-4 took the optional exam, against 48.5% of the control group. Week 6 homework completion was 45.2% against 49.8%. The offer changed exam scores by 0.67 to 0.91 points, which was not significant. Only 14.2% of those offered used the tool before the exam. Their estimated gain was not significant after adjusting for multiple tests (Stanford paper).",
+  "caveats": "One free online course with an optional exam, so effects on learning are uncertain. In lower-development countries, students offered GPT-4 took the exam more often (42.3% against 27.5%), but this was not significant after adjustment. The course team built the tool and ran the study, reported in a preprint. The preprint record also carries a February 2024 date, so the result may be earlier.",
+  "in_detail": "A randomized controlled trial assigned 5,831 active students from 146 countries. 60% got an emailed offer of a customized GPT-4 interface from week 4, and 40% got no access. Outcomes were participation and scores on an optional diagnostic exam, plus homework and section attendance. Effects for adopters were estimated as local average treatment effects.",
+  "sources": [
+    {
+      "title": "The GPT Surprise: Offering Large Language Model Chat in a Massive Coding Class Reduced Engagement but Increased Adopters' Exam Performances (Stanford)",
+      "url": "https://stanford.edu/~cpiech/bio/papers/gptsurprise.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "The GPT Surprise (OSF Preprints record, via RePEc)",
+      "url": "https://ideas.repec.org/p/osf/osfxxx/qy8zd.html",
+      "kind": "primary"
+    },
+    {
+      "title": "The GPT Surprise (arXiv)",
+      "url": "https://arxiv.org/abs/2407.09975v2",
+      "kind": "primary"
+    }
+  ]
+}

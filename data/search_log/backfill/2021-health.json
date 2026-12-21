@@ -335,9 +335,8 @@
    "found_by": [
     "lead"
    ],
-   "outcome": "entry",
-   "entry_id": "2021-10-19-mammography-ai-workflow-meta-analysis",
-   "reason": "Call made: pooled reviews of a kind of tool are entered as their own result (first meta-analysis entry on the site); matching readers treated as holding steady, so advance, minor"
+   "outcome": "skipped",
+   "reason": "A meta-analysis pooling earlier studies, not a result for one system; pooled reviews are not entries"
   },
   {
    "title": "Snake species identification from photos against human experts (Frontiers in Artificial Intelligence, 2021-04-20, PMC8093445)",

@@ -1,0 +1,37 @@
+{
+  "id": "2026-08-04-unit42-nova-open-source-flaws",
+  "date": "2026-08-04",
+  "added": "2026-12-21",
+  "title": "AI system found 14,090 flaws in 3,915 open-source projects in two months: Unit 42 NOVA",
+  "project": "unit42-nova",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Count of findings; none yet reported fixed or compared",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Unit 42, the threat research team of Palo Alto Networks.",
+  "in_short": "Security researchers used an AI system to search thousands of open-source projects for flaws over two months. They report thousands of previously unknown flaws, mostly of kinds that standard crash-testing tools miss, and are working to get them fixed.",
+  "impact": "Unit 42 reports 14,090 vulnerabilities across 3,915 open-source projects in six ecosystems in two months, 99.4% of them previously unreported. 2,776 downstream supply-chain exposures were shown exploitable with a working proof of concept. 85 findings matched flaws later published elsewhere, most 2 to 8 weeks after NOVA found them. About 92% were bugs that do not crash programs, such as access-control flaws (Unit 42; Help Net Security).",
+  "caveats": "Figures from Unit 42 only; its report gives two different totals (14,090 and 14,005). No fixes, CVEs or false-alarm rate are reported, and the projects are not named. Severity ratings are the team's own.",
+  "in_detail": "Candidate flaws pass a validation pipeline and are replayed in a clean environment to cut false alarms. Unit 42 is working with maintainers and clearinghouses, including Red Hat and IBM's Lightwell, to get fixes made upstream. Under CVSS 4.0, 39.7% of findings scored high or critical.",
+  "sources": [
+    {
+      "title": "The Frontier AI Vulnerability Burst: Industrializing Autonomous Zero-Day Discovery in Open-Source Software (Unit 42)",
+      "url": "https://unit42.paloaltonetworks.com/?p=183957",
+      "kind": "primary"
+    },
+    {
+      "title": "Code review used to be the only way to catch these bugs (Help Net Security)",
+      "url": "https://www.helpnetsecurity.com/2026/08/05/code-review-ai-vulnerability-discovery/",
+      "kind": "independent"
+    }
+  ]
+}

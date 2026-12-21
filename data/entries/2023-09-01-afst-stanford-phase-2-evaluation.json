@@ -1,0 +1,39 @@
+{
+  "id": "2023-09-01-afst-stanford-phase-2-evaluation",
+  "date": "2023-09-01",
+  "added": "2026-12-21",
+  "title": "Screening tool cut removals and racial gaps; case openings unchanged: Allegheny",
+  "project": "allegheny-family-screening-tool",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Black-white investigation gap cut by a third; removals lower, unsized",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Jeremy Goldhaber-Fiebert and Lea Prince of Stanford University, commissioned by Allegheny County's Department of Human Services.",
+  "in_short": "An outside evaluation of Allegheny County's child maltreatment risk tool found fewer children removed from home, fewer repeat reports and narrower racial gaps. But the share of investigations that led to a case did not change because of the tool.",
+  "impact": "Per the county's summary of the Stanford report, removals from home within six months were significantly lower overall and in every risk group, and re-referrals fell in all but the highest-risk group. The tool eliminated 32% of the Black-white gap in investigation, 92% of the gap in case opening and all of the gap in removals. Screen-in rose 2 percentage points. Case openings fell 20%, but by a similar 18.4% among referrals the tool did not score.",
+  "caveats": "Commissioned by the county that runs the tool. Rated mixed because case openings, a main outcome, did not change because of the tool. The summary gives no sizes for the falls in removals and re-referrals, and does not show clearly which gap figures are statistically significant. Child harm was not measured directly. Dated to the 1st of the report's month, September 2023.",
+  "in_detail": "Compared general protective service (GPS) referrals before the tool (about 31,000 children, mainly January 2015 to July 2016) with after (about 20,000, October 2019 to March 2021), using CPS referrals, which the tool does not score, as the comparison. Outcomes were followed for six months with regression and survival models.",
+  "updates": "2023-07-08-afst-racial-disparities-study",
+  "sources": [
+    {
+      "title": "Impact Evaluation of the Allegheny Family Screening Tool, Phase 2: Allegheny County summary (PDF)",
+      "url": "https://analytics.alleghenycounty.us/wp-content/uploads/2024/05/23-ACDHS-19_FamilyScreeningToolUpdate_Summary.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Summarizing recent research on predictive risk models in child welfare (Allegheny County DHS, PDF)",
+      "url": "https://analytics.alleghenycounty.us/wp-content/uploads/2024/05/24-ACDHS-04-Predictive-Risk-Algorithms.pdf",
+      "kind": "primary"
+    }
+  ]
+}

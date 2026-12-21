@@ -1,0 +1,6 @@
+{
+  "id": "auckland-dysarthric-asr",
+  "name": "University of Auckland dysarthric speech recognition",
+  "description": "A Whisper-based speech recognition model from the University of Auckland and the University of Illinois, tuned to understand speech affected by dysarthria without training on each speaker.",
+  "status": "active"
+}

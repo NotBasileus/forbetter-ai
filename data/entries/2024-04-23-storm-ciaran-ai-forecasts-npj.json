@@ -1,0 +1,33 @@
+{
+  "id": "2024-04-23-storm-ciaran-ai-forecasts-npj",
+  "date": "2024-04-23",
+  "added": "2026-12-21",
+  "title": "Peer review confirms AI caught Storm Ciarán's track but not its winds: Reading study",
+  "project": "reading-storm-ciaran-ai-evaluation",
+  "category": "weather",
+  "regions": [
+    "Europe"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Meteorologists at the University of Reading, publishing in npj Climate and Atmospheric Science.",
+  "in_short": "The University of Reading's test of AI forecasts of Storm Ciarán, run after the storm, passed peer review. Two days ahead, the AI models forecast the storm's rapid strengthening and track about as well as physics models, but underestimated its damaging winds.",
+  "impact": "On the University of Reading release (via ScienceDaily), the four AI models predicted the storm's rapid intensification and track 48 hours in advance, with accuracy similar to conventional forecasts, and all four underestimated its maximum wind speeds. The paper is in npj Climate and Atmospheric Science.",
+  "caveats": "The journal page could not be opened, so findings come from the university's release, which gives no wind figures. One storm only. The paper's online date was not confirmed; this is dated to the release, and the paper may have appeared earlier.",
+  "in_detail": "The published study, by the same team as the preprint, compares FourCastNet, FourCastNet-v2, Pangu-Weather and GraphCast with physics-based forecasts of the storm. The authors link the weak winds to features near the storm's centre, such as temperature contrasts, that the AI models did not predict well. The release adds that AI forecasts are faster and cheaper to run, without figures.",
+  "sources": [
+    {
+      "title": "AI weather forecasts captured Ciaran's destructive path (University of Reading release, via ScienceDaily)",
+      "url": "https://sciencedaily.com/releases/2024/04/240422120650.htm",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2023-12-05-storm-ciaran-ai-forecasts-preprint"
+}

@@ -524,9 +524,9 @@
    "found_by": [
     "lead"
    ],
-   "outcome": "entry",
-   "entry_id": "2023-12-05-new-sun-road-microgrid-grid-services-sim",
-   "reason": "Baseline is no battery, so the AI's own share is not isolated: minor. Dated to the blog's datePublished; Demo Day may be earlier."
+   "outcome": "on-site",
+   "entry_id": "2023-12-05-new-sun-road-microgrid-epri-simulation",
+   "reason": "Baseline is no battery, so the AI's own share is not isolated: minor. Dated to the blog's datePublished; Demo Day may be earlier. Written up the same night by the nightly run; that entry kept."
   },
   {
    "title": "Wind Forecast Improvement Project saves millions for utilities and customers (DOE)",

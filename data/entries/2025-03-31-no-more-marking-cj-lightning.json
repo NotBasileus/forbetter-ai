@@ -1,0 +1,37 @@
+{
+  "id": "2025-03-31-no-more-marking-cj-lightning",
+  "date": "2025-03-31",
+  "added": "2026-12-21",
+  "title": "AI essay judging needed little teacher time but matched teachers less: No More Marking",
+  "project": "no-more-marking-ai-judging",
+  "category": "education",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Agreement 81% against 87% for humans; consistency 0.65 against 0.58",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "No More Marking, a UK assessment company, with 44 secondary schools in England.",
+  "in_short": "In a project with English secondary schools, AI did most of the comparing and scoring of pupils' essays, leaving teachers a few minutes' work each. Its choices matched teachers' less often than teachers match each other, though its scores tracked an earlier test more closely.",
+  "impact": "On Schools Week's report of No More Marking's figures: 5,251 Year 7 pupils from 44 secondary schools wrote non-fiction pieces. The AI agreed with 81% of 3,640 human judging decisions; human judges had agreed with each other 87% of the time in an earlier assessment. For 2,297 pupils, scores correlated with a similar assessment at 0.65, against 0.58 between human-judged tests the year before. In some schools, teachers judged for 5 to 10 minutes each.",
+  "caveats": "The figures come from the company that runs the system, as reported by Schools Week; its own write-up could not be opened. Both baselines come from other assessments, and no judging time without AI was given. The AI model is not named. Close call: rated mixed because agreement with teachers was lower, while consistency with the earlier test rose. The company's own post may be a few days earlier than the date used.",
+  "in_detail": "Comparative judgement scores work by having judges repeatedly choose the better of two pieces. The CJ Lightning project ran in January 2025, according to a later London South Research School account. AI judgements were each made twice to reduce position bias and were checked against teachers' decisions. The company now recommends a split of 10% human and 90% AI judgement.",
+  "sources": [
+    {
+      "title": "Using AI to judge writing 'could revolutionise' assessment, trial finds (Schools Week)",
+      "url": "https://schoolsweek.co.uk/using-ai-to-judge-writing-could-revolutionise-assessment-trial",
+      "kind": "independent"
+    },
+    {
+      "title": "Why teachers are embracing No More Marking's AI tool (London South Research School)",
+      "url": "https://researchschool.org.uk/londonsouth/news/why-teachers-are-embracing-no-more-markings-ai-tool",
+      "kind": "independent"
+    }
+  ]
+}

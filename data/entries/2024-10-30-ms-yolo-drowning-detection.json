@@ -2,7 +2,7 @@
   "id": "2024-10-30-ms-yolo-drowning-detection",
   "date": "2024-10-30",
   "added": "2026-12-21",
-  "title": "AI model spots simulated drowning in pool video more accurately: MS-YOLO",
+  "title": "Compact AI model spots acted-out drownings slightly better in pool tests: MS-YOLO",
   "project": "ms-yolo-drowning-detection",
   "category": "safety",
   "regions": [
@@ -14,19 +14,19 @@
   ],
   "maturity": "early",
   "significance": "minor",
-  "significance_reason": "Detection score 86.4% against 73.4% for the base model",
+  "significance_reason": "Under 2 points above the strongest standard detectors tested",
   "evidence": "peer-reviewed",
   "method": "controlled",
   "outcome": "advance",
-  "who": "Shenyang Aerospace University and the Shenyang Institute of Automation, Chinese Academy of Sciences.",
-  "in_short": "Volunteers acted out drowning in a pool for lab tests. A new AI model picked out swimmers in trouble more accurately than the standard model it was built from.",
-  "impact": "On the Sensors paper: on 1,445 test images, MS-YOLO reached a mean average precision of 86.4%, against 73.4% for YOLOv8n. Precision rose from 75.7% to 80.9% and recall from 71.7% to 77.8%.",
-  "caveats": "Drowning was acted out by four volunteers in one indoor pool under normal light. The baseline is a general detector, not lifeguards or a deployed alarm. The data and code are not public. No real-world use has been reported.",
-  "in_detail": "The authors adapted YOLOv8 for small, partly hidden swimmers and trained it on 6,594 images taken from above, from the poolside and at water level. They compared it with other detectors, including Faster R-CNN at 62.63% and YOLOv9n at 80.8% on the same test.",
+  "who": "Shenyang Aerospace University, with the Shenyang Institute of Automation of the Chinese Academy of Sciences.",
+  "in_short": "In lab tests, volunteers acted out drowning in an indoor pool. A compact AI model picked out the swimmers in trouble a little more accurately than standard detection models.",
+  "impact": "On the Sensors paper, on 1,445 validation images: MS-YOLO scored 86.4% mean average precision (at 0.5 overlap) for the drowning class. The comparison models scored 85.6% (YOLOv6n), 84.7% (YOLOv9n), 82.5% (YOLOv10n) and 77.2% (YOLOv8n, the model it builds on). Its precision was 80.9% and recall 77.8%, using 7.3 GFLOPs against YOLOv8n's 8.1.",
+  "caveats": "Drowning was acted out by four volunteers in one indoor pool in normal light; no real drownings, outdoor water or working pools were tested. The dataset is the authors' own and not public, and validation images were drawn at random from the same image set as training. The paper's text and table give slightly different margins; the table figures are used here. Not tested with lifeguards.",
+  "in_detail": "MS-YOLO modifies YOLOv8 with dynamic convolution and attention modules, a multi-scale pooling block and BiFPN feature fusion. It was trained and validated on 6,594 images split 8:2 at random, shot from aerial, shore and water-level views. All models were compared on the same split, along with SSD and Faster R-CNN.",
   "sources": [
     {
-      "title": "MS-YOLO: a lightweight and high-precision YOLO model for drowning detection (Sensors, via PMC)",
-      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11548417",
+      "title": "MS-YOLO: A Lightweight and High-Precision YOLO Model for Drowning Detection (Sensors, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11548417/",
       "kind": "primary"
     }
   ]

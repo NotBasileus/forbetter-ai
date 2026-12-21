@@ -1,0 +1,33 @@
+{
+  "id": "2026-10-11-anthropic-oss-scanner-results",
+  "date": "2026-10-11",
+  "added": "2026-12-21",
+  "title": "AI scans of open-source code confirm 5,674 flaws, 516 now patched: Anthropic OSS Scanner",
+  "project": "anthropic-oss-vulnerability-scanning",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Larger counts of confirmed and fixed flaws; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-05-25-anthropic-glasswing-oss-findings",
+  "who": "Anthropic, with six outside security firms reviewing findings; reported by The New Stack.",
+  "in_short": "By October, Anthropic's AI scanning of open-source code had several times more confirmed flaws than in May, and hundreds of fixes. It is now open to maintainers who ask, though most findings are still unreviewed.",
+  "impact": "Over about six months, the scanning produced more than 29,000 candidate vulnerabilities. Six external security firms reviewed 6,123, and 5,674 were confirmed valid as of October 2. 516 have been patched upstream, and 584 CVE and GitHub advisory IDs were issued. In a sample of 97 critical or high findings across 48 projects, 85 met the disclosure bar and 1 was a false positive; wolfSSL found 72 of 74 reports valid (The New Stack). In May, 1,726 were confirmed and 75 patched.",
+  "caveats": "Anthropic's figures as reported by The New Stack. About 23,000 findings remain unreviewed, and the low false-alarm rate comes from a small early sample. Anthropic acknowledged inflated severity ratings and some misread threat models. Nearly 5,000 unvalidated reports went to maintainers who asked for them. The service launched the week before the date used.",
+  "in_detail": "The opt-in OSS Scanner gives maintainers a fast track to findings about their projects, as part of Anthropic's wider cyber program. Validated findings can be disclosed 90 days after maintainers learn a human confirmed them. Eligible maintainers are also offered free access to Claude.",
+  "sources": [
+    {
+      "title": "Anthropic OSS Scanner finds vulnerabilities (The New Stack)",
+      "url": "https://thenewstack.io/anthropic-oss-scanner-vulnerabilities/",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2024-07-23-cira-ai-weather-models-cyclone-test",
+  "date": "2024-07-23",
+  "added": "2026-12-21",
+  "title": "AI weather models matched top cyclone track forecasts but missed intensity: CIRA",
+  "project": "cira-ai-weather-tropical-cyclone-test",
+  "category": "weather",
+  "regions": [
+    "Northern Hemisphere"
+  ],
+  "org_types": [
+    "research institute",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Track matched best physics models; intensity worse than simple baseline",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Researchers led by Mark DeMaria at CIRA, Colorado State University's atmospheric research institute, who did not build the models they tested.",
+  "in_short": "Scoring forecasts after the season, outside researchers found four open AI weather models placed 2023's tropical storms about as well as top standard models. But they forecast storm strength worse than simple methods, nearly always too weak.",
+  "impact": "On more than 1,200 AI forecasts of Northern Hemisphere storms in 2023, three of four models had track errors comparable to ECMWF's model. GraphCast's were up to 13% smaller from 96 hours on, not a significant difference. Added to the hurricane center's consensus, the models cut track errors by up to 11% at 120 hours. Intensity errors were worse than a climatology and persistence baseline (arXiv preprint).",
+  "caveats": "One season, scored after the fact rather than used by forecasters, with 2023 model versions. Intensity errors were significantly worse than GFS and ECMWF. All four models together made the intensity consensus worse at 12 to 60 hours. Presented at a CIRA seminar on 23 July 2024 and posted in September. A related January 2024 conference abstract could not be opened, so the result may be earlier.",
+  "in_detail": "The study ran FourCastNet v1 and v2-small, GraphCast and Pangu-Weather out to seven days and verified them with National Hurricane Center procedures. Comparisons included GFS, ECMWF, HWRF, HMON, the official forecast and statistical intensity models. Interpolated early versions, as forecasters would use them, were scored too. The models' low intensity bias grew over the first two to three days.",
+  "sources": [
+    {
+      "title": "Evaluation of Tropical Cyclone Track and Intensity Forecasts from Artificial Intelligence Weather Prediction (AI-WP) Models, seminar (CIRA)",
+      "url": "https://www.cira.colostate.edu/?p=22630",
+      "kind": "primary"
+    },
+    {
+      "title": "Evaluation of Tropical Cyclone Track and Intensity Forecasts from Artificial Intelligence Weather Prediction (AIWP) Models (arXiv)",
+      "url": "https://arxiv.org/abs/2409.06735",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "2025-08-19-kyle-texas-ai-service-requests",
+  "date": "2025-08-19",
+  "added": "2026-12-18",
+  "title": "AI agents help a Texas city resolve service requests in about half the time: Kyle",
+  "project": "kyle-texas-agentforce",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Average resolution cut from 4.37 to 2.41 days, under three times faster",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The City of Kyle, Texas, using Salesforce Agentforce.",
+  "in_short": "A Texas city began using AI agents to take residents' requests about streets, utilities and code problems. Requests now get resolved in about half the time they used to take.",
+  "impact": "Since deployment in March 2025, average resolution time fell from 4.37 days to 2.41 days, over more than 12,000 requests, with nearly 90% resolved at first contact (StateTech). No baseline was given for first-contact resolution.",
+  "caveats": "City figures reported in a trade magazine, with no comparison group and under six months of data. Other changes to how the city handles requests may have contributed; the AI's share is not separated.",
+  "in_detail": "The city deployed Agentforce across streets, utilities, code enforcement and administrative services, going live in March 2025. Salesforce first reported the request count, first-contact rate and an average under 2.5 days on 19 August 2025. StateTech gave the city's earlier average, which is the comparison.",
+  "sources": [
+    {
+      "title": "Kyle, Texas: Agentforce for city government (Salesforce news story)",
+      "url": "https://www.salesforce.com/news/stories/kyle-texas-agentforce-city-government/",
+      "kind": "primary"
+    },
+    {
+      "title": "Kyle, Texas, uses AI to expedite citizen service delivery (StateTech)",
+      "url": "https://statetechmagazine.com/article/2025/08/kyle-texas-uses-ai-expedite-citizen-service-delivery",
+      "kind": "independent"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-21",
+      "note": "Date corrected from 2025-08-25 to 2025-08-19, when Salesforce first reported the results; id changed from 2025-08-25-kyle-texas-ai-service-requests. Added the Salesforce source. Ratings unchanged."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2026-09-08-zeta-zeros-bound-independent-proof",
+  "date": "2026-09-08",
+  "added": "2026-12-21",
+  "title": "Independent proof confirms AI-found zeta zeros bound: Claude zeta zeros bound",
+  "project": "claude-zeta-zeros-bound",
+  "category": "science",
+  "regions": [
+    "France",
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "research institute",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Confirms a bound already on the site by a second proof",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Youness Lamzouri of the Université de Lorraine and CNRS, with formal certificates from Axiom Math's AxiomProver.",
+  "in_short": "A mathematician in France found a new, simpler proof of a bound on the Riemann zeta function's zeros first proved by Anthropic's Claude. The bound says about two-thirds of the zeros behave as the Riemann hypothesis predicts; another AI system wrote a computer-checked version of the proof.",
+  "impact": "On the arXiv preprint, Lamzouri proves by a different, more direct route that more than 67.25% of the zeta function's nontrivial zeros are simple and on the critical line, recovering the bound first produced by Claude. He adds two estimates not in the Claude paper: at least 88.76% of zeros are simple or on the critical line, and the average of the two proportions is at least 83.62%.",
+  "caveats": "A preprint, not peer reviewed at this stage. It confirms the bound with a second proof rather than checking the Claude proof step by step; the paper credits Alpöge and Furman with verifying that proof. Dated by the arXiv listing of 8 September 2026; a first version may be a few days earlier. Neither result proves the Riemann hypothesis itself.",
+  "in_detail": "Both proofs reduce to the same Montgomery-Taylor extremal problem, but this one reaches it by a more direct argument and adds bounds for zeros that are simple or on the critical line. An appendix reports that AxiomProver, an AI system under development at Axiom Math, autonomously generated Lean formal certificates for the main proposition and theorem.",
+  "updates": "2026-08-10-claude-zeta-zeros-bound",
+  "sources": [
+    {
+      "title": "A new proof that more than 2/3 of the zeros of the Riemann zeta function are simple and on the critical line (arXiv 2609.02882)",
+      "url": "https://arxiv.org/abs/2609.02882",
+      "kind": "primary"
+    }
+  ]
+}

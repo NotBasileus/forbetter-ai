@@ -271,9 +271,9 @@
    "found_by": [
     "lead"
    ],
-   "outcome": "entry",
-   "entry_id": "2024-05-14-sentinel2-methane-vision-transformer",
-   "reason": "An EGU24 abstract (updated 2024-03-08) came earlier but gave no figures, so dated to the paper. 'State of the art' unnamed: minor, like STARCOP."
+   "outcome": "on-site",
+   "entry_id": "2024-05-14-geolabe-methane-vision-transformer",
+   "reason": "An EGU24 abstract (updated 2024-03-08) came earlier but gave no figures, so dated to the paper. 'State of the art' unnamed: minor, like STARCOP. Written up the same night by the nightly run; that entry kept."
   },
   {
    "title": "How we're using AI to help cities tackle extreme heat (Google)",
@@ -283,9 +283,8 @@
    "found_by": [
     "lead"
    ],
-   "outcome": "entry",
-   "entry_id": "2024-09-04-google-heat-resilience-14-cities",
-   "reason": "Pilot coverage only (14 cities): method none, minor; maturity early since no outcome measured in the pilot."
+   "outcome": "skipped",
+   "reason": "Launch and 14-city pilot with nothing measured (same call as the 2026-12-21 nightly run)"
   },
   {
    "title": "AI tool analyses Melbourne and Brisbane hot spots",

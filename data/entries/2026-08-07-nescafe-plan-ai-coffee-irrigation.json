@@ -1,0 +1,37 @@
+{
+  "id": "2026-08-07-nescafe-plan-ai-coffee-irrigation",
+  "date": "2026-08-07",
+  "added": "2026-12-21",
+  "title": "AI-run drip irrigation cut coffee farms' power spending about 15% in pilot: Nescafé Plan",
+  "project": "nescafe-plan-smart-irriga",
+  "category": "food-water",
+  "regions": [
+    "Brazil"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "About 15% lower power spending; water figure only a best case",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Nestlé, through its Nescafé Plan sustainability program, with the irrigation company Smart Irriga, on 20 coffee farms in Espírito Santo, Brazil.",
+  "in_short": "On 20 Brazilian coffee farms, an AI system that decides each day whether to switch on drip irrigation cut electricity spending for pumping, the pilot's backers report. Water use also fell, but only a best-case figure was given.",
+  "impact": "Electricity spending fell about 15%, because pumps ran only as long as needed, and water use per kilogram of coffee fell by up to 36%. Neither figure comes with a baseline or period (Agrolink and Compre Rural, in Portuguese). The pilot received about R$400,000.",
+  "caveats": "Figures come from the pilot's backers via farm-trade press; the method, period and comparison are not stated. The 36% water figure is a maximum, so it is not used for the rating. Effects on yield are described only as expectations. The farms already used drip irrigation before the pilot. The result may have been announced before the earliest article found.",
+  "in_detail": "Weather stations on each plot record air temperature, rainfall, relative humidity and evapotranspiration every day. The AI platform uses these readings to decide whether the plants need water, starts the drip system and stops it once the right amount has been applied. The pilot sits within a sustainability program covering 3,800 farms.",
+  "sources": [
+    {
+      "title": "Cafeicultura capixaba testa IA para enfrentar desafios climáticos e economizar água (Agrolink, in Portuguese)",
+      "url": "https://www.agrolink.com.br/noticias/cafeicultura-capixaba-testa-ia-para-enfrentar-desafios-climaticos-e-economizar-agua_517589.html",
+      "kind": "independent"
+    },
+    {
+      "title": "20 fazendas de café entregaram a irrigação para uma inteligência artificial (Compre Rural, in Portuguese)",
+      "url": "https://www.comprerural.com/trends/20-fazendas-de-cafe-entregaram-a-irrigacao-para-uma-inteligencia-artificial-decidir-quando-ligar-e-desligar-consumo-de-agua-caiu-ate-36-e-gasto-com-energia-cerca-de-15/",
+      "kind": "independent"
+    }
+  ]
+}

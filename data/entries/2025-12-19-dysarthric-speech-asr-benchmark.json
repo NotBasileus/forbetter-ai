@@ -1,0 +1,32 @@
+{
+  "id": "2025-12-19-dysarthric-speech-asr-benchmark",
+  "date": "2025-12-19",
+  "added": "2026-12-21",
+  "title": "Speech-to-text AI handled mild dysarthria but failed severe cases in tests: Strathclyde",
+  "project": "commercial-asr-dysarthric-speech",
+  "category": "accessibility",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Fails severe cases; no comparison with human listeners",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Researchers at the University of Strathclyde, testing speech recognition services and multimodal models from OpenAI, Google and others.",
+  "in_short": "In tests on recordings of people with dysarthria, which slurs speech, AI speech-to-text tools handled mild cases almost as well as typical speech. For severe cases, they got about half the words wrong or more.",
+  "impact": "Tested on the TORGO recordings of dysarthric speech (University of Strathclyde record of the arXiv preprint). Word error rates were 3–5% for mild dysarthria, near typical-speech benchmarks, but above 49% for severe dysarthria in every system. A prompt asking for verbatim transcription cut GPT-4o's word error rate by 7.36 percentage points, while Gemini models did worse with it.",
+  "caveats": "A preprint, not peer reviewed, tested on an existing research recording set rather than with people using the tools. The record does not give the number of speakers or cost and speed figures. The authors report that meaning was partly recoverable at high error rates, without figures on the page.",
+  "in_detail": "Researchers tested four speech recognition services (AssemblyAI, Whisper large-v3, Deepgram Nova-3 and Nova-3 Medical) and four multimodal models (GPT-4o, GPT-4o Mini, Gemini 2.5 Pro and Gemini 2.5 Flash). None was tuned for dysarthria. Errors rose steadily with severity, and semantic measures were reported alongside word error rate.",
+  "sources": [
+    {
+      "title": "Zero-shot recognition of dysarthric speech using commercial automatic speech recognition and multimodal large language models (University of Strathclyde, arXiv 2512.17474)",
+      "url": "https://strathprints.strath.ac.uk/95189/",
+      "kind": "primary"
+    }
+  ]
+}

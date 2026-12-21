@@ -1,0 +1,32 @@
+{
+  "id": "2025-11-18-etalytics-ntt-bonn-cooling-pilot",
+  "date": "2025-11-18",
+  "added": "2026-12-21",
+  "title": "AI cooling control cut a data center's cooling energy nearly 20%: NTT in Bonn",
+  "project": "etalytics-ntt-bonn-cooling",
+  "category": "energy",
+  "regions": [
+    "Germany"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Cooling energy nearly 20% lower; baseline not described",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "NTT Global Data Centers, with the energy software company etalytics.",
+  "in_short": "At a data center in Bonn, Germany, AI software began optimizing the cooling plant in a pilot. The operator says it cut the plant's energy use by about a fifth in the first few months.",
+  "impact": "NTT's blog reports a reduction of nearly 20% in the cooling system's energy use in the first few months of AI-based optimisation at its Rhine-Ruhr 1 data center, and 19.1% less chiller energy within the outdoor temperatures seen so far. It expects savings of up to 25% over a full year, a projection, not a measurement.",
+  "caveats": "The operator's own figures from a pilot at one site, with no outside check. The blog does not say what the savings were measured against or exactly how long the pilot had run. A few months covers only part of the year's weather. Rated on energy use, an efficiency outcome.",
+  "in_detail": "etalytics' etaONE platform builds a digital twin of the cooling circuit, including plate heat exchangers, chillers and pumps, from historical data and physical models, and moves the plant from static settings to continuous optimisation. The software runs on a server at the site. A feasibility study on past data came first; extending it to other NTT sites is described as a next step.",
+  "sources": [
+    {
+      "title": "AI in action: saving energy, cutting costs and keeping data centers cool (NTT DATA)",
+      "url": "https://www.nttdata.com/en-us/insights/blog/ai-in-action-saving-energy-cutting-costs-and-keeping-data-centers-cool",
+      "kind": "primary"
+    }
+  ]
+}

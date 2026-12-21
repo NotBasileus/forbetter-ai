@@ -1,0 +1,38 @@
+{
+  "id": "2026-08-02-michigan-snap-ai-case-reads",
+  "date": "2026-08-02",
+  "added": "2026-12-21",
+  "title": "AI checks of food aid payments flagged $150,000 in possible errors, state says: Michigan",
+  "project": "michigan-snap-ai-case-reader",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Count of flagged errors; no change in error rate shown",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Michigan's Department of Health and Human Services, using Google Vertex AI; reported by Michigan Public and Michigan Advance.",
+  "in_short": "Michigan uses an AI tool to check food aid payments for mistakes before they go out. The state says it reviewed thousands of payments and caught possible errors, but no change in its error rate has been reported.",
+  "impact": "The department's chief operating officer told a state Senate subcommittee in March 2026 that over three months the tool reviewed 17,500 payments, ran about 1,500 case reads and caught more than $150,000 in potential payment errors (Michigan Public). Michigan's SNAP error rate was nearly 10% the year before.",
+  "caveats": "State figures given in testimony. Potential errors are not confirmed errors, and no count of errors corrected or of benefits wrongly held back is reported. The ACLU of Michigan has requested records on the tool's accuracy, including for complex and non-English cases; no outside test has been published. The testimony was given in March 2026, before the date used, which is that of the first dated report found.",
+  "in_detail": "The department calls the process a pre-certification case read: the AI reviews cases before payments are issued, alongside optical character recognition of documents such as pay stubs. Under federal law, states with SNAP error rates above 6% must pay part of benefit costs.",
+  "sources": [
+    {
+      "title": "ACLU of Michigan questions use of AI in assessing SNAP payments across the state (Michigan Public)",
+      "url": "https://www.michiganpublic.org/health/2026-08-02/aclu-of-michigan-questions-use-of-ai-in-assessing-snap-payments-across-the-state",
+      "kind": "independent"
+    },
+    {
+      "title": "Michigan's use of AI to process SNAP applications draws concerns about past automation failures (Michigan Advance, via Route Fifty)",
+      "url": "https://www.route-fifty.com/artificial-intelligence/2026/03/michigans-use-ai-process-snap-applications-draws-concerns-about-past-automation-failures/412395",
+      "kind": "independent"
+    }
+  ]
+}

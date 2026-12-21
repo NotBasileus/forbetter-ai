@@ -1,0 +1,43 @@
+{
+  "id": "2026-11-04-scdori-glioblastoma-regulators",
+  "date": "2026-11-04",
+  "added": "2026-12-21",
+  "title": "AI-predicted switch slowed brain cancer cells and helped mice live longer: scDORI",
+  "project": "scdori-glioblastoma",
+  "category": "health",
+  "regions": [
+    "Germany",
+    "United Kingdom"
+  ],
+  "org_types": [
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Lab-confirmed prediction; no comparison with other methods given",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "EMBL, the German Cancer Research Center (DKFZ) and the Wellcome Sanger Institute, in two studies published in Nature.",
+  "in_short": "A deep learning tool mapped what controls how glioblastoma cells change state, and pointed to a gene that locks them in a less changeable state. In lab and mouse tests, boosting that gene made tumours less aggressive and mice lived longer.",
+  "impact": "scDORI analysed gene regulation in more than 1 million tumour cells, with an atlas built from 12 patients' tumours. Its predictions guided experiments: raising MYT1L in patient-derived cancer cells reduced their switching between states and their malignant behaviour. Mice given these modified tumours had less tumour growth and invasion and survived longer than controls. The releases give no survival figures (EMBL release).",
+  "caveats": "Cells, organoids and mice only; the institute says treatment for patients may still be some way off. No survival figures or mouse numbers are given. The atlas comes from 12 patients. No comparison with other ways of finding regulators is reported. Coverage dates the paper November 3; the EMBL release gives November 4.",
+  "in_detail": "scDORI infers enhancer-driven gene regulatory networks at single-cell resolution from single-nucleus multiome data, using natural variation among cells to link regulators to targets. A second machine learning method mapped where each cell state sits within tumours. Patient-derived organoids reproduced the atlas's state trajectories. MYT1L acted as a safeguard repressor of the master regulators of alternative states.",
+  "sources": [
+    {
+      "title": "Understanding the rules of brain cancer (EMBL)",
+      "url": "https://embl.org/news/science-technology/understanding-the-rules-of-brain-cancer/",
+      "kind": "primary"
+    },
+    {
+      "title": "Coverage of the glioblastoma plasticity study (Neuroscience News)",
+      "url": "https://neurosciencenews.com/glioblastomas-cellular-plasticity-cancer-32383/",
+      "kind": "independent"
+    },
+    {
+      "title": "AI reveals a hidden weakness in the deadliest form of brain cancer (ScienceDaily)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+      "kind": "independent"
+    }
+  ]
+}

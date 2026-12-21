@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-10-ct-body-composition-fitness-score",
+  "date": "2026-12-10",
+  "added": "2026-12-21",
+  "title": "AI read fitness from routine heart-scan CTs, linked to lower death risk: Cedars-Sinai",
+  "project": "cedars-sinai-ct-body-composition",
+  "category": "health",
+  "regions": [
+    "United States",
+    "Canada"
+  ],
+  "org_types": [
+    "hospital",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Said to beat BMI and age on fitness; no figures given",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Cedars-Sinai researchers with Yale, Columbia, the University of Calgary, the University of Ottawa Heart Institute and 12 other hospitals, published in European Heart Journal - Cardiovascular Imaging.",
+  "in_short": "On past heart scans, an AI measured fat, muscle and bone on the routine CT taken alongside them. From this it estimated patients' fitness without an exercise test. Patients it rated fit had a lower risk of dying over about four years.",
+  "impact": "The study covered 36,471 patients. In 4,168 who did a treadmill test, the score was checked against completing at least seven minutes. Researchers say it predicted fitness better than BMI or age, but give no figures. In 26,553 PET patients followed for a median 4.3 years, those rated fit had a 24% lower risk of cardiovascular death. Their risk of death from any cause was 30% lower, adjusted for age, sex, BMI and history (ESC release).",
+  "caveats": "Past scans only; the score has not been used to guide care. The comparison with BMI and age has no figures, so it is rated minor. The lower death risks show the score sorts patients, not that using it helps them; the researchers plan to test that next. Several authors report industry ties.",
+  "in_detail": "Fully automated software quantified subcutaneous, visceral and intermuscular fat, skeletal muscle and bone. It used the CT scan taken during SPECT or PET myocardial perfusion imaging to improve image quality. The fitness score was developed on Yale and Ottawa patients and tested on Calgary and Columbia patients, with treadmill exercise capacity as the reference. Prognosis was assessed in a separate multicentre PET cohort, with adjusted analyses.",
+  "sources": [
+    {
+      "title": "AI analysis of body composition can gauge fitness of heart patients (European Society of Cardiology)",
+      "url": "https://www.escardio.org/news/press/press-releases/ai-analysis-of-body-composition-can-gauge-fitness-of-heart-patients/",
+      "kind": "primary"
+    },
+    {
+      "title": "AI tool estimates heart patients' fitness from routine CT scans (News-Medical)",
+      "url": "https://news-medical.net/news/20261209/AI-tool-estimates-heart-patients-fitness-from-routine-CT-scans.aspx",
+      "kind": "independent"
+    }
+  ]
+}

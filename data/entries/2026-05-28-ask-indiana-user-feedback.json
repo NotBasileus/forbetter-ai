@@ -1,0 +1,38 @@
+{
+  "id": "2026-05-28-ask-indiana-user-feedback",
+  "date": "2026-05-28",
+  "added": "2026-12-21",
+  "title": "Nearly half of feedback on Indiana's AI assistant was negative: Ask Indiana",
+  "project": "ask-indiana",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "User ratings split, with no comparison to the old search",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "The State of Indiana, analysing feedback left on its Ask Indiana assistant.",
+  "in_short": "Indiana reviewed two years of feedback on the AI assistant that answers questions on its state website. Some people found it quick and accurate for common questions, but slightly more rated it negatively, citing timeouts, broken links and outdated answers.",
+  "impact": "In the state's analysis of 94 feedback responses from June 2024 to May 2026, 41% rated their experience positive, 13% neutral and 46% negative. 45% said they would use it again and 41% said they would not. Timeouts, outdated or wrong information and broken links were the main complaints; the analysis does not count them.",
+  "caveats": "A small, self-selected set of replies against hundreds of thousands of questions, so it may not reflect typical users. Early replies were partly internal testing, and about 8 spam replies appear to be counted. The state reviewed its own tool, with no comparison to the old search. Rated mixed because users' reports split. Dated by the analysis; when it was posted is not stated.",
+  "in_detail": "The state grouped open feedback into positive and negative themes and tallied overall ratings and intent to return. The analysis splits the period into early, middle and late phases, but only in words. Ask Indiana replaced keyword search on the in.gov homepage at its production launch on April 22, 2025, and the state reports 455,410 questions asked.",
+  "updates": "2026-02-26-ask-indiana-resident-user-test",
+  "sources": [
+    {
+      "title": "Ask Indiana AI chatbot feedback analysis (State of Indiana, PDF)",
+      "url": "https://www.in.gov/digital-state-survey/files/ask-indiana-feedback-analysis.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Ask Indiana (Indiana Digital State Survey)",
+      "url": "https://www.in.gov/digital-state-survey/ask-indiana",
+      "kind": "primary"
+    }
+  ]
+}

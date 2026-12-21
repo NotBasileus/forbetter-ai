@@ -1,0 +1,48 @@
+{
+  "id": "2026-08-17-numi-ai-tutor-mastery-experiment",
+  "date": "2026-08-17",
+  "added": "2026-12-21",
+  "title": "AI tutor helped pupils fix mistakes but did not clearly raise scores a week later: NUMI",
+  "project": "numi-ai-math-tutor",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No clear test gain a week later over non-AI software",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Researchers led by Philip Oreopoulos and Michael Liut of the University of Toronto, with 20 schools in Hamilton County, Tennessee.",
+  "in_short": "In a randomized trial in Tennessee middle schools, an AI tutor helped pupils recover from mistakes during fraction practice. A week later they scored no better than pupils using the software without AI, apart from a small, uncertain gain on practiced problems.",
+  "impact": "In one 50-minute session with more than 6,000 students, AI help after errors raised the share of correct next attempts. On a test a week later, AI alone had no significant effect on practiced or new problems. Paired with a rule of three correct answers in a row, AI pupils scored 40.2% on practiced problems against 37.0% (p = 0.065), with no gain on new problems (EdWorkingPaper).",
+  "caveats": "Written by the tutor's builders and not yet peer reviewed, though pre-registered. One session with a one-week follow-up, so lasting effects are unknown. Pupils using AI attempted fewer questions. The one gain was marginally significant, on problems like those practiced. Rated mixed because practice improved while test scores did not clearly rise.",
+  "in_detail": "The pre-registered field experiment randomized students across AI versus standard computer-assisted support, mastery versus non-mastery progression, and two topics, all on the NUMI platform, so it isolates the AI tutor's effect. Outcomes were in-platform behaviour and a 15-minute delayed test of practiced and unpracticed items, analysed for 6,327 students.",
+  "sources": [
+    {
+      "title": "Making AI tutoring productive: evidence from a mastery-based math practice experiment (EdWorkingPaper 26-1552)",
+      "url": "https://edworkingpapers.com/ai26-1552",
+      "kind": "primary"
+    },
+    {
+      "title": "Making AI tutoring productive (NBER Working Paper 35621)",
+      "url": "https://www.nber.org/papers/w35621",
+      "kind": "primary"
+    },
+    {
+      "title": "Can an AI tutor help students improve at math? UTM study investigates (University of Toronto Mississauga)",
+      "url": "https://www.utm.utoronto.ca/main-news/can-ai-tutor-help-students-improve-math-utm-study-investigates",
+      "kind": "primary"
+    },
+    {
+      "title": "Slow math: kids may learn more when AI makes them review mistakes (The Hechinger Report)",
+      "url": "https://hechingerreport.org/?p=117472",
+      "kind": "independent"
+    }
+  ]
+}

@@ -463,9 +463,9 @@
    "found_by": [
     "lead"
    ],
-   "outcome": "entry",
-   "entry_id": "2026-05-28-ask-indiana-chatbot-feedback",
-   "reason": "Users feedback 46% negative vs 41% positive: mixed"
+   "outcome": "on-site",
+   "entry_id": "2026-05-28-ask-indiana-user-feedback",
+   "reason": "Users feedback 46% negative vs 41% positive: mixed Written up the same night by the nightly run; that entry kept."
   },
   {
    "title": "Norfolk AI handles over 40% of non-emergency calls",
@@ -475,9 +475,9 @@
    "found_by": [
     "lead"
    ],
-   "outcome": "entry",
-   "entry_id": "2026-10-09-norfolk-ai-nonemergency-calls",
-   "reason": "remio.ai lead source looks machine-written; used WHRO. Its figure is about a third fewer non-emergency calls for staff, not over 40%"
+   "outcome": "on-site",
+   "entry_id": "2026-10-09-norfolk-e911-ai-non-emergency-calls",
+   "reason": "remio.ai lead source looks machine-written; used WHRO. Its figure is about a third fewer non-emergency calls for staff, not over 40% Written up the same night by the nightly run; that entry kept."
   },
   {
    "title": "Meet Oak Parker: how one community is using AI (Granicus)",
@@ -487,9 +487,9 @@
    "found_by": [
     "lead"
    ],
-   "outcome": "entry",
-   "entry_id": "2026-07-14-oak-parker-village-chatbot-launch",
-   "reason": "Vendor blog with usage shares only: method none, minor (dated from page datePublished)."
+   "outcome": "on-site",
+   "entry_id": "2026-08-14-oak-parker-early-use",
+   "reason": "Vendor blog with usage shares only: method none, minor (dated from page datePublished). Written up the same night by the nightly run; that entry kept."
   },
   {
    "title": "Justice Transcribe (UK Ministry of Justice AI unit)",

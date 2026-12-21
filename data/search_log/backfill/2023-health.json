@@ -716,9 +716,8 @@
    "found_by": [
     "lead"
    ],
-   "outcome": "entry",
-   "entry_id": "2023-08-28-colonoscopy-cade-21-trial-meta-analysis",
-   "reason": "Mentioned only in the CADILLAC entry's caveats; now its own entry. Mixed: miss rate down, advanced adenomas not; rated on the lower outcome (minor)."
+   "outcome": "skipped",
+   "reason": "A meta-analysis pooling earlier trials, not a result for one system; pooled reviews are not entries (as the nightly run and earlier runs ruled)"
   },
   {
    "title": "RSNA press release 2453",

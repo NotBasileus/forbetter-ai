@@ -1,0 +1,42 @@
+{
+  "id": "2023-09-08-ml-fano-variety-dimension",
+  "date": "2023-09-08",
+  "added": "2026-12-21",
+  "title": "Machine learning guided a new proof about basic geometric shapes: Imperial, Nottingham",
+  "project": "fano-variety-machine-learning",
+  "category": "science",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "New proof, with no measure of how much the AI helped",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Mathematicians at Imperial College London and the University of Nottingham, published in Nature Communications.",
+  "in_short": "Mathematicians trained a machine learning model to read the dimension of basic geometric shapes from a numerical fingerprint. Its near-perfect accuracy pointed them to a relationship they then proved by conventional methods.",
+  "impact": "On Imperial's release about the Nature Communications paper: a model trained on examples predicted Fano varieties' dimension from their quantum periods with 99% accuracy. Guided by the model, the team proved the relationship with conventional methods. The journal page would not open.",
+  "caveats": "The 99% accuracy is the team's own figure, with no comparison method. The proof was the mathematicians' work; the AI pointed to the pattern. No measure is given of how much time or effort the AI saved. Close call: rated minor because the releases do not describe the proved result as a long-open problem. An earlier preprint may exist, so the result may be earlier.",
+  "in_detail": "Each Fano variety carries a sequence of numbers, its quantum period, that acts as a fingerprint. It had been suggested that this sequence fixes the variety's dimension. With no theory for how, the idea could not be tested across the known set. A model trained on examples predicted dimension from the sequence, and its success guided a conventional proof. The work feeds a long-running effort to build a periodic table of these shapes.",
+  "sources": [
+    {
+      "title": "Machine learning unravels mysteries of atomic shapes (University of Nottingham)",
+      "url": "https://nottingham.ac.uk/news/machine-learning-unravels-mysteries-of-atomic-shapes",
+      "kind": "primary"
+    },
+    {
+      "title": "Machine learning used to probe the building blocks of shapes (Imperial College London)",
+      "url": "https://imperial.ac.uk/news/248176/machine-learning-used-probe-building-blocks",
+      "kind": "primary"
+    },
+    {
+      "title": "Machine learning used to probe the building blocks of shapes (EurekAlert release, with article date)",
+      "url": "https://www.eurekalert.org/news-releases/1003723",
+      "kind": "primary"
+    }
+  ]
+}

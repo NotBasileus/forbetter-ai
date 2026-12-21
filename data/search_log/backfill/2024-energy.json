@@ -261,9 +261,9 @@
    "found_by": [
     "lead"
    ],
-   "outcome": "entry",
-   "entry_id": "2024-04-22-nrel-ai-wind-plant-wake-steering",
-   "reason": "Land saving for the same output read as efficiency (lower reading): minor."
+   "outcome": "on-site",
+   "entry_id": "2024-05-07-nrel-ai-wake-steering-land-use",
+   "reason": "Land saving for the same output read as efficiency (lower reading): minor. Written up the same night by the nightly run; that entry kept."
   },
   {
    "title": "Simulator-based reinforcement learning for data center cooling optimization (Meta Engineering)",
@@ -273,8 +273,9 @@
    "found_by": [
     "lead"
    ],
-   "outcome": "entry",
-   "entry_id": "2024-09-10-meta-rl-data-center-cooling"
+   "outcome": "on-site",
+   "entry_id": "2024-09-10-meta-data-center-cooling-rl-pilot",
+   "reason": "Written up the same night by the nightly run; that entry kept."
   },
   {
    "title": "Engineers use AI to wrangle fusion power for the grid (Princeton)",
@@ -284,9 +285,9 @@
    "found_by": [
     "lead"
    ],
-   "outcome": "entry",
-   "entry_id": "2024-02-21-diii-d-rl-tearing-avoidance",
-   "reason": "Single AI-controlled discharge vs reference discharges: minor."
+   "outcome": "on-site",
+   "entry_id": "2024-02-21-princeton-diii-d-tearing-avoidance",
+   "reason": "Single AI-controlled discharge vs reference discharges: minor. Written up the same night by the nightly run; that entry kept."
   },
   {
    "title": "Machine learning model to predict power outage duration: case study for electric utilities (PMC)",

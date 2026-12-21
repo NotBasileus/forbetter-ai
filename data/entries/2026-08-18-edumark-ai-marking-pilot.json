@@ -1,0 +1,33 @@
+{
+  "id": "2026-08-18-edumark-ai-marking-pilot",
+  "date": "2026-08-18",
+  "added": "2026-12-21",
+  "title": "AI-drafted marking checked by staff cut grading time by half or more: EduMark AI",
+  "project": "edumark-ai",
+  "category": "education",
+  "regions": [
+    "United Kingdom",
+    "China"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Marking time cut 50-60%, short of the threefold efficiency bar",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Queen Mary University of London's EduMark AI team, with its engineering schools in London and China.",
+  "in_short": "In a pilot at Queen Mary University of London's engineering schools, AI drafted grades and feedback that staff then checked, cutting marking time by half or more. Most students rated the feedback good.",
+  "impact": "On the project page: in a shadow-marking pilot with over 200 students, marking time fell 50–60%. One batch of 40 lab reports took about 230 minutes with AI, against about 610 by hand. AI grades fell within 0–10% of educators' grades, and 86% of students rated the AI feedback good or excellent.",
+  "caveats": "Reported by the project team on a university page, with no outside check. The page does not say how grade variance was measured, how many submissions were compared, which modules took part, or when the pilot ran. Students' ratings are their own views. The time saved went to staff; the page does not say whether students got feedback sooner. The only date is the page's metadata, so the result may be earlier.",
+  "in_detail": "Educators and the AI marked the same anonymised submissions in parallel, in the School of Engineering and Materials Science in London and Queen Mary Engineering School in China. The team chose ChatGPT Plus after comparing it with Gemini, Graide and Timely Grader. Staff reviewed AI feedback before students saw it, and the team warns results may vary across subjects.",
+  "sources": [
+    {
+      "title": "EduMark AI project profile (Queen Mary University of London, Centre for Excellence in AI in Education)",
+      "url": "https://www.qmul.ac.uk/queenmaryacademy/educators/innovation-and-scholarship/innovative-pedagogies/centre-for-excellence-in-ai-in-education/project-profiles/projects/edumark-ai/",
+      "kind": "primary"
+    }
+  ]
+}

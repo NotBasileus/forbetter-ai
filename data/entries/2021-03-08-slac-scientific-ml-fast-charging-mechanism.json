@@ -1,0 +1,38 @@
+{
+  "id": "2021-03-08-slac-scientific-ml-fast-charging-mechanism",
+  "date": "2021-03-08",
+  "added": "2026-12-21",
+  "title": "Machine learning found one cause of battery wear from fast charging: SLAC, Stanford",
+  "project": "slac-scientific-ml-battery-kinetics",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "A lab finding with no measured comparison",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at Stanford University, SLAC National Accelerator Laboratory and MIT, funded by the Toyota Research Institute, published in Nature Materials.",
+  "in_short": "In lab studies, physics-guided machine learning helped researchers find one reason fast charging shortens lithium-ion battery life. Some particles in the electrode give up lithium much faster than their neighbours.",
+  "impact": "The team used X-ray images of nickel-manganese-cobalt cathode particles during fast charging. The approach showed that particles release lithium at very different rates. Fast-releasing particles then speed up further, a self-reinforcing pattern that strains the electrode. Researchers had assumed particles released lithium at about the same rate. On SLAC's and Stanford HAI's articles about the Nature Materials paper; no figures were given.",
+  "caveats": "A mechanism found in lab measurements, with no figure for how much it could extend battery life and no comparison with other analysis methods. The claim that combined approaches could cut development time by up to two-thirds is a projection and is not rated. The full paper could not be opened.",
+  "in_detail": "Rather than fitting a model to data alone, the team had the algorithm select or learn the governing equations. It combined physics-based models with X-ray data from SLAC's Stanford Synchrotron Radiation Lightsource. It also used scanning transmission X-ray microscopy at Berkeley Lab's Advanced Light Source. The learned kinetics showed that particles themselves control how fast lithium leaves them during fast charging.",
+  "sources": [
+    {
+      "title": "In a leap for battery research, machine learning gets scientific smarts (SLAC)",
+      "url": "https://www6.slac.stanford.edu/news/2021-03-08-leap-battery-research-machine-learning-gets-scientific-smarts",
+      "kind": "primary"
+    },
+    {
+      "title": "Battery research gets machine learning boost (Stanford HAI)",
+      "url": "https://hai.stanford.edu/news/battery-research-gets-machine-learning-boost",
+      "kind": "primary"
+    }
+  ]
+}

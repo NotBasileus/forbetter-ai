@@ -1,0 +1,32 @@
+{
+  "id": "2026-10-12-lightwell-java-fixes",
+  "date": "2026-10-12",
+  "added": "2026-12-21",
+  "title": "AI-driven project delivers over 400 fixes for vulnerable Java libraries: Lightwell",
+  "project": "lightwell-red-hat-ibm",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Count of fixes, with nothing to compare it to",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Red Hat and IBM; reported by TechTarget.",
+  "in_short": "Red Hat and IBM use AI to find security flaws in Java libraries and ship patches, including for older versions that companies still run. Their first results counted more than 400 fixes.",
+  "impact": "From July to October 2026, Lightwell produced more than 400 fixes, all in Java libraries, including patches for older library versions still in production (TechTarget).",
+  "caveats": "The project's figures as reported by TechTarget; its own report was not opened, and no outside check, false-alarm rate or CVE count is given.",
+  "in_detail": "Lightwell uses AI both to find and to fix flaws, and patches older library versions that remain in production as well as current ones. Red Hat is a CVE Numbering Authority.",
+  "sources": [
+    {
+      "title": "AI security projects deliver first fixes for vulnerable Java libraries (TechTarget)",
+      "url": "https://www.techtarget.com/it-infrastructure/news/366651908/AI-security-projects-deliver-first-fixes-for-vulnerable-Java-libraries",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2026-10-30-dunkerque-tandem-ai-scribe-pilot",
+  "date": "2026-10-30",
+  "added": "2026-12-21",
+  "title": "AI scribe drafted over 1,000 reports in a three-month pilot: Dunkerque hospital",
+  "project": "dunkerque-tandem-ai-scribe",
+  "category": "health",
+  "regions": [
+    "France"
+  ],
+  "org_types": [
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Report count and review time, with no earlier figure",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Alexandra Lepève hospital in Dunkerque, France, with the AI company Tandem Health.",
+  "in_short": "A hospital in northern France piloted an AI assistant that listens to consultations and drafts the report for doctors to check. Doctors used it for more than a thousand reports, but how much time it saved was not measured.",
+  "impact": "Per Presse-citron, the three-month pilot produced more than 1,000 draft reports, and doctors spent about 1 minute 34 seconds on average reviewing each one, according to the hospital director. The tool is aimed at 224 of the hospital's health professionals.",
+  "caveats": "Figures come from the hospital director in a news interview, with no baseline for how long reports took before. Accuracy and patient outcomes were not measured, and doctors' views are given only as quotes. The pilot may have been announced before this article. Article in French.",
+  "in_detail": "An ambient scribe that transcribes the consultation and drafts a structured report, built on speech and language models from ElevenLabs and OpenAI. Tandem Health says the assistant is used in about a hundred French facilities; that figure was not checked.",
+  "sources": [
+    {
+      "title": "At Dunkerque hospital, an AI now assists doctors (Presse-citron, in French)",
+      "url": "https://www.presse-citron.net/nous-sommes-davantage-concentres-sur-le-patient-a-lhopital-de-dunkerque-une-ia-assiste-desormais-les-medecins/",
+      "kind": "independent"
+    }
+  ]
+}

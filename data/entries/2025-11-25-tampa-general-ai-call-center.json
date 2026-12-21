@@ -1,0 +1,43 @@
+{
+  "id": "2025-11-25-tampa-general-ai-call-center",
+  "date": "2025-11-25",
+  "added": "2026-12-21",
+  "title": "AI voice agent cut call waits from 6.2 to 2.4 minutes: Tampa General Hospital",
+  "project": "tampa-general-hyro-call-center",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Wait time cut 58%; efficiency gains below threefold",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Tampa General Hospital in Florida, with the voice AI company Hyro.",
+  "in_short": "Tampa General Hospital put an AI voice agent on its patient phone lines. Callers waited less than half as long as before, fewer hung up, and more appointments were booked, the hospital and vendor say.",
+  "impact": "Per Hyro's release and hospital executives quoted by Fierce Healthcare, the daily call abandonment rate fell 56%, from 34% to 14.9%, and average wait time fell 58%, from 6.2 to 2.4 minutes. Appointments booked by the hospital's experience center rose 21% within two weeks of go-live. The agent had answered almost half a million calls by 1 December 2025.",
+  "caveats": "Figures come from the vendor and the hospital, with no stated comparison period or method and no outside check. The appointment rise covers only two weeks, so chance and launch effects alone could explain it. Staffing or process changes were not ruled out. Whether patients got care sooner was not measured.",
+  "in_detail": "The deployment took under three months, with the agent live from late September 2025 to answer and route calls. On 17 December 2025 the hospital's inpatient informatics manager gave later figures to Healthcare IT News: average daily appointments up 17%, ambulatory scheduling waits down 58% and specialty clinic waits down 29%.",
+  "sources": [
+    {
+      "title": "Tampa General Hospital and Hyro partner to transform call center operations with voice AI agents (Hyro release via PR Newswire, on Webull)",
+      "url": "https://www.webull.com/news/13917792662823936",
+      "kind": "primary"
+    },
+    {
+      "title": "How Tampa General Hospital and startup Hyro rolled out AI voice agents in 3 months (Fierce Healthcare)",
+      "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/how-tampa-general-hospital-and-startup-hyro-rolled-out-ai-voice-agents-3",
+      "kind": "independent"
+    },
+    {
+      "title": "Tampa General's call center AI drives ROI (Healthcare IT News)",
+      "url": "https://www.healthcareitnews.com/news/tampa-generals-call-center-ai-drives-roi",
+      "kind": "independent"
+    }
+  ]
+}

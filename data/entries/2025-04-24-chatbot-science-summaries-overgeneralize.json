@@ -1,0 +1,37 @@
+{
+  "id": "2025-04-24-chatbot-science-summaries-overgeneralize",
+  "date": "2025-04-24",
+  "added": "2026-12-21",
+  "title": "Most chatbots overstated research in summaries; Claude least so: Peters et al. study",
+  "project": "llm-science-summaries-study",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Bias found in text tests; effect on readers not measured",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Researchers in the Netherlands and Britain, including Uwe Peters, published in Royal Society Open Science.",
+  "in_short": "In tests on published research, most chatbot models wrote summaries that claimed more than the studies showed, far more often than people did. Asking them to be accurate mostly made it worse, while Anthropic's Claude models stayed the most faithful.",
+  "impact": "Ten models wrote about 4,900 summaries of 200 journal abstracts and 100 full articles. Versions of ChatGPT, Llama and DeepSeek were nearly five times as likely as human experts to draw broader conclusions than the research supported. Prompts asking for accuracy made this about twice as likely. Claude models gave the most faithful summaries. Figures are from coverage of the paper, which did not open (Times Higher Education via Inside Higher Ed; Live Science).",
+  "caveats": "Tested on texts, not on people reading the summaries, so harm to readers was not measured. Coverage compares some models with the original abstracts and others with expert summaries. The models tested have since been updated. Coverage gives Peters different affiliations (Utrecht, Bonn). Dated by the earliest coverage found; the paper or a preprint may be earlier.",
+  "in_detail": "Four ChatGPT, three Claude, two Llama and one DeepSeek model summarised scientific abstracts and full articles. Against the original abstracts, GPT-4 and Llama 2 summaries were about 2.6 times as likely to generalize. ChatGPT-4o was about 9 times as likely and Llama 3.3 about 39 times. Newer versions overgeneralized more than older ones. The most common error was turning quantified results into generic statements.",
+  "sources": [
+    {
+      "title": "AI research summaries 'exaggerate findings', study warns (Times Higher Education, via Inside Higher Ed)",
+      "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2025/04/24/ai-research-summaries-exaggerate-findings",
+      "kind": "independent"
+    },
+    {
+      "title": "AI chatbots oversimplify scientific studies and gloss over critical details (Live Science)",
+      "url": "https://www.livescience.com/technology/artificial-intelligence/ai-chatbots-oversimplify-scientific-studies-and-gloss-over-critical-details-the-newest-models-are-especially-guilty",
+      "kind": "independent"
+    }
+  ]
+}

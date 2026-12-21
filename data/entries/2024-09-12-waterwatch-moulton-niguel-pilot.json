@@ -1,0 +1,38 @@
+{
+  "id": "2024-09-12-waterwatch-moulton-niguel-pilot",
+  "date": "2024-09-12",
+  "added": "2026-12-21",
+  "title": "Pumping advice software cut a water district's energy demand 4% in a pilot: WaterWatch",
+  "project": "ucdavis-waterwatch",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Energy demand 4.03% lower in the days after each use",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "UC Davis's Center for Water-Energy Efficiency with Moulton Niguel Water District, in a project funded and published by the California Energy Commission.",
+  "in_short": "A Southern California water district tried software that suggests how to run its pumps to save energy. Its energy demand was slightly lower in the days after staff used the tool.",
+  "impact": "On the CEC final report, energy demand was 4.03% lower and energy intensity 3.7% lower in the five days after each WaterWatch session than in the ten days before, in a regression controlling for water sales, hour and month. Operators used it 31 times in the 2021 pilot. Larger figures in the report, such as up to 311.58 megawatt-hours a year with weekly use, are projections.",
+  "caveats": "Measured by the team that built the tool, at one district, with no comparison site. Staff used it mainly as a simulator to learn, so how savings would change if they followed its advice is unknown. The report also gives 4.05% in one place. It is dated September 2024 with no day; the date used is its publication page's, so the result may be earlier. Rated on energy, an efficiency outcome.",
+  "in_detail": "WaterWatch combines a hydraulic model of the distribution system, support vector regression forecasts of weather, emissions and customer use, and optimisation, to recommend pump and valve settings that keep storage and pressure within limits. The Moulton Niguel pilot ran from January to December 2021. Savings were estimated by ordinary least squares regression on energy use before and after each session.",
+  "sources": [
+    {
+      "title": "Advancing Demand Response in the Water Sector (California Energy Commission, CEC-500-2024-096)",
+      "url": "https://www.energy.ca.gov/publications/2024/advancing-demand-response-water-sector",
+      "kind": "primary"
+    },
+    {
+      "title": "Advancing Demand Response in the Water Sector, final project report (PDF)",
+      "url": "https://www.energy.ca.gov/sites/default/files/2024-09/CEC-500-2024-096.pdf",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2024-02-21-princeton-diii-d-tearing-avoidance",
+  "date": "2024-02-21",
+  "added": "2026-12-21",
+  "title": "AI controller avoided a fusion plasma instability; one test run ended early: Princeton",
+  "project": "princeton-diii-d-tearing-rl",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "A few test runs; no sized comparison with standard control",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Researchers at Princeton University and the Princeton Plasma Physics Laboratory, with Chung-Ang University and the DIII-D National Fusion Facility.",
+  "in_short": "In experiments on a research fusion reactor, an AI controller adjusted the plasma to avoid an instability that can end a run early. Some runs lasted to their planned end, but one at the strictest setting still ended early.",
+  "impact": "On the Nature paper, the controller kept predicted tearing likelihood under a set threshold, and runs at two thresholds lasted to the planned end without a disruptive instability. A comparison run under traditional control, aiming for a normalized beta of 2.3, had a large tearing instability at 2.6 seconds and ended at 3.1 seconds. The Princeton release says the model warns up to 300 milliseconds ahead.",
+  "caveats": "A proof of concept on one research reactor over a few runs. A run at the strictest setting still ended early, partly because a power limit was left out of training, and another was lost to an unrelated control fault. Only beam power and plasma shape were adjusted; the authors say more data are needed for other conditions. Close call: rated mixed, the lower reading, because the run at the strictest setting failed.",
+  "in_detail": "A neural network trained on past DIII-D experiments predicts how likely a tearing instability is, and a deep reinforcement learning controller trained against that model sets neutral beam power and plasma triangularity during the run. The tests ran at low safety factor and low torque, conditions relevant to ITER, while keeping high-confinement mode. The authors report the controlled run reached higher normalized beta and fusion gain than an earlier controller's run in similar conditions.",
+  "sources": [
+    {
+      "title": "Avoiding fusion plasma tearing instability with deep reinforcement learning (Nature)",
+      "url": "https://www.nature.com/articles/s41586-024-07024-9",
+      "kind": "primary"
+    },
+    {
+      "title": "Engineers use AI to wrangle fusion power for the grid (Princeton MAE)",
+      "url": "https://mae.princeton.edu/about-mae/news/engineers-use-ai-wrangle-fusion-power-grid",
+      "kind": "primary"
+    }
+  ]
+}

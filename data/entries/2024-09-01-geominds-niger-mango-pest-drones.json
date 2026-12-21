@@ -1,0 +1,33 @@
+{
+  "id": "2024-09-01-geominds-niger-mango-pest-drones",
+  "date": "2024-09-01",
+  "added": "2026-12-21",
+  "title": "Drone and AI pest alerts lifted mango yields for 50 farmers in Niger: GeoMinds Africa",
+  "project": "geominds-africa-pest-detection",
+  "category": "food-water",
+  "regions": [
+    "Niger"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Yields 4.5 to 5.2 tonnes a hectare; losses 25% to 20%",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "GeoMinds Africa (formerly Drone Service Niger), with researchers from USSEIN in Senegal and Mohammed VI Polytechnic University in Morocco.",
+  "in_short": "Fifty mango farmers in Niger acted on drone and AI warnings of a crop pest. They harvested more and lost less of their crop than in the previous season, the team reports.",
+  "impact": "Across 50 plots in Gaya, Niger, crop losses fell from 25% to 20% against the previous growing season. Yields rose from 4.5 to 5.2 tonnes per hectare. The paper also reports 25% less pesticide use without giving its baseline, and 90% farmer satisfaction with the model's accuracy. The random forest model reached 92% accuracy on labelled drone images, against 88% for SVM and 90% for gradient boosting. On the IJCAI AI for Good Symposium in Africa paper.",
+  "caveats": "Reported by the company that built and ran the system, in a short symposium paper. One season compared with the previous one, with no comparison farms, so weather or chance alone could explain the change. The paper does not say who measured yields and losses or exactly what farmers did on each alert. Published in September 2024 without a day, so the result may be earlier than the date shown.",
+  "in_detail": "Drones captured weekly imagery over three months, and agronomists labelled about 5,000 images for early signs of the pest Thaumatotibia leucotreta. A random forest model combined the NDRE vegetation index with weather data and pest history to map at-risk areas, which farmers checked in the field. Results were set out as a pre- and post-intervention comparison.",
+  "sources": [
+    {
+      "title": "AI & Drone-Driven Solution to Improve Crop Yield via Precise Pest Control (Second IJCAI AI for Good Symposium in Africa)",
+      "url": "https://ijcai.org/proceedings_aai4g/2024/5",
+      "kind": "primary"
+    }
+  ]
+}

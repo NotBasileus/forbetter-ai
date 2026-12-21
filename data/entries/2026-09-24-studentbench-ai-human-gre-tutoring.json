@@ -1,0 +1,32 @@
+{
+  "id": "2026-09-24-studentbench-ai-human-gre-tutoring",
+  "date": "2026-09-24",
+  "added": "2026-12-21",
+  "title": "AI matched human GRE tutors overall but fell short on verbal questions: StudentBench",
+  "project": "studentbench",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Same learning gains as expert human tutors, not better",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Researchers at Handshake AI, testing 12 commercial and open AI models as tutors against expert human GRE tutors.",
+  "in_short": "In a paid online experiment, adults tutored by AI on graduate admissions test questions learned about as much as those taught by expert human tutors. On the verbal section the human tutors did slightly better.",
+  "impact": "Among 2,383 adults randomly assigned to AI, human or no tutoring, the pooled AI-minus-human difference in learning gain was -0.58 percentage points (90% CI -2.18 to 1.03), within the equivalence margin. It was 0.88 points on quantitative questions and -2.19 on verbal (90% CI -4.31 to -0.07), where equivalence was not shown. AI cost $0.067 to $21.24 a session, against a $75 hourly rate for human tutors (arXiv preprint).",
+  "caveats": "By Handshake AI, which funded the study, recruited participants and runs the platform; not peer reviewed. Paid adults in one-hour sessions, with only immediate gains measured. The quantitative result depends on model specification, and the human cost is a market rate, not measured spending. The paper gives only September 2026; the day is from an aggregator listing.",
+  "in_detail": "Participants took a pre-test, one hour of one-to-one tutoring and a post-test on Quantitative or Verbal GRE questions. Human tutors were experienced GRE instructors over live video; AI tutors were 13 configurations of 12 off-the-shelf models with light prompting. Equivalence used two one-sided tests at 0.25 pooled standard deviations on adjusted gains. A second study had 51 expert tutors rate AI-written lesson plans and practice problems.",
+  "sources": [
+    {
+      "title": "StudentBench: AI and human tutoring yield equivalent GRE learning gains (arXiv 2609.28470)",
+      "url": "https://arxiv.org/pdf/2609.28470",
+      "kind": "primary"
+    }
+  ]
+}

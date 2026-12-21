@@ -305,9 +305,9 @@
    "found_by": [
     "lead"
    ],
-   "outcome": "entry",
-   "entry_id": "2024-09-08-cira-ai-weather-cyclone-evaluation",
-   "reason": "Mixed like the INRIA/AXA cyclone test. Journal version (AIES vol 4 issue 4, 2025) exists but only the year could be confirmed, so it was not added as a separate entry yet."
+   "outcome": "on-site",
+   "entry_id": "2024-07-23-cira-ai-weather-models-cyclone-test",
+   "reason": "Mixed like the INRIA/AXA cyclone test. Journal version (AIES vol 4 issue 4, 2025) exists but only the year could be confirmed, so it was not added as a separate entry yet. Written up the same night by the nightly run; that entry kept."
   },
   {
    "title": "AI accurately forecasts extreme weather up to 23 days ahead (NVIDIA blog)",
@@ -317,9 +317,9 @@
    "found_by": [
     "lead"
    ],
-   "outcome": "entry",
-   "entry_id": "2024-06-07-graphcast-heatwave-predictability-preprint",
-   "reason": "Also wrote 2024-10-03-graphcast-heatwave-predictability-grl (peer review). Hindsight sensitivity study, not a usable forecast gain: minor."
+   "outcome": "on-site",
+   "entry_id": "2024-06-07-uw-heatwave-predictability-preprint",
+   "reason": "Also wrote 2024-10-21-uw-heatwave-predictability-grl (peer review). Hindsight sensitivity study, not a usable forecast gain: minor. Written up the same night by the nightly run; that entry kept."
   },
   {
    "title": "arXiv 2404.17652",

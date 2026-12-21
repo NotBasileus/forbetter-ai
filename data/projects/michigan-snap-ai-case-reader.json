@@ -1,0 +1,6 @@
+{
+  "id": "michigan-snap-ai-case-reader",
+  "name": "Michigan SNAP AI case reader (MDHHS)",
+  "description": "An AI-assisted case reading tool, run on Google Vertex AI, that Michigan's health and human services department uses to check food aid payments before they are issued.",
+  "status": "active"
+}

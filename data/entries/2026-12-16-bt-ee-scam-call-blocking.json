@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-16-bt-ee-scam-call-blocking",
+  "date": "2026-12-16",
+  "added": "2026-12-21",
+  "title": "AI call screening blocks about 1.3 million scam calls a week: BT and EE",
+  "project": "bt-ee-scam-call-protection",
+  "category": "safety",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Count of blocked calls, with nothing to compare it to",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "BT Group and its EE network, with the call-screening company Hiya.",
+  "in_short": "BT and EE say their upgraded AI call screening blocks over a million scam calls a week before customers' phones ring. How many real scams this prevented was not measured.",
+  "impact": "EE Scam Guard, BT Mobile Scam Threat Protect and Digital Voice Enhanced Call Protect block around 1.3 million fraudulent calls a week, about 185,000 a day, per BT (BT release via TelecomTV). BT also blocked 4.89 billion attempts to reach malicious websites from January to November 2026, but credits that mostly to government threat intelligence, not AI.",
+  "caveats": "Figures from BT only, with no period, baseline, accuracy or false-alarm rate for call blocking. Money or harm prevented is not reported. The website-blocking figure is not credited to AI and is not rated.",
+  "in_detail": "Hiya's technology scores incoming calls in real time and blocks suspected fraud before the phone rings. BT says millions of customers are covered. This is separate from EE's earlier network firewall against spoofed international calls.",
+  "sources": [
+    {
+      "title": "From scam calls to fake websites: BT and EE strengthen protection against fraud (BT Group, via TelecomTV)",
+      "url": "https://www.telecomtv.com/content/security/from-scam-calls-to-fake-websites-bt-and-ee-strengthen-protection-against-fraud-56883/amp/",
+      "kind": "primary"
+    }
+  ]
+}

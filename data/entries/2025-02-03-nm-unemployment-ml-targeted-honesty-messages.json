@@ -1,0 +1,39 @@
+{
+  "id": "2025-02-03-nm-unemployment-ml-targeted-honesty-messages",
+  "date": "2025-02-03",
+  "added": "2026-12-21",
+  "title": "Honesty prompts did not work overall, only for model-flagged claimants: New Mexico",
+  "project": "nm-unemployment-ml-targeted-nudges",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No clear overall effect; disclosure doubled only in highest-risk band",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Researchers at the University of Exeter, the University of Toronto and Deloitte Consulting, with the New Mexico Department of Workforce Solutions.",
+  "in_short": "In a field trial, on-screen messages asking unemployment claimants to report their earnings honestly had no clear effect across all claimants. Among those a machine learning model rated most likely to underreport, the messages roughly doubled how often earnings were disclosed.",
+  "impact": "On the Behavioural Public Policy paper, the trial covered 9,833 claimants and 22,457 weekly claims over three weeks in 2016. Overall, the messages had no significant effect on disclosing earnings. In the model's highest risk band (scores 80 to 100), 7.07% of claims with a message disclosed earnings, against 3.52% without. In the lowest band (0 to 19) the figures were 3.91% against 4.52%. The authors count about $23,011 of extra earnings disclosed in the top band over the three weeks.",
+  "caveats": "Disclosure is a step toward honest claims, not audited fraud. One state, three weeks, 2016 data. The risk model's accuracy is not reported, and a Deloitte consultant is a co-author. A yearly savings extrapolation is left out. Close call: rated mixed and minor because the messages failed across all claimants and worked in one risk band. A repository lists the paper from October 2024, so the result may be earlier.",
+  "in_detail": "Claimants were randomly assigned to no message or a pop-up shown after they reported no earnings. Messages invoked social norms, impact on others, audits, penalties or a plain reminder. A machine learning tool scored each weekly claim's risk of underreporting from 1 to 100. The treatment effect rose with the risk score, and in the top band every wording except the reminder had a significant effect.",
+  "sources": [
+    {
+      "title": "Catch me if you can: using machine learning and behavioral interventions to reduce unethical behavior (Behavioural Public Policy)",
+      "url": "https://www.cambridge.org/core/product/385176593C31CADBC8A05F223736AF46/core-reader",
+      "kind": "primary"
+    },
+    {
+      "title": "Repository record for the paper (University of Exeter)",
+      "url": "https://ore.exeter.ac.uk/repository/handle/10871/137689?show=full",
+      "kind": "primary"
+    }
+  ]
+}

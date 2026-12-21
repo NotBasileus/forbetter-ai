@@ -1,0 +1,33 @@
+{
+  "id": "2026-08-25-dwd-aicon-operational-verification",
+  "date": "2026-08-25",
+  "added": "2026-12-21",
+  "title": "German AI weather model beat physics model on wind and humidity, not pressure: DWD AICON",
+  "project": "dwd-aicon",
+  "category": "weather",
+  "regions": [
+    "Germany",
+    "Global"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "About 10% lower errors on some fields, worse on others",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Deutscher Wetterdienst (DWD), Germany's national weather service.",
+  "in_short": "Germany's weather service has run an AI global forecast model in daily operations since March 2026. The service's checks found it more accurate than its physics model for wind, temperature and humidity, but worse for pressure patterns and one typhoon.",
+  "impact": "Against observations in May and June 2026, AICON's errors for wind, temperature and humidity were about 10% lower than the operational ICON model's; against DWD's own analyses the gain was 20% or more. Geopotential scored significantly worse than ICON, especially in winter, and surface pressure was weaker beyond about day 2. Over tropical oceans it overestimated rain by up to 50% (DWD preprint).",
+  "caveats": "DWD's own checks of its own model, in a preprint; most scores appear only in charts. AICON smooths fine detail and underpredicts strong winds, and it made Typhoon Sinlaku weaker than ICON did, which was already too weak. Whether public forecasts improved was not measured. Full operational use began on 2 March 2026 and may have been announced before this preprint.",
+  "in_detail": "AICON is a graph neural network with graph attention, run at 13 km with a 3-hour step on a mesh derived from ICON's grid, and trained on the ICON-DREAM reanalysis without multi-step rollouts. DWD verified it against surface and upper-air observations for 2025-26 and against its own analyses, beside the operational ICON physics model. It entered technical operations in September 2025. Skill for 24-hour rain totals was better on days 1 and 2.",
+  "sources": [
+    {
+      "title": "AICON: an operational global machine learning weather forecasting model (arXiv)",
+      "url": "https://arxiv.org/abs/2608.24651",
+      "kind": "primary"
+    }
+  ]
+}

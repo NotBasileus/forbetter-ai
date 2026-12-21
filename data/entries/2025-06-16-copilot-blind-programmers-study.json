@@ -1,0 +1,33 @@
+{
+  "id": "2025-06-16-copilot-blind-programmers-study",
+  "date": "2025-06-16",
+  "added": "2026-12-21",
+  "title": "Blind programmers found an AI assistant faster but hard to direct: GitHub Copilot",
+  "project": "github-copilot",
+  "category": "accessibility",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Users' own views, with no comparison to coding unaided",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Researchers at Microsoft Research in Shanghai and the University of North Carolina at Chapel Hill.",
+  "in_short": "Blind and low-vision programmers who used an AI coding assistant for two weeks all said it made them more efficient. But they struggled to tell it what they wanted, check what it wrote and keep track of what was happening across its windows.",
+  "impact": "On the arXiv preprint: 16 screen reader users took part remotely in April and May 2025, and 15 completed a follow-up after two weeks, writing 31 diary entries. All participants said the assistant improved their programming efficiency, and 13 of the 15 at follow-up said it improved their skills. In the first session's set tasks, only one participant fully completed a task.",
+  "caveats": "Four of the five authors work at Microsoft Research, and Microsoft owns GitHub, which makes Copilot, so this counts as self-reported. A small group, mostly men, judged it by their own views, with no comparison to coding without the assistant. A preprint, not peer reviewed; figures are from the version revised in December 2025.",
+  "in_detail": "Participants learned GitHub Copilot through a tutorial and tried set Python or JavaScript tasks while observed. They then used it in their own work for two weeks, with diaries, a questionnaire and an interview. The authors propose design principles for more accessible human-AI collaboration, including balancing automation with user control.",
+  "sources": [
+    {
+      "title": "Screen Reader Programmers in the Vibe Coding Era: Adaptation, Empowerment, and New Accessibility Landscape (arXiv 2506.13270)",
+      "url": "https://arxiv.org/abs/2506.13270v2",
+      "kind": "primary"
+    }
+  ]
+}

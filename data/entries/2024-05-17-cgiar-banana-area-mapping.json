@@ -1,0 +1,32 @@
+{
+  "id": "2024-05-17-cgiar-banana-area-mapping",
+  "date": "2024-05-17",
+  "added": "2026-12-21",
+  "title": "AI models mapped banana-growing areas with 80% accuracy: CGIAR Plant Health",
+  "project": "cgiar-plant-health-banana-mapping",
+  "category": "food-water",
+  "regions": [
+    "Africa"
+  ],
+  "org_types": [
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Mapping accuracy, with no comparison to other methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The CGIAR Initiative on Plant Health and its partners.",
+  "in_short": "In early tests, AI models using satellite radar, drone and ground photos mapped where bananas grow on African farms, to help target disease surveillance.",
+  "impact": "CGIAR's summary of its 2023 plant health results reports AI models with 80% accuracy in predicting banana areas, built from synthetic aperture radar, 45,000 drone images and 150,000 GoPro ground images. It gives no comparison and no measure of use.",
+  "caveats": "A one-line result in CGIAR's own summary, with no method, test data, countries or comparison given and no outside check. Mapping is a step toward disease surveillance; no effect on disease, losses or farmers was measured. The summary covers 2023 work and was posted in May 2024, so the result may be earlier.",
+  "in_detail": "The summary lists several plant health tools developed in 2023. For banana, it describes mapping models for African mixed farming systems that feed disease-risk modelling, a custom YOLO-v8 model to tell healthy from infected plants in drone surveys, and a disease dashboard built on 50,000 GPS survey points in 15 countries. Only the mapping models come with an accuracy figure.",
+  "sources": [
+    {
+      "title": "Data-driven smart tools for countering emerging crop pests and diseases in Africa, Asia and Latin America (CGIAR)",
+      "url": "https://www.cgiar.org/initiative-result/data-driven-smart-tools-for-countering-emerging-crop-pests-and-diseases-in-africa-asia-and-latin-america",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "id": "noaa-aigfs",
+  "name": "NOAA AI global forecast models (AIGFS and AIGEFS)",
+  "description": "NOAA's operational AI global weather models: a single forecast, an AI ensemble, and a hybrid ensemble blended with the physics-based GEFS.",
+  "status": "active"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2026-05-19-esusfarm-smallholder-insurance-users",
+  "date": "2026-05-19",
+  "added": "2026-12-21",
+  "title": "AI-priced weather insurance platform reports 20,000 smallholder users: eSusFarm",
+  "project": "esusfarm-climate-insurance",
+  "category": "food-water",
+  "regions": [
+    "Southern Africa",
+    "East Africa"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use counts only; no benefit measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "eSusFarm, a South African agri-fintech company, in a feature by Microsoft, whose cloud services it uses.",
+  "in_short": "A South African platform uses AI on satellite and weather data to set crop insurance that pays out automatically after bad weather. It reports tens of thousands of small farmers using it, but no measured benefit for them yet.",
+  "impact": "eSusFarm reports more than 380,000 smallholder farmers engaged and over 20,000 insurance and advisory users in parts of Southern and East Africa, per Microsoft's feature. No payout counts, incomes or recovery figures were given.",
+  "caveats": "The company's own use counts, published by Microsoft, whose cloud and startup programmes it uses. What counts as engaged is not defined. Claims that insured farmers recover faster after bad weather come with no figures. No benefit for farmers was measured.",
+  "in_detail": "AI models combine satellite imagery, weather data and past climate patterns to assess crop and yield risk for parametric insurance; when a set threshold such as low rainfall is crossed, payouts go to farmers by mobile money. Farmers can sign up by USSD on basic phones. Bizcommunity reported the same figures in June 2026.",
+  "sources": [
+    {
+      "title": "Rewriting smallholder finance: How AI is changing the game (Microsoft Source EMEA)",
+      "url": "https://news.microsoft.com/source/emea/features/ai-smallholder-farmer-finance-esusfarm/",
+      "kind": "primary"
+    },
+    {
+      "title": "Article on eSusFarm's AI platform and Africa's smallholder finance gap (Bizcommunity, June 2026)",
+      "url": "https://www.bizcommunity.com/article/ai-platform-targets-africa-65bn-smallholder-finance-gap-289027a",
+      "kind": "independent"
+    }
+  ]
+}

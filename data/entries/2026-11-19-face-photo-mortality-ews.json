@@ -1,0 +1,48 @@
+{
+  "id": "2026-11-19-face-photo-mortality-ews",
+  "date": "2026-11-19",
+  "added": "2026-12-21",
+  "title": "Face-photo AI beat a warning score at flagging death risk: University of Copenhagen",
+  "project": "copenhagen-face-mortality-ai",
+  "category": "health",
+  "regions": [
+    "Denmark"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Classified early-death risk 34% better than the Early Warning Score",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University of Copenhagen researchers, using emergency department photos and records from Herlev Hospital, published in Nature Communications.",
+  "in_short": "On past emergency department records in Denmark, an AI reading one face photo spotted patients at risk of dying soon. It did better than the standard warning score built from vital signs, but is not yet used in care.",
+  "impact": "The model was trained on 27,660 photos taken at Herlev Hospital's emergency department, mostly to prevent patient mix-ups. Registries tracked outcomes; 14,127 patients died during follow-up. It classified patients at risk of early death 34% better than the Early Warning Score. Among patients clinicians rated low risk, it found a subgroup with more than 13 times the risk of dying (University of Copenhagen release).",
+  "caveats": "Past records from one Danish hospital; not tested in care. The release gives no accuracy measure such as AUC and no size for the high-risk subgroup. The researchers say it is not ready for clinical use and should only supplement judgement. The lead author has founded a US company building clinical risk AI, and two authors have filed a provisional patent.",
+  "in_detail": "Deep neural networks scored single, non-standardised identification photos for risk of death within one day, one week and one month. Outcomes came from Danish national registries. The face scores were compared on the same patients with the Early Warning Score, a 1 to 7 score from vital signs and consciousness. The model leaned on the central face and complexion, and its scores were linked to heart disease, COPD, diabetes, kidney disease and frailty.",
+  "sources": [
+    {
+      "title": "AI can predict a patient's risk of death simply by looking at a photograph (University of Copenhagen)",
+      "url": "https://www.ku.dk/news/all-news/ai-can-predict-a-patients-risk-of-death-simply-by-looking-at-a-photograph",
+      "kind": "primary"
+    },
+    {
+      "title": "AI can predict a patient's risk of death simply by looking at a photograph (EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1153539",
+      "kind": "primary"
+    },
+    {
+      "title": "AI can predict your risk of death from just one photo of your face (ScienceDaily, from the University of Copenhagen)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
+      "kind": "primary"
+    },
+    {
+      "title": "Face-gazing AI outperforms standard means of predicting mortality (HealthExec)",
+      "url": "https://healthexec.com/topics/artificial-intelligence/face-gazing-ai-outperforms-standard-means-predicting-mortality",
+      "kind": "independent"
+    }
+  ]
+}

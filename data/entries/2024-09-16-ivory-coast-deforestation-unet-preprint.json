@@ -1,0 +1,37 @@
+{
+  "id": "2024-09-16-ivory-coast-deforestation-unet-preprint",
+  "date": "2024-09-16",
+  "added": "2026-12-21",
+  "title": "Satellite AI mapped forest and a year's loss in Côte d'Ivoire on past data: U. of Turin",
+  "project": "turin-ivory-coast-deforestation-mapping",
+  "category": "nature",
+  "regions": [
+    "Côte d'Ivoire"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy against an existing map; models compared only with each other",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Computer scientists at the University of Turin.",
+  "in_short": "Researchers trained AI models on free radar and optical satellite images to map forest in Côte d'Ivoire, where cocoa farms often replace forest. On past data the best model closely matched an existing forest map and estimated a year's forest loss.",
+  "impact": "The Forest/Non-Forest map served as ground truth. Against it, the best model, a U-Net using Sentinel-1 radar, scored 88.21% accuracy and an F1 of 0.9026 on 2019 test data (arXiv preprint). It estimated 462.52 square kilometres of forest cut between 2019 and 2020, about 2% of 2019 forest.",
+  "caveats": "The authors' own preprint, tested only on past satellite data against an existing map. There is no comparison with current deforestation alert systems. The forest-loss figure is a model estimate, not checked on the ground. No use by forest agencies is reported.",
+  "in_detail": "The team compared four image-segmentation networks: U-Net, Attention U-Net, SegNet and FCN32. They were trained on Sentinel-1 and Sentinel-2 imagery plus cloud probability, with the Forest/Non-Forest map as labels. Radar data helped where clouds block optical images. The comparisons are between the four models only.",
+  "sources": [
+    {
+      "title": "Deep learning tools to support deforestation monitoring in the Ivory Coast using SAR and optical satellite imagery (arXiv preprint)",
+      "url": "https://arxiv.org/abs/2409.11186",
+      "kind": "primary"
+    },
+    {
+      "title": "Deep learning tools to support deforestation monitoring in the Ivory Coast (arXiv, full text)",
+      "url": "https://arxiv.org/pdf/2409.11186",
+      "kind": "primary"
+    }
+  ]
+}

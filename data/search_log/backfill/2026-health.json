@@ -941,8 +941,9 @@
    "found_by": [
     "lead"
    ],
-   "outcome": "entry",
-   "entry_id": "2026-12-17-embeddinggemma-biomedicine-release"
+   "outcome": "on-site",
+   "entry_id": "2026-12-17-embeddinggemma-biomed-benchmarks",
+   "reason": "Written up the same night by the nightly run; that entry kept."
   },
   {
    "title": "AI predicts risk of death from one photo of a face",
@@ -952,8 +953,9 @@
    "found_by": [
     "lead"
    ],
-   "outcome": "entry",
-   "entry_id": "2026-12-17-copenhagen-face-photo-mortality"
+   "outcome": "on-site",
+   "entry_id": "2026-11-19-face-photo-mortality-ews",
+   "reason": "Written up the same night by the nightly run; that entry kept."
   },
   {
    "title": "RadAIBench: frontier AI makes major errors in 81-93% of full CT reports",
@@ -1168,9 +1170,8 @@
    "found_by": [
     "lead"
    ],
-   "outcome": "entry",
-   "entry_id": "2026-11-27-ai-mammography-pathways-network-meta-analysis",
-   "reason": "Outcomes point different ways by pathway: mixed, minor (lower level)."
+   "outcome": "skipped",
+   "reason": "A network meta-analysis pooling earlier studies, not a result for one system; pooled reviews are not entries"
   }
  ]
 }

@@ -1,0 +1,32 @@
+{
+  "id": "2026-06-22-openai-patch-the-planet",
+  "date": "2026-06-22",
+  "added": "2026-12-21",
+  "title": "AI-assisted sprint found hundreds of open-source flaws, dozens patched: Patch the Planet",
+  "project": "openai-patch-the-planet",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Counts of findings and patches; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "OpenAI with the security firm Trail of Bits, helped by HackerOne and Calif.",
+  "in_short": "OpenAI and the security firm Trail of Bits used AI to hunt for security flaws in popular open-source software, with people checking each finding. A first sprint found hundreds of issues, and dozens of fixes have been merged.",
+  "impact": "In a sprint on 19 open-source projects, hundreds of issues were found and dozens of patches merged, with many more in disclosure. GPT-5.5-Cyber reviewed more than 30 million lines of Linux kernel code, producing 8 information-leak and 24 privilege-escalation proofs of concept. A Firefox WebAssembly flaw was patched two days before a hacking contest, and 5 exploitable Chrome flaws were reported, 3 fixed within days of being introduced (OpenAI).",
+  "caveats": "Figures from OpenAI, mostly given as hundreds and dozens rather than exact counts. The page says AI tools produce many false positives and that every finding was checked by hand, but gives no false-alarm rate, overall period or maintainer count.",
+  "in_detail": "Trail of Bits reviewed each finding by hand before it reached maintainers; HackerOne and Calif helped with triage, disclosure and discovery. The first projects include cURL, Python, the Go project, Sigstore and pyca/cryptography. In a wider campaign on FreeBSD, 34 vulnerabilities were confirmed.",
+  "sources": [
+    {
+      "title": "Patch the Planet (OpenAI)",
+      "url": "https://openai.com/index/patch-the-planet",
+      "kind": "primary"
+    }
+  ]
+}

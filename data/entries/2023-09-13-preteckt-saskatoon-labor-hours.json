@@ -1,0 +1,34 @@
+{
+  "id": "2023-09-13-preteckt-saskatoon-labor-hours",
+  "date": "2023-09-13",
+  "added": "2026-12-21",
+  "title": "Bus-fault AI cut repair labor hours by over half in a pilot, Saskatoon says: Preteckt",
+  "project": "preteckt",
+  "category": "cities",
+  "regions": [
+    "Canada"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Labor hours cut by more than half against a control group",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Saskatoon Transit, piloting Preteckt's predictive maintenance system.",
+  "in_short": "In a four-month pilot, Saskatoon's buses using a fault-prediction system needed less than half the repair labor of comparison buses.",
+  "impact": "On Metro Magazine's report: Preteckt's insights cut labor hours by more than 50% in the test group against a control group, during a four-month pilot run by Saskatoon Transit. The agency also reported lower parts and labor costs, with no figures given.",
+  "caveats": "Reported by the agency that ran the pilot, with no outside check; the size of the groups is not given. A short pilot. Saved hours went to the maintenance side; no effect on breakdowns or service was reported. The result may have been announced before this article.",
+  "in_detail": "Saskatoon compared buses fitted with Preteckt against a control group over four months. The system analyses sensor data to flag faults and suggest repairs before breakdowns.",
+  "sources": [
+    {
+      "title": "Preteckt helps transit agencies increase fleet uptime through AI (Metro Magazine)",
+      "url": "https://www.metro-magazine.com/articles/preteckt-helps-transit-agencies-increase-fleet-uptime-through-ai",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2023-01-11-preteckt-nyct-maintenance-productivity"
+}

@@ -2,8 +2,8 @@
   "id": "2023-06-09-stanford-morocco-dews-capstone",
   "date": "2023-06-09",
   "added": "2026-12-21",
-  "title": "Model finds 84% of future dropouts by flagging 19% of students: Morocco study",
-  "project": "stanford-morocco-dews",
+  "title": "Model caught 84% of dropouts on past Moroccan school records: Stanford capstone",
+  "project": "stanford-morocco-dews-capstone",
   "category": "education",
   "regions": [
     "Morocco"
@@ -13,19 +13,24 @@
   ],
   "maturity": "early",
   "significance": "minor",
-  "significance_reason": "Prediction on past records; no comparison with current practice",
+  "significance_reason": "Share of dropouts caught, with no comparison to current methods",
   "evidence": "self-reported",
   "method": "none",
   "outcome": "advance",
-  "who": "A Stanford Graduate School of Education student capstone project.",
-  "in_short": "A model was tested on past records of over 300,000 students in Morocco's Fes-Meknes region. It identified most students who later dropped out while flagging only about one in five. No school has yet acted on its warnings in a test.",
-  "impact": "On the Stanford repository abstract: using data on 336,135 students from 2015 to 2019, gradient boosted trees correctly identified 84% of dropouts by flagging 19% of students. Unauthorised absences, grade average and class rank were the strongest predictors.",
-  "caveats": "A student project on past records, with no intervention tested. The stated publication date is June 2023, but the first version in the repository is dated July 2025, so it may not have been public earlier.",
-  "in_detail": "The project compared several machine learning methods for predicting middle and high school dropout from academic, demographic and socio-economic data. Morocco's dropout rate was 14.3% in middle school and 10.4% in high school in 2019.",
+  "who": "Othman Bensouda Koraichi, a student in Stanford's Education Data Science program, advised by Prashant Loyalka.",
+  "in_short": "On past records from one Moroccan region, a machine learning model picked out most middle and high school students who later dropped out. It flagged about one student in five to do so.",
+  "impact": "On the capstone report's summary, gradient boosted trees identified 84% of potential dropouts while flagging 19% of students, using records of 336,135 students in the Fes-Meknes region from 2015 to 2019. Unauthorized absences, grade average and class rank were the strongest predictors.",
+  "caveats": "A student project tested on past records only; no use by schools and no change in dropout rates is reported. The figures come from the author and are not peer reviewed. There is no comparison with how schools already identify students at risk.",
+  "in_detail": "The project combined academic, demographic and socio-economic data and compared several machine learning methods, with gradient boosted trees doing best. As of 2019, Moroccan dropout rates were 14.3% in middle school and 10.4% in high school, per the report. A separate 2025 preprint by Mohammed VI Polytechnic University and the education ministry built a similar model on the same region's data.",
   "sources": [
     {
-      "title": "Rescuing potential dropouts in Morocco: dropout early warning system (Stanford Digital Repository)",
+      "title": "Rescuing Potential Dropouts in Morocco: Dropout Early Warning System (DEWS) (Stanford Digital Repository)",
       "url": "https://purl.stanford.edu/dg848nc0394",
+      "kind": "primary"
+    },
+    {
+      "title": "Rescuing Moroccan students before it is too late (Stanford Education Data Science)",
+      "url": "https://ed.stanford.edu/eds/project/rescuing-moroccan-students-it-too-late-drop-out-early-warning-system-dews",
       "kind": "primary"
     }
   ]

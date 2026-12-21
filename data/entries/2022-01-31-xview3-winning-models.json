@@ -1,0 +1,33 @@
+{
+  "id": "2022-01-31-xview3-winning-models",
+  "date": "2022-01-31",
+  "added": "2026-12-21",
+  "title": "Winning radar models for hidden vessels scored triple a government baseline: xView3",
+  "project": "xview3-dark-vessel-detection",
+  "category": "nature",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "public agency",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Beat a reference model that was not in routine use",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The US Defense Innovation Unit and Global Fishing Watch, which ran the xView3 challenge.",
+  "in_short": "In an open challenge, teams built AI models that spot ships in satellite radar images, including boats that hide their location and may be fishing illegally. In benchmark tests the winner scored about three times higher than a government reference model.",
+  "impact": "The winning model's combined score was about three times that of the government reference model supplied with the challenge data. The score combined overall and near-shore detection, vessel and fishing classification, and length estimation. Per the Defense Innovation Unit.",
+  "caveats": "A benchmark result reported by the challenge organisers, against a reference model that was not a tool in routine use, so it is rated minor. No separate accuracy figures were given, and no model had yet been deployed.",
+  "in_detail": "DIU and Global Fishing Watch ran xView3 in 2021 to find open-source algorithms that detect dark vessels, those without AIS or vessel monitoring, in Sentinel-1 synthetic aperture radar imagery. The organisers planned to work with the Coast Guard, NOAA and the Navy to put the models into use.",
+  "sources": [
+    {
+      "title": "xView3 winners announced (Defense Innovation Unit)",
+      "url": "https://www.diu.mil/latest/xview3-winners-announced",
+      "kind": "primary"
+    }
+  ]
+}

@@ -284,9 +284,9 @@
    "found_by": [
     "lead"
    ],
-   "outcome": "entry",
-   "entry_id": "2025-11-11-nyu-stars-building-energy-forecast",
-   "reason": "Dated to BuildSys paper online date; the 30% figure is a guideline threshold, not a baseline: method none."
+   "outcome": "on-site",
+   "entry_id": "2026-01-06-nyu-stars-building-energy-forecast",
+   "reason": "Dated to BuildSys paper online date; the 30% figure is a guideline threshold, not a baseline: method none. Written up the same night by the nightly run; that entry kept."
   },
   {
    "title": "AI in action: saving energy and keeping data centers cool (NTT Data)",
@@ -296,8 +296,9 @@
    "found_by": [
     "lead"
    ],
-   "outcome": "entry",
-   "entry_id": "2025-11-18-ntt-etalytics-chiller-energy"
+   "outcome": "on-site",
+   "entry_id": "2025-11-18-etalytics-ntt-bonn-cooling-pilot",
+   "reason": "Written up the same night by the nightly run; that entry kept."
   },
   {
    "title": "arXiv 2503.05022",

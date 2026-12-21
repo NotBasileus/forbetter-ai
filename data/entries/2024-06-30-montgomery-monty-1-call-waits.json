@@ -1,0 +1,33 @@
+{
+  "id": "2024-06-30-montgomery-monty-1-call-waits",
+  "date": "2024-06-30",
+  "added": "2026-12-21",
+  "title": "Pandemic chatbot and call changes cut 311 hold times: Montgomery County's Monty",
+  "project": "montgomery-county-monty-chatbot",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Hold times cut from 5 to 2 minutes, under threefold",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Montgomery County, Maryland, with Zammo.ai, as described by the county to Government Technology.",
+  "in_short": "When Montgomery County, Maryland, launched an AI chatbot for common 311 questions during the pandemic, phone hold times and hang-ups fell, the county says. A change in call routing at the same time may also have helped.",
+  "impact": "Per the county's project lead, in an interview with Government Technology, within two months of Monty's January 2021 launch hold times fell from 5 minutes to 2 and the share of callers hanging up fell from 25% to 11%.",
+  "caveats": "The county's own figures from an interview, with no stated method, phone line or exact period. The county also changed its phone options to route urgent calls faster, so the chatbot's share is unknown. Two months of data, so chance or pandemic call patterns alone could explain it. First seen in this 2024 article; the result may have been public earlier.",
+  "in_detail": "Monty 1.0, built with Zammo.ai, answered about two dozen of the most common 311 topics in English and Spanish to absorb extra demand during COVID-19. The comparison is before and after launch, with no comparison group.",
+  "sources": [
+    {
+      "title": "Interview on Montgomery County, Maryland's Monty chatbot (Government Technology, Lohrmann on Cybersecurity)",
+      "url": "https://www.govtech.com/blogs/lohrmann-on-cybersecurity/montgomery-county-md-s-chatbot-shows-genai-in-action",
+      "kind": "independent"
+    }
+  ]
+}

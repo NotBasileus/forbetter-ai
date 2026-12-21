@@ -1,0 +1,37 @@
+{
+  "id": "2025-10-16-uk-redbox-retired",
+  "date": "2025-10-16",
+  "added": "2026-12-21",
+  "title": "UK retires its AI document summariser as commercial tools take over: Redbox",
+  "project": "uk-redbox",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Retirement of an internal tool not widely relied on",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "setback",
+  "who": "The UK government, which built Redbox as part of its Humphrey AI tools.",
+  "in_short": "The UK government stopped developing Redbox, an AI tool that summarised documents and drafted briefings for civil servants, because similar tools now come built into software it already uses. No benefit from its use was reported.",
+  "impact": "Per the UK government, Redbox helped 5,330 officials at its peak, mainly by summarising long documents and drafting briefing notes. Development has stopped and the tool has been open-sourced. The release gives no figures on time saved or quality.",
+  "caveats": "The government's own account. It was retired as redundant, not for failing: secure AI tools such as Microsoft Copilot are now built into systems officials use. No measure of time saved or accuracy was given, and the retirement date is not stated.",
+  "in_detail": "Redbox was one of the government-built Humphrey AI tools. The same release reported results for Consult, another Humphrey tool, on responses to the Independent Water Commission review. Neowin reported the retirement the same day.",
+  "sources": [
+    {
+      "title": "Ground-breaking use of AI saves taxpayers' money and delivers greater government efficiency (GOV.UK)",
+      "url": "https://www.gov.uk/government/news/ground-breaking-use-of-ai-saves-taxpayers-money-and-delivers-greater-government-efficiency",
+      "kind": "primary"
+    },
+    {
+      "title": "UK government says AI has been successful so far, but retires one tool (Neowin)",
+      "url": "https://www.neowin.net/news/uk-government-says-ai-has-been-successful-so-far-but-retires-one-tool/",
+      "kind": "independent"
+    }
+  ]
+}

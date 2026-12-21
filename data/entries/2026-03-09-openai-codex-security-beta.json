@@ -1,0 +1,32 @@
+{
+  "id": "2026-03-09-openai-codex-security-beta",
+  "date": "2026-03-09",
+  "added": "2026-12-21",
+  "title": "AI security agent flagged 792 critical flaws in beta scans: OpenAI Codex Security",
+  "project": "openai-codex-security",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Counts of findings, with no comparison or count of fixes",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "OpenAI, as reported by the security company SecPod.",
+  "in_short": "OpenAI released an AI agent that looks for security flaws in code and suggests fixes. In its beta it flagged hundreds of critical issues, and flaws it found in several open-source projects received official vulnerability IDs.",
+  "impact": "OpenAI reports that in the initial beta the agent scanned more than 1.2 million commits and found 792 critical and 10,561 high-severity issues. Flaws with assigned CVEs include two in GnuPG, two in GnuTLS, two in GOGS and seven in Thorium (OpenAI's figures, as re-reported by SecPod).",
+  "caveats": "OpenAI's figures, re-reported by a security vendor; OpenAI's own announcement was not opened and may predate the date used. Findings are not all confirmed vulnerabilities, and no false-alarm rate or count of fixes is given.",
+  "in_detail": "Codex Security is described as an evolution of OpenAI's Aardvark research agent. It identifies vulnerabilities, validates them and proposes patches. Projects named with findings also include libssh, PHP and Chromium.",
+  "sources": [
+    {
+      "title": "AI-driven security: OpenAI Codex reveals high-impact vulnerabilities in open-source projects (SecPod)",
+      "url": "https://www.secpod.com/blog/ai-driven-security-openai-codex-reveals-high-impact-vulnerabilities-in-open-source-projects/",
+      "kind": "independent"
+    }
+  ]
+}

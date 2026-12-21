@@ -1,6 +1,0 @@
-{
-  "id": "geolabe-sentinel2-methane-vit",
-  "name": "Geolabe Sentinel-2 methane detector",
-  "description": "A vision transformer from Kyoto University and Geolabe that detects methane plumes in Sentinel-2 multispectral satellite images worldwide.",
-  "status": "active"
-}

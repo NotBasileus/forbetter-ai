@@ -1,6 +1,6 @@
 {
   "id": "new-sun-road-stellar-ai",
   "name": "New Sun Road Stellar AI",
-  "description": "New Sun Road's AI-based predictive controller for microgrid batteries and solar, which forecasts generation and load to cut costs and answer utility grid requests.",
+  "description": "New Sun Road's predictive control software that forecasts solar output and demand to schedule microgrid batteries.",
   "status": "active"
 }

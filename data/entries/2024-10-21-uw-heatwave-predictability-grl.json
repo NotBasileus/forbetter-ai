@@ -1,0 +1,38 @@
+{
+  "id": "2024-10-21-uw-heatwave-predictability-grl",
+  "date": "2024-10-21",
+  "added": "2026-12-21",
+  "title": "Peer review confirms AI showed 2021 heat wave was predictable 23 days out: UW",
+  "project": "uw-deep-learning-forecast-sensitivity",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "P. Trent Vonich and Gregory J. Hakim of the University of Washington, published in Geophysical Research Letters.",
+  "in_short": "The University of Washington study of the 2021 heat wave passed peer review with its main findings unchanged. In this study of past weather, AI weather models given tuned starting data could in principle have forecast it about 23 days ahead.",
+  "impact": "On the Geophysical Research Letters abstract (via DOAJ) and NVIDIA's report: optimized starting conditions cut GraphCast's 10-day regional forecast errors by over 90%. Pangu-Weather improved similarly from the same conditions, and a longer optimization window extended gains to about 23 days. NVIDIA reports that 100 updates of the starting data took about 20 minutes on one A100 GPU. The journal page would not open.",
+  "caveats": "Same hindsight design as the preprint: one event, with starting data tuned against what happened. It is not a forecast anyone could have issued. The journal issue is dated October 2024 and its exact online date could not be confirmed. The entry uses the date of NVIDIA's report, so the result may be earlier.",
+  "in_detail": "Standard adjoint methods for forecast sensitivity linearize around a control forecast and work only at short lead times. The authors instead used backpropagation and gradient descent through GraphCast to adjust initial conditions iteratively, then reran the result in Pangu-Weather. Similar gains with a second model and with small-scale features removed led them to judge model error a minor factor.",
+  "sources": [
+    {
+      "title": "Predictability Limit of the 2021 Pacific Northwest Heatwave From Deep-Learning Sensitivity Analysis (Geophysical Research Letters, via DOAJ)",
+      "url": "https://doaj.org/article/9cac5b78d9ea48e8b0580cf2e460857a",
+      "kind": "primary"
+    },
+    {
+      "title": "AI Accurately Forecasts Extreme Weather Up to 23 Days Ahead (NVIDIA Technical Blog)",
+      "url": "https://developer.nvidia.com/blog/ai-accurately-forecasts-extreme-weather-up-to-23-days-ahead/",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2024-06-07-uw-heatwave-predictability-preprint"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2025-12-11-iit-mandi-landslide-warning-sites",
+  "date": "2025-12-11",
+  "added": "2026-12-21",
+  "title": "AI landslide warnings installed at over 60 Himalayan sites: IIT Mandi",
+  "project": "iit-mandi-landslide-warning",
+  "category": "weather",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Accuracy and lead time claimed with no comparison or test details",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Researchers at the Indian Institute of Technology (IIT) Mandi.",
+  "in_short": "An Indian institute's landslide warning system, using cheap sensors and machine learning, is installed on dozens of high-risk slopes in Himachal Pradesh. It sounds sirens and sends text alerts when risk rises; its makers say it can warn up to a few hours ahead.",
+  "impact": "The system is installed at more than 60 high-risk sites in Himachal Pradesh. Its developers report over 90% accuracy in forecasting slope failure and warnings up to three hours ahead, without saying how either was measured (NITI Aayog Frontier Tech Hub stories).",
+  "caveats": "The figures are the developers' own, posted as an unedited submission that NITI Aayog says it has not checked. No test set, baseline, false-alarm rate, or count of alerts or landslides is given, and three hours is a best case. Whether warnings led people to act was not measured. The page is dated December 2025; the system was probably reported earlier.",
+  "in_detail": "Sensors at each site measure soil moisture, rainfall, humidity, temperature and ground movement, and a machine learning model assesses changing landslide risk from them. When thresholds are crossed, the system triggers sirens and lights on site, text messages, and alerts to district disaster networks. The pages give no model details or field evaluation.",
+  "sources": [
+    {
+      "title": "Low-cost indigenous sensors + AI deliver real-time landslide alerts across Himalayan slopes (NITI Aayog Frontier Tech Hub)",
+      "url": "https://frontiertech.niti.gov.in/story/low-cost-indigenous-sensors-ai-deliver-real-time-landslide-alerts-across-himalayan-slopes",
+      "kind": "primary"
+    },
+    {
+      "title": "How IIT Mandi's AI predicts landslides hours before they hit the Himalayas (NITI Aayog Frontier Tech Hub)",
+      "url": "https://frontiertech.niti.gov.in/story/how-iit-mandis-ai-predicts-landslides-hours-before-they-hit-the-himalayas",
+      "kind": "primary"
+    }
+  ]
+}

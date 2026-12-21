@@ -1,0 +1,34 @@
+{
+  "id": "2026-04-07-interact-signing-avatar-demos",
+  "date": "2026-04-07",
+  "added": "2026-12-21",
+  "title": "Deaf testers rated a VR meeting tool with a signing avatar well in small demos: INTERACT",
+  "project": "interact-xr-sign-language",
+  "category": "accessibility",
+  "regions": [
+    "Europe"
+  ],
+  "org_types": [
+    "research institute",
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Satisfaction scores from 10 testers, with no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "ICCS in Athens, the National Technical University of Athens, the University of Exeter and DASKALOS-APPS, within the EU CORTEX2 project.",
+  "in_short": "In two small demonstrations, deaf community members and experts tried a virtual-reality meeting tool that turns speech into captions, translations and a signing avatar. Most said they were satisfied.",
+  "impact": "On the arXiv preprint: 10 people took part across two demos in May and June 2025, 6 of them deaf community stakeholders. User satisfaction was 92% and the mean overall experience score was 4.6 out of 5. The builders report transcription accuracy above 85% and emotion detection precision of 90%.",
+  "caveats": "Reported by the system's builders in a preprint, not peer reviewed. Only 10 people tried it, in short demos, with no comparison to ordinary captions or human interpreters. The page does not say how accuracy was measured, and its load tests used simulated users.",
+  "in_detail": "The system runs on Meta Quest 3 headsets and chains Whisper speech recognition, NLLB translation, a RoBERTa-based emotion classifier and MediaPipe gesture extraction. It shows International Sign through a 3D avatar during video meetings. It was built on the EU CORTEX2 framework by a team from Greece, France and the UK.",
+  "sources": [
+    {
+      "title": "INTERACT: An AI-Driven Extended Reality Framework for Accessible Communication Featuring Real-Time Sign Language Interpretation and Emotion Recognition (arXiv 2604.05605)",
+      "url": "https://arxiv.org/html/2604.05605",
+      "kind": "primary"
+    }
+  ]
+}

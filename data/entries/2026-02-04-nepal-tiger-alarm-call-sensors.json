@@ -1,0 +1,43 @@
+{
+  "id": "2026-02-04-nepal-tiger-alarm-call-sensors",
+  "date": "2026-02-04",
+  "added": "2026-12-21",
+  "title": "AI heard deer alarm calls to map tiger risk in a Nepal forest trial: alarm-call sensors",
+  "project": "nepal-tiger-alarm-call-sensors",
+  "category": "nature",
+  "regions": [
+    "Nepal"
+  ],
+  "org_types": [
+    "university",
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Field accuracy score with no comparison to usual methods",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers led by the University of Cambridge, with University of Oxford co-authors, the Bardia Nature Conservation Club and community forest guards in Nepal.",
+  "in_short": "In a three-month trial in southern Nepal, small AI sensors listened for the warning calls deer give when a tiger is near. They sent risk maps to rangers, but were less accurate in the forest than in training.",
+  "impact": "Ten solar-powered sensors ran for three months in Nepal's Terai region. A neural network of about 1,000 parameters detected chital deer alarm calls with an F1 score of 0.72 in the field. In training it scored 0.91 (paper abstract). A forest guard who monitored the pilot told Mongabay the alerts matched the tracks and signs he found on the ground.",
+  "caveats": "A proof of concept with 10 sensors at one community forest. No comparison with rangers' usual tracking, and no measure of whether alerts cut attacks or changed where villagers went. The study reported false detections, equipment failures and overheating, without figures.",
+  "in_detail": "Because tigers rarely call, the team used chital deer alarm calls, which are loud and specific to predators, as a stand-in. Each low-power unit ran a tiny convolutional network on the device. Detections went to a cellular gateway, which built a live predator-risk heatmap for rangers. Performance is an F1 score against labelled calls; no baseline method was compared.",
+  "sources": [
+    {
+      "title": "An autonomous network of acoustic detectors to map tiger risk by eavesdropping on prey alarm calls (Remote Sensing in Ecology and Conservation, Oxford repository record)",
+      "url": "https://ora.ox.ac.uk/objects/uuid:05039b04-7db3-4a55-b554-b4a1e1b4b07f",
+      "kind": "primary"
+    },
+    {
+      "title": "Eavesdropping on wildlife to reduce human-tiger conflict (University of Cambridge, Department of Zoology)",
+      "url": "https://www.zoo.cam.ac.uk/news/eavesdropping-wildlife-reduce-human-tiger-conflict",
+      "kind": "primary"
+    },
+    {
+      "title": "In Nepal, AI builds on local knowledge to help prevent tiger attacks (Mongabay)",
+      "url": "https://news.mongabay.com/2026/10/in-nepal-ai-builds-on-local-knowledge-to-help-prevent-tiger-attacks/",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2025-03-26-montgomery-monty-2-unanswered-queries",
+  "date": "2025-03-26",
+  "added": "2026-12-21",
+  "title": "Generative AI chatbot left far fewer questions unanswered: Montgomery County's Monty",
+  "project": "montgomery-county-monty-chatbot",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Unanswered questions cut to about a third of the earlier rate",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Montgomery County, Maryland, with Microsoft and Zammo.ai.",
+  "in_short": "After rebuilding its 311 chatbot with generative AI, Montgomery County, Maryland, says the share of residents' questions it could not answer fell to roughly a third of the earlier rate.",
+  "impact": "Microsoft's customer story reports that unanswered queries fell from 35–45% to 10–15% after Monty 2.0's beta began, with more than 20,000 conversations and a 50% satisfaction rate over that time. County officials later told StateTech that in March 2023 the first Monty handled 848 inquiries and left 41% unanswered, while in March 2025 Monty 2.0 handled 1,868 and left 12%.",
+  "caveats": "The county's and its vendor's own figures, with no stated method. Microsoft does not say what its starting figure measured; the clearer comparison with the older chatbot came a month later. Whether answers were correct, or calls to 311 fell, was not reported; 11% of replies still send people to call 311. Rated on the typical figures; at the edges of Microsoft's ranges the cut is smaller.",
+  "in_detail": "Monty 2.0 runs on Azure OpenAI Service and Azure AI Search with Zammo.ai, answering only from the county's knowledge base and using GIS data for address-specific answers such as trash pickup days. A seven-month beta began in March 2024 and full launch followed in late 2024. The StateTech figures compare single months two years apart.",
+  "sources": [
+    {
+      "title": "Montgomery County transforms resident services with an Azure OpenAI Service chatbot (Microsoft customer story)",
+      "url": "https://www.microsoft.com/en/customers/story/23066-montgomery-county-azure-open-ai-service",
+      "kind": "primary"
+    },
+    {
+      "title": "Coverage of Montgomery County's Monty chatbot at the PTI AI and Cyber Summit (StateTech)",
+      "url": "https://statetechmagazine.com/article/2025/04/pti-ai-and-cyber-summit-montgomery-county-residents-embrace-monty-chatbot",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2024-06-30-montgomery-monty-2-usage-doubled"
+}

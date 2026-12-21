@@ -1,0 +1,32 @@
+{
+  "id": "2026-03-01-gpt-uai-guidance-trial",
+  "date": "2026-03-01",
+  "added": "2026-12-21",
+  "title": "Guidance on using an AI study aid raised exam scores; nudges alone did not: GPT-UAI",
+  "project": "gpt-uai-study-assistant",
+  "category": "education",
+  "regions": [
+    "Chile"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Guidance lifted finals 0.21 SD; encouragement left midterms unchanged",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Sebastian Gallegos of the business school at Universidad Adolfo Ibáñez in Chile, who built the GPT-UAI assistant and ran the trials.",
+  "in_short": "In a university econometrics course in Chile, emails urging students to use a course AI assistant raised use but not midterm grades. Emails guiding them to use it to learn raised final exam grades and pass rates.",
+  "impact": "In two randomized trials with about 300 undergraduates in late 2025, encouragement emails raised reported use by 11 percentage points from a 51% baseline. Midterm grades did not change significantly (0.05 standard deviations). Guidance emails raised final-exam performance by 0.21 standard deviations. They raised the chance of passing by 12 percentage points, from a 65% pass rate in the control group (IZA Discussion Paper 18513).",
+  "caveats": "A working paper by the economist who built the assistant, not peer reviewed, from one course at one Chilean university. Both groups could use the assistant, so the trials test how students were steered to it, not the tool itself. Use was self-reported. The paper is dated March 2026 without a day, so the 1st of the month is used. Close call: rated mixed because the encouragement trial's grade outcome was measured and did not improve.",
+  "in_detail": "Two pre-registered randomized trials in seven sections of an econometrics course assigned students individually to emails or none. The first encouraged adoption before the midterm; the second gave guidance on learning-oriented use before the final exam. GPT-UAI is a course-specific assistant built on the free ChatGPT interface with course materials. Spillovers between students mean the estimates reflect partial diffusion.",
+  "sources": [
+    {
+      "title": "Guidance Over Adoption: Experimental Evidence on AI-Assisted Learning (IZA Discussion Paper 18513)",
+      "url": "https://docs.iza.org/dp18513.pdf",
+      "kind": "primary"
+    }
+  ]
+}

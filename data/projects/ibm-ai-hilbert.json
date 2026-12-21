@@ -1,6 +1,6 @@
 {
   "id": "ibm-ai-hilbert",
-  "name": "AI-Hilbert",
-  "description": "A system from IBM Research and Imperial College that derives scientific formulas by combining measured data with existing theory written as formal axioms.",
+  "name": "AI-Hilbert (IBM Research)",
+  "description": "A scientific discovery method from IBM Research and collaborators that searches for formulas consistent with both background theory and experimental data, using mixed-integer and semidefinite optimization.",
   "status": "active"
 }

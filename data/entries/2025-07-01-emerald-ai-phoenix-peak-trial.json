@@ -1,0 +1,38 @@
+{
+  "id": "2025-07-01-emerald-ai-phoenix-peak-trial",
+  "date": "2025-07-01",
+  "added": "2026-12-21",
+  "title": "AI data centre cut power 25% for three hours at grid peaks: Emerald AI Conductor",
+  "project": "emerald-ai-conductor",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "research institute"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Met the utilities' 25% target; no comparison with other options",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Emerald AI, with NVIDIA, Oracle Cloud Infrastructure, the utility Salt River Project and EPRI.",
+  "in_short": "In a short field test at a Phoenix data centre, software paused or slowed flexible AI jobs at real grid peaks. A cluster of chips drew a quarter less power, and urgent jobs kept running within agreed limits.",
+  "impact": "On 1 and 3 May 2025, a 256-GPU cluster in Oracle's Phoenix cloud region cut its power by 25% against its average base load for three hours, during the APS and SRP system peaks. Ramping down and back up took about 15 minutes. Across 33 experiments the paper reports no breaches of job service limits. Its machine learning simulator predicted power with a 4.52% RMSE (Emerald AI preprint, NVIDIA blog).",
+  "caveats": "One test on one small cluster over a few days, reported by Emerald AI and its partners. The 25% was a target the utilities set, which the paper says was met; effects on the grid itself were not measured. Flexible jobs such as training ran slower during events. There was no comparison with other ways of cutting peak demand.",
+  "in_detail": "Emerald Conductor is software-only orchestration, with no hardware changes or storage: it throttles or pauses flexible AI jobs, guided by a simulator trained to predict each job's power and performance. The field demonstration ran on 256 NVIDIA A100 GPUs at a hyperscale site, under EPRI's DCFlex initiative, answering peak events set by two local utilities, APS and SRP. It also followed a reenacted California grid emergency, with a 15% curtailment and then a further 10% step down.",
+  "sources": [
+    {
+      "title": "Turning AI data centers into grid-interactive assets: results from a field demonstration in Phoenix, Arizona (arXiv)",
+      "url": "https://arxiv.org/html/2507.00909v1",
+      "kind": "primary"
+    },
+    {
+      "title": "How AI factories can help relieve grid stress (NVIDIA blog)",
+      "url": "https://blogs.nvidia.com/blog/ai-factories-flexible-power-use",
+      "kind": "primary"
+    }
+  ]
+}

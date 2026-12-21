@@ -1,0 +1,6 @@
+{
+  "id": "geolabe-sentinel2-methane-detection",
+  "name": "Geolabe Sentinel-2 methane detection",
+  "description": "A vision transformer model from Geolabe and Kyoto University that finds methane plumes in multispectral satellite images.",
+  "status": "active"
+}

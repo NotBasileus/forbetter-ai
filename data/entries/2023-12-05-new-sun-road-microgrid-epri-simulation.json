@@ -1,0 +1,38 @@
+{
+  "id": "2023-12-05-new-sun-road-microgrid-epri-simulation",
+  "date": "2023-12-05",
+  "added": "2026-12-21",
+  "title": "AI-run microgrid battery met a grid request in an EPRI simulation: New Sun Road",
+  "project": "new-sun-road-stellar-ai",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Met the grid request; no comparison with standard battery control",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "New Sun Road, testing its Stellar AI controller on EPRI's SPIDER testbed through the Incubatenergy Labs program.",
+  "in_short": "In a simulation, an AI controller scheduled a microgrid's battery so it could send power to the grid in the evening when the utility asked. It stayed within limits and earned more from exports than the same microgrid with no battery.",
+  "impact": "The test used a simulated 250 kW / 760 kWh utility-owned microgrid. Net daily export revenue was $229 with the AI-controlled battery answering a grid services request. It was $249 when the controller only minimized costs, against $188 with no storage. The controller met the request with no limit violations at five-minute resolution. Renewable output was the same in every scenario. On New Sun Road's post and EPRI's Incubatenergy Labs 2023 final report.",
+  "caveats": "Simulation only, for one modelled microgrid. The comparison is with no battery at all, not a battery under standard control, so the AI's own share of the gain is unknown. EPRI hosted the test and set the metrics, but neither source says who ran the measurements; rated self-reported.",
+  "in_detail": "The controller forecast solar generation and load, then decided how far to pre-charge the battery. That let the islandable microgrid export between 6 PM and midnight in response to a utility DERMS request. It also used time-of-use pricing to lower costs. Scenarios ran on EPRI's SPIDER simulation testbed. In the no-storage baseline, the upstream line was overloaded.",
+  "sources": [
+    {
+      "title": "New Sun Road delivers AI-powered performance optimization with EPRI and Incubatenergy Labs (New Sun Road)",
+      "url": "https://newsunroad.com/blog/new-sun-road-delivers-ai-powered-performance-optimization-with-epri-and-incubatenergy-labs/",
+      "kind": "primary"
+    },
+    {
+      "title": "Incubatenergy Labs 2023 Final Report: Demonstration of Local Microgrid Energy Management Controls (EPRI)",
+      "url": "https://restservice.epri.com/publicdownload/000000003002028658/0/Product",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "2025-10-16-uhsussex-ai-booking-line-waits",
+  "date": "2025-10-16",
+  "added": "2026-12-21",
+  "title": "AI assistant and patient portal cut booking-line waits to under 3 minutes: UHSussex",
+  "project": "uhsussex-netcall-booking-centre",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "hospital",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Abandoned calls cut to about a quarter; waits cut about tenfold",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "University Hospitals Sussex NHS Foundation Trust, with the software company Netcall.",
+  "in_short": "An NHS trust in Sussex added an AI phone assistant, smarter call routing and an online patient portal to its appointment booking line. Patients who once waited more than half an hour now wait a few minutes, the trust and vendor say.",
+  "impact": "On Netcall's case study, verified by the trust, call abandonment fell from over 40% to below 10%, and waits fell from more than 30 minutes to under 3 minutes. 36% of calls were handled away from the booking centre through routing and self-service, and about 200 appointments a day were rebooked or cancelled online. A later release put resolved queries at about 1,500 a day.",
+  "caveats": "Vendor figures checked only by the trust, with no average wait given. The AI assistant came with a patient portal and text reminders, so its own share of the change is unknown. No measurement period is stated, so it may cover less than a year, and chance or launch effects could explain part of it. Whether patients got appointments sooner was not measured. The case study page was later updated.",
+  "in_detail": "The trust's planned care booking centre switched on Netcall's conversational AI and intelligent routing alongside its Patient Hub self-service portal. The case study reports abandonment below 10% from day one. An April 2026 release repeated the figures, headlined as a 90% cut in waits.",
+  "sources": [
+    {
+      "title": "University Hospitals Sussex NHS Foundation Trust: 86% digital patient engagement with AI-powered automation (Netcall case study)",
+      "url": "https://www.netcall.com/?p=18658",
+      "kind": "primary"
+    },
+    {
+      "title": "University Hospitals Sussex cuts patient call wait times by 90% as AI supports call staff (PharmiWeb)",
+      "url": "https://www.pharmiweb.com/press-release/2026-04-28/university-hospitals-sussex-cuts-patient-call-wait-times-by-90-as-ai-supports-call-staff",
+      "kind": "primary"
+    },
+    {
+      "title": "AI cuts patient call wait times by up to 90% at UHSussex (Digital Health)",
+      "url": "https://www.digitalhealth.net/2026/04/ai-cuts-patient-call-wait-times-by-up-to-90-at-uhsussex/",
+      "kind": "independent"
+    }
+  ]
+}

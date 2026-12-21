@@ -1,6 +1,0 @@
-{
-  "id": "diii-d-rl-tearing-avoidance",
-  "name": "DIII-D AI tearing-avoidance controller",
-  "description": "A Princeton and PPPL reinforcement learning controller that steers fusion plasmas away from tearing instabilities at the DIII-D tokamak.",
-  "status": "active"
-}

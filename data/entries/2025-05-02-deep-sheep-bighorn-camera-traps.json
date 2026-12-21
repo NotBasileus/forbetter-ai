@@ -1,0 +1,32 @@
+{
+  "id": "2025-05-02-deep-sheep-bighorn-camera-traps",
+  "date": "2025-05-02",
+  "added": "2026-12-21",
+  "title": "Sheep-specific AI beat a general model at finding bighorn in camera photos: deep_sheep",
+  "project": "osu-deep-sheep-camera-traps",
+  "category": "nature",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Accuracy 80% versus 59% for a general camera-trap model",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers led by Oregon State University's Department of Fisheries, Wildlife and Conservation Sciences.",
+  "in_short": "In tests on past photos, an AI model trained just for desert bighorn sheep found them in camera images better than a general model. Retraining on local sites cut missed sheep further but raised false alarms.",
+  "impact": "On 95,547 images from 36 desert water sources, the sheep model was 79.94% accurate, against 58.50% for the general CameraTrapDetectoR. It cut false negatives by 45.18% (Ecological Informatics abstract). After retraining, missed detections fell from 36.94% to 4.67%, while false positives rose from 2.87% to 23.97%. The final model reached 89.33% accuracy.",
+  "caveats": "Tested on past photos, not in routine survey work, and compared with one general model rather than with people. Retraining traded fewer missed sheep for many more false alarms, which people would still need to clear; rated an advance because overall accuracy rose. The result may have appeared earlier as a preprint.",
+  "in_detail": "The team compared a specialist model with a generalist detector built on MegaDetector, on the same test images from the Mojave and Sonoran Deserts. Five of the sites were new to the model. They then retrained it with site-representative images, using about 10,000 training images in all. Results are given as accuracy and false negative and false positive rates.",
+  "sources": [
+    {
+      "title": "Improving AI performance in wildlife monitoring through species and environment-specific training: a case study on desert bighorn sheep (Ecological Informatics)",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1574954125001888",
+      "kind": "primary"
+    }
+  ]
+}

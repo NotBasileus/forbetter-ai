@@ -20,14 +20,25 @@
   "who": "A team at Westlake University in China, led by Fajie Yuan.",
   "in_short": "Following its earlier computer-only results, the Westlake team made some of Pinal's designs and tested them in living cells. A few of the proteins did the job asked for in the prompt.",
   "impact": "Reported in coverage of the team's updated preprint: from a short prompt for an alcohol-processing enzyme, Pinal produced more than 1,600 candidates. The top eight were tested in living cells; two broke down alcohol at body temperature and others were more active at about 70C. On keyword-style prompts, about half of its designs had predictable functions, against roughly 10% for ESM3.",
-  "caveats": "The figures are the team's own, from a preprint that was not peer reviewed at this point, read here through coverage rather than the preprint itself. Two of eight tested candidates worked, with no comparison against another design method on the same task. The preprint appeared in April 2025 and no exact day could be confirmed, so this result may be earlier than the date given here.",
+  "caveats": "The figures are the team's own, from a preprint that was not peer reviewed at this point, read here through coverage rather than the preprint itself. Two of eight tested candidates worked, with no comparison against another design method on the same task. The preprint versions posted on March 31 and April 2, 2025 carry no lab tests. This coverage is the earliest report found, so the result may still be earlier.",
   "in_detail": "This is the first lab evidence for the system, which until then had only computed evaluations. Candidates were ranked by the model and a small number of top designs were expressed and assayed in cells for enzyme activity, including at raised temperature. The 16-billion-parameter model was trained on about 1.7 billion protein-text pairs.",
-  "updates": "2024-08-01-pinal-text-to-protein",
+  "updates": "2024-08-02-pinal-text-to-protein",
   "sources": [
     {
       "title": "ChatGPT for biology: a new AI whips up designer proteins with only a prompt (Singularity Hub)",
       "url": "https://singularityhub.com/2025/05/27/chatgpt-for-biology-a-new-ai-whips-up-designer-proteins-with-only-a-prompt/",
       "kind": "independent"
+    },
+    {
+      "title": "Toward De Novo Protein Design from Natural Language: version history (Sciety)",
+      "url": "https://sciety.org/articles/activity/10.1101/2024.08.01.606258",
+      "kind": "independent"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-21",
+      "note": "The caveats said the lab tests appeared in an April 2025 preprint. The versions from March 31 and April 2 report computer checks only. Date and ratings unchanged."
     }
   ]
 }

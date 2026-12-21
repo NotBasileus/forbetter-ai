@@ -7426,6 +7426,54 @@
    ],
    "outcome": "skipped",
    "reason": "No dated source: the Google Cloud, Genesys and Quantiphi case studies are undated; the dated 2023 GovExec piece gives different figures (no dated source rule)."
+  },
+  {
+   "title": "Computational design of metalloproteases and cysteine proteases (UW, bioRxiv)",
+   "url": "https://www.biorxiv.org/content/10.1101/2025.11.20.689622v1",
+   "date": "2025-11-21",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-11-21-uw-designed-proteases",
+   "reason": "Minor, unlike RFDpoly (major): natural enzymes already do this job better. Written on claude-opus-5-6 at the user's request after an earlier safety hold."
+  },
+  {
+   "title": "AI-designed proteases in Nature (UW)",
+   "url": "https://singularityhub.com/2026/10/22/a-new-ai-model-designs-enzymes-with-atomic-precision/",
+   "date": "2026-10-14",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-10-14-uw-designed-proteases-nature",
+   "reason": "Peer-review confirmation; success rates unchanged. Written on claude-opus-5-6 at the user's request after an earlier safety hold."
+  },
+  {
+   "title": "AlphaFold reveals the structure of the protein universe (Google DeepMind)",
+   "url": "https://deepmind.google/blog/alphafold-reveals-the-structure-of-the-protein-universe/",
+   "date": "2022-07-28",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2022-07-28-alphafold-database-200-million",
+   "reason": "Moderate, not major, on a close call: the 200-fold rise is in coverage, not a measured benefit. Written on claude-opus-5-6 at the user's request after an earlier safety hold."
+  },
+  {
+   "title": "Pinal preprint, version 6: four lab tasks (bioRxiv)",
+   "url": "https://www.biorxiv.org/content/10.1101/2024.08.01.606258v6",
+   "date": "2025-09-16",
+   "category": "science",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2025-09-16-pinal-four-lab-tasks",
+   "reason": "Found while checking the Nature entry; minor because the 1.7 times gain is the best design only."
   }
  ]
 }

@@ -1,0 +1,49 @@
+{
+  "id": "2026-10-21-pinal-nature-paper",
+  "date": "2026-10-21",
+  "added": "2026-12-19",
+  "title": "Peer-reviewed lab tests of proteins designed from text prompts: Pinal",
+  "project": "pinal",
+  "category": "science",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "significance_reason": "Peer-reviewed confirmation of a preprint result",
+  "who": "A team at Westlake University in China.",
+  "in_short": "Pinal's work designing proteins from plain-language prompts is now published in Nature, confirming lab results from an earlier preprint. All four design tasks gave a working protein, though most candidates failed.",
+  "impact": "Figures are for the Nature paper, as reported in coverage. For a green-glowing protein, 29 of about 50,000 generated sequences were tested and 1 glowed. The 2025 preprint had tested 15. For a shuttle protein, 5 of 20 candidates worked, and the best raised a carbon-fixing pathway's output to 1.7 times that of the natural version. Both match the preprint.",
+  "caveats": "Hit rates were low: one glowing protein from 29 tested. The 1.7 times gain is for the best design, not a typical one. The authors note their screening may narrow the range of designs, and checking them still needs a well-equipped lab. The journal page would not open, so figures come from coverage and the date from a paper listing on a personal academic site.",
+  "in_detail": "Peer review is the status change here; lab results on all four tasks were already in the September 2025 preprint. Training used about 135 million protein sequences and roughly 1.7 billion protein-text pairs, with structures predicted by AlphaFold. The carbon dioxide fixation result compares the designed shuttle protein against the natural protein in the same multi-enzyme pathway. A web server and code are available from the authors.",
+  "updates": "2025-09-16-pinal-four-lab-tasks",
+  "sources": [
+    {
+      "title": "Scientists can now ask AI to design proteins using plain language (Singularity Hub)",
+      "url": "https://singularityhub.com/2026/11/02/scientists-can-now-ask-ai-to-design-proteins-using-plain-language/",
+      "kind": "independent"
+    },
+    {
+      "title": "Model card for Pinal (Hugging Face)",
+      "url": "https://huggingface.co/westlake-repl/Pinal",
+      "kind": "primary"
+    },
+    {
+      "title": "Pinal (publication listing with journal date)",
+      "url": "https://zhoubay.github.io/publication/Pinal",
+      "kind": "primary"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-21",
+      "note": "Re-rated from moderate to minor: the 1.7 times result was already in a September 2025 preprint, now its own entry, so this is a confirmation. Date moved from 2026-11-02 to 2026-10-21, and the id from 2026-11-02-pinal-nature-paper, after a publication listing gave the journal date."
+    }
+  ]
+}

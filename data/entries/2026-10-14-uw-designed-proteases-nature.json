@@ -1,0 +1,38 @@
+{
+  "id": "2026-10-14-uw-designed-proteases-nature",
+  "date": "2026-10-14",
+  "title": "Designed protein-cutting enzymes pass peer review: UW designed proteases",
+  "project": "uw-designed-proteases",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already recorded",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2025-11-21-uw-designed-proteases",
+  "who": "A team at the University of Washington led by David Baker.",
+  "in_short": "Two studies of AI-designed enzymes that cut other proteins are now published in Nature. The designs work in lab tests, but they are generally weaker than natural enzymes.",
+  "impact": "On the two Nature papers, as reported by Singularity Hub: 36% of 135 zinc-based designs cut their targets. Of the second type, 13 designs worked, a 19% success rate. Both match the preprints. All 13 were less active than the natural yeast enzyme they were based on.",
+  "caveats": "The Nature pages would not open, so figures come from coverage. Tests were in the lab and in cultured cells. HotHardware notes the work has not shown the enzymes can reach the right tissue or act safely in a person.",
+  "in_detail": "Peer review is the change here; the success rates are unchanged from the November 2025 preprints. HotHardware reports an improved version of one design that is about 2.5 times slower than natural enzymes. Cell tests of that type used an engineered reporter protein.",
+  "sources": [
+    {
+      "title": "A new AI model designs enzymes with atomic precision (Singularity Hub)",
+      "url": "https://singularityhub.com/2026/10/22/a-new-ai-model-designs-enzymes-with-atomic-precision/",
+      "kind": "independent"
+    },
+    {
+      "title": "AI-generated proteases (HotHardware)",
+      "url": "https://hothardware.com/news/ai-creates-custom-cell-hunters-ai-generated-protease",
+      "kind": "independent"
+    }
+  ],
+  "added": "2026-12-21"
+}

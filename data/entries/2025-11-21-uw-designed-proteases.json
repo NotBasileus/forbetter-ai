@@ -1,0 +1,47 @@
+{
+  "id": "2025-11-21-uw-designed-proteases",
+  "date": "2025-11-21",
+  "title": "New protein-cutting enzymes work in a minority of lab designs: UW designed proteases",
+  "project": "uw-designed-proteases",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Works, but natural enzymes do better; no earlier design method compared",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "A team at the University of Washington led by David Baker.",
+  "in_short": "Researchers used AI to design enzymes that cut other proteins, a job natural enzymes do in the body. In lab tests, some of the designs worked, but natural enzymes remain faster.",
+  "impact": "Per the team's two preprints: 36% of 135 zinc-based designs cut their target, and 13 of 69 designs of a second type (19%) were active.",
+  "caveats": "The team's own figures, from preprints not yet peer reviewed. Natural enzymes were not tested side by side; the authors say theirs are still well short of the best ones, so this is rated minor. No earlier design method is compared. Nothing was tested in animals or people. The second preprint was posted on November 22.",
+  "in_detail": "Two companion preprints cover two enzyme families. Generative models proposed the designs and AlphaFold 3 screened them before lab testing. The authors say designing such enzymes from scratch had long been out of reach. Speeds were reported against the reaction with no enzyme at all, which is not a baseline anyone uses, so they are left out here.",
+  "sources": [
+    {
+      "title": "Computational design of metalloproteases (preprint)",
+      "url": "https://www.biorxiv.org/content/10.1101/2025.11.20.689622v1",
+      "kind": "primary"
+    },
+    {
+      "title": "Computational design of cysteine proteases (preprint)",
+      "url": "https://www.biorxiv.org/content/10.1101/2025.11.21.689808v1",
+      "kind": "primary"
+    },
+    {
+      "title": "Computational design of metalloproteases: version history (Sciety)",
+      "url": "https://sciety.org/articles/activity/10.1101/2025.11.20.689622",
+      "kind": "independent"
+    },
+    {
+      "title": "Computational design of cysteine proteases: version history (Sciety)",
+      "url": "https://sciety.org/articles/activity/10.1101/2025.11.21.689808",
+      "kind": "independent"
+    }
+  ],
+  "added": "2026-12-21"
+}

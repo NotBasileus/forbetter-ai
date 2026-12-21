@@ -1,0 +1,37 @@
+{
+  "id": "2020-07-13-patagonia-illegal-fishing-prediction-preprint",
+  "date": "2020-07-13",
+  "added": "2026-12-21",
+  "title": "Model flagged likely illegal fishing on the Patagonia Shelf on past data: Oregon State",
+  "project": "osu-patagonia-illegal-fishing-model",
+  "category": "nature",
+  "regions": [
+    "Argentina"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Scores on past records, with no comparison to current patrol targeting",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at Oregon State University, using vessel tracking data from Global Fishing Watch.",
+  "in_short": "On past ship-tracking records, a machine learning model used ocean conditions and location to predict which Chinese vessels on the Patagonia Shelf fished illegally. No authority is reported using it.",
+  "impact": "On past records, a model used location, sea surface temperature, chlorophyll and whether a vessel was inside the exclusive economic zone. It predicted illegal operation with F1 scores of 69% to 96%, depending on the year (arXiv preprint). Ocean variables alone gave 71% to 89%.",
+  "caveats": "The authors' own preprint, tested on past data only, with no comparison to how authorities now target patrols. Scores swing widely by year, and the paper's text and tables give slightly different ranges. No use by any enforcement agency is reported.",
+  "in_detail": "The researchers combined Global Fishing Watch vessel tracking data with satellite-derived oceanographic seascapes to classify vessel activity. They compared three model specifications, and a reduced five-variable model did better than one using every variable. Performance is reported as F1 scores by year.",
+  "sources": [
+    {
+      "title": "Predicting illegal fishing on the Patagonia Shelf from oceanographic seascapes (arXiv preprint)",
+      "url": "https://arxiv.org/abs/2007.05470",
+      "kind": "primary"
+    },
+    {
+      "title": "Predicting illegal fishing on the Patagonia Shelf from oceanographic seascapes (arXiv, full text)",
+      "url": "https://arxiv.org/pdf/2007.05470",
+      "kind": "primary"
+    }
+  ]
+}

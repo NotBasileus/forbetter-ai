@@ -1,0 +1,38 @@
+{
+  "id": "2023-06-12-san-jose-lyt-two-route-pilot",
+  "date": "2023-06-12",
+  "added": "2026-12-21",
+  "title": "AI bus signal priority halved red-light waits on two routes in pilot: San José",
+  "project": "san-jose-ai-transit-signal-priority",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Bus waits at red lights cut 50%; no baseline given",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Traffic software company Lyt with the City of San José, on Santa Clara Valley Transportation Authority (VTA) bus routes.",
+  "in_short": "In a pilot on two San José bus routes, AI software decided when to ask traffic signals for green lights for buses. The vendor says it halved the time buses waited at red lights.",
+  "impact": "Lyt reported that its system cut the time buses on VTA routes 66 and 68 spent waiting at red lights by 50%, after setting up the deployment in four months (Lyt press release). A city review of the project counted 121 of 122 intersections on the two routes connected (City of San José AI review).",
+  "caveats": "Reported by the vendor, with no baseline, period or method for the 50% figure. Effects on trip times, reliability, riders or cross traffic were not reported. The city's review is undated and gives no results of its own.",
+  "in_detail": "Lyt's cloud platform uses machine learning models to decide when to request priority at signals along the routes; the city's review describes it as a supervised machine learning model. The pilot covered a route line of about 20 miles. Lyt said it was expanding to the Rapid 568 route, and the city later took the system citywide.",
+  "sources": [
+    {
+      "title": "Lyt's transit signal prioritization technology reduced red light wait time by 50% along new San José routes (Lyt)",
+      "url": "https://lyt.ai/blog/lyts-transit-signal-prioritization-technology-reduced-red-light-wait-time-by-50-along-new-san-jose-routes-66-expands-transit-prioritization-to-include-rapid",
+      "kind": "primary"
+    },
+    {
+      "title": "Central Transit Signal Priority AI system review (City of San José)",
+      "url": "https://sanjoseca.gov/home/showpublisheddocument/94187/638107653163800000",
+      "kind": "primary"
+    }
+  ]
+}

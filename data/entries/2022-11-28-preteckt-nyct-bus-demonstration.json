@@ -1,0 +1,33 @@
+{
+  "id": "2022-11-28-preteckt-nyct-bus-demonstration",
+  "date": "2022-11-28",
+  "added": "2026-12-21",
+  "title": "Bus-fault AI sent about 50 buses for repair in a 326-bus test, firm says: Preteckt",
+  "project": "preteckt",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "A count of repairs flagged, with nothing to compare it to",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Preteckt, with New York City Transit, part of the MTA.",
+  "in_short": "In a demonstration on New York City buses, a system that reads engine sensor data flagged faults so buses could be sent for repair before breaking down. The company says about 50 buses went to depots with its repair plans.",
+  "impact": "On Metro Magazine's report, citing Gothamist: the system was tested on 326 buses for about two years. In the last six months, about 50 buses were sent to depots with repair plans from Preteckt, according to the company.",
+  "caveats": "A company figure, with no count of breakdowns avoided and no comparison buses. The MTA board was then expected to approve a one-year contract worth $962,640. Gothamist's earlier report could not be opened, so the result may be a little earlier.",
+  "in_detail": "Sensors on the buses sent large volumes of data to Preteckt's servers for analysis, and flagged buses went to depots with a repair plan. The founder likens it to a more detailed check-engine light.",
+  "sources": [
+    {
+      "title": "MTA to prevent bus breakdowns with AI tech (Metro Magazine)",
+      "url": "https://www.metro-magazine.com/news/mta-to-prevent-bus-breakdowns-with-ai-tech",
+      "kind": "independent"
+    }
+  ]
+}

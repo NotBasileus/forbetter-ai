@@ -1,0 +1,45 @@
+{
+  "id": "2025-03-13-kui-buri-elephant-damage-cases-fall",
+  "date": "2025-03-13",
+  "added": "2026-12-21",
+  "title": "Elephant damage to farms fell from 190 cases to none under AI camera alerts: Kui Buri",
+  "project": "true-elephant-early-warning",
+  "category": "nature",
+  "regions": [
+    "Thailand"
+  ],
+  "org_types": [
+    "company",
+    "public agency",
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "major",
+  "significance_reason": "Yearly damage cases fell from 190 to zero versus pre-system year",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "True Corporation with Thailand's Department of National Parks, Wildlife and Plant Conservation and WWF-Thailand.",
+  "in_short": "In a Thai national park, a warning program built on AI cameras let teams guide wild elephants back before they reached farms. Yearly damage cases fell from 190 to none, even as elephant forays rose sharply, its operators say.",
+  "impact": "In Kui Buri National Park, elephant intrusions rose from 255 in 2017 to 992 in 2024. Farm and property damage cases were 190 in 2017 and 226 in 2018. They fell to 3 in 2019, the system's first year, and zero in 2024 (operators' figures in Kaohoon International and The Nation). An undated Bangkok Post report put crop damage at 74.5% of intrusions in 2017 and 4 of 1,104 (0.36%) in 2023.",
+  "caveats": "Operator and partner figures in press coverage, with no outside check. The cameras work with a control centre, field teams, drones and village contacts, and the AI's share of the drop is unknown. A before-and-after count at one park with no comparison site, so other changes since 2017 may play a part. Reports give different start years for the system, and the comparison may have been published earlier.",
+  "in_detail": "Camera traps send images to the cloud, where AI picks out elephants and, in later versions, identifies individuals by ear and tail shape. Alerts go to a control centre that sends field teams and drones to steer the elephants back to the forest. The figures are yearly counts at one park before and after the system. It has since been extended to the Eastern Forest Complex across five provinces.",
+  "updates": "2024-03-13-kui-buri-elephant-alerts-2023",
+  "sources": [
+    {
+      "title": "True Smart Early Warning System achieves sustainable human-elephant coexistence in digital era (Kaohoon International)",
+      "url": "https://www.kaohooninternational.com/?p=554174",
+      "kind": "independent"
+    },
+    {
+      "title": "Sustainable human-elephant coexistence in the digital era (The Nation Thailand)",
+      "url": "https://www.nationthailand.com/sustaination/40047406",
+      "kind": "independent"
+    },
+    {
+      "title": "True system reduces damage from elephant intrusions (Bangkok Post)",
+      "url": "https://www.bangkokpost.com/business/general/2915042/true-system-reduces-damage-from-elephant-intrusions",
+      "kind": "independent"
+    }
+  ]
+}

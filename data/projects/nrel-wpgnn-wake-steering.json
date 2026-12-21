@@ -1,0 +1,6 @@
+{
+  "id": "nrel-wpgnn-wake-steering",
+  "name": "NREL Wind Plant Graph Neural Network (WPGNN)",
+  "description": "An AI model from the US National Renewable Energy Laboratory that stands in for wind farm flow simulations so turbine layouts and wake steering can be optimized at national scale.",
+  "status": "active"
+}

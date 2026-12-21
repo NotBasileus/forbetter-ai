@@ -1,0 +1,32 @@
+{
+  "id": "2026-05-25-anthropic-glasswing-oss-findings",
+  "date": "2026-05-25",
+  "added": "2026-12-21",
+  "title": "AI scans found 1,726 confirmed open-source flaws, 75 patched so far: Project Glasswing",
+  "project": "anthropic-oss-vulnerability-scanning",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Counts of confirmed and patched flaws; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Anthropic and the roughly 50 organizations in its Project Glasswing program, with outside security firms reviewing findings.",
+  "in_short": "Anthropic used a preview AI model to scan more than 1,000 open-source projects for security flaws. Outside security firms confirmed most of the findings they checked, and some serious ones have already been fixed.",
+  "impact": "On Anthropic's update, as reported by SecurityWeek: Claude Mythos Preview flagged more than 23,000 potential vulnerabilities in more than 1,000 open-source projects. External security firms reviewed 1,900, of which 1,726 were confirmed, over 1,000 of them high or critical. 75 critical or high issues had been patched and 65 advisories published.",
+  "caveats": "Figures from Anthropic; the review firms are not named and Anthropic's update was not opened. Most of the 23,000 findings were unreviewed, and Anthropic's projections of further confirmed flaws are not counted here. Fixes were still early in a 90-day disclosure window. Anthropic's update may predate the date used, which is that of the earliest report found.",
+  "in_detail": "Mythos Preview is offered through Project Glasswing, a program of about 50 organizations. Findings go to maintainers under coordinated disclosure, and more than 1,100 unverified findings had also been sent to vendors. The scanning dates are not given.",
+  "sources": [
+    {
+      "title": "Anthropic Mythos detected 23,000 potential vulnerabilities across 1,000 OSS projects (SecurityWeek)",
+      "url": "https://www.securityweek.com/anthropic-mythos-detected-23000-potential-vulnerabilities-across-1000-oss-projects/amp/",
+      "kind": "independent"
+    }
+  ]
+}

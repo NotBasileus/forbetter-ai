@@ -1,0 +1,32 @@
+{
+  "id": "2026-01-27-aisle-openssl-12-cves",
+  "date": "2026-01-27",
+  "added": "2026-12-21",
+  "title": "AI system reported all 12 security flaws fixed in an OpenSSL release: AISLE",
+  "project": "aisle-vulnerability-discovery",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Count of fixed flaws; no comparison with other methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The security company AISLE, with the maintainers of OpenSSL.",
+  "in_short": "OpenSSL, a widely used open-source encryption library, fixed 12 security flaws in a January 2026 release. The company AISLE says its AI system reported all of them.",
+  "impact": "AISLE reports that all 12 CVEs published with OpenSSL 3.6.1 on January 27, 2026 came from its system: 1 high, 1 moderate (also reported by another researcher) and 10 low severity. It says it also found 3 of the 4 OpenSSL CVEs in the fall 2025 release, 4 more bugs fixed before any release, and had proposed patches accepted 5 times; it also credits itself with 5 curl CVEs (AISLE post on LessWrong).",
+  "caveats": "Figures from AISLE's own post, which quotes OpenSSL's technical lead saying all 12 issues were disclosed by AISLE; OpenSSL's advisories were not opened. Ten of the 12 flaws were low severity. In the same week curl ended its bug bounty, which the post links to a flood of low-quality AI-written reports, so AI findings vary widely in quality. The fall 2025 findings came earlier and are dated here only by this post.",
+  "in_detail": "AISLE describes an automated pipeline that scans code, triages candidates, builds exploits, writes patches and verifies them; the underlying model is not named. The findings went to maintainers, who fixed and published them in the regular release.",
+  "sources": [
+    {
+      "title": "AI found 12 of 12 OpenSSL zero-days (while curl cancelled its bug bounty) (Stanislav Fort, AISLE, on LessWrong)",
+      "url": "https://www.lesswrong.com/posts/7aJwgbMEiKq5egQbd/ai-found-12-of-12-openssl-zero-days-while-curl-cancelled-its",
+      "kind": "primary"
+    }
+  ]
+}

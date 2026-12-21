@@ -1,0 +1,33 @@
+{
+  "id": "2023-07-20-endeavour-energy-sotercoach-trial",
+  "date": "2023-07-20",
+  "added": "2026-12-21",
+  "title": "Field crews' spine and shoulder movements improved in wearable AI trial: Endeavour Energy",
+  "project": "sotercoach",
+  "category": "safety",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Undefined movement gains of 12.8% and 28.3%, no baseline",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Endeavour Energy, an Australian electricity network company, with Soter Analytics, which makes the wearable.",
+  "in_short": "Field teams at an Australian power network company wore a small sensor that learns how each person moves and coaches them on safer lifting. The company says their spine and shoulder movements improved during the trial.",
+  "impact": "Endeavour Energy says trial participants improved their spinal movements by 12.8% and their shoulder movements by 28.3% after adjusting to the device's feedback (company news page).",
+  "caveats": "Reported by the company, which does not define the improvement, give the number of participants or the trial length, or say how the figures were measured. No injury figures were reported. The page describes the AI only in general terms.",
+  "in_detail": "Endeavour Energy trialled Soter's wearable, described as using AI and machine learning, with field-based teams doing manual handling. Each device builds a profile of how its wearer moves and sends feedback tailored to that person, linked to an app with short training videos. The page reports percentage changes with no method or comparison group.",
+  "sources": [
+    {
+      "title": "Small device delivering big results (Endeavour Energy)",
+      "url": "https://www.endeavourenergy.com.au/about-us/newsroom/small-device",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2021-04-09-sotercoach-coca-cola-amatil-lifting"
+}

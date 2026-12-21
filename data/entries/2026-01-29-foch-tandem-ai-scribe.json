@@ -1,0 +1,33 @@
+{
+  "id": "2026-01-29-foch-tandem-ai-scribe",
+  "date": "2026-01-29",
+  "added": "2026-12-21",
+  "title": "AI scribe used in nearly a thousand consultations as rollout begins: Hôpital Foch",
+  "project": "foch-tandem-ai-scribe",
+  "category": "health",
+  "regions": [
+    "France"
+  ],
+  "org_types": [
+    "hospital",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use count only; time saving given only in words",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Hôpital Foch in Suresnes, near Paris, with the AI company Tandem Health.",
+  "in_short": "A hospital near Paris began using an AI assistant that writes up consultations as doctors talk with patients, starting in specialties with heavy paperwork. It reported how often the tool was used, not how much it helped.",
+  "impact": "Per the hospital's release, the assistant had been used in nearly a thousand consultations. A urologist says he saves several minutes per appointment, with no figure measured. The hospital's estimate of several thousand freed doctor hours is a projection, not a result.",
+  "caveats": "A partnership release with a use count and one doctor's account; no time saved, accuracy or patient outcome was measured. The vendor's up-to-80% documentation claim is general, not from this hospital. It is deployed first in specialties such as urology and neurology, not hospital-wide.",
+  "in_detail": "The assistant drafts medical reports in real time from the doctor-patient exchange, without typing or dictation. The hospital, with about 300 doctors, plans to extend it to more specialties and to a second site in 2026.",
+  "sources": [
+    {
+      "title": "Hôpital Foch and Tandem Health press release (in French, PDF)",
+      "url": "https://www.hopital-foch.com/app/uploads/2026/02/CP-Foch-x-Tandem-Health-DEF.pdf",
+      "kind": "primary"
+    }
+  ]
+}

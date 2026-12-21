@@ -1,0 +1,32 @@
+{
+  "id": "2024-08-14-fragmentarium-gilgamesh-fragments",
+  "date": "2024-08-14",
+  "added": "2026-12-21",
+  "title": "Algorithm matched 1,500 clay tablet fragments to Gilgamesh lines: LMU Fragmentarium",
+  "project": "ebl-fragmentarium",
+  "category": "science",
+  "regions": [
+    "Germany"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Count of fragments matched, with no like-for-like manual comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Institute for Assyriology at Ludwig Maximilian University of Munich (LMU), which runs the Fragmentarium database.",
+  "in_short": "A Munich team's matching software links broken clay tablet pieces to known lines of ancient texts. It has tied about 1,500 fragments to the Epic of Gilgamesh, adding scenes scholars had not read before.",
+  "impact": "Per Artnet News, drawing on an LMU statement, the Fragmentarium has matched lines of the epic to text on 1,500 tablet fragments since 2018; before AI was used, scholars had done so for about 5,000 pieces. Its finds include newly identified passages, such as lines where Enkidu urges Gilgamesh not to kill Humbaba, and a tablet from 130 BCE holding part of the epic. More than 22,000 fragments had been digitized by 2023.",
+  "caveats": "Figures come from the university's statement as reported by Artnet; the statement itself could not be opened, and the count may have been public earlier. The article does not say how matches are checked or how many were wrong. The 5,000 manual matches span a much longer period, so they are not a like-for-like comparison.",
+  "in_detail": "The Fragmentarium is an online database of digitized cuneiform fragments in Sumerian and Akkadian, opened to the public in 2023. Its algorithm, built at LMU's Institute for Assyriology, matches the text on each fragment against known lines to suggest where it belongs. About 30 percent of the epic is still thought to be missing.",
+  "sources": [
+    {
+      "title": "AI cuneiform translation adds to the Epic of Gilgamesh (Artnet News)",
+      "url": "https://news.artnet.com/art-world/ai-cuneiform-translation-epic-of-gilgamesh-2523735",
+      "kind": "independent"
+    }
+  ]
+}

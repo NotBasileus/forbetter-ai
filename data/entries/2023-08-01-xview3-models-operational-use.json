@@ -1,0 +1,34 @@
+{
+  "id": "2023-08-01-xview3-models-operational-use",
+  "date": "2023-08-01",
+  "added": "2026-12-21",
+  "title": "Hidden-vessel models now scan most radar satellite images for US agencies: xView3",
+  "project": "xview3-dark-vessel-detection",
+  "category": "nature",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "public agency",
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use and user accounts only; no measured change",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The US Defense Innovation Unit, Global Fishing Watch and the US Coast Guard.",
+  "in_short": "AI models from the xView3 challenge moved from tests into routine use, scanning radar satellite images for boats that hide their location. Their results now reach the US Coast Guard and other agencies watching for illegal fishing, though no counts of illegal fishing found or stopped were given.",
+  "impact": "Per DIU, the winning models were run over the vast majority of Sentinel-1 radar imagery in the past year, with outputs going to the US Coast Guard, NOAA, INDOPACOM's Maritime Security Initiative and AFRICOM through systems such as SeaVision and Proteus. AFRICOM said it gained insight into dark vessel activity around Africa that it previously lacked. A Coast Guard commander said analysts can now filter detections instead of reviewing all imagery by hand.",
+  "caveats": "The operators' own account. Use and user comments only: the page mentions several concrete security actions but gives no counts, and no measure of illegal fishing found or stopped. No accuracy figures from routine use were reported.",
+  "in_detail": "After the winners were named in January 2022, the models were built into a pipeline that pulls Sentinel-1 synthetic aperture radar images and feeds detections to maritime awareness platforms. Global Fishing Watch planned to apply lessons from the challenge to a free map of industrial activity at sea.",
+  "sources": [
+    {
+      "title": "DIU, Global Fishing Watch and USCG Get Results Against Illegal Fishing (Defense Innovation Unit)",
+      "url": "https://www.diu.mil/latest/a-collaboration-between-the-defense-innovation-unit-global-fishing-watch-and",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2022-01-31-xview3-winning-models"
+}

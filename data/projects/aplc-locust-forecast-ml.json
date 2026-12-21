@@ -1,0 +1,6 @@
+{
+  "id": "aplc-locust-forecast-ml",
+  "name": "Australian plague locust forecasting models (APLC and CEBRA)",
+  "description": "Random forest models built by the University of Melbourne's CEBRA with the Australian Plague Locust Commission to forecast locust presence, stage and density one to two weeks ahead.",
+  "status": "active"
+}

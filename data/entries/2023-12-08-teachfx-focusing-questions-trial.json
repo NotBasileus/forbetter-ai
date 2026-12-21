@@ -1,0 +1,38 @@
+{
+  "id": "2023-12-08-teachfx-focusing-questions-trial",
+  "date": "2023-12-08",
+  "added": "2026-12-21",
+  "title": "AI feedback emails lifted teachers' focusing questions, not student talk: TeachFX trial",
+  "project": "teachfx",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Focusing questions up 20%; student talk and reasoning unchanged",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Researchers at the University of Maryland, Harvard and Stanford, using the TeachFX classroom audio tool with teachers in Utah.",
+  "in_short": "In a trial, school maths and science teachers who got weekly AI-generated feedback emails asked more questions that push students to explain their thinking. But students did not talk or reason more.",
+  "impact": "Per Education Week's report of the working paper, 532 Utah teachers were randomly assigned. Over five weeks, those who got weekly emails asked 20% more focusing questions than teachers with basic TeachFX access only. There was no noticeable difference in student talk time, student reasoning or teacher uptake of student ideas. Teachers opened the emails 55-61% of the time.",
+  "caveats": "The working paper would not open, so figures come from Education Week; it was not peer reviewed. The researchers designed the feedback they tested. Five weeks is short and learning was not measured. In interviews, some teachers raised worries about scrutiny, inaccurate transcripts and lack of time. The paper came out in November 2023, before the date shown. Rated minor because student outcomes did not change.",
+  "in_detail": "TeachFX records classroom audio and uses a large language model to flag teaching strategies, then gives teachers private reports. Both groups had the basic tool; only the treatment group got a weekly email on their use of focusing questions, with tips. Education Week notes it is among the first such tests in in-person K-12 classrooms rather than college or online courses.",
+  "sources": [
+    {
+      "title": "Teachers ask better questions with feedback that's frequent, personal and AI-generated (UMD Center for Educational Data Science and Innovation)",
+      "url": "https://edsi.umd.edu/news/teachers-ask-better-questions-feedback-thats-frequent-personal-and-ai-generated-study-shows",
+      "kind": "primary"
+    },
+    {
+      "title": "Teachers ask better questions with feedback that's frequent, personal, and AI-generated, study shows (Education Week)",
+      "url": "https://www.edweek.org/technology/teachers-ask-better-questions-with-feedback-thats-frequent-personal-and-ai-generated-new-research-shows/2023/12",
+      "kind": "independent"
+    }
+  ]
+}

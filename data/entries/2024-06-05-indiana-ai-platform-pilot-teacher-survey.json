@@ -1,0 +1,43 @@
+{
+  "id": "2024-06-05-indiana-ai-platform-pilot-teacher-survey",
+  "date": "2024-06-05",
+  "added": "2026-12-21",
+  "title": "About half of teachers in a state AI pilot rated its effect on learning positive: Indiana",
+  "project": "indiana-ai-platform-pilot-grant",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Teacher ratings only, with no comparison group",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Indiana Department of Education, with school districts that chose their own AI platforms, most often Khan Academy's Khanmigo.",
+  "in_short": "Indiana paid for schools to pilot AI tutoring and teaching tools. About half of the teachers who answered a state survey said the tools helped their students' learning and their own teaching.",
+  "impact": "The pilot covered 112 schools in 36 districts, about 2,500 teachers and 45,000 students, by the department's count. The department's survey drew 625 teacher responses. 53% rated the platform's effect on their students' learning as positive or very positive. 53% said the same of its effect on their teaching. Teachers most often named time saved, content ideas and tutoring support as benefits. On the department's June 2024 board slides, as reported by Chalkbeat.",
+  "caveats": "Teachers' own ratings, gathered by the department that ran the grant, with no comparison group; how the other 47% rated the tools is not given. No test scores or measured time savings were reported. Teachers raised problems with usability, subject coverage and speech recognition. Districts used different vendors. The department later said it would not continue the pilot, though some districts kept their platforms through other grants.",
+  "in_detail": "The grant, funded from one-time federal pandemic relief money, let districts pick AI platforms for tutoring, lesson planning, differentiation and feedback; Khanmigo was used in 20 of the 36 districts. The department surveyed all pilot teachers with closed and open-ended questions and visited 16 pilot schools. A final report was due later that summer.",
+  "sources": [
+    {
+      "title": "Indiana State Board of Education presentation, AI-Powered Platform Pilot Grant (June 5, 2024)",
+      "url": "https://www.in.gov/sboe/files/SBOE-Presentation-6-5-24.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Indiana schools embrace AI, but seek to 'keep humans in the loop' (Chalkbeat Indiana)",
+      "url": "https://chalkbeat.org/indiana/2024/06/17/students-use-ai-pilot-programs-in-class",
+      "kind": "independent"
+    },
+    {
+      "title": "Indiana gave teachers a chance to try out artificial intelligence. Here's what comes next (WFYI)",
+      "url": "https://www.wfyi.org/news/articles/classroom-artificial-intelligence-ai-chat-gpt-indiana-digital-grants",
+      "kind": "independent"
+    }
+  ]
+}

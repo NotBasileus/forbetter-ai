@@ -1,0 +1,6 @@
+{
+  "id": "scdori-glioblastoma",
+  "name": "scDORI",
+  "description": "A deep learning method from EMBL and the German Cancer Research Center that infers gene regulatory networks in single cells, used to find what controls brain cancer cell states.",
+  "status": "active"
+}

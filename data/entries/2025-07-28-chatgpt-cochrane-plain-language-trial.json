@@ -1,0 +1,34 @@
+{
+  "id": "2025-07-28-chatgpt-cochrane-plain-language-trial",
+  "date": "2025-07-28",
+  "added": "2026-12-21",
+  "title": "ChatGPT matched human authors at plain-language summaries of reviews: Cochrane trial",
+  "project": "herlev-chatgpt-plain-language-summaries",
+  "category": "health",
+  "regions": [
+    "Denmark",
+    "Global"
+  ],
+  "org_types": [
+    "hospital",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Rated slightly better than human summaries; formula readability similar",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "The Cochrane Colorectal Group at Herlev and Gentofte Hospital and the University of Copenhagen, using OpenAI's ChatGPT-4o.",
+  "in_short": "In a test on already published medical evidence reviews, ChatGPT wrote the short public summaries that go with them. Readers who did not know the author rated them at least as informative as human ones, and more often ready to publish.",
+  "impact": "In the blinded trial of 36 summaries for 18 Cochrane reviews, ChatGPT-4o scored a median 9 for information against 8 for human authors, and 10 against 8 for readability. 64% of AI summaries were judged good enough to submit, against 36% of human ones. On a standard readability formula, both were rated difficult (Lix 47 against 50).",
+  "caveats": "A small trial on past reviews: 13 raters, 11 of them laypeople recruited informally and 2 co-authors. Factual errors were not counted; the authors note early prompts produced made-up content and omissions, and some AI summaries were too superficial. Time saved was not measured, and the authors call for larger, independent tests.",
+  "in_detail": "A preregistered, single-blinded randomized non-inferiority trial following CONSORT-AI, with a non-inferiority limit of 1 point. Each summary was rated twice by lay and editorial assessors on information, detail, readability and a quality checklist against Cochrane guidance. Published in Cochrane Evidence Synthesis and Methods.",
+  "sources": [
+    {
+      "title": "ChatGPT-4o compared with human researchers in writing plain-language summaries for Cochrane reviews: a blinded, randomized non-inferiority controlled trial (Cochrane Evidence Synthesis and Methods)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12302524",
+      "kind": "primary"
+    }
+  ]
+}

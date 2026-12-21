@@ -1,0 +1,6 @@
+{
+  "id": "nm-unemployment-ml-targeted-nudges",
+  "name": "New Mexico unemployment claims honesty messages",
+  "description": "A field experiment at New Mexico's unemployment agency that paired a machine learning score of each claim's risk of underreported earnings with on-screen honesty messages.",
+  "status": "active"
+}

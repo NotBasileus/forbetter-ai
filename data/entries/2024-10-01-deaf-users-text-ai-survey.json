@@ -1,0 +1,37 @@
+{
+  "id": "2024-10-01-deaf-users-text-ai-survey",
+  "date": "2024-10-01",
+  "added": "2026-12-21",
+  "title": "Deaf adults say chatbots eased anxiety about communicating with hearing people: Gallaudet",
+  "project": "gallaudet-dhh-text-ai-study",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Self-reported anxiety fell; comfort with written English barely changed",
+  "evidence": "independent",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Researchers at Gallaudet University, the University of Notre Dame, the University of Washington and Clemson University.",
+  "in_short": "Deaf and hard of hearing adults said that with AI chatbots such as ChatGPT, they felt anxious about communicating with hearing people less often. Many also said the tools lack sign language support.",
+  "impact": "On the arXiv preprint (second version): of 80 survey respondents, 68 had used text AI. Among them, 14.7% said they felt anxious daily about communicating with hearing people without it, against 5.9% with it. Those who said never rose from 30.9% to 35.3%. Those very comfortable with written English rose only from 45.6% to 47.1%. Of users, 44.1% struggled with prompting and 22.1% noted limited sign language support.",
+  "caveats": "Self-reports from a US online survey that asked, in the same questionnaire, about life with and without the tools; there was no outside measure. One set of mean scores in the paper appears to contain an error, so only the shares above are used. The arXiv number dates the first version to October 2024 without a day, so the 1st of the month is used; figures are from the second version. A version was later published by ACM.",
+  "in_detail": "Researchers led from Gallaudet surveyed US deaf and hard of hearing adults who use American Sign Language, English or both, then interviewed a subset. ChatGPT was the most used tool, by 91.2% of users, mainly for work and emails. The authors call for sign language support and design that reflects Deaf culture.",
+  "sources": [
+    {
+      "title": "\"We do use it, but not how hearing people think\": How the Deaf and Hard of Hearing Community Uses Large Language Model Tools (arXiv 2410.21358)",
+      "url": "https://arxiv.org/html/2410.21358v2",
+      "kind": "primary"
+    },
+    {
+      "title": "Record of the ACM version (NSF Public Access Repository)",
+      "url": "https://par.nsf.gov/biblio/10635776-we-do-use-how-hearing-people-think-how-deaf-hard-hearing-community-uses-large-language-model-tools",
+      "kind": "primary"
+    }
+  ]
+}

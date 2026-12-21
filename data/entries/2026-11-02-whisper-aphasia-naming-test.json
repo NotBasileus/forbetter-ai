@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-02-whisper-aphasia-naming-test",
+  "date": "2026-11-02",
+  "added": "2026-12-21",
+  "title": "Speech AI transcribed aphasia tests in minutes but missed most sound errors: Whisper",
+  "project": "openai-whisper",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Minutes instead of hours, but agreement below trained human scorers",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "University of Pennsylvania neurology and bioengineering researchers, testing OpenAI's Whisper speech recognition model.",
+  "in_short": "On past recordings, speech recognition transcribed stroke survivors' picture-naming tests in minutes, against about three hours for a clinician. But it matched the clinician's transcripts less often than trained people did, and caught few mispronounced words.",
+  "impact": "On the journal paper, Whisper transcribed 4,535 naming trials from 26 people with chronic post-stroke aphasia. It took about 2.3 minutes per 175-item test, against about 180 for a speech-language pathologist, plus about 25 minutes of human alignment. It matched the clinician's transcripts 75.52% of the time; five trained human scorers matched 95% to 99%. It matched 92.22% of semantic errors but only 23.05% of phonemic errors.",
+  "caveats": "Tested on past recordings from one brain stimulation trial at one US centre, using the small English Whisper model on default settings. A person still had to align and check transcripts. Accuracy fell with more severe aphasia and with rarer words. Close call: rated mixed because time fell sharply while accuracy, also measured, fell short of trained humans.",
+  "in_detail": "Researchers ran Whisper small.en offline on audio of the Philadelphia Naming Test and compared it with gold-standard transcripts by an experienced speech-language pathologist. Agreement on error type had a Cohen's kappa of .615. The authors suggest it may suit fluent aphasia, with manual transcription still needed for nonfluent types.",
+  "sources": [
+    {
+      "title": "Differential Accuracy of Semantic Versus Phonological Speech Error Transcription in Aphasia: Comparing Whisper to Clinician Performance (Journal of Speech, Language, and Hearing Research)",
+      "url": "https://pubs.asha.org/doi/10.1044/2026_JSLHR-25-00882",
+      "kind": "primary"
+    }
+  ]
+}

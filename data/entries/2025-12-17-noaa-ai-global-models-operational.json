@@ -1,0 +1,33 @@
+{
+  "id": "2025-12-17-noaa-ai-global-models-operational",
+  "date": "2025-12-17",
+  "added": "2026-12-21",
+  "title": "US weather service puts AI global forecasts into daily use: NOAA AIGFS",
+  "project": "noaa-aigfs",
+  "category": "weather",
+  "regions": [
+    "United States",
+    "Global"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "A 16-day forecast uses 0.3% of the computing of GFS",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The US National Oceanic and Atmospheric Administration (NOAA) and its National Weather Service.",
+  "in_short": "The US weather agency began giving its forecasters global forecasts from AI models, alongside its traditional physics models. A forecast from the main AI model takes a tiny fraction of the computing the standard model needs.",
+  "impact": "NOAA says a single 16-day AIGFS forecast uses about 0.3% of the computing resources of the operational Global Forecast System (GFS) and finishes in about 40 minutes. NOAA also says accuracy improved for large-scale weather and tropical storm tracks, but gave no figures (NOAA statements as reported by CBS News).",
+  "caveats": "All figures are NOAA's own, taken from CBS News because NOAA's release could not be opened. No accuracy figures were given, and NOAA says work continues on hurricane forecasts and on the spread of outcomes in the AI ensemble. The computing figures leave out training. The AI models run beside the physics models, not instead of them. The date is the Wednesday before CBS's 18 December 2025 report.",
+  "in_detail": "NOAA made three systems operational: AIGFS, a single AI global forecast; AIGEFS, an AI ensemble that gives a range of outcomes; and Hybrid-GEFS, which blends the AI ensemble with the physics-based GEFS. The models learn from decades of past data; NOAA's modelling centre says much of their skill comes from training on analyses made by older physics systems. The comparison point for computing is the operational GFS.",
+  "sources": [
+    {
+      "title": "NOAA says its new AI-driven weather models improve forecast speed and accuracy (CBS News)",
+      "url": "https://www.cbsnews.com/news/noaa-ai-driven-weather-models-improve-forecast-speed-accuracy/",
+      "kind": "independent"
+    }
+  ]
+}

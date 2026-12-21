@@ -1,0 +1,38 @@
+{
+  "id": "2025-09-08-helsinki-wildlife-product-app-preprint",
+  "date": "2025-09-08",
+  "added": "2026-12-21",
+  "title": "Phone AI spotted ivory, pangolin and tiger goods in test images: University of Helsinki",
+  "project": "helsinki-wildlife-product-detection",
+  "category": "nature",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy on test images, with no non-AI comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The University of Helsinki, with the University of KwaZulu-Natal and the International Fund for Animal Welfare.",
+  "in_short": "In tests on images, an AI model and phone app picked out products made from elephants, pangolins and tigers, such as ivory and scales. It is meant to help screen online sales and markets for illegal wildlife trade.",
+  "impact": "In the preprint, the best model was 84.2% accurate overall, above 90% for pangolin and tiger products and 71.1% for elephant products. A smartphone app built on it was 91.3% accurate, getting 126 of 138 test images right.",
+  "caveats": "The developers' own tests on images, not use by enforcement officers or online platforms. The app test used 138 images, and the preprint's pangolin and tiger figures differ between its summary and results sections. No comparison with human experts or other tools. Whether it leads to seizures or fewer sales is not shown.",
+  "in_detail": "The team trained object-recognition models on images from illegal sales and confiscations. The models find and outline wildlife products and tell them apart from similar everyday items. Models trained on all three species together scored higher than single-species models. Accuracy is measured against labelled test images, and model variants are compared only with each other.",
+  "sources": [
+    {
+      "title": "Detection of trade in products derived from threatened species using machine learning and a smartphone (arXiv preprint)",
+      "url": "https://arxiv.org/abs/2509.06585v1",
+      "kind": "primary"
+    },
+    {
+      "title": "Detection of trade in products derived from threatened species using machine learning and a smartphone (arXiv, full text v2)",
+      "url": "https://arxiv.org/html/2509.06585v2",
+      "kind": "primary"
+    }
+  ]
+}

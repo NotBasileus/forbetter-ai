@@ -1,0 +1,43 @@
+{
+  "id": "2024-05-14-geolabe-methane-vision-transformer",
+  "date": "2024-05-14",
+  "added": "2026-12-21",
+  "title": "AI finds smaller methane leaks in multispectral satellite images: Geolabe and Kyoto",
+  "project": "geolabe-sentinel2-methane-detection",
+  "category": "climate",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Claims tenfold lower detection floor than unnamed earlier methods",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at Geolabe, a US company, and Kyoto University's Disaster Prevention Research Institute.",
+  "in_short": "Researchers trained an AI model to find methane leaks in images from satellites that pass over most of the world every few days. In tests against aircraft measurements, it picked out smaller leaks than earlier methods for these satellites.",
+  "impact": "On the Nature Communications abstract (via IDEAS/RePEc), the model detected point sources in Sentinel-2 images down to plumes of 0.01 km2, about 200 to 300 kg of methane an hour, checked against airborne campaigns. The authors call this an order of magnitude better than the prior state of the art. Kyoto University says leaks over 200 kg an hour make up over 85% of emissions in large, well-studied oil and gas basins.",
+  "caveats": "A detection floor on past plumes, not how many leaks it finds in routine use or how often it raises false alarms. The tenfold gain is the authors' claim against an unnamed earlier method, so it is rated minor as the lower reading; an independent review lists earlier Sentinel-2 thresholds of 1000-5000 kg an hour. The full paper could not be opened, and no earlier preprint was found.",
+  "in_detail": "A vision transformer encoder with a convolutional decoder was trained from scratch on Sentinel-2 images with simulated methane plumes added, to label plume pixels. It was tested on plumes measured in airborne campaigns with the AVIRIS-NG and GAO instruments. Multispectral satellites see methane only coarsely but cover the globe often, so a lower detection floor matters for routine monitoring.",
+  "sources": [
+    {
+      "title": "Check and check-methane: global methane emissions automatically detected in satellite imagery using AI (Kyoto University)",
+      "url": "https://www.kyoto-u.ac.jp/en/research-news/2024-05-15",
+      "kind": "primary"
+    },
+    {
+      "title": "Automatic detection of methane emissions in multispectral satellite imagery using a vision transformer (Nature Communications, abstract via IDEAS/RePEc)",
+      "url": "https://ideas.repec.org/a/nat/natcom/v15y2024i1d10.1038_s41467-024-47754-y.html",
+      "kind": "primary"
+    },
+    {
+      "title": "Machine learning for methane detection and quantification from space: a survey (arXiv)",
+      "url": "https://arxiv.org/html/2408.15122v1",
+      "kind": "independent"
+    }
+  ]
+}

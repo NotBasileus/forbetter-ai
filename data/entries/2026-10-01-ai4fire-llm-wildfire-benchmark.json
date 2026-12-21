@@ -1,0 +1,32 @@
+{
+  "id": "2026-10-01-ai4fire-llm-wildfire-benchmark",
+  "date": "2026-10-01",
+  "added": "2026-12-21",
+  "title": "AI language models lost to simple rules on most wildfire tasks, won on lookups: AI4Fire",
+  "project": "ai4fire-llm-benchmark",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Below simple baselines on most tasks; far above with SQL tool",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Researchers at USC, the University of Nevada, Las Vegas, Arizona State University, the University of Maine and the University of Tennessee, Knoxville, who did not build the models tested.",
+  "in_short": "In benchmark tests on wildfire tasks, leading AI language models did worse than simple non-AI methods at spotting smoke and allocating crews. They did about as well on fire danger and aerial photo questions, and with a database tool answered most fire-record questions correctly.",
+  "impact": "Against simple baselines, the six models scored: smoke recall 0.509-0.741 against 0.920 for a frame-difference detector; crew allocation error 0.157-0.248 against 0.146 for persistence; aerial photo questions 0.534-0.657 against 0.627 for a majority guess; fire-danger AUPRC 0.485-0.697 against 0.654 for a temperature rule. On fire-database questions, accuracy was 0.000-0.160 bare and 0.885-1.000 with a SQL tool, against 0.141 (arXiv preprint).",
+  "caveats": "Zero-shot benchmark tests on public datasets, not use by fire agencies, in a preprint not yet peer reviewed. There was no comparison with human experts; a planned human-baseline task was withdrawn. The authors found flaws in some public datasets that distort scores. Dated to the start of October 2026, the month in its arXiv number; the exact day was not confirmed.",
+  "in_detail": "Each model ran each task bare and with one task-specific addition, such as retrieved analogues or a SQL tool, on FIgLib smoke frames, WildFireVQA, Mesogeos fire danger, ICS-209-PLUS allocation and the FPA-FOD fire database. Grounding helped mainly when the added data held the answer, and retrieved analogues mostly raised allocation error. No core model beat persistence on allocation, and calibration was often worse than a calendar-month prior. A wider sweep added 29 more models.",
+  "sources": [
+    {
+      "title": "AI4Fire: evaluating large language models on wildfire tasks (arXiv)",
+      "url": "https://arxiv.org/pdf/2610.10946",
+      "kind": "primary"
+    }
+  ]
+}

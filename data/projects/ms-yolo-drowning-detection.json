@@ -1,0 +1,6 @@
+{
+  "id": "ms-yolo-drowning-detection",
+  "name": "MS-YOLO drowning detection model",
+  "description": "A lightweight image detection model from Shenyang Aerospace University that spots swimmers in distress in swimming pool camera images.",
+  "status": "active"
+}

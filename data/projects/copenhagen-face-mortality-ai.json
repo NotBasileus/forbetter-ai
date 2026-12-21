@@ -1,0 +1,6 @@
+{
+  "id": "copenhagen-face-mortality-ai",
+  "name": "University of Copenhagen face-photo mortality model",
+  "description": "A deep learning model from the University of Copenhagen that estimates a patient's risk of death from one facial photo taken on arrival at the emergency department.",
+  "status": "active"
+}

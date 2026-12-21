@@ -1,0 +1,32 @@
+{
+  "id": "2026-08-25-joia-farm-assistant-pilot",
+  "date": "2026-08-25",
+  "added": "2026-12-21",
+  "title": "WhatsApp AI farm assistant tried by over 10,000 farmers before launch: JoIA (Brazil)",
+  "project": "cna-senar-joia",
+  "category": "food-water",
+  "regions": [
+    "Brazil"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Use count only; no effect on farmers measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Brazil's Confederation of Agriculture and Livestock (CNA) and its rural training service Senar.",
+  "in_short": "Brazil's national farm confederation released a free AI assistant on WhatsApp that answers farmers' questions on weather, prices, costs and farm management. Over 10,000 farmers tried it in a pilot; no benefit to them has been measured.",
+  "impact": "In a 45-day pilot across all Brazilian states, more than 10,000 rural producers tested the assistant, per CNA. It was then opened to all farmers on WhatsApp on August 25, 2026 (CNA, in Portuguese).",
+  "caveats": "A usage count reported by the tool's maker. No accuracy figures, question counts or measured effect on farmers' decisions, harvests or incomes are given.",
+  "in_detail": "JoIA gives farm-management information on climate, commodity quotes, prices and costs, and answers technical questions in a WhatsApp chat. It was launched at an event in São Paulo, with promotion planned at agricultural fairs in August and September 2026.",
+  "sources": [
+    {
+      "title": "JoIA: Sistema CNA/Senar leva inovação para ajudar produtor a tomar decisões (CNA, in Portuguese)",
+      "url": "https://cnabrasil.org.br/noticias/joia-sistema-cna-senar-leva-inovacao-para-ajudar-produtor-a-tomar-decisoes",
+      "kind": "primary"
+    }
+  ]
+}

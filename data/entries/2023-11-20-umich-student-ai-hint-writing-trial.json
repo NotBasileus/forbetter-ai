@@ -1,0 +1,32 @@
+{
+  "id": "2023-11-20-umich-student-ai-hint-writing-trial",
+  "date": "2023-11-20",
+  "added": "2026-12-21",
+  "title": "GPT-4 drafts did not clearly improve hints students wrote for peers: Michigan trial",
+  "project": "umich-student-ai-hint-writing",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Hint quality not significantly different from hints written alone",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "setback",
+  "who": "Researchers at the University of Michigan and KAIST, in an online data visualization course in Michigan's Master of Applied Data Science program.",
+  "in_short": "In an online master's course, students who revised AI-drafted hints for classmates did not write clearly better hints than students who wrote them alone. Most students said the exercise helped them think critically about AI answers.",
+  "impact": "In a randomized experiment with 72 students, hints revised from GPT-4 drafts scored higher on average on most quality measures, but mostly not significantly. Usefulness averaged 5.41 against 4.90 on a 1 to 7 scale in the first exercise, and 4.00 against 3.72 in the second. 54.9% of students preferred working with GPT-4, and 71.9% and 95.9% in the two exercises found it at least somewhat helpful for judging AI answers. On the arXiv preprint.",
+  "caveats": "A small study in one course, run by the program's own researchers, and not peer reviewed in this version. Whether students learned more was not measured; the critical-thinking figures are students' own ratings with no comparison group. GPT-4's own draft for the second exercise was weaker, which may have limited the help it gave. Rated setback because hint quality, the main measure, showed no reliable gain.",
+  "in_detail": "Students did two weekly reflections, each time randomly assigned to write a hint for an incorrect solution alone or to revise a GPT-4 hint. Hints were rated for accuracy, extraneous information, phrasing, specificity and utility, with inter-rater kappa of at least 0.8. Ratings were modelled against condition and course performance. Only phrasing showed a significant condition effect, and it did not hold in post-hoc comparison.",
+  "sources": [
+    {
+      "title": "Bridging Learnersourcing and AI: Exploring the Dynamics of Student-AI Collaborative Feedback Generation (arXiv 2311.12148)",
+      "url": "https://arxiv.org/pdf/2311.12148",
+      "kind": "primary"
+    }
+  ]
+}

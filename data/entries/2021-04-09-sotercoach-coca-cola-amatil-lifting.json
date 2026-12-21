@@ -1,0 +1,33 @@
+{
+  "id": "2021-04-09-sotercoach-coca-cola-amatil-lifting",
+  "date": "2021-04-09",
+  "added": "2026-12-21",
+  "title": "Wearable AI coach cut risky lifts about 35% for staff who completed it: SoterCoach",
+  "project": "sotercoach",
+  "category": "safety",
+  "regions": [
+    "Australia",
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "About 35% fewer risky moves among completers; no stated baseline",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Soter Analytics, which makes the wearable, with Coca-Cola Amatil and the US grocer Giant Eagle, whose staff used it.",
+  "in_short": "Pickers and merchandisers at a drinks company wore a small sensor that warns them when they lift or bend in a risky way. The company says those who finished the program made about a third fewer risky moves.",
+  "impact": "After six months working with Soter, Coca-Cola Amatil's health and safety lead said employees who completed the program averaged about a 35% reduction in risky manual handling movements. Giant Eagle's safety director said at-risk postures and movements fell roughly by half for the staff involved. Both are customer statements in a sponsored EHS Today article promoting Soter.",
+  "caveats": "Vendor-sponsored content quoting customers. It does not say how the reductions were measured, what the starting levels were or how many workers took part. The 35% covers only workers who completed the program, a selected group, so it is rated minor. Injuries were not reported, so fewer risky moves are not shown to mean fewer injuries. The figures may have been public earlier.",
+  "in_detail": "The clip-on device records inertial sensor data on each movement, and a neural network trained on data from a two-year study judges whether a movement is hazardous, scoring bend angle, speed and jerkiness. Workers get beep and vibration alerts and coaching. The figures are customer statements with no stated method or comparison group.",
+  "sources": [
+    {
+      "title": "How leading companies are using AI sensors for safety (EHS Today, sponsored by Soter Analytics)",
+      "url": "https://ehstoday.com/sponsored/article/21160772/how-leading-companies-are-using-ai-sensors-for-safety",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-17-embeddinggemma-biomed-benchmarks",
+  "date": "2026-12-17",
+  "added": "2026-12-21",
+  "title": "Open medical search model beat larger rival on benchmarks: EmbeddingGemma for Biomedicine",
+  "project": "embeddinggemma-biomed",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Win counts against MedSigLIP; size of the gaps not given",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google.",
+  "in_short": "Google released a free model that lets health software search and sort medical images, clinical notes and gene data together, privately on local machines. In benchmark tests it beat a larger Google medical model on almost every task.",
+  "impact": "On Google's benchmarks, it beat baselines on 32 of 33 primary biomedical tests and beat MedSigLIP, which has nearly twice the active image-and-text size, on 26 of 27 imaging and clinical text tasks. It led all six single-cell tests against scFoundation and Geneformer. In a synthetic health-record question test, MedGemma 2 answered 95.0% correctly using the top five records it retrieved, against 97.4% when given every relevant record.",
+  "caveats": "Google's own benchmarks; the launch page reports wins and losses but not the size of each gap, which sit in the model card. Released for developers on the day of the announcement, with no use by hospitals or clinicians reported. The record test is synthetic, not real patient data.",
+  "in_detail": "The model maps radiology, dermatology, eye, pathology and transcriptomic data and clinical text into one shared embedding space for local retrieval, classification and clustering. Embeddings can be cut from 768 to 512 or 256 dimensions to shrink a search index. Comparisons are linear-probe and retrieval benchmarks against Google's MedSigLIP and specialist single-cell models. It is distributed on Hugging Face, Kaggle and Google's model platform under the HAI-DEF terms.",
+  "sources": [
+    {
+      "title": "Introducing EmbeddingGemma for Biomedicine (Google)",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "kind": "primary"
+    }
+  ]
+}

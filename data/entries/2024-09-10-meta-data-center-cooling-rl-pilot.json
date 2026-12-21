@@ -1,0 +1,37 @@
+{
+  "id": "2024-09-10-meta-data-center-cooling-rl-pilot",
+  "date": "2024-09-10",
+  "added": "2026-12-21",
+  "title": "AI airflow control cut cooling fan energy 20% in a data center pilot: Meta",
+  "project": "meta-data-center-cooling-rl",
+  "category": "energy",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Fan energy 20% and water 4% below existing controls",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Meta's data center engineering team.",
+  "in_short": "In a pilot at one of its data center regions, Meta let an AI system set how much air the cooling fans push. The fans used about a fifth less energy, and temperatures stayed within limits.",
+  "impact": "Meta's engineering blog reports that at one pilot region, supply fan energy fell 20% on average and water use 4%, against the original building management system's airflow setpoint. Data center temperatures never went out of specification. InfoQ's later report repeats these figures from Meta.",
+  "caveats": "Meta's own figures, with no outside check. The blog does not say how the savings were measured or over what period, and names neither the site nor the number of buildings. Rollout to other data centers is described as under way, not confirmed with results. Rated on energy and water use, efficiency outcomes.",
+  "in_detail": "Meta built a physics-based simulator of its data hall cooling and trained a reinforcement learning policy in it to recommend the supply airflow setpoint. Temperature and humidity limits stay fixed, so airflow is the main lever on cooling efficiency. The pilot began in 2021, and the baseline is the setpoint chosen by the existing building management system.",
+  "sources": [
+    {
+      "title": "Simulator-based reinforcement learning for data center cooling optimization (Engineering at Meta)",
+      "url": "https://engineering.fb.com/2024/09/10/data-center-engineering/simulator-based-reinforcement-learning-for-data-center-cooling-optimization/",
+      "kind": "primary"
+    },
+    {
+      "title": "Data center sustainability and AI (InfoQ)",
+      "url": "https://www.infoq.com/news/2024/10/data-center-sustainability-ai/",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-17-microsoft-mdash-oss-fixes",
+  "date": "2026-11-17",
+  "added": "2026-12-21",
+  "title": "AI scan pilot sent 99 checked flaw reports to six open-source projects, 55 fixed: MDASH",
+  "project": "microsoft-mdash",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Counts of reports and fixes; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Microsoft's FORGE Lab and GitHub Security Lab; reported by Cyber Security News.",
+  "in_short": "Microsoft and GitHub tried sending open-source maintainers only AI-found security flaws that had been filtered and checked by people, with suggested fixes. Of 99 such reports to six projects, more than half were fixed by mid-November.",
+  "impact": "An earlier version of Microsoft's MAI Cyber model flagged thousands of potential vulnerabilities. After GitHub Security Lab's AI filtering and review by seven researchers, 99 verified reports went to Express, ImageMagick, Caddy, AutoGPT, FastMCP and Netty. As of November 15, 2026, 55 were fixed and 14 fixes had shipped in releases; Caddy fixed all 22 of its reports within a week. Human review took about two days per project (Cyber Security News).",
+  "caveats": "Figures from Microsoft and GitHub as reported by Cyber Security News; GitHub's post was not opened. A pilot with six projects; no false-alarm rate, CVE count or pilot dates are given.",
+  "in_detail": "GitHub's AI tool removed duplicates, dropped reports that did not hold up and ranked the rest by impact before researchers reviewed them. GitHub framed the pilot around maintainers needing fixes rather than more AI bug reports.",
+  "sources": [
+    {
+      "title": "Microsoft's AI uncovers 99 security issues (Cyber Security News)",
+      "url": "https://cybersecuritynews.com/microsofts-ai-uncovers-99-security-issues/",
+      "kind": "independent"
+    }
+  ]
+}

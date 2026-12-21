@@ -1,0 +1,39 @@
+{
+  "id": "2023-07-08-afst-racial-disparities-study",
+  "date": "2023-07-08",
+  "added": "2026-12-21",
+  "title": "Screening tool narrowed Black-white gaps in child welfare investigations: Allegheny",
+  "project": "allegheny-family-screening-tool",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Black-white screen-in gap down 46% against its baseline",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Katherine Rittenhouse of the University of Texas at Austin, with Emily Putnam-Hornstein and Rhema Vaithianathan, two of the tool's developers.",
+  "in_short": "After Allegheny County began using a risk score to screen child maltreatment calls, the gaps between Black and white children in who was investigated and who was removed from home narrowed. The study was co-written by the tool's developers.",
+  "impact": "Per Allegheny County's summary of the working paper, the Black-white gap in screen-in for investigation fell 46% against its baseline after the tool arrived. Among screened-in referrals, the gap in removal from home fell 73%, from 4.3% to 1.2%, and the gap in acceptance for services fell 91%. For the highest-risk referrals, the screen-in gap fell from 10.6% to 1.8%.",
+  "caveats": "A working paper co-written by two of the tool's developers, not peer reviewed at this stage; figures are from the county's own summary, as the paper could not be opened. It measures who was investigated and removed, not whether children were safer. Rated on the overall screen-in gap, the smallest change. Dated by the economics conference listing; the paper may have circulated earlier.",
+  "in_detail": "Difference-in-differences and triple-difference designs compare Black-white gaps in screening, case opening and removal before and after the Allegheny Family Screening Tool, against the trend among referrals the tool did not affect. The county's summary also reports that screen-in fell for the lowest-risk referrals and rose for the highest-risk ones.",
+  "updates": "2020-02-19-allegheny-screening-tool-human-overrides",
+  "sources": [
+    {
+      "title": "Algorithms, Humans and Racial Disparities in Child Protection Systems: Evidence from the Allegheny Family Screening Tool (AEA 2024 conference paper)",
+      "url": "https://www.aeaweb.org/conference/2024/program/paper/3GsDYrKF",
+      "kind": "primary"
+    },
+    {
+      "title": "Summarizing recent research on predictive risk models in child welfare (Allegheny County DHS, PDF)",
+      "url": "https://analytics.alleghenycounty.us/wp-content/uploads/2024/05/24-ACDHS-04-Predictive-Risk-Algorithms.pdf",
+      "kind": "primary"
+    }
+  ]
+}

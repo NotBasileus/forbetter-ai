@@ -1,0 +1,37 @@
+{
+  "id": "2026-01-06-nyu-stars-building-energy-forecast",
+  "date": "2026-01-06",
+  "added": "2026-12-21",
+  "title": "Model trained on simulated buildings forecast real buildings' power use: NYU Tandon",
+  "project": "nyu-stars-building-energy-forecasting",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "About 12% forecast error; compared only with an industry threshold",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Semiha Ergan and Heng Quan at the NYU Tandon School of Engineering.",
+  "in_short": "On past records from New York State buildings, an AI model trained mostly on simulated buildings forecast next-day electricity use within industry accuracy guidelines.",
+  "impact": "Tested against actual use in 101 New York State buildings, the STARS model's day-ahead forecasts had 12.07% error in summer and 11.44% in winter, below the roughly 30% that industry guidelines treat as well calibrated (NYU Tandon news, on the BuildSys '25 paper).",
+  "caveats": "Figures come from the university's news release about its own researchers' conference paper, which did not open. A conference paper is not a journal, so the figures are rated self-reported. No comparison with forecasts that utilities or other models already make is given. Not reported in use by a utility or grid operator. The paper appeared in 2025, so the result is earlier than this date.",
+  "in_detail": "STARS uses sim-to-real transfer learning: it trains on simulated building load profiles from the US Department of Energy's ComStock library, then adapts to real buildings for 24-hour-ahead forecasts. Accuracy was checked against measured consumption from 101 buildings. The paper is in the proceedings of ACM BuildSys '25.",
+  "sources": [
+    {
+      "title": "Sim-to-real transfer learning for large-scale short-term building energy forecasting in sustainable cities (BuildSys '25)",
+      "url": "https://doi.org/10.1145/3736425.3772006",
+      "kind": "primary"
+    },
+    {
+      "title": "Predicting the peak: new AI model prepares NYC's power grid for a warmer future (NYU Tandon)",
+      "url": "https://engineering.nyu.edu/news/predicting-peak-new-ai-model-prepares-nycs-power-grid-warmer-future",
+      "kind": "primary"
+    }
+  ]
+}

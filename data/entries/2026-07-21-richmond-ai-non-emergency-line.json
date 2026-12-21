@@ -1,0 +1,33 @@
+{
+  "id": "2026-07-21-richmond-ai-non-emergency-line",
+  "date": "2026-07-21",
+  "added": "2026-12-21",
+  "title": "AI on the non-emergency line freed dispatchers for 911 calls, city says: Richmond",
+  "project": "richmond-non-emergency-ai",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "911 answers within 15 seconds rose from about 85% to 93%",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The City of Richmond, Virginia, with CDW Government, using Amazon Connect; reported by Axios.",
+  "in_short": "Richmond, Virginia, uses an AI voice assistant to answer and route calls to its non-emergency line. City officials say this freed dispatchers to pick up 911 calls faster.",
+  "impact": "In January 2026, dispatchers answered about 93% of 911 calls within 15 seconds, up from about 85% a year earlier, per the city. The AI fully handles about 10% to 15% of non-emergency calls and routes another 5% straight to other agencies. Total cost so far is more than $52,000 (Axios).",
+  "caveats": "Figures from city officials. Only officials link the 911 gain to the AI, and other causes are not ruled out, so the AI's share is unknown. One month is compared with a year earlier, so chance alone could explain part of it. Whether callers got correct answers was not measured.",
+  "in_detail": "The system went live in April 2025. It answers questions on city services, police information and animal control from city-approved content, and passes callers to a live dispatcher when it cannot answer confidently. The 911 figure is a before-and-after comparison at one center, with no comparison site.",
+  "sources": [
+    {
+      "title": "A $52K AI assistant is answering Richmond's non-emergency calls (Axios Richmond)",
+      "url": "https://www.axios.com/local/richmond/2026/07/21/richmond-amazon-ai-non-emergency-calls",
+      "kind": "independent"
+    }
+  ]
+}

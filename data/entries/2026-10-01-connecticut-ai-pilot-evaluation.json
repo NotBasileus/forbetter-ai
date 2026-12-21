@@ -1,0 +1,39 @@
+{
+  "id": "2026-10-01-connecticut-ai-pilot-evaluation",
+  "date": "2026-10-01",
+  "added": "2026-12-21",
+  "title": "AI school tools helped writing but erred in math, users say: Connecticut pilot",
+  "project": "connecticut-ai-pilot-program",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Survey views only, with no comparison group or baseline",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Connecticut's State Department of Education ran the pilot in six districts; university researchers in its CCERC research partnership evaluated it.",
+  "in_short": "In a state pilot, students and teachers in six Connecticut districts said AI tools helped with writing and with preparing lessons. Both groups found the tools made frequent mistakes in math.",
+  "impact": "In surveys of 735 students and 58 teachers in 2024-25, students' average agreement that AI improved their final work was 3.8 out of 5. Of teachers, 66% said it helped students' writing and 52% said it helped them master standards; 57% worried about reliability. 8.1% of students never wanted to use AI again, 16.5% in one district. Both groups reported frequent AI errors in math, including in answer keys (CCERC final report).",
+  "caveats": "Surveys and focus groups of self-selected participants, with student response rates from 3.4% to 89.9% by district. There was no classroom observation and no achievement data, so learning was not measured. The evaluators are university researchers, but the education department sets CCERC's agenda and funding, so this counts as self-reported. The report gives only October 2026, so it is dated to the 1st and may be later.",
+  "in_detail": "The evaluation combined surveys with focus groups of 32 students and 24 teachers in five districts and one charter school, mostly in middle school. Districts chose from five state-approved tools, including MagicSchoolAI and SchoolAI. 85% of teachers used AI for lesson planning. Teachers found it most useful for preparing and differentiating materials, and said checking its output could cancel out time saved.",
+  "sources": [
+    {
+      "title": "Connecticut AI Pilot Program Evaluation: Final Report, October 2026 (CCERC)",
+      "url": "https://portal.ct.gov/ccerc/-/media/ccerc/reports/ai-pilot-project-october-2026.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Understanding AI in Connecticut Schools and AI Pilot Program Evaluation (CCERC)",
+      "url": "https://portal.ct.gov/ccerc/current-projects/understanding-ai-in-connecticut-schools-and-ai-pilot-program-evaluation",
+      "kind": "primary"
+    }
+  ]
+}

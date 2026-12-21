@@ -1,0 +1,39 @@
+{
+  "id": "2026-10-20-nepal-tiger-sensors-stall",
+  "date": "2026-10-20",
+  "added": "2026-12-21",
+  "title": "Tiger-warning pilot stopped in Nepal for lack of funds and staff: alarm-call sensors",
+  "project": "nepal-tiger-alarm-call-sensors",
+  "category": "nature",
+  "regions": [
+    "Nepal"
+  ],
+  "org_types": [
+    "university",
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "End of a small pilot that was not widely relied on",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "setback",
+  "who": "The research team led by the University of Cambridge, with Nepal's Bardia Nature Conservation Club, in Dalla Community Forest.",
+  "in_short": "A trial of AI sensors that warn of tigers by listening for deer alarm calls ended in Nepal and was not taken up locally. The team lacked the funding, staff and local backing to go beyond a test.",
+  "impact": "After a three-month trial with 10 units in Dalla Community Forest, the project ended in Nepal (Mongabay). Co-author Casey Anderson said it could not secure the staff, funding and local institutional support to move past a proof of concept. Its use in preventing tiger attacks was never tested. The equipment was moved to India for further testing.",
+  "caveats": "The team's own account, reported by Mongabay. Anderson said the concept did not fail and Nepal did not reject the technology; no measured failure of the tool is reported. An official at Nepal's Department of Forests and Soil Conservation said new tools need long-term evaluation before wider use. Testing continues in India.",
+  "in_detail": "The pilot ran ten solar-powered acoustic units for three months in a community forest near Bardiya National Park, sending alerts to forest guards. When the first resources ran low, the team could not set up local staffing and university involvement to keep it going. Community members were disappointed that it ended after the trial.",
+  "updates": "2026-02-04-nepal-tiger-alarm-call-sensors",
+  "sources": [
+    {
+      "title": "In Nepal, AI builds on local knowledge to help prevent tiger attacks (Mongabay)",
+      "url": "https://news.mongabay.com/2026/10/in-nepal-ai-builds-on-local-knowledge-to-help-prevent-tiger-attacks/",
+      "kind": "independent"
+    },
+    {
+      "title": "AI tiger-warning system rooted in local knowledge stalls for lack of support (Mongabay)",
+      "url": "https://news.mongabay.com/short-article/2026/11/ai-tiger-warning-system-rooted-in-local-knowledge-stalls-for-lack-of-support/",
+      "kind": "independent"
+    }
+  ]
+}

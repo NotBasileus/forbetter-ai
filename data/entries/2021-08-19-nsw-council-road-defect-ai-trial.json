@@ -1,0 +1,34 @@
+{
+  "id": "2021-08-19-nsw-council-road-defect-ai-trial",
+  "date": "2021-08-19",
+  "added": "2026-12-21",
+  "title": "Road defect AI over 70% accurate in New South Wales council trial: IPWEA NSW and ACT",
+  "project": "nsw-asset-ai",
+  "category": "cities",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "nonprofit",
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Accuracy figure with no comparison to manual inspection",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Roads and Transport Directorate of the Institute of Public Works Engineering Australasia NSW and ACT, with Canterbury-Bankstown, Georges River, Blayney Shire and Central Coast councils and seven technology vendors.",
+  "in_short": "Four councils in New South Wales tested camera and machine learning tools for finding road defects such as potholes and cracks. Checked by eye, the tools identified defects correctly more than seven times in ten.",
+  "impact": "The trial partners report over 70% accuracy in defect identification, based on visual assessment and validation, writing in Infrastructure Magazine. The figure is not broken down by vendor.",
+  "caveats": "Reported by the directorate that ran the trial, with no comparison to manual inspection and no counts of defects found. The article says closer comparisons would come in later evaluations. The trial led into the Asset AI platform that Transport for NSW went on to build.",
+  "in_detail": "Vendors including Retina Visions, Vaisala RoadAI, RoadBotics, Mobileye and Black Moth Vision Systems ran automated defect detection on council roads, and their outputs were checked by visual assessment. The directorate presented the trial as groundwork for AssetAI, a shared platform for councils to log and rank road defects.",
+  "sources": [
+    {
+      "title": "Machine learning keeping our communities safe via early detection of road defects (Infrastructure Magazine, by the IPWEA NSW and ACT Roads and Transport Directorate)",
+      "url": "https://infrastructuremagazine.com.au/machine-learning-keeping-our-communities-safe-via-early-detection-of-road-defects/",
+      "kind": "primary"
+    }
+  ]
+}

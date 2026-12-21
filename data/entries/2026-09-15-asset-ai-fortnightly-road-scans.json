@@ -1,0 +1,44 @@
+{
+  "id": "2026-09-15-asset-ai-fortnightly-road-scans",
+  "date": "2026-09-15",
+  "added": "2026-12-21",
+  "title": "AI road scans cover most councils' networks every two weeks: Asset AI, NSW",
+  "project": "nsw-asset-ai",
+  "category": "cities",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Coverage only; no measured repair, cost or safety benefit",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Transport for NSW, with the IPWEA NSW and ACT Roads and Transport Directorate, the City of Canterbury Bankstown and suppliers including Cisco, Deloitte, Vaisala and Retina Visions.",
+  "in_short": "Councils in New South Wales now use cameras on their vehicles, with AI that logs potholes and other defects, to check roads far more often. The state says most participating councils now cover their whole network every two weeks, where roads used to be checked every few years.",
+  "impact": "The NSW Government's case study says most participating councils now cover their entire road network every two weeks, against condition scans every 1 to 5 years before, and that the platform can update road condition every 24 hours. It gives no counts of defects found or fixed.",
+  "caveats": "Reported by the state, with no count of councils, no method and no measured effect on repairs, costs or safety, so it shows use, not benefit. Claimed time and cost savings come with no figures. The 2023 trial set a target of a 10% efficiency gain in managing assets; no result against it was found. The case study may have been published before this date.",
+  "in_detail": "Dash cameras and sensors on council and Transport for NSW vehicles, including street sweepers, capture road footage that is de-identified and analysed by a machine learning program built by Deloitte. It flags potholes, rutting, cracks, damaged signs and faded line markings and ranks them by severity and risk. Its 2023 trial ran in Canterbury-Bankstown and Griffith; the project page lists 16 councils.",
+  "sources": [
+    {
+      "title": "Using artificial intelligence (AI) to revolutionise road maintenance and operations (NSW Government case study)",
+      "url": "https://www.nsw.gov.au/nsw-government/digital-nsw/case-studies/asset-ai",
+      "kind": "primary"
+    },
+    {
+      "title": "Asset AI project page (NSW Government)",
+      "url": "https://www.nsw.gov.au/assetai",
+      "kind": "primary"
+    },
+    {
+      "title": "An intelligent solution to improving local road maintenance (NSW Government media release)",
+      "url": "https://www.nsw.gov.au/media-releases/an-intelligent-solution-to-improving-local-road-maintenance",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2021-08-19-nsw-council-road-defect-ai-trial"
+}

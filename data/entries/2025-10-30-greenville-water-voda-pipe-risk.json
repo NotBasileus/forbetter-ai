@@ -1,0 +1,33 @@
+{
+  "id": "2025-10-30-greenville-water-voda-pipe-risk",
+  "date": "2025-10-30",
+  "added": "2026-12-21",
+  "title": "AI pipe risk scores put 94% of main breaks in a fifth of pipes: Greenville Water",
+  "project": "greenville-water-voda-pipe-risk",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Hit rate with no comparison to the utility's earlier method",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Greenville Water, South Carolina's largest water utility, with machine learning company VODA.ai.",
+  "in_short": "South Carolina's largest water utility used AI to score its pipes by how likely they are to fail. In a pilot, the fifth of pipes it ranked riskiest held almost all the main breaks.",
+  "impact": "In the initial pilot, the pipes VODA.ai ranked in the top 20% by likelihood of failure accounted for 94% of main breaks. The scores were then overlaid on satellite leak scans to prioritize over 600 possible leak areas for field crews (sponsored article on WaterWorld).",
+  "caveats": "Sponsored content, so self-reported. The page does not say whether the 94% was checked on past or later breaks, over what period, or how many pipes were scored. No comparison with the utility's earlier way of choosing pipes is given. The headline water saving is an estimate with no stated method, so it is left out. Leaks found and repaired were not counted. The pilot may have been reported earlier.",
+  "in_detail": "VODA.ai's machine learning gives each pipe a likelihood-of-failure score. Greenville Water combined these scores with satellite leak detection to rank where crews should look for leaks that do not reach the surface. The page names neither the satellite provider nor the period covered.",
+  "sources": [
+    {
+      "title": "Greenville Water: 71M gallons saved by finding leaks (WaterWorld, sponsored)",
+      "url": "https://www.waterworld.com/sponsored/whitepaper/55325780/greenville-water-71m-gallons-saved-by-finding-leaks",
+      "kind": "primary"
+    }
+  ]
+}

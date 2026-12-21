@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-14-blacklight-random-number-papers",
+  "date": "2026-12-14",
+  "added": "2026-12-21",
+  "title": "AI-assisted screen flagged 500 papers with likely random-number data: Blacklight Science",
+  "project": "blacklight-science-screen",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Count of flagged papers; nothing to compare it with",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Blacklight Science, a startup founded by Derik Kauffman, using conventional code and Anthropic's Claude; reported by The New York Times and STAT.",
+  "in_short": "A startup used code and an AI model to scan more than a million published papers for data that look computer-generated. It listed 500 suspect papers; few flags have been checked so far.",
+  "impact": "Blacklight Science screened more than 1 million papers and listed 500 whose figures appeared to present random number generator output as real data. A nonprofit, Metascience Observatory, flagged about 380; 147 were on both lists. One flagged lab confirmed a random-number placeholder had overwritten real data in a Nature Communications ALS study and is preparing a correction. David Baker opened an investigation into a flagged Nature paper (New York Times via Inquirer; Techstrong.ai).",
+  "caveats": "Self-reported list; how many flags are fraud, error or harmless illustration is unknown, and no retractions are reported. Critics say methods and human review are not described; the founder says he will share the code. One flagged author says his figure was illustrative and did not affect his conclusions. Claude worked alongside conventional code, so its share is unknown. The list may predate the first coverage found.",
+  "in_detail": "The screen looks for mathematical signatures of pseudorandom number generators in published figures. It began from an anonymous October PubPeer comment about a figure that looked computer-generated. The work combined conventional programming with Claude, which was used to speed review and filter false positives. One outside sleuth expects the core findings to hold if humans review each flag; another warned that journals' correction processes may not cope with the volume.",
+  "sources": [
+    {
+      "title": "Coverage of AI screens for errors and fraud in research papers (New York Times, via The Philadelphia Inquirer)",
+      "url": "https://www.inquirer.com/news/nation-world/research-papers-errors-fraud-ai-20261215.html",
+      "kind": "independent"
+    },
+    {
+      "title": "Coverage of pushback against AI fraud sleuths Blacklight and Metascience Observatory (STAT)",
+      "url": "https://statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory",
+      "kind": "independent"
+    },
+    {
+      "title": "AI sleuths uncover suspected data fabrication across hundreds of scientific papers (Techstrong.ai)",
+      "url": "https://techstrong.ai/articles/ai-sleuths-uncover-suspected-data-fabrication-across-hundreds-of-scientific-papers/",
+      "kind": "independent"
+    }
+  ]
+}

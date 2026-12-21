@@ -1,0 +1,6 @@
+{
+  "id": "northern-norway-ml-wind-test",
+  "name": "Station test of AI weather models in Northern Norway (UiT and partners)",
+  "description": "An outside comparison of GraphCast and FourCastNet 3 with ECMWF's physics model on wind at weather stations in Northern Norway.",
+  "status": "active"
+}

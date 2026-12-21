@@ -1,0 +1,33 @@
+{
+  "id": "2025-06-03-upm-ai-fish-feeder-pilot",
+  "date": "2025-06-03",
+  "added": "2026-12-21",
+  "title": "AI fish feeder cut feed waste 20% in a Malaysian farm pilot: UPM smart feeder",
+  "project": "upm-ai-smart-fish-feeder",
+  "category": "food-water",
+  "regions": [
+    "Malaysia"
+  ],
+  "org_types": [
+    "university",
+    "intergovernmental"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Feed waste down a fifth; method behind the figures not stated",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Universiti Putra Malaysia, with funding from SEARCA, a Southeast Asian regional agriculture centre.",
+  "in_short": "In a pilot with fish farmers in Malaysia, an AI feeder estimated how much fish was in a tank and set the feed amount. Wasted feed fell by a fifth, and farmers spent far less time feeding by hand, the project says.",
+  "impact": "In a pilot deployment, feed waste fell 20% and manual feeding time fell 70%. Farmers saved at least six hours of labour a week (SEARCA news on the project it funds). The article does not say how these figures were measured.",
+  "caveats": "Figures from the funder's news story, with no method, farm count, trial length or comparison group given. Rated on the smaller change, feed waste, as the lower reading; the time saving alone would rate higher. Faster fish growth is a farmer's opinion, not a measurement. The result may have been reported earlier.",
+  "in_detail": "The feeder uses computer vision to estimate fish biomass and dispenses feed to match, while connected sensors track pH, ammonia and oxygen. It was demonstrated at UPM's aquaculture institute in Negeri Sembilan and piloted with farmers under SEARCA's GRAINS grant program. The source does not say whether the figures compare the same farms before and after, or against hand-fed tanks.",
+  "sources": [
+    {
+      "title": "AI meets aquaculture: smart fish feeder cuts labor, waste (SEARCA)",
+      "url": "https://www.searca.org/news/ai-meets-aquaculture-smart-fish-feeder-cuts-labor-waste",
+      "kind": "primary"
+    }
+  ]
+}

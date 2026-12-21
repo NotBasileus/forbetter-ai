@@ -1,0 +1,33 @@
+{
+  "id": "2024-03-12-hospital-del-salvador-laura-referrals",
+  "date": "2024-03-12",
+  "added": "2026-12-21",
+  "title": "AI referral support freed 12,000 doctor hours, Chile says: Hospital del Salvador's Laura",
+  "project": "hospital-del-salvador-laura",
+  "category": "health",
+  "regions": [
+    "Chile"
+  ],
+  "org_types": [
+    "hospital",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Waiting lists down 9%; no baseline or period given",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Hospital del Salvador in Santiago, as reported in a Chilean government balance of public-sector AI uses.",
+  "in_short": "A Santiago hospital uses an AI system to help handle patients sent from local clinics to specialists. Chile's government says it freed thousands of doctor hours and shortened the hospital's waiting lists a little.",
+  "impact": "More than 12,000 medical hours freed and a 9% fall in waiting lists, according to official data cited in the government's balance for its second anniversary (El Desconcierto, in Spanish). No baseline, period or list size is given.",
+  "caveats": "Government figures in a political anniversary balance, with no method, period or baseline, and the body that measured them is not named. Whether patients were seen sooner, and how the freed hours were used, is not reported. The system may have been reported before this article.",
+  "in_detail": "The article lists Laura among several AI uses across Chilean public services, as a support system for referring patients from primary care to specialists. It gives no further detail on the model or on how staff use its output.",
+  "sources": [
+    {
+      "title": "Uso de IA da frutos en servicios del Estado: aumenta horas médicas y combate delincuencia (El Desconcierto, in Spanish)",
+      "url": "https://eldesconcierto.cl/2024/03/12/uso-de-ia-da-frutos-en-servicios-del-estado-aumenta-horas-medicas-y-combate-delincuencia",
+      "kind": "independent"
+    }
+  ]
+}

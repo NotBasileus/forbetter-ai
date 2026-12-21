@@ -1,0 +1,34 @@
+{
+  "id": "2025-03-19-chatgpt-oncology-summaries-jmir-cancer",
+  "date": "2025-03-19",
+  "added": "2026-12-21",
+  "title": "Peer review confirms ChatGPT made cancer review summaries easier to read: Split study",
+  "project": "split-chatgpt-oncology-summaries",
+  "category": "health",
+  "regions": [
+    "Croatia",
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed version of a 2024 preprint result",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The University of Split School of Medicine and University Hospital of Split, using OpenAI's ChatGPT-4.",
+  "in_short": "A study first posted in 2024 has now passed peer review. ChatGPT rewrote the public summaries of cancer treatment reviews so they were shorter and easier to read, without changing what they concluded. It was tested on past summaries, not with readers.",
+  "impact": "On the JMIR Cancer paper, across 275 Cochrane oncology reviews, summaries ChatGPT-4 wrote with a prompt asking for simpler text had a median SMOG readability grade of 8.7, against 13.1 for the original summaries, and 273 words against 364. All three prompted versions were easier to read than the originals. How conclusive each summary was about a treatment's effect did not change.",
+  "caveats": "Readability was scored by formula and text software, not tested with patients, and accuracy was checked only for how conclusive each summary was. The paper gives two different scores for one prompt, so that figure is left out. A preprint was posted on 17 June 2024 but could not be opened, so it has no entry yet and changes since then are unknown.",
+  "in_detail": "A cross-sectional study: the authors turned each scientific abstract into a plain-language summary with three prompts (a target readability grade, a more emotional version, and a simpler version) and compared them with the published summaries. Readability came from an online tool, tone from LIWC, and conclusiveness was coded by one author and checked on a 10% sample.",
+  "sources": [
+    {
+      "title": "Using ChatGPT to improve the presentation of plain language summaries of Cochrane systematic reviews about oncology interventions (JMIR Cancer)",
+      "url": "https://cancer.jmir.org/2025//e63347",
+      "kind": "primary"
+    }
+  ]
+}

@@ -4,21 +4,10 @@
     "date": "2026-12-19",
     "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
     "category": "science",
-    "why": "Seen only on the ai-tldr.dev digest (repo history says the leading coefficient is left undetermined; four manuscripts in family 386 the same day). The GitHub preprint/README fetch was blocked this run and no independent report was found (kucoin flash item is not usable). Open the openai/math README and paper, plus independent coverage, then draft as a claimed-proof entry on openai-math-release with updates set to 2026-12-15-openai-beal-conjecture-claim (cap at moderate until outside check). (Found 2026-12-20.)"
-  },
-  {
-    "title": "EmbeddingGemma for Biomedicine: open health embedding model; beat MedSigLIP on 26 of 27 benchmarks (The Neuron digest)",
-    "date": "2026-12-17",
-    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "category": "health",
-    "why": "Skipped on 2026-12-19 pending benchmark figures; The Neuron's Dec 18 digest now reports 26 of 27 benchmarks beaten against MedSigLIP. The Google page was blocked again this run. Open it to confirm the figures, then draft (health, early, self-reported, controlled). (Found 2026-12-20.)"
-  },
-  {
-    "title": "AI predicts risk of death from one photo of a face",
-    "date": "2026-12-17",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
-    "category": "health",
-    "why": "Health, not science; not opened tonight. Needs the paper, the comparison baseline and whether any clinical use is shown. (Found 2026-12-20.)"
+    "why": "Open the preprint README or independent coverage; if it holds, write a claimed-proof entry in openai-math-release, updates 2026-12-15-openai-beal-conjecture-claim, rated like the Beal entry (early/moderate/self-reported/none). Digest says rank equality over Q and Sha finiteness are in Lean; not peer reviewed.",
+    "stop": "GitHub preprint and alphaXiv pages refused (fetch permission)",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "Alpöge-Anonymous-Claude proofs: MIT check page says all 41 Lean proofs pass",
@@ -67,14 +56,10 @@
     "date": "2026-12",
     "url": "https://www.nature.com/articles/s41598-026-80800-x",
     "category": "health",
-    "why": "Primary paper (nature.com s41598-026-80800-x, 'AI-supported vaccination assistant (AVA) improves vaccination readiness in primary care patients') and Medscape coverage both returned client errors; the only readable account (fourweekmba) may be machine-written. Its figures suggest the primary 7C readiness outcome was not significant (adjusted CI crosses zero) while complacency fell, so likely mixed or setback, not a 'risk concern'. Need the abstract: design (superiority or non-inferiority), primary result, publication date. (Found 2026-12-20.)"
-  },
-  {
-    "title": "AI spots cancer in tissue frozen during surgery in hospital tests (medicalxpress)",
-    "date": "2026-12",
-    "url": "https://medicalxpress.com/news/2026-12-ai-cancer-tissue-frozen-surgery.html",
-    "category": "health",
-    "why": "Could not open (medicalxpress client error). Check whether this is CRISP, already on site (2026-09-10-crisp-nature-medicine), or a new prospective hospital test. (Found 2026-12-20.)"
+    "why": "leads.json index 9, tried again 2026-12-21: fourweekmba has no links; the Scientific Reports paper (s41598-026-80800-x) did not surface. Likely mixed (primary 7C readiness not significant, complacency improved).",
+    "stop": "paper not surfaced; only readable account may be machine-written",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "UH retrospective study 'Beyond Human Detection': qXR localized 38 of 100 missed lung nodules (RSNA 2026)",
@@ -95,7 +80,10 @@
     "date": "2026-12",
     "url": "https://phys.org/news/2026-12-ai-quadruples-crystal-electronics.html",
     "category": "science",
-    "why": "Promising (a stated comparison on equal compute), but phys.org returned a client error on every fetch tonight and the search budget ran out before the underlying paper or institutional release could be found. (Found 2026-12-20.)"
+    "why": "leads.json index 13, tried again 2026-12-21: phys.org failed again and a search on the headline returned only an older MIT story. Need the paper or institutional release.",
+    "stop": "phys.org client error; release not found",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "MatScope benchmark: AI agents succeed on 13.5-19% of lab-facing materials science tasks (via Import AI 483)",
@@ -333,7 +321,10 @@
     "date": "2026-05",
     "url": "https://www.alphaxiv.org/abs/2605.10817",
     "category": "health",
-    "why": "v2 (5 Dec 2026, NeurIPS 2026) abstract confirmed: beats prior EEG foundation models on 227 of 234 tasks, mean AUROC 0.65 to 0.74, on 260k+ sessions from 108k+ patients; MIT, Brigham and Women's, MGH. The arXiv ID shows v1 was May 2026 but arxiv.org/abs/2605.10817 needed a permission that went unanswered. Need the v1 date and whether v1 figures match, then entry (early, controlled, self-reported preprint). (Found 2026-12-20.)"
+    "why": "Same result as leads.json index 47 (CLEF). Still need the arXiv v1 date and figures.",
+    "stop": "medicalxpress client error; arXiv page not surfaced",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "AI traffic cameras deployed in Sussex to detect dangerous driving (OECD AI incidents; BBC, The Argus)",
@@ -354,7 +345,10 @@
     "date": "2026-02-10",
     "url": "https://winshipcancer.emory.edu/newsroom/articles/2026/study-shows-ai-can-help-identify-more-patients-for-cancer-clinical-trials.php",
     "category": "health",
-    "why": "Randomized evaluation on past records: human plus AI most accurate, AI alone less accurate than humans, no significant time saving. The release gives no accuracy figures (only a projection of 10 to 20 more patients screened a week). Need the Nature Communications paper's accuracy by arm; likely mixed (accuracy up with AI help, time not cut). (Found 2026-12-20.)"
+    "why": "leads.json index 50, tried again 2026-12-21: release reopened (Feb 10, 2026; randomized evaluation on past records; human plus AI most accurate, AI alone worse, no significant time saving), but s41467-026-68873-8 was refused. Need accuracy by arm; likely mixed.",
+    "stop": "nature.com paper refused; release has no accuracy figures",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "Reuters: AI enters operating room; reports of botched surgeries and misidentified body parts (TruDi navigation system)",
@@ -606,7 +600,10 @@
     "date": "2026-12-01",
     "url": "https://medicalxpress.com/news/2026-12-ai-tools-limits-medical.html",
     "category": "health",
-    "why": "Still open on 2026-12-20: medicalxpress returned client errors again and no primary release was found before the shared search budget ran out. EurekAlert 1154725 (a journal special-issue highlight) is not it. Need the underlying study; possibly a setback."
+    "why": "leads.json index 86, tried again 2026-12-21: page failed again and a reworded search found only older studies (Stanford 2025, Peters 2025). Need the underlying December 2026 study; possibly a setback.",
+    "stop": "medicalxpress client error; no primary found",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "The rising tide of conservation technology (Lynam et al., Frontiers in Ecology and Evolution 13:1527976)",
@@ -620,728 +617,290 @@
     "date": "2024",
     "url": "https://abstracts.cochrane.org/2024-prague-global-evidence-summit/can-generative-ai-chatbot-answer-citizens-questions-behalf",
     "category": "public-services",
-    "why": "Not opened on 2026-12-19: two searches did not surface the abstract, and the URL from this file was refused. Search by the abstract title, then open."
-  },
-  {
-    "title": "Ask Indiana chatbot feedback analysis",
-    "date": "",
-    "url": "https://www.in.gov/digital-state-survey/files/ask-indiana-feedback-analysis.pdf",
-    "category": "public-services",
-    "why": "Not opened on 2026-12-19: the shared search budget ran out before the search for it. Search for the in.gov PDF by name, then check the date and measured results."
-  },
-  {
-    "title": "Allegheny County evaluation findings on predictive risk models in child welfare",
-    "date": "",
-    "url": "https://analytics.alleghenycounty.us/?p=7338",
-    "category": "public-services",
-    "why": "Not opened on 2026-12-19: the shared search budget ran out. Search for it, check the evaluator's independence and dated findings; compare with 2025-01-14-child-protection-algorithm-field-experiment."
+    "why": "Open the 2024 Prague Global Evidence Summit abstract (searching by its title), check which chatbot answered whose questions and how accuracy was measured, and date it to the summit.",
+    "stop": "abstract page fetch refused; title search did not surface it; search budget then exhausted",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "Ville-Évrard hospital rolls out Tandem Health AI scribe to all doctors (in French)",
     "date": "2026-12-16",
     "url": "https://www.actuia.com/veille/2026-12-16/",
     "category": "health",
-    "why": "Still open on 2026-12-20: Fetch refused: the permission request for this URL went unanswered, and no search budget was left to find the hospital's own page. Still needs eps-ville-evrard.fr for the date and the 26 doctors / 1,000 reports figures; likely use-only (none, minor)."
-  },
-  {
-    "title": "A new proof that more than 2/3 of Riemann zeta zeros are simple and on the critical line (arXiv 2609.02882)",
-    "date": "2026-09",
-    "url": "https://arxiv.org/pdf/2609.02882",
-    "category": "science",
-    "why": "Still open on 2026-12-20: Unresolved: arxiv.org/abs/2609.02882 was blocked tonight (permission) and the shared search budget ran out before a second route could be tried. Still need to establish whether it involves AI at all and whether it checks or extends the 67.2% bound in 2026-08-10-claude-zeta-zeros-bound."
-  },
-  {
-    "title": "Tampa General AI call center: shorter waits and about 17% more daily appointments",
-    "date": "2025-12",
-    "url": "https://completeaitraining.com/news/inside-tampa-generals-ai-call-center-shift-shorter-waits/",
-    "category": "health",
-    "why": "Still open on 2026-12-20: Fetch refused (permission unanswered) and no search budget left; still needs a non-machine-written report from Tampa General or a news outlet with date and comparison."
-  },
-  {
-    "title": "AI cuts patient call wait times by up to 90% at University Hospitals Sussex",
-    "date": "2026-04-01",
-    "url": "https://www.digitalhealth.net/2026/04/ai-cuts-patient-call-wait-times-by-up-to-90-at-uhsussex/",
-    "category": "health",
-    "why": "Still open on 2026-12-20: Fetch refused (permission unanswered); still needs the typical (not 'up to') wait figure and the trust's own source."
+    "why": "Find EPS Ville-Évrard's own announcement for the date and the 26 doctors / 1,000 reports figures; likely use-only (none, minor), like tonight's Tandem Health entries for Fondation Rothschild, Foch and Dunkerque.",
+    "stop": "actuia.com fetch refused; search did not surface the hospital's page",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "Comment finding the LLM scientific-productivity result may be an artifact is published in PNAS (Renault, Bergeaud, Bosquet)",
     "date": "2026-09-04",
     "url": "https://www.ritm.universite-paris-saclay.fr/?p=13520",
     "category": "science",
-    "why": "Still open on 2026-12-20: Unresolved: the RITM page (opened) confirms the comment appeared in PNAS and gives the post date of September 4, 2026, the title and authors, but no PNAS publication date, and no PNAS page could be reached tonight. A status-change entry needs the journal date; figures are unchanged as far as the page says."
+    "why": "Find the PNAS publication date of the comment (pnas.org or its DOI); if figures are unchanged, add a minor status-change entry with updates 2026-05-18-llm-production-study-placebo-critique.",
+    "stop": "RITM and arXiv pages refused; search budget exhausted before a PNAS search",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "ECCC spectral nudging paper peer-reviewed in Weather and Forecasting (DOI 10.1175/WAF-D-24-0139.1)",
     "date": "",
     "url": "https://arxiv.org/abs/2407.06100v3",
     "category": "weather",
-    "why": "Still open on 2026-12-20: Still missing the journal page and its publication date: the arXiv abstract page was blocked (permission prompt not answered) and the web search budget ran out before the DOI could be looked up. Then add a minor status-change entry with updates 2024-07-08-eccc-spectral-nudging-preprint."
+    "why": "Open the Weather and Forecasting article for its online publication date and figures, then add a minor status-change entry with updates 2024-07-08-eccc-spectral-nudging-preprint.",
+    "stop": "arXiv, doi.org and EGU abstract pages refused; search budget exhausted",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "STV-C8 RNA transporters: the original Research Square preprint (rs-5123765)",
     "date": "2024-10-14",
     "url": "https://www.helmholtz-munich.de/en/newsroom/news-all/artikel/ai-designed-proteins-enable-a-new-generation-of-rna-transporters",
     "category": "health",
-    "why": "The Nature paper is on the site as 2026-09-02-stv-c8-rna-transporters, which needs a paired entry for its first public appearance, the Research Square preprint of 2024-10-14 (DOI 10.21203/rs.3.rs-5123765/v1, confirmed via Sciety). Its text is a .docx that could not be read on 2026-12-19. Open the preprint summary for what was measured, write the entry and set the Nature entry's updates to it. Summary-level figures only."
+    "why": "Open the Research Square preprint summary (DOI 10.21203/rs.3.rs-5123765/v1) for what was measured, write the 2024-10-14 entry and set 2026-09-02-stv-c8-rna-transporters updates to it. Summary-level figures only.",
+    "stop": "Research Square and Helmholtz pages refused; search budget exhausted",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "3Play Media state of automatic speech recognition 2024",
     "date": "",
     "url": "https://3playmedia.com/access/2024-hub/state-of-asr",
     "category": "accessibility",
-    "why": "Found by the Q1 2024 backfill; not opened. Find the date, a primary source and measured figures."
+    "why": "Open the report for its date, method (engines, content, error measure) and accuracy figures.",
+    "stop": "3playmedia.com fetch refused; search budget exhausted",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "Healio: AI tools help people with vision loss complete tasks (study, March 2025)",
-    "date": "",
+    "date": "2025-03-25",
     "url": "https://cm.healio.com/news/optometry/20250325/ai-tools-demonstrate-effectiveness-at-helping-people-with-vision-loss-complete-tasks",
     "category": "accessibility",
-    "why": "Found by the Q1 2024 backfill; not opened. Find the date, a primary source and measured figures."
+    "why": "Open the article; it may cover the same TVST study as 2025-01-08-ai-vision-aids-daily-tasks (then log on-site); otherwise find and open the primary study.",
+    "stop": "Healio fetch refused; search budget exhausted",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "Harvard SEAS smartphone navigation app for people with blindness and low vision",
     "date": "",
     "url": "https://seas.harvard.edu/news/smartphone-navigation-app-people-blindness-and-low-vision",
     "category": "accessibility",
-    "why": "Found by the Q1 2024 backfill; not opened. Find the date, a primary source and measured figures."
-  },
-  {
-    "title": "Kyle, Texas AI agent for city services (Salesforce)",
-    "date": "",
-    "url": "https://www.salesforce.com/news/stories/kyle-texas-agentforce-city-government/",
-    "category": "cities",
-    "why": "Found by the Q1 2024 backfill; not opened. Find the date, a primary source and measured figures."
-  },
-  {
-    "title": "Norfolk AI handles over 40% of non-emergency calls",
-    "date": "",
-    "url": "https://www.remio.ai/post/norfolk-ai-non-emergency-calls-pass-40-but-humans-still-control-911",
-    "category": "public-services",
-    "why": "Found by the Q1 2024 backfill; not opened. Find the date, a primary source and measured figures."
-  },
-  {
-    "title": "Connecticut CCERC AI pilot project report (October 2026)",
-    "date": "2026-10",
-    "url": "https://portal.ct.gov/ccerc/-/media/ccerc/reports/ai-pilot-project-october-2026.pdf",
-    "category": "education",
-    "why": "Still open on 2026-12-20: Report PDF and its executive summary (ai-pilot-project-october-2026-executive-summary.pdf) were blocked by a fetch permission prompt; the CCERC project page has no figures. Design is surveys and focus groups of students and teachers in six districts using SchoolAI and MagicSchool (Westport Journal), so results are likely perception surveys. Open the PDF for figures and date."
-  },
-  {
-    "title": "Erna Fastigheter Siemens Building X Comfort AI: 6.4% energy cost savings",
-    "date": "",
-    "url": "https://www.siemens.com/en-gb/content/erna-fastigheter-ai-powered-hvac-optimization/",
-    "category": "energy",
-    "why": "Found by the Q1 2024 backfill; undated vendor page. Find the date, then add as self-reported."
-  },
-  {
-    "title": "NREL AI work reveals benefits to the wind industry",
-    "date": "2024",
-    "url": "https://www.nrel.gov/news/program/2024/nrel-artificial-intelligence-work-reveals-benefits-to-wind-industry",
-    "category": "energy",
-    "why": "Found by the Q1 2024 backfill; not opened."
-  },
-  {
-    "title": "Meet AI-Hilbert, a new algorithm for transforming scientific discovery (IBM)",
-    "date": "2024",
-    "url": "https://researcher.watson.ibm.com/blog/ai-hilbert-algorithm-automating-scientific-discovery",
-    "category": "science",
-    "why": "Found by the Q1 2024 backfill; not opened."
-  },
-  {
-    "title": "Evaluation of tropical cyclone track and intensity forecasts from AI weather prediction models (DeMaria et al.)",
-    "date": "2024-09-08",
-    "url": "https://www.arxiv.org/abs/2409.06735",
-    "category": "weather",
-    "why": "Found by the Q1 2024 backfill. Independent evaluation of AI weather models on tropical cyclones; abstract has no figures, so open the full paper for them."
+    "why": "Open the SEAS article for its date, what the AI does and any measured results, then find the paper.",
+    "stop": "seas.harvard.edu fetch refused; search budget exhausted",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "Insights from blind users' interaction with large multimodal models (arXiv 2402.07919)",
     "date": "2024-02",
     "url": "https://arxiv.org/abs/2402.07919",
     "category": "accessibility",
-    "why": "Found by the Q4 2023 backfill; not opened."
-  },
-  {
-    "title": "Speech recognition for atypical speech (JSLHR 2024)",
-    "date": "2024",
-    "url": "https://pubs.asha.org/doi/10.1044/2024_JSLHR-24-00045",
-    "category": "accessibility",
-    "why": "Found by the Q4 2023 backfill; not opened."
-  },
-  {
-    "title": "Using AI in municipal waste management (Alberta Municipalities)",
-    "date": null,
-    "url": "https://www.abmunis.ca/news/using-ai-municipal-waste-management",
-    "category": "cities",
-    "why": "Found by the Q4 2023 backfill; not opened."
-  },
-  {
-    "title": "The GPT Surprise: offering LLM chat in a massive coding class reduced engagement (Stanford, arXiv 2407.09975)",
-    "date": "2024",
-    "url": "https://arxiv.org/abs/2407.09975",
-    "category": "education",
-    "why": "Found by the Q4 2023 backfill. Randomized trial, 5,831 students: exam participation 44.1% vs 48.5%, no significant exam gain overall; likely a setback, self-reported. First public date unclear (submitted 2024-04-25 per abs page; July 2024 arXiv id); confirm before writing."
+    "why": "Surface arXiv 2402.07919 with a search for its id or exact title, then open it and decide. The lead title may be a paraphrase: check it is not 2502.16098 (Beyond Visual Perception, skipped in the 2025 backfill) or 2407.08882 (skipped in the 2024 backfill).",
+    "stop": "Fetch tool refused the arXiv page; the search did not surface it and the shared search budget is exhausted",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "Khanmigo report for the Gates Foundation (Digital Promise / SRM)",
     "date": "2024-09",
     "url": "https://digitalpromise.org/wp-content/uploads/2024/09/SRM-Gates-Khanmigo-Report-Final.pdf",
     "category": "education",
-    "why": "Found by the Q4 2023 backfill; not opened."
+    "why": "Surface the report with a search for its title, open it, find its date and measured figures (if any beyond perception surveys), and decide; Khanmigo is already a project (khanmigo), so set updates if it becomes an entry.",
+    "stop": "Fetch tool refused the PDF and the shared search budget ran out before a search could surface it",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "AI model slashes HVAC energy costs while predicting them with precision (Johns Hopkins)",
     "date": null,
     "url": "https://engineering.jhu.edu/news/ai-model-slashes-hvac-energy-costs-while-predicting-them-with-precision/",
     "category": "energy",
-    "why": "Found by the Q4 2023 backfill; not opened."
-  },
-  {
-    "title": "Outside critiques of GNoME novelty and A-Lab synthesis claims",
-    "date": "2024",
-    "url": "https://deepmind.google/discover/blog/millions-of-new-materials-discovered-with-deep-learning/",
-    "category": "science",
-    "why": "Q4 2023 backfill added GNoME and A-Lab (2023-11-29). Search for published 2024 critiques by outside chemists questioning novelty and phase identification; if confirmed, each is a setback entry with updates set."
-  },
-  {
-    "title": "60 Decibels study of Farmer.Chat users in India (cited by CGAP)",
-    "date": "2024",
-    "url": "https://www.cgap.org/blog/beyond-chat-ai-powered-advice-for-women-farmers",
-    "category": "food-water",
-    "why": "Found by the Q4 2023 backfill. Independent user survey: 61% of women and 55% of men reported improved quality of life within 45 days. Find the 60 Decibels report itself and its date, then add as an independent evaluation on digital-green-farmerchat."
-  },
-  {
-    "title": "Rewriting smallholder finance: how AI is changing the game (Microsoft, eSusFarm)",
-    "date": null,
-    "url": "https://news.microsoft.com/source/emea/features/ai-smallholder-farmer-finance-esusfarm/",
-    "category": "food-water",
-    "why": "Found by the Q4 2023 backfill; not opened."
+    "why": "Surface the page with a search for its title, open it and the paper it cites, find the first public date and the measured figures (simulation or real building), and decide.",
+    "stop": "Fetch tool refused the page and the shared search budget ran out before a search could surface it",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "JMIR 2023 e51603 (title unknown; page gave no text)",
     "date": "2023",
     "url": "https://www.jmir.org/2023/1/e51603/",
     "category": "health",
-    "why": "Found by the Q4 2023 backfill; not opened."
-  },
-  {
-    "title": "AI chest X-ray TB screening among the tribal population of Chhattisgarh (PMC12810203)",
-    "date": null,
-    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12810203/",
-    "category": "health",
-    "why": "Still open on 2026-12-20: Could not open: www.ncbi.nlm.nih.gov redirects to pmc.ncbi.nlm.nih.gov/articles/PMC12810203/, which was refused as not surfaced. Still need the journal, publication date, AI product, sample and yield figures from the PMC page, the journal page or coverage."
-  },
-  {
-    "title": "Machine learning helps researchers track illegal fishing (Eos)",
-    "date": null,
-    "url": "https://eos.org/articles/machine-learning-helps-researchers-track-illegal-fishing",
-    "category": "nature",
-    "why": "Found by the Q4 2023 backfill; not opened."
-  },
-  {
-    "title": "Collaboration between DIU, Global Fishing Watch and partners (xView3)",
-    "date": null,
-    "url": "https://www.diu.mil/latest/a-collaboration-between-the-defense-innovation-unit-global-fishing-watch-and",
-    "category": "nature",
-    "why": "Found by the Q4 2023 backfill; not opened."
-  },
-  {
-    "title": "New records detail how AI helps government make quick, accurate decisions (GOV.UK)",
-    "date": null,
-    "url": "https://www.gov.uk/government/news/new-records-detail-how-ai-helps-government-make-quick-accurate-decisions-to-boost-trade-speed-up-responses-and-more",
-    "category": "public-services",
-    "why": "Found by the Q4 2023 backfill; not opened."
-  },
-  {
-    "title": "UK government says AI has been successful so far, but retires one tool (Neowin)",
-    "date": null,
-    "url": "https://www.neowin.net/amp/uk-government-says-ai-has-been-successful-so-far-but-retires-one-tool/",
-    "category": "public-services",
-    "why": "Found by the Q4 2023 backfill; not opened."
-  },
-  {
-    "title": "Meet Oak Parker: how one community is using AI (Granicus)",
-    "date": null,
-    "url": "https://granicus.com/blog/meet-oak-parker-how-one-community-is-using-ai-to-better-serve-its-residents/",
-    "category": "public-services",
-    "why": "Found by the Q4 2023 backfill; not opened."
-  },
-  {
-    "title": "Montgomery County Azure OpenAI chatbot (Microsoft customer story)",
-    "date": null,
-    "url": "https://www.microsoft.com/en/customers/story/23066-montgomery-county-azure-open-ai-service",
-    "category": "public-services",
-    "why": "Found by the Q4 2023 backfill; not opened."
-  },
-  {
-    "title": "US Treasury machine learning check fraud recovery, fiscal 2024 (NBC News; page blocked)",
-    "date": null,
-    "url": "https://www.nbcnews.com/business/consumer/how-ai-artificial-intelligence-fights-taxpayer-fraud-treasury-dept-rcna175916",
-    "category": "public-services",
-    "why": "Found by the Q4 2023 backfill; not opened."
-  },
-  {
-    "title": "Google Ads safety report 2023",
-    "date": "2024-03",
-    "url": "https://blog.google/products/ads-commerce/google-ads-safety-report-2023/",
-    "category": "safety",
-    "why": "Found by the Q4 2023 backfill; not opened."
-  },
-  {
-    "title": "Soter Analytics trial reducing injuries (slides)",
-    "date": null,
-    "url": "https://www.slideshare.net/MatthewHart6/soter-analytics-trial-reducing-injuries",
-    "category": "safety",
-    "why": "Found by the Q4 2023 backfill; not opened."
-  },
-  {
-    "title": "AI cracks archaeology secrets (Artnet)",
-    "date": null,
-    "url": "https://news.artnet.com/art-world/ai-cracks-archaeology-secrets-2637925",
-    "category": "science",
-    "why": "Found by the Q4 2023 backfill; not opened."
-  },
-  {
-    "title": "arXiv 2312.02658 (AI weather forecasting)",
-    "date": "2023-12",
-    "url": "https://arxiv.org/pdf/2312.02658v1",
-    "category": "weather",
-    "why": "Found by the Q4 2023 backfill; not opened."
-  },
-  {
-    "title": "GPS and AI technology help buses power through traffic (GovTech)",
-    "date": null,
-    "url": "https://govtech.com/transportation/gps-and-ai-technology-help-buses-power-through-traffic",
-    "category": "cities",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "AssetAI road defect detection (Transport for NSW)",
-    "date": null,
-    "url": "https://www.nsw.gov.au/assetai",
-    "category": "cities",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "AI creating road maintenance savings (ITS International)",
-    "date": null,
-    "url": "https://www.itsinternational.com/ai-creating-road-maintenance-savings",
-    "category": "cities",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "Nature Communications s41467-024-47754-y (methane)",
-    "date": null,
-    "url": "https://www.nature.com/articles/s41467-024-47754-y.pdf",
-    "category": "climate",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "How we're using AI to help cities tackle extreme heat (Google)",
-    "date": null,
-    "url": "https://blog.google/outreach-initiatives/sustainability/google-ai-research-extreme-heat-resilience/",
-    "category": "climate",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "Cool it: AI-driven solutions to lower urban heat need community buy-in (QUT)",
-    "date": null,
-    "url": "https://www.qut.edu.au/about/faculty-of-engineering/news-and-events?id=205355",
-    "category": "climate",
-    "why": "Found by the Q3 2023 backfill; not opened."
+    "why": "Title and result still unknown. A search that returns jmir.org/2023/1/e51603 (or its PMC or DOI page) is needed before the article can be read and judged.",
+    "stop": "URL not surfaced by search; fetch refused",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "AI tool analyses Melbourne and Brisbane hot spots",
-    "date": null,
+    "date": "2024-03-08",
     "url": "https://architectureanddesign.com.au/news/ai-tool-analyses-melbourne-and-brisbane-hot-spots",
     "category": "climate",
-    "why": "Found by the Q3 2023 backfill; not opened."
+    "why": "Only the headline and date (8 March 2024) loaded. Find the study or release behind it, check whether it reports any measured result beyond modelling, and judge it.",
+    "stop": "Article body does not load; full-article link refused by fetch tool",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "eScholarship qt42x5f0tm (AI tutoring)",
     "date": null,
     "url": "https://escholarship.org/content/qt42x5f0tm/qt42x5f0tm.pdf",
     "category": "education",
-    "why": "Found by the Q3 2023 backfill; not opened."
+    "why": "Find the paper's title (search its eScholarship id or topic), open it and judge it.",
+    "stop": "Fetch tool refuses the PDF until a search surfaces it; a search on its id did not",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "ACL 2025 long paper 1502 (tutoring)",
     "date": null,
     "url": "https://preview.aclanthology.org/landing_page/2025.acl-long.1502.pdf",
     "category": "education",
-    "why": "Found by the Q3 2023 backfill; not opened."
+    "why": "Identify ACL 2025 long paper 1502 (the volume's front matter was cut off before it), open it and judge it.",
+    "stop": "Fetch tool refuses the PDF until a search surfaces it; a search on its id did not",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "Int J Educ Technol High Educ s41239-023-00425-2 (2023; page blocked)",
     "date": null,
     "url": "https://link.springer.com/article/10.1186/s41239-023-00425-2",
     "category": "education",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "Evaluating LLMs to generate feedback in programming education (arXiv 2403.09744)",
-    "date": null,
-    "url": "https://arxiv.org/pdf/2403.09744",
-    "category": "education",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "Student-AI collaborative feedback generation (arXiv 2311.12148)",
-    "date": null,
-    "url": "https://arxiv.org/pdf/2311.12148",
-    "category": "education",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "Indiana schools AI pilot programs (Chalkbeat)",
-    "date": null,
-    "url": "https://www.chalkbeat.org/indiana/2024/06/17/students-use-ai-pilot-programs-in-class",
-    "category": "education",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "New Sun Road AI-powered performance optimization with EPRI",
-    "date": null,
-    "url": "https://newsunroad.com/blog/new-sun-road-delivers-ai-powered-performance-optimization-with-epri-and-incubatenergy-labs/",
-    "category": "energy",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "Battery research gets machine learning boost (Stanford HAI)",
-    "date": null,
-    "url": "https://hai.stanford.edu/news/battery-research-gets-machine-learning-boost",
-    "category": "energy",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "AI and drone-driven precise pest control (IJCAI AI4Good 2024)",
-    "date": null,
-    "url": "https://ijcai.org/proceedings_aai4g/2024/5",
-    "category": "food-water",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "Can AI be integrated into pest monitoring schemes? (Agricultural and Forest Entomology 2024)",
-    "date": null,
-    "url": "https://eprints.whiterose.ac.uk/id/eprint/212650/1/Agri%20and%20Forest%20Entomology%20-%202024%20-%20Leybourne%20-%20Can%20artificial%20intelligence%20be%20integrated%20into%20pest%20monitoring%20schemes%20to.pdf",
-    "category": "food-water",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "Meta-analysis of 21 RCTs of computer-aided detection in colonoscopy (Annals of Internal Medicine)",
-    "date": "2023-08-28",
-    "url": "https://www.eurekalert.org/news-releases/999255",
-    "category": "health",
-    "why": "Found by the Q3 2023 backfill. 18,232 participants; 55% relative reduction in adenoma miss rate; small polyp detection up over 50% (NCI) but no gain in advanced adenomas. Likely mixed; independent of vendors? check authors."
-  },
-  {
-    "title": "Real-time surveillance system for patient deterioration: cluster-randomized trial (PubMed 40175738)",
-    "date": "2025",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/40175738/",
-    "category": "health",
-    "why": "Found by the Q3 2023 backfill; not opened."
+    "why": "Search for the article by its DOI to surface it, open it and judge it.",
+    "stop": "Springer page refused by fetch tool; no search left to surface it",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "AI system to help conserve wildlife and prevent poaching in Africa (Fox News)",
     "date": null,
     "url": "https://noticias.foxnews.com/world/ai-system-help-conserve-wildlife-prevent-poaching-africa-report.print",
     "category": "nature",
-    "why": "Found by the Q3 2023 backfill; not opened."
+    "why": "Open the article, name the AI system and the underlying report, and check for a measured anti-poaching result and its first public date; check overlap with 2018-01-06-paws-uganda-poaching-field-test.",
+    "stop": "fetch refused the URL; shared search budget used up, so no search could surface it",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "AI predicts whale movements to reduce deadly ship strikes (Earth.com)",
     "date": null,
     "url": "https://www.earth.com/animals/ai-predicts-whale-movements-to-reduce-deadly-ship-strikes/",
     "category": "nature",
-    "why": "Found by the Q3 2023 backfill; not opened."
+    "why": "Open the article, find the underlying study (team, journal, first public date) and its measured figures; check overlap with the Whale Safe lead.",
+    "stop": "fetch refused the URL; shared search budget used up, so no search could surface it",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "Whale Safe (UCSB Benioff Ocean Science Lab)",
     "date": null,
     "url": "https://bosl.ucsb.edu/project/whale-safe",
     "category": "nature",
-    "why": "Found by the Q3 2023 backfill; not opened."
+    "why": "Open the project page for measured results of the AI whale detection and ship slow-down program (detections, vessel speed cooperation) and the first public date of each result.",
+    "stop": "fetch refused the URL; shared search budget used up, so no search could surface it",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "Justice Transcribe (UK Ministry of Justice AI unit)",
     "date": null,
     "url": "https://ai.justice.gov.uk/our-work/justice-transcribe",
     "category": "public-services",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "Justice Transcribe in the courts",
-    "date": null,
-    "url": "https://ai.justice.gov.uk/our-work/justice-transcribe-in-the-courts",
-    "category": "public-services",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "New Orleans embraces multilingual emergency dispatch (GovTech)",
-    "date": null,
-    "url": "https://govtech.com/biz/new-orleans-embraces-multilingual-emergency-dispatch",
-    "category": "public-services",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "Catch me if you can: machine learning and behavioral interventions to reduce unethical behavior",
-    "date": null,
-    "url": "https://www.cambridge.org/core/product/385176593C31CADBC8A05F223736AF46/core-reader",
-    "category": "public-services",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "Predicting social assistance beneficiaries: on the social welfare damage of data biases (UNU-MERIT)",
-    "date": null,
-    "url": "https://merit.unu.edu/publications/working-papers/abstract/?id=9517",
-    "category": "public-services",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "911 system translates Spanish audio to English in real time (GovTech)",
-    "date": null,
-    "url": "https://govtech.com/em/safety/911-system-translates-spanish-audio-to-english-in-real-time",
-    "category": "public-services",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "Companies turn to AI to improve workplace safety (SHRM)",
-    "date": null,
-    "url": "https://www.shrm.org/resourcesandtools/hr-topics/technology/pages/companies-turn-ai-improve-workplace-safety.aspx",
-    "category": "safety",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "PMC11416264",
-    "date": null,
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11416264",
-    "category": "safety",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "PMC11548417",
-    "date": null,
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11548417",
-    "category": "safety",
-    "why": "Found by the Q3 2023 backfill; not opened."
-  },
-  {
-    "title": "Machine learning unravels mysteries of atomic shapes (University of Nottingham)",
-    "date": "2023-09-25",
-    "url": "https://nottingham.ac.uk/news/machine-learning-unravels-mysteries-of-atomic-shapes",
-    "category": "science",
-    "why": "Release gives no figures; the Nature Communications paper may report classifier accuracy. Not yet opened."
-  },
-  {
-    "title": "AI accurately forecasts extreme weather up to 23 days ahead (NVIDIA blog)",
-    "date": null,
-    "url": "https://developer.nvidia.com/blog/ai-accurately-forecasts-extreme-weather-up-to-23-days-ahead/",
-    "category": "weather",
-    "why": "Found by the Q3 2023 backfill; not opened yet; carried in leads."
+    "why": "Opened the ai.justice.gov.uk page: use counts only (over 12,000 probation officers; 1.5 million meetings summarised 7 Oct 2025 to 14 Sep 2026; Judicial Transcribe rolled out across the Immigration and Asylum Chamber; page accurate as of 24 Sep 2026). Same system as project uk-probation-ai-notes (entry 2026-06-11-uk-probation-ai-150000-meetings). Open https://www.gov.uk/government/publications/justice-transcribe for time saved or quality figures; if it has only use counts, skip as no material new result on a project already on the site.",
+    "stop": "fetch refused the linked gov.uk Justice Transcribe statistics page",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "arXiv 2404.17652",
     "date": null,
     "url": "https://www.arxiv.org/pdf/2404.17652",
     "category": "weather",
-    "why": "Found by the Q3 2023 backfill; not opened yet; carried in leads."
+    "why": "Identify the paper and open its abstract, then decide. It is not the UW heatwave preprint (that is arXiv 2406.05019, now on the site).",
+    "stop": "fetch tool refused the URL; no search had surfaced it",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "Huawei Pangu-Weather released to the public for free (AAP release)",
     "date": "2023-08-04",
     "url": "https://www.aap.com.au/aapreleases/cision20230804ae75410",
     "category": "weather",
-    "why": "Found by the Q3 2023 backfill; release of the model to the public; not opened. Would need a reported result from use."
+    "why": "Open the release. Pangu-Weather is on the site (latest 2023-07-05-pangu-weather-nature); add only if it reports a result from use, otherwise skip as a release with nothing measured.",
+    "stop": "fetch tool refused the URL; no search had surfaced it",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "WeaMyL project report (MET Norway)",
     "date": null,
     "url": "https://weamyl.met.no/assets/files/report23.pdf",
     "category": "weather",
-    "why": "Found by the Q3 2023 backfill; not opened yet; carried in leads."
+    "why": "Open the 2023 WeaMyL report and check for measured forecast or nowcast skill against the operational method; find its date.",
+    "stop": "fetch tool refused the URL; no search had surfaced it",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "EGUsphere preprint egusphere-2023-2621",
     "date": null,
     "url": "https://egusphere.copernicus.org/preprints/2024/egusphere-2023-2621/",
     "category": "weather",
-    "why": "Found by the Q3 2023 backfill; not opened yet; carried in leads."
-  },
-  {
-    "title": "Flood Forecasting Centre annual review 2022 to 2023 (GOV.UK)",
-    "date": null,
-    "url": "https://www.gov.uk/government/publications/flood-forecasting-centre-annual-review-2022-to-2023/flood-forecasting-centre-annual-review-2022-to-2023",
-    "category": "weather",
-    "why": "Found by the Q3 2023 backfill; not opened yet; carried in leads."
-  },
-  {
-    "title": "Assessment of sign language-based versus touch-based input for deaf users interacting with intelligent personal assistants (arXiv)",
-    "date": null,
-    "url": "https://arxiv.org/pdf/2404.14605",
-    "category": "accessibility",
-    "why": "Found by the Q2 2023 backfill; not opened."
+    "why": "Open the preprint (or its final journal version); find what AI result it reports, its figures and first public date.",
+    "stop": "fetch tool refused the page; search did not surface it",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "arXiv 2601.15209",
     "date": null,
     "url": "https://arxiv.org/html/2601.15209",
     "category": "accessibility",
-    "why": "Found by the Q2 2023 backfill; not opened."
-  },
-  {
-    "title": "Robust cross-etiology and speaker-independent dysarthric speech recognition (arXiv)",
-    "date": null,
-    "url": "https://arxiv.org/html/2501.14994v1",
-    "category": "accessibility",
-    "why": "Found by the Q2 2023 backfill; not opened."
-  },
-  {
-    "title": "San Jose LYT transit signal priority 2023 two-route pilot",
-    "date": null,
-    "url": "https://sanjoseca.gov/home/showpublisheddocument/94187/638107653163800000",
-    "category": "cities",
-    "why": "Found by the Q2 2023 backfill; the 2023 two-route pilot (red-light waits cut 50%) needs its first public source; this city document covers only a 2019 pilot. Search for the 2023 release."
-  },
-  {
-    "title": "Predicting the peak: new AI model prepares NYC power grid (NYU)",
-    "date": null,
-    "url": "https://engineering.nyu.edu/news/predicting-peak-new-ai-model-prepares-nycs-power-grid-warmer-future",
-    "category": "cities",
-    "why": "Found by the Q2 2023 backfill; not opened; may be projections only."
+    "why": "Open the paper; find what AI result it reports, its figures and date.",
+    "stop": "fetch tool refused the page; search did not surface it",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "arXiv 2312.02375",
-    "date": "2023-12",
+    "date": "2023-12-01",
     "url": "https://arxiv.org/abs/2312.02375v1",
     "category": "cities",
-    "why": "Found by the Q2 2023 backfill; not opened yet; carried in leads."
-  },
-  {
-    "title": "Georgia city uses AI tech to target water line repairs (CRH)",
-    "date": null,
-    "url": "https://www.crh.com/?p=57686",
-    "category": "cities",
-    "why": "Found by the Q2 2023 backfill; not opened yet; carried in leads."
-  },
-  {
-    "title": "Greenville Water: 71M gallons saved by finding leaks (WaterWorld sponsored)",
-    "date": null,
-    "url": "https://www.waterworld.com/sponsored/whitepaper/55325780/greenville-water-71m-gallons-saved-by-finding-leaks",
-    "category": "cities",
-    "why": "Still open on 2026-12-20: Already in the leads backlog (index 130), not assigned to E; not opened."
-  },
-  {
-    "title": "Heidelberg Materials adopts Carbon Re AI and ABB Ability for kiln operations (Cambridge Enterprise)",
-    "date": null,
-    "url": "https://www.enterprise.cam.ac.uk/news/heidelberg-materials-adopts-carbon-res-ai-and-abb-ability-for-improved-kiln-operations/",
-    "category": "climate",
-    "why": "Found by the Q2 2023 backfill; project on the site; check whether this reports a new measured result."
-  },
-  {
-    "title": "Can an AI tutor help students improve at math? UTM study investigates",
-    "date": null,
-    "url": "https://www.utm.utoronto.ca/main-news/can-ai-tutor-help-students-improve-math-utm-study-investigates",
-    "category": "education",
-    "why": "Found by the Q2 2023 backfill; not opened yet; carried in leads."
-  },
-  {
-    "title": "StudentBench: AI and human tutoring yield equivalent GRE learning gains (arXiv)",
-    "date": null,
-    "url": "https://arxiv.org/pdf/2609.28470",
-    "category": "education",
-    "why": "Found by the Q2 2023 backfill; not opened yet; carried in leads."
+    "why": "Open the paper; find what AI result it reports, its figures and exact date (December 2023).",
+    "stop": "fetch tool refused the page; search did not surface it",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "Do students learn from writing feedback from an AI teaching assistant? (Penn)",
     "date": null,
     "url": "https://learninganalytics.upenn.edu/ryanbaker/20_U Penn team - Do Students Learn from Writing Feedback from an AI Teaching Assistant.pdf",
     "category": "education",
-    "why": "Found by the Q2 2023 backfill; not opened yet; carried in leads."
+    "why": "Opened the PDF: JeepyTA (Penn) feedback in two 2024 graduate courses; Course 1 scores 86.7 to 97.1 (p = 0.068), Course 2 80.6 to 82.9 (p = 0.625), no control group; cites a July 2025 arXiv paper, so posted after then. Find the first public date or venue (Baker's publications list or proceedings), then write as tested/minor/self-reported/before-after/mixed.",
+    "stop": "PDF carries no date or venue; Baker publications page fetch refused",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "Better feedback with AI (Harvard GSE)",
-    "date": "2023-11",
+    "date": "2023-11-17",
     "url": "https://gse.harvard.edu/ideas/usable-knowledge/23/11/better-feedback-ai",
     "category": "education",
-    "why": "Found by the Q2 2023 backfill; not opened; may cover the M-Powering Teachers results or a later study."
-  },
-  {
-    "title": "AI-based identification and support of at-risk students: Moroccan education system (arXiv)",
-    "date": "2025-04",
-    "url": "https://arxiv.org/html/2504.07160v1",
-    "category": "education",
-    "why": "Found by the Q2 2023 backfill; prediction accuracy on past records only; the intervention was not evaluated. Confirm the exact arXiv date and write as an early, minor entry."
-  },
-  {
-    "title": "Rescuing potential dropouts in Morocco: dropout early warning system (Stanford)",
-    "date": null,
-    "url": "https://purl.stanford.edu/dg848nc0394",
-    "category": "education",
-    "why": "Found by the Q2 2023 backfill; not opened yet; carried in leads."
-  },
-  {
-    "title": "Wind Forecast Improvement Project saves millions for utilities and customers (DOE)",
-    "date": null,
-    "url": "https://www.energy.gov/cmei/systems/articles/wind-forecast-improvement-project-saves-millions-utilities-and-customers",
-    "category": "energy",
-    "why": "Found by the Q2 2023 backfill; not opened; check whether machine learning plays a named part."
-  },
-  {
-    "title": "Simulator-based reinforcement learning for data center cooling optimization (Meta Engineering)",
-    "date": "2024-09-10",
-    "url": "https://engineering.fb.com/2024/09/10/data-center-engineering/simulator-based-reinforcement-learning-for-data-center-cooling-optimization/",
-    "category": "energy",
-    "why": "Found by the Q2 2023 backfill; not opened yet; carried in leads."
+    "why": "GSE article (17 Nov 2023) on Schneider, Sung and Guillian's GPT-3 feedback study gives only qualitative findings (supportive tone; missed struggling students). Open the paper at https://repository.isls.org/handle/1/10177 for figures and whether students received the feedback; skip if it has no measured result. Not M-Powering Teachers.",
+    "stop": "ISLS repository paper page fetch refused",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "arXiv 2601.02275",
     "date": null,
     "url": "https://arxiv.org/html/2601.02275v2",
     "category": "energy",
-    "why": "Found by the Q2 2023 backfill; not opened yet; carried in leads."
-  },
-  {
-    "title": "AI in action: saving energy and keeping data centers cool (NTT Data)",
-    "date": null,
-    "url": "https://www.nttdata.com/en-us/insights/blog/ai-in-action-saving-energy-cutting-costs-and-keeping-data-centers-cool",
-    "category": "energy",
-    "why": "Found by the Q2 2023 backfill; vendor blog; not opened."
-  },
-  {
-    "title": "Engineers use AI to wrangle fusion power for the grid (Princeton)",
-    "date": "2024-02-21",
-    "url": "https://mae.princeton.edu/about-mae/news/engineers-use-ai-wrangle-fusion-power-grid",
-    "category": "energy",
-    "why": "Found by the Q2 2023 backfill; release gives only an \"up to 300 milliseconds\" warning figure; read the Nature abstract for what the controller achieved in DIII-D experiments."
-  },
-  {
-    "title": "Customised agricultural advice at scale: digital extension for Indian farmers (VoxDev)",
-    "date": null,
-    "url": "https://voxdev.org/topic/agriculture/customised-agricultural-advice-scale-how-digital-extension-helps-indian-farmers",
-    "category": "food-water",
-    "why": "Found by the Q2 2023 backfill; not opened; check whether AI plays a named part."
-  },
-  {
-    "title": "CEC-500-2024-096 (California Energy Commission report)",
-    "date": "2024-09",
-    "url": "https://www.energy.ca.gov/sites/default/files/2024-09/CEC-500-2024-096.pdf",
-    "category": "food-water",
-    "why": "Found by the Q2 2023 backfill; not opened yet; carried in leads."
-  },
-  {
-    "title": "Data-driven smart tools for countering emerging crop pests and diseases (CGIAR)",
-    "date": null,
-    "url": "https://www.cgiar.org/initiative-result/data-driven-smart-tools-for-countering-emerging-crop-pests-and-diseases-in-africa-asia-and-latin-america",
-    "category": "food-water",
-    "why": "Found by the Q2 2023 backfill; not opened yet; carried in leads."
-  },
-  {
-    "title": "AI to help forecast locust plagues (Australian Department of Agriculture)",
-    "date": null,
-    "url": "https://agriculture.gov.au/about/news/ai-help-forecast-locust-plagues",
-    "category": "food-water",
-    "why": "Found by the Q2 2023 backfill; not opened; may be an announcement only."
+    "why": "Nothing known beyond the arXiv id and the backfill's energy category. Surface the abs page by searching the id or title, read it, and decide.",
+    "stop": "search did not surface the page; arXiv fetch refused",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   },
   {
     "title": "RSNA press release 2453",
@@ -2436,10 +1995,383 @@
     "why": "Found by the Q3 2018 backfill. UK councils (North Tyneside, Hackney) ended predictive tools after inaccuracies or unrealised benefits. A possible 2019 setback; check The Guardian's earlier report and the council report."
   },
   {
-    "title": "San Jose AI transit signal priority with LYT and VTA (StateScoop, February 2026)",
-    "date": "2026-02-06",
-    "url": "https://statescoop.com/san-jose-california-ai-streets-pilot-projects/",
+    "title": "Allegheny Family Screening Tool impact evaluation, phase 1 (Goldhaber-Fiebert, Stanford, April 2019)",
+    "date": "2019-04-01",
+    "url": "https://www.alleghenycounty.us/files/assets/county/v/1/services/dhs/documents/allegheny-family-screening-tool/impact-evaluation-summary-from-16-acdhs-26_predictiverisk_package_050119_final-5.pdf",
+    "category": "public-services",
+    "why": "Independent impact evaluation of the tool's first version (accuracy, disparities, workload), linked from the county's AFST page; open the summary or full report and take its exact date. It predates 2020-02-19-allegheny-screening-tool-human-overrides, whose empty updates should then point to it.",
+    "stop": "county PDF fetch refused; search budget exhausted",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "Hospital injury encounters of children identified by the Allegheny Family Screening Tool (JAMA Pediatrics, 2020)",
+    "date": null,
+    "url": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2769075",
+    "category": "public-services",
+    "why": "Linked from the county's AFST page as a 2020 study of injury hospital visits among children the model flagged; open the abstract for date, design and figures, and check whether its authors built the tool.",
+    "stop": "JAMA Pediatrics fetch refused; search budget exhausted",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "Allegheny County predictive risk modeling tool implementation: process evaluation (Hornby Zeller Associates, January 2018)",
+    "date": "2018-01-01",
+    "url": "https://www.alleghenycounty.us/files/assets/county/v/1/services/dhs/documents/allegheny-family-screening-tool/allegheny-county-predictive-risk-modeling-tool-implementation-process-evaluation.pdf",
+    "category": "public-services",
+    "why": "Outside process evaluation of the tool's rollout; open it and decide whether it reports any measured result (it may be process only, then skip).",
+    "stop": "county PDF fetch refused; search budget exhausted",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "The impact of algorithmic tools on child protection: evidence from a randomized controlled trial (Grimon and Mills, 2022 working paper)",
+    "date": null,
+    "url": "https://analytics.alleghenycounty.us/wp-content/uploads/2024/05/24-ACDHS-04-Predictive-Risk-Algorithms.pdf",
+    "category": "public-services",
+    "why": "The county summaries cite a 2022 working paper of the Colorado county RCT now on the site as 2025-01-14-child-protection-algorithm-field-experiment (hospitalization gap figure 56% there vs 29% in the entry). Find the 2022 version; if it is the same trial, that entry's date may need a dated correction, or the 2022 version needs its own original entry.",
+    "stop": "paper not reachable: search budget exhausted",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "Using ChatGPT to improve plain language summaries of Cochrane oncology reviews: JMIR preprint (posted 17 June 2024)",
+    "date": "2024-06-17",
+    "url": "https://preprints.jmir.org/preprint/63347",
+    "category": "health",
+    "why": "Open the preprint for its figures, write the original 2024-06-17 entry rated as things stood then, and set 2025-03-19-chatgpt-oncology-summaries-jmir-cancer updates to it.",
+    "stop": "JMIR preprint page fetch refused; search budget exhausted",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "An Operations-Based Evaluation of Tropical Cyclone Track and Intensity Forecasts from AI Weather Prediction Models (AIES, journal version)",
+    "date": null,
+    "url": "https://oa.mg/work/10.1175/aies-d-24-0085.1",
+    "category": "weather",
+    "why": "Peer-reviewed version (Artificial Intelligence for the Earth Systems, vol. 4 issue 4) of the CIRA evaluation. Find the publication date, then add a confirmation entry with updates set to 2024-07-23-cira-ai-weather-models-cyclone-test; it adds that ECMWF initial conditions improved tracks significantly but not intensity.",
+    "stop": "Journal page (doi.org link) refused by the fetch tool; the record opened shows only the year 2025",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "Artificial intelligence detects new archaeological sites in the Arabian desert: Khalifa University (Artnet)",
+    "date": "2024-09-28",
+    "url": "https://news.artnet.com/art-world/ai-detects-archaeology-site-in-desert-2543707",
+    "category": "science",
+    "why": "Artnet gives no measured result. Open the Geosciences paper on machine-learning site detection at Saruq Al-Hadid for accuracy figures and its first public date.",
+    "stop": "Paper page (ResearchGate) refused by fetch tool",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "Breakthrough AI model reveals lost Borobudur relief from 134-year-old photo: Ritsumeikan (Artnet)",
+    "date": "2024-11-11",
+    "url": "https://news.artnet.com/art-world/ai-3d-model-from-photo-2567890",
+    "category": "science",
+    "why": "Artnet gives no figures, only praise. Open the Ritsumeikan release (en.ritsumei.ac.jp/news/detail/?id=996) or the paper for any measured accuracy of the 3D reconstruction, and its date.",
+    "stop": "Ritsumeikan release refused by fetch tool",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "AI helped locate one of the oldest cooking fires: Weizmann Institute, Evron Quarry (Artnet)",
+    "date": "2022-06-16",
+    "url": "https://news.artnet.com/art-world/ai-technology-ancient-sites-fire-2131042",
+    "category": "science",
+    "why": "Artnet says the AI analysed 26 flint tools but gives no count of heated tools. Open the study or Science's coverage for what the AI found and the first public date.",
+    "stop": "Science magazine article refused by fetch tool; paper not linked",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "TriMet bus riders save time in Southwest Portland thanks to transit signal priority (TriMet, LYT)",
+    "date": "2024-08-01",
+    "url": "https://news.trimet.org/2024/08/trimet-bus-riders-save-time-in-southwest-portland-thanks-to-transit-signal-priority/",
     "category": "cities",
-    "why": "Found by the light-month extra pass. A 2023 two-route test halved red-light waits and the citywide rollout raised bus speeds 20%, but the article gives no dates for either. Find the city's or VTA's dated report before adding."
+    "why": "Open TriMet's August 2024 release on Capitol Highway signal priority: check whether it names AI and gives measured time savings, and its exact date. GovTech has only LYT's CEO claiming 80% shorter red-light waits, 60% of it from signal retiming alone.",
+    "stop": "TriMet release refused by fetch tool",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "The Impact of Student-AI Collaborative Feedback Generation on Learning Outcomes (Singh, Brooks, Wang; OpenReview, via Stanford SCALE)",
+    "date": "2023-12-01",
+    "url": "https://scale.stanford.edu/publications/impact-student-ai-collaborative-feedback-generation-learning-outcomes",
+    "category": "education",
+    "why": "The SCALE listing (dated December 2023, no day) says only that revising GPT-4 hints after writing their own gave better learning than on-demand AI hints, with no figures. Open the OpenReview paper for the learning-outcome measures and figures; same team and course as project umich-student-ai-hint-writing, so set updates to 2023-11-20-umich-student-ai-hint-writing-trial.",
+    "stop": "fetch refused the OpenReview paper page (openreview.net/forum?id=IQZ2dcsVq0)",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "Tutor Kai paper in IEEE EDUCON 2024 proceedings (DOI 10.1109/EDUCON60312.2024.10578838)",
+    "date": null,
+    "url": "https://arxiv.org/abs/2403.09744",
+    "category": "education",
+    "why": "The arXiv page lists an IEEE EDUCON 2024 DOI. Confirm the peer-reviewed publication date and whether figures changed, then add a peer-review status-change entry with updates set to 2024-03-13-tutor-kai-gpt4-programming-feedback.",
+    "stop": "shared search budget used up, so the IEEE page could not be surfaced or opened",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "Speech clocks decode dementia phenotypes, social exposome, and biological aging (Trinity College Dublin, Science Advances)",
+    "date": "2026-12-18",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+    "category": "health",
+    "why": "New. ML speech clock on 2,928 Spanish speakers in five Latin American countries; release gives only directions of association, no figures. Paper is vol 12 issue 40, so likely early October 2026: need its date and figures.",
+    "stop": "Science Advances paper (doi 10.1126/sciadv.aef9864) refused",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "Sturgeon AI classifies brain tumours during surgery (Nature, 11 Oct 2023; Becker's)",
+    "date": "2023-10-11",
+    "url": "https://www.beckershospitalreview.com/?p=231896",
+    "category": "health",
+    "why": "New, past result. Becker's: 45 of 50 frozen samples diagnosed accurately in about 40 minutes; 18 of 25 in live surgeries. Need the institutions, any earlier preprint and the comparison with standard pathology.",
+    "stop": "Nature paper refused; Becker's names no institutions",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "Deep learning turns frozen sections into FFPE-style images for faster surgical diagnosis (Brigham and Women's, Nature Biomedical Engineering)",
+    "date": "2022-12-23",
+    "url": "https://www.eurekalert.org/news-releases/975186",
+    "category": "health",
+    "why": "New, past result (doi 10.1038/s41551-022-00952-9). Reader study says AI images improved pathologists' accuracy on glioma and lung cancer subtyping, but no page opened gives numbers. Also covered by News-Medical and CLP Magazine; Brigham release id=4325 redirects.",
+    "stop": "Nature BME paper not reachable; releases give no figures",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "An end-to-end multifunctional AI platform for intraoperative diagnosis (PubMed 40685437)",
+    "date": "2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40685437/",
+    "category": "health",
+    "why": "New, unopened. Need journal, date, institutions and results; check it is not CRISP (on site).",
+    "stop": "PubMed page returned no content",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "TrialTranslator: machine learning trial emulations show high-risk real-world cancer patients benefit less (Emory Winship and Penn, Nature Medicine)",
+    "date": "2025-01-03",
+    "url": "https://winshipcancer.emory.edu/newsroom/articles/2025/new-ai-platform-identifies-which-patients-are-likely-to-benefit-most-from-a-clinical-trial.php",
+    "category": "health",
+    "why": "New, past result. Release: 11 landmark trials emulated on Flatiron Health records; low and medium-risk groups matched trial results, high-risk groups had significantly lower survival and benefit; no figures. Need numbers and the paper's date.",
+    "stop": "nature.com paper (s41591-024-03352-5) refused",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "MG Ship AI route optimisation: 15-20% lower fuel use from company adoption data (Tom's Hardware Italy, in Italian)",
+    "date": "2026-09-08",
+    "url": "https://www.tomshw.it/business/navi-e-aerei-ora-cambiano-rotta-perche-lo-dice-un-algoritmo-e-ci-guadagna-anche-lambiente",
+    "category": "climate",
+    "why": "Open the AI News article on MG Ship (artificialintelligence-news.com/news/mg-ship-ai-route-optimisation-logistics-returns-accelerate), linked from the Tom's Hardware Italy piece; confirm the company, country, first date and what the 15-20% fuel cut is measured against; write or skip",
+    "stop": "source page refused (permission not answered)",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "Wallenius Wilhelmsen AI voyage optimisation trial: 7% fuel saving (welcome.ai summary of Sustainable Brands)",
+    "date": "2026-12-02",
+    "url": "https://welcome.ai/content/ai-shipping-trials-show-fuel-savings-need-emissions-and-reliability-checks",
+    "category": "climate",
+    "why": "welcome.ai copy looks machine-written so cannot be a source; open the Sustainable Brands article (sustainablebrands.com/read/when-ai-makes-trade-faster-what-should-it-optimise) or Wallenius Wilhelmsen's Q3 2022 presentation; confirm the 7% trial saving, its date and baseline; write or skip",
+    "stop": "source page refused (permission not answered)",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "Hybrid deep-learning air quality forecasts for Delhi, Los Angeles and Beijing cut errors by as much as 30% (Environment+Energy Leader, Scientific Reports)",
+    "date": "2026-01-11",
+    "url": "https://www.environmentenergyleader.com/articles/2580-air-quality-forecasting-is-getting-more-precisebut-gaps-remain",
+    "category": "climate",
+    "why": "Open the Scientific Reports paper (nature.com/articles/s41598-025-32466-0) for authors, institutions, publication date and the typical (not best-case) error cut against named baselines; coverage gives only an 'as much as 30%' best case; write or skip",
+    "stop": "journal page refused (permission not answered)",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "Learning and predicting fishing activities from AIS data (bioRxiv)",
+    "date": "2025-04-11",
+    "url": "https://www.biorxiv.org/content/10.1101/2025.04.11.648363.full.pdf",
+    "category": "nature",
+    "why": "Open the bioRxiv abstract page for title, authors and posting date; PDF gives RF 91.98% and DCNN 93.71% accuracy vs 60.25% for AIS status tags. Likely early/minor/self-reported entry.",
+    "stop": "abstract page blocked; PDF text lacks title, authors and date",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "An accurate, efficient and accessible AI-powered solution for wildlife re-identification (GIRAFFE, Scientific Reports)",
+    "date": null,
+    "url": "https://doi.org/10.1038/s41598-026-54115-w",
+    "category": "nature",
+    "why": "Open the paper for its date and any measured re-identification accuracy or time figures; roundup gave none.",
+    "stop": "paper page blocked (permission not granted)",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "Acoustic individual identification in a species of field cricket using deep learning (JASA)",
+    "date": null,
+    "url": "https://doi.org/10.1121/10.0044100",
+    "category": "science",
+    "why": "Open the paper for its date and identification accuracy; decide if it qualifies (likely early/minor lab result).",
+    "stop": "paper page blocked (permission not granted)",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "Enhancing wildlife monitoring: AI approach for giant panda behavior detection (Animals, MDPI)",
+    "date": null,
+    "url": "https://www.mdpi.com/2076-2615/16/6/943",
+    "category": "nature",
+    "why": "Open the paper for date, setting (wild or captive) and accuracy figures; likely early/minor lab result.",
+    "stop": "MDPI page blocked (permission not granted)",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "EarthRanger ten-year impact report",
+    "date": null,
+    "url": "https://www.earthranger.com/news/ten-years-of-impact",
+    "category": "nature",
+    "why": "Open the report and check for measured results attributed to AI (alerts, poaching or conflict outcomes).",
+    "stop": "page blocked (permission not granted)",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "Precision fish farming in land-based RAS: IntelliRAS white paper (Norwegian Veterinary Institute report 12/2026)",
+    "date": null,
+    "url": "https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/precision-fish-farming-i-ras/_/attachment/inline/e7b60cd9-e88b-4d63-a52d-f3cb1ff8262e:68c3d02a0d878b1857b4e9bcc9298a12161f88be/2026_12_IntelliRAS%20White%20paper%20KOMPLETT.pdf",
+    "category": "food-water",
+    "why": "Find the publication date on the vetinst.no report page, then write an early/minor/self-reported/none entry: fish detection F1 0.85 (farm 1), dead fish F1 0.80, injured fish F1 0.71, hydrophone feeding-intensity accuracy 75% on commercial farm data.",
+    "stop": "report landing page with publication date blocked; PDF gives only the year 2026",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "AI saves up to 15.7% of irrigation water (gov.uz, in Russian)",
+    "date": null,
+    "url": "https://gov.uz/ru/suvobekt/news/view/214335",
+    "category": "food-water",
+    "why": "Open the page, translate, and check what was measured, where and when; the headline figure is an 'up to' best case.",
+    "stop": "page failed with a server error on two tries",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "ACM published version of 'We do use it, but not how hearing people think' (DHH use of LLM tools)",
+    "date": null,
+    "url": "https://par.nsf.gov/biblio/10635776-we-do-use-how-hearing-people-think-how-deaf-hard-hearing-community-uses-large-language-model-tools",
+    "category": "accessibility",
+    "why": "Confirm the ACM venue and publication date (NSF says public from 2026-04-25 after embargo, so likely April 2025), then add the peer-review status-change entry with updates set to 2024-10-01-deaf-users-text-ai-survey.",
+    "stop": "ACM DL will not open; NSF record shows no date or venue",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "R-SPEAK preprint (JMIR Preprints, first published 13 February 2026)",
+    "date": "2026-02-13",
+    "url": "https://preprints.jmir.org/preprint/93518",
+    "category": "accessibility",
+    "why": "Open the preprint, compare its figures with the JMIR paper, write the 2026-02-13 preprint entry (self-reported, early) and set updates on 2026-10-08-r-speak-aphasia-app-jmir to it.",
+    "stop": "preprint page refused (permission request timed out)",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "The end of the curl bug bounty: flood of AI-written reports (Daniel Stenberg)",
+    "date": "2026-01-26",
+    "url": "https://daniel.haxx.se/blog/2026/01/26/the-end-of-the-curl-bug-bounty/",
+    "category": "safety",
+    "why": "Open Stenberg's posts (2026-01-26 and 2025-07-14 'Death by a thousand slops'); decide whether AI-written bug reports ending curl's bounty (about 20% junk, 5% genuine per AISLE's relay) is a setback entry and under what project.",
+    "stop": "Stenberg's blog refused (fetch permission); only AISLE's account opened",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "Cohere Transcribe 2 and Transcribe 2 Nano open speech-to-text models",
+    "date": "2026-12-20",
+    "url": "https://cohere.com/blog/transcribe-2",
+    "category": "accessibility",
+    "why": "Check whether Cohere describes a benefit in a category (captions, under-served languages) with measured results; if not, skip as a general model release.",
+    "stop": "Cohere blog and Hugging Face pages refused (fetch permission)",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "Baptist Memorial doubles lung nodule detection with AI (digest pointer; December 2025)",
+    "date": "2025-12-20",
+    "url": "https://completeaitraining.com/news/baptist-memorial-doubles-lung-nodule-detection-cuts-high/",
+    "category": "health",
+    "why": "Find the hospital's or vendor's report (doubled nodule detection, 625 cancers, $3.44M margin over 12 months, per the digest); check date, AI tool and whether it is on site.",
+    "stop": "Search cap reached; underlying source not surfaced, so fetch refuses it (digest is machine-written)",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "Real-time AI colonoscopy finds more polyps and lowers colorectal cancer risk (digest pointer; December 2025)",
+    "date": "2025-12-20",
+    "url": "https://completeaitraining.com/news/real-time-ai-colonoscopy-finds-more-polyps-and-lowers/",
+    "category": "health",
+    "why": "Identify the underlying study and check whether it is already on site among the colonoscopy entries.",
+    "stop": "Search cap reached; underlying source not surfaced, so fetch refuses it (digest is machine-written)",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "Detroit's AI assistant Emily: early tests show quicker intake (digest pointer; December 2025)",
+    "date": "2025-12-21",
+    "url": "https://completeaitraining.com/newsletter/daily-ai-for-work-pulse-21st-of-december.md",
+    "category": "public-services",
+    "why": "Find the City of Detroit source and check for measured figures; digest gives none.",
+    "stop": "Search cap reached; underlying source not surfaced, so fetch refuses it (digest is machine-written)",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "A11yShape: AI tool for blind and low-vision 3D modelers (digest pointer; December 2025)",
+    "date": "2025-12-21",
+    "url": "https://completeaitraining.com/newsletter/daily-ai-for-work-pulse-21st-of-december.md",
+    "category": "accessibility",
+    "why": "Find the research paper and check for a user study with figures.",
+    "stop": "Search cap reached; underlying source not surfaced, so fetch refuses it (digest is machine-written)",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "UVic researchers use AI to decode fish sounds from hydrophones (digest pointer; December 2025)",
+    "date": "2025-12-21",
+    "url": "https://completeaitraining.com/newsletter/daily-ai-for-work-pulse-21st-of-december.md",
+    "category": "nature",
+    "why": "Find the University of Victoria source and check for measured labelling accuracy or speed.",
+    "stop": "Search cap reached; underlying source not surfaced, so fetch refuses it (digest is machine-written)",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "Servidores públicos de Medellín crean soluciones innovadoras con IA (Alcaldía de Medellín, in Spanish)",
+    "date": null,
+    "url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/servidores-publicos-de-medellin-crean-soluciones-innovadoras-con-inteligencia-artificial/",
+    "category": "public-services",
+    "why": "Open the page; check whether any staff-built AI solution reports a measured result, otherwise skip. Date unknown.",
+    "stop": "Site robots.txt unreachable; page would not open",
+    "tries": 1,
+    "last_tried": "2026-12-21"
+  },
+  {
+    "title": "Cercamento eletrônico de Porto Alegre passa a contar com IA (Prefeitura de Porto Alegre, in Portuguese)",
+    "date": null,
+    "url": "https://prefeitura.poa.br/node/49269",
+    "category": "safety",
+    "why": "Open the page; title suggests a launch of AI in the city's camera fence; check for any measured result (vehicles recovered, arrests), otherwise skip. Date unknown.",
+    "stop": "Page failed to open (server error)",
+    "tries": 1,
+    "last_tried": "2026-12-21"
   }
 ]

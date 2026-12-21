@@ -1,0 +1,32 @@
+{
+  "id": "2024-06-07-uw-heatwave-predictability-preprint",
+  "date": "2024-06-07",
+  "added": "2026-12-21",
+  "title": "AI weather model shows 2021 heat wave was predictable about 23 days out: UW preprint",
+  "project": "uw-deep-learning-forecast-sensitivity",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Error cut uses hindsight-tuned starting data, not a usable forecast",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "P. Trent Vonich and Gregory J. Hakim of the University of Washington, in an arXiv preprint.",
+  "in_short": "In a study of past weather, researchers tuned the starting data fed to an AI weather model. This showed the 2021 Pacific Northwest heat wave could in principle have been forecast about 23 days ahead.",
+  "impact": "On the arXiv preprint abstract: with GraphCast, optimized starting conditions cut 10-day Pacific Northwest forecast errors by more than 90% against the standard forecast. Pangu-Weather runs from the same conditions improved similarly. Lengthening the optimization window extended the improvement to about 23 days.",
+  "caveats": "A hindsight experiment on one event: the starting data were tuned against what actually happened. It measures how predictable the heat wave was, not a forecast anyone could have issued. Reported by the authors in a preprint. Close call: rated minor because the error cut is not a forecast gain people could use.",
+  "in_detail": "AI weather models are differentiable, so the authors used backpropagation and gradient descent to adjust initial conditions step by step. The aim was to reduce forecast error for the June 2021 event. Optimal conditions found with GraphCast were also run through Pangu-Weather. The lead time over which gains appear is read as an estimate of the event's predictability limit.",
+  "sources": [
+    {
+      "title": "Predictability Limit of the 2021 Pacific Northwest Heatwave from Deep-Learning Sensitivity Analysis (arXiv 2406.05019)",
+      "url": "https://arxiv.org/abs/2406.05019v1",
+      "kind": "primary"
+    }
+  ]
+}

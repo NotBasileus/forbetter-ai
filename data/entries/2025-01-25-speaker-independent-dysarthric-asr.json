@@ -1,0 +1,33 @@
+{
+  "id": "2025-01-25-speaker-independent-dysarthric-asr",
+  "date": "2025-01-25",
+  "added": "2026-12-21",
+  "title": "Dysarthric speech recognized without per-speaker tuning in tests: University of Auckland",
+  "project": "auckland-dysarthric-asr",
+  "category": "accessibility",
+  "regions": [
+    "New Zealand",
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No like-for-like comparison; the cited baseline used other data",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at the University of Auckland and the University of Illinois.",
+  "in_short": "In benchmark tests, a speech model tuned on recordings of people with Parkinson's disease got about nine in ten words right for new speakers. It did much worse for people with other conditions.",
+  "impact": "On a development set of the Speech Accessibility Project's SAP-1005 data, which includes people with Parkinson's disease, the model had a word error rate of 10.71% and a character error rate of 6.99%. On the TORGO data, from speakers with cerebral palsy or ALS, its word error rate was 39.56% (arXiv preprint).",
+  "caveats": "Written by the model's builders and not peer reviewed. The authors cite an earlier model's 26.92% word error rate but say it was measured on a different part of the data, so no like-for-like comparison is given. The official test set was not public. Not tested with people using it in daily life.",
+  "in_detail": "The team fine-tuned the medium multilingual Whisper model on SAP-1005 recordings, aiming for one model that works for new speakers rather than one adapted to each person. They tested transfer to other causes of dysarthria on TORGO continuous speech from 8 dysarthric speakers, with no further training. The much higher error there shows the gains do not fully carry over across conditions.",
+  "sources": [
+    {
+      "title": "Robust cross-etiology and speaker-independent dysarthric speech recognition (arXiv 2501.14994)",
+      "url": "https://arxiv.org/abs/2501.14994v1",
+      "kind": "primary"
+    }
+  ]
+}

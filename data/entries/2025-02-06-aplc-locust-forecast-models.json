@@ -1,0 +1,43 @@
+{
+  "id": "2025-02-06-aplc-locust-forecast-models",
+  "date": "2025-02-06",
+  "added": "2026-12-21",
+  "title": "Models forecast plague locusts on past records: Australian Plague Locust Commission",
+  "project": "aplc-locust-forecast-ml",
+  "category": "food-water",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "public agency",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy on held-out past records; no comparison with current forecasts",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The University of Melbourne's Centre of Excellence for Biosecurity Risk Analysis (CEBRA) with the Australian Plague Locust Commission.",
+  "in_short": "Tested on past survey records, machine learning models predicted where Australian plague locusts would be found and at what stage, to help plan surveys and control. The commission has not yet put them into routine use.",
+  "impact": "On the CEBRA final report, tested on a held-back fifth of 322,595 records from 1986 to 2022, the presence model had a sensitivity of 86.8%, a specificity of 93.3% and an AUC of 0.958. Predictions of life stage and density were weaker for some classes. The agriculture department's April 2025 news item cites forecasts up to 90% accurate, an upper figure.",
+  "caveats": "Tested on a random split of past records, not live forecasts; the authors note nearby records are related, which can flatter scores. They say the models cannot replace the existing seasonal model and will help start it. Commission staff co-wrote the report, with no outside check, and no comparison with current forecasts. The report is dated 6 February 2025; it may have been posted later.",
+  "in_detail": "Three linked random forest classifiers predict locust presence, then life stage, then density, at one to two week intervals, from survey records combined with climate, vegetation, soil and land use data. Correct stage calls ranged from 84.9% for the first stage to 43.4% for the fourth. The commission plans to use the models to start its DYMEX-Ct simulation model and in its WebMapper dashboard.",
+  "sources": [
+    {
+      "title": "Short-term population forecasting of the Australian Plague Locust (CEBRA final report, PDF)",
+      "url": "https://cebra.unimelb.edu.au/__data/assets/pdf_file/0005/5194211/Baumgartner-et-al-2024-Short-term-population-forecasting-of-the-Australian-Plague-Locust.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "AI to help forecast locust plagues (Department of Agriculture, Fisheries and Forestry)",
+      "url": "https://www.agriculture.gov.au/about/news/ai-help-forecast-locust-plagues",
+      "kind": "primary"
+    },
+    {
+      "title": "Population forecasting of Australian Plague Locusts using machine learning (Australian Public Service Commission)",
+      "url": "https://www.apsc.gov.au/node/3169",
+      "kind": "independent"
+    }
+  ]
+}

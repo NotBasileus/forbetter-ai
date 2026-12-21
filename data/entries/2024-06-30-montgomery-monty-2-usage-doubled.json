@@ -1,0 +1,34 @@
+{
+  "id": "2024-06-30-montgomery-monty-2-usage-doubled",
+  "date": "2024-06-30",
+  "added": "2026-12-21",
+  "title": "Rebuilt generative AI county chatbot more than doubled use: Montgomery County's Monty",
+  "project": "montgomery-county-monty-chatbot",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Use figures only; no outcome measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Montgomery County, Maryland, with Microsoft and Zammo.ai, as described by the county to Government Technology.",
+  "in_short": "Montgomery County, Maryland, rebuilt its 311 chatbot with generative AI so it can cover thousands of topics in many languages. In its first months, use more than doubled compared with the older version, the county says.",
+  "impact": "Per the county's chief change officer, in an interview with Government Technology, use of Monty 2.0 more than doubled that of Monty 1.0 over the same dates a year apart, based on the county's Zammo.ai analytics. It covers over 3,000 311 topics, about a hundredfold more, and can converse in over 140 languages.",
+  "caveats": "Use, not benefit: no conversation totals, accuracy or call figures were given, and satisfaction was described only as generally favorable. The county's own account. Topic and language counts describe what it can do, not measured use.",
+  "in_detail": "Monty 2.0 launched in March 2024 on Microsoft Azure OpenAI Service with Zammo.ai, answering from the county's own content. The county tests prompts to cut wrong and unanswered replies but gave no figures.",
+  "sources": [
+    {
+      "title": "Interview on Montgomery County, Maryland's Monty chatbot (Government Technology, Lohrmann on Cybersecurity)",
+      "url": "https://www.govtech.com/blogs/lohrmann-on-cybersecurity/montgomery-county-md-s-chatbot-shows-genai-in-action",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2024-06-30-montgomery-monty-1-call-waits"
+}

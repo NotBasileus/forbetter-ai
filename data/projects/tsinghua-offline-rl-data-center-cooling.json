@@ -1,0 +1,6 @@
+{
+  "id": "tsinghua-offline-rl-data-center-cooling",
+  "name": "Physics-informed offline RL for data center cooling (Tsinghua AIR)",
+  "description": "An offline reinforcement learning controller from Tsinghua University's Institute for AI Industry Research and partners that runs air-cooling units in a commercial data center in China.",
+  "status": "active"
+}

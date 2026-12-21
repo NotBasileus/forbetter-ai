@@ -1,0 +1,34 @@
+{
+  "id": "2023-09-13-preteckt-psta-rollout",
+  "date": "2023-09-13",
+  "added": "2026-12-21",
+  "title": "Florida transit agency rolls out bus-fault AI after a test, citing 95% accuracy: Preteckt",
+  "project": "preteckt",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Accuracy figure with no baseline or method",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Pinellas Suncoast Transit Authority in St. Petersburg, Florida, using Preteckt's predictive maintenance system.",
+  "in_short": "After a year-long test on 20 buses, a Florida transit agency put a bus-fault prediction system on all its newer buses.",
+  "impact": "On Metro Magazine's report: predictions were 95% accurate in a one-year test on 20 buses, according to the Pinellas Suncoast Transit Authority. The agency then rolled the system out to all its 2010-and-newer buses.",
+  "caveats": "An accuracy figure from the agency, with no explanation of how it was calculated or what it was compared with. No figures on breakdowns avoided, costs or service were given. The result may have been announced before this article.",
+  "in_detail": "The agency tested Preteckt's sensor-based fault prediction on a small group of buses before expanding it across its newer fleet.",
+  "sources": [
+    {
+      "title": "Preteckt helps transit agencies increase fleet uptime through AI (Metro Magazine)",
+      "url": "https://www.metro-magazine.com/articles/preteckt-helps-transit-agencies-increase-fleet-uptime-through-ai",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2023-09-13-preteckt-saskatoon-labor-hours"
+}

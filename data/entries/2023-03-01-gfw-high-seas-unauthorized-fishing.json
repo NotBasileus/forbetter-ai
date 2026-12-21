@@ -1,0 +1,33 @@
+{
+  "id": "2023-03-01-gfw-high-seas-unauthorized-fishing",
+  "date": "2023-03-01",
+  "added": "2026-12-21",
+  "title": "AI finds nearly 20% of high-seas fishing not publicly authorized: Global Fishing Watch",
+  "project": "gfw-ais-fishing-effort",
+  "category": "nature",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "A mapping finding with no comparison to earlier methods",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Global Fishing Watch researchers and coauthors, in Science Advances, as reported by Eos.",
+  "in_short": "Using past ship-tracking data, researchers matched fishing boats' movements with public vessel registries. They found that nearly a fifth of fishing on the high seas is done by boats with no public authorization or regulation.",
+  "impact": "Per Eos, a machine learning model cross-referenced about 100 billion GPS positions with more than 40 public vessel registries, tracking 33,000 fishing vessels and 2,000 support vessels. Nearly 20% of high-seas fishing was by vessels not publicly authorized or regulated, and about 20% of the 116 flag states accounted for 80% of reflagging. Figures are from the Eos article, as the Science Advances paper would not open.",
+  "caveats": "A research finding on past data, not yet shown to change enforcement; the authors say the data can reveal possible unauthorized fishing. No accuracy figures for the model were given. The paper's own publication date could not be checked, so the result may be earlier than the Eos article's date.",
+  "in_detail": "The study, with Global Fishing Watch data scientist Jennifer Van Osdel among the authors, linked vessel identities across AIS tracks and public registries to see which fishing and support vessels on the high seas were authorized. It also mapped reflagging, with Panama, Russia, Kiribati, Norway and Liberia the most common flags.",
+  "sources": [
+    {
+      "title": "Machine learning helps researchers track illegal fishing (Eos, 1 March 2023)",
+      "url": "https://eos.org/articles/machine-learning-helps-researchers-track-illegal-fishing",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2018-02-22-gfw-global-fishing-footprint-science"
+}

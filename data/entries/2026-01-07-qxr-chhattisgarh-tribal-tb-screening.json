@@ -1,0 +1,34 @@
+{
+  "id": "2026-01-07-qxr-chhattisgarh-tribal-tb-screening",
+  "date": "2026-01-07",
+  "added": "2026-12-21",
+  "title": "X-ray AI found TB in people without symptoms at rural tribal clinics: qXR in Chhattisgarh",
+  "project": "qure-qxr-chhattisgarh-tribal-tb",
+  "category": "health",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "20 of 162 cases lacked symptoms; notifications rose 80%",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Piramal Swasthya's Tribal TB Initiative, Qure.ai and Chhattisgarh's National TB Elimination Programme, in Open Forum Infectious Diseases.",
+  "in_short": "At rural public health facilities serving tribal communities in India, AI read phone photos of chest X-ray films to flag possible tuberculosis. Over four in ten people it flagged had the disease, including some with no symptoms whom symptom checks alone would likely have missed.",
+  "impact": "Of 2,745 chest X-rays read by qXR between August 2023 and March 2024, 393 people were flagged as possible TB and 363 were analysed. TB was diagnosed in 162 (44.63%), 80 by lab test and 82 clinically, and 20 of them had no symptoms. TB notifications at the sites rose to 173 from 96 in the same months a year earlier, an 80.21% increase the authors treat as descriptive only. On the Open Forum Infectious Diseases paper.",
+  "caveats": "Eight authors work for Qure.ai, which makes the tool. Only people the AI flagged were followed, so its accuracy and missed cases are unknown. The rise in notifications has no robust baseline and covers less than a year, so chance alone could explain it. Yield varied widely by site (86.67% at one, 22.22% at another), and film shortages cut the sample. The comparison is with symptom screening, not with a radiologist.",
+  "in_detail": "A prospective, multi-centre service-delivery evaluation at a district hospital in Dantewada and community health centres in Bhanupratappur and Chhindgarh. Staff photographed analog films with smartphones for qXR version 3, which flagged scores of 0.65 or more; flagged patients gave sputum for smear or GeneXpert testing. Median time from X-ray to diagnosis was 2 days.",
+  "sources": [
+    {
+      "title": "Evaluating the Usefulness of Artificial Intelligence-based Chest X-Ray Screening in Improving Tuberculosis Detection Among the High-Risk Tribal Population of Chhattisgarh, India (Open Forum Infectious Diseases, PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12810203/",
+      "kind": "primary"
+    }
+  ]
+}

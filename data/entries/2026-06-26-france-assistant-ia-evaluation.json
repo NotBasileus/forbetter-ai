@@ -1,0 +1,44 @@
+{
+  "id": "2026-06-26-france-assistant-ia-evaluation",
+  "date": "2026-06-26",
+  "added": "2026-12-21",
+  "title": "Staff wrote slightly faster, better texts with AI in tests: France's Assistant IA",
+  "project": "france-assistant-ia",
+  "category": "public-services",
+  "regions": [
+    "France"
+  ],
+  "org_types": [
+    "public agency",
+    "research institute",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Tasks a few minutes faster and slightly better with AI",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "France's interministerial digital agency DINUM ran the tool; the DITP behavioral sciences unit led the evaluation with two ministries and labs at Inria, INSA Rennes and CNRS.",
+  "in_short": "France tried a government AI assistant with civil servants for six months. In supervised tests, staff wrote summaries and email replies a little faster and a little better with it, and most testers found it useful.",
+  "impact": "In focus-group tests with about 30 volunteer staff, summarizing a 6-page document took 28 minutes with the assistant against 33 without, and an email reply 19 minutes against 21. Quality, marked out of 20 by two independent markers against set criteria, rose from 14.15 to 15.43 for summaries and from 14.14 to 15.09 for emails. In surveys, 66% reported saving time, 19% no change and 6% losing time; 65% would recommend it (DITP evaluation synthesis, June 2026).",
+  "caveats": "A government evaluation, with academic partners. Tests used about 30 volunteers, mostly senior staff; the report says the results cannot be generalized and does not say how people were split into groups. Survey replies in the economy ministries fell from 1,359 to 465. 57% said other AI tools met their needs better. Effects on the public were not measured. The synthesis is dated only June 2026; the date used is its first dated report.",
+  "in_detail": "DINUM deployed 10,000 licences of the assistant, built on a Mistral model, from December 2025 to June 2026 across six ministries, with surveys in the economy and justice ministries. The evaluation combined repeated questionnaires, about 20 semi-structured interviews and three focus groups in which volunteers did two set tasks with or without the tool. The report calls the time gains slight and lists hidden costs, such as checking workload and skill loss, without measuring them.",
+  "sources": [
+    {
+      "title": "Expérimentation de l'Assistant IA dans la fonction publique : évaluation pilote (DITP, in French)",
+      "url": "https://www.modernisation.gouv.fr/files/2026-06/Synthese-evaluation-experimentation-Assistant-IA.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Lancement de l'expérimentation de l'assistant IA (French economy ministry, in French)",
+      "url": "https://www.economie.gouv.fr/mission-innovation/lancement-de-lexperimentation-de-lassistant-ia",
+      "kind": "primary"
+    },
+    {
+      "title": "Dans la fonction publique, l'expérimentation de « L'Assistant » laisse sceptique (Next, in French)",
+      "url": "https://next.ink/244427/dans-la-fonction-publique-lexperimentation-de-lassistant-laisse-sceptique/",
+      "kind": "independent"
+    }
+  ]
+}

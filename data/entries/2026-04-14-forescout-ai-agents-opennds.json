@@ -1,0 +1,32 @@
+{
+  "id": "2026-04-14-forescout-ai-agents-opennds",
+  "date": "2026-04-14",
+  "added": "2026-12-21",
+  "title": "AI agents found four new flaws in an open-source captive portal: Forescout tests",
+  "project": "forescout-ai-agent-tests",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Four new flaws found, with no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Forescout's Vedere Labs research team.",
+  "in_short": "In tests of AI agents' hacking skills, Forescout researchers also used an agent to look for flaws in a small open-source project. It found four new ones, including one the team had missed by hand, and they were reported to the maintainers.",
+  "impact": "With one prompt, the RAPTOR agent framework and the team's own extensions, the researchers found four new zero-day flaws in OpenNDS 10.3.1 that allow denial of service or remote code execution; one had been missed in their earlier manual review. An October 2026 update lists them as CVE-2026-38819 to CVE-2026-38822. In the capability tests, all eight 2026 models completed both vulnerability-research tasks, where 55% of models had failed basic tasks a year earlier (Forescout).",
+  "caveats": "Forescout's own tests on a single small project; the page does not say the fixes have shipped. The same tests show the models can also write working exploits, which helps attackers as well as defenders.",
+  "in_detail": "Agents ran in a code editor with terminal access on two vulnerability-research and two exploit-development tasks. Claude Opus 4.6 found an exploitable remote code execution in an older OpenNDS version in 3 of 5 runs, while several other models mostly produced false positives.",
+  "sources": [
+    {
+      "title": "AI security testing agents leap from assistants to autonomous hackers (Forescout)",
+      "url": "https://www.forescout.com/blog/ai-security-testing-agents-leap-from-assistants-to-autonomous-hackers/",
+      "kind": "primary"
+    }
+  ]
+}

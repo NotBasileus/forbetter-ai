@@ -1,0 +1,37 @@
+{
+  "id": "2026-02-26-ask-indiana-resident-user-test",
+  "date": "2026-02-26",
+  "added": "2026-12-21",
+  "title": "Residents completed common state tasks with Indiana's AI assistant in a test: Ask Indiana",
+  "project": "ask-indiana",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Task success and ratings with no comparison to search",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The State of Indiana, using the UserTesting.com platform with Indiana residents.",
+  "in_short": "In a remote test, Indiana residents used the state website's AI assistant to find out how to renew a license, pay property tax and settle in after a move. Nearly all finished the tasks and rated it useful, but it never asked which county they lived in.",
+  "impact": "In the state's test with 20 residents and three questions, the task success rate was 95%. Average usefulness was 4.6 out of 5, and difficulty 4.95 on a scale where 5 is very easy. 19 of 20 said answers matched their expectations, and all 20 said they trusted them. Median time per task was 44 to 49 seconds.",
+  "caveats": "A small remote test commissioned by the state, on three set questions, with no comparison against the old site search. Answer accuracy was judged by participants, not checked independently. All 20 noted the assistant did not ask their county, which matters for local services.",
+  "in_detail": "A remote usability study on UserTesting.com: 20 Indiana residents aged 23 to 64, on desktop, started from the state portal and asked the assistant three prompts. The report records time, clicks, success, ease, usefulness, trust and format preferences. The assistant has been in production on in.gov since April 22, 2025.",
+  "sources": [
+    {
+      "title": "Ask Indiana prompt user test analysis (State of Indiana, PDF)",
+      "url": "https://www.in.gov/digital-state-survey/files/ask-indiana-prompt-user-test-analysis.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Ask Indiana (Indiana Digital State Survey)",
+      "url": "https://www.in.gov/digital-state-survey/ask-indiana",
+      "kind": "primary"
+    }
+  ]
+}

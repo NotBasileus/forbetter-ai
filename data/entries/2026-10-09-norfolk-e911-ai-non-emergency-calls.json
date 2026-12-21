@@ -1,0 +1,38 @@
+{
+  "id": "2026-10-09-norfolk-e911-ai-non-emergency-calls",
+  "date": "2026-10-09",
+  "added": "2026-12-21",
+  "title": "AI phone agent handles over 40% of non-emergency calls, city says: Norfolk E911",
+  "project": "norfolk-e911-ai-non-emergency-line",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Staff took about a third fewer calls; no wait-time data",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The E911 emergency communications center of Norfolk, Virginia, with an AI system billed through Amazon.",
+  "in_short": "Norfolk, Virginia, began using an AI voice system on its non-emergency police line in late September 2026. Within weeks it was handling about two in five calls, leaving dispatchers fewer routine calls.",
+  "impact": "WHRO reported on 9 October 2026, from the city's E911 manager, that staff were taking about a third fewer non-emergency calls since launch. On 18 October he told WTKR that the AI was handling over 40% of non-emergency calls on average. The center has taken more than 100,000 non-emergency calls so far in 2026. No figures on wait times or response times were given.",
+  "caveats": "The figures are the city's own, given to local reporters. There are no starting counts or comparison period, and under a month of use, so they may not hold. No data showed shorter waits or faster response. The system works in English only, and callers who ask for a person may still wait. Freed staff time is not shown to have changed the service residents get.",
+  "in_detail": "The system answers routine questions from city-approved documents. Calls that need police or fire response pass to a live call-taker, and 911 calls stay with people. The vendor sends daily reports on call volume and resolution rates, and officials review transcripts and recordings. The comparison is the center's call load before launch, for which no figures were published.",
+  "sources": [
+    {
+      "title": "Norfolk E911 begins using AI for non-emergency calls (WHRO, 9 October 2026)",
+      "url": "https://www.whro.org/local-government/2026-10-09/261009-npdaicalls-saunders",
+      "kind": "independent"
+    },
+    {
+      "title": "Norfolk uses artificial intelligence to handle thousands of non-emergency calls (WTKR)",
+      "url": "https://www.wtkr.com/news/in-the-community/norfolk/norfolk-uses-artificial-intelligence-to-handle-thousands-of-non-emergency-calls",
+      "kind": "independent"
+    }
+  ]
+}

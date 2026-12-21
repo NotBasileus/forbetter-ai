@@ -1,0 +1,32 @@
+{
+  "id": "2024-03-13-tutor-kai-gpt4-programming-feedback",
+  "date": "2024-03-13",
+  "added": "2026-12-21",
+  "title": "GPT-4 code feedback pointed to real errors in most cases for students: Tutor Kai",
+  "project": "tutor-kai",
+  "category": "education",
+  "regions": [
+    "Germany"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Feedback quality checked with no comparison group",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Computer science education researchers at the University of Siegen, Germany, using OpenAI's GPT-4.",
+  "in_short": "In a university programming course, an AI tool gave students hints on their code without handing over the answer. Most hints pointed to real mistakes, but about one in eight suggested a wrong fix.",
+  "impact": "Over one semester, 51 students made 3,159 code submissions on 26 tasks and received 1,684 feedback messages. Of 137 messages coded on three tasks, 87% named at least one real issue in the code and 62% named all of them. 12% gave a wrong improvement hint, 6% described problems that were not there and 3% included code. Students rated the feedback 5.54 out of 7 on average. Without four students who nearly always gave top marks, it was 5.05. On the builders' arXiv preprint.",
+  "caveats": "The builders' own study in one introductory course, with voluntary use. There was no comparison with human tutors or no feedback, and whether students learned more was not measured. All hallucinated issues came from one task, which the authors trace to faulty test expectations and conflicting prompt text. Rated advance because no comparison shows the errors outweighed the benefit.",
+  "in_detail": "On request, Tutor Kai sent GPT-4 (gpt-4-0314) the task, the student's code, compiler output and unit-test results. Its prompt was built to keep code out of the answers. The authors coded feedback on three tasks for whether it found some or all actual issues. They also coded wrong or unnecessary suggestions, hallucinated issues and included code, and gathered student ratings and interviews. It is a descriptive field evaluation without a control condition.",
+  "sources": [
+    {
+      "title": "Evaluating the Application of Large Language Models to Generate Feedback in Programming Education (arXiv 2403.09744)",
+      "url": "https://arxiv.org/abs/2403.09744",
+      "kind": "primary"
+    }
+  ]
+}

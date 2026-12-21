@@ -1,0 +1,38 @@
+{
+  "id": "2024-02-22-leduc-ai-organics-contamination",
+  "date": "2024-02-22",
+  "added": "2026-12-21",
+  "title": "AI truck cameras and reminder cards halved organics bin contamination: Leduc",
+  "project": "leduc-organics-ai",
+  "category": "climate",
+  "regions": [
+    "Canada"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Contaminated organics carts fell from about 20% to under 10%",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The City of Leduc, Alberta, with Prairie Robotics, which runs the camera system.",
+  "in_short": "A small Alberta city put AI cameras on an organics truck and mailed households photos of what they wrongly put in their green carts. Contaminated carts fell by half or more.",
+  "impact": "About 20% of organics carts were contaminated when the program began in June 2023. A later waste audit found the rate below 10% (Taproot Edmonton, February 2024). The city mailed 900 cards in the first eight months, and mailings fell month to month. 13 households that kept receiving them were to get a formal letter.",
+  "caveats": "City figures in a news report; who ran the audit and its exact result are not given, and there was no comparison group. Under a year of data, so seasonal change or chance could explain part of the drop. The AI flags contaminants and the mailed cards do the persuading, so the AI's share of the effect is not separated.",
+  "in_detail": "Cameras on a collection truck photograph each green cart as it is tipped. An AI model flags contaminants, mostly plastic film, for staff to confirm, and GPS links the cart to an address. The city then mails a card with the photo and sorting advice. Alberta Municipalities reported the starting rate and a 10% target in January 2024, and the pilot was extended to the end of 2024.",
+  "sources": [
+    {
+      "title": "How Leduc uses AI to keep plastic out of organics carts (Taproot Edmonton)",
+      "url": "https://edmonton.taproot.news/news/2024/02/22/how-leduc-uses-ai-to-keep-plastic-out-of-organics-carts",
+      "kind": "independent"
+    },
+    {
+      "title": "Using AI in municipal waste management (Alberta Municipalities)",
+      "url": "https://www.abmunis.ca/news/using-ai-municipal-waste-management",
+      "kind": "independent"
+    }
+  ]
+}

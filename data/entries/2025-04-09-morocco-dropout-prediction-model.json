@@ -1,0 +1,33 @@
+{
+  "id": "2025-04-09-morocco-dropout-prediction-model",
+  "date": "2025-04-09",
+  "added": "2026-12-21",
+  "title": "Dropout model worked on past records but slipped on a later year: UM6P and Morocco",
+  "project": "morocco-um6p-dropout-prediction",
+  "category": "education",
+  "regions": [
+    "Morocco"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy on past records, with no comparison to current methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Researchers at Mohammed VI Polytechnic University and Morocco's Ministry of National Education, Preschool and Sports.",
+  "in_short": "On past school records from one Moroccan region, a machine learning model picked out many of the students who later dropped out. Its accuracy fell sharply when tried on a later school year, and it has not yet been used to help students.",
+  "impact": "On the arXiv preprint, the best model reached 88% accuracy, 88% recall, 86% precision and an AUC of 87%, on Fez-Meknes data covering about 1.4 million student profiles from 2015/2016 to 2020/2021. In a check on one class of 40 students, it caught 4 of the 5 who dropped out and wrongly flagged 4 others.",
+  "caveats": "Past records only: no school used the flags and no student outcome was measured. The authors are affiliated with the ministry that would run it, and the preprint is not peer reviewed. The paper does not say whether the headline figures cover all students or dropouts alone. Accuracy fell sharply when testing on a later year, which the authors link to COVID-19. No comparison with how schools now spot students at risk.",
+  "in_detail": "The team compared decision trees, random forests, XGBoost, LightGBM and a voting ensemble on 37 features chosen from more than 100, and found LightGBM best overall. SHAP values explain each prediction; top factors included grade average, age, gender and class rank. Models were built for the school levels with high dropout rates, and the authors propose pairing the flags with expert review before acting on them.",
+  "sources": [
+    {
+      "title": "AI-based identification and support of at-risk students: A case study of the Moroccan education system (arXiv)",
+      "url": "https://arxiv.org/abs/2504.07160",
+      "kind": "primary"
+    }
+  ]
+}

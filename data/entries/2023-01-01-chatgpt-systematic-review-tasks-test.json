@@ -1,0 +1,33 @@
+{
+  "id": "2023-01-01-chatgpt-systematic-review-tasks-test",
+  "date": "2023-01-01",
+  "added": "2026-12-21",
+  "title": "ChatGPT screened titles fairly well but wrote an unusable search: Cochrane abstract",
+  "project": "chatgpt-systematic-review-tasks-test",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Small live test against known answers; no human comparison",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Researchers at the University of Colorado Anschutz, University of Pittsburgh, Johns Hopkins University and PICO Portal, testing OpenAI's ChatGPT.",
+  "in_short": "In a live demonstration, researchers tried ChatGPT on the steps of a medical evidence review. It picked most of the right studies from a short list, but its literature search was unusable and one summary was muddled.",
+  "impact": "In the test reported at the 2023 Cochrane Colloquium, ChatGPT found 8 of 10 eligible articles among 27 titles and wrongly included 1 ineligible one. It picked out the results correctly in 2 of 3 abstracts. Its PubMed search strategy failed, with made-up index terms and wrong filters.",
+  "caveats": "A one-off demonstration in a webinar on a handful of items, not a study with a comparison against human reviewers. The authors stress that outputs need expert checking, and many of the 400-plus attendees said they distrusted the tool. The abstract gives only the year, so it is dated to 1 January 2023; the result is likely later in the year.",
+  "in_detail": "Conference abstract for an oral presentation. The authors gave ChatGPT four review tasks in turn during a live webinar: framing a structured PICO question with eligibility criteria, building a PubMed search, screening titles and summarizing abstracts, and evaluated each response.",
+  "sources": [
+    {
+      "title": "ChatGPT and large language models for systematic review tasks: what are the opportunities for improvement? (Cochrane Colloquium 2023 abstract)",
+      "url": "https://abstracts.cochrane.org/2023-london/chatgpt-and-large-language-models-systematic-review-tasks-what-are-opportunities",
+      "kind": "primary"
+    }
+  ]
+}

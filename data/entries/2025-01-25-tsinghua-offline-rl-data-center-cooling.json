@@ -1,0 +1,34 @@
+{
+  "id": "2025-01-25-tsinghua-offline-rl-data-center-cooling",
+  "date": "2025-01-25",
+  "added": "2026-12-21",
+  "title": "AI control cut a data center's air-side cooling energy 14-21%: Tsinghua AIR",
+  "project": "tsinghua-offline-rl-data-center-cooling",
+  "category": "energy",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university",
+    "research institute",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Air-side cooling energy 14% to 21% below standard PID control",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Tsinghua University's Institute for AI Industry Research, Shanghai Artificial Intelligence Laboratory and Global Data Solutions, at a commercial data center in China.",
+  "in_short": "In months of tests at a working data center in China, an AI controller ran the air-cooling units on less energy than standard controls. Temperatures stayed within limits.",
+  "impact": "On the arXiv paper, the controller improved air-side cooling efficiency (cooling unit energy per unit of server energy) by 14% to 21% against the default PID controllers, over more than 2,000 hours of tests in 2024. In a 14-day test it ran from June 17 to July 1, with PID from July 2 to 16. Cold aisles stayed below 25°C under both.",
+  "caveats": "Reported by the builders and a partner firm. The arXiv listing says it was accepted at ICLR 2025, a peer-reviewed conference; this entry rates the preprint as first posted. Periods with similar server loads were compared, not side by side, so weather and load may explain part of the gap. Air-side cooling only, not the whole site. Rated on the 14% lower end, an efficiency outcome.",
+  "in_detail": "The team trained a graph neural network that respects physical symmetries to model server room dynamics from limited operating data, then learned a control policy offline, without a simulator. The policy sets fan speeds and valve openings on the air-cooling units of two server rooms in closed loop. Tests grew from 4 units to all units in both rooms, in short runs of several hours and longer runs of two weeks.",
+  "sources": [
+    {
+      "title": "Data Center Cooling System Optimization Using Offline Reinforcement Learning (arXiv)",
+      "url": "https://arxiv.org/abs/2501.15085v2",
+      "kind": "primary"
+    }
+  ]
+}

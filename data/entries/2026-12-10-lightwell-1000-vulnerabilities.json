@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-10-lightwell-1000-vulnerabilities",
+  "date": "2026-12-10",
+  "added": "2026-12-21",
+  "title": "AI-driven project passes 1,000 novel Java flaws fixed: Red Hat and IBM Lightwell",
+  "project": "lightwell-red-hat-ibm",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "A larger count of fixes; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-10-12-lightwell-java-fixes",
+  "who": "Red Hat and IBM; reported by Phoronix.",
+  "in_short": "Red Hat and IBM's AI-driven Lightwell project says it has found and fixed more than 1,000 previously unknown flaws in Java packages. Two months earlier it had reported more than 400 fixes.",
+  "impact": "Red Hat and IBM report more than 1,000 novel vulnerabilities in Java packages identified, fixed and packaged for production environments, and more than 100,000 validated Java and Python packages delivered. None of the flaws had CVE identifiers or appeared in standard vulnerability feeds (Phoronix, citing Red Hat).",
+  "caveats": "Red Hat's figures as reported by Phoronix; Red Hat's own post was not opened. No period, false-alarm rate or outside check is given, and no CVE identifiers were assigned.",
+  "in_detail": "Lightwell delivers fixed packages for customers' production Java environments. In October 2026 it had reported more than 400 fixes. Palo Alto Networks' Unit 42 names Lightwell among the clearinghouses it works with to get its own AI findings patched.",
+  "sources": [
+    {
+      "title": "Red Hat and IBM report finding more than 1,000 novel vulnerabilities with AI (Phoronix)",
+      "url": "https://phoronix.com/news/Red-Hat-1K-Plus-Vulnerabilities",
+      "kind": "independent"
+    }
+  ]
+}

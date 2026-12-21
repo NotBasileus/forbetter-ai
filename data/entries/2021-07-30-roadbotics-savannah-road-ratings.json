@@ -1,0 +1,33 @@
+{
+  "id": "2021-07-30-roadbotics-savannah-road-ratings",
+  "date": "2021-07-30",
+  "added": "2026-12-21",
+  "title": "AI road ratings saved Savannah over $80,000 against manual surveys: RoadBotics",
+  "project": "roadbotics-roadway",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Saving under threefold against the earlier manual survey cost",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "RoadBotics, a company spun out of Carnegie Mellon University's Robotics Institute, and the City of Savannah, Georgia.",
+  "in_short": "Savannah, Georgia, replaced its own staff road surveys with a company that rates road condition from images using AI. The switch saved the city money, which it put toward fixing roads before they fail.",
+  "impact": "Per ITS International, Savannah's earlier manual approach cost about $130,000 over three years and covered a third of its 1,120 km road network each year. The AI service has saved the city over $80,000 to date, money moved to preventive maintenance.",
+  "caveats": "The article does not say who supplied the figure, how the saving was worked out or over what period, so the size of the change is uncertain. Road condition and repair outcomes were not measured. The result may have been public before this article.",
+  "in_detail": "RoadBotics' machine learning rates road surfaces in 3.3-metre sections from road imagery and delivers condition scores and images as shapefiles that load into the city's own GIS, for maintenance budgeting. The comparison is with the cost of Savannah's earlier in-house survey program.",
+  "sources": [
+    {
+      "title": "AI is creating road maintenance savings (ITS International)",
+      "url": "https://www.itsinternational.com/feature/ai-creating-road-maintenance-savings",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-10-google-pay-india-scam-reports",
+  "date": "2026-12-10",
+  "added": "2026-12-21",
+  "title": "AI scam-reporting assistant linked to 21% more scam enforcements: Google Pay India",
+  "project": "google-pay-india-scam-reporting-ai",
+  "category": "safety",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "21% rise with no baseline, period or count given",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Google, in its December 2026 fraud and scams advisory.",
+  "in_short": "Google says a new AI assistant for reporting scams in its Google Pay app in India has led to more action against fraud accounts. It gives no period, starting figure or count.",
+  "impact": "Google reports that the assistant drove a 21% increase in scam enforcements, helping it suspend fraud accounts faster, without saying what this is compared with or over what period (Google).",
+  "caveats": "Google's own figure; the term enforcements is not defined, and no baseline, period, count or launch date is given. Whether fewer users lost money was not reported.",
+  "in_detail": "The advisory lists the assistant among Google's AI scam protections, which also include on-device scam detection in Messages and Phone. Google links it to a research paper on an agentic AI framework for scam intelligence in digital payments.",
+  "sources": [
+    {
+      "title": "Our latest fraud and scams advisory (Google)",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/",
+      "kind": "primary"
+    }
+  ]
+}

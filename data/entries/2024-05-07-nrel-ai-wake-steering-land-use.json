@@ -1,0 +1,37 @@
+{
+  "id": "2024-05-07-nrel-ai-wake-steering-land-use",
+  "date": "2024-05-07",
+  "added": "2026-12-21",
+  "title": "AI-aided wind farm planning cut land needs 18% on average in simulation: NREL",
+  "project": "nrel-wpgnn-wake-steering",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Land needed fell 18% on average; an efficiency gain",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at the US National Renewable Energy Laboratory (NREL), funded by the Department of Energy's Wind Energy Technologies Office.",
+  "in_short": "In simulations of a national wind power buildout, an AI model helped plan wind farms whose turbines are angled to steer their wakes. These farms needed less land than farms without wake steering.",
+  "impact": "On NREL's summary of the Nature Energy paper, wake steering planned with the AI model cut land needs by 18% on average. The comparison is the same plants without wake steering. The simulated buildout covered 6,862 wind plants totaling 721 GW. The study estimates the national land saving at about 13,000 square kilometers. The cost of energy also fell, with no figure given.",
+  "caveats": "A simulation of a future buildout, not measured at real wind farms. The land saving comes from wake steering, which the AI model makes practical to plan nationwide. The model's accuracy against full flow simulations is not given in the summaries opened. Land per unit of output is rated as an efficiency outcome. The paper itself was not opened and may predate NREL's announcement.",
+  "in_detail": "The Wind Plant Graph Neural Network was trained on more than 250,000 randomly generated wind plant layouts simulated with NREL's FLORIS tool. It then stood in for those simulations to optimize each plant's layout and wake steering. The scenario cuts energy-sector emissions 95% by 2050, and the comparison is the same plants without wake steering.",
+  "sources": [
+    {
+      "title": "NREL artificial intelligence work reveals benefits to wind industry (NREL)",
+      "url": "https://www.nrel.gov/news/program/2024/nrel-artificial-intelligence-work-reveals-benefits-to-wind-industry",
+      "kind": "primary"
+    },
+    {
+      "title": "New NREL study reveals how AI can benefit the design and deployment of wind plants in the US (EnergyTech)",
+      "url": "https://www.energytech.com/renewables/article/55039013/new-nrel-study-reveals-how-ai-can-benefit-the-design-and-deployment-of-wind-plants-in-the-us",
+      "kind": "independent"
+    }
+  ]
+}

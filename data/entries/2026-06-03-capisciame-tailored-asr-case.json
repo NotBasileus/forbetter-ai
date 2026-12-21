@@ -1,0 +1,38 @@
+{
+  "id": "2026-06-03-capisciame-tailored-asr-case",
+  "date": "2026-06-03",
+  "added": "2026-12-21",
+  "title": "Voice app trained on one stroke survivor understood her better than staff: CapisciAMe",
+  "project": "capisciame",
+  "category": "accessibility",
+  "regions": [
+    "Italy"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "72.65% of words recognized against 56.75% for familiar listeners",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at the University of Messina, IRCCS Centro Neurolesi Bonino-Pulejo, Magna Graecia University of Catanzaro and Auxilium Vitae Volterra.",
+  "in_short": "A speech recognition app was trained only on the voice of a woman left with severe speech and language loss by a stroke. In tests on her recordings of a small set of command words, it recognized them more accurately than rehabilitation staff who knew her.",
+  "impact": "On the Frontiers in Rehabilitation Sciences case report, as reproduced in OpenRouter's research library: the tailored recognizer got 680 of 936 held-out utterances right (72.65%), across a 13-word Italian vocabulary. Twelve rehabilitation professionals familiar with the patient averaged 56.75%, ranging from 38.5% to 73.1%. The gap was 15.9 percentage points (p = 0.001).",
+  "caveats": "A single patient and a small vocabulary of commands such as stop, open and volume. The comparison listeners knew her, and no general-purpose recognizer was tested. Daily use was not measured. The journal page could not be opened; figures are from the reproduced abstract and paper text.",
+  "in_detail": "The team recorded 1,120 utterances from a 34-year-old woman with severe dysarthria and global aphasia over 33 sessions in one month, holding out 936 for testing. A speaker-dependent model built with the CapisciAMe VIVOCA app was compared with listeners' judgements, recorded by a neuropsychologist. Agreement among the listeners was poor, which the authors note.",
+  "sources": [
+    {
+      "title": "Tailored automatic speech recognition in global aphasia with dysarthria: a single case proof of concept (Frontiers in Rehabilitation Sciences)",
+      "url": "https://doi.org/10.3389/fresc.2026.1813312",
+      "kind": "primary"
+    },
+    {
+      "title": "Tailored automatic speech recognition in global aphasia with dysarthria (OpenRouter AI for Progress library, abstract reproduced under CC BY 4.0)",
+      "url": "https://openrouter.ai/for-progress/entry/171",
+      "kind": "primary"
+    }
+  ]
+}

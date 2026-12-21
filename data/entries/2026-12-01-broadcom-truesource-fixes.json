@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-01-broadcom-truesource-fixes",
+  "date": "2026-12-01",
+  "added": "2026-12-21",
+  "title": "AI-assisted scans help fix over 400 flaws in Java packages: Broadcom TrueSource",
+  "project": "broadcom-truesource",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Count of fixes, with nothing to compare it to",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Broadcom's VMware Tanzu division, in a sponsored post on The New Stack.",
+  "in_short": "Broadcom uses leading AI models to scan the Spring Java framework and its dependencies for security flaws, with engineers checking each fix. It reports hundreds of flaws fixed, including in older versions.",
+  "impact": "Through October 27, 2026, Broadcom reports reviewing more than 2,600 reports, filtering out over 3,000 false alarms and fixing more than 400 vulnerabilities across TrueSource, with over 1,090 fixes including 798 backports to older versions. A patched PHP image shipped in under an hour after an October 21 disclosure (Broadcom).",
+  "caveats": "A sponsored post with only Broadcom's figures and no method or outside check. It does not say how many fixes came from AI scanning rather than other work, so the AI's share is unknown. No before-and-after fix times are given.",
+  "in_detail": "The AI scans Spring and about 1,800 transitive dependencies, and people verify the fixes; an advisor tool opens pull requests from engineer-checked recipes. The product line was announced on August 31, 2026. A Broadcom engineer says AI is better at finding issues than at fixing them.",
+  "sources": [
+    {
+      "title": "Broadcom AI vulnerability remediation (The New Stack, sponsored by VMware Tanzu)",
+      "url": "https://thenewstack.io/broadcom-ai-vulnerability-remediation/",
+      "kind": "primary"
+    }
+  ]
+}

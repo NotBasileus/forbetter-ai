@@ -1,0 +1,38 @@
+{
+  "id": "2026-08-14-oak-parker-early-use",
+  "date": "2026-08-14",
+  "added": "2026-12-21",
+  "title": "Village AI agent took nearly half its questions outside office hours: Oak Parker",
+  "project": "oak-park-oak-parker",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Usage figures only; no baseline",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Village of Oak Park, Illinois, with Granicus, which supplies the agent.",
+  "in_short": "Oak Park, a village in Illinois, added an AI agent to its website to answer residents' questions at any hour. Early figures from the vendor show many people used it outside office hours, but no effect on calls or service was measured.",
+  "impact": "In early data reported by Granicus, the agent had dozens of conversations in its first weekend. Nearly half of interactions came outside business hours, more than 40% came from residents trying to complete a task, and 43% concerned parking, permits or payments.",
+  "caveats": "The vendor's own figures from the first weeks, with no totals or period. Expected falls in calls and emails were not measured, and no accuracy or satisfaction figures were given. The post shows only a later update date, so the result may be earlier than this date.",
+  "in_detail": "Oak Parker runs on Granicus' Government Experience Agent and draws on the village website, municipal code and information from partners such as libraries and school districts. The village launched it on 26 May 2026; setup took about four weeks.",
+  "sources": [
+    {
+      "title": "Meet Oak Parker: How one community is using AI to better serve its residents (Granicus)",
+      "url": "https://granicus.com/blog/meet-oak-parker-how-one-community-is-using-ai-to-better-serve-its-residents/",
+      "kind": "primary"
+    },
+    {
+      "title": "New AI-powered digital agent launched to enhance service delivery (Village of Oak Park)",
+      "url": "https://www.oak-park.us/News-articles/Village-of-Oak-Park-launches-AI-powered-digital-agent-to-enhance-service-delivery",
+      "kind": "primary"
+    }
+  ]
+}

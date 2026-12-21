@@ -1,0 +1,40 @@
+{
+  "id": "2024-03-13-kui-buri-elephant-alerts-2023",
+  "date": "2024-03-13",
+  "added": "2026-12-21",
+  "title": "Elephants damaged farms in 4 of 1,104 forays tracked by AI camera alerts: Kui Buri",
+  "project": "true-elephant-early-warning",
+  "category": "nature",
+  "regions": [
+    "Thailand"
+  ],
+  "org_types": [
+    "company",
+    "public agency",
+    "nonprofit",
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Damage count with no earlier years' figures given",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "True Corporation with Thailand's Department of National Parks, Wildlife and Plant Conservation, WWF-Thailand and Ramkhamhaeng University.",
+  "in_short": "In a Thai national park, cameras with AI that pick out wild elephants alert park teams, who guide the animals back to the forest. In 2023, elephants left the park more than a thousand times but damaged crops only four times, the operator says.",
+  "impact": "In Kui Buri National Park in 2023, the system detected 1,104 wild elephant intrusions. Crops were damaged on 4 of them (True blog, repeated by The Nation).",
+  "caveats": "The operator's own figures, with no figures for earlier years in these reports, so the change cannot be sized. Park teams and villagers do the guiding, and the AI's share of the result is unknown. How damage was counted is not described. The system has run since about 2018, so earlier yearly figures may have been published before this report.",
+  "in_detail": "Camera traps with SIM cards send images over 4G and 5G to a cloud service. There, AI filters out people and other animals, so the monitoring centre gets only elephant alerts. Staff pass sightings to ranger units and village representatives through an app. The network has been extended to 36 camera locations in forests bordering five eastern provinces.",
+  "sources": [
+    {
+      "title": "AI-driven monitoring of human-elephant conflict (True blog)",
+      "url": "https://www.true.th/blog/en/ai-driven-monitoring-hec/",
+      "kind": "primary"
+    },
+    {
+      "title": "AI-driven system minimizes human-elephant conflict (The Nation Thailand)",
+      "url": "https://www.nationthailand.com/blogs/thailand/general/40036369",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2026-09-23-colorado-springs-sarah-calls",
+  "date": "2026-09-23",
+  "added": "2026-12-21",
+  "title": "AI agent completed about half of police non-emergency calls in tests: Colorado Springs",
+  "project": "colorado-springs-sarah",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Share of calls completed; no measured change in waits",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Colorado Springs Police Department, using Prepared AI by Axon.",
+  "in_short": "Colorado Springs police now have an AI agent answer every non-emergency call and decide whether a person needs to take it. In four test runs it could complete about half of these calls without a human dispatcher.",
+  "impact": "Across four beta tests, police found roughly half of non-emergency calls could be completed without a human dispatcher. Before launch, non-emergency callers usually waited more than 30 seconds; police say waits are now close to zero but give no figure (The Gazette, via Colorado Politics). The contract costs $170,000 a year.",
+  "caveats": "Figures from the police department. The wait after launch is described, not measured. Whether the agent routes calls correctly, and how callers rate it, is not reported. Human call takers review every call the AI handles, so how much dispatcher time is saved is unclear.",
+  "in_detail": "The agent, called S.A.R.A.H., asks callers a series of questions to decide whether a human call taker is needed, and callers can ask for a person at any time. Emergency calls were already answered in 11 to 13 seconds on average. The half-of-calls figure comes from tests before launch, not from routine use.",
+  "sources": [
+    {
+      "title": "AI chatbot begins answering Colorado Springs non-emergency calls (Colorado Politics, from The Gazette)",
+      "url": "https://www.coloradopolitics.com/2026/09/23/ai-chatbot-begins-answering-colorado-springs-non-emergency-calls/",
+      "kind": "independent"
+    }
+  ]
+}

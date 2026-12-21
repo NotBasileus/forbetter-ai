@@ -1,0 +1,6 @@
+{
+  "id": "uw-deep-learning-forecast-sensitivity",
+  "name": "University of Washington deep-learning forecast sensitivity method",
+  "description": "A University of Washington method that tunes the starting data of AI weather models such as GraphCast to study how far ahead extreme events could be forecast.",
+  "status": "active"
+}

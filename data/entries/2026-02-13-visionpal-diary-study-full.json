@@ -27,7 +27,18 @@
       "title": "How Multimodal Large Language Models Support Access to Visual Information: A Diary Study With Blind and Low Vision People (arXiv 2602.13469)",
       "url": "https://arxiv.org/abs/2602.13469",
       "kind": "primary"
+    },
+    {
+      "title": "AI tools to help vision-impaired are good, but could be better (Cornell Chronicle)",
+      "url": "https://news.cornell.edu/node/332835",
+      "kind": "primary"
     }
   ],
-  "updates": "2025-03-07-visionpal-diary-study-preliminary"
+  "updates": "2025-03-07-visionpal-diary-study-preliminary",
+  "corrections": [
+    {
+      "date": "2026-12-21",
+      "note": "Merged the duplicate entry 2026-02-13-visionpal-blind-users-diary-study, which recorded the same result; its sources were added here and its ratings and figures match this entry."
+    }
+  ]
 }

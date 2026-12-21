@@ -11,7 +11,7 @@ You are adding past results to For Better AI, one year in one category per run. 
 
 ## 2. Search that year and category
 
-Search at least 10 times for results published in that year in that category, several searches at a time. When a run covers a shorter window (such as one month of a year across all categories), search at least 3 times per category for that window, plus a recheck of each lead carried over for it. Cast a wide net over what was publicly reported that year: news stories, blog posts, trials and studies (including preprints and working papers), deployments, pilots, case studies, approvals and evaluations with a reported result, releases with a reported result for the people they serve, and setbacks (failed trials, withdrawn systems, harm found in use) for any AI tool or kind of tool people used or were urged to use. Write at least half of the searches yourself in plain words about what people experienced (for example "AI helped farmers 2024", "court using AI backlog 2024"), with no organization names or study terms; log them as `bf-<year>-<category>-<n>`. Review articles and systematic reviews from later years are good leads, but each entry must be sourced to the result itself.
+Search at least 10 times for results published in that year in that category, several searches at a time. When a run covers a shorter window (such as one month of a year across all categories), search at least 3 times per category for that window, plus a decision on each lead in `data/leads.json` that falls in it (`CLAUDE.md` "Leads"). Cast a wide net over what was publicly reported that year: news stories, blog posts, trials and studies (including preprints and working papers), deployments, pilots, case studies, approvals and evaluations with a reported result, releases with a reported result for the people they serve, and setbacks (failed trials, withdrawn systems, harm found in use) for any AI tool or kind of tool people used or were urged to use. Write at least half of the searches yourself in plain words about what people experienced (for example "AI helped farmers 2024", "court using AI backlog 2024"), with no organization names or study terms; log them as `bf-<year>-<category>-<n>`. Review articles and systematic reviews from later years are good starting points, but each entry must be sourced to the result itself.
 
 Leave out what `CLAUDE.md` leaves out: funding, deals, announcements and launches with no reported result, items with only expectations or projections, opinion pieces, predictions and market reports.
 
@@ -21,7 +21,7 @@ For each result, first check it is not already covered: search `data/entries/` a
 
 When a project has several results in the period, add them as separate entries linked with `updates`, oldest first, so the project's history reads in order. Keep project statuses current.
 
-There is no fixed number. Work through the cell's results carefully; if you run short of time or room, stop at a finished entry, set the cell to `partial`, and list what remains in its `notes` so the next run continues there.
+There is no fixed number. Finish every result the cell's searches find, writing it up or logging it as `skipped` with its reason. Leave a lead only for a hard stop as `CLAUDE.md` "Leads" defines it, never because the cell has many results or to publish sooner. If the run itself is ending, stop at a finished entry, set the cell to `partial`, and list what remains in its `notes` so the next run continues there.
 
 ## 4. Log the run
 
@@ -31,7 +31,7 @@ Write or extend `data/search_log/backfill/<year>-<category>.json` in the same fo
 
 - Update the cell in `data/backfill.json`: `added` (running total for the cell), `last_run` (today), a short `notes` line on what remains, and `status`: `done` when the cell's reported results are covered, otherwise `partial`.
 - Run `python3 build.py --check` and fix every problem.
-- Commit the new and changed files in `data/entries/`, `data/projects/`, `data/search_log/backfill/` and `data/backfill.json` with the message `Backfill <year> <category>: N entries`. Pull with rebase first, then push to `main`.
+- Commit the new and changed files in `data/entries/`, `data/projects/`, `data/search_log/backfill/`, `data/leads.json` and `data/backfill.json` with the message `Backfill <year> <category>: N entries`. Pull with rebase first, then push to `main`.
 
 ## 6. Report
 

@@ -7393,6 +7393,39 @@
    "outcome": "on-site",
    "entry_id": "2026-02-06-san-jose-ai-bus-priority-citywide",
    "reason": "Both results it describes are on the site: the citywide rollout (2026-02-06-san-jose-ai-bus-priority-citywide) and the two-route pilot (2023-06-12-san-jose-lyt-two-route-pilot, added tonight)"
+  },
+  {
+   "title": "Do students learn from writing feedback from an AI teaching assistant? (Penn)",
+   "url": "https://learninganalytics.upenn.edu/ryanbaker/20_U Penn team - Do Students Learn from Writing Feedback from an AI Teaching Assistant.pdf",
+   "date": null,
+   "category": "education",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "No dated source: the PDF gives no date or venue and no dated report of the same figures was found (no dated source rule)."
+  },
+  {
+   "title": "How Moncton is using AI for bilingual communications (Bloomberg Cities)",
+   "url": "https://bloombergcities.jhu.edu/program/city-data-alliance/impact-stories/moncton",
+   "date": null,
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "No dated source: the impact story is undated in text and metadata, and no dated report of the same figures was found (no dated source rule)."
+  },
+  {
+   "title": "Missouri Department of Social Services: improving benefits access for residents (Google Cloud case study)",
+   "url": "https://cloud.google.com/customers/missouridepartmentofsocialservices",
+   "date": null,
+   "category": "public-services",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "skipped",
+   "reason": "No dated source: the Google Cloud, Genesys and Quantiphi case studies are undated; the dated 2023 GovExec piece gives different figures (no dated source rule)."
   }
  ]
 }

@@ -133,6 +133,7 @@ If you find the status change first and the original result is not on the site, 
 - Every number in `impact`, `in_detail` and `caveats` must appear on a page you opened. Drop any figure you cannot confirm.
 - If the only source for a figure is the organization that built or runs the project, `evidence` is `self-reported`.
 - When a result is published in more than one place, cite the earliest public date you can confirm to the day. If a source gives only a month, use the earliest exact date you confirmed elsewhere; failing that, the publication date of the article or page that reports it; only if no date at all can be found, the 1st of the month. Say in `caveats` and in the run's report that the result may be earlier.
+- A result needs a public date of at least a month and year, from the source or from another page that reports the same result. If no page you can open dates it (an undated case study or PDF, with no dated report of the same figures), it is not checkable: log it as `skipped` with the reason "no dated source". Never date a result from a measurement period, a cited paper or a related event.
 - If the primary page will not open (some journals block automated reading), figures may come from coverage that cites it. Say so in `impact` ("on the Nature Medicine paper") and date the result from the earliest dated report.
 - Sources in any language are fine. Translate carefully, keep every number exactly as published, and add the language to the source title, for example "(in Portuguese)".
 - Write everything in your own words. No quotations longer than a short phrase, and at most one per entry.
@@ -225,7 +226,7 @@ The RSS feed only carries entries whose `date` is within 60 days of their `added
 
 ## Leads
 
-A run finishes every result it finds, however many there are. Each one ends as an entry or as a logged `skipped` with its reason. A lead in `data/leads.json` is only for a result that a hard stop kept the run from deciding. These are never reasons for a lead: the number of results, wanting to publish sooner, a missing exact date, or a close call on a rating, outcome or whether it qualifies. Those have rules: date by the earliest confirmed date or, failing that, the reporting article's date; take the lower reading; leave out a figure you cannot confirm.
+A run finishes every result it finds, however many there are. Each one ends as an entry or as a logged `skipped` with its reason. A lead in `data/leads.json` is only for a result that a hard stop kept the run from deciding. These are never reasons for a lead: the number of results, wanting to publish sooner, a missing exact date (an undated result is skipped; see Verification and sourcing), or a close call on a rating, outcome or whether it qualifies. Those have rules: date by the earliest confirmed date or, failing that, the reporting article's date; take the lower reading; leave out a figure you cannot confirm.
 
 A hard stop is one of:
 

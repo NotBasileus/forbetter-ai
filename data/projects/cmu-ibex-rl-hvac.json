@@ -1,0 +1,6 @@
+{
+  "id": "cmu-ibex-rl-hvac",
+  "name": "Ibex-RL heating and cooling control",
+  "description": "A Carnegie Mellon controller that combines reinforcement learning with physics-based concepts to run a home's heat pump and backup heat.",
+  "status": "active"
+}

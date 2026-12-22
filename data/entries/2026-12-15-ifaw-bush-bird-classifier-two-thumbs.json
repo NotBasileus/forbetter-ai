@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-15-ifaw-bush-bird-classifier-two-thumbs",
+  "date": "2026-12-15",
+  "added": "2026-12-22",
+  "title": "AI picked out 97 bird species in a sanctuary burned in Black Summer: IFAW",
+  "project": "bush-bird-classifier",
+  "category": "nature",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Species count with no earlier or human survey to compare",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The International Fund for Animal Welfare and the consultancy Habitat Innovation and Management, using a classifier built by a team led by the University of New England, with Charles Sturt University.",
+  "in_short": "An AI tool naming birds from recorded calls found dozens of species at a New South Wales sanctuary burned in the Black Summer fires. More species turned up in burnt areas than unburnt ones.",
+  "impact": "On IFAW's release, recordings ran for about a month at Two Thumbs Wildlife Sanctuary in southern New South Wales. The Bush Bird Classifier analysed more than 53,000 bird calls and detected 97 species. It found 94 of them in burnt sites and 56 in unburnt sites.",
+  "caveats": "Reported by the charity that ran the monitoring. There is no earlier survey of the same sites, so it cannot show whether birds are back to pre-fire levels. The release does not say how many recorders were used or how much recording each kind of site had. Nor does it say whether people checked the AI's detections. The burnt versus unburnt gap is an ecological observation, not a test of the tool, and uneven recording could explain part of it.",
+  "in_detail": "Acoustic recorders in burnt and unburnt parts of the sanctuary captured dawn and evening calls for about a month, six years after the fires. The Bush Bird Classifier, a model trained on Australian bird calls, labelled the species heard. The release names birds such as gang-gang cockatoos and yellow-tailed black-cockatoos but gives no accuracy figures and no comparison with field observers.",
+  "sources": [
+    {
+      "title": "'Bird Shazam' reveals nature's bounce back after Black Summer (IFAW)",
+      "url": "https://www.ifaw.org/press-releases/bird-shazam-nature-bounce-back-black-summer",
+      "kind": "primary"
+    }
+  ]
+}

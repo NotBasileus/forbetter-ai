@@ -1,0 +1,32 @@
+{
+  "id": "2025-09-01-north-yorkshire-cognitive-search-case-records",
+  "date": "2025-09-01",
+  "added": "2026-12-22",
+  "title": "AI search cut time to find a safety plan in case records to seconds: North Yorkshire",
+  "project": "north-yorkshire-cognitive-search",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Safety plan search from about 3 minutes to 10 seconds",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "North Yorkshire Council, which built the tool; reported in a Department for Education report written by Research in Practice.",
+  "in_short": "North Yorkshire's council built an AI search tool that lets social workers ask plain-language questions of long case records. Finding a child's safety plan now takes seconds instead of minutes.",
+  "impact": "A time audit found that searching for a safety plan fell from an average of about 3 minutes to about 10 seconds. The source is the Department for Education's supplementary report on AI in case recording, September 2025.",
+  "caveats": "One task, measured by the council that built the tool; the audit's method and sample are not described. Whether the tool is in routine use, and whether its answers are complete and accurate, is not reported. Practitioners in the report's focus groups said AI output can need time-consuming checks. Dated to the 1st of the month because the report gives only September 2025.",
+  "in_detail": "The tool indexes case notes, reports and documents and returns summaries in answer to questions typed in natural language. The report is a scoping study for the National Workload Action Group, based on a desk review, 18 interviews and two practitioner focus groups. This was its only quantified result.",
+  "sources": [
+    {
+      "title": "Reducing unnecessary social worker workload supplementary report: AI in case recording (Department for Education)",
+      "url": "https://assets.publishing.service.gov.uk/media/68d51ae8275fc9339a248cc9/Artificial_Intelligence__AI__in_case_recording.pdf",
+      "kind": "primary"
+    }
+  ]
+}

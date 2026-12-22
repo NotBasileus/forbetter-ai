@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-18-faa-smart-reroutes-whistleblower",
+  "date": "2026-12-18",
+  "added": "2026-12-22",
+  "title": "AI rerouting saved minutes a flight, but a controller reports unsafe routes: FAA SMART",
+  "project": "faa-smart",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Minutes and fuel saved per rerouted flight; no baseline given",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "mixed",
+  "who": "The US Federal Aviation Administration and Department of Transportation, with the software maker Air Space Intelligence.",
+  "in_short": "The American aviation agency's AI route-suggestion tool, now used nationwide, has shortened rerouted flights and saved fuel, officials say. But an air traffic controller's disclosure to Congress says it has confused controllers and suggested routes into bad-weather airspace that had to be rejected.",
+  "impact": "Per the Transportation Department, as FedScoop reported on December 18, 2026, SMART had rerouted 900 flights. Each saved about 12 minutes and 97 gallons of fuel on average. At the November expansion the FAA reported 180 flights at about 10 minutes and nearly 80 gallons. Per NPR, the controller's disclosure cites four cases where controllers sought clarity or overrode SMART, including routes that would have entered weather-advisory airspace.",
+  "caveats": "Savings come from the agency running the tool, with no method or share of flights given. The safety concerns are one controller's account; no incident or collision-risk data were reported, and the FAA says it investigates all reports. Rated mixed on the users' account of rejected routes, not on measured harm. The maker says humans review every route.",
+  "in_detail": "SMART (Strategic Management of Airspace, Routes and Trajectories) combines about 200 data streams to suggest routes around demand and weather. Its maker says it does not separate aircraft. It began in limited mode in the Washington, D.C. region in September 2026 and reached all 22 centers on November 10. The disclosure argues it sits outside standard procedures, so controllers spend time correcting it. The FAA's contract with Air Space Intelligence runs 12 years at $875 million.",
+  "sources": [
+    {
+      "title": "FAA whistleblower raises safety risks of SMART AI platform (FedScoop)",
+      "url": "https://fedscoop.com/faa-whistleblower-smart-ai-platform-safety-risks-disclosure/",
+      "kind": "independent"
+    },
+    {
+      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk (NPR, via OPB)",
+      "url": "https://www.opb.org/article/2026/12/18/whistleblower-warns-faas-hasty-rollout-of-ai-tool-puts-flying-public-at-risk/",
+      "kind": "independent"
+    }
+  ]
+}

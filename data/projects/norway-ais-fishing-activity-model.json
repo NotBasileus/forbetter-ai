@@ -1,0 +1,6 @@
+{
+  "id": "norway-ais-fishing-activity-model",
+  "name": "Norwegian AIS fishing activity model",
+  "description": "Machine learning models trained on Norwegian catch reports that tell from an hour of ship-tracking data whether a vessel is fishing.",
+  "status": "active"
+}

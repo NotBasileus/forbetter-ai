@@ -1,0 +1,37 @@
+{
+  "id": "2025-08-05-a11yshape-blind-3d-modeling-preprint",
+  "date": "2025-08-05",
+  "added": "2026-12-22",
+  "title": "Blind and low-vision coders made 3D models with an AI aid in a study: A11yShape",
+  "project": "a11yshape",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Tasks completed and usability score; no comparison with other tools",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at the University of Michigan, University of Texas at Dallas, University of Washington and Purdue University, with partners including Stanford.",
+  "in_short": "In a small study, blind and low-vision programmers new to 3D modeling made their own designs using AI that describes them in words. They rated it easy to use but had trouble judging how parts fit together.",
+  "impact": "Per the arXiv preprint and a University of Michigan news story, four blind or low-vision programmers took part, none with prior 3D modeling experience. They independently completed 12 distinct 3D models over a tutorial and several sessions. All four completed both guided and free-form tasks. Their mean System Usability Scale score was 80.6.",
+  "caveats": "A four-person study by the tool's developers, with no comparison against other ways of modeling. Long text descriptions sometimes overloaded users, and without touch feedback they misjudged how parts fit, such as propellers floating above a helicopter. The preprint and news story describe the sessions differently, so session counts are left out. A version was later published by ACM; it was not opened.",
+  "in_detail": "A11yShape links OpenSCAD code with GPT-4o. Each code change renders the model from six angles, and the AI returns plain-language descriptions, answers and suggested code edits. Selections stay in step across code, description, outline and rendering, and an edit log lets users backtrack. Evaluation was a multi-session user study with task completion and System Usability Scale ratings.",
+  "sources": [
+    {
+      "title": "A11yShape: AI-Assisted 3-D Modeling for Blind and Low-Vision Programmers (arXiv 2508.03852)",
+      "url": "https://arxiv.org/abs/2508.03852v2",
+      "kind": "primary"
+    },
+    {
+      "title": "New AI tool opens 3D modeling to blind and low-vision programmers (University of Michigan School of Information)",
+      "url": "https://si.umich.edu/about-umsi/news/new-ai-tool-opens-3d-modeling-blind-and-low-vision-programmers",
+      "kind": "primary"
+    }
+  ]
+}

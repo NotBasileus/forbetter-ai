@@ -1,0 +1,33 @@
+{
+  "id": "2025-06-19-roadmetrics-chennai-road-scans",
+  "date": "2025-06-19",
+  "added": "2026-12-22",
+  "title": "AI video scans mapped damage on 419 km of Chennai bus routes: RoadMetrics",
+  "project": "roadmetrics",
+  "category": "cities",
+  "regions": [
+    "India",
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Coverage counts; the London time comparison is vague",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "RoadMetrics, an Indian road-monitoring startup, as profiled by NITI Aayog's Frontier Tech hub.",
+  "in_short": "An Indian startup's AI reads video from vehicles to map road damage. A government innovation profile says it has monitored hundreds of kilometres of bus routes and footpaths in Chennai.",
+  "impact": "Per NITI Aayog's Frontier Tech profile, RoadMetrics monitored 419 km of bus routes and 100 km of footpaths in Chennai. In a London pilot it analysed 1,000 km of road in one week, against months with manual methods. It claims 95% accuracy in defect detection and more than 50,000 km mapped.",
+  "caveats": "The company's figures as presented in a government profile, with no method, baseline or outside check; no test is described for the accuracy figure. No repairs, costs or changes in road condition are reported. The page is dated by its last update, so the figures may have appeared earlier.",
+  "in_detail": "RoadMetrics runs AI on vehicle-mounted video to classify ten categories of road damage and map them for maintenance planning. Bengaluru and Mumbai are named as partners without figures. Other figures on the page, such as a Mumbai pilot's repair-time cut, are not sourced to RoadMetrics and are left out.",
+  "sources": [
+    {
+      "title": "AI-driven road management: enhancing India's infrastructure with RoadMetrics (NITI Aayog Frontier Tech)",
+      "url": "https://frontiertech.niti.gov.in/story/ai-driven-road-management-enhancing-indias-infrastructure-with-roadmetrics/",
+      "kind": "independent"
+    }
+  ]
+}

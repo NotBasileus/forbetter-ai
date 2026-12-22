@@ -1,0 +1,33 @@
+{
+  "id": "2022-08-17-greeneye-unl-herbicide-trial",
+  "date": "2022-08-17",
+  "added": "2026-12-22",
+  "title": "AI sprayer cut post-emergence herbicide 87% in university trial, maker says: Greeneye",
+  "project": "greeneye-precision-spraying",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Whole-program herbicide cost cut to about 38% of broadcast",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Greeneye Technology, reporting a trial by the University of Nebraska-Lincoln's Agricultural Research Division.",
+  "in_short": "In a university trial its maker reported, an AI sprayer that treats only the weeds it sees used far less herbicide than whole-field spraying. Weed control was about the same.",
+  "impact": "Per Greeneye's release on the University of Nebraska-Lincoln trial, the system cut pre-emergence burndown herbicide use by 94% ($24.7 per acre saved). It cut post-emergence non-residual herbicide use by 87% ($40.5 per acre). Broadleaf weed control was 96.3%, described as the same as broadcast spraying; grass control was 89.6% against 93% for broadcast. Total herbicide cost was $40.6 per acre against $105.8 for broadcast.",
+  "caveats": "Figures come only from the company's press release, and no university report was found. The release gives no trial year, crop, location, plot design or yield. Grass control was slightly lower than broadcast spraying. Close call: the 87% cut applies to one kind of pass. The whole program's herbicide cost fell to about 38% of broadcast, so the lower rating is used. The trial may have been reported earlier by the university.",
+  "in_detail": "Greeneye's cameras and AI detect weeds in real time so herbicide is applied only on them. The trial benchmarked identical herbicide programs applied with Greeneye and by broadcast spraying, across pre- and post-emergence passes. The release marked the end of the company's first commercial season in the United States.",
+  "sources": [
+    {
+      "title": "Greeneye precision spraying system reduces non-residual herbicide use by 87% while delivering same efficacy as broadcast spraying, UNL trial finds (Greeneye Technology, PR Newswire)",
+      "url": "https://prnewswire.com/il/news-releases/greeneye-precision-spraying-system-reduces-non-residual-herbicide-use-by-87-while-delivering-same-efficacy-as-broadcast-spraying-unl-trial-finds-899331097.html",
+      "kind": "primary"
+    }
+  ]
+}

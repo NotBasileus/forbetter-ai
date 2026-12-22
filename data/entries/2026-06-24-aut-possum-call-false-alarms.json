@@ -1,0 +1,37 @@
+{
+  "id": "2026-06-24-aut-possum-call-false-alarms",
+  "date": "2026-06-24",
+  "added": "2026-12-22",
+  "title": "Possum call detector ended false alarms but caught few real calls: AUT",
+  "project": "aut-possum-call-detector",
+  "category": "nature",
+  "regions": [
+    "New Zealand"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "False alarms fell to none, but most real calls missed",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Researchers at Auckland University of Technology's Department of Data Science and AI.",
+  "in_short": "In tests on recordings, a possum call detector trained on look-alike bird calls raised no false alarms, where usual models raised many. But it picked up only about a third of real possum calls.",
+  "impact": "On the Acoustics Australia paper's real-world test, the best new model (10 layers) gave 0 false alarms. The test was a one-hour New Zealand forest recording with no possums. The same design trained without targeted examples gave 301, and a larger audio transformer gave 27. On two short recordings holding 16 possum calls, the new model detected 5. On the authors' validation set, both training methods scored high: best accuracy 98.1% with targeted training, best F1 99.03% without.",
+  "caveats": "Tested by its developers on a few public recordings, about an hour in all, with only 16 real possum calls. Chance could explain part of the gap. The authors chose to favour fewer false alarms over catching every call, and some older models detected more real calls. Not yet used in field monitoring. Rated mixed because detection of real calls, a measured outcome, did not improve.",
+  "in_detail": "The method, cross-model confusion mapping, uses a pretrained model's errors to find bird calls most often confused with possum calls. It relabels them as negatives and adds them to training. The authors trained convolutional networks of 3 to 13 layers on three such sets and on size-matched untargeted sets. They compared them with the Audio Spectrogram Transformer. The small networks took from under 10 to about 35 milliseconds per clip, against about 400 for the transformer.",
+  "sources": [
+    {
+      "title": "Cross-model confusion mapping: false alarm minimisation in possum call detection using deep learning (Acoustics Australia, AUT open repository)",
+      "url": "https://openrepository.aut.ac.nz/items/acc077b0-d6bc-4bcf-9475-fc43eb601ec5",
+      "kind": "primary"
+    },
+    {
+      "title": "Teaching AI to recognise possum calls (AUT, republished from The Conversation)",
+      "url": "https://www.aut.ac.nz/news/stories/teaching-ai-to-recognise-possum-calls",
+      "kind": "primary"
+    }
+  ]
+}

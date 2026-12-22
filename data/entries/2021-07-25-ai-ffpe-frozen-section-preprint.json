@@ -1,0 +1,39 @@
+{
+  "id": "2021-07-25-ai-ffpe-frozen-section-preprint",
+  "date": "2021-07-25",
+  "added": "2026-12-22",
+  "title": "Model made frozen tissue slides look like standard ones in minutes: AI-FFPE",
+  "project": "ai-ffpe-frozen-section-translation",
+  "category": "health",
+  "regions": [
+    "United States",
+    "Turkey"
+  ],
+  "org_types": [
+    "hospital",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "significance_reason": "Classifier accuracy rose under a tenth on converted slides",
+  "who": "Brigham and Women's Hospital and Harvard Medical School with Bogazici University and Turkish hospital pathologists, in an arXiv preprint.",
+  "in_short": "Tissue frozen during surgery gives blurrier slides than the standard preparation, which takes a day or more. In tests on past slides, a model made frozen slides look like standard ones in minutes, and pathologists could not reliably tell them apart.",
+  "impact": "On the arXiv preprint, 20 pathologists judged converted brain and lung images real 55.6% and 56% of the time. Genuine ones scored 49% and 43.8%. A classifier scored an AUC of 0.952 on converted lung slides against 0.9061 on frozen ones. For lower-grade glioma versus glioblastoma it scored 0.9837 against 0.9122. Conversion took about 2 to 4 minutes per slide, against 12 to 48 hours for standard processing.",
+  "caveats": "The team's own preprint, on past slides. The accuracy gain is for an automated classifier, not for pathologists diagnosing from the images, and no pathologist accuracy is reported. Converted images are not a substitute for standard slides, which remain the reference. Figures may change in the peer-reviewed version.",
+  "in_detail": "The model translates whole frozen-section slides into the style of formalin-fixed, paraffin-embedded (FFPE) slides. It was evaluated on lung and brain frozen sections with image-quality measures and a visual Turing test. In that test, 20 board-certified pathologists sorted 50 shuffled patches each. A CLAM classifier was also run on frozen and converted slides. Agreement among pathologists in the Turing test was slight (Fleiss' kappa 0.058 for brain, 0.024 for lung).",
+  "sources": [
+    {
+      "title": "Deep Learning-based Frozen Section to FFPE Translation (arXiv preprint)",
+      "url": "https://arxiv.org/abs/2107.11786",
+      "kind": "primary"
+    },
+    {
+      "title": "Deep Learning-based Frozen Section to FFPE Translation (arXiv preprint, full text)",
+      "url": "https://arxiv.org/pdf/2107.11786",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2025-11-17-jeffcom-911-ai-administrative-calls",
+  "date": "2025-11-17",
+  "added": "2026-12-22",
+  "title": "AI call tools cut administrative calls by a third at a Colorado 911 center: Jeffcom",
+  "project": "jeffcom-911-ai-call-triage",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Administrative calls down 33%; small rise in fast answers",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Jeffcom 911, the Jefferson County Communications Center in Colorado, as reported in a white paper by the National Telecommunications and Information Administration (NTIA).",
+  "in_short": "A Colorado 911 center that uses AI to handle routine calls says it now gets about a third fewer administrative calls. Slightly more emergency calls are answered quickly.",
+  "impact": "Per the agency, cited in the NTIA's 2025 white paper, Jeffcom saw a sustained 33% reduction in administrative calls (Spotlight on America). It also saw at least a 5% improvement in the share of 911 calls answered within 15 seconds. The NTIA's summary page says AI tools cut Jeffcom's non-emergency call volume by up to 40%; that best case is not rated.",
+  "caveats": "Agency figures with no period or starting counts on the pages opened; the white paper itself could not be opened. Whether the 5% is in percentage points or relative is not stated. The summary does not name the tool.",
+  "in_detail": "In August 2024 Jeffcom was rolling out Carbyne's cloud 911 platform, including AI translation and an AI call triage feature (GovTech, via FireRescue1). The pages opened do not say which tool produced the reduction.",
+  "sources": [
+    {
+      "title": "AI-driven transformation of 9-1-1 operations (NTIA)",
+      "url": "https://www.ntia.gov/other-publication/2025/ai-driven-transformation-9-1-1-operations",
+      "kind": "primary"
+    },
+    {
+      "title": "As 911 centers turn to AI, agencies weigh gains against risks (Spotlight on America, WJLA)",
+      "url": "https://wjla.com/news/spotlight-on-america/as-911-centers-turn-to-ai-agencies-weigh-gains-against-risks-artificial-intelligence-penobscot-county-maine",
+      "kind": "independent"
+    },
+    {
+      "title": "Colo. county adds AI to reduce 911 wait times (FireRescue1, from GovTech)",
+      "url": "https://www.firerescue1.com/artificial-intelligence/colo-county-adds-ai-to-reduce-911-wait-times",
+      "kind": "independent"
+    }
+  ]
+}

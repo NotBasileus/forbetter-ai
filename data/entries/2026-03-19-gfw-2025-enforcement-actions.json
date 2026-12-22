@@ -1,0 +1,32 @@
+{
+  "id": "2026-03-19-gfw-2025-enforcement-actions",
+  "date": "2026-03-19",
+  "added": "2026-12-22",
+  "title": "Satellite and AI tracking aided over 400 actions on illicit vessels: Global Fishing Watch",
+  "project": "global-fishing-watch-platform",
+  "category": "nature",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "A count of actions with no earlier figure to compare",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Global Fishing Watch, an international nonprofit, reporting on its 2025 work.",
+  "in_short": "Global Fishing Watch uses satellite analysis and machine learning to map activity at sea. It says its data helped bring hundreds of actions against vessels involved in illicit activity in its latest year.",
+  "impact": "On Global Fishing Watch's release for its 2025 annual report, it helped facilitate over 400 actions against vessels involved in illicit activity. It recorded 45 million vessel detections from satellites and mapped the whole global industrial fishing fleet. Adding Sentinel-2 optical imagery effectively tripled its detection capacity, the release says.",
+  "caveats": "The organization's own figures. The release does not say what the actions were, who took them, or how far its machine learning contributed. The AI's share is unknown. No earlier year's count and no measure of illegal fishing reduced are given. Detection counts show use, not benefit.",
+  "in_detail": "The organization combines satellite analysis with machine learning to detect vessels and offshore infrastructure and publishes the results on a public map. In 2025 it added Sentinel-2 optical imagery, which picks up boats that radar missed. It also added a tool for analysing up to 1,000 vessels at once. Its monitoring work covered over 70 million square kilometres of ocean.",
+  "sources": [
+    {
+      "title": "In landmark year for ocean transparency, Global Fishing Watch maps entire industrial fishing fleet (Global Fishing Watch)",
+      "url": "https://globalfishingwatch.org/press-release/in-landmark-year-for-ocean-transparency-global-fishing-watch-maps-entire-industrial-fishing-fleet/",
+      "kind": "primary"
+    }
+  ]
+}

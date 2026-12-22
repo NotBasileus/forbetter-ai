@@ -1,0 +1,42 @@
+{
+  "id": "2025-01-03-trialtranslator-cancer-trial-emulation",
+  "date": "2025-01-03",
+  "added": "2026-12-22",
+  "title": "Emulated cancer trials showed high-risk patients gain far less: TrialTranslator",
+  "project": "trialtranslator",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "significance_reason": "Research finding; no comparison with standard risk scores",
+  "who": "The University of Pennsylvania and Emory University's Winship Cancer Institute, using Flatiron Health records, published in Nature Medicine.",
+  "in_short": "On past health records from routine cancer care, a machine learning tool sorted patients by risk and re-ran major treatment trials on them. Lower-risk patients did about as well as trial patients, but high-risk patients gained much less than the trials suggest.",
+  "impact": "Per News-Medical's summary of the Nature Medicine paper, 11 trials in four advanced cancers were emulated. Low-risk patients' median overall survival was about 2 months below the trial results. For high-risk patients the survival benefit was 62% lower than trial estimates. In that group, 7 of the 11 emulations showed no meaningful gain of more than 3 months. On average the emulations estimated survival about 35% lower than the trials.",
+  "caveats": "Figures come from News-Medical's summary, as the paper could not be opened; patient numbers and hazard ratios were not checked. Past records from one US database, and observational emulation can carry biases that randomization removes. The tool was not compared with standard prognostic scores, and no change in treatment choices was measured. An earlier preprint was not checked.",
+  "in_detail": "TrialTranslator applies machine learning prognostic models to Flatiron Health's nationwide US electronic health record database. It places real-world patients into low, medium and high risk phenotypes. It then emulates 11 major randomized trials of standard regimens within each group. The trials covered advanced non-small cell lung, metastatic breast, prostate and colorectal cancer. Survival and treatment benefit are set against the original trials. The release says medium-risk results were also close to the trials. ESMO's summary adds that about one in five real-world patients would be ineligible for a phase III trial.",
+  "sources": [
+    {
+      "title": "Release on TrialTranslator in Nature Medicine (Penn and Emory Winship, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1069923",
+      "kind": "primary"
+    },
+    {
+      "title": "Real-world patients with cancer show lower survival times and treatment-associated survival benefits compared to those included in RCTs (ESMO Oncology News)",
+      "url": "https://esmo.org/oncology-news/real-world-patients-with-cancer-show-lower-survival-times-and-treatment-associated-survival-benefits-compared-to-those-included-in-rcts",
+      "kind": "independent"
+    },
+    {
+      "title": "Machine learning reveals why cancer trials fall short in real-world patients (News-Medical)",
+      "url": "https://www.news-medical.net/news/20250110/Machine-learning-reveals-why-cancer-trials-fall-short-in-real-world-patients.aspx",
+      "kind": "independent"
+    }
+  ]
+}

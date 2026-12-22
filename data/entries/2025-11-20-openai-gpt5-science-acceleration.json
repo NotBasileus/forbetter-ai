@@ -1,0 +1,34 @@
+{
+  "id": "2025-11-20-openai-gpt5-science-acceleration",
+  "date": "2025-11-20",
+  "added": "2026-12-22",
+  "title": "GPT-5 helped produce four new math results checked by their authors: OpenAI",
+  "project": "openai-gpt5-science-experiments",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Claimed new results on open problems; checked only by the authors",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "OpenAI researchers with scientists from Harvard, Columbia, Oxford, Cambridge, Vanderbilt, UC Berkeley, Lawrence Livermore National Laboratory and the Jackson Laboratory.",
+  "in_short": "Researchers working with OpenAI's GPT-5 reported four new mathematics results, including a solution to one of the Erdős problems, checked by the human authors. The same paper shows the model also rediscovered known results and made errors people had to fix.",
+  "impact": "On the arXiv preprint 2511.16072 of November 20, 2025, the authors report four new mathematics results, verified by the human authors. GPT-5 Pro supplied the main new idea in a solution to Erdős problem #848. In online algorithms it produced a counterexample showing Follow-the-Leader is not competitive. A general lower bound there rose from √d to about 1.11√d.",
+  "caveats": "OpenAI's own preprint. The results were checked by the authors, not outside reviewers, and no Lean check is mentioned for them. Some cases were rediscoveries: black hole symmetries matched a recent paper, and a step-size bound reached 1.5/L where humans had 1.75/L. One GPT-5 feasibility argument was partly wrong and the author corrected it.",
+  "in_detail": "The paper collects case studies in convex optimization, black hole physics, immunology, combinatorics, coding theory, cosmology, plasma physics and learning theory. The #848 proof bounds sets in which no pair has a product plus one that is squarefree. The authors describe a key GPT-5 step placed between two layers of human mathematics.",
+  "sources": [
+    {
+      "title": "Early science acceleration experiments with GPT-5 (arXiv 2511.16072)",
+      "url": "https://arxiv.org/html/2511.16072v1",
+      "kind": "primary"
+    }
+  ]
+}

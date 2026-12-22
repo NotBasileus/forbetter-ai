@@ -1,0 +1,32 @@
+{
+  "id": "2025-10-28-umass-ai-allowed-course-study",
+  "date": "2025-10-28",
+  "added": "2026-12-22",
+  "title": "Allowing AI in an economics class left exam scores unchanged, raised satisfaction: UMass",
+  "project": "umass-ai-allowed-course-study",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No measurable exam or grade effect versus a barred section",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Economists Christian Rojas, Rong Rong and Luke Bloomfield at the University of Massachusetts Amherst, in their own antitrust economics course.",
+  "in_short": "At an American university, one section of an economics course was allowed to use AI tools with guidance and another was not. Exam results were about the same, but the AI section was more satisfied and took part more in class.",
+  "impact": "The study compared an AI section of 29 students with a non-AI section of 28 over a semester. It found no measurable effect on exam scores or final grades. AI-section students reported higher satisfaction, took part more in class activities and gave significantly higher course evaluations (UMass news, on an SSRN working paper).",
+  "caveats": "Small and not randomized: AI use was given to the afternoon section, which historically does slightly worse. Many outcomes were self-reported. A working paper by the course's instructors, not yet peer reviewed. The tools used are not named. Dated by the university's news story; the working paper may be earlier.",
+  "in_detail": "Both sections had the same lectures, assignments and exams. The AI section got structured guidance and had to disclose use, while the other section got parallel study support. AI-section students spent less time on homework and exam preparation outside class and reported editing AI output and catching its mistakes.",
+  "sources": [
+    {
+      "title": "One class used AI, one didn't. Their exam scores were the same (UMass Amherst)",
+      "url": "https://www.umass.edu/news/article/one-class-used-ai-one-didnt-their-exam-scores-were-same",
+      "kind": "primary"
+    }
+  ]
+}

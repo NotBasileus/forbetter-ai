@@ -1,0 +1,32 @@
+{
+  "id": "2021-07-27-khalifa-saruq-al-hadid-sar-ml",
+  "date": "2021-07-27",
+  "added": "2026-12-22",
+  "title": "Radar and machine learning found known digs and a new possible site: Khalifa University",
+  "project": "khalifa-saruq-al-hadid-radar-ml",
+  "category": "science",
+  "regions": [
+    "United Arab Emirates"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Found known excavation areas; no accuracy figure or comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The ENGEOS lab at Khalifa University in Abu Dhabi, led by Diana Francis.",
+  "in_short": "In an analysis of satellite radar images, machine learning picked out the parts of the Saruq Al-Hadid site in Dubai's desert already being dug. It also pointed to a new area that may hide buried remains, which no one had yet dug to check.",
+  "impact": "Per Khalifa University, an unsupervised AI applied to very high resolution satellite radar found the areas already under excavation. The university calls this a partial validation. It also pointed to a new potential area on the opposite side of the current excavations. No accuracy figures were given.",
+  "caveats": "Reported only by the researchers' own university, with no figures. The new area had not been checked in the field, and the university says a field survey is still needed. The radar works only in dry, bare soil. A peer-reviewed paper with details followed in 2023 (a later entry).",
+  "in_detail": "The lab combined image processing of synthetic aperture radar with machine learning and deep learning to map likely buried structures. The radar can sense features of about one meter buried under two meters or less of dry, bare soil. The site had been studied before by Dubai Municipality and the Mohammed bin Rashid Space Centre.",
+  "sources": [
+    {
+      "title": "Researchers at Khalifa University's ENGEOS lab use remote sensing and machine learning to find potential unexplored archeological sites in UAE (Khalifa University)",
+      "url": "https://www.ku.ac.ae/researchers-at-khalifa-universitys-engeos-lab-use-remote-sensing-and-machine-learning-to-find-potential-unexplored-archeological-sites-in-uae",
+      "kind": "primary"
+    }
+  ]
+}

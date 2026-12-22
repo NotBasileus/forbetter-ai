@@ -1,0 +1,43 @@
+{
+  "id": "2024-11-26-ftc-evolv-deceptive-claims",
+  "date": "2024-11-26",
+  "added": "2026-12-22",
+  "title": "Regulator says AI weapons scanner maker overstated what it detects in schools: Evolv",
+  "project": "evolv-express",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Claims found misleading; no measured detection rate published",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "setback",
+  "who": "The US Federal Trade Commission, acting against Evolv Technologies, maker of the Evolv Express scanner.",
+  "in_short": "America's consumer protection regulator said the maker of AI weapons scanners used in hundreds of schools misled buyers about what they detect. Some school customers may now cancel their contracts.",
+  "impact": "The FTC alleged Evolv Express scanners missed a seven-inch knife carried into a school in October 2022, then used to stab a student. It said false alarms reached 50% after officials raised the sensitivity. It also alleged the scanners missed weapons while flagging laptops, binders and water bottles. The proposed order bars claims about detection, false alarms and AI performance.",
+  "caveats": "A complaint and proposed settlement, not a court ruling; the FTC acts when it has reason to believe the law was broken. The incidents are examples, not a measured detection rate. Evolv later reported that 5 of 65 eligible districts asked to end their contracts (Education Week, citing Evolv).",
+  "in_detail": "Evolv marketed the scanners as more accurate, faster and cheaper than metal detectors, including a 70% cut in labor costs. The FTC says these claims were misrepresented. School systems make up half its business, and the scanners are in over 800 schools in 40 states. School customers that signed between April 2022 and June 2023 may cancel.",
+  "sources": [
+    {
+      "title": "FTC takes action against Evolv Technologies for deceiving users about its AI-powered security screening (FTC)",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2024/11/ftc-takes-action-against-evolv-technologies-deceiving-users-about-its-ai-powered-security-screening",
+      "kind": "primary"
+    },
+    {
+      "title": "FTC rightfully acts against so-called AI weapon detection company Evolv (EFF)",
+      "url": "https://www.eff.org/deeplinks/2024/12/ftc-rightfully-acts-against-so-called-ai-weapon-detection-company-evolv",
+      "kind": "independent"
+    },
+    {
+      "title": "States push AI weapons detection as part of school safety (Education Week)",
+      "url": "https://www.edweek.org/leadership/states-push-ai-weapons-detection-as-part-of-school-safety/2026/03",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-06-25-ecorobotix-ara-california-cotton",
+  "date": "2026-06-25",
+  "added": "2026-12-22",
+  "title": "AI spot sprayer cut cotton weed costs about two-thirds in field demo: Ecorobotix ARA",
+  "project": "ecorobotix-ara",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Weed cost cut to about a third, just under threefold",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Ecorobotix, a maker of precision sprayers, in field demonstrations near Los Banos, California.",
+  "in_short": "In California cotton field demonstrations, a sprayer using AI to target single weeds controlled more weeds than a usual grower program, its maker says. It did so at about a third of the cost.",
+  "impact": "Ecorobotix reports total weed-management costs of $184.07 per acre with two ARA applications, a saving of about $366 or 67%. The conventional grower program of broadcast spraying plus two hand-chopping crews cost $550.15. It reports weed control of 90% to 99% with ARA against 40% to 80% for the conventional program. Its 60% to 90% herbicide cut is labeled an estimate.",
+  "caveats": "Maker's own press release. It names no farm, plot size or replication, and does not say who measured the results. Nor does it say whether the conventional program was run alongside or used as a typical reference. One set of demonstrations with heavy glyphosate-resistant weeds and late spraying. Yields are not reported. Close call: weed control clearly improved, but the cost fell to just over a third, so the lower rating is used.",
+  "in_detail": "ARA uses cameras and real-time plant recognition to spray individual weeds rather than the whole field. The conventional program's cost is a $30.15 broadcast application plus two chopping crews at $260 each, before and after irrigation. The comparison is per acre, from demonstration plots.",
+  "sources": [
+    {
+      "title": "Ecorobotix demonstrates major cost savings and effective weed control in California cotton (Ecorobotix)",
+      "url": "https://ecorobotix.com/en-us/?p=25226",
+      "kind": "primary"
+    }
+  ]
+}

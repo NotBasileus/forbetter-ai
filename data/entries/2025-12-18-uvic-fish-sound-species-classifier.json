@@ -1,0 +1,42 @@
+{
+  "id": "2025-12-18-uvic-fish-sound-species-classifier",
+  "date": "2025-12-18",
+  "added": "2026-12-22",
+  "title": "Machine learning told apart the sounds of eight fish species off Vancouver Island: UVic",
+  "project": "uvic-fish-sound-classifier",
+  "category": "nature",
+  "regions": [
+    "Canada"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Best-case accuracy only; no comparison with manual identification",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at the University of Victoria's Juanes Lab, funded by NSERC and Fisheries and Oceans Canada.",
+  "in_short": "On past recordings of wild fish off Vancouver Island, a model learned to tell which species made which sound. It is a step toward tracking fish by listening rather than catching them, but is not yet used in live monitoring.",
+  "impact": "Per the University of Victoria release on EurekAlert, a machine learning model used 47 sound features, such as duration and frequency. It identified which of eight species made a sound with up to 88% accuracy. The species were black, quillback, copper, canary and vermilion rockfish, lingcod, kelp greenling and pile perch.",
+  "caveats": "The 88% is a best case. The release gives no overall or per-species figures, and the Journal of Fish Biology paper could not be opened. There is no comparison with identification by experts. Recordings came from waters around Vancouver Island, near Bamfield according to Global News. The paper appeared in December 2025, so the result may be a few days earlier than the date used.",
+  "in_detail": "Fish were recorded with passive acoustic monitoring in their natural habitats, and video linked sounds to behaviours such as chasing prey or fleeing predators. A sound localisation array designed by a former UVic student helped attribute calls to species. The classifier groups calls by species from acoustic features; no baseline method is reported.",
+  "sources": [
+    {
+      "title": "UVic researchers use AI to decipher fish sounds (University of Victoria, on EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1110615",
+      "kind": "primary"
+    },
+    {
+      "title": "B.C. biologists identify sounds of 8 fish species (Global News)",
+      "url": "https://globalnews.ca/news/11605997/bc-biologists-sounds-8-fish-species/",
+      "kind": "independent"
+    },
+    {
+      "title": "Scientists tune in to unique sounds of eight fish species (Oceanographic)",
+      "url": "https://oceanographicmagazine.com/news/scientists-tune-in-to-unique-sounds-of-eight-fish-species",
+      "kind": "independent"
+    }
+  ]
+}

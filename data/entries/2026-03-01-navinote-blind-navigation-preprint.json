@@ -1,0 +1,33 @@
+{
+  "id": "2026-03-01-navinote-blind-navigation-preprint",
+  "date": "2026-03-01",
+  "added": "2026-12-22",
+  "title": "AI voice guide helped more blind users reach destinations than an existing app: NaviNote",
+  "project": "navinote",
+  "category": "accessibility",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Navigation success 14 of 16 versus 6 of 16",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at the University of Wisconsin-Madison, University College London and Niantic Spatial, whose positioning system it uses.",
+  "in_short": "Blind and low-vision volunteers in a London square navigated with an AI voice guide that pinpoints where they stand and reads notes left there. More than twice as many reached their goal as with an existing describer app.",
+  "impact": "The evaluation had 18 blind and low-vision participants. Of 16 who completed the navigation task, 14 succeeded with NaviNote, against 6 of 16 with TapTapSee (p = 0.003). Participants recalled more landmarks and rated NaviNote easier and less frustrating. The system answered 501 of 605 questions correctly (82.8%), with an average response time of 10.8 seconds (arXiv preprint).",
+  "caveats": "A small study in one public square in London, with sessions of about 2.5 hours, co-written by the company behind the positioning system. The baseline was a single existing app, TapTapSee. Dated to the 1st of the month: the arXiv number shows March 2026 but no exact date was found.",
+  "in_detail": "NaviNote combines Niantic's Visual Positioning System, for sub-meter location, with a GPT-4o orchestrator, GPT-4o mini agents and Whisper speech recognition. Users can record spoken notes tied to places; all 18 participants did so. A formative study with 24 blind and low-vision people shaped the design, and the within-subjects comparison also found lower mental demand.",
+  "sources": [
+    {
+      "title": "NaviNote: enabling in-situ spatial annotation authoring to support exploration and navigation for blind and low vision people (arXiv 2603.08837)",
+      "url": "https://arxiv.org/html/2603.08837v1",
+      "kind": "primary"
+    }
+  ]
+}

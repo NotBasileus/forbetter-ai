@@ -1,0 +1,37 @@
+{
+  "id": "2025-04-17-norway-ais-fishing-activity-classifier",
+  "date": "2025-04-17",
+  "added": "2026-12-22",
+  "title": "Model read fishing from ship-tracking data better than status tags: Norway study",
+  "project": "norway-ais-fishing-activity-model",
+  "category": "nature",
+  "regions": [
+    "Norway"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "significance_reason": "93% against 60% for a status-tag model, not a routine tool",
+  "who": "Klaus Johannsen, Xue-Cheng Tai, Gro Fonnes and Junyong You, using catch reports from the Norwegian Directorate of Fisheries, in a bioRxiv preprint.",
+  "in_short": "Fishing boats' tracking signals carry a status flag that often says little about what they are doing. On past Norwegian data, a model trained on official catch reports picked out fishing far more reliably than one trained on those flags.",
+  "impact": "On the bioRxiv preprint, random forest and deep convolutional network models judged whether a vessel was fishing from one hour of tracking data. Accuracy was about 92% to 93.7%, depending on features and method. A classifier trained on the vessels' own AIS navigational status tags reached 60.25% on the same benchmark data. The data covered Norwegian vessels 15 metres or longer from January 2022 to November 2023.",
+  "caveats": "The authors' own preprint on past data from one country; the pages opened do not give the authors' institutions. The comparison is with a model trained on status tags, not with how inspectors or existing monitoring tools flag fishing. It is rated minor for that reason. The full text attributes its top 93.71% figure inconsistently between the two model types. Use in enforcement was not tested.",
+  "in_detail": "Labels came from catch reports supplied by the Norwegian Directorate of Fisheries, matched to AIS position data. That gave about 30 million data points in 2.5 million one-hour time series, drawn into 100 balanced bootstrap sets. A random forest using mean speed alone reached 91.98%, and adding distance to shore raised it to 92.88%. The aim is to support monitoring of illegal, unreported and unregulated fishing.",
+  "sources": [
+    {
+      "title": "Learning and predicting fishing activities from AIS data (bioRxiv preprint, via Sciety)",
+      "url": "https://sciety.org/articles/activity/10.1101/2025.04.11.648363",
+      "kind": "primary"
+    },
+    {
+      "title": "Learning and predicting fishing activities from AIS data (bioRxiv full text)",
+      "url": "https://www.biorxiv.org/content/10.1101/2025.04.11.648363.full.pdf",
+      "kind": "primary"
+    }
+  ]
+}

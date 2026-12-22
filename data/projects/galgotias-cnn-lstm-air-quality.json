@@ -1,0 +1,6 @@
+{
+  "id": "galgotias-cnn-lstm-air-quality",
+  "name": "CNN-LSTM air quality classifier (Galgotias University)",
+  "description": "A hybrid neural network from Galgotias University and partners that sorts air pollution readings into air quality index categories.",
+  "status": "active"
+}

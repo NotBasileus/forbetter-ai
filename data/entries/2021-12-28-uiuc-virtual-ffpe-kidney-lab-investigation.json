@@ -1,0 +1,38 @@
+{
+  "id": "2021-12-28-uiuc-virtual-ffpe-kidney-lab-investigation",
+  "date": "2021-12-28",
+  "added": "2026-12-22",
+  "title": "AI-converted frozen kidney slides helped pathologists agree more: U. of Illinois",
+  "project": "uiuc-virtual-ffpe-kidney",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "significance_reason": "Accuracy gains under a tenth; agreement rose more",
+  "who": "The University of Illinois Urbana-Champaign with MD Anderson Cancer Center and Indiana University School of Medicine, published in Laboratory Investigation.",
+  "in_short": "Kidney tissue frozen during surgery gives harder-to-read slides, so a model converted them to look like the standard kind. In a test on past cases, pathologists agreed more often and were slightly more accurate with the converted slides.",
+  "impact": "On the Laboratory Investigation paper: five board-certified pathologists each read 35 frozen, 35 converted and 35 standard images of clear cell renal cell carcinoma. Agreement on benign versus cancer (Fleiss' kappa) was 0.52 for frozen, 0.67 for converted and 0.89 for standard slides. For grading it was 0.39, 0.51 and 0.63. Average accuracy rose from 0.6933 to 0.7467 for benign versus cancer and from 0.8667 to 0.9133 for grading.",
+  "caveats": "A small reader study on one cancer type, and converted slides still fell short of standard ones. Accuracy gains are under a tenth, so this is rated minor. An arXiv preprint with the same agreement figures came first, numbered 2108.10550 for August 2021. No page opened gives its exact date, so the result may be earlier. The model was trained on 98 paired samples from 40 patients.",
+  "in_detail": "A generative adversarial model was trained to translate frozen-section images of kidney tissue into the look of formalin-fixed, paraffin-embedded slides. Those slides are clearer but slower to prepare. In the reader study the same pathologists graded frozen, converted and standard images for cancer and tumour grade. Agreement was measured with Fleiss' kappa and accuracy against the reference diagnosis.",
+  "sources": [
+    {
+      "title": "A generative adversarial approach to facilitate archival-quality histopathologic diagnoses from frozen tissue sections (Laboratory Investigation, via PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9050807",
+      "kind": "primary"
+    },
+    {
+      "title": "A generative adversarial approach to facilitate archival-quality histopathologic diagnoses from frozen tissue sections (arXiv preprint)",
+      "url": "https://arxiv.org/pdf/2108.10550",
+      "kind": "primary"
+    }
+  ]
+}

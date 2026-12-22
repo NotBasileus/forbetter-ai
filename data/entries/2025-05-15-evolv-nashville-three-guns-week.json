@@ -1,0 +1,44 @@
+{
+  "id": "2025-05-15-evolv-nashville-three-guns-week",
+  "date": "2025-05-15",
+  "added": "2026-12-22",
+  "title": "AI weapons scanners caught loaded guns at three Nashville high schools in a week: Evolv",
+  "project": "evolv-express",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Count of guns found; nothing to compare it with",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2024-12-12-evolv-rockford-schools-false-alerts",
+  "who": "Metro Nashville Public Schools, which approved Evolv scanners for all its high schools in February 2025; incidents reported by Metro Nashville Police and Fox 17.",
+  "in_short": "Within one week, AI weapons scanners at the entrances of three Nashville high schools flagged students carrying loaded guns. The students were arrested or charged.",
+  "impact": "Fox 17 reported three incidents in one week in which the scanners found loaded guns on students. They were at Antioch High School on 8 May, Maplewood High School on 13 May and Whites Creek High School on 15 May 2025. The students were arrested or charged.",
+  "caveats": "Three incidents, not a detection rate; how many weapons were missed, and how many harmless items were flagged, is not reported. Evolv's marketing claims were the subject of US regulator action in 2024. The same district's separate AI camera system missed a gun in January 2025.",
+  "in_detail": "Antioch High School began piloting Evolv on 29 January 2025. The scanner uses AI to pick out weapons so students need not empty their bags. The district approved the rollout across all its high schools in February 2025. Further finds followed, including a loaded gun at Stratford High School on 6 March 2026.",
+  "sources": [
+    {
+      "title": "Weapons detection system leads to Nashville teen's arrest, third incident in a week (Fox 17)",
+      "url": "https://fox17.com/news/crisis-in-the-classroom/weapons-detections-system-leads-to-nashville-teens-arrest-third-incident-in-a-week",
+      "kind": "independent"
+    },
+    {
+      "title": "Antioch High School pilots new weapons detection system on first day back to school (via Yahoo News)",
+      "url": "https://www.yahoo.com/news/antioch-high-school-pilots-weapons-045429819.html",
+      "kind": "independent"
+    },
+    {
+      "title": "Teen found with loaded gun at high school in Nashville, police say (WSMV)",
+      "url": "https://www.wsmv.com/2026/03/06/teen-found-with-loaded-gun-high-school-nashville-police-say/",
+      "kind": "independent"
+    }
+  ]
+}

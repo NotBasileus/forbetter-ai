@@ -1,0 +1,43 @@
+{
+  "id": "2023-06-01-khalifa-saruq-al-hadid-geosciences",
+  "date": "2023-06-01",
+  "added": "2026-12-22",
+  "title": "Peer review confirms radar and machine learning found known digs: Khalifa University",
+  "project": "khalifa-saruq-al-hadid-radar-ml",
+  "category": "science",
+  "regions": [
+    "United Arab Emirates"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed version of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2021-07-27-khalifa-saruq-al-hadid-sar-ml",
+  "who": "Khalifa University researchers led by Haïfa Ben-Romdhane and Diana Francis.",
+  "in_short": "Work first announced in 2021 has passed peer review. Machine learning on satellite radar images found the main areas already dug at Saruq Al-Hadid in Dubai's desert and flagged new spots to check.",
+  "impact": "In the Geosciences paper, clustering and kernel principal component analysis of ALOS/PALSAR-2 L-band radar retrieved the three main excavation sectors reported in earlier studies. It singled out three new locations for future investigation, plus an eastern zone of possible importance. A neural network that told sand dunes apart from other features reached 0.95 binary accuracy on 24 test images.",
+  "caveats": "Checked only against earlier excavation reports and geological field surveys. The new locations had not been visited, and the authors say site visits are planned. No comparison with other survey methods. Dated to the 1st of the paper's month, June 2023, as no exact day was found.",
+  "in_detail": "The authors processed L-band radar alongside WorldView-3 images for context. The radar can sense objects larger than 1 m buried less than 2 m deep in dry, bare soil. K-means clustering and kernel PCA separated excavated sectors, which showed higher variance values, from dunes and recent buildings. A convolutional network trained on 96 images and tested on 24 handled the dune class.",
+  "sources": [
+    {
+      "title": "Detecting and predicting archaeological sites using remote sensing and machine learning: application to the Saruq Al-Hadid site, Dubai, UAE (Geosciences, DOAJ record)",
+      "url": "https://doaj.org/article/8aa8455db77b4b30812968d4213e834d",
+      "kind": "primary"
+    },
+    {
+      "title": "Detecting and predicting archaeological sites using remote sensing and machine learning (Geosciences, full text via ProQuest)",
+      "url": "https://www.proquest.com/docview/2829803424",
+      "kind": "primary"
+    },
+    {
+      "title": "Detecting and predicting archaeological sites using remote sensing and machine learning (Khalifa University research portal)",
+      "url": "https://khazna.ku.ac.ae/en/publications/detecting-and-predicting-archaeological-sites-using-remote-sensin/",
+      "kind": "primary"
+    }
+  ]
+}

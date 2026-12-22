@@ -1,0 +1,34 @@
+{
+  "id": "2026-04-15-aetherai-colonoscopy-taiwan-rct",
+  "date": "2026-04-15",
+  "added": "2026-12-22",
+  "title": "Colonoscopy AI found more small adenomas, not a clearly higher detection rate: aetherAI",
+  "project": "aetherai-endo-colonoscopy",
+  "category": "health",
+  "regions": [
+    "Taiwan"
+  ],
+  "org_types": [
+    "hospital",
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Adenoma detection 58.5% vs 53.3%, not significantly higher",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "National Taiwan University Hospital and three other tertiary hospitals in Taiwan, testing aetherAI's Endo system.",
+  "in_short": "In a Taiwan trial with doctors who already find many polyps, adding AI found more small precancerous growths per exam. It did not clearly raise the share of patients found to have one, or find more of the most dangerous growths.",
+  "impact": "On the JAMA Network Open paper, 1,356 adults were analysed (675 with AI, 681 standard). The adenoma detection rate was 58.5% with AI and 53.3% without, a difference of 5.2 points (95% CI -0.1 to 10.5). This met the noninferiority margin of -10% but was not significantly superior. Adenomas per colonoscopy were 1.41 against 1.20, mostly diminutive ones. Detection of advanced adenomas and sessile serrated lesions did not differ.",
+  "caveats": "Endoscopists already had high detection rates, so gains may differ elsewhere. A larger gain after a positive stool test (65.3% vs 57.4%) was exploratory. Withdrawal took about 0.8 minutes longer, and the AI arm got more intensive surveillance advice. Cancer outcomes were not measured. Outcome is mixed: more adenomas per exam, but no clear rise in detection rate or advanced lesions. An earlier conference abstract was not checked.",
+  "in_detail": "A multicentre open-label trial ran at four tertiary hospitals from February 2022 to November 2024. It randomized adults aged 40 to 79 one to one to computer-aided detection or standard colonoscopy. The primary hypothesis was noninferiority on adenoma detection rate, with superiority tested only if that was met. aetherAI supplied the system but no funding; the trial is registered as NCT05240625.",
+  "sources": [
+    {
+      "title": "Computer-Assisted Colonoscopy in High-Adenoma Detection Rate Settings in a High-Risk Population: A Randomized Clinical Trial (JAMA Network Open)",
+      "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2847778",
+      "kind": "primary"
+    }
+  ]
+}

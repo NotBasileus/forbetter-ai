@@ -1,0 +1,38 @@
+{
+  "id": "2023-10-11-sturgeon-brain-tumour-surgery-nature",
+  "date": "2023-10-11",
+  "added": "2026-12-22",
+  "title": "Model gave brain tumour types during surgery in 18 of 25 cases: Sturgeon",
+  "project": "sturgeon-cns-tumour-classifier",
+  "category": "health",
+  "regions": [
+    "Netherlands"
+  ],
+  "org_types": [
+    "hospital",
+    "research institute"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "significance_reason": "Accuracy against final diagnosis; standard turnaround not measured here",
+  "who": "UMC Utrecht, the Oncode Institute, the Princess Máxima Center for Pediatric Oncology and Amsterdam UMC, published in Nature.",
+  "in_short": "Surgeons removing brain tumours usually wait days for the tumour's exact molecular type. During real operations, a model reading fast genetic sequencing gave the type in most cases while surgery was under way, with no wrong calls.",
+  "impact": "On the Nature paper, Sturgeon correctly classified 45 of 50 stored central nervous system tumour samples within 40 minutes of starting sequencing. It abstained on the other 5. In 25 operations, turnaround was under 90 minutes. Of these, 18 (72%) were classified correctly and 7 fell below the confidence threshold, with no confident wrong calls. The paper says standard array-based methylation profiling takes several days.",
+  "caveats": "A small feasibility study: 20 children's operations at the Princess Máxima Center and 5 adult ones at Amsterdam UMC, per Physics World. Calls were checked against the final integrated diagnosis. The several-day standard turnaround is a general figure, not measured on these cases, so this is rated minor. Seven of 25 live cases got no call, and effects on surgical decisions or outcomes were not measured.",
+  "in_detail": "Sturgeon is a neural network that classifies central nervous system tumours from sparse DNA methylation data. The data come from a short nanopore sequencing run on tissue taken during surgery. It was first tested on 50 stored samples and then in 25 live operations, scored against the final integrated diagnosis. It abstains when its confidence falls below a set threshold rather than giving a low-confidence answer.",
+  "sources": [
+    {
+      "title": "Ultra-fast deep-learned CNS tumour classification during surgery (Nature, via PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10600004",
+      "kind": "primary"
+    },
+    {
+      "title": "AI tool accelerates tumour classification during brain surgery (Physics World)",
+      "url": "https://physicsworld.com/a/ai-tool-accelerates-tumour-classification-during-brain-surgery",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-07-13-xiangtian-cattle-face-recognition-pilot",
+  "date": "2026-07-13",
+  "added": "2026-12-22",
+  "title": "Cattle face-recognition pilot reports better feed use and less disease: Xiangtian",
+  "project": "xiangtian-cattle-face-recognition",
+  "category": "food-water",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Feed use up a quarter since pilot began; no starting figures",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Shouguang Xiangtian Agricultural Technology, which built the system, with the Mengniu Jialihe ecological ranch in Inner Mongolia and the Dongwang dairy base in Lianyungang, Jiangsu; reported by Xinhua.",
+  "in_short": "Two Chinese cattle farms use cameras with AI that recognise each cow by its face and track its eating and health. In the pilot so far, Xinhua reports that feed goes further and fewer cows fall ill.",
+  "impact": "According to Xinhua, the pilot has covered more than 7,000 cattle, feed utilisation rose 25% and the incidence of disease fell 20%. The article gives no starting figures or period for these changes.",
+  "caveats": "The figures appear in Xinhua's narration with no named source, method, baseline, period or comparison farms. They are treated as the operator's own. Milk yield, farm income and medicine use were not reported. The pilot's start date is not given, and the result may have been reported before this article.",
+  "in_detail": "The system frames each animal's face on camera from a distance and gives it a digital identity. Feeding, health and behaviour data can then be logged per cow and rations set precisely. The same system runs at a ranch in Horinger County, Inner Mongolia, and a dairy base in Lianyungang, Jiangsu. Xinhua reported the results in a feature on AI in Chinese farming; no study design is described.",
+  "sources": [
+    {
+      "title": "AI+ agriculture: how it moves from the cloud to the fields (Xinhua, in Chinese)",
+      "url": "https://www.news.cn/politics/20260713/a0596bdc43c04d188986b958ae127454/c.html",
+      "kind": "independent"
+    }
+  ]
+}

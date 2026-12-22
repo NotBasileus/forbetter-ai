@@ -1,0 +1,42 @@
+{
+  "id": "2025-09-04-dubai-rta-utc-ux-fusion-signals",
+  "date": "2025-09-04",
+  "added": "2026-12-22",
+  "title": "Upgraded AI signal control cut travel times 10-20% in trials, authority says: Dubai RTA",
+  "project": "dubai-rta-utc-ux-fusion",
+  "category": "cities",
+  "regions": [
+    "United Arab Emirates"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Travel times 10-20% better; efficiency gain under threefold",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Dubai's Roads and Transport Authority (RTA).",
+  "in_short": "Dubai's transport authority says the first phase of its AI-driven traffic signal system made trips through upgraded junctions faster. It says overall travel times were a tenth to a fifth shorter.",
+  "impact": "The RTA reports that in operational trials of Phase 1, overall travel times improved by 10% to 20%. It reports intersection flow gains of up to 37% on Jumeirah Street and 29.4% on Al Badaa Street. Gains were 16.9% on Kuwait Street and 16.4% on Omar Bin Al Khattab Street.",
+  "caveats": "Authority-reported figures with no stated baseline, period, metric or method, and no outside check. The street figures are flow gains without a definition, and the Jumeirah figure is a best case. The number of upgraded intersections is not given; about 300 were due to be converted by the third quarter of 2026. Rated on the overall travel-time figure.",
+  "in_detail": "UTC-UX Fusion replaces Dubai's central signal control with software that uses AI and predictive analytics to detect congestion patterns and adjust timings. Changes are tested on a digital twin before field deployment. At launch in February 2025 the authority set a target of 10% to 20% shorter journeys; it says Phase 1 exceeded its initial targets.",
+  "sources": [
+    {
+      "title": "37 percent improvement in intersection flow through the traffic signal system (RTA)",
+      "url": "https://www.rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/37-percent-improvement-in-intersection-flow-through-the-traffic-signal-system",
+      "kind": "primary"
+    },
+    {
+      "title": "RTA traffic signal system upgrade (Dubai Media Office)",
+      "url": "https://mediaoffice.ae/en/news/2025/september/04-09/rta-traffic-signal-system-upgrade",
+      "kind": "primary"
+    },
+    {
+      "title": "Dubai: upgraded central traffic signal control system improves travel time by 16-37% (Khaleej Times)",
+      "url": "https://www.khaleejtimes.com/uae/transport/dubai-upgraded-central-traffic-signal-control-system",
+      "kind": "independent"
+    }
+  ]
+}

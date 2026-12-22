@@ -1,0 +1,42 @@
+{
+  "id": "2026-10-23-vivint-comfort-iq-runtime",
+  "date": "2026-10-23",
+  "added": "2026-12-22",
+  "title": "AI thermostat feature cut heating and cooling runtime an estimated 13%: Vivint Comfort IQ",
+  "project": "vivint-comfort-iq",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Estimated 13% runtime cut against modelled steady-temperature homes",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Vivint, a US smart-home company, citing a study it says Tierra Resource Consultants ran.",
+  "in_short": "Vivint's AI thermostat feature adjusts heating and cooling to whether people are home, away or asleep. By the company's own estimate, it ran systems less than holding a steady temperature would have.",
+  "impact": "Vivint's Comfort IQ page cites a year-long study of about 50,000 customer homes in five US climate zones. It estimated that Comfort IQ reduces HVAC runtime by 13% on average. The baseline is each home's expected operation at its occupants' preferred constant setpoint. Vivint's product page gives 15% for cooling and 11% for heating, and the company compares the 13% with 3% for a programmable thermostat. Vivint labels these as estimated savings.",
+  "caveats": "Vivint's own figures; the study report was not on any page opened, and Techlicious repeats the company's numbers. The 13% is an estimate against a modelled steady-temperature baseline, not what households did before. Vivint says real savings will likely be less. Comfort was not reported in figures. Vivint's launch announcement would not open, so the result may have been public before the date used here.",
+  "in_detail": "Comfort IQ draws on the motion, door and window sensors in a Vivint home. It spends about two weeks learning occupancy and heating and cooling behaviour, and updates its predictions every 24 hours. The savings figure comes from about a year of data from roughly 50,000 customer homes. Each is compared with its expected runtime at a constant preferred setpoint. Techlicious reports the feature became available nationwide through Vivint dealers at the end of September.",
+  "sources": [
+    {
+      "title": "Comfort IQ (Vivint)",
+      "url": "https://www.vivint.com/products/comfort-iq",
+      "kind": "primary"
+    },
+    {
+      "title": "Vivint Element thermostat (Vivint)",
+      "url": "https://www.vivint.com/products/element",
+      "kind": "primary"
+    },
+    {
+      "title": "Vivint Comfort IQ energy savings (Techlicious)",
+      "url": "https://www.techlicious.com/blog/vivint-comfort-iq-energy-savings/",
+      "kind": "independent"
+    }
+  ]
+}

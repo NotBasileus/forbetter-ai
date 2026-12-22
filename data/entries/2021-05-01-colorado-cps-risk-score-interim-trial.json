@@ -1,0 +1,38 @@
+{
+  "id": "2021-05-01-colorado-cps-risk-score-interim-trial",
+  "date": "2021-05-01",
+  "added": "2026-12-22",
+  "title": "Risk score cut repeat reports, not screening choices, in early trial: Colorado county",
+  "project": "colorado-cps-predictive-risk-score",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Repeat referrals after screen-out down 7.2 points from 33.1%",
+  "evidence": "independent",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Marie-Pascale Grimon of Harvard University and Christopher Mills, studying a county child welfare agency's risk score.",
+  "in_short": "Partway through a randomized trial, showing child protection workers an algorithm's risk score did not measurably change which reports they chose to investigate. Families they screened out were reported again less often.",
+  "impact": "Per the interim chapter, showing the score cut later re-referrals of screened-out families by 7.2 percentage points from a base of 33.1%. This was significant only at the 10% level. Its effect on screen-ins at the first referral was small (minus 3.3 points) and not significant. For high-scoring children, the chance of a founded investigation rose 4.7 points, with only 63 founded investigations in the data. The sample was 1,739 children on referrals from 2 November 2020 to 30 March 2021.",
+  "caveats": "Preliminary results, in the authors' words, from about halfway through the trial; final results are in a later entry. Workers recorded seeing the score in about two-thirds of cases where it was shown. Effects on screen-ins cannot be ruled out. Child harm was not yet measured. Re-referrals are a step from child safety; rated the lower of two readings. Dated to the 1st of the dissertation's month, May 2021; it may have become public later.",
+  "in_detail": "Chapter 3 of a Harvard economics dissertation, co-authored with Mills, reports a partway evaluation of a randomized trial. Access to a predictive risk score was assigned by household, across 997 household clusters. Outcomes were screen-in decisions, founded investigations and re-referrals. The county is not named; later versions of the paper place it in Colorado.",
+  "sources": [
+    {
+      "title": "Essays in Labor Economics and Child Welfare, chapter 3: The Effect of Algorithmic Tools on Child Welfare Decision Making, a partway evaluation (Harvard DASH, PDF)",
+      "url": "https://dash.harvard.edu/bitstreams/7ddc7f83-8b04-4ce3-b44a-f8b57806eb2b/download",
+      "kind": "primary"
+    },
+    {
+      "title": "The Effect of an Algorithmic Tool on Child Welfare Decision Making: A Preliminary Evaluation (NeurIPS 2021 workshop)",
+      "url": "https://neurips.cc/virtual/2021/34472",
+      "kind": "primary"
+    }
+  ]
+}

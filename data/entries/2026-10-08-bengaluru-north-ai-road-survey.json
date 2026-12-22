@@ -1,0 +1,37 @@
+{
+  "id": "2026-10-08-bengaluru-north-ai-road-survey",
+  "date": "2026-10-08",
+  "added": "2026-12-22",
+  "title": "AI survey logged 14,393 potholes across North Bengaluru's roads: Bengaluru North",
+  "project": "bengaluru-north-ai-road-survey",
+  "category": "cities",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Coverage count only; no comparison with manual surveys",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Bengaluru North City Corporation.",
+  "in_short": "North Bengaluru's city corporation used AI on dashcam images to check the condition of its whole road network. It rated most roads as good and mapped thousands of potholes for repair planning.",
+  "impact": "The corporation reports surveying 2,493.5 km of roads across seven divisions and 72 wards and finding 14,393 potholes, about 5.8 per km. It rated 82.1% of the length in good to adequate condition: 1,426.8 km good and 607.1 km with minor surface defects.",
+  "caveats": "A count of findings from the corporation's own survey, reported in news coverage. No repairs, costs, detection accuracy or comparison with manual inspection are reported, and no benefit is measured. The survey period and vendor are not stated.",
+  "in_detail": "The survey ran AI over dashcam images to classify road condition and locate potholes by division and ward; Byatarayanapura had the most, at 5,964. The corporation says the results will let it set repair priorities by road condition rather than by complaints.",
+  "sources": [
+    {
+      "title": "AI survey detects over 14,000 potholes on North Bengaluru roads (Swarajya)",
+      "url": "https://swarajyamag.com/news-brief/ai-survey-detects-over-14000-potholes-on-north-bengaluru-roads",
+      "kind": "independent"
+    },
+    {
+      "title": "AI survey finds 82.1 per cent of Bengaluru North roads in good condition (Construction World)",
+      "url": "https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/ai-survey-finds-82.1-per-cent-of-bengaluru-north-roads-in-good-condition/98614",
+      "kind": "independent"
+    }
+  ]
+}

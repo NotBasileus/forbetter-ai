@@ -1,0 +1,43 @@
+{
+  "id": "2025-11-04-see-and-spray-five-million-acres",
+  "date": "2025-11-04",
+  "added": "2026-12-22",
+  "title": "Maker reports nearly 50% herbicide savings over 5 million acres: John Deere See & Spray",
+  "project": "john-deere-see-and-spray",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Scale-up of a result on the site; method not given",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "updates": "2024-09-19-see-and-spray-million-acres",
+  "who": "John Deere and the farmers using its See & Spray sprayers.",
+  "in_short": "John Deere says its AI weed sprayer reached routine use at scale in 2025, with farmers using it far more widely. It says they used about half as much of the herbicides it targets as spraying whole fields.",
+  "impact": "John Deere reports that customers used See & Spray on more than five million acres in the 2025 season. They cut non-residual herbicide use by an average of nearly 50%, saving nearly 31 million gallons of herbicide mix.",
+  "caveats": "Company figures from customers' results, with no method or baseline stated and no outside check. The savings cover non-residual herbicides only, not the whole spray program. A university trial on the site found that the low sensitivity setting let some weeds spread. Deere later reported use on about 6.5 million acres in 2026, a 30% rise, without new savings figures.",
+  "in_detail": "See & Spray uses cameras and AI to spot weeds and spray only where they grow. The 2025 figures are Deere's season-wide aggregate of customer results; crops and regions are not broken down. Red River Farm Network also cites unnamed third-party research on yields, which is left out here.",
+  "sources": [
+    {
+      "title": "See & Spray technology tops 5 million acre milestone in '25 (Red River Farm Network)",
+      "url": "https://www.rrfn.com/2025/11/04/see-spray-technology-tops-5-million-acre-milestone-in-25/",
+      "kind": "independent"
+    },
+    {
+      "title": "John Deere customers use See & Spray technology across five million acres in 2025 (Farms.com)",
+      "url": "https://www.farms.com/news/farm-equipment/john-deere-customers-use-see-spray-technology-across-five-million-acres-in-2025-234561.aspx",
+      "kind": "independent"
+    },
+    {
+      "title": "Top 10 Ag Stories of 2026: No. 10, farmers put AI and autonomy to the test (DTN Progressive Farmer)",
+      "url": "https://www.dtnpf.com/agriculture/web/AG/equipment/article/2026/12/18/farmers-put-ai-autonomy-test-2026",
+      "kind": "independent"
+    }
+  ]
+}

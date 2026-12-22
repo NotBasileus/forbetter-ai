@@ -1,0 +1,38 @@
+{
+  "id": "2026-05-07-yongin-ai-bus-pothole-repairs",
+  "date": "2026-05-07",
+  "added": "2026-12-22",
+  "title": "Bus-camera AI sped pothole repairs as complaints fell 19%, city says: Yongin",
+  "project": "yongin-ai-road-hazard-monitoring",
+  "category": "cities",
+  "regions": [
+    "South Korea"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Repairs in one or two days, not one or two weeks",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Yongin city in Gyeonggi Province, with road-management firm Milliway and telecom company LG U+.",
+  "in_short": "Cameras on Yongin's buses use AI to spot potholes and send their locations straight to repair crews. The city says repairs now start within a day or two instead of up to two weeks, and road complaints and damage claims fell.",
+  "impact": "The city says the system handled 3,208 potholes proactively from April 2025 to February 2026. Road complaints on the national petition platform fell 19%, from 2,260 in 2024 to 1,824 in 2025. Compensation paid for road-defect damage fell 25%, from 880 million won to about 660 million won. An official said complaints once took seven to 14 days to reach the repair stage, against one or two days now. All figures are the city's, in news reports.",
+  "caveats": "City-reported figures in news coverage, with no outside check. One year compared with the year before and no comparison area, so weather, budgets or other repair work could explain part of the fall. The repair-time figures are an official's account, not a measured series. The system was first announced as a 100-bus pilot in November 2024; the results may have been reported a little earlier in Korean.",
+  "in_detail": "Forward-facing cameras on 100 city buses, running since April 2025, detect potholes and fallen objects in video. The system fixes their position with high-precision satellite positioning and passes them to the city's road management system, merging duplicate reports. Later buses on the route confirm each repair. In autumn 2025 the city added 53 village buses and 147 municipal vehicles. The comparison is the city's year-on-year complaint and compensation totals.",
+  "sources": [
+    {
+      "title": "Yongin expands AI road hazard monitoring to 300 vehicles (News1, in Korean)",
+      "url": "https://www.news1.kr/amp/local/gyeonggi/6159364",
+      "kind": "independent"
+    },
+    {
+      "title": "Yongin test-drives AI as pothole-patching partner (Korea JoongAng Daily)",
+      "url": "https://www.koreajoongangdaily.com/korea/yongin-test-drives-ai-as-pothole-patching-partner/12725945",
+      "kind": "independent"
+    }
+  ]
+}

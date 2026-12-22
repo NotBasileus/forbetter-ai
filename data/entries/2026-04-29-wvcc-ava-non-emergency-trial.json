@@ -1,0 +1,32 @@
+{
+  "id": "2026-04-29-wvcc-ava-non-emergency-trial",
+  "date": "2026-04-29",
+  "added": "2026-12-22",
+  "title": "AI assistant handled 60.7% of non-emergency calls in a trial: Willamette Valley 911",
+  "project": "wvcc-ava",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Share of calls handled; no measured change in hold times",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Willamette Valley Communications Center, run by Salem Fire in Oregon, testing an AI call assistant called Ava.",
+  "in_short": "A dispatch center serving the Salem area of Oregon is testing an AI assistant on its non-emergency lines. About a month in, it was handling more of these calls than the center's target.",
+  "impact": "About a month into the test on six non-emergency lines, Ava was handling 60.7% of calls, Salem Fire's assistant chief told OPB. The target was at least 40%. Before the test, non-emergency callers could be on hold for up to 25 minutes. The center takes about 500,000 emergency and non-emergency calls a year.",
+  "caveats": "The operator's own figures, given in a radio interview after about a month. What counts as handled is not defined, and no hold times, transfers or caller views since launch were reported. The vendor is not named.",
+  "in_detail": "The center serves 32 public safety agencies in Marion, Polk and Lincoln counties. The test was set to run until the end of June, and Ava speaks 45 languages.",
+  "sources": [
+    {
+      "title": "Have a non-emergency? Maybe Ava can help (OPB)",
+      "url": "https://www.opb.org/article/2026/04/29/have-a-non-emergency-maybe-ava-can-help/",
+      "kind": "independent"
+    }
+  ]
+}

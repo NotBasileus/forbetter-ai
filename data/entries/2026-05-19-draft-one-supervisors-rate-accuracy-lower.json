@@ -1,0 +1,38 @@
+{
+  "id": "2026-05-19-draft-one-supervisors-rate-accuracy-lower",
+  "date": "2026-05-19",
+  "added": "2026-12-22",
+  "title": "Supervisors judged AI-drafted police reports less accurate: Draft One",
+  "project": "axon-draft-one",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Rated accuracy fell from about 50th to 36th percentile",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "setback",
+  "updates": "2024-09-11-draft-one-manchester-rct-no-time-saved",
+  "who": "Criminologist Ian T. Adams of the University of South Carolina and colleagues, with police supervisors rating reports written with and without Axon's Draft One.",
+  "in_short": "Experienced police supervisors could not tell which reports officers had drafted with AI, but they rated those reports as less accurate. Overall report quality did not improve.",
+  "impact": "92 sergeants and more senior officers, with an average of 22 years approving reports, rated 80 reports, 20 of them drafted with Draft One. They picked out the AI-assisted reports no better than chance. AI-assisted reports were rated less accurate (p = .038). The authors put this as moving a report from about the 50th to the 36th percentile. A composite quality measure showed no reliable gain (ACLU's account of the CrimRxiv preprint).",
+  "caveats": "The preprint could not be opened, so the figures come from the ACLU's account; it is not yet peer reviewed. Accuracy was judged by supervisors, not checked against camera footage. The full author list and where the reports came from were not seen, so independence from the police agency is unconfirmed; rated self-reported, the lower reading. Dated by the ACLU article; the preprint may be a little earlier.",
+  "in_detail": "A blinded rating study: supervisors scored reports on accuracy and other quality measures without knowing which were AI-assisted. It tests whether the supervisor review that agencies rely on catches problems in AI drafts. Adams also led the earlier Manchester randomized trial of the same tool, which found no time saved.",
+  "sources": [
+    {
+      "title": "Studies question value of AI-assisted police reports (ACLU)",
+      "url": "https://www.aclu.org/news/privacy-technology/studies-question-value-of-ai-assisted-police-reports",
+      "kind": "independent"
+    },
+    {
+      "title": "AI is writing police reports, but studies find it doesn't save time (Fast Company, from The Conversation)",
+      "url": "https://fastcompany.com/91650819/ai-police-reports-time-errors-research",
+      "kind": "independent"
+    }
+  ]
+}

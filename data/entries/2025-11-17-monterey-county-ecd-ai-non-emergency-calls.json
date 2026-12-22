@@ -1,0 +1,37 @@
+{
+  "id": "2025-11-17-monterey-county-ecd-ai-non-emergency-calls",
+  "date": "2025-11-17",
+  "added": "2026-12-22",
+  "title": "AI tools cut non-emergency call volume 36% on average: Monterey County 911",
+  "project": "monterey-county-ecd-ai-calls",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Non-emergency call volume down 36% on average",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Monterey County's Emergency Communications Department in California, as reported in a white paper by the National Telecommunications and Information Administration (NTIA).",
+  "in_short": "A California county's 911 center used AI tools to handle routine calls. Its non-emergency call volume fell by about a third, a federal report says.",
+  "impact": "Per the NTIA's November 2025 white paper on AI in 911 operations, AI tools reduced non-emergency call volume by 36% on average. The peak was near 39% in 2024. Spotlight on America, citing the same paper, reported the same 36% average.",
+  "caveats": "The tools, vendor, starting counts and period are not given on the pages opened, and the white paper itself could not be opened. The figures are the county's; the NTIA does not say it checked them. No effect on emergency answer times or callers is reported.",
+  "in_detail": "The white paper reviews AI uses in 911 centers: call triage, transcription, translation and diverting non-emergency calls. The Monterey figure is a fall in non-emergency call volume, a measure of workload rather than of service to callers.",
+  "sources": [
+    {
+      "title": "AI-driven transformation of 9-1-1 operations (NTIA)",
+      "url": "https://www.ntia.gov/other-publication/2025/ai-driven-transformation-9-1-1-operations",
+      "kind": "primary"
+    },
+    {
+      "title": "As 911 centers turn to AI, agencies weigh gains against risks (Spotlight on America, WJLA)",
+      "url": "https://wjla.com/news/spotlight-on-america/as-911-centers-turn-to-ai-agencies-weigh-gains-against-risks-artificial-intelligence-penobscot-county-maine",
+      "kind": "independent"
+    }
+  ]
+}

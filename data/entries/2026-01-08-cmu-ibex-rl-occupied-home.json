@@ -1,0 +1,32 @@
+{
+  "id": "2026-01-08-cmu-ibex-rl-occupied-home",
+  "date": "2026-01-08",
+  "added": "2026-12-22",
+  "title": "AI heat pump control used 22% less energy in an occupied test home: Carnegie Mellon",
+  "project": "cmu-ibex-rl-hvac",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "22% energy saving against the home's existing controller",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Carnegie Mellon University researchers led by Mario Bergés, testing in a home owned by Purdue University.",
+  "in_short": "A heating and cooling controller that learns from experience, guided by physics, used less energy than the existing controller in a lived-in test home. It had earlier run only in simulation.",
+  "impact": "On Carnegie Mellon's article: Ibex-RL delivered about 22% energy savings over the existing controller in an occupied, all-electric testbed home owned by Purdue University. No comfort figures were given.",
+  "caveats": "Reported by the researchers' own university. The article does not give the test length, the season or how the comparison was run. Weather and chance could explain part of it. One home only. Comfort and backup heat use were tracked but not reported in figures. A preprint and a November 2025 conference paper may have carried the result before the article date used here.",
+  "in_detail": "Ibex-RL combines reinforcement learning with physics-based concepts to set room thermostat setpoints. It also decides when to call on backup heat when the heat pump falls short. It moved from simulation into an occupied all-electric testbed house and was compared with that home's existing controller. Further findings were presented at ACM BuildSys 2025.",
+  "sources": [
+    {
+      "title": "Ibex-RL moves from simulation into an occupied home (Carnegie Mellon Scott Institute)",
+      "url": "https://energy.cmu.edu/news/2026/01/08-berges-ibex-rl.html",
+      "kind": "primary"
+    }
+  ]
+}

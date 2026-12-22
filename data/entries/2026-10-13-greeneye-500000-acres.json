@@ -1,0 +1,38 @@
+{
+  "id": "2026-10-13-greeneye-500000-acres",
+  "date": "2026-10-13",
+  "added": "2026-12-22",
+  "title": "Maker reports 81% herbicide savings over 500,000-plus acres: Greeneye Technology",
+  "project": "greeneye-precision-spraying",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Maker's 81% average saving, method not given",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "updates": "2022-08-17-greeneye-unl-herbicide-trial",
+  "who": "Greeneye Technology and the farmers using its spraying system.",
+  "in_short": "Greeneye says farmers used its AI spot-spraying system, earlier tested in a university trial, on over half a million acres in 2026. It says they cut their use of the herbicides it targets.",
+  "impact": "Greeneye reports that its system sprayed more than 500,000 acres in 12 US states in the 2026 season. It reports average non-residual herbicide savings of 81% and an estimated six million gallons of chemical saved. It reports weed detection accuracy over 98%.",
+  "caveats": "Company figures in a press release, with no method, baseline or outside check; the gallons figure is an estimate. The savings cover non-residual herbicides only. Weed control and yields across these acres are not reported. A December 2026 DTN review repeated the acreage.",
+  "in_detail": "The system works in eight crops, including corn, soybeans, cotton, wheat and sorghum. The figures were released as the company opened its North American headquarters in Salina, Kansas. How the savings were calculated is not stated.",
+  "sources": [
+    {
+      "title": "Greeneye Technology establishes North American headquarters in Salina, KS, following record 2026 season (CropLife)",
+      "url": "https://www.croplife.com/?p=111377",
+      "kind": "independent"
+    },
+    {
+      "title": "Top 10 Ag Stories of 2026: No. 10, farmers put AI and autonomy to the test (DTN Progressive Farmer)",
+      "url": "https://www.dtnpf.com/agriculture/web/AG/equipment/article/2026/12/18/farmers-put-ai-autonomy-test-2026",
+      "kind": "independent"
+    }
+  ]
+}

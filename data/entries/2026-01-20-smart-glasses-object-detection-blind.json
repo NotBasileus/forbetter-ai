@@ -1,0 +1,32 @@
+{
+  "id": "2026-01-20-smart-glasses-object-detection-blind",
+  "date": "2026-01-20",
+  "added": "2026-12-22",
+  "title": "Smart glasses AI found objects with 90% precision on campus images: Southampton study",
+  "project": "soton-smart-glasses-blind-assist",
+  "category": "accessibility",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Dataset accuracy only; no comparison with existing aids",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Priyanka Kumari and Ramy Hammady, in work published in Multimedia Systems and held in the University of Southampton's repository.",
+  "in_short": "Researchers built an audio guide on smart glasses that spots objects, judges their distance and reads text aloud for blind people. In tests on campus photos it found most objects correctly; no testing with blind users is reported.",
+  "impact": "On a dataset of 15,951 annotated campus images, object detection reached a precision of 0.90 and recall of 0.83. Distance estimates were off by 0.33 m on average (Multimedia Systems, e-published 20 January 2026).",
+  "caveats": "Dataset tests only; the page opened does not mention testing with blind or visually impaired people. One campus. No comparison with existing aids such as canes or phone apps.",
+  "in_detail": "The pipeline runs on Vuzix Blade 2 glasses, combining real-time object detection, size-based distance estimation and optical character recognition with spoken feedback. It compares three YOLOv8 model sizes for the detector and warns of obstacles within 1 meter.",
+  "sources": [
+    {
+      "title": "Assisting blind people with AI and audio using smart glasses: system design with YOLOv8 variants comparisons (Multimedia Systems; University of Southampton ePrints)",
+      "url": "https://eprints.soton.ac.uk/508253",
+      "kind": "primary"
+    }
+  ]
+}

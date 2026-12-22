@@ -1,0 +1,34 @@
+{
+  "id": "2024-12-12-evolv-rockford-schools-false-alerts",
+  "date": "2024-12-12",
+  "added": "2026-12-22",
+  "title": "School AI scanners found 5 knives amid 85,000 false laptop alerts: Evolv in Rockford",
+  "project": "evolv-express",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Five knives against over 85,000 false alerts; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "updates": "2024-12-06-evolv-nyc-subway-pilot",
+  "who": "Rockford Public Schools in Illinois, which uses Evolv scanners; figures reported by NBC 5 Investigates.",
+  "in_short": "An Illinois school district's AI weapons scanners led to a handful of knives being found over most of a school year. They also flagged students' laptops tens of thousands of times.",
+  "impact": "From August 2023 to April 2024, five knives were recovered. Over the same period the scanners produced more than 85,000 false positive alerts on laptops (NBC 5 Investigates, 12 December 2024).",
+  "caveats": "Figures as reported by NBC 5; who compiled them is not stated, and the station's earlier reporting may have published them first. Whether any weapons got through is not known. How much staff time the laptop alerts took is not measured. Rated mixed, like the New York subway pilot, because some knives were found while false alarms far outnumbered finds.",
+  "in_detail": "The report came as a federal judge in Massachusetts approved the FTC's settlement with Evolv over unsupported claims about its detectors. NBC 5 also cited a 2021 test in Columbus, Ohio. There the scanners missed two micro-compact handguns in two pass-through attempts and detected knives 58% of the time. At least three Illinois districts spent more than $4 million on the scanners.",
+  "sources": [
+    {
+      "title": "Settlement approved for Evolv weapons detector company and FTC (NBC 5 Chicago)",
+      "url": "https://www.nbcchicago.com/investigations/settlement-approved-evolv-weapons-detector-company-ftc/3623124/?amp=1",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,313 +1,173 @@
 [
   {
-    "title": "AI tools have limits when interpreting medical research (medicalxpress, December 2026)",
-    "date": "2026-12-01",
-    "url": "https://medicalxpress.com/news/2026-12-ai-tools-limits-medical.html",
-    "category": "health",
-    "why": "leads.json index 86, tried again 2026-12-21: page failed again and a reworded search found only older studies (Stanford 2025, Peters 2025). Need the underlying December 2026 study; possibly a setback.",
-    "stop": "medicalxpress client error; no primary found",
-    "tries": 2,
-    "last_tried": "2026-12-21"
-  },
-  {
     "title": "Seismologists deep earthquakes (phys.org, 2023-09)",
-    "date": "2023-09",
+    "date": "2023-08-31",
     "url": "https://phys.org/news/2023-09-seismologists-deep-earthquakes.pdf",
     "category": "safety",
-    "why": "Coverage and abstract give no RECAST vs ETAS figure; open the GRL paper (10.1029/2023GL103909) for the forecast-skill figures and online date (UCSC news, Aug 2023).",
+    "why": "Abstract (DOAJ, TUM, NSF PAR), UC news (7 Sep 2023), SCEC page (31 Aug 2023) and NVIDIA blog say only that RECAST fit and forecast better than ETAS on catalogs above about 10,000 events ('slightly better'), with no figure. Open the GRL paper (10.1029/2023GL103909, online 10 Sep 2023) for forecast-skill figures; date by the SCEC page, 2023-08-31. If still no figure, skip as no figure.",
     "stop": "Wiley paper and NSF PAR PDF will not open",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "Teaching AI to recognise possum calls (AUT)",
-    "date": null,
-    "url": "https://www.aut.ac.nz/news/stories/teaching-ai-to-recognise-possum-calls",
-    "category": "nature",
-    "why": "AUT/Conversation article gives no figures (only far fewer false alarms vs hundreds); open Acoustics Australia paper 10.1007/s40857-026-00395-1 for false-alarm and detection figures and its date.",
-    "stop": "Springer paper blocked (client error)",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
     "title": "Project Relate use by people with MND (Richard Cave slides, MND Association)",
     "date": null,
     "url": "https://www.mndassociation.org/media/4332",
     "category": "accessibility",
-    "why": "slides (3 participants; proper-noun meaning loss about 70% to 24% with custom cards) have no date; the likely journal paper (doi 10.1044/2024_JSLHR-24-00097) and UCL repository were blocked by Cloudflare checks, so neither the date nor whether it is the same study could be confirmed",
+    "why": "Slides (3 participants; proper-noun meaning loss 70% to 24% with custom cards) are still undated. The JSLHR paper (10.1044/2024_JSLHR-24-00097, open access) returned a cookie-check page on abstract, full and PDF URLs; find another copy (PMC, UCL Discovery) to confirm it is the same study and its date.",
     "stop": "slides undated; JSLHR paper behind bot check",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "CottonAce Kharif 2021 field report (Wadhwani AI)",
-    "date": null,
-    "url": "https://wadhwaniai.org/cottonace_k21",
-    "category": "food-water",
-    "why": "wadhwaniai.org/cottonace_k21 and its ?p= variants return 404 in the browser and WebFetch budget was exhausted; find an archived or republished Kharif 2021 report with its date, then write a likely mixed follow-up to 2020-10-30-wadhwani-cotton-pest-app",
-    "stop": "report page now 404; no other page carries it",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
     "title": "eRevise scoring fairness study (cited in RAND brief RBA1062-1)",
     "date": "2021",
     "url": "https://www.rand.org/pubs/research_briefs/RBA1062-1.html",
     "category": "education",
-    "why": "AIED 2021 chapter (first online 2021-06-11, doi 10.1007/978-3-030-78292-4_21) abstract finds gender, race and income bias across scoring model types but gives no figures; Springer full text is paywalled and no open version was found. Decide whether a qualitative setback entry is enough, or find figures",
+    "why": "AIED 2021 chapter (first online 2021-06-11; RAND posted 2022-01-12) abstract: feature-based, neural and hybrid scoring models show different gender, race and income biases; no figures on Springer or RAND pages. Find an open copy with figures; the abstract alone is a claim with no figure.",
     "stop": "paper paywalled; no open copy with figures",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
     "title": "Farmers use predictive analytics to optimize irrigation (Dell)",
     "date": null,
     "url": "https://www.dell.com/da-dk/perspectives/farmers-use-predictive-analytics-to-optimize-irrigation-amidst-climate-change/",
     "category": "food-water",
-    "why": "Find another copy of Dell's irrigation story or the farm it describes and check for measured figures",
+    "why": "Find another copy of Dell's irrigation story (author Kayla Voigt) or the farm it describes and check for measured figures; da-dk URL still redirects to the Dell home page.",
     "stop": "page will not open (redirects to Dell home page)",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
     "title": "Squirrel AI adaptive learning randomized studies (SRI)",
     "date": "2020-08-31",
     "url": "https://sri.com/publication/education-learning-pubs/when-adaptive-learning-is-effective-learning-comparison-of-an-adaptive-learning-system-to-teacher-led-instruction",
     "category": "education",
-    "why": "Abstract says Squirrel AI students gained more than with expert teachers but gives no figures; find effect sizes on an open copy. Online date 2020-08-31 per Crossref",
+    "why": "Abstract (Taylor and Francis page, SRI page dated 2020-08-31): two randomized studies with Chinese eighth graders, Squirrel AI gains greater than expert-teacher whole-class and small-group instruction; no figures. Two co-authors are Squirrel AI staff. Find effect sizes on an open copy.",
     "stop": "figures behind a paywall (Interactive Learning Environments)",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
     "title": "Allegheny Family Screening Tool impact evaluation, phase 1 (Goldhaber-Fiebert, Stanford, April 2019)",
     "date": "2019-04-01",
     "url": "https://www.alleghenycounty.us/files/assets/county/v/1/services/dhs/documents/allegheny-family-screening-tool/impact-evaluation-summary-from-16-acdhs-26_predictiverisk_package_050119_final-5.pdf",
     "category": "public-services",
-    "why": "Independent impact evaluation of the tool's first version (accuracy, disparities, workload), linked from the county's AFST page; open the summary or full report and take its exact date. It predates 2020-02-19-allegheny-screening-tool-human-overrides, whose empty updates should then point to it.",
-    "stop": "county PDF fetch refused; search budget exhausted",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "Hospital injury encounters of children identified by the Allegheny Family Screening Tool (JAMA Pediatrics, 2020)",
-    "date": null,
-    "url": "https://jamanetwork.com/journals/jamapediatrics/fullarticle/2769075",
-    "category": "public-services",
-    "why": "Linked from the county's AFST page as a 2020 study of injury hospital visits among children the model flagged; open the abstract for date, design and figures, and check whether its authors built the tool.",
-    "stop": "JAMA Pediatrics fetch refused; search budget exhausted",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "why": "County AFST page dates the Stanford summary and full report April 2019; a county press release dated 2019-05-01 (predictive.cfrc.illinois.edu/pdf/sup_impact_pr.pdf) gives only qualitative findings (better identification, Black-white case-opening gap reduced, no extra workload). Open the summary or full report (...final-5.pdf / ...final-6.pdf, also on analytics.alleghenycounty.us/wp-content/uploads/2019/05/) for figures; date 2019-05-01 unless the report gives an exact earlier day; then set the empty updates of 2020-02-19-allegheny-screening-tool-human-overrides to it.",
+    "stop": "county PDF fetch refused (both hosts)",
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
     "title": "Allegheny County predictive risk modeling tool implementation: process evaluation (Hornby Zeller Associates, January 2018)",
     "date": "2018-01-01",
     "url": "https://www.alleghenycounty.us/files/assets/county/v/1/services/dhs/documents/allegheny-family-screening-tool/allegheny-county-predictive-risk-modeling-tool-implementation-process-evaluation.pdf",
     "category": "public-services",
-    "why": "Outside process evaluation of the tool's rollout; open it and decide whether it reports any measured result (it may be process only, then skip).",
-    "stop": "county PDF fetch refused; search budget exhausted",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "The impact of algorithmic tools on child protection: evidence from a randomized controlled trial (Grimon and Mills, 2022 working paper)",
-    "date": null,
-    "url": "https://analytics.alleghenycounty.us/wp-content/uploads/2024/05/24-ACDHS-04-Predictive-Risk-Algorithms.pdf",
-    "category": "public-services",
-    "why": "The county summaries cite a 2022 working paper of the Colorado county RCT now on the site as 2025-01-14-child-protection-algorithm-field-experiment (hospitalization gap figure 56% there vs 29% in the entry). Find the 2022 version; if it is the same trial, that entry's date may need a dated correction, or the 2022 version needs its own original entry.",
-    "stop": "paper not reachable: search budget exhausted",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "why": "County page dates it January 2018 and describes it as a study of call screeners' experience, practice and policy implications and perceptions; open it and decide whether it reports any measured result (likely process only, then skip).",
+    "stop": "county PDF fetch refused",
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
     "title": "Using ChatGPT to improve plain language summaries of Cochrane oncology reviews: JMIR preprint (posted 17 June 2024)",
     "date": "2024-06-17",
     "url": "https://preprints.jmir.org/preprint/63347",
     "category": "health",
-    "why": "Open the preprint for its figures, write the original 2024-06-17 entry rated as things stood then, and set 2025-03-19-chatgpt-oncology-summaries-jmir-cancer updates to it.",
-    "stop": "JMIR preprint page fetch refused; search budget exhausted",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "why": "Open the preprint for its figures, write the original 2024-06-17 entry rated as things stood then, and set 2025-03-19-chatgpt-oncology-summaries-jmir-cancer updates to it. The published paper's XML confirms submission on 17 June 2024 but mentions no preprint.",
+    "stop": "JMIR preprint page returns an empty maintenance page",
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
     "title": "An Operations-Based Evaluation of Tropical Cyclone Track and Intensity Forecasts from AI Weather Prediction Models (AIES, journal version)",
     "date": null,
     "url": "https://oa.mg/work/10.1175/aies-d-24-0085.1",
     "category": "weather",
-    "why": "Peer-reviewed version (Artificial Intelligence for the Earth Systems, vol. 4 issue 4) of the CIRA evaluation. Find the publication date, then add a confirmation entry with updates set to 2024-07-23-cira-ai-weather-models-cyclone-test; it adds that ECMWF initial conditions improved tracks significantly but not intensity.",
-    "stop": "Journal page (doi.org link) refused by the fetch tool; the record opened shows only the year 2025",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "Artificial intelligence detects new archaeological sites in the Arabian desert: Khalifa University (Artnet)",
-    "date": "2024-09-28",
-    "url": "https://news.artnet.com/art-world/ai-detects-archaeology-site-in-desert-2543707",
-    "category": "science",
-    "why": "Artnet gives no measured result. Open the Geosciences paper on machine-learning site detection at Saruq Al-Hadid for accuracy figures and its first public date.",
-    "stop": "Paper page (ResearchGate) refused by fetch tool",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "why": "Peer-reviewed version (AIES vol. 4 issue 4, 2025) of the CIRA evaluation. Find the exact publication date, then add a confirmation entry with updates set to 2024-07-23-cira-ai-weather-models-cyclone-test; it adds that ECMWF initial conditions improved tracks significantly but not intensity. arXiv shows v1 only (8 Sep 2024) with no journal reference.",
+    "stop": "journal page not surfaced or refused; records show only the year 2025",
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
     "title": "Breakthrough AI model reveals lost Borobudur relief from 134-year-old photo: Ritsumeikan (Artnet)",
     "date": "2024-11-11",
-    "url": "https://news.artnet.com/art-world/ai-3d-model-from-photo-2567890",
+    "url": "https://en.ritsumei.ac.jp/news/detail/?id=996",
     "category": "science",
-    "why": "Artnet gives no figures, only praise. Open the Ritsumeikan release (en.ritsumei.ac.jp/news/detail/?id=996) or the paper for any measured accuracy of the 3D reconstruction, and its date.",
-    "stop": "Ritsumeikan release refused by fetch tool",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "AI helped locate one of the oldest cooking fires: Weizmann Institute, Evron Quarry (Artnet)",
-    "date": "2022-06-16",
-    "url": "https://news.artnet.com/art-world/ai-technology-ancient-sites-fire-2131042",
-    "category": "science",
-    "why": "Artnet says the AI analysed 26 flint tools but gives no count of heated tools. Open the study or Science's coverage for what the AI found and the first public date.",
-    "stop": "Science magazine article refused by fetch tool; paper not linked",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "TriMet bus riders save time in Southwest Portland thanks to transit signal priority (TriMet, LYT)",
-    "date": "2024-08-01",
-    "url": "https://news.trimet.org/2024/08/trimet-bus-riders-save-time-in-southwest-portland-thanks-to-transit-signal-priority/",
-    "category": "cities",
-    "why": "Open TriMet's August 2024 release on Capitol Highway signal priority: check whether it names AI and gives measured time savings, and its exact date. GovTech has only LYT's CEO claiming 80% shorter red-light waits, 60% of it from signal retiming alone.",
-    "stop": "TriMet release refused by fetch tool",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "why": "Ritsumeikan release and EurekAlert (both 31 Oct 2024) give no accuracy figure for the new multi-task network; the 95% figure is the team's earlier method. Open the ACM MM '24 paper (doi 10.1145/3664647.3681612, online 28 Oct 2024) for measured accuracy against earlier methods; if none, skip as no measured result.",
+    "stop": "shared search budget used up",
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
     "title": "The Impact of Student-AI Collaborative Feedback Generation on Learning Outcomes (Singh, Brooks, Wang; OpenReview, via Stanford SCALE)",
     "date": "2023-12-01",
     "url": "https://scale.stanford.edu/publications/impact-student-ai-collaborative-feedback-generation-learning-outcomes",
     "category": "education",
-    "why": "The SCALE listing (dated December 2023, no day) says only that revising GPT-4 hints after writing their own gave better learning than on-demand AI hints, with no figures. Open the OpenReview paper for the learning-outcome measures and figures; same team and course as project umich-student-ai-hint-writing, so set updates to 2023-11-20-umich-student-ai-hint-writing-trial.",
+    "why": "The SCALE listing and repository page (December 2023, no day) say only that revising GPT-4 hints after writing their own gave better learning than on-demand AI hints, in a three-arm randomized experiment in an online graduate data science course, with no figures. Open the OpenReview paper for the learning-outcome measures and figures; same team and course as project umich-student-ai-hint-writing, so set updates to 2023-11-20-umich-student-ai-hint-writing-trial.",
     "stop": "fetch refused the OpenReview paper page (openreview.net/forum?id=IQZ2dcsVq0)",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
     "title": "Tutor Kai paper in IEEE EDUCON 2024 proceedings (DOI 10.1109/EDUCON60312.2024.10578838)",
     "date": null,
     "url": "https://arxiv.org/abs/2403.09744",
     "category": "education",
-    "why": "The arXiv page lists an IEEE EDUCON 2024 DOI. Confirm the peer-reviewed publication date and whether figures changed, then add a peer-review status-change entry with updates set to 2024-03-13-tutor-kai-gpt4-programming-feedback.",
-    "stop": "shared search budget used up, so the IEEE page could not be surfaced or opened",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "why": "The arXiv page (only v1, 2024-03-13) lists the IEEE EDUCON 2024 DOI. Confirm the peer-reviewed publication date and whether figures changed, then add a peer-review status-change entry with updates set to 2024-03-13-tutor-kai-gpt4-programming-feedback.",
+    "stop": "IEEE page (doi.org/10.1109/EDUCON60312.2024.10578838) refused by fetch tool; search surfaced no other copy",
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
     "title": "Speech clocks decode dementia phenotypes, social exposome, and biological aging (Trinity College Dublin, Science Advances)",
-    "date": "2026-12-18",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+    "date": "2026-09-30",
+    "url": "https://www.tcd.ie/news_events/articles/2026/voice-may-reveal-how-well-you-are-aging/",
     "category": "health",
-    "why": "New. ML speech clock on 2,928 Spanish speakers in five Latin American countries; release gives only directions of association, no figures. Paper is vol 12 issue 40, so likely early October 2026: need its date and figures.",
-    "stop": "Science Advances paper (doi 10.1126/sciadv.aef9864) refused",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "why": "Date confirmed: online 2026-09-30 (TCD release, Live Science, Neuroscience News; NIH says issue of 2026-10-02, vol 12 no 40). ML speech clock on 2,928 Spanish speakers in Argentina, Chile, Colombia, Mexico and Peru; abstract and all coverage give only directions (gaps smallest in healthy, largest in frontotemporal dementia; similar to brain and DNA clocks). Need the paper's figures (age-prediction error, gap sizes) to write it.",
+    "stop": "Science Advances paper (doi 10.1126/sciadv.aef9864) refused; no opened page gives figures",
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
-    "title": "Sturgeon AI classifies brain tumours during surgery (Nature, 11 Oct 2023; Becker's)",
-    "date": "2023-10-11",
-    "url": "https://www.beckershospitalreview.com/?p=231896",
-    "category": "health",
-    "why": "New, past result. Becker's: 45 of 50 frozen samples diagnosed accurately in about 40 minutes; 18 of 25 in live surgeries. Need the institutions, any earlier preprint and the comparison with standard pathology.",
-    "stop": "Nature paper refused; Becker's names no institutions",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "Deep learning turns frozen sections into FFPE-style images for faster surgical diagnosis (Brigham and Women's, Nature Biomedical Engineering)",
+    "title": "AI-FFPE peer-reviewed in Nature Biomedical Engineering with pathologist reader study (Brigham and Women's)",
     "date": "2022-12-23",
     "url": "https://www.eurekalert.org/news-releases/975186",
     "category": "health",
-    "why": "New, past result (doi 10.1038/s41551-022-00952-9). Reader study says AI images improved pathologists' accuracy on glioma and lung cancer subtyping, but no page opened gives numbers. Also covered by News-Medical and CLP Magazine; Brigham release id=4325 redirects.",
-    "stop": "Nature BME paper not reachable; releases give no figures",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "why": "Preprint now on site as 2021-07-25-ai-ffpe-frozen-section-preprint. Open the Nature BME paper (doi 10.1038/s41551-022-00952-9) for the pathologist reader-study figures (glioma and lung subtyping, frozen vs AI-FFPE) and the online date; then add the peer-review status-change entry with updates set to the preprint entry. News-Medical coverage is dated 2022-12-23.",
+    "stop": "Nature BME paper refused by fetch tool; EurekAlert and News-Medical give no figures",
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
-    "title": "An end-to-end multifunctional AI platform for intraoperative diagnosis (PubMed 40685437)",
-    "date": "2025",
+    "title": "GAS: an end-to-end multifunctional AI platform for intraoperative diagnosis (Sun Yat-sen University Cancer Center, npj Digital Medicine)",
+    "date": "2025-07-20",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40685437/",
     "category": "health",
-    "why": "New, unopened. Need journal, date, institutions and results; check it is not CRISP (on site).",
-    "stop": "PubMed page returned no content",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "TrialTranslator: machine learning trial emulations show high-risk real-world cancer patients benefit less (Emory Winship and Penn, Nature Medicine)",
-    "date": "2025-01-03",
-    "url": "https://winshipcancer.emory.edu/newsroom/articles/2025/new-ai-platform-identifies-which-patients-are-likely-to-benefit-most-from-a-clinical-trial.php",
-    "category": "health",
-    "why": "New, past result. Release: 11 landmark trials emulated on Flatiron Health records; low and medium-risk groups matched trial results, high-risk groups had significantly lower survival and benefit; no figures. Need numbers and the paper's date.",
-    "stop": "nature.com paper (s41591-024-03352-5) refused",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "MG Ship AI route optimisation: 15-20% lower fuel use from company adoption data (Tom's Hardware Italy, in Italian)",
-    "date": "2026-09-08",
-    "url": "https://www.tomshw.it/business/navi-e-aerei-ora-cambiano-rotta-perche-lo-dice-un-algoritmo-e-ci-guadagna-anche-lambiente",
-    "category": "climate",
-    "why": "Open the AI News article on MG Ship (artificialintelligence-news.com/news/mg-ship-ai-route-optimisation-logistics-returns-accelerate), linked from the Tom's Hardware Italy piece; confirm the company, country, first date and what the 15-20% fuel cut is measured against; write or skip",
-    "stop": "source page refused (permission not answered)",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "Wallenius Wilhelmsen AI voyage optimisation trial: 7% fuel saving (welcome.ai summary of Sustainable Brands)",
-    "date": "2026-12-02",
-    "url": "https://welcome.ai/content/ai-shipping-trials-show-fuel-savings-need-emissions-and-reliability-checks",
-    "category": "climate",
-    "why": "welcome.ai copy looks machine-written so cannot be a source; open the Sustainable Brands article (sustainablebrands.com/read/when-ai-makes-trade-faster-what-should-it-optimise) or Wallenius Wilhelmsen's Q3 2022 presentation; confirm the 7% trial saving, its date and baseline; write or skip",
-    "stop": "source page refused (permission not answered)",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "why": "npj Digital Medicine (doi 10.1038/s41746-025-01808-7), online 2025-07-20 per OpenAlex (DOAJ lists 2025-07-01). Sun Yat-sen University Cancer Center with six other Guangdong hospitals; Generation, Assessment and Support modules built on 6,700+ slides; a prospective study (ChiCTR2300076555) says the Support module significantly raised pathologists' diagnostic confidence. Not CRISP. Need the paper's figures to write it.",
+    "stop": "npj Digital Medicine paper refused by fetch tool; abstract (OpenAlex, DOAJ) gives no figures",
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
     "title": "Hybrid deep-learning air quality forecasts for Delhi, Los Angeles and Beijing cut errors by as much as 30% (Environment+Energy Leader, Scientific Reports)",
     "date": "2026-01-11",
     "url": "https://www.environmentenergyleader.com/articles/2580-air-quality-forecasting-is-getting-more-precisebut-gaps-remain",
     "category": "climate",
-    "why": "Open the Scientific Reports paper (nature.com/articles/s41598-025-32466-0) for authors, institutions, publication date and the typical (not best-case) error cut against named baselines; coverage gives only an 'as much as 30%' best case; write or skip",
+    "why": "Open the Scientific Reports paper (nature.com/articles/s41598-025-32466-0, linked from the article) for authors, institutions, publication date and the typical (not best-case) error cut against named baselines; coverage gives only an 'as much as 30%' best case and correlations above 0.9. Not the Gurugram CNN-LSTM paper (entered separately tonight).",
     "stop": "journal page refused (permission not answered)",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
-    "title": "Learning and predicting fishing activities from AIS data (bioRxiv)",
-    "date": "2025-04-11",
-    "url": "https://www.biorxiv.org/content/10.1101/2025.04.11.648363.full.pdf",
-    "category": "nature",
-    "why": "Open the bioRxiv abstract page for title, authors and posting date; PDF gives RF 91.98% and DCNN 93.71% accuracy vs 60.25% for AIS status tags. Likely early/minor/self-reported entry.",
-    "stop": "abstract page blocked; PDF text lacks title, authors and date",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "An accurate, efficient and accessible AI-powered solution for wildlife re-identification (GIRAFFE, Scientific Reports)",
-    "date": null,
-    "url": "https://doi.org/10.1038/s41598-026-54115-w",
-    "category": "nature",
-    "why": "Open the paper for its date and any measured re-identification accuracy or time figures; roundup gave none.",
-    "stop": "paper page blocked (permission not granted)",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "Acoustic individual identification in a species of field cricket using deep learning (JASA)",
-    "date": null,
+    "title": "Field cricket acoustic identification published in JASA (doi 10.1121/10.0044100)",
+    "date": "2026-06-01",
     "url": "https://doi.org/10.1121/10.0044100",
-    "category": "science",
-    "why": "Open the paper for its date and identification accuracy; decide if it qualifies (likely early/minor lab result).",
+    "category": "nature",
+    "why": "Preprint now on site as 2025-05-28-field-cricket-acoustic-id-preprint. Sciety lists the JASA version as vol 159 issue 6, dated 2026-06-01. Open the JASA paper for its online date and published figures (Sciety's abstract figures differ from the v1 full text, e.g. 65.1% vs 63.2% across nights); add a peer-review status-change entry with updates set to the preprint entry.",
     "stop": "paper page blocked (permission not granted)",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
     "title": "Enhancing wildlife monitoring: AI approach for giant panda behavior detection (Animals, MDPI)",
@@ -316,147 +176,477 @@
     "category": "nature",
     "why": "Open the paper for date, setting (wild or captive) and accuracy figures; likely early/minor lab result.",
     "stop": "MDPI page blocked (permission not granted)",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
     "title": "EarthRanger ten-year impact report",
     "date": null,
     "url": "https://www.earthranger.com/news/ten-years-of-impact",
     "category": "nature",
-    "why": "Open the report and check for measured results attributed to AI (alerts, poaching or conflict outcomes).",
+    "why": "Open the report and check for measured results attributed to AI (alerts, poaching or conflict outcomes). Space for Giants' 'Ten Years of EarthRanger' piece names no AI and has no results.",
     "stop": "page blocked (permission not granted)",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
     "title": "Precision fish farming in land-based RAS: IntelliRAS white paper (Norwegian Veterinary Institute report 12/2026)",
     "date": null,
     "url": "https://www.vetinst.no/rapporter-og-publikasjoner/rapporter/2026/precision-fish-farming-i-ras/_/attachment/inline/e7b60cd9-e88b-4d63-a52d-f3cb1ff8262e:68c3d02a0d878b1857b4e9bcc9298a12161f88be/2026_12_IntelliRAS%20White%20paper%20KOMPLETT.pdf",
     "category": "food-water",
-    "why": "Find the publication date on the vetinst.no report page, then write an early/minor/self-reported/none entry: fish detection F1 0.85 (farm 1), dead fish F1 0.80, injured fish F1 0.71, hydrophone feeding-intensity accuracy 75% on commercial farm data.",
+    "why": "Find the publication date on the vetinst.no report page, then write an early/minor/self-reported/none entry: fish head detection F1 0.85 (farm 1; a second 0.77 figure has an unclear farm label), dead fish F1 0.80, injured fish F1 0.71, hydrophone feeding-intensity accuracy 75% on commercial farm data. If no page gives at least a month and year, skip as 'no dated source'.",
     "stop": "report landing page with publication date blocked; PDF gives only the year 2026",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
     "title": "AI saves up to 15.7% of irrigation water (gov.uz, in Russian)",
     "date": null,
     "url": "https://gov.uz/ru/suvobekt/news/view/214335",
     "category": "food-water",
-    "why": "Open the page, translate, and check what was measured, where and when; the headline figure is an 'up to' best case.",
-    "stop": "page failed with a server error on two tries",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "why": "Open the page, translate, and check what was measured, where and when; the headline figure is an 'up to' best case. Not the CyberDrop Surkhandarya pilot (Kursiv, 2026-11-25), which names no AI and was skipped.",
+    "stop": "page will not open (server error 2026-12-21; permission not answered 2026-12-22)",
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
     "title": "ACM published version of 'We do use it, but not how hearing people think' (DHH use of LLM tools)",
     "date": null,
     "url": "https://par.nsf.gov/biblio/10635776-we-do-use-how-hearing-people-think-how-deaf-hard-hearing-community-uses-large-language-model-tools",
     "category": "accessibility",
-    "why": "Confirm the ACM venue and publication date (NSF says public from 2026-04-25 after embargo, so likely April 2025), then add the peer-review status-change entry with updates set to 2024-10-01-deaf-users-text-ai-survey.",
+    "why": "Confirm the ACM venue and publication date (NSF record: publisher ACM, pages 1-9, public access from 2026-04-25, no date), then add the peer-review status-change entry with updates set to 2024-10-01-deaf-users-text-ai-survey. arXiv v3 (2025-01-22) reports grouped shares that differ from the v2 figures used in that entry; compare the ACM figures.",
     "stop": "ACM DL will not open; NSF record shows no date or venue",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "R-SPEAK preprint (JMIR Preprints, first published 13 February 2026)",
-    "date": "2026-02-13",
-    "url": "https://preprints.jmir.org/preprint/93518",
-    "category": "accessibility",
-    "why": "Open the preprint, compare its figures with the JMIR paper, write the 2026-02-13 preprint entry (self-reported, early) and set updates on 2026-10-08-r-speak-aphasia-app-jmir to it.",
-    "stop": "preprint page refused (permission request timed out)",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "The end of the curl bug bounty: flood of AI-written reports (Daniel Stenberg)",
-    "date": "2026-01-26",
-    "url": "https://daniel.haxx.se/blog/2026/01/26/the-end-of-the-curl-bug-bounty/",
-    "category": "safety",
-    "why": "Open Stenberg's posts (2026-01-26 and 2025-07-14 'Death by a thousand slops'); decide whether AI-written bug reports ending curl's bounty (about 20% junk, 5% genuine per AISLE's relay) is a setback entry and under what project.",
-    "stop": "Stenberg's blog refused (fetch permission); only AISLE's account opened",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "Cohere Transcribe 2 and Transcribe 2 Nano open speech-to-text models",
-    "date": "2026-12-20",
-    "url": "https://cohere.com/blog/transcribe-2",
-    "category": "accessibility",
-    "why": "Check whether Cohere describes a benefit in a category (captions, under-served languages) with measured results; if not, skip as a general model release.",
-    "stop": "Cohere blog and Hugging Face pages refused (fetch permission)",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "Baptist Memorial doubles lung nodule detection with AI (digest pointer; December 2025)",
-    "date": "2025-12-20",
-    "url": "https://completeaitraining.com/news/baptist-memorial-doubles-lung-nodule-detection-cuts-high/",
-    "category": "health",
-    "why": "Find the hospital's or vendor's report (doubled nodule detection, 625 cancers, $3.44M margin over 12 months, per the digest); check date, AI tool and whether it is on site.",
-    "stop": "Search cap reached; underlying source not surfaced, so fetch refuses it (digest is machine-written)",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
     "title": "Real-time AI colonoscopy finds more polyps and lowers colorectal cancer risk (digest pointer; December 2025)",
-    "date": "2025-12-20",
+    "date": null,
     "url": "https://completeaitraining.com/news/real-time-ai-colonoscopy-finds-more-polyps-and-lowers/",
     "category": "health",
-    "why": "Identify the underlying study and check whether it is already on site among the colonoscopy entries.",
-    "stop": "Search cap reached; underlying source not surfaced, so fetch refuses it (digest is machine-written)",
-    "tries": 1,
-    "last_tried": "2026-12-21"
+    "why": "Open the likely source, 'Real-Time Artificial Intelligence Versus Standard Colonoscopy in the Early Detection of Colorectal Cancer: A Systematic Review and Meta-Analysis' (PMC12524564), confirm it is what the digest describes, and decide; a meta-analysis pooling earlier trials was skipped on 2026-12-21 (Annals of Internal Medicine, via EurekAlert). The JAMA Network Open Taiwan trial found on the way is now an entry.",
+    "stop": "likely source page (PMC12524564) refused; digest is machine-written",
+    "tries": 2,
+    "last_tried": "2026-12-22"
   },
   {
-    "title": "Detroit's AI assistant Emily: early tests show quicker intake (digest pointer; December 2025)",
-    "date": "2025-12-21",
-    "url": "https://completeaitraining.com/newsletter/daily-ai-for-work-pulse-21st-of-december.md",
-    "category": "public-services",
-    "why": "Find the City of Detroit source and check for measured figures; digest gives none.",
-    "stop": "Search cap reached; underlying source not surfaced, so fetch refuses it (digest is machine-written)",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "A11yShape: AI tool for blind and low-vision 3D modelers (digest pointer; December 2025)",
-    "date": "2025-12-21",
-    "url": "https://completeaitraining.com/newsletter/daily-ai-for-work-pulse-21st-of-december.md",
-    "category": "accessibility",
-    "why": "Find the research paper and check for a user study with figures.",
-    "stop": "Search cap reached; underlying source not surfaced, so fetch refuses it (digest is machine-written)",
-    "tries": 1,
-    "last_tried": "2026-12-21"
-  },
-  {
-    "title": "UVic researchers use AI to decode fish sounds from hydrophones (digest pointer; December 2025)",
-    "date": "2025-12-21",
-    "url": "https://completeaitraining.com/newsletter/daily-ai-for-work-pulse-21st-of-december.md",
+    "title": "Peer-reviewed version of the red panda LabGym study (Animals 2026, 16(8), 1165)",
+    "date": null,
+    "url": "https://www.mdpi.com/2076-2615/16/8/1165",
     "category": "nature",
-    "why": "Find the University of Victoria source and check for measured labelling accuracy or speed.",
-    "stop": "Search cap reached; underlying source not surfaced, so fetch refuses it (digest is machine-written)",
+    "why": "Open the Animals paper for its publication date and figures, then add the peer-review status-change entry with updates set to 2026-03-02-red-panda-zoo-labgym-preprint; give new figures if they differ from the preprint.",
+    "stop": "MDPI page blocked (permission not answered)",
     "tries": 1,
-    "last_tried": "2026-12-21"
+    "last_tried": "2026-12-22"
   },
   {
-    "title": "Servidores públicos de Medellín crean soluciones innovadoras con IA (Alcaldía de Medellín, in Spanish)",
+    "title": "ACM published version of A11yShape (DOI 10.1145/3663547.3746362)",
     "date": null,
-    "url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/servidores-publicos-de-medellin-crean-soluciones-innovadoras-con-inteligencia-artificial/",
+    "url": "https://doi.org/10.1145/3663547.3746362",
+    "category": "accessibility",
+    "why": "Confirm the venue (likely ASSETS 2025) and publication date, then add the peer-review status-change entry with updates set to 2025-08-05-a11yshape-blind-3d-modeling-preprint.",
+    "stop": "ACM page via DOI refused (permission not answered)",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "GPT-Ada helps physicists make progress on decades-old problems (OpenAI; De Luca, Silverstein and Torroba cosmology preprint arXiv 2612.30255; Craig chiral lattice Hamiltonian preprint)",
+    "date": "2026-12-21",
+    "url": "https://ai-tldr.dev/releases/openai-gpt-ada-physics/",
+    "category": "science",
+    "why": "Open OpenAI's post (openai.com/index/gpt-ada-physics) and the preprints; if they give a concrete result, write an entry, with the Craig paper updating 2026-11-15-openai-lattice-standard-model-claim. Only machine-written coverage (ai-tldr) has been read.",
+    "stop": "OpenAI post and arXiv pages not surfaced by search, so fetch refused; shared search budget used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "One AI dreams up next-generation quantum materials, while another screens them (phys.org)",
+    "date": "2026-12",
+    "url": "https://phys.org/news/2026-12-ai-generation-quantum-materials-screens.html",
+    "category": "science",
+    "why": "Find the institution's release or paper, check for figures with a baseline and any lab confirmation, then write or skip.",
+    "stop": "phys.org client error; one search found no other source",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "CrysVCD valence-constrained crystal generator (MIT, Nature Computational Science, 26 Aug 2026)",
+    "date": "2026-08-26",
+    "url": "https://news.mit.edu/2026/ai-helps-design-new-materials-that-work-in-real-world-0826",
+    "category": "science",
+    "why": "Check for an earlier arXiv preprint and date by it; then write (computational only: 68% mechanical stability and 85% metastability when fine-tuned; about 5 vs 1,000 diffusion steps; no lab synthesis).",
+    "stop": "shared search budget used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "SCIGEN structural constraints for generative materials design (MIT, Nature Materials, 22 Sep 2025)",
+    "date": "2025-09-22",
+    "url": "https://news.mit.edu/2025/new-tool-makes-generative-ai-models-likely-create-breakthrough-materials-0922",
+    "category": "science",
+    "why": "Check for an earlier arXiv preprint (and whether it already had the synthesis results) and date by first appearance; then write (10 million candidates, about 1 million passed stability screen, 41% of 26,000 simulated showed magnetism, TiPdBi and TiPbSb synthesized).",
+    "stop": "shared search budget used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "MIT Senseable City Lab: camera AI and phone data estimate Manhattan traffic emissions block by block (Nature Sustainability; Research Square preprint)",
+    "date": "2025-07-25",
+    "url": "https://news.mit.edu/index%2Ephp/2026/mit-researchers-measure-traffic-emissions-block-real-time-0402",
+    "category": "climate",
+    "why": "Preprint posted 2025-07-25 (Research Square 10.21203/rs.3.rs-7030366/v1, per Sciety); journal version Nature Sustainability 2026-04-02 (10.1038/s41893-026-01797-9). MIT News gives the AI's own figure: vehicles classified correctly 93% of the time from 331 camera feeds. Confirm whether the preprint carried it, then write the preprint entry (self-reported) and the peer-reviewed entry with updates. The 16-22% emissions fall is congestion pricing's effect, not the AI's.",
+    "stop": "Nature paper page blocked (permission not answered); preprint abstract not shown; shared search budget used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Brittany Ferries achieves up to 6% fuel savings with digital twin routing (Ship & Bunker)",
+    "date": null,
+    "url": "https://shipandbunker.com/news/world/357565-brittany-ferries-achieves-up-to-6-fuel-savings-with-digital-twin-routing",
+    "category": "climate",
+    "why": "Open the article or another report: confirm the date, whether AI is named (vendor may be Syroco), the typical rather than 'up to' saving, and how it was measured.",
+    "stop": "page blocked (robots.txt disallowed); shared search budget used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Kalaburagi AIR-Ai AI road survey identifies 16,640 potholes on 882 km (Matrix News, from The Hindu)",
+    "date": null,
+    "url": "https://web.matrixnews.in/news/fbrn7fnqwfrle/ai-road-survey-in-kalaburagi-identifies-16-640-potholes",
+    "category": "cities",
+    "why": "Find The Hindu's original report to date the result and confirm the figures (882 km across 55 wards, 16,640 potholes, July-August 2026 survey); the only page found is an undated, unbylined aggregator copy. If no dated page is found, skip as 'no dated source'.",
+    "stop": "shared search budget used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Chicago Transit Authority and STV AI camera pilot detecting people on tracks at two stations, 99% accuracy (APTA AI and ML in Public Transit primer, via ASCE)",
+    "date": null,
+    "url": "https://www.asce.org/publications-and-news/civil-engineering-source/article/2026/10/21/transit-agencies-are-testing-ais-potential-report-finds-with-broader-adoption-likely",
+    "category": "cities",
+    "why": "Open APTA's May 2026 primer, or a CTA or STV release, to confirm the pilot figures ($60,000, February 2025 to February 2026, 99% accuracy) and date them by first appearance.",
+    "stop": "shared search budget used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "AC Transit Hayden AI bus-stop camera citations rose from 22 to 787 over a comparable two-month span (AC Transit 2024 release, cited by Mineta memo)",
+    "date": null,
+    "url": "https://www.actransit.org/press-release/automated-camera-bus-stop-enforcement-warnings-start-august-7",
+    "category": "cities",
+    "why": "Open the AC Transit release to confirm the figures and the exact date (the memo gives only 2024); then judge as a count of enforcement actions.",
+    "stop": "source page blocked (permission not answered)",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "SBS Transit and Stratio predictive maintenance AI: 20% fewer breakdowns in Phase 1 across 1,000 buses (Stratio, cited by Mineta memo)",
+    "date": null,
+    "url": "https://stratioautomotive.com/stratio-sbst-collaboration/",
+    "category": "cities",
+    "why": "Open the Stratio page to confirm the 20% breakdown figure, baseline and date (the memo gives only 2024).",
+    "stop": "source page blocked (permission not answered)",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "LLM-Glasses: GenAI-driven glasses with haptic feedback for navigation of visually impaired people (Skoltech, arXiv 2503.16475)",
+    "date": "2025-03-01",
+    "url": "https://arxiv.org/pdf/2503.16475v2",
+    "category": "accessibility",
+    "why": "v2 (19 Jan 2026) opened: lab tests with sighted participants only; haptic cue recognition 81.3%, GPT-4o navigation decisions 81.5% to 91.8% correct on video trials. Need v1's exact date (March 2025 per arXiv number) and whether v1 carried these figures; then write as early, none, self-reported, noting no blind users.",
+    "stop": "arXiv abstract page refused by fetch (permission not answered)",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "AI as essay grader: helpful with spelling, risky with content (TUM; LAK '25 paper, DOI 10.1145/3706468.3706527)",
+    "date": "2025-03-01",
+    "url": "https://www.edtech.tum.de/?p=3380",
+    "category": "education",
+    "why": "TUM news (8 Dec 2025) says GPT-4 and o1 came closest to 37 teachers' ratings of 20 German essays and open models were unstable, but gives no figures. Open the LAK '25 paper or an arXiv preprint for agreement figures and the first public date.",
+    "stop": "ACM DOI page refused by fetch; news page has no figures",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Chatbot dialogic reading boosts comprehension for Chinese kindergarteners with higher language skills (J Exp Child Psychol, 2024)",
+    "date": "2024-04-01",
+    "url": "https://scale.stanford.edu/ai/repository/chatbot-dialogic-reading-boosts-comprehension-chinese-kindergarteners-higher-language",
+    "category": "education",
+    "why": "2x2 randomized trial with 148 children in Beijing; chatbot matched a human partner on dialogic support, but the SCALE page gives no figures or exact date. Open the ScienceDirect article (pii S0022096523002187).",
+    "stop": "ScienceDirect page refused by fetch (permission not answered)",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Reading and Writing article s11145-026-10764-x (surfaced by a chatbot reading search)",
+    "date": null,
+    "url": "https://link.springer.com/article/10.1007/s11145-026-10764-x",
+    "category": "education",
+    "why": "Content unknown; open and judge.",
+    "stop": "Springer page failed to load (client error)",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Language Testing in Asia article s40468-025-00389-2 (surfaced by an AI essay grading search)",
+    "date": null,
+    "url": "https://link.springer.com/article/10.1186/s40468-025-00389-2",
+    "category": "education",
+    "why": "Content unknown; open and judge.",
+    "stop": "Springer page failed to load (client error)",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Chatbot versus preservice teacher-led reading in primary schools (Reading and Writing, DOI 10.1007/s11145-026-10775-8)",
+    "date": null,
+    "url": "https://pure.bit.edu.cn/en/publications/chatbot-versus-preservice-teacher-led-reading-in-primary-schools-/",
+    "category": "education",
+    "why": "127 pupils in mainland China; chatbot-led reading matched preservice teachers on comprehension and beat them on inferential reading, but the abstract page gives no figures and only the December 2026 issue date. Open the Springer article for figures and the online date.",
+    "stop": "shared search budget used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Improving primary school students' oral reading fluency through voice chatbot-based AI (Journal of Computer Assisted Learning, online 12 March 2025)",
+    "date": "2025-03-12",
+    "url": "https://api.crossref.org/works/10.1111%2FJCAL.70019",
+    "category": "education",
+    "why": "90 fourth graders in two groups using Alexa; abstract says fluency and comprehension improved but gives no figures. Open the Wiley article.",
+    "stop": "shared search budget used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Conversational AI in children's home literacy learning: Vovo (Computers and Education: AI, June 2026)",
+    "date": "2026-06-01",
+    "url": "https://doaj.org/article/f09a86fd18274040aade2b3923a054a4",
+    "category": "education",
+    "why": "10 families over six weeks; Vovo taught about as well as parents but children learned more with parents. DOAJ page gives no figures; open the ScienceDirect article (DOI 10.1016/j.caeai.2026.100549) for figures and exact date.",
+    "stop": "shared search budget used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Students' use of generative AI tools in multiple choice exams (INFORMS Transactions on Education, Georgia Tech crossover)",
+    "date": null,
+    "url": "https://pubsonline.informs.org/doi/10.1287/ited.2025.0166",
+    "category": "education",
+    "why": "Crossover experiment with 112 graduate students; GenAI cohort scored higher on one of two midterms (p = 0.02) but not the other. Page gives no publication date; find it.",
+    "stop": "shared search budget used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Navigation and interaction for blind users via a cognitive architecture (CMU, AAAI-26)",
+    "date": null,
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/41263/45224",
+    "category": "accessibility",
+    "why": "8 blind or low-vision participants; task times compared across feature combinations only, no non-AI baseline (would be minor). Page gives only the year; find the month.",
+    "stop": "shared search budget used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "SIGNPAL: human-AI interaction framework for real-time sign language translation (AHFE 2026)",
+    "date": null,
+    "url": "https://openaccess.cms-conferences.org/publications/book/979-8-950676-06-2/article/979-8-950676-06-2_5",
+    "category": "accessibility",
+    "why": "Three participants; 83.33% translation accuracy, SUS 90.83; deaf users not stated. Page gives only the year; find the month.",
+    "stop": "shared search budget used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Writing at the speed of hype: officers' post-experimental perceptions of AI report writing (J Exp Criminology 2025)",
+    "date": null,
+    "url": "https://link.springer.com/article/10.1007/s11292-025-09679-4",
     "category": "public-services",
-    "why": "Open the page; check whether any staff-built AI solution reports a measured result, otherwise skip. Date unknown.",
-    "stop": "Site robots.txt unreachable; page would not open",
+    "why": "Follow-up survey of the Manchester Draft One trial: treated and control officers did not differ on perceived speed or quality; supervisors saw gains. Page gives only 2025; find the online date, then write with updates 2024-09-11-draft-one-manchester-rct-no-time-saved. Also date the journal version of the RCT (s11292-024-09644-7, 2024) for its peer-review status entry.",
+    "stop": "shared search budget used up",
     "tries": 1,
-    "last_tried": "2026-12-21"
+    "last_tried": "2026-12-22"
   },
   {
-    "title": "Cercamento eletrônico de Porto Alegre passa a contar com IA (Prefeitura de Porto Alegre, in Portuguese)",
+    "title": "KI in der Stadt Wien: Leistungsbericht Wien Digital 2025 (City of Vienna, in German)",
     "date": null,
-    "url": "https://prefeitura.poa.br/node/49269",
-    "category": "safety",
-    "why": "Open the page; title suggests a launch of AI in the city's camera fence; check for any measured result (vehicles recovered, arrests), otherwise skip. Date unknown.",
-    "stop": "Page failed to open (server error)",
+    "url": "https://www.wien.gv.at/spezial/leistungsbericht-wien-digital/innovationen-und-sicherheit/ki-in-der-stadt-wien/",
+    "category": "public-services",
+    "why": "Open the page and check for measured results of Vienna's AI tools; write or skip",
+    "stop": "page would not open (robots.txt unreachable)",
     "tries": 1,
-    "last_tried": "2026-12-21"
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Building application prepared with syte AI approved by Neckar-Odenwald district office in six hours (Konii, in German)",
+    "date": "2026-12-03",
+    "url": "https://www.konii.de/news/bauantrag-in-sechs-stunden-landratsamt-genehmigt-mit-ki-erstellten-antrag-von-syte/",
+    "category": "public-services",
+    "why": "Confirm what the six hours measured, how many applications, and any comparison, from syte's or the district's own release; then write or skip",
+    "stop": "article behind a registration wall; helper search cap used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Peking University controlled study of the Xiaoyuan AI learning machine: better maths and Chinese scores, most for rural and low-scoring pupils (cited in Xinhua/CSEC report, in Chinese)",
+    "date": null,
+    "url": "https://www.news.cn/enterprise/20261203/9872d21a419b4e99bdc9fe4222056f93/202612039872d21a419b4e99bdc9fe4222056f93_377f42c7c42f714f47907e9592e7d23289.pdf",
+    "category": "education",
+    "why": "Report cites a 2025 controlled study with no figures; find the study, its date and effect sizes",
+    "stop": "helper search cap used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Ant Group multimodal AI health platform: diagnosis support accuracy over 90%, literature search time cut 80% (WEF MINDS report, in Chinese)",
+    "date": "2026-01-01",
+    "url": "https://reports.weforum.org/docs/WEF_Proof_over_Promise_Insights_on_Real_World_AI_Adoption_from_2025_MINDS_Organizations_2026_CN.pdf",
+    "category": "health",
+    "why": "Find the organization's own page and any earlier first appearance (the WEF report gives only January 2026); confirm figures, then write or skip",
+    "stop": "helper search cap used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Lanthing AI cervical cancer screening: positive-case accuracy 90%, 6% above manual reading (WEF MINDS report, in Chinese)",
+    "date": "2026-01-01",
+    "url": "https://reports.weforum.org/docs/WEF_Proof_over_Promise_Insights_on_Real_World_AI_Adoption_from_2025_MINDS_Organizations_2026_CN.pdf",
+    "category": "health",
+    "why": "Find the organization's own page and any earlier first appearance (the WEF report gives only January 2026); confirm figures, then write or skip",
+    "stop": "helper search cap used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Saudi Ministry of Health and Amplifai Health thermal-imaging diabetic foot screening: screening efficiency up to 12 times (WEF MINDS report, in Chinese)",
+    "date": "2026-01-01",
+    "url": "https://reports.weforum.org/docs/WEF_Proof_over_Promise_Insights_on_Real_World_AI_Adoption_from_2025_MINDS_Organizations_2026_CN.pdf",
+    "category": "health",
+    "why": "Find the organization's own page and any earlier first appearance (the WEF report gives only January 2026); confirm figures, then write or skip",
+    "stop": "helper search cap used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "UCSF and SandboxAQ virtual screening of 5.6 million compounds for neurodegeneration, hit rate 30 times higher (WEF MINDS report, in Chinese)",
+    "date": "2026-01-01",
+    "url": "https://reports.weforum.org/docs/WEF_Proof_over_Promise_Insights_on_Real_World_AI_Adoption_from_2025_MINDS_Organizations_2026_CN.pdf",
+    "category": "health",
+    "why": "Find the organization's own page and any earlier first appearance (the WEF report gives only January 2026); confirm figures, then write or skip",
+    "stop": "helper search cap used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Phagos AI-designed phage therapy for poultry: salmonella cleared in live chickens, development cut from two years to two months (WEF MINDS report, in Chinese)",
+    "date": "2026-01-01",
+    "url": "https://reports.weforum.org/docs/WEF_Proof_over_Promise_Insights_on_Real_World_AI_Adoption_from_2025_MINDS_Organizations_2026_CN.pdf",
+    "category": "food-water",
+    "why": "Find the organization's own page and any earlier first appearance (the WEF report gives only January 2026); confirm figures, then write or skip",
+    "stop": "helper search cap used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Schneider Electric AI microgrids: electricity use down 14% a year in 97 factories (WEF MINDS report, in Chinese)",
+    "date": "2026-01-01",
+    "url": "https://reports.weforum.org/docs/WEF_Proof_over_Promise_Insights_on_Real_World_AI_Adoption_from_2025_MINDS_Organizations_2026_CN.pdf",
+    "category": "energy",
+    "why": "Find the organization's own page and any earlier first appearance (the WEF report gives only January 2026); confirm figures, then write or skip",
+    "stop": "helper search cap used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Schneider Electric AI building HVAC control: energy savings up to 15% (WEF MINDS report, in Chinese)",
+    "date": "2026-01-01",
+    "url": "https://reports.weforum.org/docs/WEF_Proof_over_Promise_Insights_on_Real_World_AI_Adoption_from_2025_MINDS_Organizations_2026_CN.pdf",
+    "category": "energy",
+    "why": "Find the organization's own page and any earlier first appearance (the WEF report gives only January 2026); confirm figures, then write or skip",
+    "stop": "helper search cap used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Siemens Building X at Erna Fastigheter: monthly energy cost down 6.4% (WEF MINDS report, in Chinese; earlier skipped as undated, this report dates it)",
+    "date": "2026-01-01",
+    "url": "https://reports.weforum.org/docs/WEF_Proof_over_Promise_Insights_on_Real_World_AI_Adoption_from_2025_MINDS_Organizations_2026_CN.pdf",
+    "category": "energy",
+    "why": "Find the organization's own page and any earlier first appearance (the WEF report gives only January 2026); confirm figures, then write or skip",
+    "stop": "helper search cap used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "State Grid Shanghai city energy platform: forecast accuracy up 12 points, 510,000 t CO2 a year (WEF MINDS report, in Chinese)",
+    "date": "2026-01-01",
+    "url": "https://reports.weforum.org/docs/WEF_Proof_over_Promise_Insights_on_Real_World_AI_Adoption_from_2025_MINDS_Organizations_2026_CN.pdf",
+    "category": "energy",
+    "why": "Find the organization's own page and any earlier first appearance (the WEF report gives only January 2026); confirm figures, then write or skip",
+    "stop": "helper search cap used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "China Huaneng Clean Energy Research Institute AI: data cleaning accuracy 92%, gauge defect recognition improved (WEF MINDS report, in Chinese)",
+    "date": "2026-01-01",
+    "url": "https://reports.weforum.org/docs/WEF_Proof_over_Promise_Insights_on_Real_World_AI_Adoption_from_2025_MINDS_Organizations_2026_CN.pdf",
+    "category": "energy",
+    "why": "Find the organization's own page and any earlier first appearance (the WEF report gives only January 2026); confirm figures, then write or skip",
+    "stop": "helper search cap used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Wumart and Duodian AI store energy management: flagship store energy use down 26% (WEF MINDS report, in Chinese)",
+    "date": "2026-01-01",
+    "url": "https://reports.weforum.org/docs/WEF_Proof_over_Promise_Insights_on_Real_World_AI_Adoption_from_2025_MINDS_Organizations_2026_CN.pdf",
+    "category": "energy",
+    "why": "Find the organization's own page and any earlier first appearance (the WEF report gives only January 2026); confirm figures, then write or skip",
+    "stop": "helper search cap used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Tsinghua University and Yilaike AI battery cell design: material and energy waste down 40% (WEF MINDS report, in Chinese)",
+    "date": "2026-01-01",
+    "url": "https://reports.weforum.org/docs/WEF_Proof_over_Promise_Insights_on_Real_World_AI_Adoption_from_2025_MINDS_Organizations_2026_CN.pdf",
+    "category": "energy",
+    "why": "Find the organization's own page and any earlier first appearance (the WEF report gives only January 2026); confirm figures, then write or skip",
+    "stop": "helper search cap used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Hitachi Rail AI asset management: service delays down about 20% (WEF MINDS report, in Chinese)",
+    "date": "2026-01-01",
+    "url": "https://reports.weforum.org/docs/WEF_Proof_over_Promise_Insights_on_Real_World_AI_Adoption_from_2025_MINDS_Organizations_2026_CN.pdf",
+    "category": "cities",
+    "why": "Find the organization's own page and any earlier first appearance (the WEF report gives only January 2026); confirm figures, then write or skip",
+    "stop": "helper search cap used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Cambridge Industries AI road maintenance in African cities: repair costs down 40%, safety incidents down 50% (WEF MINDS report, in Chinese)",
+    "date": "2026-01-01",
+    "url": "https://reports.weforum.org/docs/WEF_Proof_over_Promise_Insights_on_Real_World_AI_Adoption_from_2025_MINDS_Organizations_2026_CN.pdf",
+    "category": "cities",
+    "why": "Find the organization's own page and any earlier first appearance (the WEF report gives only January 2026); confirm figures, then write or skip",
+    "stop": "helper search cap used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
+  },
+  {
+    "title": "Tech Mahindra multilingual AI: Hindi and Indonesian understanding accuracy 70% to 92%, translation errors down 35% (WEF MINDS report, in Chinese)",
+    "date": "2026-01-01",
+    "url": "https://reports.weforum.org/docs/WEF_Proof_over_Promise_Insights_on_Real_World_AI_Adoption_from_2025_MINDS_Organizations_2026_CN.pdf",
+    "category": "accessibility",
+    "why": "Find the organization's own page and any earlier first appearance (the WEF report gives only January 2026); confirm figures, then write or skip",
+    "stop": "helper search cap used up",
+    "tries": 1,
+    "last_tried": "2026-12-22"
   }
 ]

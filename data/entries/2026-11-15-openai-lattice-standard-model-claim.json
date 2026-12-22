@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-15-openai-lattice-standard-model-claim",
+  "date": "2026-11-15",
+  "added": "2026-12-22",
+  "title": "AI model led a claimed proof toward a lattice Standard Model: OpenAI and Craig",
+  "project": "openai-lattice-standard-model",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Claimed step on a 25-year-open physics question; not checked outside",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Physicist Nathaniel Craig of UC Santa Barbara, a visiting scientist at OpenAI, working with OpenAI's GPT-6 Astra model.",
+  "in_short": "A physicist and an OpenAI model posted a claimed step on a decades-old problem: defining the Standard Model of particle physics on a grid. The physicist calls it an answer in principle rather than in practice, and experts have yet to judge it.",
+  "impact": "Per Craig's November 15, 2026 guest post for OpenAI, an October preprint (arXiv 2610.09093) sets phases for left-handed fermions in a lattice Standard Model. The post says this had been open for more than 25 years. Craig supplied the core strategy of refining the grid. GPT-6 Astra turned it into a construction, showed the comparisons converge and led the detailed proof.",
+  "caveats": "Reported by OpenAI and its visiting scientist; no peer review or outside verification is reported. Lattice theorists Maarten Golterman, Andreas Kronfeld and Yigal Shamir reviewed the proof and raised probing questions. The post says expert discussion is still needed. The preprint appeared in October, so the result may be earlier than this date.",
+  "in_detail": "The post says a nonperturbative lattice definition of the Standard Model has been open for more than fifty years. The specific gap addressed is the phase prescription for chiral fermions. The construction refines the lattice in steps and carries force fields onto finer grids, with a proof that the comparisons converge. Craig says OpenAI's Yang-Mills construction supplies the continuum piece this work leaves open.",
+  "sources": [
+    {
+      "title": "A step toward defining the Standard Model on a lattice (OpenAI, guest post by Nathaniel Craig)",
+      "url": "https://openai.com/index/step-toward-defining-the-standard-model/",
+      "kind": "primary"
+    }
+  ]
+}

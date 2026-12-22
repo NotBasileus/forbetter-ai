@@ -1,0 +1,33 @@
+{
+  "id": "2025-10-29-amarillo-emma-ai-assistant",
+  "date": "2025-10-29",
+  "added": "2026-12-22",
+  "title": "AI assistant answers about half of residents' questions to the city: Amarillo Emma",
+  "project": "amarillo-emma",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use counts only; no measure of service quality",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The City of Amarillo, Texas, with the digital human company UneeQ.",
+  "in_short": "Amarillo, Texas, uses an AI assistant on its website to answer residents' questions by text or voice, in English and Spanish. City officials say it now handles about half of the questions the city's call center receives.",
+  "impact": "City officials told GovTech that call center agents take about 32,000 questions a month. Emma, deployed in December 2024, now answers 16,000 of those. The article does not say how questions are counted.",
+  "caveats": "Figures come from city officials and the vendor, with no outside check. Accuracy, wait times and resident satisfaction were not reported, so this shows use, not benefit. Officials also credit Emma with saving more than $1 million and delaying a $1.8 million plan to hire call center agents. They do not say how, and these figures are not rated. The figures may have been reported earlier.",
+  "in_detail": "Emma, built by UneeQ, answers by text or speech in English and Spanish. It draws on content from the city website, ingested every 24 hours. It does not remember past conversations. The figures are officials' counts at one point in time, with no comparison period.",
+  "sources": [
+    {
+      "title": "As AI assistant evolves, officials hope it furthers trust (GovTech)",
+      "url": "https://www.govtech.com/artificial-intelligence/as-ai-assistant-evolves-officials-hope-it-furthers-trust",
+      "kind": "independent"
+    }
+  ]
+}

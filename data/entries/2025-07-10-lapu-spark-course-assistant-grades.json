@@ -1,0 +1,33 @@
+{
+  "id": "2025-07-10-lapu-spark-course-assistant-grades",
+  "date": "2025-07-10",
+  "added": "2026-12-22",
+  "title": "Students using an AI course assistant earned higher grades in a matched study: LAPU Spark",
+  "project": "lapu-spark-course-assistant",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Overall grades 3.28 against 3.05, under a tenth; lower reading",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "George Hanshaw, Ethan Wicker and Kristen Denlinger, studying Los Angeles Pacific University's Spark assistant; published in Open Praxis.",
+  "in_short": "At an online university, students who used an AI course assistant that asks guiding questions earned higher grades than similar students who did not. Students chose whether to use it.",
+  "impact": "The Open Praxis study covered 2,090 student-course records from 1,338 students in 99 courses. Spark users (three or more interactions) averaged a grade point average of 3.28 against 3.05 for non-users. After propensity score matching on age, gender and ethnicity (229 pairs), the mean difference was 0.377 grade points. This was significant (p = 0.0005), with an effect size of r = 0.262.",
+  "caveats": "Students chose to use the assistant, and matching used only age, gender and ethnicity. More motivated students may explain the gap; the authors say causation is not shown. Course grades, not independent tests, were the outcome. The authors' ties to the university are not stated on the page opened. Close call: significance is rated on the overall 3.28 against 3.05, the lower reading; the matched gap has no stated baseline.",
+  "in_detail": "Spark runs on the Nectir platform, uses retrieval-augmented generation on course materials and is prompted to answer Socratically rather than complete assignments. The university is fully online and asynchronous, with about 61.2% of students part-time. The design is a non-equivalent-groups quasi-experiment.",
+  "sources": [
+    {
+      "title": "An experimental study of the effect of AI course assistants on student grade outcomes (Open Praxis, via ERIC)",
+      "url": "https://files.eric.ed.gov/fulltext/EJ1481042.pdf",
+      "kind": "primary"
+    }
+  ]
+}

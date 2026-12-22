@@ -1,0 +1,33 @@
+{
+  "id": "2026-10-01-crop-disease-sensor-leakage-reanalysis",
+  "date": "2026-10-01",
+  "added": "2026-12-22",
+  "title": "Crop disease AI's sensor gain traced to data leakage, not plant health: Korea University",
+  "project": "multimodal-mixup-crop-disease",
+  "category": "food-water",
+  "regions": [
+    "South Korea"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Overturns a small lab gain that was not in wide use",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "setback",
+  "updates": "2024-05-20-multimodal-mixup-crop-disease",
+  "who": "Sungwoo Kang of Korea University, reanalysing data used in a 2024 study by Korean research institutes.",
+  "in_short": "A reanalysis found that sensor readings mostly told a crop disease model which photo session an image came from, not the plant's health. The reported gain from adding sensor data may not hold for new farms or dates.",
+  "impact": "In the 2024 study's own data split, 91.9% of test images shared an environment series with training images. A timestamp alone reached macro-F1 0.9095, above the study's reported 0.9037 for images plus sensors. A classifier using only sensor data fell from macro-F1 0.885 on a random split to 0.653 when each series was kept on one side. On a second, larger Korean dataset, adding sensor data gained 0.0037 on held-out photo dates, too small to tell apart from zero (arXiv preprint).",
+  "caveats": "A single-author preprint, not yet peer reviewed; the author labels several analyses as exploratory, chosen after seeing the data. It does not show the 2024 figures were miscalculated, only that the data split lets session identity explain them. Posted in October 2026; the exact day is not confirmed, so the 1st of the month is used.",
+  "in_detail": "The preprint audits two public Korean datasets that pair crop photos with environmental readings. They are 274,000 rows from AI Hub and the 5,767-image Crop Disease Diagnosis challenge set. It finds that 96.4% of challenge images share a sensor series with another image. Also, 31.5% of the 2024 study's test identifiers appear verbatim in training. Splitting the data by session rather than at random removes most of the apparent sensor signal.",
+  "sources": [
+    {
+      "title": "Environmental sensor readings in two crop disease image datasets identify the session in which each image was taken (arXiv)",
+      "url": "https://arxiv.org/abs/2610.06369",
+      "kind": "independent"
+    }
+  ]
+}

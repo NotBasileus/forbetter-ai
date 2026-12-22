@@ -1,0 +1,32 @@
+{
+  "id": "2025-10-15-corvinus-ai-permitted-course-trial",
+  "date": "2025-10-15",
+  "added": "2026-12-22",
+  "title": "Students allowed AI did slightly better on a no-AI test, not the final exam: Corvinus",
+  "project": "corvinus-ai-permitted-course-trial",
+  "category": "education",
+  "regions": [
+    "Hungary"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No-AI test score 30.08 versus 27.71, under a tenth",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Márton Benedek and Balázs R. Sziklai of Corvinus University of Budapest and the ELTE Centre for Economic and Regional Studies, in an operations research course.",
+  "in_short": "In a Budapest university course, students randomly allowed AI tools did slightly better on a test taken without AI than students barred from them. Final exam results did not differ, and the authors argue both groups learned little.",
+  "impact": "The pre-registered primary outcome was a 50-item true/false paper test taken without AI. On it, the AI group averaged 30.08 correct against 27.71 for the offline group (p = 0.011). The AI group also scored higher on two open-book midterms; final exam averages were 40.48 against 41.53 (p = 0.734) (arXiv preliminary version).",
+  "caveats": "A preliminary paper, not peer reviewed, apparently by the course's own staff, so rated self-reported. The groups were merged for the final exam after student complaints and pressure from the State Secretary for Higher Education, weakening that comparison. The authors' estimate that knowledge fell by 20 to 40 percentage points rests on scores near chance, not on a comparison. Close call: rated mixed because the final exam showed no gain.",
+  "in_detail": "About 90 students in five seminar groups were randomly assigned one to one, stratified by gender, to AI-permitted or offline seminars. Seminars were held in a computer lab, with open-book exams and a points scheme to equalise group averages. An AI-content detector put the median AI share of sampled final exams at 100% in both groups.",
+  "sources": [
+    {
+      "title": "Impact of AI tools on learning outcomes: decreasing knowledge and over-reliance (arXiv 2510.16019)",
+      "url": "https://www.arxiv.org/pdf/2510.16019",
+      "kind": "primary"
+    }
+  ]
+}

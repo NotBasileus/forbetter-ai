@@ -1,0 +1,32 @@
+{
+  "id": "2026-06-04-northumbrian-water-fido-leak-trial",
+  "date": "2026-06-04",
+  "added": "2026-12-22",
+  "title": "AI leak sensors credited with saving 6.4 million litres a day: Northumbrian Water",
+  "project": "northumbrian-water-fido-leak-trial",
+  "category": "food-water",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Water saved, with no baseline or comparison method",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Northumbrian Water, with leak-detection company FIDO Tech.",
+  "in_short": "Northumbrian Water is trialling sensors that listen to its pipes while AI picks out the sound of escaping water. Early results credit the trial with saving millions of litres of water a day.",
+  "impact": "According to early results reported by Smart Water Magazine, the sensors have helped save about 6.4 million litres of water a day. No count of leaks found, accuracy figure or baseline is given.",
+  "caveats": "An early figure from a six-month trial that began in November 2025, with no named source, method or period. It likely comes from the utility's own release, which would not open. Not compared with the utility's usual leak detection. The result may have appeared a little earlier in Northumbrian Water's release.",
+  "in_detail": "Sensors fixed to pipe fittings record underground sound, and FIDO's AI analyses it in real time for the pattern of escaping water. Units can stay in one place or be moved daily to cover more of the network across North East England. Without a baseline, the figure cannot be compared with conventional acoustic surveys.",
+  "sources": [
+    {
+      "title": "Northumbrian Water trials AI sensors that listen for underground leaks (Smart Water Magazine)",
+      "url": "https://smartwatermagazine.com/news/smart-water-magazine/northumbrian-water-trials-ai-sensors-listen-underground-leaks",
+      "kind": "independent"
+    }
+  ]
+}

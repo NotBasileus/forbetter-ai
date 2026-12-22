@@ -1,0 +1,38 @@
+{
+  "id": "2026-07-01-kreis-borken-care-application-ai-pilot",
+  "date": "2026-07-01",
+  "added": "2026-12-22",
+  "title": "AI cut care application handling a fifth but missed its accuracy goal: Kreis Borken",
+  "project": "kreis-borken-care-application-ai",
+  "category": "public-services",
+  "regions": [
+    "Germany"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Processing time down a fifth against the earlier process",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "mixed",
+  "who": "The district administration of Borken, Germany, with the software company deepset, in the federal Agentic AI Hub run by the Federal Ministry for Digital Transformation and Government Modernisation (BMDS) and DigitalService.",
+  "in_short": "A German district office tested AI that sorts the papers in applications for care support and checks applicants' finances. In the pilot, handling time fell by about a fifth, but the AI's accuracy stayed well short of the goal set for it.",
+  "impact": "On the federal program's results report, total processing time for the care applications fell 20% in the pilot. In the steps the AI automated, it fell 35%. The AI split, named and classified documents with 76.7% accuracy and got 60% right in the asset check. The target was over 90%. Running cost was about 1 US dollar per 75-page application. Deepset's own news page of 1 July 2026 gave the 35% saving.",
+  "caveats": "Figures come from the program's report and the company, with no outside check. The report does not say how many applications were handled, how times were measured or whether all were live cases. Nor does it say whether applicants got decisions sooner. The report is undated; the entry is dated by deepset's page, and the result may be earlier. Close call: the missed accuracy goal makes the outcome mixed.",
+  "in_detail": "Kreis Borken used deepset's open-source Haystack framework to build an agent pipeline. It separates incoming application files into documents, names and classifies them, pre-checks completeness and extracts financial data for the asset test. It ran from March to May 2026 within the federal Agentic AI Hub, which paired nine start-ups with 19 municipalities in 20 pilots. The report states the time reduction without describing the comparison or the number of cases.",
+  "sources": [
+    {
+      "title": "Ergebnisbericht Agentic AI Hub (Federal Ministry for Digital Transformation, in German)",
+      "url": "https://bmds.bund.de/fileadmin/BMDS/Dokumente/48-Anlage-Ergebnisbericht_Agentic_AI-Hub_.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "deepset and agentic AI: the workbench, not the finished product (deepset)",
+      "url": "https://www.deepset.ai/news/deepset-and-agentic-ai-the-workbench-not-the-finished-product",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "2024-12-06-evolv-nyc-subway-pilot",
+  "date": "2024-12-06",
+  "added": "2026-12-22",
+  "title": "Subway AI weapons scanner pilot found 12 knives and no guns: Evolv in New York",
+  "project": "evolv-express",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "12 knives against 118 false positives; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "updates": "2024-11-26-ftc-evolv-deceptive-claims",
+  "who": "The New York Police Department, which piloted Evolv scanners in the subway; figures reported by the Electronic Frontier Foundation.",
+  "in_short": "New York police tried AI weapons scanners in the subway. The scanners led to some knives being found and no guns, while raising far more false alarms than weapons found.",
+  "impact": "Across 2,749 scans from July to October, the scanners produced 118 false positives. Twelve knives and no guns were recovered (EFF, reporting the pilot's figures).",
+  "caveats": "Figures as reported by EFF, an advocacy group critical of the technology. The police department's own release was not opened, so the result was public before the date used. Whether the knives were illegal is not stated. No comparison with officers' checks or metal detectors.",
+  "in_detail": "EFF notes that a typical Evolv contract costs tens of thousands of dollars a year, about five times as much as traditional metal detectors. Rated mixed because some knives were found while false alarms far outnumbered finds.",
+  "sources": [
+    {
+      "title": "FTC rightfully acts against so-called AI weapon detection company Evolv (EFF)",
+      "url": "https://www.eff.org/deeplinks/2024/12/ftc-rightfully-acts-against-so-called-ai-weapon-detection-company-evolv",
+      "kind": "independent"
+    }
+  ]
+}

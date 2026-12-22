@@ -1,0 +1,39 @@
+{
+  "id": "2025-10-23-omnilert-kenwood-chip-bag-alert",
+  "date": "2025-10-23",
+  "added": "2026-12-22",
+  "title": "AI flagged a chip bag as a gun, and police searched a student: Omnilert in Maryland",
+  "project": "omnilert-gun-detect",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "One harmful false alarm; no measured alert rates",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "setback",
+  "updates": "2025-01-24-omnilert-antioch-missed-gun",
+  "who": "Baltimore County Public Schools in Maryland, which has used Omnilert's AI gun detection since 2023; reported by CBS Baltimore and Education Week.",
+  "in_short": "At a Maryland high school, an AI camera system flagged a student's bag of chips as a possible gun. Police came and searched the student, who had no weapon, and county council members called for a review.",
+  "impact": "Omnilert's system flagged an image at Kenwood High School that resembled a gun. The district's safety team reviewed and cancelled the alert; the principal contacted the school resource officer, and police responded and searched the student. The object was a bag of chips (CBS Baltimore). Education Week, citing ABC7, reports that police handcuffed the student.",
+  "caveats": "A single incident, and part of the harm came from how people passed on an alert that had been cancelled. Omnilert says the system operated as designed, and the superintendent said it did what it was supposed to do. No alert or false-alarm rates were published. Dated by the CBS report; first reports may be a day or two earlier.",
+  "in_detail": "The system scans school camera video for possible guns; Omnilert said this image was verified and forwarded to the district's safety team within seconds. A county councilman asked how officers came to approach a student with guns drawn over a snack bag.",
+  "sources": [
+    {
+      "title": "A.I. gun detection false alarm at school has Baltimore County leaders calling for review (CBS Baltimore)",
+      "url": "https://www.cbsnews.com/amp/baltimore/news/false-alarm-gun-detection-kenwood-maryland-artificial-intelligence-review",
+      "kind": "independent"
+    },
+    {
+      "title": "States push AI weapons detection as part of school safety (Education Week)",
+      "url": "https://www.edweek.org/leadership/states-push-ai-weapons-detection-as-part-of-school-safety/2026/03",
+      "kind": "independent"
+    }
+  ]
+}

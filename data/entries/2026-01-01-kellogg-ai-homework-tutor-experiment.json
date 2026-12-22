@@ -1,0 +1,32 @@
+{
+  "id": "2026-01-01-kellogg-ai-homework-tutor-experiment",
+  "date": "2026-01-01",
+  "added": "2026-12-22",
+  "title": "AI homework tutor pleased MBA students more than ChatGPT but did not lift scores: Kellogg",
+  "project": "kellogg-ai-homework-tutor",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No quiz gain; satisfaction up against standard ChatGPT",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Robert L. Bray and Sébastien Martin of Northwestern University's Kellogg School of Management, in Bray's MBA course.",
+  "in_short": "In a business school course, students randomly given a tutoring chatbot for homework enjoyed it more than those given standard ChatGPT. Their quiz scores were no better.",
+  "impact": "Across 19 quizzes and 17,946 homework questions, 47% of students reported a very positive experience with the AI tutor against 26% with standard ChatGPT. Similarly, 40% against 30% called it very helpful; both differences were significant. Time on homework, questions attempted and average quiz scores did not meaningfully differ (Kellogg Insight).",
+  "caveats": "A 2025 working paper by the course's own instructor and a colleague, not yet peer reviewed. It is dated by the Kellogg Insight article because the paper's exact date was not found. The comparison is with standard ChatGPT, not with no AI. One course; the number of students is not given.",
+  "in_detail": "Before each quiz, half the class was randomly assigned the tutor and half standard ChatGPT. The tutor was a customised GPT-4o agent told to help solve each question without giving the answer. Preference for the tutor grew as assignments got more complex.",
+  "sources": [
+    {
+      "title": "Say hello to your new AI study buddy (Kellogg Insight)",
+      "url": "https://insight.kellogg.northwestern.edu/article/say-hello-to-your-new-ai-study-buddy",
+      "kind": "primary"
+    }
+  ]
+}

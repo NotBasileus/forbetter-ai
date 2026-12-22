@@ -1,0 +1,43 @@
+{
+  "id": "2022-06-14-weizmann-evron-flint-heat-model",
+  "date": "2022-06-14",
+  "added": "2026-12-22",
+  "title": "Deep learning found signs of fire on ancient flint tools: Weizmann Institute",
+  "project": "weizmann-flint-heat-deep-learning",
+  "category": "science",
+  "regions": [
+    "Israel"
+  ],
+  "org_types": [
+    "research institute",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "significance_reason": "No figure comparing the model with visual methods on these tools",
+  "who": "The Weizmann Institute of Science with the Hebrew University of Jerusalem and the University of Toronto, published in PNAS.",
+  "in_short": "In lab analysis of ancient flint tools from an Israeli site, a model trained to read heat damage found signs of early fire use. Usual checks look for visible burn marks, which miss heating at lower temperatures.",
+  "impact": "The University of Toronto and EurekAlert releases describe the PNAS paper. A deep learning model, the best of several tried, assessed 26 flint tools from Evron Quarry. It found they had been heated to a wide range of temperatures, some above 600°C. A separate spectroscopic analysis of 87 animal remains found heating changes in an extinct elephant's tusk. The releases date the site to about 800,000 to 1 million years ago.",
+  "caveats": "The releases give no accuracy figure for the model and no count of how many tools showed heating. They contrast it with visible-burning methods, said to find fire use no older than 200,000 years. But they give no side-by-side figure on these tools, so this is rated minor. One site only. The Toronto release of June 14, 2022 says the paper appeared that week, so it may be a day earlier.",
+  "in_detail": "The researchers compared traditional data analysis, machine learning and deep learning models for estimating the temperature a piece of flint had been exposed to. The estimates came from spectroscopic measurements. The best deep learning model was then applied to 26 tools from Evron Quarry in Israel. Bone and tusk were examined with a different spectroscopic technique. The authors read the clustering of heated tools and bone as a sign that the early humans may have controlled fire.",
+  "sources": [
+    {
+      "title": "AI-powered archaeology draws out hidden evidence of fire use by early humans (University of Toronto)",
+      "url": "https://www.utoronto.ca/news/ai-powered-archaeology-draws-out-hidden-evidence-fire-use-early-humans",
+      "kind": "primary"
+    },
+    {
+      "title": "Release on the PNAS study of fire at Evron Quarry (EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/957103",
+      "kind": "primary"
+    },
+    {
+      "title": "Scientists Use AI to Look for Evidence of Early Fire Use in Israel (Archaeology magazine)",
+      "url": "https://archaeology.org/news/2022/06/15/220616-israel-fire-flint",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2024-05-20-multimodal-mixup-crop-disease",
+  "date": "2024-05-20",
+  "added": "2026-12-22",
+  "title": "Crop disease AI using photos plus sensor readings scored slightly higher in tests: DGMIF",
+  "project": "multimodal-mixup-crop-disease",
+  "category": "food-water",
+  "regions": [
+    "South Korea"
+  ],
+  "org_types": [
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "One to three points over the authors' own image-only models",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at the Daegu-Gyeongbuk Medical Innovation Foundation and the Korea Atomic Energy Research Institute.",
+  "in_short": "In benchmark tests, a model diagnosing greenhouse crop diseases from photos plus temperature and humidity readings scored slightly higher than one using photos alone.",
+  "impact": "On a Korean AI challenge dataset, a ResNet-50 model scored macro-F1 87.79 on images alone. With images plus sensor readings it scored 90.37, a gain of 2.58 points. With the authors' multimodal mixup augmentation it reached 92.26, against 90.93 for image-only mixup, a gain of 1.33 points (Applied Sciences paper).",
+  "caveats": "A benchmark result on one public dataset of greenhouse crops. It was compared only with the authors' own image-only models, not with how growers or advisers diagnose disease now. The paper gives two different sample counts (4,675 and 5,767). Not tested on new farms or in the field.",
+  "in_detail": "Each sample pairs a crop image with temperature, humidity and dew-point readings. The data come from the Crop Disease Diagnosis challenge dataset released by LG AI Research and hosted by Dacon. The method extends mixup augmentation to blend image and sensor inputs together. The comparison is an ablation on the same test split.",
+  "sources": [
+    {
+      "title": "A deep learning-based crop disease diagnosis method using multimodal mixup augmentation (Applied Sciences)",
+      "url": "https://mdpi.com/2076-3417/14/10/4322",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "2026-06-04-diosynvax-pevac-ps-phase-1",
+  "date": "2026-06-04",
+  "added": "2026-12-22",
+  "title": "AI-designed coronavirus vaccine was safe in its first human trial: DIOSynVax",
+  "project": "diosynvax-pevac-ps",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university",
+    "company",
+    "hospital"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Safety only in 39 volunteers; no comparison or immune figures",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The University of Cambridge and its spin-out DIOSynVax, with University Hospital Southampton NHS Foundation Trust and the University of Southampton.",
+  "in_short": "A vaccine whose key part was designed by machine learning from virus genetic data caused no significant side effects in its first human trial. It triggered immune responses to several related coronaviruses; whether it protects people has not been tested.",
+  "impact": "On the University of Cambridge release of the Journal of Infection paper, 39 healthy volunteers aged 18 to 50 got the vaccine. The phase 1 dose-escalation trial ran in Southampton and Cambridge. It caused no significant side effects and triggered immune responses to SARS-CoV-2, SARS and related bat viruses. The releases give no side-effect or immune-response figures.",
+  "caveats": "A small first safety trial with no placebo or comparison vaccine described, and no figures in the releases. Protection against infection, and against viruses that have not yet emerged, was not tested; a larger phase 2 trial is planned. The developers say more work is needed before public use.",
+  "in_detail": "The team ran machine learning on all available Sarbecovirus sequences from global surveillance. It designed one antigen carrying features shared across the group, including viruses not yet seen in people. The vaccine, pEVAC-PS, is given as DNA by a needle-free fluid jet. The trial ran at two NIHR clinical research facilities, sponsored by University Hospital Southampton. An earlier animal study had shown broad responses against coronaviruses.",
+  "sources": [
+    {
+      "title": "Could a 'universal vaccine' protect us from future virus outbreaks? (University of Cambridge)",
+      "url": "https://www.cam.ac.uk/research/news/new-universal-vaccine-technology-could-protect-us-from-future-virus-outbreaks",
+      "kind": "primary"
+    },
+    {
+      "title": "New universal vaccine technology could protect us from future virus outbreaks (EurekAlert, University of Cambridge)",
+      "url": "https://www.eurekalert.org/news-releases/1130939",
+      "kind": "primary"
+    },
+    {
+      "title": "AI vaccine clears human trials, handing pharma a new playbook (PYMNTS)",
+      "url": "https://www.pymnts.com/artificial-intelligence-2/2026/ai-vaccine-clears-human-trials-handing-pharma-a-new-playbook/",
+      "kind": "independent"
+    }
+  ]
+}

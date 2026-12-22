@@ -1,0 +1,32 @@
+{
+  "id": "2026-05-22-cambridge-ai-essay-marking-study",
+  "date": "2026-05-22",
+  "added": "2026-12-22",
+  "title": "AI marks matched human degree classes on 35% to 65% of essays: Cambridge study",
+  "project": "cambridge-ai-essay-marking-study",
+  "category": "education",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Agreement with human bands 35-65%; no human baseline given",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "Deborah Talmi and colleagues at the University of Cambridge, with Manchester Metropolitan University, using essays from Cambridge, Nottingham and Manchester Metropolitan universities.",
+  "in_short": "Researchers had general-purpose AI models mark past university psychology essays. The models often put essays in a different degree class than human markers did, and were weakest on the best and worst work.",
+  "impact": "The study used 761 undergraduate psychology essays from three UK universities. AI marks fell in the same degree-classification band as human marks 35% to 65% of the time. By university, agreement was 63% at Cambridge, 53% at Nottingham and 35% at Manchester Metropolitan. Essays humans marked 75 were scored several points lower by every model, and essays marked 50 several points higher. Repeat runs gave the same or similar marks (University of Cambridge).",
+  "caveats": "Past essays, not live marking, in one subject. No figure for how often two human markers agree was given on the page opened, so the gap cannot be sized. A project report, not peer reviewed. Close call: rated a setback rather than mixed, since agreement with human marks was the main test, though marks were consistent across runs.",
+  "in_detail": "The models were Claude Opus 4.6, GPT-5.4 and Gemini 3 Flash. Each used the best of several prompt designs, chosen on a calibration set of 153 essays, then marked essays from 50 modules. The models pulled marks toward the middle of the range. Their feedback was three to eight times longer than human feedback.",
+  "sources": [
+    {
+      "title": "AI university essay grading (University of Cambridge)",
+      "url": "https://www.cam.ac.uk/stories/ai-university-essay-grading",
+      "kind": "primary"
+    }
+  ]
+}

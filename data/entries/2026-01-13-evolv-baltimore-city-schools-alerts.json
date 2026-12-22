@@ -1,0 +1,34 @@
+{
+  "id": "2026-01-13-evolv-baltimore-city-schools-alerts",
+  "date": "2026-01-13",
+  "added": "2026-12-22",
+  "title": "AI scanners flagged about 30% of school entries but found few weapons: Evolv in Baltimore",
+  "project": "evolv-express",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "High alert rate; no measured detection rate",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "setback",
+  "updates": "2025-05-15-evolv-nashville-three-guns-week",
+  "who": "Baltimore City Public Schools, which uses Evolv scanners in 27 high schools; figures raised at a city council public safety hearing and reported by CBS Baltimore.",
+  "in_short": "Baltimore's city schools screen high school entrances with AI weapons scanners. Nearly a third of entries set off an alert, almost all for harmless items like laptops, and the scanners have found almost no weapons.",
+  "impact": "Across about 14,000 morning entries a day at 27 high schools, roughly 30% trigger alerts. Nearly all are for items such as laptops, cans and drink containers. No weapons were detected last school year; this school year the scanners found one BB gun (CBS Baltimore, 13 January 2026). The school board approved more than $5 million for the system.",
+  "caveats": "Figures as reported at a council hearing; who compiled them is not stated. Few finds may mean few weapons were brought, so this shows a heavy alert burden rather than missed weapons. No comparison with metal detectors or bag checks.",
+  "in_detail": "The district chose Evolv through a sole-source contract and opted out of features such as facial recognition. A councilman cited the FTC settlement alleging that Evolv scanners had failed to detect weapons in schools.",
+  "sources": [
+    {
+      "title": "Baltimore AI weapons detection in schools draws scrutiny after false alarm (CBS Baltimore)",
+      "url": "https://www.cbsnews.com/baltimore/news/baltimore-ai-weapsons-detection-maryland-schools-false-alarm/",
+      "kind": "independent"
+    }
+  ]
+}

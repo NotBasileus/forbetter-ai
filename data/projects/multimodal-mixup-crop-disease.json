@@ -1,0 +1,6 @@
+{
+  "id": "multimodal-mixup-crop-disease",
+  "name": "Multimodal mixup crop disease diagnosis",
+  "description": "A deep learning method from Korean researchers that diagnoses greenhouse crop diseases from plant photos combined with temperature, humidity and dew-point readings.",
+  "status": "active"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2024-08-29-trimet-capitol-highway-signal-priority",
+  "date": "2024-08-29",
+  "added": "2026-12-22",
+  "title": "AI signal priority saved some Portland bus riders minutes a week: TriMet",
+  "project": "trimet-lyt-signal-priority",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "significance_reason": "Minutes a week saved, with no baseline or method given",
+  "who": "TriMet, Portland's transit agency, with the Portland Bureau of Transportation.",
+  "in_short": "TriMet and the city added signals that use AI to give buses more green lights on a busy Southwest Portland street. The agency says some regular riders now save several minutes a week.",
+  "impact": "TriMet's release says some regular riders on some lines are saving 5 to 10 minutes per week. Its August 29, 2024 bulletin says early analysis shows buses saving up to 10 minutes each week. The corridor's eight lines carry more than 36,400 trips a week. Neither page gives a baseline, period or measurement method.",
+  "caveats": "TriMet's own early analysis, with no baseline, period or method. The bulletin credits the savings partly to broader Capitol Highway improvements, so the AI's share is unknown. Neither page names the vendor; the corridor is the one in the LYT entry already on the site. Dated to the bulletin, so the release may be a few days earlier. Effects on whole trip times and reliability were not reported.",
+  "in_detail": "TriMet and the Portland Bureau of Transportation installed AI-assisted transit signal priority at three intersections in the Hillsdale neighbourhood on SW Capitol Highway. The agency describes smart signals that learn traffic patterns and give approaching buses more green time and shorter red-light waits. The savings come from an early agency analysis rather than a controlled study.",
+  "sources": [
+    {
+      "title": "TriMet partners with PBOT to reduce red-light wait times along Capitol Highway (TriMet)",
+      "url": "https://news.trimet.org/?p=17905",
+      "kind": "primary"
+    },
+    {
+      "title": "TriMet news bulletin, August 29, 2024 (TriMet)",
+      "url": "https://content.govdelivery.com/accounts/ORTRIMET/bulletins/3b1dc2e",
+      "kind": "primary"
+    }
+  ]
+}

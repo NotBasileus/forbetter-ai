@@ -1,0 +1,33 @@
+{
+  "id": "2025-06-01-colleague-ai-grading-pilot",
+  "date": "2025-06-01",
+  "added": "2026-12-22",
+  "title": "Teachers split on AI grading feedback in a classroom pilot: Colleague AI",
+  "project": "colleague-ai",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Use and teacher views; no comparison with teacher grading",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Researchers at the University of Washington and Hensun Innovation, with teachers in the Puget Sound region using the Colleague AI platform.",
+  "in_short": "In a pilot in Washington state schools, teachers used an AI platform to write rubrics and grade student work. Most kept its rubrics with small edits, but many found its feedback unhelpful or wrong.",
+  "impact": "19 teachers in 33 classrooms ran 58 assessments with 936 student submissions, and the AI scored a median 92.2% of submitted work. Over 60% of teachers used its rubrics, mostly with minor edits. In the teacher survey, 57% called the feedback clear and actionable (arXiv preprint). But 42% said it was not useful, including 18% who called it incorrect or misleading.",
+  "caveats": "A small co-design pilot; 13 of 19 teachers returned the survey, and student learning was not measured. No comparison with teachers' own grading. Co-written by staff of Hensun Innovation, so rated self-reported. Dated to the 1st of the month: the page gives no date, and the arXiv number shows June 2025.",
+  "in_detail": "Teachers at four public districts and one independent school used the platform in grades 8 to 12 across programming, science, math, Spanish and English. Data came from platform logs, weekly surveys, discussions and interviews, with two of the seven weeks on grading. The mean submission rate was 54.8%.",
+  "sources": [
+    {
+      "title": "Implementation considerations for automated AI grading of student work (arXiv 2506.07955)",
+      "url": "https://arxiv.org/pdf/2506.07955v1.pdf",
+      "kind": "primary"
+    }
+  ]
+}

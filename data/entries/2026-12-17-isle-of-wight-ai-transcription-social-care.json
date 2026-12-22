@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-17-isle-of-wight-ai-transcription-social-care",
+  "date": "2026-12-17",
+  "added": "2026-12-22",
+  "title": "AI transcription cut time on care assessments and plans by half or more: Isle of Wight",
+  "project": "isle-of-wight-ai-transcription",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Write-up time cut 50-60%, less than threefold",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Isle of Wight Council's adult social care service, in a Local Government Association case study with Wandsworth Council.",
+  "in_short": "The Isle of Wight's council uses AI transcription in adult social care. It says staff now spend about half as long writing up assessments, reviews and care plans.",
+  "impact": "The council reported a 50-60% reduction in time spent completing Care Act assessments, reviews and care plans (LGA case study, 17 December 2026). It also describes a significant fall in complaints and better recording quality, without figures.",
+  "caveats": "Council figures with no method, baseline or period stated, and the product is not named. The complaint and quality claims have no numbers. Whether people needing care got assessments sooner is not shown.",
+  "in_detail": "The council first tested AI transcription tools in adult social care, then extended them to commissioning, housing and internal provider services. The case study pairs it with Wandsworth Council, which rolled out an unnamed AI tool across children's and resident services but gave no figures.",
+  "sources": [
+    {
+      "title": "Wandsworth Council and Isle of Wight Council: scaling AI through a phased rollout in social care (Local Government Association)",
+      "url": "https://www.local.gov.uk/node/8285737",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-14-odfjell-syroco-voyage-fuel",
+  "date": "2026-12-14",
+  "added": "2026-12-22",
+  "title": "AI voyage routing saved an estimated 8% or more fuel on Odfjell tankers: Syroco",
+  "project": "syroco-voyage-optimisation",
+  "category": "climate",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Estimated fuel saving over 8% against previous routing",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Syroco, a French maritime technology firm, and Odfjell, a Norwegian chemical tanker company.",
+  "in_short": "Chemical tankers following routes and engine settings from an AI-based planning system burned less fuel than under earlier routing, by the companies' own estimate. The trial grew from one ship to several.",
+  "impact": "On the AJOT and Splash247 reports of the companies' announcement, fuel savings on the trial vessels exceeded 8% compared with previous routing. They were worked out with Syroco's savings method. The trial began on the 49,000 dwt Bow Olympus in February 2025. It added four conventional tankers in May 2025 and covered nine by October 2025. The figure is an estimate: Syroco's method compares each voyage sailed with a modelled reference voyage, using measured fuel use as a check.",
+  "caveats": "The companies' own figure, with no per-ship range and no total fuel or emissions saved. DNV verified the calculation method in June 2026 but no savings figure. Savings are modelled against how each voyage would otherwise have gone, not measured side by side, so the method counts as not stated. Bow Olympus also has suction sails, whose savings are left out. Use across the core fleet is agreed but not yet confirmed.",
+  "in_detail": "Syroco builds a digital twin of each ship that predicts its performance as weather and sea conditions change. It uses the twin with forecasts for active weather routing. The 20-month phased trial ran on live commercial voyages, starting with Odfjell's first wind-assisted tanker. Savings follow Syroco's methodology, reviewed by DNV, which reconstructs the voyage sailed and a like-for-like reference voyage without optimisation.",
+  "sources": [
+    {
+      "title": "DNV verifies Syroco's method for estimating savings from voyage optimisation (Syroco)",
+      "url": "https://syro.co/news/dnv-verifies-syrocos-method-for-estimating-savings-from-voyage-optimisation",
+      "kind": "primary"
+    },
+    {
+      "title": "Odfjell scales Syroco voyage optimization across its core fleet (AJOT)",
+      "url": "https://www.ajot.com/news/odfjell-scales-syroco-voyage-optimization-across-its-core-fleet",
+      "kind": "independent"
+    },
+    {
+      "title": "Odfjell expands AI-powered voyage optimisation across core fleet (Splash247)",
+      "url": "https://splash247.com/odfjell-expands-ai-powered-voyage-optimisation-across-core-fleet/",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2026-05-14-sparks-police-ai-non-emergency-line",
+  "date": "2026-05-14",
+  "added": "2026-12-22",
+  "title": "AI answered a quarter of non-emergency police calls in its first weeks: Sparks Police",
+  "project": "sparks-police-desk-officer",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Share of calls answered; no measured change in waits",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Sparks Police Department in Nevada, using an AI assistant from Desk Officer on its non-emergency line.",
+  "in_short": "Police in Sparks, Nevada, put an AI assistant on their non-emergency phone line. In its first weeks it answered about one in four of these calls, leaving dispatchers fewer routine calls.",
+  "impact": "After two weeks of use, the assistant answered 25% of non-emergency calls, about 1,500 calls and 50 hours of talk time. The figures come from the department's police services manager (Police1). The center received 160,000 calls in 2025, 71% of them non-emergency.",
+  "caveats": "The department's own figures, given to a trade publication, after only two weeks. No wait times, caller views or routing accuracy were reported. The 50 hours is talk time the assistant handled, not measured staff time saved, and whether residents got better service is not shown.",
+  "in_detail": "The department spent four months testing the assistant's rules before switching it on. The article describes fewer robocalls reaching staff but gives no figure. Answering calls immediately with no hold was a design goal, not a measured result.",
+  "sources": [
+    {
+      "title": "How AI is helping a Nevada police department reduce non-emergency dispatch calls (Police1)",
+      "url": "https://www.police1.com/911-and-dispatch/how-ai-is-helping-a-nevada-police-department-reduce-non-emergency-dispatch-calls",
+      "kind": "independent"
+    }
+  ]
+}

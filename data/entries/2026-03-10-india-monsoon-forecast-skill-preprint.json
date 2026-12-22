@@ -1,0 +1,34 @@
+{
+  "id": "2026-03-10-india-monsoon-forecast-skill-preprint",
+  "date": "2026-03-10",
+  "added": "2026-12-22",
+  "title": "AI monsoon onset forecasts scored better than long-term averages: University of Chicago",
+  "project": "india-ai-monsoon-onset-forecasts",
+  "category": "weather",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Brier score 5-10% better than climatology, pooled over 25 years",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at the University of Chicago, the University of California, Berkeley and Lawrence Berkeley National Laboratory, who designed the forecasts India sent to farmers.",
+  "in_short": "The team behind India's AI monsoon forecasts for farmers published its first accuracy figures. On past seasons and in 2025, the forecasts predicted the local start of the rains better than long-term averages, by a modest margin overall.",
+  "impact": "On the arXiv preprint, the figures cover 2000-2024, pooled across lead times up to four weeks. The blended forecast beat static climatology by 5-10% in Brier Score and 20-25% in ranked probability score. Its AUC was 3-5 percentage points higher. In 2025 the gains were about 20% on both scores and 20 points in AUC. That year climatology did poorly as the monsoon's northward advance paused. At one-week lead it beat a rainfall-updated statistical baseline by about 15% in Brier Score.",
+  "caveats": "Reported by the team that built the forecasts, in a preprint not yet peer reviewed. Most figures are on past seasons; 2025's larger gain came in a year when long-term averages did badly. The comparison is with climatology, not the India Meteorological Department's forecasts, and skill is a step from farm benefit. Rated on pooled Brier Score, the lowest measure. The page shows version 2 dated 10 March 2026; version 1 may be days earlier.",
+  "in_detail": "The system is a multinomial logistic regression blending Google's NeuralGCM and ECMWF's AIFS with a Bayesian-updated statistical model of historical onset dates. It gives weekly probabilities of local onset for each 2-degree grid cell up to four weeks ahead. Skill was scored with Brier Score, ranked probability score and AUC against static climatology, on cross-validated 2000-2024 hindcasts and the 2025 operational season. The blend beat every fixed-weight multimodel ensemble tested.",
+  "sources": [
+    {
+      "title": "Designing probabilistic AI monsoon forecasts to inform agricultural decision-making (arXiv preprint)",
+      "url": "https://arxiv.org/pdf/2603.07893v2",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2025-12-05-india-monsoon-forecasts-farmer-survey"
+}

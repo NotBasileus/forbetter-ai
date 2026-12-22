@@ -1,0 +1,32 @@
+{
+  "id": "2026-02-17-moreton-bay-ai-pothole-finds",
+  "date": "2026-02-17",
+  "added": "2026-12-22",
+  "title": "AI on recycling trucks found over a third of potholes fixed in six months: Moreton Bay",
+  "project": "moreton-bay-ai-road-defect-detection",
+  "category": "cities",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Count of potholes found, with no pre-AI comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "City of Moreton Bay council in Queensland.",
+  "in_short": "Moreton Bay council in Queensland runs AI on dashcam video from its recycling trucks to spot potholes. In recent months, more than a third of the potholes its crews repaired were first found this way.",
+  "impact": "The council reports filling 12,896 potholes in the last six months. AI found 4,547, council crews 6,812 and residents reported 1,537. It says the AI has detected 48,282 potholes since 2020.",
+  "caveats": "Council figures in its own news release. No pre-AI comparison of how quickly potholes were found or repaired, so the effect on road condition or repair times is not shown. The 48,282 figure may mix detections and repairs. The vendor is not named.",
+  "in_detail": "Dashcams on all 14 kerbside recycling trucks, which drive the same routes every fortnight, send video to the cloud. There AI flags potholes, cracking, line markings and signs. The rollout began in early 2019. The council manages about 3,800 km of roads.",
+  "sources": [
+    {
+      "title": "Extensive pothole repairs underway with a little help from AI (City of Moreton Bay)",
+      "url": "https://www.moretonbay.qld.gov.au/News/Media/pothole-works-in-City-of-Moreton-Bay",
+      "kind": "primary"
+    }
+  ]
+}

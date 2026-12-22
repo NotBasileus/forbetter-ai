@@ -1,0 +1,33 @@
+{
+  "id": "2026-01-12-secomm-aurelian-test-calls",
+  "date": "2026-01-12",
+  "added": "2026-12-22",
+  "title": "AI dispatcher handled 68% of recorded non-emergency test calls: SECOMM, Washington",
+  "project": "secomm-aurelian",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Share of recorded test calls handled; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Southeast Communications Center (SECOMM), the dispatch agency for Benton and Franklin counties in Washington, with Seattle company Aurelian.",
+  "in_short": "An understaffed dispatch center in eastern Washington tested an AI agent on recorded non-emergency calls before switching it on. The center says it could handle about two thirds of them.",
+  "impact": "In a test on 1,000 recorded calls, the system handled 68%, according to SECOMM's training and development manager (Tri-City Herald, via GovTech). The non-emergency line carries 60% to 70% of the center's calls, which average more than 750 a day.",
+  "caveats": "A test on past calls, reported by the operator before launch; no live results yet. What counted as handled is not defined. Aurelian's claim that dispatchers save about three hours a day is a vendor estimate, not a measured result. The center had about 34 full-time staff against 42 needed.",
+  "in_detail": "The system was due to go live on 15 January at about $120,000 a year. It takes non-emergency calls so dispatchers can focus on emergencies, which the center aims to answer within 10 to 15 seconds.",
+  "sources": [
+    {
+      "title": "Tri-Cities in Wash. turn to AI for understaffed 911 dispatch (GovTech, from the Tri-City Herald)",
+      "url": "https://www.govtech.com/em/preparedness/tri-cities-in-wash-turn-to-ai-for-understaffed-911-dispatch",
+      "kind": "independent"
+    }
+  ]
+}

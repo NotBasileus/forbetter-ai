@@ -1,0 +1,32 @@
+{
+  "id": "2026-07-23-bengaluru-east-ai-pothole-survey",
+  "date": "2026-07-23",
+  "added": "2026-12-22",
+  "title": "AI scanned nearly 1,600 km of roads for potholes: Bengaluru East City Corporation",
+  "project": "bengaluru-east-ai-pothole-survey",
+  "category": "cities",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Coverage count only; no measured benefit",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Bengaluru East City Corporation.",
+  "in_short": "East Bengaluru's city corporation is using AI to find potholes in images of its roads. In a first neighbourhood it mapped well over a hundred potholes for crews to fix.",
+  "impact": "The corporation says it has surveyed nearly 1,600 km of roads. In a pilot in Vibhuthipura the survey identified roughly 144 potholes, about 17 per km.",
+  "caveats": "Corporation figures in news coverage. No citywide pothole count, repairs, accuracy, or time or cost comparison is reported, and the article notes that automated detections can include false positives. Officials set a one-week target to clear Vibhuthipura's potholes; whether it was met is not reported.",
+  "in_detail": "The system uses a YOLO object-detection model and a vision-language model on geotagged road imagery to locate and describe potholes. Officials say geotagged records cut repeat site visits and make repair budgets easier to check, but give no figures.",
+  "sources": [
+    {
+      "title": "Bengaluru East deploys AI to detect potholes (YourStory)",
+      "url": "https://yourstory.com/ai-story/bengaluru-ai-pothole-detection-road-monitoring",
+      "kind": "independent"
+    }
+  ]
+}

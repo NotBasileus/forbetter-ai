@@ -1,0 +1,42 @@
+{
+  "id": "2025-05-28-field-cricket-acoustic-id-preprint",
+  "date": "2025-05-28",
+  "added": "2026-12-22",
+  "title": "Model told crickets apart by call, less well across nights: field cricket ID study",
+  "project": "field-cricket-acoustic-id",
+  "category": "nature",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "significance_reason": "Same-night accuracy barely above a random forest baseline",
+  "who": "Emmanuel Kabuga, Ian Durbach and colleagues, with a dataset listed under the MRC Unit The Gambia at the London School of Hygiene & Tropical Medicine, in a bioRxiv preprint.",
+  "in_short": "On past recordings from India, a deep learning model told individual crickets apart by their calls almost perfectly within one night. It was much less reliable on a different night, a key limit for counting insects without catching them.",
+  "impact": "On the bioRxiv preprint, with 137 recordings of 47 crickets, a convolutional network identified individuals with 99.9% accuracy within one night. A random forest reached 98.9%. On an unseen night it reached 30.8% (random forest 18.6%) trained on one night, and 63.2% trained on two. Matching pairs of calls, it scored 95.0% within a night and 80.2% across nights, against 86.1% and 68.3%.",
+  "caveats": "The authors' own preprint, on one species in one Indian village. The abstract listing gives somewhat different figures for some tasks (65.1% across nights, for example); figures here are from the full text. The drop across nights is the main limit for real monitoring. The comparison is with another machine learning method, not with manual identification.",
+  "in_detail": "Each of 47 male Plebeiogryllus guttiventris in Ullodu village, Karnataka, was recorded two to five times over three nights. Convolutional networks and random forests were trained for closed-population identification and for matching pairs of calls, including from individuals not seen in training. Warmer nights shortened chirps and raised call frequency; adjusting spectrograms for this did not help, but pooling training data from several nights did.",
+  "sources": [
+    {
+      "title": "Acoustic individual identification in a species of field cricket using deep learning (bioRxiv preprint, via Sciety)",
+      "url": "https://sciety.org/articles/activity/10.1101/2025.05.24.655958",
+      "kind": "primary"
+    },
+    {
+      "title": "Acoustic individual identification in a species of field cricket using deep learning (bioRxiv full text)",
+      "url": "https://www.biorxiv.org/content/10.1101/2025.05.24.655958.full.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Field cricket (Plebeiogryllus guttiventris) acoustic dataset for machine learning (LSHTM Data Compass)",
+      "url": "https://datacompass.lshtm.ac.uk/5267",
+      "kind": "primary"
+    }
+  ]
+}

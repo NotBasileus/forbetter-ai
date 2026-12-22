@@ -1,0 +1,38 @@
+{
+  "id": "2026-01-06-detroit-emily-ai-call-agent-pilot",
+  "date": "2026-01-06",
+  "added": "2026-12-22",
+  "title": "AI phone agent took 1,750 neighborhood calls in a pilot, vendor says: Detroit Emily",
+  "project": "detroit-emily-ai-agent",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Call counts only; no comparison with staff-handled calls",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The City of Detroit's Department of Neighborhoods, with the Detroit company Believe In AI.",
+  "in_short": "In a pilot in parts of Detroit, an AI phone agent answered residents' calls about neighborhood problems. Its maker says no caller was put on hold and most calls needed no city staff member.",
+  "impact": "Believe In AI co-founder Gabe Wilson presented the figures to the City Council on January 6, 2026, as reported by BridgeDetroit. Over a 12-week pilot in late 2025 in Districts 3 and 4, the agent handled 1,750 calls with no caller put on hold. Between two-thirds and three-quarters of calls were resolved without being routed to a district manager. A co-founder said it can handle 18 calls at once.",
+  "caveats": "Figures come only from the vendor; the report does not say the city confirmed them. No figures from before the pilot are given, and caller satisfaction and problems fixed were not reported, so this shows use, not benefit. Some council members objected that it was tested without council approval, and one raised job losses. Dated to the council session where the figures were presented.",
+  "in_detail": "Emily answers calls 24 hours a day and can hold conversations of 10 to 40 minutes, according to ClickOnDetroit's report on the pilot. It took residents' calls to the Department of Neighborhoods in Council Districts 3 and 4. The figures are the vendor's counts for the pilot, with no comparison period or control districts.",
+  "sources": [
+    {
+      "title": "What, not who, is Emily? (BridgeDetroit)",
+      "url": "https://www.bridgedetroit.com/what-not-who-is-emily/",
+      "kind": "independent"
+    },
+    {
+      "title": "Residents in 2 Detroit districts now assisted by AI agent for city service calls (ClickOnDetroit)",
+      "url": "https://www.clickondetroit.com/news/local/2025/12/12/residents-in-2-detroit-districts-now-assisted-by-ai-agent-for-city-service-calls/",
+      "kind": "independent"
+    }
+  ]
+}

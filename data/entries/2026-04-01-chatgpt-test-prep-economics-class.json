@@ -1,0 +1,32 @@
+{
+  "id": "2026-04-01-chatgpt-test-prep-economics-class",
+  "date": "2026-04-01",
+  "added": "2026-12-22",
+  "title": "ChatGPT practice questions did not raise exam scores in an economics class: IZA paper",
+  "project": "chatgpt-exam-practice-microeconomics-study",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No significant exam effect against a section without it",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "Economists Stefani Milovanska-Farrington (University of Tampa) and Caleb Tomberlin (William and Mary), in three sections of an introductory microeconomics class.",
+  "in_short": "In an introductory economics course, students who used ChatGPT to make practice questions before an exam did no better than a section without it.",
+  "impact": "Across three sections and 95 students, a difference-in-differences comparison found no significant effect of a required ChatGPT practice assignment on the third exam. One estimate was a coefficient of -5.906 with a standard error of 4.221. An optional version also had no significant effect (IZA Discussion Paper 18522).",
+  "caveats": "One course in one semester, with about 30 students per section; sections, not students, got the assignment. A working paper, not yet peer reviewed. The paper does not say who taught the class, so it is rated self-reported, the lower reading. Dated to the 1st of the month because the paper gives only April 2026.",
+  "in_detail": "Exams 1 and 2 served as the before period. Before Exam 3, one section had a required assignment to generate practice questions and worked solutions with a provided prompt. A second had an optional version worth 3 extra points, and the third served as control. The balanced panel had 285 exam observations from spring 2025.",
+  "sources": [
+    {
+      "title": "AI-enhanced test preparation and student performance: evidence from an introductory economics class (IZA Discussion Paper 18522)",
+      "url": "https://docs.iza.org/dp18522.pdf",
+      "kind": "primary"
+    }
+  ]
+}

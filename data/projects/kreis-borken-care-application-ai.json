@@ -1,0 +1,6 @@
+{
+  "id": "kreis-borken-care-application-ai",
+  "name": "Kreis Borken care application AI",
+  "description": "An AI pipeline built with deepset's Haystack software that sorts the documents in care applications and checks applicants' finances for the district of Borken, Germany.",
+  "status": "active"
+}

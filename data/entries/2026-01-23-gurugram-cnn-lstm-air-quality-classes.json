@@ -1,0 +1,32 @@
+{
+  "id": "2026-01-23-gurugram-cnn-lstm-air-quality-classes",
+  "date": "2026-01-23",
+  "added": "2026-12-22",
+  "title": "Hybrid model graded Gurugram air quality a bit better than simpler ones: Galgotias",
+  "project": "galgotias-cnn-lstm-air-quality",
+  "category": "climate",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "significance_reason": "Compared only with the authors' simpler models, not forecasts in use",
+  "who": "Galgotias University and Bharati Vidyapeeth's College of Engineering in India, with the University of Hradec Králové, Skoda Auto University and Monash University Malaysia, in Scientific Reports.",
+  "in_short": "On past pollution readings for Gurugram, India, a model combining two common kinds of neural network sorted readings into air quality categories. It was slightly more accurate than either kind alone.",
+  "impact": "On the Scientific Reports paper, with engineered features the combined CNN-LSTM model reached an average F1 score of 0.9109 for air quality category classification. An LSTM alone scored 0.8788 and a CNN alone 0.8674. Without engineered features the scores were 0.8808, 0.8357 and 0.7036. The data were 2,898 records from the OpenWeather Air Pollution API for Gurugram in early 2024.",
+  "caveats": "Benchmarked only against the authors' own simpler models, not against forecasts or monitoring in use, so this is rated minor. One city and a few months of data from a weather service's API. The paper gives inconsistent details, including two end dates for the data and two batch sizes. No health effect was measured despite the title. An earlier preprint was not checked.",
+  "in_detail": "The model combines convolutional and long short-term memory layers to classify the air quality index into four categories. It uses six pollutants: PM10, PM2.5, ozone, sulphur dioxide, nitrogen dioxide and carbon monoxide. Precision, recall and F1 were compared with standalone CNN and LSTM models. A Wilcoxon test found the hybrid's F1 gains significant (p = 0.001953).",
+  "sources": [
+    {
+      "title": "Hybrid deep learning model for air quality prediction and its impact on healthcare (Scientific Reports, via PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12901979",
+      "kind": "primary"
+    }
+  ]
+}

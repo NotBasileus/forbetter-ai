@@ -18,6 +18,7 @@
   "evidence": "peer-reviewed",
   "method": "none",
   "outcome": "advance",
+  "updates": "2026-02-13-r-speak-aphasia-app-preprint",
   "who": "Sheffield Hallam University with the universities of Sheffield and Nottingham and several NHS trusts.",
   "in_short": "Four people with aphasia tried an early app that uses AI to turn their halting speech into clear sentences, and rated it usable. The study, first posted as a preprint in February 2026, is now peer reviewed.",
   "impact": "On the Journal of Medical Internet Research paper: four people with expressive aphasia gave the web prototype a mean System Usability Scale score of 75 (range 62.5 to 85). The authors treat scores above 70 as acceptable. Among 12 small models scored on 30 dialogues, Qwen2.5:3B did best at 0.814, with 0.6-second responses. Models under 1.5 billion parameters hallucinated markedly.",

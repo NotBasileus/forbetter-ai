@@ -1,0 +1,33 @@
+{
+  "id": "2026-07-17-purecontrol-veolia-wastewater-energy",
+  "date": "2026-07-17",
+  "added": "2026-12-22",
+  "title": "AI aeration control cut power 5.4% at 164 wastewater plants, study finds: Purecontrol",
+  "project": "purecontrol-veolia-wastewater",
+  "category": "food-water",
+  "regions": [
+    "France"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Electricity and emissions about 5-6% lower than without AI",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Economists at the Collège de France, ENS-PSL, Sciences Po, INSEAD, the London School of Economics and ETH Zurich, studying Purecontrol's system at Veolia wastewater plants.",
+  "in_short": "An outside study of more than a hundred French wastewater plants found that AI control of aeration cut electricity use and emissions slightly. It also saved money and helped plants meet ammonium limits.",
+  "impact": "The study compared plants and weeks with and without the AI as it was rolled out. Over the first 10 weeks, full-time AI control cut weekly electricity use per plant 5.4%, carbon emissions 6.0% and electricity spending 8.2%. Peak-hour use fell 7.4%. Ammonium fell 0.29 mg/L and nitrate 0.51 mg/L, and the odds of meeting ammonium discharge limits rose about 79%. Phosphate did not change significantly (NBER conference paper).",
+  "caveats": "A conference working paper, not yet peer reviewed. Purecontrol supplied the monitoring data, and the paper does not say whether any author works for Veolia or Purecontrol. Effects are averages over the first 10 weeks of use. Its abatement-cost and welfare estimates rest on modelling and are left out. It may have been presented earlier.",
+  "in_detail": "A quasi-experiment on the staggered rollout of Purecontrol's machine-learning digital twin, which controls aeration, across 164 Veolia wastewater plants in France. It covers January 2022 to July 2025, with about 2.2 million hourly observations. The main estimator handles continuous, switching treatment (de Chaisemartin and D'Haultfoeuille), with robustness checks that drop deliberate AI shutdowns. The AI's own computing used under 1% of the electricity it saved.",
+  "sources": [
+    {
+      "title": "Green AI in industry: quasi-experimental evidence from the water treatment sector (NBER conference paper)",
+      "url": "https://conference.nber.org/conf_papers/f240807.pdf",
+      "kind": "independent"
+    }
+  ]
+}

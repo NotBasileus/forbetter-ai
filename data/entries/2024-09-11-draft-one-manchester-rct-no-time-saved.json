@@ -1,0 +1,44 @@
+{
+  "id": "2024-09-11-draft-one-manchester-rct-no-time-saved",
+  "date": "2024-09-11",
+  "added": "2026-12-22",
+  "title": "AI drafting did not cut police report-writing time in a randomized trial: Draft One",
+  "project": "axon-draft-one",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No significant change in writing time versus officers without AI",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "setback",
+  "who": "Researchers at the University of South Carolina and Clemson University with the Manchester, New Hampshire, Police Department, testing Axon's Draft One.",
+  "in_short": "Police officers in Manchester, New Hampshire, who drafted reports from body camera audio with AI took no less time than officers without it. The maker says the tool halves writing time.",
+  "impact": "In a pre-registered randomized trial with 85 patrol officers and 755 reports, AI assistance did not significantly change report-writing time. The estimated effect was minus 29.66 minutes with a standard error of 39.62, against a historical average of 54.63 minutes per report. A difference-in-differences check over a full year of 6,084 reports also found no significant effect (CrimRxiv preprint; Journal of Experimental Criminology).",
+  "caveats": "One mid-sized department and one version of the tool. A Manchester police officer co-wrote the study, so it is rated self-reported. Report quality and accuracy were not measured. The estimate is very uncertain, so the trial shows no saving rather than ruling one out. The later journal version could not be dated beyond 2024, so it has no entry of its own.",
+  "in_detail": "Officers were randomly assigned to use Draft One or to write reports as usual. Draft One drafts narratives from body-worn camera audio with an OpenAI GPT-4 model. Writing time was measured per report and analysed with mixed-effects regression with a random intercept for each officer. Robustness checks included log models, dropping the longest reports and an event study.",
+  "sources": [
+    {
+      "title": "No Man's Hand: Artificial Intelligence Does Not Improve Police Report Writing Speed (CrimRxiv preprint, copy hosted by Rivista.AI)",
+      "url": "https://rivista.ai/wp-content/uploads/2024/10/No_Mans_Hand_Artificial_Intelligence_Does_Not_Imp.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "No man's hand: artificial intelligence does not improve police report writing speed (Journal of Experimental Criminology)",
+      "url": "https://link.springer.com/10.1007/s11292-024-09644-7",
+      "kind": "primary"
+    },
+    {
+      "title": "AI is writing police reports, but studies find it doesn't save time (Fast Company, from The Conversation)",
+      "url": "https://fastcompany.com/91650819/ai-police-reports-time-errors-research",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-03-02-red-panda-zoo-labgym-preprint",
+  "date": "2026-03-02",
+  "added": "2026-12-22",
+  "title": "AI sorted a red panda's behaviours but lost track of it most of the time: Aalborg Zoo",
+  "project": "aalborg-red-panda-labgym",
+  "category": "nature",
+  "regions": [
+    "Denmark"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Left 76% of time unscored, against 40% by hand",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Researchers led by Cino Pertoldi, using video from Aalborg Zoo in Denmark.",
+  "in_short": "Researchers tested machine learning software on recorded video of a red panda at a Danish zoo. It sorted behaviours fairly well when it found the animal, but often missed the panda among plants and rocks, leaving most time unscored.",
+  "impact": "On the Preprints.org preprint, the behaviour categorizer reached 76% overall accuracy. The animal detector's mean average precision was 72.3%, below the authors' 80% target. The model left 76.0% of observed time unclassified, against 40.1% for manual scoring. Its time budgets differed from manual ones, for example 0.1% resting against 19.7%, and 11.0% locomotion against 27.6%.",
+  "caveats": "One male red panda in one mixed-species enclosure, filmed by three cameras; the analysis used evening video from two days in October 2025. The authors trained and tested the models themselves, with manual scoring as the reference. A peer-reviewed version appeared in Animals in 2026 but could not be opened, so its figures may differ. Outcome is mixed: behaviour sorting worked when the animal was detected, but detection failed much of the time.",
+  "in_detail": "The team used LabGym, which pairs an object detector with a behaviour categorizer, on footage from three zones of the enclosure. Four behaviours were scored: locomotion, resting, consumption and grooming, with per-behaviour F1 scores from 0.68 to 0.84. Foliage, rocks, trees and the animal's camouflage caused most detection failures; the authors suggest pose estimation, background subtraction or thermal imaging.",
+  "sources": [
+    {
+      "title": "Applicability of Machine Learning in Behavioural Monitoring of the Red Panda (Ailurus fulgens) in Zoos (Preprints.org)",
+      "url": "https://www.preprints.org/manuscript/202603.0021",
+      "kind": "primary"
+    }
+  ]
+}

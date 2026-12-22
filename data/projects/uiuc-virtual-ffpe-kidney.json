@@ -1,0 +1,6 @@
+{
+  "id": "uiuc-virtual-ffpe-kidney",
+  "name": "Virtual FFPE for frozen kidney sections (University of Illinois)",
+  "description": "A generative adversarial model from the University of Illinois and MD Anderson that converts frozen kidney tissue images into the look of standard paraffin slides.",
+  "status": "active"
+}

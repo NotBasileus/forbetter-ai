@@ -1,0 +1,34 @@
+{
+  "id": "2026-04-13-navinote-chi-2026",
+  "date": "2026-04-13",
+  "added": "2026-12-22",
+  "title": "Peer review confirms AI voice guide's navigation gains for blind users: NaviNote",
+  "project": "navinote",
+  "category": "accessibility",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of the preprint's figures",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2026-03-01-navinote-blind-navigation-preprint",
+  "who": "Researchers at the University of Wisconsin-Madison, University College London and Niantic Spatial, at the ACM CHI 2026 conference.",
+  "in_short": "The study of an AI voice guide for blind and low-vision people passed peer review and was presented at a computing conference. Its results were first posted as a preprint.",
+  "impact": "The CHI 2026 paper, posted on arXiv, reports navigation success for 14 of 16 participants with NaviNote against 6 of 16 with TapTapSee. It also reports 82.8% of questions answered correctly.",
+  "caveats": "Dated to the conference's first day, 13 April 2026. The ACM proceedings page was not opened, so the published figures were read from the arXiv copy formatted for CHI. The same small, single-site study and limits apply.",
+  "in_detail": "CHI full papers are peer reviewed before acceptance. The arXiv copy is formatted as the CHI 2026 paper, so the figures are taken to match.",
+  "sources": [
+    {
+      "title": "NaviNote (CHI 2026 paper, arXiv 2603.08837)",
+      "url": "https://arxiv.org/html/2603.08837v1",
+      "kind": "primary"
+    }
+  ]
+}

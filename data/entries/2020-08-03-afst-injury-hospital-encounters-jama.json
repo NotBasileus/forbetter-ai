@@ -1,0 +1,40 @@
+{
+  "id": "2020-08-03-afst-injury-hospital-encounters-jama",
+  "date": "2020-08-03",
+  "added": "2026-12-22",
+  "title": "Children the risk tool flagged had more injury hospital visits: Allegheny",
+  "project": "allegheny-family-screening-tool",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Risk groups compared; no comparison with screening without the tool",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at Auckland University of Technology, the University of Southern California, Carnegie Mellon University and UPMC Children's Hospital of Pittsburgh, three of whom helped build the tool.",
+  "in_short": "On past records, children that Allegheny County's child abuse risk tool scored highest had about three times the injury hospital visits of the lowest-scored. This adds to an earlier study of how screeners used the score by checking whether it tracks real harm.",
+  "impact": "The JAMA Pediatrics paper covers 47,305 children referred from April 2010 to May 2016. The top 5% by risk score had 14.5 emergency or inpatient injury encounters per 100 children, against 4.9 for the bottom 50%. For abuse injuries the rates were 2.0 against 0.2, and for suicide or self-harm 1.0 against 0.1. Cancer visits, used as a placebo test, showed no link with the score.",
+  "caveats": "Three authors helped develop the tool and had county grants. A retrospective study of referrals made before the tool was in use. It shows the score tracks injury risk, not that using it prevented injuries. Only 28% of children matched to a hospital record, from one children's hospital. The link was weaker for Black children (odds ratio 2.11 for any injury) than for other children (4.13).",
+  "in_detail": "A retrospective cohort study linking child protection referrals with emergency department and inpatient records at Children's Hospital of Pittsburgh. The model was trained to predict foster care placement and had a validation AUC of 0.78. Injury rates were compared between the highest-scoring 5% of referred children and the lowest-scoring half, with cancer encounters as a placebo outcome.",
+  "updates": "2020-02-19-allegheny-screening-tool-human-overrides",
+  "sources": [
+    {
+      "title": "Hospital injury encounters of children identified by a predictive risk model for screening child maltreatment referrals: evidence from the Allegheny Family Screening Tool (JAMA Pediatrics)",
+      "url": "https://jamanetwork.com/journals/jamapediatrics/article-abstract/2769075",
+      "kind": "primary"
+    },
+    {
+      "title": "Hospital injury encounters of children identified by a predictive risk model (PubMed abstract)",
+      "url": "https://www.pubmed.gov/32761210/",
+      "kind": "primary"
+    }
+  ]
+}

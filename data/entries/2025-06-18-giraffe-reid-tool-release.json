@@ -1,0 +1,37 @@
+{
+  "id": "2025-06-18-giraffe-reid-tool-release",
+  "date": "2025-06-18",
+  "added": "2026-12-22",
+  "title": "Open tool matched giraffe photos with over 90% accuracy, Microsoft says: GIRAFFE",
+  "project": "giraffe-wildlife-reid",
+  "category": "nature",
+  "regions": [
+    "Tanzania"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "significance_reason": "Accuracy claim with no test or comparison described",
+  "who": "Microsoft's AI for Good Lab with the Wild Nature Institute, for giraffe surveys in Tanzania.",
+  "in_short": "Conservationists track giraffes by matching each animal's coat pattern across thousands of survey photos. Microsoft released a free tool that does the matching and says it turns days of work into minutes.",
+  "impact": "Microsoft's blog says GIRAFFE matches giraffes with over 90% accuracy, reaching 99% in many cases, at under two seconds a match. It says the tool turns work that took days into minutes. Each survey produces over 1,500 images. No test data, method or comparison is given.",
+  "caveats": "Microsoft's own figures for its own tool, with no description of how accuracy or time were measured. The blog reports no figures on how much the partner's surveys use it or any effect on giraffe protection, so it is rated early.",
+  "in_detail": "GIRAFFE (Generalized Image-based Re-Identification using AI for Fauna Feature Extraction) re-identifies individual giraffes from survey photos and was released as open source on GitHub. It was built with the Wild Nature Institute, for Tanzania's endangered giraffes, after more than a decade of collaboration. Microsoft says the approach can extend to other species.",
+  "sources": [
+    {
+      "title": "Big data for big animals: how AI is helping save Tanzania's endangered giraffes (Microsoft On the Issues)",
+      "url": "https://blogs.microsoft.com/on-the-issues/2025/06/18/how-ai-is-helping-save-endangered-giraffes/",
+      "kind": "primary"
+    },
+    {
+      "title": "Introducing GIRAFFE (Microsoft Research video)",
+      "url": "https://www.microsoft.com/en-us/research/video/introducing-giraffe-generalized-image-based-re-identification-using-ai-for-fauna-feature-extraction/",
+      "kind": "primary"
+    }
+  ]
+}

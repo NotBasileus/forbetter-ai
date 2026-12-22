@@ -1,0 +1,33 @@
+{
+  "id": "2025-12-18-baptist-memorial-eon-lung-nodules",
+  "date": "2025-12-18",
+  "added": "2026-12-22",
+  "title": "AI review of scan reports more than doubled lung nodules flagged: Baptist Memorial",
+  "project": "eon-lung-nodule-tracking",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Nodules found more than doubled in year one; no starting count",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Baptist Memorial Health Care, a hospital system in Tennessee, Mississippi and Arkansas, using a platform from the company Eon.",
+  "in_short": "Baptist Memorial's hospitals use AI to read radiology reports for lung nodules found by chance on scans done for other reasons. The health system says it found more than twice as many such nodules in the first year, and most flagged patients returned for follow-up.",
+  "impact": "Figures are from Baptist Memorial's oncology service line administrator, in Healthcare IT News. The system identified more than twice as many incidental pulmonary nodules in its first year with the platform. Baptist had believed its prevalence rate was 0.362%; a test on 2,000 radiology reports found 2.28%. The platform flagged 7,160 incidental findings in 2024. Of patients with incidental nodules, 89% returned for recommended follow-up, and 625 lung cancers have been identified to date.",
+  "caveats": "Figures come from the health system in a trade publication, with no outside check; the 2.28% came from a vendor test. No starting count, earlier follow-up rate or start date is given. Nodules found are a step toward earlier diagnosis; stage and survival were not reported. The AI's share is not separated from the follow-up programme. The result may be earlier. Rated in-use, not at-scale, as one health system's rollout.",
+  "in_detail": "Eon's computational linguistics engine analyses each dictated radiology report as it is filed. It flags incidental pulmonary nodules for a care-management workflow integrated with Epic. Staff use it across more than 20 hospitals and 100 imaging locations. The comparison is the system's own count before and after adoption, with no control sites. High-risk cases now reach a provider for review in about two days.",
+  "sources": [
+    {
+      "title": "Baptist Memorial bets on AI-enabled care management and wins (Healthcare IT News)",
+      "url": "https://www.healthcareitnews.com/news/baptist-memorial-bets-ai-enabled-care-management-and-wins",
+      "kind": "independent"
+    }
+  ]
+}

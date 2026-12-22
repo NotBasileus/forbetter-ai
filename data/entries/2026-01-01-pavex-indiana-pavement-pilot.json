@@ -1,0 +1,33 @@
+{
+  "id": "2026-01-01-pavex-indiana-pavement-pilot",
+  "date": "2026-01-01",
+  "added": "2026-12-22",
+  "title": "AI road scanner rated pavement within 5 points of human inspectors in pilot: PaveX",
+  "project": "pavex-pavement-assessment",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Matched human ratings; no time or cost figures",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Purdue University researchers led by Mohammad Jahanshahi, and the startup PaveX that grew from their work.",
+  "in_short": "In a pilot on Indiana roads, a vehicle-mounted AI kit rated pavement condition about as well as an experienced human inspector.",
+  "impact": "Per Civil Engineering magazine, a pilot in Indiana compared PaveX with human assessments. The system's pavement condition index scores were within plus or minus 5 points of the human ratings.",
+  "caveats": "The developers' own pilot as described in a magazine feature. No agency or outside evaluator is named, and the number of roads is not given. No measured time or cost savings are reported. The result may have been reported earlier by Purdue.",
+  "in_detail": "PaveX combines computer vision and depth sensing in a small hardware kit that mounts on any vehicle and computes a pavement condition index. The comparison is with experienced human road evaluators on the same Indiana roads.",
+  "sources": [
+    {
+      "title": "A new AI-powered tool could speed up road assessments (Civil Engineering, ASCE)",
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/civil-engineering-magazine/issues/magazine-issue/article/2026/01/a-new-ai-powered-tool-could-speed-up-road-assessments",
+      "kind": "independent"
+    }
+  ]
+}

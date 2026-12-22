@@ -1,0 +1,32 @@
+{
+  "id": "2026-04-13-ask-auckland-council-trial",
+  "date": "2026-04-13",
+  "added": "2026-12-22",
+  "title": "AI assistant made reporting local problems easier for trial users: Auckland Council",
+  "project": "ask-auckland-council",
+  "category": "public-services",
+  "regions": [
+    "New Zealand"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "80% found it easy, against 42% for existing channels",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Auckland Council in New Zealand, which trialled the assistant with residents.",
+  "in_short": "Auckland Council tested an AI chat assistant for reporting problems such as graffiti, dumping and missed bins. Nearly twice as many trial users found it easy as found the existing channels easy.",
+  "impact": "The trial ran from February 2026 with 1,000 Aucklanders chosen to reflect the city's demographics. In the trial, 80% found the assistant easy to use, compared with 42% for existing reporting channels (council news, 13 April 2026).",
+  "caveats": "Council figures; the page does not say how the 42% comparison was measured. Ease of use is a step from the benefit: there are no figures on reports made, accuracy or how fast problems were fixed. An earlier staff pilot is described without figures.",
+  "in_detail": "Ask Auckland Council is a conversational assistant, used in a web browser, for reporting graffiti, illegal dumping, roaming dogs, missed bin collections and noise. It was piloted with council staff before the resident trial.",
+  "sources": [
+    {
+      "title": "New AI assistant for fast, easy problem reporting (OurAuckland, Auckland Council)",
+      "url": "https://ourauckland.aucklandcouncil.govt.nz/news/2026/04/new-ai-assistant-for-fast-easy-problem-reporting/",
+      "kind": "primary"
+    }
+  ]
+}

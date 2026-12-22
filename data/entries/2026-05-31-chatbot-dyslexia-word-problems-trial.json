@@ -1,0 +1,32 @@
+{
+  "id": "2026-05-31-chatbot-dyslexia-word-problems-trial",
+  "date": "2026-05-31",
+  "added": "2026-12-22",
+  "title": "Chatbot practice lifted word-problem scores for pupils with dyslexia in a trial: Taiwan",
+  "project": "dyslexia-math-chatbot-taiwan",
+  "category": "education",
+  "regions": [
+    "Taiwan"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Gain over teacher-led practice not sizable from pages opened",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Researchers Li-Chih Wang and Hsu-Chan Kuo, in Taiwanese primary schools, with ethics approval from National Tsing Hua University; published in the Journal of Learning Disabilities.",
+  "in_short": "In a Taiwan school trial, pupils with dyslexia who practised arithmetic word problems with a chatbot improved more than pupils given usual teacher-led practice. Pupils driven more by interest gained most.",
+  "impact": "Per the journal paper, 83 pupils with dyslexia in grades 4 to 6 were randomly assigned to the chatbot (39) or a teacher (44). Each group had 12 sessions of 30 minutes over six weeks. The chatbot group's word-problem scores rose significantly (t = -15.42, p < .001), while the control group's did not (p = .642). The time-by-group interaction was F = 42.31, p < .001.",
+  "caveats": "A small, short trial with no follow-up; research staff were present and novelty may have inflated gains, as the authors note. The control was usual teacher-led practice, not equally tailored feedback. Post-test scores and an effect size were not visible on the page opened, so the gain could not be sized.",
+  "in_detail": "The tutor was built on the ChatGPT API and tuned on 150 word problems for grades 4 to 6. Assignment was individual and stratified by grade, with dosage matched across arms. Intrinsic motivation moderated the effect (beta = .276), while extrinsic motivation did not.",
+  "sources": [
+    {
+      "title": "AI chatbots and dyslexia: how AI chatbots empower students with dyslexia to master arithmetic word problems (Journal of Learning Disabilities)",
+      "url": "https://journals.sagepub.com/doi/10.1177/00222194261450136",
+      "kind": "primary"
+    }
+  ]
+}

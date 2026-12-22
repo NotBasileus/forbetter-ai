@@ -1,0 +1,6 @@
+{
+  "id": "sturgeon-cns-tumour-classifier",
+  "name": "Sturgeon",
+  "description": "A neural network from UMC Utrecht and the Princess Máxima Center that classifies brain and spinal cord tumours from rapid nanopore DNA sequencing during surgery.",
+  "status": "active"
+}

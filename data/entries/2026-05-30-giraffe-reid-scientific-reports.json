@@ -1,0 +1,33 @@
+{
+  "id": "2026-05-30-giraffe-reid-scientific-reports",
+  "date": "2026-05-30",
+  "added": "2026-12-22",
+  "title": "Peer-reviewed giraffe re-identification tool ran about 120 times faster: GIRAFFE",
+  "project": "giraffe-wildlife-reid",
+  "category": "nature",
+  "regions": [
+    "Tanzania"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "significance_reason": "Speed gain against baselines the abstract does not name",
+  "who": "Shahrzad Gholami, Caleb Robinson, Rahul Dodhia and Juan M. Lavista Ferres with Derek E. Lee and Monica L. Bond, in Scientific Reports; GIRAFFE is a Microsoft AI for Good Lab project.",
+  "in_short": "The giraffe photo-matching tool is now described in a peer-reviewed journal. In tests on past survey photos it was highly accurate, and far faster and cheaper than the methods it was compared with.",
+  "impact": "On the Scientific Reports abstract: on real-world giraffe datasets the system scored over 0.9 on nine standard metrics, some near perfect. It ran about 120 times faster than baseline methods and was 132 times more cost-effective.",
+  "caveats": "The abstract does not name the baseline methods, so the gains cannot be sized against what conservationists use, and this is rated minor. Tested on stored giraffe datasets; effects on field monitoring or giraffe numbers were not measured. Figures come from the abstract as listed on a journal-club page, because the journal page would not open.",
+  "in_detail": "The paper automates the key re-identification steps that existing methods handle with manual labelling, while keeping results interpretable. It reports accuracy across nine metrics on real giraffe datasets. It presents the pipeline as extendable to other species. It was published online ahead of print on May 30, 2026.",
+  "sources": [
+    {
+      "title": "An accurate, efficient, and accessible AI-powered solution for wildlife re-identification in conservation (Scientific Reports abstract, via CTisus journal club)",
+      "url": "https://ctisus.com/learning/journalclub/349724",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2025-06-18-giraffe-reid-tool-release"
+}

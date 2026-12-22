@@ -1,0 +1,6 @@
+{
+  "id": "ai-ffpe-frozen-section-translation",
+  "name": "AI-FFPE (Mahmood Lab)",
+  "description": "A deep learning model from Brigham and Women's Hospital that converts frozen-section tissue slides made during surgery into the look of standard paraffin slides.",
+  "status": "active"
+}

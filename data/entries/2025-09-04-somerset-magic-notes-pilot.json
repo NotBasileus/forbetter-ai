@@ -1,0 +1,33 @@
+{
+  "id": "2025-09-04-somerset-magic-notes-pilot",
+  "date": "2025-09-04",
+  "added": "2026-12-22",
+  "title": "Social workers report hours saved weekly with AI note-taking: Magic Notes in Somerset",
+  "project": "magic-notes",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Weekly admin time down 46%; less than a threefold cut",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Somerset Council's children's social care services, trialling Magic Notes from the social impact company Beam.",
+  "in_short": "Somerset Council trialled an AI tool that turns recordings of social work meetings into notes and reports. Staff in the trial said they spent much less time on paperwork, and the council is now rolling it out.",
+  "impact": "The trial involved 20 staff in children's social care. Practitioners reported saving around 11 hours a week each, and business support staff 5 hours. Assessments and reports were submitted 65% faster and overall weekly admin time fell 46% (council news page). Of pilot staff, 95% wanted to keep using it.",
+  "caveats": "Council figures with no method stated; the hours saved are staff reports. The trial's length is not given. Beam's national savings estimate is a projection and is not rated. Whether children and families got better or faster help is not shown. The page shows only a last-updated date, so the result may be earlier.",
+  "in_detail": "Magic Notes records meetings and drafts case notes, assessments and reports for practitioners to check. The trial covered children's social care and its business operations service, and the council is extending the tool to frontline social workers.",
+  "sources": [
+    {
+      "title": "Somerset social workers save time on admin thanks to AI tool Magic Notes (Somerset Council)",
+      "url": "https://www.somerset.gov.uk/news/somerset-social-workers-save-time-on-admin-thanks-to-ai-tool-magic-notes/",
+      "kind": "primary"
+    }
+  ]
+}

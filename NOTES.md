@@ -20,8 +20,8 @@ A rolling scratchpad for interactive sessions: how the site runs, and the issues
 
 ## Open items
 
-- **First runs on the current rules.** Read the next collector report (it should finish the recent window first, then work `data/leads.json`, most recent first) and the December 28 twice-monthly check, the first without a roundup issue. The scheduled task's own prompt for that check may still mention the roundup issue.
-- **Lead list size.** Older results now wait as leads. After two weeks on this order, compare the `waiting` count in the nightly reports; if it is still climbing, revisit the order, since the oldest leads and the `blocked` ones are reached last.
+- **First runs on the current rules.** Read the next collector report (it should finish the recent window first, then work the `waiting` and then the `blocked` leads in `data/leads.json`) and the December 28 twice-monthly check, the first without a roundup issue. The scheduled task's own prompt for that check may still mention the roundup issue.
+- **Lead list size.** Older results now wait as leads. After two weeks on this order, compare the `waiting` count in the nightly reports; if it is still climbing, revisit the order, or the searches kept for each step, since the oldest leads are reached last.
 - **Search tracker.** After about 10 nightly logs, run `python3 tools/search_stats.py` and prune the searches it flags.
 - **Backfill.** Not scheduled. If the owner runs a batch later, start with one cell and check its cost.
 

@@ -25,7 +25,7 @@ There is no fixed number. Finish every result the cell's searches find, writing 
 
 ## 4. Log the run
 
-Write or extend `data/search_log/backfill/<year>-<category>.json` in the same format as the nightly log (`prompts/collector.md`, section 6): `date` (today), `model` (the model you ran on), each search with an id of your choosing (such as `bf-2024-health-1`), and every candidate item with its outcome and, for `skipped`, a one-line reason naming the rule it failed. When extending a log from an earlier run on the cell, append to its searches and items. Then run `python3 tools/search_stats.py --check`.
+Write or extend `data/search_log/backfill/<year>-<category>.json` in the same format as the nightly log (`prompts/collector.md`, section 7): `date` (today), `model` (the model you ran on), each search with an id of your choosing (such as `bf-2024-health-1`), and every candidate item with its outcome and, for `skipped`, a one-line reason naming the rule it failed. When extending a log from an earlier run on the cell, append to its searches and items. Then run `python3 tools/search_stats.py --check`.
 
 ## 5. Record progress and publish
 

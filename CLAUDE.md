@@ -239,7 +239,7 @@ Each lead is `{title, date, url, category, kind, why, stop, tries, last_tried}`.
 - `why` says what is left to do, and what has already been checked.
 - `stop` names in a few words what blocked it, `tries` counts the runs in which it was blocked, and `last_tried` is the date of the latest. A `waiting` lead has `stop` and `last_tried` set to `null` and `tries` at 0.
 
-**Order.** Work `waiting` leads first, then `blocked` leads that are due. Within each kind, go by `date`, most recent first. A month or a year counts as its first day. Leads with no date at all come last.
+**Order.** Work `waiting` leads first, then `blocked` leads that are due. The nightly run keeps some searches back for each kind (`prompts/collector.md`). Within each kind, go by `date`, most recent first. A month or a year counts as its first day. Leads with no date at all come last.
 
 **Tries.** Running out of budget, time or memory is not a try: leave the lead as it was, adding anything learned to `why`. A `waiting` lead that turns out to be blocked becomes `blocked`, with `tries` at 1. A `blocked` lead is due once 7 days have passed since `last_tried`; if it is blocked again, add 1 to `tries` and update `last_tried`. At 3 tries it is closed: log it as `skipped` with the reason "could not be checked after 3 tries", naming the stop, and remove it.
 

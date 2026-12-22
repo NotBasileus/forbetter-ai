@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-08-orchard-canary-apple-yield",
+  "date": "2026-12-08",
+  "added": "2026-12-18",
+  "title": "Growers say AI estimates apple harvests about 95% accurately: Orchard AI Canary",
+  "project": "orchard-canary",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Growers' accuracy estimate; no measured comparison with hand counts",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Orchard AI, acquired by John Deere, and fruit growers using its Canary agent, including Wyckoff Farms in Washington.",
+  "in_short": "Fruit growers using an AI tool to estimate their harvests say it is about 95% accurate. One grower's own hand count turned out to be the wrong one.",
+  "impact": "Growers who use Canary say it is roughly 95% accurate at estimating harvest yields. At Wyckoff Farms in Prosser, Washington, it estimated in June that the harvest would be 15% lower in pounds of apples than the grower's own estimate from hand counts. At harvest, the grower found his own estimate was wrong. It costs about US$100 per acre a year.",
+  "caveats": "Growers' own reports in a news story, not a measured test. No comparison with standard hand counts across farms. Whether better estimates change growers' income or waste is not shown. The company's chief executive had claimed 95% or better since at least September 2026, without saying how it was measured.",
+  "in_detail": "Canary analyses orchard imagery to forecast harvest size for planning labour, storage and sales. The accuracy figure is growers' own estimate as reported to a journalist, and the Wyckoff example is a single season on one farm.",
+  "sources": [
+    {
+      "title": "Farmers are struggling. Could AI be part of the solution? (The Star, reprinting The New York Times of December 8, 2026)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/12/farmers-are-struggling-could-ai-be-part-of-the-solution",
+      "kind": "independent"
+    },
+    {
+      "title": "Orchard Robotics CEO: Growers 'shouldn't have to be data analysts' (AgFunderNews)",
+      "url": "https://agfundernews.com/%F0%9F%8E%A5-orchard-robotics-ceo-growers-shouldnt-have-to-be-data-analysts",
+      "kind": "independent"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-22",
+      "note": "Date corrected from 2026-12-12 to 2026-12-08, when The New York Times first published the story that The Star reprinted; id changed from 2026-12-12-orchard-canary-apple-yield. Clarified that June was when the estimate was made, not the harvest. Added the company's earlier accuracy claim to the caveats, with its source. Ratings unchanged."
+    }
+  ]
+}

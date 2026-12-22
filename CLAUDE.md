@@ -12,7 +12,7 @@ Most coverage of AI focuses on harms. This site exists to record the measurable 
 | `data/projects/*.json` | One small record per project: name, one-line description, status. Every entry belongs to a project. |
 | `data/taxonomy.json` | Categories, rating scales, outcomes, project statuses and organization types. The single source of truth for allowed values. |
 | `data/backfill.json` | The year-by-category checklist for adding past results (June 12, 2017 onward). |
-| `data/leads.json` | Results a run could not finish because of a hard stop (see Leads); the next run decides each one first. Not published. |
+| `data/leads.json` | Results found but not yet decided, either waiting their turn or blocked (see Leads). The nightly run works them after the recent results. Not published. |
 | `data/search.json` | The nightly search plan: queries by category, the sites to search, deep-dive and language rotations. Each search has a stable id. Not published. |
 | `data/search_log/` | One file per night: which searches ran, and every result considered with what became of it. The only record of what was left out. Not published. |
 | `data/search_report.md` | Which searches are finding results and which are flagged for review, from `tools/search_stats.py`. Not published. |
@@ -102,7 +102,7 @@ A release (a product, feature, model or tool) counts when it clears the bar. An 
 
 Leave out: funding rounds, partnerships and deals, announcements and launches with no reported result, items whose only figures are expectations or projections, opinion pieces, predictions, market reports, and articles that only re-report an older result. Popularity or excitement is a reason to look closely, never a reason to rate something higher.
 
-Date never excludes a qualifying result. The search window tells a run where to look, not what to keep: a result found outside it is still added, after it is checked on its own sources against every rule here, never held back for its date alone. A result that first became public more than 60 days ago is added the same way, and the feed leaves it out, so subscribers only get recent news.
+Date never excludes a qualifying result. The search window tells a run where to look, not what to keep: a result found outside it is still added, after it is checked on its own sources against every rule here. The nightly run finishes recent results first and saves older ones as leads to work next (see Leads); that changes when they are decided, never whether they qualify. A result that first became public more than 60 days ago is added the same way, and the feed leaves it out, so subscribers only get recent news.
 
 A project already on the site gets a new entry only for a material new result. Set `updates` to the earlier entry and say what changed in `in_short`.
 
@@ -226,21 +226,28 @@ The RSS feed only carries entries whose `date` is within 60 days of their `added
 
 ## Leads
 
-A run finishes every result it finds, however many there are. Each one ends as an entry or as a logged `skipped` with its reason. A lead in `data/leads.json` is only for a result that a hard stop kept the run from deciding. These are never reasons for a lead: the number of results, wanting to publish sooner, a missing exact date (an undated result is skipped; see Verification and sourcing), or a close call on a rating, outcome or whether it qualifies. Those have rules: date by the earliest confirmed date or, failing that, the reporting article's date; take the lower reading; leave out a figure you cannot confirm.
+A lead in `data/leads.json` is a result that has been found but not yet decided. Every lead ends as an entry or as a logged `skipped` with its reason. There are two kinds:
 
-A hard stop is one of:
+- `waiting`: nothing is known to be wrong with it; the work is not finished. Either the nightly run met an older result while covering the recent window and saved it for later, or the run's search budget, time or working memory ran out first.
+- `blocked`: the page that holds a figure or date the entry needs will not open (refused, paywalled, timing out) and no other page you can open carries it, or a tool or safety filter refuses to read the source or write the entry. If the run ends before you have looked for another page, the lead is still `waiting`; say in `why` which page would not open.
 
-- the page that holds a figure or date the entry needs will not open (blocked, paywalled, timing out), and no other page you can open carries it;
-- a tool or safety filter refuses to read the source or write the entry;
-- the run itself is ending, because its time or working memory is about to run out. Stop at a finished entry and carry the rest.
+These are never reasons for a lead: the number of results, wanting to publish sooner, a missing exact date (an undated result is skipped; see Verification and sourcing), or a close call on a rating, outcome or whether it qualifies. Those have rules: date by the earliest confirmed date or, failing that, the reporting article's date; take the lower reading; leave out a figure you cannot confirm. An older result that plainly fails a rule is logged as `skipped` when it is met, never saved as a lead.
 
-Each lead is `{title, date, url, category, why, stop, tries, last_tried}`. `stop` names the hard stop in a few words, `why` says what is left to do, `tries` counts the runs that have attempted it (1 when the lead is created) and `last_tried` is that date.
+Each lead is `{title, date, url, category, kind, why, stop, tries, last_tried}`.
 
-Any run that opens a lead takes it to a decision: write it up, or log it as `skipped` with its reason and remove it. A lead stays only if the same hard stop holds again; then add 1 to `tries` and update `last_tried`. A lead that reaches 3 tries is closed: log it as `skipped` with the reason "could not be checked after 3 tries", naming the stop. A lead with no `stop` was carried over under an older rule: decide it on its first attempt. It stays only if a hard stop is actually met, and then it gets `stop`, with `tries` set to 1. Work leads oldest first. Leads a run did not reach stay unchanged.
+- `date` is the result's first public date as far as it is known: a full date, a month (`2026-12`), a year (`2026`), or `null`.
+- `why` says what is left to do, and what has already been checked.
+- `stop` names in a few words what blocked it, `tries` counts the runs in which it was blocked, and `last_tried` is the date of the latest. A `waiting` lead has `stop` and `last_tried` set to `null` and `tries` at 0.
+
+**Order.** Work `waiting` leads first, then `blocked` leads that are due. Within each kind, go by `date`, most recent first. A month or a year counts as its first day. Leads with no date at all come last.
+
+**Tries.** Running out of budget, time or memory is not a try: leave the lead as it was, adding anything learned to `why`. A `waiting` lead that turns out to be blocked becomes `blocked`, with `tries` at 1. A `blocked` lead is due once 7 days have passed since `last_tried`; if it is blocked again, add 1 to `tries` and update `last_tried`. At 3 tries it is closed: log it as `skipped` with the reason "could not be checked after 3 tries", naming the stop, and remove it.
+
+**Opening a lead.** Search for the lead's exact title before opening its saved address, so that the address comes from a search result. A lead whose address already came up in this run's own searches needs no second search. If the search does not return the address, use another page it returns that carries the same result; if there is none, try the saved address once.
 
 ## Don'ts
 
 - Never invent or round a number away from its source. Never fill a gap from memory.
 - Never change an entry's `id` (except with a corrected `date`, as above), or delete a published entry; add a correction instead.
 - Never pad: a night with no qualifying results adds nothing.
-- Never cap a run. Add every result that qualifies, however many or few. Leave a lead in `data/leads.json` only for a hard stop (see Leads), never to finish sooner.
+- Never cap a run. Add every result that qualifies, however many or few. Leave a lead in `data/leads.json` only as Leads describes, never to finish sooner.

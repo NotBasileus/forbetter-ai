@@ -16,7 +16,7 @@ For each of those entries:
 - Check that each entry is dated to the result's first public appearance; if an earlier preprint or announcement exists, add the original as its own entry and link this one to it with `updates` and a correction note. Finding newer results is the nightly run's job, not this one's.
 - Merge or remove nothing; if two entries cover the same result, keep the earlier one and add a correction to the later one saying it duplicates the earlier entry.
 
-Then check the leads: count those in `data/leads.json`, and those added and closed since the last check (from the search logs). Name any lead with no `stop` that was added since the last check, and any at 2 or more tries.
+Then check the leads: count the `waiting` and `blocked` ones in `data/leads.json`, and those added and closed since the last check (from the search logs). Say whether the `waiting` count has grown since the last check. Name any lead with no `kind`, any `blocked` lead with no `stop`, and any at 2 or more tries.
 
 Then review the searching: run `python3 tools/search_stats.py`, which rewrites `data/search_report.md` from the nightly logs.
 

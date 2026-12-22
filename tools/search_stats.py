@@ -16,7 +16,7 @@ Each nightly log looks like:
 Backfill runs write data/search_log/backfill/<year>-<category>.json in the same format
 (date = the latest run on that cell); --check validates them, but they stay out of the
 search stats, since their searches are not in the nightly plan.
-outcome is one of: entry (became an entry tonight), lead (qualifies, carried over),
+outcome is one of: entry (became an entry tonight), lead (still waiting or blocked when the run ended),
 skipped (left out; carries a one-line reason), on-site (already an entry on the site).
 """
 import argparse

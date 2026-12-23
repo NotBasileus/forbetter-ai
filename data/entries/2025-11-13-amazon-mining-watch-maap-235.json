@@ -1,0 +1,32 @@
+{
+  "id": "2025-11-13-amazon-mining-watch-maap-235",
+  "date": "2025-11-13",
+  "added": "2026-12-23",
+  "title": "AI mapped 37,109 hectares of new Amazon gold mining in 2025: Amazon Mining Watch",
+  "project": "amazon-mining-watch",
+  "category": "nature",
+  "regions": [
+    "Amazon basin"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Area mapped, with no accuracy check or enforcement result",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Amazon Conservation's MAAP program, with Earth Genome and the Pulitzer Center's Rainforest Investigations Network, which run Amazon Mining Watch.",
+  "in_short": "A platform that uses AI to spot gold mining in satellite images mapped new mining in every Amazon country in 2025. More than 200 protected areas and Indigenous territories had new mining.",
+  "impact": "Amazon Mining Watch mapped 37,109 hectares of recent gold mining expansion in 2025, including 15,538 in Brazil, 6,511 in Peru and 4,942 in Guyana. New mining appeared in 222 protected areas and Indigenous territories, covering 14,004 hectares (MAAP #235).",
+  "caveats": "The operator's own counts. No accuracy figure is given, and MAAP says the data is meant for timely estimates, not precise areas. No raids, prosecutions or other action were linked to the detections. Whether mining is illegal is presumed from location, not checked.",
+  "in_detail": "A machine learning model scans 10-metre Sentinel-2 satellite images and produces mining alerts on a 480-metre grid. Updates moved to a quarterly cycle, which MAAP calls near-real-time detection. A separate calculator from Conservation Strategy Fund estimates the social and environmental cost of mining damage.",
+  "sources": [
+    {
+      "title": "MAAP #235: AI-powered detection of Amazon gold mining deforestation in real-time (MAAP, Amazon Conservation)",
+      "url": "https://www.maapprogram.org/amazon-gold-mining-2025/",
+      "kind": "primary"
+    }
+  ]
+}

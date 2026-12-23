@@ -1,0 +1,32 @@
+{
+  "id": "2026-08-12-udel-disability-services-chatbot-study",
+  "date": "2026-08-12",
+  "added": "2026-12-23",
+  "title": "Chatbot beat PDFs for disability-services answers in study: University of Delaware",
+  "project": "udel-disability-services-chatbot",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Gain over searching the documents not sized on the page",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers in communication and nursing at the University of Delaware, with an advisory board of disabled people and caregivers.",
+  "in_short": "In a University of Delaware study, people with disabilities and caregivers answered benefit questions more accurately with a chatbot than by searching the documents. They also found the task less of a burden.",
+  "impact": "Per the university's news report, 334 people with disabilities or caregivers took part. Half used a closed chatbot trained on public disability-services documents, and half searched the original PDFs. The chatbot group reported significantly lower administrative burden and answered more accurately. The PDF group gave more blank or could-not-find answers. No figures beyond the sample size are given.",
+  "caveats": "Reported by the researchers' university, with no paper, effect sizes or statistics found, so the gain could not be sized. The page does not say how people were assigned to groups. Participants answered common questions set by the study, not their own cases. The model behind the chatbot is not named. Whether participants preferred it is still to be studied.",
+  "in_detail": "Communication and nursing researchers ran the study, guided by an advisory board of disabled people and caregivers. The chatbot was a closed generative AI system limited to public disability-services documents. Outcomes were answer accuracy and administrative burden, the effort of dealing with paperwork and rules. Online interviews are planned next.",
+  "sources": [
+    {
+      "title": "Cutting through complexity: UD study finds AI chatbot helps people with disabilities, caregivers navigate service information (UDaily, University of Delaware)",
+      "url": "https://www.udel.edu/udaily/2026/august/artificial-intelligence-disability-services-chatbot-research/",
+      "kind": "primary"
+    }
+  ]
+}

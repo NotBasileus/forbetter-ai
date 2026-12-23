@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-21-gpt-ada-m-theory-accelerating-universe",
+  "date": "2026-12-21",
+  "added": "2026-12-23",
+  "title": "Simpler M-theory model of an accelerating universe, built with AI: OpenAI GPT-Ada",
+  "project": "gpt-ada-m-theory-cosmology",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Simpler than earlier models; gain not sized and not checked outside",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Physicists G. Bruno De Luca, Gonzalo Torroba and Eva Silverstein, a Stanford physicist who also lists an OpenAI affiliation, with OpenAI's GPT-Ada model.",
+  "in_short": "Three physicists working with an OpenAI model posted a theory paper on a universe whose expansion speeds up. OpenAI calls it the simplest such model yet in M-theory, a leading approach to quantum gravity. No one outside the team has checked it.",
+  "impact": "Per OpenAI's December 21, 2026 post, preprint arXiv 2612.30255 gives the simplest model yet of stable, accelerating expansion in M-theory. It builds on the authors' earlier work (arXiv 2104.13380), which showed how the Casimir force could help balance the extra dimensions. The post says physicists have worked for nearly three decades to fit the accelerating expansion, found in 1998, into M-theory. Neither the post nor R&D World gives a measure of how much simpler the new model is.",
+  "caveats": "Reported by OpenAI and a team that includes an OpenAI-affiliated physicist; no peer review or outside check is reported. The post says GPT-Ada helped build the model, devise stability checks and run calculations, without separating its share. R&D World says the physicists could verify the basic mechanism but found the AI's stability argument harder to follow. The arXiv posting date could not be confirmed; it may be slightly earlier.",
+  "in_detail": "The question is whether three space dimensions can expand at an accelerating rate while seven others stay small and stable. The construction combines quantum vacuum (Casimir) effects with ingredients from Giddings, Kachru and Polchinski, and from Hořava and Witten. The physicists worked with the model to devise stability checks and run numerical calculations. The paper concludes the extra dimensions settle back after small disturbances, under its stated assumptions.",
+  "sources": [
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems (OpenAI)",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "kind": "primary"
+    },
+    {
+      "title": "OpenAI's restricted GPT-Ada helps tackle two decades-old problems in theoretical physics (R&D World)",
+      "url": "https://www.rdworldonline.com/openai-gpt-ada-theoretical-physics-m-theory-standard-model/",
+      "kind": "independent"
+    }
+  ]
+}

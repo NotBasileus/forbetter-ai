@@ -1,0 +1,44 @@
+{
+  "id": "2026-09-23-oeaw-apollo-greek-text-restoration",
+  "date": "2026-09-23",
+  "added": "2026-12-23",
+  "title": "AI fills gaps in damaged Greek papyri in tests: Austrian Academy of Sciences Apollo",
+  "project": "oeaw-apollo",
+  "category": "science",
+  "regions": [
+    "Austria",
+    "Global"
+  ],
+  "org_types": [
+    "research institute",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Matched scholars in about 77% of documentary cases; gain unsized",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Austrian Academy of Sciences researchers led by Anna Dolganov, with study lead author Hope McGovern, building Apollo with Mistral AI and SAIL Reply.",
+  "in_short": "An AI model trained on Ancient Greek suggests likely words for gaps in damaged papyri and inscriptions. In tests on known texts, experts judged most of its suggestions for everyday papyrus documents about as good as scholars' own readings.",
+  "impact": "For gaps of up to 10 characters, the right reading was among its top 20 suggestions in 80.6% of documentary papyri. The rates were 54.6% for literary papyri and 61% for stone inscriptions (Greek Reporter, on the team's arXiv preprint). In a blind study with 20 specialists, its suggestions were at least as plausible as published restorations in about 77% of documentary papyrus cases. Experts generally preferred them to two earlier systems, Ithaca and Eric Cullhed's model.",
+  "caveats": "Figures come from the developers' own preprint, as reported by news sites; the preprint would not open. It was posted in September 2026, possibly a few days before this date. No figure is given for the comparison with earlier systems. Accuracy was clearly lower on literary texts and inscriptions. Use by papyrologists on unread texts is not measured.",
+  "in_detail": "The model was trained on about 600 million words of Greek from antiquity to 1900. Researchers masked passages in known texts and checked whether the original reading appeared among its top 20 suggestions. Specialists then judged its suggestions blind against existing restorations. A first version is free to use online, per HeritageDaily.",
+  "sources": [
+    {
+      "title": "AI cracks the code of papyrus: the Austrian Academy of Sciences unravels the secrets of ancient texts with Mistral and Reply (OeAW)",
+      "url": "https://oeaw.ac.at/en/news/ai-cracks-the-code-of-papyrus-the-austrian-academy-of-sciences-unravels-the-secrets-of-ancient-texts-with-mistral-and-reply",
+      "kind": "primary"
+    },
+    {
+      "title": "AI reconstructs missing passages in 2,000-year-old texts (HeritageDaily)",
+      "url": "https://www.heritagedaily.com/2026/09/ai-reconstructs-missing-passages-in-2000-year-old-texts/159388",
+      "kind": "independent"
+    },
+    {
+      "title": "AI reconstructs ancient Greek texts (Greek Reporter)",
+      "url": "https://greekreporter.com/2026/09/24/ai-reconstruct-ancient-greek-texts-herculaneum/",
+      "kind": "independent"
+    }
+  ]
+}

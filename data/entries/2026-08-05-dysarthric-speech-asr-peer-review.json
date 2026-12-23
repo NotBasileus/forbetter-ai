@@ -1,0 +1,38 @@
+{
+  "id": "2026-08-05-dysarthric-speech-asr-peer-review",
+  "date": "2026-08-05",
+  "added": "2026-12-23",
+  "title": "Peer review confirms speech-to-text AI fails severe dysarthria: Strathclyde",
+  "project": "commercial-asr-dysarthric-speech",
+  "category": "accessibility",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "updates": "2025-12-19-dysarthric-speech-asr-benchmark",
+  "who": "Researchers at the University of Strathclyde, in the International Journal of Intelligent Systems.",
+  "in_short": "A test of AI speech-to-text on recordings of people with dysarthria, which slurs speech, passed peer review. The tools still handled mild cases well but got over half the words wrong in severe cases. Mild-case errors came out lower than in the preprint.",
+  "impact": "On the published paper, using 732 TORGO utterances from 8 speakers, mild-dysarthria word error rates ranged from 0.87% (GPT-4o) to 7.56% (Gemini 2.5 Flash). The leading systems were around 1% to 2%, where the preprint gave 3–5%. Severe word error rates topped 51% for every system, from 51.77% for AssemblyAI, against above 49% in the preprint. A verbatim-transcription prompt cut GPT-4o's severe error rate from 60.1% to 52.9%; Gemini 2.5 Flash got worse, at 72.9%.",
+  "caveats": "Tested on an existing research recording set from 8 speakers, 5 with cerebral palsy and 3 with ALS, not with people using the tools. The services were tested on 17 and 18 September 2025 and may have changed since. No comparison with human listeners.",
+  "in_detail": "Peer-reviewed version of the arXiv preprint, benchmarking four speech recognition services and four multimodal models zero-shot, stratified by severity. The revised paper filters 3,154 utterances to 732 and tests several prompt variants; prompting helped OpenAI's models but not Google's.",
+  "sources": [
+    {
+      "title": "Benchmarking commercial speech recognition and multimodal large language models on dysarthric speech (International Journal of Intelligent Systems; Strathprints record)",
+      "url": "https://strathprints.strath.ac.uk/96698/",
+      "kind": "primary"
+    },
+    {
+      "title": "Benchmarking commercial speech recognition and multimodal large language models (accepted manuscript PDF, Strathprints)",
+      "url": "https://strathprints.strath.ac.uk/96698/7/Alsayegh-Masood-IJIS-2026-Benchmarking-commercial-speech-recognition-and-multimodal-large-language-models.pdf",
+      "kind": "primary"
+    }
+  ]
+}

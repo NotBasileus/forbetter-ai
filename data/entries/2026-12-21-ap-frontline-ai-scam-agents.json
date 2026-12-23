@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-21-ap-frontline-ai-scam-agents",
+  "date": "2026-12-21",
+  "added": "2026-12-23",
+  "title": "AI decoy personas surfaced scam accounts and 51 crypto wallets: AP and FRONTLINE",
+  "project": "ap-frontline-scam-decoy-agents",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Counts of accounts and wallets found, with nothing to compare",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Associated Press and PBS FRONTLINE, with agents built by the fraud prevention firm ForenSwiss and wallet tracing by TRM Labs.",
+  "in_short": "In a months-long test by reporters, three AI personas chatted with suspected scammers online and exposed accounts and crypto wallets. Meta removed or flagged some accounts once told, but many scammers simply moved to new ones.",
+  "impact": "The three agents surfaced 51 crypto wallet addresses, more than two dozen suspicious Facebook and WhatsApp accounts and 144 Telegram accounts (AP and FRONTLINE). One persona was approached by more than 100 apparent scammers in nine months. After AP reported accounts, Meta blocked eight more, put scam warnings on four WhatsApp accounts and took one offline. It had already blocked at least eight on its own.",
+  "caveats": "Counts come from the newsroom that commissioned and ran the agents, with no comparison against human decoys or the platforms' own detection. Telegram did not say whether it acted on the accounts flagged to it, and two reported Telegram accounts stayed online. Scammers often switched accounts, numbers and apps. Some scammers spotted the bots. No money saved or victims protected was measured.",
+  "in_detail": "ForenSwiss gave each persona an AI-generated name, backstory and profile photos. The agents talked with suspected scammers mainly on Telegram, and also on Facebook and WhatsApp. People supervised every exchange, and the agents could not pay anyone or encourage crimes. Wallet addresses went to TRM Labs, which linked the wider network to more than $19 million over five months in 2025.",
+  "sources": [
+    {
+      "title": "Meet Dorothy, Karen and Travis, the AI agents we sent to catch scammers (AP and FRONTLINE, on PBS)",
+      "url": "https://www.pbs.org/wgbh/frontline/article/ai-agents-catch-scammers/",
+      "kind": "primary"
+    },
+    {
+      "title": "Meet Dorothy, Karen and Travis, the AI agents we sent to catch scammers (AP, via Anchorage Daily News)",
+      "url": "https://www.adn.com/nation-world/2026/12/21/meet-dorothy-karen-and-travis-the-ai-agents-we-sent-to-catch-scammers/",
+      "kind": "primary"
+    }
+  ]
+}

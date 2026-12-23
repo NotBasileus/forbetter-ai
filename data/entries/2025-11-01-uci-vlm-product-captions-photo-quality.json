@@ -1,0 +1,32 @@
+{
+  "id": "2025-11-01-uci-vlm-product-captions-photo-quality",
+  "date": "2025-11-01",
+  "added": "2026-12-23",
+  "title": "AI named products in blind users' photos well, except in poor-quality shots: UC Irvine",
+  "project": "uci-vlm-product-captioning-study",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy by photo quality; no comparison with human describers",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Researchers at the University of California, Irvine and Northwestern University, testing four vision-language models including GPT-4.1 and Gemini 2.5 Flash.",
+  "in_short": "Researchers tested four AI models on an existing set of product photos taken by blind and low-vision people. The best models named the product almost every time in clear photos. They failed about one time in four when photos were blurry, badly framed or rotated.",
+  "impact": "On the arXiv paper, across 1,859 product photos from blind and low-vision users, GPT-4.1 identified the product in 98.5% of high-quality images. It managed 74.9% of images with quality problems, and 69.4% with several problems. Gemini 2.5 Flash scored 95.7% and 71.7%. The open models Llama 3.2 90B and Molmo 72B fell to 44.1% and 36.1% on low-quality images.",
+  "caveats": "Tested on an existing photo dataset, not in live use of apps such as Be My AI; four researchers coded correctness. There was no comparison with human describers. 1,130 of the 1,859 photos had quality problems. In the authors' survey of 86 blind and low-vision people, most said taking a good photo was the hardest part. Dated to 1 November 2025 from the arXiv number; it may be later.",
+  "in_detail": "The team drew high- and low-quality product images from the VizWiz dataset and generated 7,436 captions with four vision-language models. Each was coded for correct identification (Krippendorff's alpha 0.859). Blur, framing and rotation each cut the odds of a correct answer sharply in regression models. The paper appears in the CHI 2026 proceedings.",
+  "sources": [
+    {
+      "title": "'It's trained by non-disabled people': evaluating how image quality affects product captioning with vision-language models (arXiv 2511.08917)",
+      "url": "https://arxiv.org/pdf/2511.08917",
+      "kind": "primary"
+    }
+  ]
+}

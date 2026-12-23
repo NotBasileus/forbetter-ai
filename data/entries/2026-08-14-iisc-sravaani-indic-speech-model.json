@@ -1,0 +1,43 @@
+{
+  "id": "2026-08-14-iisc-sravaani-indic-speech-model",
+  "date": "2026-08-14",
+  "added": "2026-12-23",
+  "title": "Open speech-to-text model covers 65 Indian languages and dialects: IISc SraVaani",
+  "project": "iisc-sravaani",
+  "category": "accessibility",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Typical gain over other systems not given; best case only",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The SPIRE Lab at the Indian Institute of Science and ARTPARK, with support from Google.",
+  "in_short": "Indian researchers released a free speech-to-text model for 65 Indian languages and dialects, more than 40 of which most such systems do not support. In benchmark tests it beat other systems, by a wide margin in one smaller language.",
+  "impact": "IISc says SraVaani had the lowest average word error rate of the systems it evaluated on eight public benchmarks, without giving the average. For Garo, its word error rate was 9.5%, against 69.4% for the next-best system (Business News This Week; Analytics India Magazine). The model card lists error rates by language, from 9.5 for Garo and 12.4 for Hindi to above 70 for several dialects.",
+  "caveats": "IISc's own figures; the comparison systems are not named, and Garo is its best result, not a typical one. Error rates stay high for many smaller dialects. The model card lists 63 languages and dialects, against 65 in the announcement. It is an open model with no reported use or test with speakers of these languages. Dated by the earliest report found, of August 14; the release may be slightly earlier.",
+  "in_detail": "A FastConformer model of about 430 million parameters, pretrained from scratch on over 31,000 hours of Vaani speech. It was fine-tuned on about 31,270 hours across Indian languages, including open datasets. Vaani recorded 156,000 speakers across 165 districts. IISc says it is released on Hugging Face under an MIT licence.",
+  "sources": [
+    {
+      "title": "SraVaani model card (ARTPARK-IISc, Hugging Face)",
+      "url": "https://huggingface.co/ARTPARK-IISc/SraVaani",
+      "kind": "primary"
+    },
+    {
+      "title": "IISc's SPIRE Lab enables voice AI for 60+ Indic languages, created open-source SraVaani (Business News This Week)",
+      "url": "https://businessnewsthisweek.com/technology/iiscs-spire-lab-enables-voice-ai-for-60-indic-languages-created-open-source-sravaani/",
+      "kind": "independent"
+    },
+    {
+      "title": "IISc's SPIRE Lab open-sources SraVaani speech model for low-resource Indian languages (Analytics India Magazine)",
+      "url": "https://analyticsindiamag.com/ai-news/iiscs-spire-lab-open-sources-sravaani-speech-model-for-low-resource-indian-languages",
+      "kind": "independent"
+    }
+  ]
+}

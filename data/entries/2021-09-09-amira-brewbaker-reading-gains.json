@@ -1,0 +1,33 @@
+{
+  "id": "2021-09-09-amira-brewbaker-reading-gains",
+  "date": "2021-09-09",
+  "added": "2026-12-23",
+  "title": "Reading proficiency rose 15 points at an Alabama school using an AI tutor: Amira",
+  "project": "amira-reading-tutor",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Proficiency under 20% to 34%; well under threefold",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Brewbaker Primary School in Montgomery, Alabama, using Amira, an AI reading tutor.",
+  "in_short": "An Alabama primary school used an AI tutor that listens to children read aloud. The principal reports that the share of pupils reading proficiently rose between 2019 and 2021, and credits the tutor in part.",
+  "impact": "Per the principal, speaking to The Hechinger Report, under 20% of pupils were proficient on the school's reading assessments in 2019. In 2021 the figure was 34%, a rise of 15 percentage points. The article also says, without naming who measured it, that second graders doubled their words read correctly per minute after two months on Amira.",
+  "caveats": "Figures come from the principal, reported by a journalist, with no comparison school and no named test. The principal joined in 2020 and the period spans pandemic disruption, so other changes may explain part of the rise. She credits the tutor only in part. The reading-rate gain has no comparison group. Her 2022 article, recorded in a later entry, gives a different 2021 figure; the measures may differ.",
+  "in_detail": "A single-school before-and-after comparison on the school's own reading assessments, 2019 to 2021. The school served over 700 pupils from pre-K to grade 2 in 2020. Amira listens to children read short stories aloud and tracks sight words, decoding and vocabulary; its makers recommend 40 minutes a week. The reading-rate figure is a two-month gain in words correct per minute for second graders.",
+  "sources": [
+    {
+      "title": "Can an AI tutor teach your child to read? (The Hechinger Report)",
+      "url": "https://hechingerreport.org/?p=82021",
+      "kind": "independent"
+    }
+  ]
+}

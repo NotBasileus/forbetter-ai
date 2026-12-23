@@ -1,0 +1,32 @@
+{
+  "id": "2026-02-14-india-npss-pest-surveillance",
+  "date": "2026-02-14",
+  "added": "2026-12-23",
+  "title": "AI pest identification app used by over 10,000 extension workers: India's NPSS",
+  "project": "india-national-pest-surveillance-system",
+  "category": "food-water",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use and coverage counts only; no benefit measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "India's Ministry of Agriculture and Farmers Welfare, in a Press Information Bureau backgrounder.",
+  "in_short": "India's national pest app lets farmers and extension workers photograph damaged crops and get an AI identification of the pest or disease with advice. The government says over 10,000 extension workers use it; no effect on crop losses has been measured.",
+  "impact": "Per the government's February 14, 2026 backgrounder, the system was launched in 2024 and covers 66 crops and more than 432 pest species. As of December 2025, over 10,000 extension workers used it.",
+  "caveats": "Government figures on use and coverage only; no measure of detection accuracy, crop losses avoided or farmers' incomes is given. The backgrounder gives no farmer user count.",
+  "in_detail": "Farmers and extension staff upload images of affected crops or pests through a mobile app or portal. AI and machine learning models identify the problem, and image analytics return real-time pest and disease management advice.",
+  "sources": [
+    {
+      "title": "Artificial Intelligence transforming Indian agriculture (Press Information Bureau backgrounder)",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026214789901.pdf",
+      "kind": "primary"
+    }
+  ]
+}

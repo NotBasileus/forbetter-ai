@@ -1,0 +1,38 @@
+{
+  "id": "2026-03-25-warwick-raven-tess-118-planets",
+  "date": "2026-03-25",
+  "added": "2026-12-23",
+  "title": "Machine learning validated 118 new planets in TESS data, 31 newly found: Warwick RAVEN",
+  "project": "warwick-raven-tess",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Count of planets validated, with no comparison to other methods",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "University of Warwick astronomers, with co-authors from research institutes in Buenos Aires.",
+  "in_short": "A machine learning pipeline searched archived NASA telescope data on millions of stars. It statistically validated more than a hundred new planets, some never spotted before. The team also measured how rare one kind of close-in planet is.",
+  "impact": "Searching about 2.26 million stars, RAVEN validated 118 new planets, 31 of them detected for the first time (arXiv preprint). It vetted 2,170 candidates, just over 1,000 of them new. On an independent set of 1,367 already-classified objects, it reached over 97% precision at a 0.9 threshold and 91% accuracy at 0.5. A linked study put planets in the Neptunian desert at about 0.08% of Sun-like stars (Warwick).",
+  "caveats": "Reported by the team that built the pipeline, on archival data, with no head-to-head comparison against other vetting tools or human vetting. It recovered 84.99% of known in-range TESS objects of interest. The release cites papers in Monthly Notices of the Royal Astronomical Society; the preprint may be a day or two earlier than this date.",
+  "in_detail": "The pipeline ran a box least squares search of TESS full-frame images from sectors 1 to 55, for orbits of 0.5 to 16 days. Machine learning classifiers trained on simulated planets and false positives then sorted the signals, followed by statistical validation. Another 207 large candidates were left unvalidated for follow-up. Close-in planet occurrence of about 9 to 10% of Sun-like stars matched Kepler, with uncertainties up to ten times smaller.",
+  "sources": [
+    {
+      "title": "AI approach uncovers dozens of hidden planets (University of Warwick)",
+      "url": "https://warwick.ac.uk/news/pressreleases/ai-approach-uncovers-dozens-of-hidden-planets/",
+      "kind": "primary"
+    },
+    {
+      "title": "Automatic search for transiting planets in TESS-SPOC FFIs with RAVEN (arXiv 2603.22597)",
+      "url": "https://arxiv.org/html/2603.22597v2",
+      "kind": "primary"
+    }
+  ]
+}

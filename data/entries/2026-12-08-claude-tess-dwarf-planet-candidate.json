@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-08-claude-tess-dwarf-planet-candidate",
+  "date": "2026-12-08",
+  "added": "2026-12-23",
+  "title": "AI-written search of NASA images flags a dwarf planet candidate: Koblischke and Claude",
+  "project": "koblischke-claude-tno-search",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "One object found; no comparison with standard searches",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Nolan Koblischke of the University of Toronto, using Anthropic's Claude; an MIT-led team found the same object separately.",
+  "in_short": "A PhD student had Anthropic's Claude search public NASA telescope images; in under five hours it flagged a possible dwarf planet beyond Neptune. Older images from other telescopes show it too, but it is not yet officially a dwarf planet.",
+  "impact": "Per Koblischke's post on Anthropic's site, Claude Fable 5.2 wrote its own search software and flagged the object under five hours after his prompt. It tested up to 25,000 paths per patch of sky. The object is about 700 to 900 km across, around 20th by size among known dwarf planets and candidates. It shows up in TESS images from 2019, 2022 and 2023, and in Pan-STARRS images from 2010 to 2014 and a Subaru image.",
+  "caveats": "Reported by the student on Anthropic's site. NPR says he had access through an Anthropic grant program; Anthropic also supports NPR. The size is an estimate and dwarf planet status is not settled. An MIT-led team, without AI driving its search, found the same object in a November preprint. Claude did not find Planet Nine, its original target. No comparison of effort with standard searches is given.",
+  "in_detail": "Claude built a shift-and-stack search, which combines many images along possible motion paths. It tested the search on fake objects planted in real images. It searched the northern Milky Way band, one of the least-searched areas. The Subaru image is the strongest check, since the orbit was not fitted to it; measurements went to the Minor Planet Center. The MIT team, led by Te Han, calls the object TESS TNO-2 and reported it with 10 other objects beyond Neptune.",
+  "sources": [
+    {
+      "title": "Using Claude to find a new dwarf planet candidate in public telescope data (Anthropic)",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "kind": "primary"
+    },
+    {
+      "title": "AI finds a dwarf planet (NPR, via WYPR)",
+      "url": "https://www.wypr.org/2026-12-10/ai-finds-a-dwarf-planet",
+      "kind": "independent"
+    }
+  ]
+}

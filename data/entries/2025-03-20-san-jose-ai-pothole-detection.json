@@ -1,0 +1,44 @@
+{
+  "id": "2025-03-20-san-jose-ai-pothole-detection",
+  "date": "2025-03-20",
+  "added": "2026-12-18",
+  "title": "AI on city vehicles spotted potholes well but failed on parking checks: San José",
+  "project": "san-jose-ai-street-hazards",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Accuracy only, with no comparison to earlier methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "The City of San José's IT and Transportation departments, with San José State University; phase two funded by the Toyota Mobility Foundation.",
+  "in_short": "In a San José pilot, AI cameras on city vehicles spotted potholes and dumped rubbish accurately. They could not reliably flag cars parked too long or vehicles people live in, and faster repairs were not measured.",
+  "impact": "On the city's status report, as summarized by the US Department of Transportation, potholes had a 97% true positive rate. Trash and debris detection was 88% accurate, recreational vehicles 70% and lived-in vehicles 12.5%. Detection of 72-hour parking violations was unreliable. The city's September 2025 release repeats the 97% and 88% figures. No counts of detections or repairs and no repair times were given.",
+  "caveats": "City-reported figures. Staff checked AI results against test footage, but no test set size is given and there is no comparison with resident reports or inspections. The city's status report would not open; its date and figures come from the US DOT summary. Pilot from December 2023 to July 2024, mainly in one council district. No measure of faster repairs or safer streets.",
+  "in_detail": "Cameras on city vehicles fed footage to AI models from four vendors, tested on potholes, illegal dumping and parking violations. City staff checked results against the footage. Graffiti and encampment detection were dropped over capacity and privacy concerns. Phase two, announced in September 2025 with a $260,000 grant, adds bike lanes, sidewalks and street sweepers.",
+  "sources": [
+    {
+      "title": "San José AI road safety pilot data shows 97% accuracy (City of San José)",
+      "url": "https://www.sanjoseca.gov/Home/Components/News/News/6926/4699?npage=5",
+      "kind": "primary"
+    },
+    {
+      "title": "Road safety conditions pilot reported 97 percent accuracy in pothole detection (US DOT ITS Deployment Evaluation)",
+      "url": "https://www.itskrs.its.dot.gov/2025-b02015",
+      "kind": "independent"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-23",
+      "note": "Date corrected from 2025-09-29 to 2025-03-20, when the city's status report first carried the 97% and 88% figures; the id changed from 2025-09-29-san-jose-ai-pothole-detection. The same report found parking and lived-in vehicle detection unreliable, so the outcome changed from advance to mixed and the title, summary and figures now say so."
+    }
+  ]
+}

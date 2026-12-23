@@ -1,0 +1,34 @@
+{
+  "id": "2026-07-28-landing-med-ai-cervical-screening",
+  "date": "2026-07-28",
+  "added": "2026-12-23",
+  "title": "AI found more positive cervical screening slides than manual reading: Landing Med",
+  "project": "landing-med-cervical-screening",
+  "category": "health",
+  "regions": [
+    "China",
+    "Brazil",
+    "Pakistan"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Detection up 5.9 points on manual screening; reading time 45% less",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Wuhan Landing Intelligence Medical, with partners including the Federal University of Mato Grosso in Brazil; reported by Xinhua Silk Road.",
+  "in_short": "A Chinese company's AI reads cervical screening slides. On past slides in Brazil, it flagged more positive cases than manual screening and cut reading time. The company says it has been used to screen millions of women in several countries.",
+  "impact": "Per Xinhua Silk Road, a São Paulo test in March 2025 used over 500 archival slides. AI scanning raised the positive-case detection rate by 5.9 percentage points over traditional manual screening. It cut slide reading time by about 45% and found cases first screening had missed. A Federal University of Mato Grosso check on about 200 slides found 94.6% overall accuracy. A 2024 Pakistan check found all 100 confirmed positive samples.",
+  "caveats": "Company and partner figures in a promotional state-media article, with small samples and no published study linked. The manual detection rate the gain is measured from is not given. The 13 million women screened is the company's figure. The World Economic Forum's January 2026 MINDS report, which would not open, carries a similar figure, so the result may be earlier.",
+  "in_detail": "The system reads digitized cervical cytology slides on a cloud platform run from Wuhan, serving cloud diagnosis labs abroad such as one in Islamabad. The company says it can process up to 50,000 cases a day. The Brazil comparisons used archival slides read both by AI and by standard manual screening.",
+  "sources": [
+    {
+      "title": "Landing Med AI cervical cancer screening abroad (Xinhua Silk Road, via Belt and Road Portal)",
+      "url": "https://eng.yidaiyilu.gov.cn/p/06I8F0VF.html",
+      "kind": "independent"
+    }
+  ]
+}

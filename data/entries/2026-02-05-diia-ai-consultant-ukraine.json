@@ -1,0 +1,32 @@
+{
+  "id": "2026-02-05-diia-ai-consultant-ukraine",
+  "date": "2026-02-05",
+  "added": "2026-12-23",
+  "title": "State services AI consultant has helped over 1 million people, ministry says: Diia.AI",
+  "project": "diia-ai",
+  "category": "public-services",
+  "regions": [
+    "Ukraine"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Use count and an undefined resolution rate; no comparison",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Ukraine's Ministry of Digital Transformation.",
+  "in_short": "Ukraine's government says the AI consultant on its Diia public services website has helped more than a million people. It says the consultant answers in seconds and settles most questions.",
+  "impact": "Per the ministry's February 5, 2026 review, the Diia AI consultant resolves more than 90% of inquiries across more than 165 services. It answers in about five seconds and has helped more than 1 million Ukrainians. More than 200,000 people have used chat-based AI services from the state.",
+  "caveats": "The ministry's own figures. It does not say what counts as resolving an inquiry or how this was measured. There is no comparison with phone or office help. The figures may have been reported earlier. Other gains the page lists, such as faster document review and hiring, are not tied to a named tool and are left out.",
+  "in_detail": "The consultant is a chat assistant inside the Diia portal that can tell apart several services in one conversation. It can complete routine requests, such as filling in and sending an income certificate. The page was published a year into the ministry's AI program and says a smartphone version was coming.",
+  "sources": [
+    {
+      "title": "A year of AI-driven transformation: what has changed for millions of Ukrainians and the state (Ministry of Digital Transformation of Ukraine)",
+      "url": "https://ai.thedigital.gov.ua/en/news/A%20year%20of%20AI-driven%20transformation:%20What%20has%20changed%20for%20millions%20of%20Ukrainians%20and%20the%20state",
+      "kind": "primary"
+    }
+  ]
+}

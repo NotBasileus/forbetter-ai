@@ -1,0 +1,33 @@
+{
+  "id": "2025-09-22-starkey-edge-mode-hearing-aid-study",
+  "date": "2025-09-22",
+  "added": "2026-12-23",
+  "title": "Hearing aid AI mode helped wearers follow speech in babble, not in steady noise: Starkey",
+  "project": "starkey-edge-mode",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "About 10% more words heard in babble; none in steady noise",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Stanford University and Starkey Hearing Technologies, with California State University, Sacramento, in Frontiers in Audiology and Otology.",
+  "in_short": "Older adults with hearing loss understood more words in noisy, crowded settings when their hearing aids' AI mode was on, and preferred it there. It made no difference for speech in steady background noise.",
+  "impact": "On the journal paper: 20 adults with mild-to-moderate hearing loss, mean age 77, wore the aids for four weeks. Against the default program, the AI mode raised word recognition in babble by about 10% and two other speech-in-noise scores by about 1 dB. It made no significant difference on nonsense syllables in speech-shaped noise. Wearers reported better understanding and less listening effort, and preferred it in noisy settings.",
+  "caveats": "Funded by Starkey, which makes the aids, and three authors worked there. A small group, tested with the mode on and off rather than against other brands or other noise reduction. The authors suggest the network was trained mainly on babble, which may explain the null result in steady noise. Rated minor because one speech test showed no gain.",
+  "in_detail": "In a two-phase study, manikin recordings in seven simulated scenes measured signal-to-noise gains. A clinical phase compared the network mode with the default Personal program on four speech-in-noise tests, plus ecological momentary assessment at home. The network runs on a hardware accelerator inside the aid and is switched on by the wearer.",
+  "sources": [
+    {
+      "title": "Effectiveness of deep neural networks in hearing aids for improving signal-to-noise ratio, speech recognition, and listener preference in background noise (Frontiers in Audiology and Otology)",
+      "url": "https://www.frontiersin.org/journals/audiology-and-otology/articles/10.3389/fauot.2025.1677482/full",
+      "kind": "primary"
+    }
+  ]
+}

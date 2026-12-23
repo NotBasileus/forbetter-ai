@@ -1,0 +1,32 @@
+{
+  "id": "2024-11-27-penn-apexgo-peptide-antibiotics-preprint",
+  "date": "2024-11-27",
+  "added": "2026-12-23",
+  "title": "AI-redesigned peptides killed bacteria in lab tests, 86 of 100 active: Penn ApexGO",
+  "project": "penn-apexgo",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Hit rate 86% versus 59% for the lab's earlier model",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers in Cesar de la Fuente's and Jacob Gardner's groups at the University of Pennsylvania.",
+  "in_short": "In lab and mouse tests, an AI tool redesigned natural peptides into antibiotic candidates, and most of them killed bacteria. Two worked about as well as standard antibiotics in infected mice.",
+  "impact": "Of 100 AI-optimized peptides made and tested, 86 stopped at least one bacterial strain at the study's activity cut-off. The preprint gives 59% for the earlier APEX model alone. In all, 68% improved on their parent peptide. In mice with an Acinetobacter baumannii thigh infection, two peptides cut bacterial counts by about three orders of magnitude two days after treatment. That matched polymyxin B and levofloxacin (bioRxiv preprint).",
+  "caveats": "The builders' own preprint, not yet peer reviewed. The only comparison is with the same lab's earlier model, not other discovery methods. Close call: rated minor, the lower reading, also because the best peptides only matched existing antibiotics in mice. Mouse tests used single doses in short infection models; safety and use in people are untested. Dated by the preprint's DOI; it may have been posted a few days later.",
+  "in_detail": "ApexGO pairs a transformer variational autoencoder, which maps peptides into a continuous space, with Bayesian optimization guided by the APEX activity predictor. The 100 optimized peptides were variants of natural template peptides. Activity was measured as minimum inhibitory concentration against panels of pathogens, followed by skin abscess and deep thigh infection models in mice.",
+  "sources": [
+    {
+      "title": "A generative artificial intelligence approach for antibiotic optimization (bioRxiv)",
+      "url": "https://www.biorxiv.org/content/10.1101/2024.11.27.625757.full.pdf",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-05-anthropic-cvd-dashboard-december",
+  "date": "2026-12-05",
+  "added": "2026-12-23",
+  "title": "AI scans of open-source code confirm 5,894 flaws, 1,424 patched by December: Anthropic",
+  "project": "anthropic-oss-vulnerability-scanning",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Larger counts of confirmed and fixed flaws; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-10-11-anthropic-oss-scanner-results",
+  "who": "Anthropic, with external security firms reviewing findings, on its public disclosure dashboard.",
+  "in_short": "By early December, nearly three times as many flaws found by Anthropic's AI scanning had been fixed in open-source projects as in October. Most findings still had not been checked by outside reviewers.",
+  "impact": "On Anthropic's dashboard of December 5, 2026: 60,727 candidate findings; external security firms reviewed 6,265 and confirmed 5,894 (94.1%). 5,279 were reported to maintainers of 718 projects, 3,352 were acknowledged and 1,424 were patched upstream to Anthropic's knowledge. 910 identifiers were issued (311 CVEs, 599 GitHub advisories). Claude's severity rating matched reviewers' exactly in 87.9% of 1,955 triaged findings. On October 2, 516 were patched (The New Stack).",
+  "caveats": "Anthropic's own figures. Only a small share of candidates has had outside review, and 3,315 reports went to maintainers directly from Anthropic and may include false positives. No time-to-fix or comparison with other scanning is given. The dashboard updates over time; an archived November 2 snapshot, not opened, may already have shown some of these counts.",
+  "in_detail": "The dashboard tracks the coordinated disclosure pipeline: model findings, third-party triage, maintainer reports, acknowledgements, upstream patches and identifier assignment. Archived snapshots stay at dated paths. Severity agreement is measured between Claude and the external triage firms.",
+  "sources": [
+    {
+      "title": "Coordinated vulnerability disclosure dashboard, revision 45 (Anthropic)",
+      "url": "https://red.anthropic.com/2026/cvd/",
+      "kind": "primary"
+    },
+    {
+      "title": "Anthropic OSS Scanner finds vulnerabilities (The New Stack)",
+      "url": "https://thenewstack.io/anthropic-oss-scanner-vulnerabilities/",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2025-07-26-crysvcd-valence-constrained-preprint",
+  "date": "2025-07-26",
+  "added": "2026-12-23",
+  "title": "Valence-checked AI crystal designs mostly came out stable in simulation: CrysVCD",
+  "project": "crysvcd",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Gain measured against the model's own unconstrained version",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "MIT researchers, including Heather Kulik's and Mingda Li's groups, with co-authors at Oak Ridge National Laboratory and Michigan State University, in an arXiv preprint.",
+  "in_short": "In computer tests, an AI that checks chemical balance while it designs new crystals produced mostly stable materials. None has yet been made in a lab.",
+  "impact": "On the arXiv preprint: after fine-tuning on stability, 85% of generated materials were thermodynamically stable (energy above hull under 0.1 eV). In phonon calculations, 68% were stable, up from 49% for the model before fine-tuning. The authors say it produced lower energies above the hull than the DiffCSP model, without a figure.",
+  "caveats": "Stability was judged by a machine-learning interatomic potential, not by lab synthesis, and mostly not by DFT. The main gain is measured against the authors' own unconditional model; the claimed efficiency gain over screening after generation has no figure. Written by the model's builders.",
+  "in_detail": "A two-stage generator: a transformer language model proposes valence-balanced compositions in about four or five steps. A diffusion model, typically about 1,000 denoising steps, then builds the crystal structure. Stability was estimated with the MatterSim potential, and the model was also steered toward high thermal conductivity and high dielectric response.",
+  "sources": [
+    {
+      "title": "Enhancing materials discovery with valence constrained design in generative modeling (arXiv 2507.19799)",
+      "url": "https://arxiv.org/abs/2507.19799v1",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2026-10-14-apate-scam-agents-totals",
+  "date": "2026-10-14",
+  "added": "2026-12-23",
+  "title": "AI decoys kept scammers busy in 2.5 million conversations, firm says: Apate",
+  "project": "apate-scam-decoy-agents",
+  "category": "safety",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Activity and disruption counts, with nothing to compare them to",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Apate, a Sydney company built on Macquarie University research, with TPG Telecom and Australian banks; reported by TechCrunch.",
+  "in_short": "An Australian company's AI bots pose as would-be victims to tie up scammers on the phone and in chats. A phone company has sent them hundreds of thousands of suspicious calls, and a bank used them to disrupt scam campaigns.",
+  "impact": "Per figures Apate shared with TechCrunch, its agents had wasted 17 years of scammers' time across 2.5 million conversations. A co-founder says they talk to tens of thousands of scammers a day. TPG Telecom has diverted nearly 590,000 suspicious calls to the agents. An unnamed Australian bank used Apate's outbound agents to disrupt 22 scam campaigns.",
+  "caveats": "All figures come from Apate; TechCrunch does not say it verified them. They count activity and disruptions, not money saved or victims protected. An Apate co-founder said Commonwealth Bank, an Apate customer, has seen a 76% drop in publicly reported scam losses. The bank uses many anti-scam measures, so that fall is not credited here.",
+  "in_detail": "Thousands of AI agents act as decoy victims by phone, text, email and social media. They draw out bank accounts, crypto wallets, phone numbers and scam websites. Banks, telcos, utilities and government agencies get this intelligence through an online portal.",
+  "sources": [
+    {
+      "title": "Apate sends AI agents undercover to get scammed so they can gather fraud intelligence (TechCrunch)",
+      "url": "https://techcrunch.com/?p=3175750",
+      "kind": "independent"
+    },
+    {
+      "title": "AI bots waste 17 years of scammers' time on 2.5 million fake conversations (Gulf News)",
+      "url": "https://gulfnews.com/technology/media/ai-bots-waste-17-years-of-scammers-time-on-25-million-fake-conversations-1.500711268",
+      "kind": "independent"
+    }
+  ]
+}

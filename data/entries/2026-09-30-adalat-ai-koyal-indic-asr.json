@@ -1,0 +1,32 @@
+{
+  "id": "2026-09-30-adalat-ai-koyal-indic-asr",
+  "date": "2026-09-30",
+  "added": "2026-12-23",
+  "title": "Open Indic speech models about halved errors of maker's earlier ones: Adalat AI Koyal",
+  "project": "adalat-ai-koyal",
+  "category": "accessibility",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Error rates against the maker's own earlier models only",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Adalat AI, a nonprofit, building on AI4Bharat's speech encoder; reported by Analytics India Magazine.",
+  "in_short": "A nonprofit released free speech recognition models for Hindi, Kannada, Malayalam and Telugu that write out punctuation and numbers, ready for documents. In its own benchmark tests they made about half the errors of its earlier models.",
+  "impact": "Per Analytics India Magazine, the four smaller models' word error rates were 9.03% (Hindi), 11.30% (Kannada), 14.74% (Malayalam) and 17.81% (Telugu). These are on Adalat AI's own FLEURS-RO benchmark, which also scores punctuation and numerals. For three unnamed languages, errors were roughly half those of its earlier Whisper-small releases, with about half the parameters.",
+  "caveats": "All figures are Adalat AI's own, on its own benchmark, as reported by AIM; Adalat AI's release page was not opened. The comparison is only with its earlier models, and the languages behind the halving are not named. No test with the people who will use the models is reported. The release may be slightly earlier than the date used.",
+  "in_detail": "Koyal is four 120M-parameter single-language models and one 600M-parameter multilingual model, released openly. The single-language models build on AI4Bharat's MahaDhwani encoder, pre-trained on 279,000 hours of Indic speech. Each was fine-tuned on 1,350 to 2,400 hours of curated dictation data. In streaming mode, the multilingual model came within 2.22 percentage points of full-context decoding.",
+  "sources": [
+    {
+      "title": "Non-Profit Adalat AI Releases Open Indic ASR Models for Document-Ready Transcription (Analytics India Magazine)",
+      "url": "https://analyticsindiamag.com/ai-news/non-profit-adalat-ai-releases-open-indic-asr-models-for-document-ready-transcription",
+      "kind": "independent"
+    }
+  ]
+}

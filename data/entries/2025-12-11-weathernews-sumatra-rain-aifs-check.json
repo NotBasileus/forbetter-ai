@@ -1,0 +1,34 @@
+{
+  "id": "2025-12-11-weathernews-sumatra-rain-aifs-check",
+  "date": "2025-12-11",
+  "added": "2026-12-23",
+  "title": "AI model's rain forecast for Sumatra's record storm was highest but far too low: AIFS",
+  "project": "ecmwf-aifs",
+  "category": "weather",
+  "regions": [
+    "Indonesia"
+  ],
+  "org_types": [
+    "intergovernmental",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "One event; other models' values not given in the text",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "updates": "2025-09-04-weathernews-kajiki-aifs-check",
+  "who": "Weathernews, a Japanese weather company, checked forecasts from ECMWF's AI model and six other global models.",
+  "in_short": "For record rain that hit northern Sumatra in late November 2025, Europe's AI forecast model predicted more rain than the other global models checked. But it still forecast well under half of what fell.",
+  "impact": "For Lhokseumawe, Sumatra, ECMWF's AI model forecast 239.5 mm of rain over 48 hours, from forecasts issued at 12 UTC on November 23, 2025. That was the highest of seven global models, but 613 mm was observed. Many of the models forecast over 100 mm (Weathernews blog).",
+  "caveats": "One location and one forecast run, checked by a forecasting company. The other models' values appear only in a chart, so the size of the AI model's lead is not known. Rated mixed rather than an advance because, though best of the seven, it badly underforecast the rain. Forecast accuracy is a step from harm avoided, which was not measured.",
+  "in_detail": "A single-event verification of 48-hour accumulated rainfall from AIFS and six other global models, against the observed total at Lhokseumawe. The period ran from 00 UTC November 24 to 00 UTC November 26, 2025.",
+  "sources": [
+    {
+      "title": "Sumatra record rainfall forecast review (Weathernews blog)",
+      "url": "https://global.weathernews.com/blog/article2025121201/",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2026-09-02-tc-next-cyclone-track-intensity",
+  "date": "2026-09-02",
+  "added": "2026-12-23",
+  "title": "AI cut short-range cyclone strength errors, track level with top model: TC-Next",
+  "project": "tc-next-cyclone-forecasting",
+  "category": "weather",
+  "regions": [
+    "Western Pacific"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Against WeatherNext Cyclones, lower strength errors but track about level",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at Durham University, Carnegie Mellon University and Seoul National University.",
+  "in_short": "Researchers built an AI model that reads AI weather forecasts and satellite images to predict cyclone paths and strength up to a day ahead. On past Western Pacific storms, it forecast strength better than a leading AI cyclone model and placed storms about as well.",
+  "impact": "Per the arXiv preprint, on GraphCast forecasts of 2019 and 2020 Western Pacific storms, track error was 15% to 44% below the TempestExtremes tracker. Strength error was 3 to 6 times lower. On 29 storms from 2025, its strength error ranged from 3.94 to 7.29 knots across lead times, against 7.95 to 9.49 for WeatherNext Cyclones. Track error was about level.",
+  "caveats": "Tested on past storms from one ocean basin, for forecasts 6 to 24 hours ahead only; not in forecasting use. The figures are the authors' own, in a preprint and a workshop paper. Rated against WeatherNext Cyclones, a leading AI cyclone model, rather than the weaker rule-based tracker. That comparison is a single deterministic forecast. The arXiv listing date comes from an index page; it may differ by a day.",
+  "in_detail": "TC-Next combines forecast fields from an AI weather model with GridSat infrared satellite imagery. It was trained only on GraphCast forecasts of Western Pacific storms from 1990 to 2017, and validated on 2018. Without retraining, it also beat TempestExtremes on Pangu-Weather and IFS HRES forecasts, and was applied zero-shot to WeatherNext Cyclones' general fields for 2025. Ablation tests show the satellite input lowers track error at every lead time.",
+  "sources": [
+    {
+      "title": "TC-Next: Zero-Shot Multimodal Cyclone Forecasting (arXiv)",
+      "url": "https://arxiv.org/pdf/2609.02085",
+      "kind": "primary"
+    },
+    {
+      "title": "TC-Next: Zero-Shot Multimodal Cyclone Forecasting, NeurIPS 2026 Tackling Climate Change with ML workshop talk (SlidesLive)",
+      "url": "https://slideslive.com/39087599",
+      "kind": "primary"
+    }
+  ]
+}

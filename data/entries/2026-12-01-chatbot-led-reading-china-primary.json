@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-01-chatbot-led-reading-china-primary",
+  "date": "2026-12-01",
+  "added": "2026-12-23",
+  "title": "Chatbot-led reading matched trainee teachers, did better on inference: China study",
+  "project": "chatbot-led-reading-china-study",
+  "category": "education",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Gain over trainee teachers not sized in the abstract",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Wei Zhou, Xiabi Liu and colleagues from Capital Normal University, the Chinese Institute for Brain Research, the Beijing Institute of Technology, Tsinghua University and a primary school; published in Reading and Writing.",
+  "in_short": "In Chinese primary schools, pupils who read a text with a chatbot understood it about as well as pupils led by trainee teachers. They did better at reading between the lines, especially weaker and less motivated readers.",
+  "impact": "Per the journal abstract, 127 primary pupils read plain texts in three groups: led by a chatbot, by a preservice teacher, or alone. Chatbot-led reading raised overall comprehension about as much as teacher-led reading and gave higher inferential reading scores. The abstract gives no scores or effect sizes.",
+  "caveats": "One small study; the page opened does not say how pupils were assigned or how long the study ran. The gain on inference could not be sized. The effect varied with pupils' starting reading ability and motivation. The full article would not open. The abstract page gives only the December 2026 issue date, so the exact day is unknown and the result may have appeared online earlier.",
+  "in_detail": "The study compared reading comprehension, overall and inferential, and an engagement score coded from video recordings of the sessions. Engagement mediated the chatbot's effect on inferential scores. The authors report the chatbot helped most for pupils with lower baseline ability and motivation.",
+  "sources": [
+    {
+      "title": "Chatbot versus preservice teacher-led reading in primary schools: the roles of engagement and learner differences (Reading and Writing; Beijing Institute of Technology research portal)",
+      "url": "https://pure.bit.edu.cn/en/publications/chatbot-versus-preservice-teacher-led-reading-in-primary-schools-/",
+      "kind": "primary"
+    }
+  ]
+}

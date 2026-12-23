@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-08-medlog-nature-publication",
+  "date": "2026-12-08",
+  "added": "2026-12-23",
+  "title": "Peer review confirms logging exposed flaws in four hospital AI tools: MedLog",
+  "project": "medlog",
+  "category": "health",
+  "regions": [
+    "United States",
+    "Switzerland",
+    "Vietnam"
+  ],
+  "org_types": [
+    "university",
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "mixed",
+  "updates": "2025-10-05-medlog-hospital-ai-monitoring",
+  "who": "Researchers from 54 institutions in 11 countries, led by Harvard Medical School, in Nature.",
+  "in_short": "The study that logged four hospital AI tools in use passed peer review. It reports the same problems as before. A no-show model slipped in bad weather, an intensive care score was swayed by blood-test timing, and a tetanus monitor sent too many alerts.",
+  "impact": "Published in Nature on December 8, 2026. The Harvard release says logging revealed previously unknown behavior in all four deployments. The Bern ICU model gave fewer warnings as time since the last blood draw grew. The Ho Chi Minh City tetanus tool sent enough alerts to cause alert fatigue. The Mount Sinai no-show model was less accurate than expected in severe weather. The paper's abstract also reports more lab testing after ICU alerts.",
+  "caveats": "The Nature paper itself would not open, so figures are not repeated here; see the preprint entry. The release and abstract give no numbers. Authors include the tools' builders and operators. No effect on patients was measured.",
+  "in_detail": "The journal version presents MedLog as an event-level logging standard for medical AI, comparable to syslog in computing, with data-footprint controls for low-resource settings. It reports pilots in ICU deterioration prediction, tetanus progression monitoring, sepsis quality reporting and attendance prediction.",
+  "sources": [
+    {
+      "title": "Monitoring medical AI in the real world (Harvard Medical School release, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1155100",
+      "kind": "primary"
+    },
+    {
+      "title": "A universal log for medical AI (Nature; Broad Institute publication record)",
+      "url": "https://www.broadinstitute.org/publications/broad1385206",
+      "kind": "primary"
+    }
+  ]
+}

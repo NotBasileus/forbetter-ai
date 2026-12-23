@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-02-envision-tianji-wind-revenue",
+  "date": "2026-12-02",
+  "added": "2026-12-23",
+  "title": "AI weather forecasts raised revenue 20% at some partner power plants, firm says: Envision",
+  "project": "envision-tianji",
+  "category": "energy",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "About 20% more revenue at some sites; efficiency gain under threefold",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Envision, a Chinese wind turbine and energy company, describing its own Tianji AI weather model.",
+  "in_short": "Envision says its AI weather model lifted revenue by a fifth at several power plants run by its partners in northern and eastern China. The company has not said how it measured this.",
+  "impact": "Envision says Tianji helped raise overall revenue by 20% at a number of partner-run sites in Shandong, Inner Mongolia and Jiangsu. Its chief scientist says next-day provincial power load forecasts are more than 95% accurate. The model forecasts up to 45 days ahead at 5-kilometre and 10-minute resolution (South China Morning Post, reprinted by The Star).",
+  "caveats": "All figures come from Envision in a newspaper interview. No period, baseline, site names or method are given for the revenue rise, and the sites may not be typical. The accuracy figure has no comparison. The company also credits the model with sharply cutting data centres' electricity costs, with no figure. Envision says it ranked first in ECMWF's AI Weather Quest forecasting competition, but no scores were given on the pages opened.",
+  "in_detail": "Tianji is a transformer-based weather model, with added physical constraints, trained on Envision's wind farm measurements and satellite data. Each daily forecast needs a few dozen GPUs and a few minutes. Envision uses it to forecast wind output and power demand. The 20% is given without starting figures or a period.",
+  "sources": [
+    {
+      "title": "How AI weather forecasting is helping China's data centres cut electricity costs (South China Morning Post)",
+      "url": "https://scmp.com/news/china/science/article/3376493/how-ai-weather-forecasting-helping-chinas-data-centres-cut-electricity-costs",
+      "kind": "independent"
+    },
+    {
+      "title": "How AI weather forecasting is helping China's data centres cut electricity costs (The Star, reprint of the SCMP article)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/03/how-ai-weather-forecasting-is-helping-chinas-data-centres-cut-electricity-costs",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-02-01-rit-disability-staff-ai-alt-text",
+  "date": "2026-02-01",
+  "added": "2026-12-23",
+  "title": "Disability office staff wrote better image descriptions with ChatGPT in a study: RIT",
+  "project": "rit-dso-ai-alt-text-study",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Expert accuracy ratings 4.27 against 3.73 for staff alone",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at the Rochester Institute of Technology and George Mason University, with university disability services staff using ChatGPT-4o.",
+  "in_short": "In a study, university disability staff wrote clearer, more accurate descriptions of research figures for blind and low-vision students with ChatGPT than alone. They also worked faster, though they found the tool hard to use well.",
+  "impact": "On the arXiv paper: 11 HCI experts rated staff-only and AI-assisted descriptions of 12 figures on Likert scales. AI-assisted text scored higher on accuracy (4.27 against 3.73), completeness (4.41 against 3.80), clarity (4.24 against 3.60) and effectiveness (4.15 against 3.17). With AI, all staff finished four figures within 20 minutes. Without it, all used the full 50 minutes and two did not finish every figure.",
+  "caveats": "A small study: 12 staff, 12 figures and 11 expert raters. Blind and low-vision readers did not judge the descriptions, and none were checked against a verified reference. The timing was observed, not formally measured, and is described inconsistently. The AI sometimes left out details or made mistakes. Dated to 1 February 2026 from the arXiv number; the exact day is unknown. Part of the first study appeared earlier as a poster.",
+  "in_detail": "In a within-subjects study, disability services staff wrote alt text for HCI paper figures with and without ChatGPT-4o while thinking aloud. Interviews and questionnaires followed. Experts then rated the paired descriptions in an online survey; the five rating differences were significant in Mann-Whitney tests. AI-assisted text was longer, averaging 140.70 words against 104.16.",
+  "sources": [
+    {
+      "title": "How university disability services professionals write image descriptions for HCI figures using generative AI (arXiv 2602.08937)",
+      "url": "https://arxiv.org/pdf/2602.08937",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-11-vocality-als-voice-app",
+  "date": "2026-11-11",
+  "added": "2026-12-23",
+  "title": "App speaks for people who lost their voice to ALS in a copy of their own: Vocality",
+  "project": "vocality",
+  "category": "accessibility",
+  "regions": [
+    "Canada",
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use count and one user's account; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Vocality, a Quebec start-up founded by Thomas Houlachi and David Ruiz, reported by The Canadian Press.",
+  "in_short": "People who have lost their speech, such as people with ALS, use an app that turns a few typed words into spoken sentences. It speaks in a copy of their own voice. A Quebec woman says it makes family conversations feel familiar again.",
+  "impact": "Per The Canadian Press, more than 100 people across North America use the app daily, according to its founder. It launched on iPhone and iPad in June 2026 and works in six languages. A Quebec woman who began losing her voice to ALS in October 2025 started using it in May. She says relatives now hear a voice close to her own, and she speaks Italian with her partner through it.",
+  "caveats": "The user count comes from the company, and the benefit rests on one user's account in a news story. No measure of speed, accuracy or how much it eases conversation compared with other speech aids is given. Users need a paid subscription.",
+  "in_detail": "Users enter keywords and the AI expands them into full sentences. These are spoken in a synthetic voice built with ElevenLabs technology from the user's own recordings. The app can also listen to a conversation and suggest replies, learns each user's vocabulary over time and works with eye-tracking equipment.",
+  "sources": [
+    {
+      "title": "Quebec woman with ALS hears her own voice again thanks to AI app (The Canadian Press, via Global News)",
+      "url": "https://globalnews.ca/news/12147285/quebec-woman-als-ai-voice-app/",
+      "kind": "independent"
+    }
+  ]
+}

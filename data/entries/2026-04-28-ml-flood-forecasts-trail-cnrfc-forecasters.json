@@ -1,0 +1,43 @@
+{
+  "id": "2026-04-28-ml-flood-forecasts-trail-cnrfc-forecasters",
+  "date": "2026-04-28",
+  "added": "2026-12-23",
+  "title": "Machine-learning flood forecasts trailed forecaster-guided ones on past records: CNRFC",
+  "project": "cnrfc-ml-forecast-comparison",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Operational system better overall; size of the gap not available",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "Researchers led by Vinh Ngoc Tran, including Oak Ridge National Laboratory staff, comparing machine-learning models with the California Nevada River Forecast Center's forecasts.",
+  "in_short": "On past records from California and Nevada, machine-learning river forecasts did worse than the regional forecast center's system. There, human forecasters guide a physics-based model. The machine-learning models lost on everyday forecasts and on flood warnings.",
+  "impact": "Per the Geophysical Research Letters abstract on the ORNL and PreventionWeb pages, the forecaster-guided system beat the machine-learning models on general forecasts and flood alerting. That held up to 96 hours ahead, even though the models were given observed rainfall. Eos reports the test covered 50 sites from 2012 to 2022, with lead times of 1 to 96 hours. It says the models could do better at very short lead times, but their accuracy fell quickly.",
+  "caveats": "The paper's error figures could not be opened, so the size of the gap is not given. A hindcast on past records in one region, not a test in live use. The authors credit forecasters with offsetting biased rainfall forecasts. Eos notes that tests against past simulations may overstate machine-learning skill. The models tested are not named in the summaries. Dated by the issue date on the ORNL record; the paper may have appeared online earlier.",
+  "in_detail": "The study set machine-learning streamflow and river-stage models against the center's operational forecasts, which combine the Community Hydrologic Prediction System with forecasters-in-the-loop. The operational system degraded more gradually at longer lead times. Peer-reviewed in Geophysical Research Letters, volume 53, issue 8.",
+  "sources": [
+    {
+      "title": "The value of forecasters-in-the-loop in real-time flood forecasting in the age of machine learning (Geophysical Research Letters, ORNL record)",
+      "url": "https://impact.ornl.gov/en/publications/the-value-of-forecasters-in-the-loop-in-real-time-flood-forecasti/",
+      "kind": "primary"
+    },
+    {
+      "title": "The value of forecasters-in-the-loop in real-time flood forecasting in the age of machine learning (PreventionWeb)",
+      "url": "https://www.preventionweb.net/publication/documents-and-publications/value-forecasters-loop-real-time-flood-forecasting-age",
+      "kind": "independent"
+    },
+    {
+      "title": "Keeping humans in the loop improves flood forecasting (Eos)",
+      "url": "https://eos.org/research-spotlights/keeping-humans-in-the-loop-improves-flood-forecasting",
+      "kind": "independent"
+    }
+  ]
+}

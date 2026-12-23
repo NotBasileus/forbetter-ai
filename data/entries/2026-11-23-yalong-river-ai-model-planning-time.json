@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-23-yalong-river-ai-model-planning-time",
+  "date": "2026-11-23",
+  "added": "2026-12-23",
+  "title": "AI model cut river inflow planning from hours to about 10 minutes: Yalong River",
+  "project": "yalong-river-smart-operations-model",
+  "category": "energy",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Planning from 1-2 hours to 10 minutes; forecasts only 5% better",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "updates": "2026-07-16-yalong-river-ai-operations-model-launch",
+  "who": "SDIC Yalong River Hydropower Development Company; reported by Xinhua.",
+  "in_short": "A Chinese power company says its AI model, launched in July, is now in use. It cuts the time to analyse river inflows and plan plant operations from one to two hours to about ten minutes. Its inflow forecasts are only slightly more accurate.",
+  "impact": "Per Xinhua (via People's Daily Online), Duan Tong heads the hydrological information office at the company's central control centre. He says the model cut inflow analysis and operation planning from 1 to 2 hours to roughly 10 minutes. He says inflow forecast accuracy rose by around 5%.",
+  "caveats": "The company's own figures, as reported by Xinhua; no method, period or outside check is given. The time saved is staff planning time; any effect on power generated or water use is not shown. The accuracy baseline is not given, and a similar figure was reported at launch. Rated on the smaller accuracy gain, the lower of the two results. Dated by the Xinhua dateline; the copy opened was posted a day later.",
+  "in_detail": "The model handles forecasting, dispatch, operational monitoring and market trading for a 10-gigawatt hydro, wind and solar base in Sichuan. At launch, the model's technical lead said that sudden weather changes used to need repeated analysis across specialties. The model instead drafts several dispatch plans within minutes for operators to choose from.",
+  "sources": [
+    {
+      "title": "China leverages AI to accelerate power sector's intelligent transformation (Xinhua, via People's Daily Online)",
+      "url": "https://en.people.cn/n3/2026/1124/c90000-20522393.html",
+      "kind": "independent"
+    },
+    {
+      "title": "Giving a ten-million-kilowatt clean energy base an AI 'commander' (Xinhua; in Chinese)",
+      "url": "https://www.news.cn/politics/20260716/374324367e3043bbb8f0759c512a2d60/c.html",
+      "kind": "independent"
+    }
+  ]
+}

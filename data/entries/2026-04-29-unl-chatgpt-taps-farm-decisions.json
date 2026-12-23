@@ -1,0 +1,37 @@
+{
+  "id": "2026-04-29-unl-chatgpt-taps-farm-decisions",
+  "date": "2026-04-29",
+  "added": "2026-12-23",
+  "title": "ChatGPT-run crop plot beat average farmer yields but used water less efficiently: UNL",
+  "project": "unl-chatgpt-taps-farm-management",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Yield above farmer average, size not given; water efficiency below",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "University of Nebraska-Lincoln researchers, in Artificial Intelligence in Agriculture, reported in UNL's Cornhusker Economics.",
+  "in_short": "In a Nebraska farm management contest, a field plot run on ChatGPT's decisions grew more grain than the average farmer's plot. But it was not among the most profitable, and it used irrigation water less efficiently than average.",
+  "impact": "Per UNL's summary of the journal paper, the ChatGPT-4o plot in the TAPS competition ranked in the top third of participants. Its yields were statistically higher than the average farmer-managed plot. It was not the best for input efficiency or profitability, and its irrigation water-use efficiency was below average.",
+  "caveats": "The paper itself would not open, so no yield or profit figures are given; one competition plot. Researchers sometimes adjusted the AI's advice, and it did not make grain marketing decisions, which limited returns. Performance dropped without real-time forecasts, irrigation costs or field variability data. The summary is written by a co-author. The paper may have appeared online before this date.",
+  "in_detail": "The model was given soil, weather and historical performance data and made decisions across the whole crop cycle. These were applied to a plot in UNL's Testing Ag Performance Solutions competition. The plot was compared with farmer-managed plots in the same contest.",
+  "sources": [
+    {
+      "title": "Can AI improve farm decision-making? Evidence and tradeoffs (UNL Center for Agricultural Profitability, Cornhusker Economics)",
+      "url": "https://cap.unl.edu/news/can-ai-improve-farm-decision-making-evidence-and-tradeoffs/",
+      "kind": "primary"
+    },
+    {
+      "title": "Can AI improve farm decision-making? (Nebraska Extension CropWatch)",
+      "url": "https://cropwatch.unl.edu/can-ai-improve-farm-decision-making-evidence-and-tradeoffs/",
+      "kind": "primary"
+    }
+  ]
+}

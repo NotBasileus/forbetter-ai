@@ -1,0 +1,34 @@
+{
+  "id": "2026-08-26-crysvcd-nature-computational-science",
+  "date": "2026-08-26",
+  "added": "2026-12-23",
+  "title": "Valence-checked AI crystal design passes peer review: CrysVCD",
+  "project": "crysvcd",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2025-07-26-crysvcd-valence-constrained-preprint",
+  "who": "MIT researchers, with co-authors at Oak Ridge National Laboratory and Michigan State University, in Nature Computational Science.",
+  "in_short": "MIT's AI for designing stable crystals, first posted as a preprint in 2025, was published after peer review with the same stability results. They are still computer results only.",
+  "impact": "Per MIT News on the paper, published August 26, 2026, 68% of generated materials were mechanically stable after fine-tuning and 85% metastable. These match the preprint's figures. Composition generation takes about five steps, against about 1,000 for typical diffusion generation.",
+  "caveats": "Computer results only; MIT News reports no lab synthesis. The efficiency gain over screening after generation is described only as an order of magnitude, without a figure. The journal paper itself was not opened.",
+  "in_detail": "Peer-reviewed version of the arXiv preprint. The paper also reports candidates designed for high thermal conductivity and easy polarization in an electric field, without figures in the coverage.",
+  "sources": [
+    {
+      "title": "AI helps design new materials that work in the real world (MIT News)",
+      "url": "https://news.mit.edu/index.php/2026/ai-helps-design-new-materials-that-work-in-real-world-0826",
+      "kind": "primary"
+    }
+  ]
+}

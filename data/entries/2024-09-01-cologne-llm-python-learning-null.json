@@ -1,0 +1,33 @@
+{
+  "id": "2024-09-01-cologne-llm-python-learning-null",
+  "date": "2024-09-01",
+  "added": "2026-12-23",
+  "title": "ChatGPT access did not improve learning in two coding lab experiments: Cologne study",
+  "project": "cologne-llm-learning-experiments",
+  "category": "education",
+  "regions": [
+    "Germany",
+    "Netherlands"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No significant learning effect; overturns nothing widely relied on",
+  "evidence": "independent",
+  "method": "randomized",
+  "outcome": "setback",
+  "who": "Matthias Lehmann, Philipp Cornelius and Fabian Sting of the University of Cologne and Rotterdam School of Management.",
+  "in_short": "In two lab experiments, students learning basic Python with ChatGPT did not learn more than students without it. Those who used it to get answers covered more material but understood less.",
+  "impact": "In two pre-registered experiments (107 and 69 students), ChatGPT access in a 45-minute lesson did not significantly change post-test scores. Scores were 9.0 with it vs 7.9 without (p = 0.206), and 8.8 vs 6.8 (p = 0.298). Copying and pasting went with covering 1.7 more lesson questions but, for equal progress, 1.4 fewer post-test questions solved (p = 0.009). In a field study of 113 students, code closer to ChatGPT's was linked to lower later grades (arXiv preprint).",
+  "caveats": "Short lab lessons with an older model, gpt-3.5-turbo; results may differ with newer tools or longer courses. Treated groups scored slightly higher on average, but not significantly. The field study is correlational. The usage findings are exploratory. Not peer reviewed in the version opened (March 2025); dated by the September 2024 arXiv number, as no exact date is shown.",
+  "in_detail": "Randomized, incentivized experiments: students took a 20-question pre-test and worked through a 24-part Python lesson with or without a ChatGPT chat window. They then took a post-test without it. Asking for explanations was linked to better understanding, and asking for solutions to worse. The authors also report that access widened gaps between students with low and high prior knowledge.",
+  "sources": [
+    {
+      "title": "AI Meets the Classroom: When Do Large Language Models Harm Learning? (arXiv 2409.09047)",
+      "url": "https://arxiv.org/pdf/2409.09047",
+      "kind": "primary"
+    }
+  ]
+}

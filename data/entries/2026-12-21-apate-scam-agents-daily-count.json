@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-21-apate-scam-agents-daily-count",
+  "date": "2026-12-21",
+  "added": "2026-12-23",
+  "title": "AI decoys swapped 16 million messages and calls with scammers in a day, firm says: Apate",
+  "project": "apate-scam-decoy-agents",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Activity counts only, with nothing to compare them to",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-10-14-apate-scam-agents-totals",
+  "who": "Apate, a Sydney company founded by Macquarie University professor Dali Kaafar, as reported by the Associated Press and PBS FRONTLINE.",
+  "in_short": "An Australian company says its AI bots, posing as would-be victims, swapped millions of messages and calls with scammers in one day this month. It says they have wasted nearly twice as much scammer time as it reported in October. Whether this spares real people from losing money was not measured.",
+  "impact": "Apate says it runs about 500,000 agents. Over 24 hours from midnight on December 9, they exchanged 16,006,778 messages and calls with suspected scammers and other criminals. The company also says the agents join about 100,000 new scam groups and channels a day. It says they have wasted about 30 years of scammers' time in all (company figures, reported by AP).",
+  "caveats": "All figures come from Apate; AP does not say it verified them. They count activity, not harm prevented: there is no figure for scams disrupted, money saved or victims protected. How the 30 years of wasted time was worked out is not explained.",
+  "in_detail": "Apate's agents act as decoy victims in calls and online chats with suspected scammers, and join scam groups and channels. From digital and semantic clues, the company estimates that 30% to 40% of the scammers its agents meet now use AI. That is up from 2% to 5% in early 2025. The figures appeared in an AP and FRONTLINE investigation of AI scam-baiting.",
+  "sources": [
+    {
+      "title": "Meet Dorothy, Karen and Travis, the AI agents we sent to catch scammers (AP and FRONTLINE, on PBS)",
+      "url": "https://www.pbs.org/wgbh/frontline/article/ai-agents-catch-scammers/",
+      "kind": "independent"
+    },
+    {
+      "title": "Scam fighters using AI agents to trap online fraudsters (AP, via Fast Company)",
+      "url": "https://fastcompany.com/91661359/fighting-fire-fire-scam-fighters-using-ai-agents-trap-online-fraudsters",
+      "kind": "independent"
+    }
+  ]
+}

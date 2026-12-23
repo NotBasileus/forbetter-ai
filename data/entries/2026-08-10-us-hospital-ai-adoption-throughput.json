@@ -1,0 +1,34 @@
+{
+  "id": "2026-08-10-us-hospital-ai-adoption-throughput",
+  "date": "2026-08-10",
+  "added": "2026-12-23",
+  "title": "Hospitals adopting AI saw 7% more patients but no fall in raw death rates: Brown and RAND",
+  "project": "us-hospital-ai-adoption",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "university",
+    "research institute"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "About 7% more patients; no saving per patient or in deaths",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Researchers at Brown University and RAND, studying US short-term general hospitals.",
+  "in_short": "US hospitals that took up AI tools for staffing, scheduling and workflow went on to treat more patients and earn more. But they showed no clear saving on administrative costs or gain per patient, and raw death rates did not fall.",
+  "impact": "On the AEA conference paper: after adoption, net patient revenue was about 3% higher than in comparison hospitals. Total paid hours were about 3% higher and patient volume about 7% higher, and total and clinical expenses rose. Risk-adjusted mortality fell for several conditions, but unadjusted mortality and claims-based process measures did not improve, while documented severity rose. Effects on administrative costs and staff numbers were too imprecise to judge.",
+  "caveats": "Adoption comes from hospitals' own survey answers and covers many kinds of AI, so no single tool is tested. The authors suggest richer coding of severity may explain the fall in risk-adjusted deaths, though they cannot show it explains all of it. Hospitals that adopt AI may differ in other ways the design does not capture. A conference paper, not yet peer reviewed; an earlier working paper may exist.",
+  "in_detail": "A synthetic difference-in-differences study using the American Hospital Association's annual survey. It links hospitals' reported AI and machine learning use from 2021 to 2024 with national data on finances, volume, staffing and quality. It compares 1,511 persistent adopters with 2,582 comparison hospitals. Adopters reported early use and expanding or full integration by 2024; the authors also test other adoption definitions.",
+  "sources": [
+    {
+      "title": "AI adoption, hospital throughput, and employment (Arnold, Cantor and Whaley; AEA 2027 conference paper)",
+      "url": "https://www.aeaweb.org/conference/2027/program/paper/Z3d8GDnY",
+      "kind": "independent"
+    }
+  ]
+}

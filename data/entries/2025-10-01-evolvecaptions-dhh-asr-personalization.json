@@ -1,0 +1,32 @@
+{
+  "id": "2025-10-01-evolvecaptions-dhh-asr-personalization",
+  "date": "2025-10-01",
+  "added": "2026-12-23",
+  "title": "Learning from live corrections cut caption errors for deaf speakers: EvolveCaptions",
+  "project": "umich-evolvecaptions",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Beat only a small untuned open model, not captions people use",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Liang-Yuan Wu and Dhruv Jain of the University of Michigan.",
+  "in_short": "Speech recognition often fails on the voices of deaf and hard of hearing people. In lab sessions, a system that learned from a partner's corrections made fewer caption errors for every deaf or hard of hearing speaker. Many errors remained.",
+  "impact": "For 12 deaf or hard of hearing participants, median word error rate fell from 0.495 in round one to 0.345 in round five. That is a median relative cut of 27.2%, and every participant improved. By the fifth round the system beat both the standard Whisper-base model and a version tuned on other atypical speech for all 12. Participants recorded a median of 274.5 seconds of extra speech (arXiv preprint).",
+  "caveats": "One 90-minute remote session per speaker, reading scripted passages, run by the builders; not real conversations. Error rates stayed high, at a median of 0.345 in the final round. Recording and correcting took effort. Rated minor: the baseline, a small open model, is not the captioning deaf speakers use, and none was tested. Not peer reviewed; dated by the October 2025 arXiv number, as no exact date is shown.",
+  "in_detail": "Hearing partners mark errors in live Whisper captions; GPT-4 writes a short phrase around each corrected word for the speaker to record. A speaker-specific Whisper-base model is then fine-tuned on those recordings between rounds. Each update took under a minute on one GPU. Six hearing correctors took part, making a mean of 72.3 edits or uncertainty marks per session.",
+  "sources": [
+    {
+      "title": "EvolveCaptions: Supporting DHH Users Through Collaborative Error-Driven ASR Personalization (arXiv 2510.02181)",
+      "url": "https://arxiv.org/pdf/2510.02181",
+      "kind": "primary"
+    }
+  ]
+}

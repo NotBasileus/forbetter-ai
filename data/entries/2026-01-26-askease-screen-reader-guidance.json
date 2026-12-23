@@ -1,0 +1,33 @@
+{
+  "id": "2026-01-26-askease-screen-reader-guidance",
+  "date": "2026-01-26",
+  "added": "2026-12-23",
+  "title": "AI helper let blind users finish more unfamiliar software tasks in study: AskEase",
+  "project": "askease-screen-reader-assistant",
+  "category": "accessibility",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Tasks finished 1.5 of 2 against 0.5; workload fell less",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Microsoft Research in Shanghai and Fudan University.",
+  "in_short": "Researchers built an AI assistant for screen reader users that reads what is on screen and gives keyboard steps. In a study, 12 blind users finished more unfamiliar Word or Excel tasks with it than with web search or chatbots. They also felt less frustrated.",
+  "impact": "Per the arXiv paper, 12 blind screen reader users each tried two unfamiliar tasks per condition in Word or Excel, with a 20-minute limit. With AskEase they completed an average of 1.5 of the two tasks, against 0.5 with their usual search or AI tools (p < 0.001). Six finished both tasks with AskEase, against two with the baseline tools. Rated effort and frustration were lower.",
+  "caveats": "A small study of 12 people, run remotely by the builders; the order of conditions was counterbalanced, not random. Completion tripled, but rated effort and frustration fell by under 1.6 points on a 7-point scale. That is well short of threefold, so the lower level is taken. Tasks came from a benchmark, not participants' own work. The tool is a research prototype using GPT-5. The paper is formatted for the CHI 2026 conference.",
+  "in_detail": "AskEase is an add-on for the NVDA screen reader. It gathers a screenshot, the screen structure, recent screen reader output and chat history, adds retrieved software documentation, and replies with numbered keyboard steps. When a step fails it revises its guidance. The within-subject study used mixed-effects models; NASA-TLX effort, frustration and physical demand fell, and perceived performance rose.",
+  "sources": [
+    {
+      "title": "From Struggle to Success: Context-Aware Guidance for Screen Reader Users in Computer Use (arXiv 2601.18092; CHI 2026)",
+      "url": "https://arxiv.org/pdf/2601.18092",
+      "kind": "primary"
+    }
+  ]
+}

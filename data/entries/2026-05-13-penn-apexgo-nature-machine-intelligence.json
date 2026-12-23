@@ -1,0 +1,38 @@
+{
+  "id": "2026-05-13-penn-apexgo-nature-machine-intelligence",
+  "date": "2026-05-13",
+  "added": "2026-12-23",
+  "title": "Peer review confirms AI-redesigned peptides killed bacteria in lab tests: Penn ApexGO",
+  "project": "penn-apexgo",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2024-11-27-penn-apexgo-peptide-antibiotics-preprint",
+  "who": "Researchers in Cesar de la Fuente's and Jacob Gardner's groups at the University of Pennsylvania, published in Nature Machine Intelligence.",
+  "in_short": "The Penn AI tool that redesigns peptides into antibiotic candidates has now passed peer review. Most of its designs killed bacteria in lab tests, and the best matched a standard antibiotic in mice, as in the earlier preprint.",
+  "impact": "On NIH's account of the journal paper, 86 of 100 optimized peptides killed at least one kind of bacteria. Of the optimized peptides, 68% did better than their original peptide, the same figures as the preprint. Penn's announcement gives 85% active and 72% better than their parents. It says two peptides cut bacterial counts in mice about as well as polymyxin B.",
+  "caveats": "The journal page would not open, so figures come from Penn's and NIH's accounts, which differ slightly. The preprint gives 72% as the improvement rate against Gram-negative bacteria only, which may be Penn's figure. Still lab and mouse work by the tool's builders, with no human testing. The comparison is with the lab's earlier model, not other methods.",
+  "in_detail": "Ten peptides from extinct organisms each seeded ten variants designed by generative optimization guided by an activity-prediction model. Variants were tested against lab-grown bacteria, then two original and two optimized peptides in mice with an antibiotic-resistant infection. The work was funded by NIH, the Defense Threat Reduction Agency and the National Science Foundation.",
+  "sources": [
+    {
+      "title": "Penn engineers create AI tool to speed antibiotic discovery (Penn Engineering)",
+      "url": "https://www.engineering.upenn.edu/stories/penn-engineers-create-ai-tool-to-speed-antibiotic-discovery/",
+      "kind": "primary"
+    },
+    {
+      "title": "AI tool could speed antibiotic development (NIH Research Matters)",
+      "url": "https://www.nih.gov/news-events/nih-research-matters/ai-tool-could-speed-antibiotic-development",
+      "kind": "independent"
+    }
+  ]
+}

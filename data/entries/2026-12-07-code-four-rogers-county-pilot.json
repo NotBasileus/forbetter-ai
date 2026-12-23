@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-07-code-four-rogers-county-pilot",
+  "date": "2026-12-07",
+  "added": "2026-12-23",
+  "title": "Oklahoma detective sifted 75,000 pages of phone records in minutes with AI: Code Four",
+  "project": "code-four",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "One officer's account; no measured time without the tool",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Police in Claremore and Catoosa and the Rogers County Sheriff's Office in Oklahoma, piloting software from Code Four.",
+  "in_short": "In a pilot, three Oklahoma police agencies are trying an AI tool that drafts reports and searches phone evidence. One detective says it found the information needed in a huge phone record in minutes.",
+  "impact": "A Catoosa detective said the tool pulled the information needed from about 75,000 pages of phone extraction records, from two phones, in 10 minutes. The developer says its report drafts scored 98.6% accuracy when checked against camera footage. The article says more than 200 agencies use the tool full-time (Claremore Daily Progress, via GovTech).",
+  "caveats": "A pilot: Claremore has not bought the tool, and Catoosa's trial was due to end on December 10. The 10 minutes is one detective's experience; a colleague's estimate of days by hand is general, not measured. The accuracy figure is the developer's, with no method given. No independent check of time saved, report quality or case outcomes. Dated by the GovTech reprint; the Claremore Daily Progress original may be a little earlier.",
+  "in_detail": "The software drafts narratives from body camera footage, transcripts and dispatch notes. It also generates leads from phone extractions and call logs, and proposes redactions for a human to review. Officers review and sign off on reports, and Claremore's reports state that AI was used. The local newspaper report gives user accounts and vendor figures only, with no comparison group or baseline.",
+  "sources": [
+    {
+      "title": "Oklahoma county law enforcement tests AI software (Claremore Daily Progress, via GovTech)",
+      "url": "https://www.govtech.com/public-safety/oklahoma-county-law-enforcement-tests-ai-software",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-21-pnnl-acmas-autonomous-instruments",
+  "date": "2026-12-21",
+  "added": "2026-12-23",
+  "title": "AI agents ran an atom probe campaign in under a day: PNNL ACMAS",
+  "project": "pnnl-acmas",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Counts of analyses run; manual time only estimated, not measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Pacific Northwest National Laboratory, with Sandia National Laboratories, under the US Department of Energy's Genesis Mission.",
+  "in_short": "In lab demonstrations, AI agents operated an atom probe and an electron microscope with no one at the controls. One analysis campaign finished in under a day; the lab estimates it would have taken a scientist months.",
+  "impact": "On PNNL's December 21, 2026 feature, an AI agent ran an atom probe analysis campaign in under 24 hours. No human was at the controls. The lab says the campaign would have taken a skilled scientist months by hand. A PNNL materials scientist said the team can now run over 1,000 analyses in less than 24 hours. A separate controller has operated a scanning electron microscope on its own.",
+  "caveats": "Figures come only from the lab's own feature and a researcher's statement; the manual baseline is an estimate, not a measured comparison. No accuracy or success rate is given. The page says accuracy was lower with poorly documented instrument manuals, and humans had to fill the gaps. The atom probe results were reported earlier in a publication the page does not name, so the result may be earlier.",
+  "in_detail": "The system splits instrument control into three layers. A decision layer analyses data and picks the next experiment; a coordination layer builds action libraries from manuals and literature. An execution layer clicks through instrument software or calls its interfaces; a version using a vision-language model to find on-screen controls is in progress. On the atom probe, the agent tuned voltage, laser power and other settings and adjusted them as the specimen shifted.",
+  "sources": [
+    {
+      "title": "The Linchpin: how PNNL researchers connected autonomous agents to exquisitely complex scientific instruments (PNNL)",
+      "url": "https://www.pnnl.gov/news-media/linchpin-how-pnnl-researchers-connected-autonomous-agents-exquisitely-complex-scientific",
+      "kind": "primary"
+    }
+  ]
+}

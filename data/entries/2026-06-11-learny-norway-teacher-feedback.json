@@ -1,0 +1,33 @@
+{
+  "id": "2026-06-11-learny-norway-teacher-feedback",
+  "date": "2026-06-11",
+  "added": "2026-12-23",
+  "title": "Teachers valued AI feedback drafts' speed but doubted their quality: Learny, Norway",
+  "project": "learny-feedback-tool",
+  "category": "education",
+  "regions": [
+    "Norway"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Teachers' own accounts; nothing measured or compared",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Researchers at the Norwegian University of Science and Technology (NTNU) and Learnlab, maker of the Learny tool, studying teachers at one Norwegian secondary school, in Evaluation Review.",
+  "in_short": "Teachers at a Norwegian secondary school used an AI tool to draft feedback on student work. They said it saved time and gave students quicker feedback. But they worried about the quality of its feedback, its lack of context and students leaning on it.",
+  "impact": "On the Evaluation Review paper: 21 of 24 teachers who consented completed the study, using Learny during January and February 2025. In interviews they valued time saved, ideas for feedback and faster feedback for students. They raised concerns about feedback quality, missing awareness of the student and context, and over-reliance by students.",
+  "caveats": "A qualitative case study at one school, based on teachers' interviews; no time savings, feedback quality or student results were measured. Three teachers who did not actively use the tool were excluded. One of the three authors works for Learnlab, which makes the tool.",
+  "in_detail": "A case study with an introductory focus group, workshops and a main implementation phase, followed by semi-structured interviews analysed thematically, plus classroom observations. Teachers used the tool to draft feedback that they then edited, and students could ask it for feedback directly.",
+  "sources": [
+    {
+      "title": "Teacher-AI collaboration to support assessment and feedback: a case study in Norwegian secondary education (Evaluation Review)",
+      "url": "https://journals.sagepub.com/doi/10.1177/0193841X261458416",
+      "kind": "primary"
+    }
+  ]
+}

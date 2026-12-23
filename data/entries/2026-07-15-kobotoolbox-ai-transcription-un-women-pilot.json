@@ -1,0 +1,34 @@
+{
+  "id": "2026-07-15-kobotoolbox-ai-transcription-un-women-pilot",
+  "date": "2026-07-15",
+  "added": "2026-12-23",
+  "title": "AI transcription pilot processed data from over 14,000 people: KoboToolbox and UN Women",
+  "project": "kobotoolbox-ai-transcription",
+  "category": "public-services",
+  "regions": [
+    "Middle East",
+    "North Africa"
+  ],
+  "org_types": [
+    "nonprofit",
+    "intergovernmental"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Count of people's data processed; time saving not measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Kobo, which runs KoboToolbox, and UN Women; reported by Cisco Crisis Response, a Kobo partner.",
+  "in_short": "UN Women piloted AI transcription and translation in KoboToolbox, a free survey tool for aid groups, so field teams could record local-language answers. The pilot handled data from thousands of people, but the time saved was not measured.",
+  "impact": "Per a Cisco blog post, a UN Women pilot in 14 Middle East and North Africa countries processed data from over 14,000 people. The post says transcription and translation time fell significantly, without a figure. KoboToolbox itself is used by more than 35,000 organizations.",
+  "caveats": "A use count only: no time, cost or accuracy figure is given, so no benefit was measured. The account comes from Cisco, which has supported KoboToolbox's development since 2014, not from UN Women or an evaluation. Staff must check AI output before use. Use after the early-2026 Mozambique floods is still being assessed.",
+  "in_detail": "Field teams record observations by voice in local languages, and the platform transcribes and translates them for analysis. Kobo hosts open-weight models on its own infrastructure and says it does not use user data for commercial training. The same platform offers AI help with building survey forms.",
+  "sources": [
+    {
+      "title": "How responsible AI is changing the way organizations assess humanitarian needs (Cisco Blogs)",
+      "url": "https://blogs.cisco.com/our-corporate-purpose/how-responsible-ai-is-changing-the-way-organizations-assess-humanitarian-needs",
+      "kind": "primary"
+    }
+  ]
+}

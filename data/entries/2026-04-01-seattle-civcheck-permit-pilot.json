@@ -1,0 +1,44 @@
+{
+  "id": "2026-04-01-seattle-civcheck-permit-pilot",
+  "date": "2026-04-01",
+  "added": "2026-12-18",
+  "title": "AI permit screening pilot halved intake review time: Seattle",
+  "project": "seattle-civcheck-pilot",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Intake review days cut about half; under threefold",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Seattle's Department of Construction and Inspections and the city's Innovation and Performance team, testing the CivCheck platform.",
+  "in_short": "In a Seattle pilot, AI screening of building permit applications was accurate most of the time. It roughly halved the days spent on intake review. The city has not yet adopted it.",
+  "impact": "Seattle IT's AI usage report for the first quarter of 2026 gives about a 50% cut in average days for permit intake review. It also gives 35% fewer correction cycles per review. The city's June 2026 study, as reported by Stateline, adds 87% accuracy on completeness checks and 92% on design-compliance checks.",
+  "caveats": "City's own pilot figures; sample size and how the comparison was made are not given on the pages opened. The accuracy figures come from Stateline, as the city's study page could not be opened. Dated by the quarterly report's own date, which it gives as the due date. It may have been posted later, so the exact day is uncertain. The city says the tool needs fine-tuning for significant gains, and had not adopted it.",
+  "in_detail": "The pilot screened applications before human review for missing items and code issues. Stateline reports that Seattle was still exploring funding to adopt it as of the June report.",
+  "sources": [
+    {
+      "title": "Artificial Intelligence Usage Report, 2026 Quarter 1 (Seattle Information Technology)",
+      "url": "https://clerk.seattle.gov/~cfpics/cf_323759_q1.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Cities turn to AI to speed housing permitting (Stateline)",
+      "url": "https://stateline.org/?p=18249",
+      "kind": "independent"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-23",
+      "note": "Date corrected from 2026-06-17 to 2026-04-01, when Seattle IT's first-quarter AI usage report first published the 50% and 35% figures; the id changed from 2026-06-17-seattle-civcheck-permit-pilot. That report is added as the primary source."
+    }
+  ]
+}

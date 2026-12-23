@@ -1,0 +1,38 @@
+{
+  "id": "2026-04-24-amazon-mining-watch-panorama-q4-2025",
+  "date": "2026-04-24",
+  "added": "2026-12-23",
+  "title": "AI mapped 6,000 hectares of new mining in Amazon reserves: Amazon Mining Watch",
+  "project": "amazon-mining-watch",
+  "category": "nature",
+  "regions": [
+    "Brazil",
+    "Peru",
+    "Guyana",
+    "Ecuador",
+    "Colombia",
+    "Amazon basin"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Area mapped, with no accuracy check or enforcement result",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2025-11-13-amazon-mining-watch-maap-235",
+  "who": "Amazon Conservation, which runs the Amazon Mining Watch platform with partners on the ground.",
+  "in_short": "After its 2025 count, the AI satellite mining monitor began quarterly reports focused on protected lands. The first found about 6,000 hectares of new, presumed illegal mining in protected areas and Indigenous territories in three months.",
+  "impact": "For October to December 2025, the platform mapped about 6,000 hectares of new mining scars in protected areas and Indigenous territories. That was about 2,000 in Brazil, 1,700 in Peru, 900 in Guyana, 240 in Ecuador and 10 in Colombia. It counts 496,000 hectares of such areas affected from 2018 to 2025 (Mongabay, on the first Panorama report).",
+  "caveats": "A count of mining mapped by the operator; no accuracy figure was given and no benefit was measured. No government action was linked to the platform's detections; enforcement raids mentioned in coverage were not credited to it. The report itself would not open, so figures come from Mongabay. Dated by Mongabay's article; the report's file address points to March 2026, so it may be a few weeks earlier.",
+  "in_detail": "Algorithms trained on satellite imagery recognize mining scars with one method across the Amazon countries, updated each quarter, with information from local partners. The Panorama series highlights hotspots, including more than 200 hectares of new mining in Peru's Tambopata reserve. Amazon Conservation says its cost estimates could support lawsuits and sanctions, which is a stated aim, not a result.",
+  "sources": [
+    {
+      "title": "AI tool tracks spread of illegal gold mining in Amazon protected areas (Mongabay)",
+      "url": "https://news.mongabay.com/2026/04/ai-tool-tracks-spread-of-illegal-gold-mining-in-amazon-protected-areas/",
+      "kind": "independent"
+    }
+  ]
+}

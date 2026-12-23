@@ -1,0 +1,38 @@
+{
+  "id": "2026-10-21-cta-stv-track-intrusion-pilot",
+  "date": "2026-10-21",
+  "added": "2026-12-23",
+  "title": "AI cameras watching for people on rail tracks 99% accurate, vendor says: CTA pilot",
+  "project": "cta-track-intrusion-detection",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Accuracy figure with no comparison or method given",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The Chicago Transit Authority with engineering firm STV and Derq, as reported by ASCE's Civil Engineering Source.",
+  "in_short": "In a year-long pilot at two Chicago rail stations, AI cameras watched platforms for people stepping onto the tracks and alerted the control room. The firm running it says the system ended up highly accurate.",
+  "impact": "Per ASCE, the $60,000 pilot ran from February 2025 to February 2026 at the Ashland Green Line and Cicero Blue Line stations. STV's Mark McElroy said the model eventually worked with 99% accuracy. Per STV, the CTA gets about 2,000 reports a year of people or objects entering the rail right of way.",
+  "caveats": "The accuracy figure comes from the vendor and no method, false alarm rate or count of detections is given. No figures on faster responses or fewer injuries are reported. The figure may first have appeared in APTA's May primer on AI in transit, which would not open.",
+  "in_detail": "Computer vision on platform cameras flagged potential intrusions or large objects on the track and sent real-time alerts to the CTA control center. STV set accuracy, response time and false positive rate as evaluation metrics for the 12-month pilot.",
+  "sources": [
+    {
+      "title": "Chicago Transit Authority Innovation Studio AI pilot (STV)",
+      "url": "https://stvinc.com/project/chicago-transit-authority-innovation-studio-ai-pilot/",
+      "kind": "primary"
+    },
+    {
+      "title": "Transit agencies are testing AI's potential, report finds (ASCE Civil Engineering Source)",
+      "url": "https://www.asce.org/publications-and-news/civil-engineering-source/article/2026/10/21/transit-agencies-are-testing-ais-potential-report-finds-with-broader-adoption-likely",
+      "kind": "independent"
+    }
+  ]
+}

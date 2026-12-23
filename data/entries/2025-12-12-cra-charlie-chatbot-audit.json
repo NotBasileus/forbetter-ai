@@ -1,0 +1,32 @@
+{
+  "id": "2025-12-12-cra-charlie-chatbot-audit",
+  "date": "2025-12-12",
+  "added": "2026-12-23",
+  "title": "Auditor General found tax agency chatbot got 2 of 6 test questions right: CRA Charlie",
+  "project": "cra-charlie-chatbot",
+  "category": "public-services",
+  "regions": [
+    "Canada"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Small test; worse than public AI tools on the same questions",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "The Office of the Auditor General of Canada, auditing the Canada Revenue Agency's contact centres and self-service tools.",
+  "in_short": "Canada's Auditor General tested the tax agency's chatbot on a small set of tax questions. It got only a third right, while public AI chat tools got most right, and its answers were brief and gave little context.",
+  "impact": "Per iPhone in Canada's report of the audit, Charlie answered 2 of 6 tax questions correctly. Other public web-based AI tools got 5 of 6. It had at one point met a 70% internal accuracy threshold. The CRA says Charlie, launched in February 2020, has handled more than 7 million conversations and over 18 million questions. It has cost more than $18 million since fiscal 2018-19.",
+  "caveats": "A six-question test. The figures come from a news report of the audit; the report itself was not opened. The audit was released in October 2025, so the result is earlier than this date. No page opened gave the exact day, so the entry is dated by the news report. The CRA says a generative AI upgrade in November scored about 90% in pre-release testing, which the audit did not cover.",
+  "in_detail": "The audit of CRA call centres also examined digital self-service. Auditors posed the same tax questions to Charlie and to publicly available conversational AI tools. They found Charlie's replies tended to be short, with little added information.",
+  "sources": [
+    {
+      "title": "Auditor General slams Ottawa's $18 million CRA chatbot Charlie (iPhone in Canada)",
+      "url": "https://iphoneincanada.ca/2025/12/12/auditor-general-slams-ottawas-18-million-cra-chatbot-charlie",
+      "kind": "independent"
+    }
+  ]
+}

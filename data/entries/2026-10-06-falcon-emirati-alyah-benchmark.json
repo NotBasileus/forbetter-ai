@@ -1,0 +1,37 @@
+{
+  "id": "2026-10-06-falcon-emirati-alyah-benchmark",
+  "date": "2026-10-06",
+  "added": "2026-12-23",
+  "title": "Emirati Arabic chat model edges rivals on local language test: Falcon-Emirati",
+  "project": "falcon-emirati",
+  "category": "accessibility",
+  "regions": [
+    "United Arab Emirates"
+  ],
+  "org_types": [
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "84.83% against 70-82% for other models on the builder's test",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The Technology Innovation Institute, a state-backed research lab in Abu Dhabi.",
+  "in_short": "A new AI chat model built for Emirati Arabic answered questions on local speech and customs a little better than other models. So far this is shown only in the builder's own benchmark test.",
+  "impact": "Falcon-Emirati scored 84.83% on Alyah, TII's public test of Emirati Arabic and customs. In the test's first round in January 2026, TII's Falcon-H1-Arabic scored 82.18%, ALLaM-7B 77.24% and Gemma 3 27B 74.68% (The Source Code). Rest of World reports Qwen and Llama, each about ten times larger, at 75% and 70%.",
+  "caveats": "TII built both the model and the test. The rival scores come from the test's earlier round, not a run published alongside the new model. Closed chatbots such as ChatGPT were not compared. Local turns of phrase stayed the hardest questions for every model. No use or test by Emirati speakers is reported. TII's Hugging Face pages would not open, so figures come from coverage.",
+  "in_detail": "The 7-billion-parameter model is built on Falcon-H1-Arabic and further trained on native Emirati content, standard Arabic material about Emirati culture and synthetic data. Alyah has 1,173 multiple-choice questions on greetings, manners, heritage and poetry, collected from Emirati speakers, and its first round scored 54 models. It was released alongside a speech recognition model and an Arabic text-reading model.",
+  "sources": [
+    {
+      "title": "84.83%: TII's Emirati model and the race for local AI (The Source Code)",
+      "url": "https://www.the-sourcecode.com/ai-tech/tii-falcon-emirati-sovereign-ai-local-languages",
+      "kind": "independent"
+    },
+    {
+      "title": "The Gulf is putting AI models to the test on local customs and language (Rest of World)",
+      "url": "https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/",
+      "kind": "independent"
+    }
+  ]
+}

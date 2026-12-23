@@ -1,0 +1,34 @@
+{
+  "id": "2025-11-24-schneider-sri-ai-microgrids",
+  "date": "2025-11-24",
+  "added": "2026-12-23",
+  "title": "AI control cut microgrid power costs 18% but raised emissions at one site: Schneider",
+  "project": "schneider-ai-microgrid-control",
+  "category": "energy",
+  "regions": [
+    "Europe",
+    "United States",
+    "Australia"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Costs about 18% lower than a simple rule-based baseline",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "mixed",
+  "who": "Schneider Electric's Sustainability Research Institute.",
+  "in_short": "In a Schneider Electric study based on operating data from its microgrids, AI control set to minimise bills cut electricity costs at most sites. But emissions rose at a California site while falling at one in South Australia. The study does not say whether the AI actually ran the sites.",
+  "impact": "Per Schneider Electric's Sustainability Research Institute, AI predictive control set to minimise electricity costs cut costs by about 18% on average. The comparison was a heuristic self-consumption baseline. Savings were roughly €200,000 a year across the 11 microgrids, with positive financial returns at 10 of 11 sites. In South Australia costs fell €124,500 and CO2 fell 328 tons. In California savings were €27,533 but emissions rose 51 tons.",
+  "caveats": "The company's own study of its technology. The page does not say whether the AI ran the sites or was tested on their past data. It is rated early as the lower reading. No portfolio-wide emissions figure is given, and the full report would not open. Carbon-aware control is only modelled.",
+  "in_detail": "The study drew on two years of operational data from microgrids in Europe, North America and Australia. It compared AI predictive control with rules that prioritise using local renewable power. It also compared environmental impacts in 16 categories, in which the rule-based baseline beat grid-only supply.",
+  "sources": [
+    {
+      "title": "AI-powered microgrids: optimizing the balance (Schneider Electric Sustainability Research Institute)",
+      "url": "https://www.se.com/ww/en/insights/sustainability/sustainability-research-institute/ai-powered-microgrids",
+      "kind": "primary"
+    }
+  ]
+}

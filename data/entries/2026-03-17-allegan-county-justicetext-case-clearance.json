@@ -1,0 +1,33 @@
+{
+  "id": "2026-03-17-allegan-county-justicetext-case-clearance",
+  "date": "2026-03-17",
+  "added": "2026-12-23",
+  "title": "Public defenders cleared 8-9% more cases after a year of AI video review: Allegan County",
+  "project": "allegan-county-justicetext",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Case clearance up 8 to 9%, far short of threefold",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The Allegan County, Michigan, public defender's office, using JusticeText's AI evidence review tool.",
+  "in_short": "A county public defender's office in Michigan uses an AI tool to search and transcribe hours of police video. A year in, it is clearing somewhat more cases, and a new lawyer who was swamped by footage has caught up.",
+  "impact": "Per GovTech's report (first published by Governing), case clearance is up 8 to 9% after about a year of using JusticeText. The figure appears in a passage on chief public defender Chad Catalino's account. The article says a newly hired attorney facing thousands of hours of body camera footage has caught up. It says the added capacity has helped the office negotiate better deals for clients.",
+  "caveats": "A before-and-after figure with no starting level, period or comparison, given in a passage on the chief public defender's account. The article does not say whether staffing or caseloads also changed, so the tool's share is unknown. Better plea deals are the chief defender's own account, not measured. The article first ran in Governing and may have appeared there a little earlier.",
+  "in_detail": "The tool searches recorded video, finds segments relevant to a case and transcribes them, so attorneys can jump to moments such as an arrest. A single felony case can involve 50 or 60 recordings. GovTech reports seven statewide public defense systems use JusticeText, including in Montana, Iowa and Kentucky.",
+  "sources": [
+    {
+      "title": "AI lets state and local governments extend their reach (GovTech)",
+      "url": "https://www.govtech.com/artificial-intelligence/ai-lets-state-and-local-governments-extend-their-reach",
+      "kind": "independent"
+    }
+  ]
+}

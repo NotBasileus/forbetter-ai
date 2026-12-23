@@ -1,0 +1,32 @@
+{
+  "id": "2026-04-06-unc-simulated-math-learners",
+  "date": "2026-04-06",
+  "added": "2026-12-23",
+  "title": "Tuned AI pupils for teacher practice sounded more like real children: UNC study",
+  "project": "unc-simulated-math-learners",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Authenticity rose over prompting; typical gain not clearly sized",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at the University of North Carolina at Chapel Hill, Indiana University Bloomington and California State University Long Beach.",
+  "in_short": "Researchers built AI 'pupils' that trainee teachers can practise teaching. In lab tests coded by the researchers, three ways of tuning the AI made it sound more like a real child.",
+  "impact": "Per the arXiv preprint, the comparison set was sampled to hold equal numbers of authentic and inauthentic answers from the original few-shot agent. All three revised versions were significantly more authentic than the originals in reasoning and language (McNemar tests, p from below .001 to .013). The DPO version was 100% authentic in language and 88.7% in reasoning. The three approaches did not differ from one another.",
+  "caveats": "The builders coded their own agents' answers on one fractions task. Only the DPO version's rates are given in the text. The original agent's 50% inauthentic rate was set by how the test set was sampled, not measured. Eight people, five of them trainee teachers, tried the versions in interviews; no teacher learning was measured. Authenticity is a step from the benefit of better-prepared teachers.",
+  "in_detail": "The versions used a multi-agent setup on gpt-4o, gpt-4.1 fine-tuned on 1,296 real student utterances, or preference tuning (DPO) on 150 synthesized pairs. A mixed model found no significant difference among the three for reasoning or language. The trainee teachers had used the original agent in a methods class.",
+  "sources": [
+    {
+      "title": "Developing Authentic Simulated Learners for Mathematics Teacher Learning: Insights from Three Approaches with Large Language Models (arXiv 2604.04361)",
+      "url": "https://arxiv.org/pdf/2604.04361",
+      "kind": "primary"
+    }
+  ]
+}

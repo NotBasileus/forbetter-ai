@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-24-texas-am-clarke-63-agencies",
+  "date": "2026-11-24",
+  "added": "2026-12-23",
+  "title": "Drone-image damage mapping tool taken up by 63 agencies in 14 states: Texas A&M CLARKE",
+  "project": "texas-am-clarke",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use and training counts; no accuracy or manual comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Texas A&M University, with emergency responders including Florida's state drone remote sensing team.",
+  "in_short": "A free Texas A&M tool reads drone images to map damaged buildings and roads after disasters. It now has trained users at dozens of US agencies. Florida's state drone team has made it part of its standard procedures.",
+  "impact": "Texas A&M says CLARKE has trained users at 63 agencies in 14 states and Puerto Rico, and 125 emergency responders have been trained (GovTech). Florida's FL-UAS1 team added it to standard operating procedures after Texas researchers used it following Hurricanes Debby and Helene in 2024. The tool is said to assess about 2,000 buildings in about seven minutes.",
+  "caveats": "Figures come from Texas A&M as reported by GovTech; no accuracy against ground checks or comparison with manual assessment is given. The speed is a stated capacity, not tied to a named event. Training counts show reach, not benefit, and how many agencies use it routinely is not reported. Dated by the Texas A&M announcement of November 24 that GovTech links; that page and the research paper on the tool would not open.",
+  "in_detail": "CLARKE takes an orthomosaic, a map-like image stitched from overlapping drone photos, and produces damage assessments, maps and spreadsheets of buildings and transport links. Its model was trained on drone imagery of more than 21,000 damaged homes from 10 major disasters, including Hurricanes Harvey and Ian.",
+  "sources": [
+    {
+      "title": "AI-powered disaster response tech expands to users in 14 states (GovTech)",
+      "url": "https://www.govtech.com/public-safety/ai-powered-disaster-response-tech-expands-to-users-in-14-states",
+      "kind": "independent"
+    }
+  ]
+}

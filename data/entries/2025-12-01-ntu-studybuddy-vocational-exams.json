@@ -1,0 +1,32 @@
+{
+  "id": "2025-12-01-ntu-studybuddy-vocational-exams",
+  "date": "2025-12-01",
+  "added": "2026-12-23",
+  "title": "AI study chatbot eased lecturers' load but did not lift exam scores: NTU StudyBuddy",
+  "project": "ntu-studybuddy",
+  "category": "education",
+  "regions": [
+    "Singapore"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "No significant exam gain against groups without the chatbot",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Researchers at Nanyang Technological University, Singapore, with 20 vocational lecturers.",
+  "in_short": "Vocational lecturers in Singapore helped design an AI study chatbot and used it with students before exams. Lecturers said it eased their workload, but students' exam results did not improve, and many of their questions leaned on it for answers.",
+  "impact": "Per the arXiv paper, in one module the 103 students with the chatbot averaged 30.98 of 45. Two groups without it averaged 30.60 and 23.11. In another module, the chatbot group averaged 17.04 against 17.43 for a control group, with no significant difference. Lecturers' rating of their capacity for personalised feedback rose from 2.15 to 4.10. Of 1,674 student queries, 672 (40.1%) used phrases showing dependence, such as requests to be given the answer.",
+  "caveats": "The paper does not say how groups were formed or report formal tests for most comparisons, and has no baseline scores. The workload gain is the lecturers' own survey rating. Only 1.5% of student queries asked the chatbot to check their work. The authors' own tool and study. Dated to 1 December 2025 from the arXiv number; it may be later in the month.",
+  "in_detail": "The study had three phases: surveys and interviews with 20 lecturers, co-design workshops that produced StudyBuddy, and use during exam preparation. Exam results were then compared. The authors conclude that better teaching processes alone did not raise learning outcomes. They describe the students' reliance on the chatbot as metacognitive laziness.",
+  "sources": [
+    {
+      "title": "From Co-Design to Metacognitive Laziness: Evaluating Generative AI in Vocational Education (arXiv 2512.12306)",
+      "url": "https://arxiv.org/pdf/2512.12306v1",
+      "kind": "primary"
+    }
+  ]
+}

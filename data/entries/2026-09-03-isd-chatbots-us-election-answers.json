@@ -1,0 +1,33 @@
+{
+  "id": "2026-09-03-isd-chatbots-us-election-answers",
+  "date": "2026-09-03",
+  "added": "2026-12-23",
+  "title": "Chatbots gave wrong, incomplete or outdated US voting answers 29% of the time: ISD",
+  "project": "general-chatbots-government-information",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No usable comparison; under a third of answers flawed",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "updates": "2026-02-03-odi-citizenquery-chatbots",
+  "who": "The Institute for Strategic Dialogue, a research nonprofit, testing chatbots from OpenAI, Google, xAI, Anthropic, DeepSeek and Meta.",
+  "in_short": "Researchers asked popular AI chatbots basic questions about voting in several American states. Most answers were right, but almost three in ten were wrong, incomplete or out of date, and answers in Spanish were worse.",
+  "impact": "ISD used 15 prompts on topics such as mail-in voting, registration and key dates, tailored to 10 states. Of the responses, 29% were incomplete, inaccurate or outdated, and another 16% were correct but missed useful details. Fully correct answers ranged from 61% for Meta's Muse Spark to 89% for GPT-5.5. Accuracy was 16 points lower in Spanish, and every model did worse in Spanish. All six refuted false claims at high rates in English (The Hill, on ISD's report).",
+  "caveats": "ISD's report would not open, so figures come from The Hill, which says only that answers were judged on being specific, complete and correct. Most models were tested through developer interfaces, not the apps people use. A small prompt set, with no comparison with official sites or search engines. Dated by The Hill's report of September 4, which says the report came out the day before. Mixed, not a setback, because most answers were correct.",
+  "in_detail": "An audit-style test of six general-purpose models in English and Spanish, with prompts chosen for states with recent changes or disputes over election rules. It also tested responses to false or misleading claims; Muse Spark hedged 22% of the time and Gemini 3.5 Flash 18%. Meta's model was tested through clean research accounts.",
+  "sources": [
+    {
+      "title": "AI chatbots give inaccurate election information, study finds (The Hill)",
+      "url": "https://thehill.com/policy/technology/6071757-ai-chatbots-election-info-inaccuracy/amp/",
+      "kind": "independent"
+    }
+  ]
+}

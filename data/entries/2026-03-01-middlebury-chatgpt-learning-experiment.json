@@ -1,0 +1,42 @@
+{
+  "id": "2026-03-01-middlebury-chatgpt-learning-experiment",
+  "date": "2026-03-01",
+  "added": "2026-12-23",
+  "title": "ChatGPT raised student test scores in a lab trial, partly lasting a week: Middlebury",
+  "project": "middlebury-genai-learning-experiment",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Test scores 0.25 SD above students without AI",
+  "evidence": "independent",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Economists Zara Contractor and Germán Reyes of Middlebury College, studying students given ChatGPT.",
+  "in_short": "In a supervised lab experiment, students who could use ChatGPT while studying a new topic and writing an essay scored higher on a test of it. Part of the gain lasted a week, mainly for students who used it to explain ideas rather than to write.",
+  "impact": "In the March 2026 version, 210 undergraduates were randomly allowed or forbidden to use AI. AI access raised the share of test questions answered correctly by 6.3 percentage points, or 0.25 SD, right after the session. The October version, with 211 students, reports 7.2 points (0.28 SD) immediately. A week later, tested without AI, the gain was 3.9 points (0.21 SD) (NBER conference paper; arXiv).",
+  "caveats": "Proctored sessions at one college, not a course. The one-week gain is less certain (p = 0.068, October version); the March one-week figures are inconsistent and left out. Students given AI broke the no-help test rule more often, explaining about a fifth (October) or 40% (March) of the immediate gain. Essay-quality gains faded for students who had AI write. Not peer reviewed. Dated from the March 2026 conference paper; exact day unknown.",
+  "in_detail": "A pre-registered randomized experiment. Students read about a new topic and wrote an analytical essay with or without a provided GPT-4o account, then took a knowledge test. They returned a week later to test and write without AI. The authors link the gains to students spending less time drafting and more time reading and searching. Later versions appeared as an IZA discussion paper and on arXiv in July 2026.",
+  "sources": [
+    {
+      "title": "Experimental Evidence on the Learning Impact of Generative AI (NBER conference paper, March 2026)",
+      "url": "https://conference.nber.org/conf_papers/f236743.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Experimental Evidence on the Learning Impact of Generative AI (arXiv 2607.08849)",
+      "url": "https://arxiv.org/abs/2607.08849",
+      "kind": "primary"
+    },
+    {
+      "title": "Experimental Evidence on the Learning Impact of Generative AI (IZA Discussion Paper 18792)",
+      "url": "https://www.iza.org/publications/dp/18792/none",
+      "kind": "primary"
+    }
+  ]
+}

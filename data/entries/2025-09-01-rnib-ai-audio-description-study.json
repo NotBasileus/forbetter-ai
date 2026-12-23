@@ -1,0 +1,33 @@
+{
+  "id": "2025-09-01-rnib-ai-audio-description-study",
+  "date": "2025-09-01",
+  "added": "2026-12-23",
+  "title": "AI audio description fell short of human describers on accuracy: RNIB and Surrey study",
+  "project": "rnib-ai-audio-description-study",
+  "category": "accessibility",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "nonprofit",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Shortfall against professional description; no relied-on tool overturned",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "The University of Surrey, commissioned by RNIB, with advice from RNIB and the BBC.",
+  "in_short": "A study for the UK sight loss charity RNIB found that AI-written audio description of TV often got details and characters wrong. Blind and partially sighted viewers welcomed more description, but all said a person must check it.",
+  "impact": "Per RNIB's summary, three AI models were compared with professional audio description on more than 160 short segments of BBC factual programmes. The AI descriptions were often fluent but frequently lacked accuracy, cohesion and awareness of context, and often misidentified characters. Blind and partially sighted participants agreed that human review is essential.",
+  "caveats": "RNIB's summary gives no scores, error rates or participant numbers; the full report would not open. The three models are not named. Some AI output gave more visual detail than human description, but often too much to fit the gaps in a programme. Tested on short clips, not in broadcast use. The report is dated August 2025, so the result may be slightly earlier.",
+  "in_detail": "The study combined linguistic analysis of the descriptions, feedback from blind and partially sighted viewers, and informal consultation with professional describers. Clips came from Gardeners' World, DIY SOS and Bargain Hunt. The report recommends hybrid workflows, with human editors checking AI drafts, rather than AI alone.",
+  "sources": [
+    {
+      "title": "Exploring AI-generated audio description: can emerging technologies help expand access to broadcast media? (RNIB)",
+      "url": "https://www.rnib.org.uk/professionals/research-and-data/reports-and-insight/exploring-ai-generated-audio-description-can-emerging-technologies-help-expand-access-to-broadcast-media/",
+      "kind": "primary"
+    }
+  ]
+}

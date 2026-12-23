@@ -1,0 +1,32 @@
+{
+  "id": "2025-11-18-afrispeech-multibench-intron-sahara",
+  "date": "2025-11-18",
+  "added": "2026-12-23",
+  "title": "Africa-tuned speech recognition beat global services on African-accented English: Intron",
+  "project": "intron-sahara-asr",
+  "category": "accessibility",
+  "regions": [
+    "Africa"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Word errors 13.9% against about 21% for the best general model",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Intron Health, which built both the benchmark and the Sahara models, testing 19 systems including OpenAI, Google, Amazon and Microsoft services.",
+  "in_short": "In benchmark tests on African-accented English, a speech recognition model tuned by Intron Health made fewer mistakes than widely used global services. Those services got about one word in five wrong.",
+  "impact": "On the arXiv preprint, the benchmark covers about 79.2 hours of speech from 859 speakers with roughly 108 accents in 11 countries. Averaged across accents, Intron-Sahara V2 had about a 13.9% word error rate. Whisper-large-v3 had about 21.2%, Gemini Flash models about 22–23% and Azure about 23%. Google Chirp V3 and AWS had about 24%, and GPT-4o Transcribe about 38.9%.",
+  "caveats": "The benchmark, several of its datasets and the winning model all come from the same company. How Sahara was trained is not described, so its results cannot be checked from the paper. Other systems ran zero-shot in single runs. Benchmark recordings, not a test with users.",
+  "in_detail": "The suite spans medical, general, parliamentary, named-entity, finance, call-centre and noisy speech, scoring open, proprietary and multimodal models. Sahara V2 also led on medical speech, at about 15.3% average error. On names it scored about 11.7%, but the paper's tables disagree on whether the first Sahara model did better. Some open models failed badly on medical and conversational sets.",
+  "sources": [
+    {
+      "title": "AfriSpeech-MultiBench: a verticalized multidomain multicountry benchmark suite for African accented English ASR (arXiv 2511.14255)",
+      "url": "https://arxiv.org/html/2511.14255v1",
+      "kind": "primary"
+    }
+  ]
+}

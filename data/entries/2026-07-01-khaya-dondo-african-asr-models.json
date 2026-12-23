@@ -1,0 +1,38 @@
+{
+  "id": "2026-07-01-khaya-dondo-african-asr-models",
+  "date": "2026-07-01",
+  "added": "2026-12-23",
+  "title": "Open speech-to-text models released for 27 African language varieties: Khaya AI DONDO",
+  "project": "khaya-dondo-asr",
+  "category": "accessibility",
+  "regions": [
+    "Ghana",
+    "Sierra Leone",
+    "Nigeria",
+    "Senegal",
+    "Kenya",
+    "Zimbabwe"
+  ],
+  "org_types": [
+    "nonprofit",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Error rates against the makers' own models only; no outside baseline",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Khaya AI, which releases the models, with support from Ghana NLP and Algorine Research on testing and data.",
+  "in_short": "Free, open speech-to-text models now cover 27 varieties of African languages, such as Twi, Hausa, Wolof and Shona, in six countries. So far they are shown only in benchmark tests on clean, read speech.",
+  "impact": "On in-domain test material, the multilingual models averaged word error rates of about 10 to 13% (developers' paper, on Hugging Face). Multilingual training cut Meru's error rate from 26.5% with its single-language model to 16.9%, and Fante's from 30.1% to 13.4%. Krio reached 2.12%.",
+  "caveats": "The developers' own preprint. Training and test speech is mostly read religious text, and test sets are small for some languages. No comparison with widely used systems such as Whisper or MMS. The authors say the models may do worse on spontaneous, code-switched or noisy speech. No use by speakers is reported. Dated to 1 July 2026 from the arXiv number; it may be later in the month.",
+  "in_detail": "The release has 21 single-language and 5 multilingual base models built on the w2v-BERT 2.0 encoder, under the Apache 2.0 licence. A staged learning-rate annealing recipe let multilingual models recover and sometimes beat single-language ones. Short language-specific frames placed before the audio let one checkpoint serve several languages.",
+  "sources": [
+    {
+      "title": "Open w2v-BERT speech-recognition base models for African languages (arXiv 2607.21540, Hugging Face Papers)",
+      "url": "https://huggingface.co/papers/2607.21540.md",
+      "kind": "primary"
+    }
+  ]
+}

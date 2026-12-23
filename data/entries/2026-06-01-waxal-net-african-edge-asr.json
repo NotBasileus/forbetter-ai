@@ -1,0 +1,33 @@
+{
+  "id": "2026-06-01-waxal-net-african-edge-asr",
+  "date": "2026-06-01",
+  "added": "2026-12-23",
+  "title": "Small tuned speech models made fewer errors in 19 African languages: WAXAL-NET",
+  "project": "waxal-net-edge-asr",
+  "category": "accessibility",
+  "regions": [
+    "Africa"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Beat untuned open models; no baseline shown in use by speakers",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at CMU Africa, LyngualLabs and MBZUAI.",
+  "in_short": "Researchers fine-tuned small speech-to-text models, meant to run on local devices, on conversations in 19 African languages. In benchmark tests they made far fewer errors than large general models used as they come.",
+  "impact": "Per the paper's Hugging Face page, the best tuned edge model, MMS-300M, averaged a 38.0% word error rate across 19 languages. Tuned Whisper Small averaged 39.9% and Whisper Tiny 44.2%. The best untuned baseline, Omnilingual-1B, averaged 64.9%, and MMS-1B 74.7%. The tuned models were 3 to 40 times smaller.",
+  "caveats": "A benchmark on WAXAL recordings, not a test on devices or with users; error rates remain high. The figures are the builders' own, in a preprint. Baselines were untuned, and no system speakers rely on was compared. On out-of-domain recordings in six languages, untuned Omnilingual-1B beat the tuned models in four. A native-speaker check used unpaid volunteers. Dated to 1 June 2026 from the arXiv number; the exact day is unknown.",
+  "in_detail": "The team fine-tuned MMS-300M, Whisper Small and Whisper Tiny on WAXAL conversational speech. It compared them with untuned MMS-1B, Omnilingual-1B and Whisper Large-v3. On out-of-domain recordings in six languages, the tuned models scored 36% to 70%. Model weights, scripts and a cleaned WAXAL subset were released.",
+  "sources": [
+    {
+      "title": "WAXAL-NET: Finetuned Edge ASR Across 19 African Languages (arXiv 2606.02375, Hugging Face Papers)",
+      "url": "https://huggingface.co/papers/2606.02375.md",
+      "kind": "primary"
+    }
+  ]
+}

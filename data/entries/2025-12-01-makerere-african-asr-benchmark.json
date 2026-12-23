@@ -1,0 +1,33 @@
+{
+  "id": "2025-12-01-makerere-african-asr-benchmark",
+  "date": "2025-12-01",
+  "added": "2026-12-23",
+  "title": "Four speech recognition models benchmarked on 13 African languages: Makerere University",
+  "project": "makerere-african-asr-benchmark",
+  "category": "accessibility",
+  "regions": [
+    "Uganda",
+    "Africa"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Models compared with each other; no baseline that speakers use",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at Makerere University in Kampala, testing four open speech recognition models.",
+  "in_short": "Researchers tested how well four open speech-to-text models learn 13 African languages, such as Luganda and Wolof, from varying amounts of recorded speech. In benchmark tests, error rates fell steeply with more data, and different models did best at different data sizes.",
+  "impact": "On the arXiv paper: XLS-R's word error rate for Afrikaans fell from 38.62% to 2.79% within 50 hours of training speech. Whisper's Luganda error rate fell from 98.91% with 1 hour to 20.45% with 200 hours. At 400 hours of Swahili, XLS-R reached 11.36%, against 16.88% for Whisper and 18.50% for W2v-BERT. MMS reached about 34.1% for Ewe at 100 hours.",
+  "caveats": "A benchmark on research datasets, many of them read speech, not a test with speakers. No comparison with commercial systems people use. Adding a separate language model helped in some cases but plateaued or added errors in others. Dated to 1 December 2025 from the arXiv number; it may be later in the month.",
+  "in_detail": "The team fine-tuned Whisper-small, XLS-R 300M, W2v-BERT 2.0 600M and MMS-1B on 1 to 400 hours of transcribed speech per language. It compared word error rates with and without 5-gram language model decoding. MMS and W2v-BERT were more data-efficient at the lowest resource levels, XLS-R scaled best with more data and Whisper did well in between. Presented at a Deep Learning Indaba 2025 workshop.",
+  "sources": [
+    {
+      "title": "Benchmarking automatic speech recognition models for African languages (arXiv 2512.10968, Hugging Face Papers)",
+      "url": "https://huggingface.co/papers/2512.10968.md",
+      "kind": "primary"
+    }
+  ]
+}

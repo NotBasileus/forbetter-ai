@@ -1,0 +1,32 @@
+{
+  "id": "2026-09-30-ai-tools-blind-screen-reader-test",
+  "date": "2026-09-30",
+  "added": "2026-12-23",
+  "title": "Blind tester hit blocking barriers in 24 of 30 AI tools: AccessibilityChecker.org",
+  "project": "ai-tools-screen-reader-access",
+  "category": "accessibility",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Grades for each tool; no comparison with other software",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "AccessibilityChecker.org, an accessibility services company, with a blind screen reader user testing 30 AI tools from many companies.",
+  "in_short": "A blind tester using a screen reader tried basic tasks in 30 popular AI tools. Six worked well, but most had at least one task the tester could not finish without a workaround. Image and video tools fared worst.",
+  "impact": "Of 30 tools tested in June 2026, 6 were graded highly accessible, 13 usable with gaps and 11 largely inaccessible. In 24 of the 30, the tester could not finish at least one core task without a workaround, or at all. Core tasks included sending a prompt, reading the answer and signing out. Chat assistants did best, with 4 of 10 highly accessible; 4 of 7 image tools and both video tools were largely inaccessible (AccessibilityChecker.org).",
+  "caveats": "One tester, with one screen reader, browser and operating system, on free or trial accounts; the publisher says results may not generalize. Grades come from a time-and-effort score, not a formal standards audit. The publisher sells accessibility services but is separate from the tool makers. Tools may have changed since June. Rated mixed rather than a setback because six tools worked well.",
+  "in_detail": "Each tool was scored pass, pass with difficulty or fail on ten keyboard-only tasks, from signing in to finding history and changing a setting. Scores were combined into an effort grade from A to F. Common faults were unlabelled buttons, controls reachable only by mouse hover, and no spoken cue when an answer was being generated.",
+  "sources": [
+    {
+      "title": "We tested 30 AI tools with a blind user: only 6 passed (AccessibilityChecker.org)",
+      "url": "https://www.accessibilitychecker.org/ai-accessibility-study-2026/",
+      "kind": "primary"
+    }
+  ]
+}

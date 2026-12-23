@@ -1,0 +1,32 @@
+{
+  "id": "2026-06-24-indonesia-customs-ai-used-clothing",
+  "date": "2026-06-24",
+  "added": "2026-12-23",
+  "title": "AI cargo alerts helped find 43 containers of illegal used clothing: Indonesian customs",
+  "project": "indonesia-customs-ai-cargo-detection",
+  "category": "public-services",
+  "regions": [
+    "Indonesia"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "A seizure count with nothing to compare it against",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Indonesia's Directorate General of Customs and Excise, part of the Ministry of Finance.",
+  "in_short": "Indonesia's customs service says an AI system that flags cargo resembling past smuggling helped find 43 containers of illegal used clothing. The find was at Jakarta's main port.",
+  "impact": "Finance Minister Purbaya Yudhi Sadewa said the AI detection system helped officers uncover 43 containers of illegal used clothing at Tanjung Priok port. He put their value at about Rp53.9 billion (Bloomberg Technoz, in Indonesian).",
+  "caveats": "The figures come from the minister at a press conference. The article says only that the AI helped, not that it flagged these containers. No accuracy, number of containers checked or comparison with earlier inspections is given. The seizure is described only as recent, so it may be a few days earlier.",
+  "in_detail": "The system matches incoming cargo against patterns from earlier smuggling cases and alerts officers to inspect shipments that match. The minister contrasted it with earlier checks done by eye. The figures were announced at Tanjung Priok in North Jakarta.",
+  "sources": [
+    {
+      "title": "RI getol pakai AI, dari bansos hingga berantas impor ilegal (Bloomberg Technoz, in Indonesian)",
+      "url": "https://www.bloombergtechnoz.com/detail-news/112886/ri-getol-pakai-ai-dari-bansos-hingga-berantas-impor-ilegal",
+      "kind": "independent"
+    }
+  ]
+}

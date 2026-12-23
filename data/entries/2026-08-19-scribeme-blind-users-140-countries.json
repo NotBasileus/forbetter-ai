@@ -1,0 +1,33 @@
+{
+  "id": "2026-08-19-scribeme-blind-users-140-countries",
+  "date": "2026-08-19",
+  "added": "2026-12-23",
+  "title": "AI app that describes surroundings aloud used by blind people in 140 countries: ScribeMe",
+  "project": "scribeme",
+  "category": "accessibility",
+  "regions": [
+    "Egypt",
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use count only, with no measured benefit",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "ScribeMe, a company founded by Egyptian entrepreneur Mark Morad.",
+  "in_short": "An app built by a young Egyptian founder who lost his sight uses a phone or smart-glasses camera to describe surroundings aloud. It has users in 140 countries, but how well it works for them has not been measured.",
+  "impact": "ScribeMe has thousands of users in 140 countries, per Reuters as reported by TechRepublic. It is free to download, and advanced features cost $20 a month or $200 a year. It can describe objects, charts and diagrams, and answer questions about what the camera sees.",
+  "caveats": "The user figure is rounded and attributed to Reuters, not an exact count, and nothing on accuracy or benefit to users is reported. The Reuters report it rests on would not open and may be a day earlier.",
+  "in_detail": "The app turns camera footage from a smartphone or Meta smart glasses into spoken descriptions using computer vision and AI. Morad, who lost his sight along with his sister, taught himself to code and had a working version by 2023.",
+  "sources": [
+    {
+      "title": "ScribeMe AI accessibility app for blind users (TechRepublic)",
+      "url": "https://www.techrepublic.com/article/news-scribeme-ai-accessibility-app-blind-users/",
+      "kind": "independent"
+    }
+  ]
+}

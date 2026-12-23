@@ -1,0 +1,34 @@
+{
+  "id": "2025-02-13-elevenlabs-mnd-als-voice-clones",
+  "date": "2025-02-13",
+  "added": "2026-12-23",
+  "title": "AI clones gave people with MND their voices back; one user struggled with it: ElevenLabs",
+  "project": "elevenlabs-impact-voices",
+  "category": "accessibility",
+  "regions": [
+    "United States",
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company",
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use count and users' accounts, with no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "ElevenLabs, with Bridging Voice and the UK's Motor Neurone Disease Association, which help people with ALS and MND use the voices.",
+  "in_short": "People with motor neurone disease who have lost their speech can type and be heard in an AI copy of their voice. The copy is built from old recordings. One man says he talks with people more and does comedy sets; one woman finds hers too quiet and fast for conversation.",
+  "impact": "More than 1,000 people with speech difficulties had used ElevenLabs' voice tool since it was made free in August 2024 (MIT Technology Review). A speech therapist at the MND Association has introduced 130 people to voice cloning and describes the feedback as consistently good. He says some people got more visits and conversation. One clone was made from a 4.5-minute radio interview.",
+  "caveats": "The article does not say where the user count comes from. The benefits are the users' and therapist's own accounts of a few people, with nothing measured. Joyce Esser, who has bulbar MND, said her clone was too quiet and fast to use in conversation. A clone needs at least a minute of audio, ideally about 30 minutes, and about a week to make.",
+  "in_detail": "Old recordings of a person's speech, such as home videos or interviews, are used to build a voice clone. The underlying model was trained on voices from film, TV, radio and podcasts. Users type text on a device that is then spoken in the cloned voice. Older voice banking needed about 1,500 recorded phrases before speech was lost.",
+  "sources": [
+    {
+      "title": "Motor neuron diseases took their voices. AI is bringing them back (MIT Technology Review)",
+      "url": "https://www.technologyreview.com/2025/02/13/1111882/motor-neuron-diseases-took-their-voices-ai-bringing-them-back/amp/",
+      "kind": "independent"
+    }
+  ]
+}

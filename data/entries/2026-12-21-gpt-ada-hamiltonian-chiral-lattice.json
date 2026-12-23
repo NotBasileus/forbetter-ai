@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-21-gpt-ada-hamiltonian-chiral-lattice",
+  "date": "2026-12-21",
+  "added": "2026-12-23",
+  "title": "AI produced a claimed proof toward a real-time lattice Standard Model: OpenAI and Craig",
+  "project": "openai-lattice-standard-model",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Extends earlier lattice work in principle; no comparison, unchecked",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-11-15-openai-lattice-standard-model-claim",
+  "who": "Physicist Nathaniel Craig of UC Santa Barbara, a visiting scientist at OpenAI, working with OpenAI's GPT-Ada and other OpenAI models.",
+  "in_short": "A physicist's November lattice work with an OpenAI model could not handle physics as it unfolds in time. His new theory paper claims to show, in principle, how to keep time continuous and still keep unwanted mirror particles out. No one outside has checked it yet.",
+  "impact": "Per OpenAI's December 21, 2026 post, Craig's preprint sets out a spatial lattice with continuous time. GPT-Ada produced a proof that tailored interactions keep unwanted right-handed partner particles out at low energies, while the force laws are preserved. Craig then worked with OpenAI models to put the method into practice. The post says the wider effort to put the Standard Model on a lattice has run for more than 50 years.",
+  "caveats": "Reported by OpenAI and its visiting scientist; no peer review or outside check is reported, and R&D World cites no outside expert. The preprint is posted on OpenAI's site, not arXiv. It is a proof of principle, not a working simulation of the Standard Model. Close call: rated minor, below the November entry, because it extends that work rather than claiming to settle a named open question.",
+  "in_detail": "The simplest way to place left-handed fermions on a lattice also creates right-handed partners, which the weak force treats differently. The earlier GPT-6 Astra construction made both space and time discrete, so it could not describe real-time dynamics. This Hamiltonian formulation keeps time continuous, aiming at real-time simulation on classical and quantum computers; no such simulation is reported yet.",
+  "sources": [
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems (OpenAI)",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "kind": "primary"
+    },
+    {
+      "title": "OpenAI's restricted GPT-Ada helps tackle two decades-old problems in theoretical physics (R&D World)",
+      "url": "https://www.rdworldonline.com/openai-gpt-ada-theoretical-physics-m-theory-standard-model/",
+      "kind": "independent"
+    }
+  ]
+}

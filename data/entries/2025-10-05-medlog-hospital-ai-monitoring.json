@@ -1,0 +1,36 @@
+{
+  "id": "2025-10-05-medlog-hospital-ai-monitoring",
+  "date": "2025-10-05",
+  "added": "2026-12-23",
+  "title": "Logging four hospital AI tools in use exposed weather, timing and alarm flaws: MedLog",
+  "project": "medlog",
+  "category": "health",
+  "regions": [
+    "United States",
+    "Switzerland",
+    "Vietnam"
+  ],
+  "org_types": [
+    "university",
+    "hospital",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Accuracy measured in use, with no comparison to another method",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "A Harvard Medical School-led team, with hospitals and developers in the US, Switzerland and Vietnam, including Epic Systems.",
+  "in_short": "Logging every use of four hospital AI tools showed where they fell short. An appointment no-show model lost accuracy in severe weather, and an intensive care warning score was swayed by how recently blood was tested. A sepsis reporting tool gave consistent answers.",
+  "impact": "On the latest arXiv version, Epic's no-show model in New York had an AUROC of 0.646, falling by up to 0.084 in severe weather. Evening no-shows were 58.5% against 31.7% predicted. In Bern, the ICU model's predicted risk fell from 0.18 to 0.01 as time since the last lactate test grew. In Ho Chi Minh City, 20 tetanus alerts were false positives, against 8 confirmed and 5 validated later. A San Diego LLM sepsis-reporting tool agreed with itself 95.4% of the time.",
+  "caveats": "Written by teams that include the tools' builders and operators. The first version, posted on this date, gave the weather and lab-testing findings in its abstract without figures. The figures here come from a later version with data into early 2026. Small pilots in places: 212 ICU admissions and 15 tetanus patients. The sepsis figures measure consistency, not accuracy against charts. No effect on patients was measured.",
+  "in_detail": "MedLog records each model interaction in nine core fields. It was piloted with an ICU deterioration model, a wearable-signal tetanus monitor, an automated sepsis quality report and a patient attendance predictor. The logs supported subgroup discrimination analyses and calibration checks by appointment type and weather. CUSUM monitoring of a sex disparity briefly crossed its warning threshold.",
+  "sources": [
+    {
+      "title": "A global log for medical AI (arXiv preprint)",
+      "url": "https://arxiv.org/abs/2510.04033v1",
+      "kind": "primary"
+    }
+  ]
+}

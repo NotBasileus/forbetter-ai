@@ -1,0 +1,33 @@
+{
+  "id": "2026-06-18-china-genai-learning-penalty",
+  "date": "2026-06-18",
+  "added": "2026-12-23",
+  "title": "Chinese pupils using AI for homework scored higher on it but lower on exams: CEPR paper",
+  "project": "chatgpt-student-homework",
+  "category": "education",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "at-scale",
+  "significance": "moderate",
+  "significance_reason": "Exam scores down a fifth; 1.4 SD by another measure",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "setback",
+  "updates": "2026-05-20-aleks-chatgpt-less-learning",
+  "who": "Researchers studying secondary students in one Chinese county, in a CEPR discussion paper, as reported by the World Bank.",
+  "in_short": "Secondary students in one Chinese county who began using free AI chatbots for homework spent less time on it and got better homework marks. But their exam results fell, including on high-stakes entrance exams.",
+  "impact": "Per the World Bank's summary of the paper, after students started using AI tools, homework time fell 30% and homework scores rose 18%. But monthly exam scores fell 20%, or 1.4 standard deviations, after five months. Scores on two high-stakes entrance exams fell 18% and 24%. Effects were largest in social science, then STEM, then languages.",
+  "caveats": "Students chose when to start using AI; the design compares start times, so other changes could play a part. One county, grades 7 to 12, followed for two and a half years from 2022. A working paper that would not open, so figures come from the World Bank blog; it may have been posted earlier. Rated moderate, not major, because the percentage and SD measures point to different levels.",
+  "in_detail": "A quasi-experiment using staggered adoption timing to estimate the effect of self-initiated use of freely available generative AI on homework and test performance. The World Bank contrasts it with a Nigerian AI-tutoring program that raised learning by 0.31 SD.",
+  "sources": [
+    {
+      "title": "A warning shot for human capital: evidence of an AI learning penalty (World Bank Blogs)",
+      "url": "https://blogs.worldbank.org/en/investinpeople/a-warning-shot-for-human-capital--evidence-of-an-ai-learning-pen",
+      "kind": "independent"
+    }
+  ]
+}

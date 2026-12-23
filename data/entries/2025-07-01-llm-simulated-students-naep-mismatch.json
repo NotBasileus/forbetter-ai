@@ -1,0 +1,33 @@
+{
+  "id": "2025-07-01-llm-simulated-students-naep-mismatch",
+  "date": "2025-07-01",
+  "added": "2026-12-23",
+  "title": "AI models role-playing students failed to match real students on national tests: MBZUAI",
+  "project": "mbzuai-llm-simulated-students",
+  "category": "education",
+  "regions": [
+    "United States",
+    "United Arab Emirates"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Benchmark mismatch; overturns nothing widely relied on",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "Researchers including Ekaterina Kochmar of the Mohamed bin Zayed University of Artificial Intelligence, testing 11 AI language models.",
+  "in_short": "In benchmark tests, AI chatbots asked to act like typical pupils at different grades did not answer test questions the way real students do. Without grade-level prompts they did far better than real students.",
+  "impact": "Per Education Week, 11 language models, including those behind ChatGPT and Qwen, role-played typical students. They answered 249 maths and 240 reading questions from the US national assessment. None matched real students' performance in either subject at grades 4, 8 or 12. Without grade-level prompts, the simulated students scored significantly higher than real students in both subjects. In reading they scored 33 to 40 percentile points above the average real student.",
+  "caveats": "The preprint would not open, so figures come from Education Week. Simulated students also made different kinds of mistakes from real ones, and no prompt aligned them across all grades and models. The tests compare AI answers with past national results, not a classroom use. Dated to 1 July 2025 from the preprint's arXiv number; it may be later in the month.",
+  "in_detail": "The study compared model answers on NAEP questions with the recorded performance of real students at each grade. It tried several prompts meant to set the simulated student's level. The authors say teachers can still use AI to build materials or tests if they prompt carefully and apply their own judgment.",
+  "sources": [
+    {
+      "title": "How AI simulations match up to real students, and why it matters (Education Week)",
+      "url": "https://www.edweek.org/teaching-learning/how-ai-simulations-match-up-to-real-students-and-why-it-matters/2025/09",
+      "kind": "independent"
+    }
+  ]
+}

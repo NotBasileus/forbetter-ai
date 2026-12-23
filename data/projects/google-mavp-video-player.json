@@ -1,0 +1,6 @@
+{
+  "id": "google-mavp-video-player",
+  "name": "Multimodal Agent Video Player (Google)",
+  "description": "A Google research video player that uses the Gemini model to add spoken audio descriptions to videos and answer blind and low-vision viewers' spoken questions about them.",
+  "status": "active"
+}

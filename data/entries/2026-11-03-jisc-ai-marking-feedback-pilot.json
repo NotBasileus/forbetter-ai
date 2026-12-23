@@ -1,0 +1,34 @@
+{
+  "id": "2026-11-03-jisc-ai-marking-feedback-pilot",
+  "date": "2026-11-03",
+  "added": "2026-12-23",
+  "title": "AI marking tools eased routine feedback, but checking could cancel the time saved: Jisc",
+  "project": "jisc-ai-marking-feedback-pilot",
+  "category": "education",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "nonprofit",
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Educators' accounts only; no figures or comparison with usual marking",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Jisc's National Centre for AI in Tertiary Education ran the pilot with colleges and universities using TeacherMatic, Inspera Graide and custom AI assistants.",
+  "in_short": "British colleges and universities have tried AI tools for marking and feedback since September 2025. Staff found they helped with repetitive comments on large batches. But where staff had to check and rewrite heavily, that could cancel the time saved, and AI marks were sometimes too generous.",
+  "impact": "Of 37 institutions that joined from September 2025, 28 stayed engaged through the main evaluation. Staff reported workload cuts mainly for repetitive writing, reusable comments and large batches of similar work. Elsewhere, time spent reviewing and editing could outweigh the saving, and effort shifted from drafting to checking. Participants reported generous marking of weak work and grades that did not fully match comments (Jisc final findings).",
+  "caveats": "Jisc ran the pilot and wrote the findings, drawn from staff surveys, institutional evaluations and meetings; it calls them indicative, not a controlled comparison. No time, accuracy or learning figures are given, and student evidence was thin. The KEATH.ai tool withdrew partway through. Using AI to set grades was judged to need stronger evidence.",
+  "in_detail": "A practice-based pilot across further and higher education, with TeacherMatic, Graide (now Inspera Graide) and KEATH.ai. A custom-assistants strand on general platforms began in January 2026. No product was best in all settings; Inspera Graide suited large repeated cohorts. Tools did worse on handwritten, visual and long interpretive work, and best when educators formed a judgement before seeing AI output.",
+  "sources": [
+    {
+      "title": "When does AI improve marking and feedback? Evidence from the AI in Marking and Feedback Pilot (Jisc National Centre for AI)",
+      "url": "https://nationalcentreforai.jiscinvolve.org/wp/2026/11/03/when-does-ai-improve-marking-and-feedback-evidence-from-the-ai-in-marking-and-feedback-pilot/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2026-07-16-yalong-river-ai-operations-model-launch",
+  "date": "2026-07-16",
+  "added": "2026-12-23",
+  "title": "AI operations model raised hourly inflow forecast accuracy about 5%: Yalong River",
+  "project": "yalong-river-smart-operations-model",
+  "category": "energy",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Forecast accuracy about 5% higher; baseline and test not given",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "SDIC Yalong River Hydropower Development Company, a state-owned power company; reported by Xinhua and CCTV.",
+  "in_short": "A Chinese power company released an AI model that forecasts river inflows and plans how its hydropower, wind and solar plants run together. At launch it reported slightly more accurate short-range inflow forecasts, but daily use was not yet confirmed.",
+  "impact": "Per CCTV's launch report, hourly inflow forecasts for the first 10 days were about 5% more accurate, according to climate scientist Chen Deliang. Xinhua reports that the model identifies faults in solar plant equipment with over 96% accuracy, with no baseline given.",
+  "caveats": "Figures come from launch reports, with no test method, period or baseline; whether the 5% is relative or in points is not said. The model was not confirmed in routine use at launch. Expected gains announced at launch, such as more clean power used, are left out. Chen Deliang's link to the project is not stated.",
+  "in_detail": "The model covers inflow forecasting, dispatch, equipment monitoring and market trading for the company's base on the Yalong River in Sichuan. It gives hourly inflow forecasts for the first 10 days and daily ones out to 60 days, against just over ten days before. It monitors 38 large hydro units, over 200 wind turbines and over 10,000 solar inverters. Xinhua called it China's first such model for running hydro, wind and solar together.",
+  "sources": [
+    {
+      "title": "China's first integrated hydro-wind-solar smart operations large model released (CCTV News, via Science and Technology Daily; in Chinese)",
+      "url": "https://www.stdaily.com/web/gdxw/2026-07/16/content_547989.html",
+      "kind": "independent"
+    },
+    {
+      "title": "China releases its first integrated hydro-wind-solar smart operations large model (Xinhua; in Chinese)",
+      "url": "https://www.news.cn/20260716/e4a13c8bbb0e4b56aafc2da4f3dfae66/c.html",
+      "kind": "independent"
+    }
+  ]
+}

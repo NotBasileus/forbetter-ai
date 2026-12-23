@@ -1,0 +1,38 @@
+{
+  "id": "2026-06-15-tigta-irs-chatbot-quality-audit",
+  "date": "2026-06-15",
+  "added": "2026-12-23",
+  "title": "IRS chatbot failed most keyword tests and was never checked for accuracy: TIGTA",
+  "project": "irs-collection-voice-chat-bots",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Audit test with no comparison; most process answers worked",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "updates": "2022-09-29-irs-collection-bots-first-results",
+  "who": "The Treasury Inspector General for Tax Administration (TIGTA), auditing the IRS's collection chatbot and live chat service.",
+  "in_short": "A government watchdog tested the IRS chatbot that answers tax debt questions online. Most of its scripted answers worked, but it failed most keyword tests. The IRS had never checked how well it worked.",
+  "impact": "In TIGTA's March 2025 tests, 29 responses across the 206 process flows tested (14%) could be improved. Of 53 keyword terms, 44 (83%) were not recognized or got an insufficient response. The IRS had not assessed the accuracy or effectiveness of its chat applications. It did not review answers to the chatbot's two-question survey (TIGTA report 2026-308-029).",
+  "caveats": "TIGTA describes the chatbot as giving preprogrammed answers on set topics, without generative AI. The audit did not measure whether taxpayers got wrong information or what share of chats the bot resolved. TIGTA's figures on live chats handled by staff are about people, not the bot, and the IRS's chat data was found unreliable. The IRS agreed with all nine recommendations. Rated mixed because most process-flow answers held up.",
+  "in_detail": "The audit covered the Automated Collection System chatbot, launched in December 2021 in English and Spanish, and the live chat service behind it. Auditors walked through the bot's process flows and tested keyword terms, and sampled 40 live assistors. Recommendations include standards for effectiveness, feedback surveys, fixes to broken links and weak responses, and typed keywords in the Spanish version.",
+  "sources": [
+    {
+      "title": "Opportunities Exist to Improve the Quality of Chat Applications (TIGTA report 2026-308-029)",
+      "url": "https://www.oversight.gov/sites/default/files/documents/reports/2026-06/2026308029fr.pdf",
+      "kind": "independent"
+    },
+    {
+      "title": "IRS chatbot results may be wrong (Accounting Today)",
+      "url": "https://www.accountingtoday.com/news/irs-chatbot-results-may-be-wrong",
+      "kind": "independent"
+    }
+  ]
+}

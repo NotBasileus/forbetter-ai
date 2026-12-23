@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-24-openai-amateur-exoplanet-candidates",
+  "date": "2026-11-24",
+  "added": "2026-12-23",
+  "title": "AI helped amateurs flag 49 possible planets in telescope data, none confirmed: OpenAI",
+  "project": "openai-amateur-exoplanet-search",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Unconfirmed candidate counts; no comparison with other searches",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Startup founder Ethan Byrd using OpenAI's Astra model and OpenAI engineer Kevin Bond using Codex, with a separate search by a SETI Institute scientist.",
+  "in_short": "Two amateur astronomers used OpenAI's AI models to write programs that search public NASA telescope data for planets. They flagged dozens of possible planets, but none has been confirmed.",
+  "impact": "Byrd's Astra-built search covered about 19 million stars and produced 49 initial candidates; the strongest was sent to researchers on NASA's TESS mission. Bond's Codex-built search of about 100,000 Kepler stars flagged more than 200 signals, 10 of them known planets, and two further candidates. A SETI Institute scientist ran a separate search and found two matching signals (Interesting Engineering, on OpenAI's post).",
+  "caveats": "No planet has been confirmed; candidates need follow-up observations and professional review. The figures come from OpenAI's social media post and the searchers themselves, one of whom works at OpenAI; there is no paper. How many candidates are false alarms, and how the searches compare with professional ones, is not known.",
+  "in_detail": "Astra reviewed published methods and helped build two programs, one for planet candidates in general and one for stars with possibly habitable zones. The Kepler search recovering 10 confirmed planets is a basic check that it works. The lead Kepler candidate shows a dip in brightness every 13.8 days.",
+  "sources": [
+    {
+      "title": "Amateur astronomers use OpenAI tools to find 49 planet candidates (Interesting Engineering)",
+      "url": "https://interestingengineering.com/ai-robotics/amateur-astronomers-openai-49-planet-candidates",
+      "kind": "independent"
+    }
+  ]
+}

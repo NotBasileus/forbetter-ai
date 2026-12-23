@@ -1,0 +1,32 @@
+{
+  "id": "2025-10-29-insilico-biology42-glp1r-peptides",
+  "date": "2025-10-29",
+  "added": "2026-12-23",
+  "title": "AI-designed peptides for a diabetes drug target, 14 of 20 active in lab: Insilico",
+  "project": "insilico-biology42",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Lab hit counts with no named comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Insilico Medicine, using its Biology42 generative biologics platform.",
+  "in_short": "Insilico says its AI designed new peptides in three days aimed at the receptor targeted by a common class of diabetes and weight-loss drugs. In the company's lab tests, most of the 20 it made showed activity.",
+  "impact": "Insilico says the platform generated over 5,000 new peptides aimed at the GLP1R receptor in 72 hours without using known binders. Of 20 top candidates synthesized and tested, 14 showed biological activity and three reached single-digit nanomolar potency (Insilico press release).",
+  "caveats": "A company press release with no paper or preprint; the assays and what counted as activity are not described. The company says such potency usually takes several design rounds, but gives no comparison figures. These are early lab results; no animal or human testing was reported.",
+  "in_detail": "Candidates were ranked by predicted binding affinity and computed binding energies before synthesis and wet-lab testing. GLP1R is the target of a widely used class of diabetes and obesity drugs. The release does not say how the peptides compare with existing GLP1R drugs.",
+  "sources": [
+    {
+      "title": "Insilico showcases advanced generative biologics engine in 72-hour peptide design targeting GLP1R for cardiometabolic disease (Insilico Medicine, via EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1103938",
+      "kind": "primary"
+    }
+  ]
+}

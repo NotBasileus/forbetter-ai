@@ -1,0 +1,33 @@
+{
+  "id": "2026-02-01-google-mavp-blind-video-study",
+  "date": "2026-02-01",
+  "added": "2026-12-23",
+  "title": "Blind viewers felt more independent with AI video descriptions but met errors: Google",
+  "project": "google-mavp-video-player",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Users' own views in a small lab study; no measures",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Researchers at Google, with James Landay of Stanford University.",
+  "in_short": "In a small lab study, blind and low-vision people tried a video player that uses AI to describe scenes and answer their questions. They said it made them feel more independent, but descriptions were sometimes too thin or wrong.",
+  "impact": "In 65-minute sessions, eight participants, seven of them blind or low vision, used videos three ways. These were with no description, with AI audio description only, and with the full player taking spoken questions. Participants described more independence and control. Several said descriptions lacked detail, some questions went unanswered, and hallucinations and omissions disappointed them (arXiv preprint). No figures were reported.",
+  "caveats": "A small, preliminary lab study by the system's builders, with findings from interviews and think-aloud tasks only; questionnaire results were not given. Modes were used in a fixed order, so there is no fair comparison. Participants were more forgiving of errors in entertainment than they would be elsewhere. Dated by the February 2026 arXiv number; the exact day is not shown.",
+  "in_detail": "The player runs in a web browser and uses Gemini 1.5 to generate audio descriptions and answer voice questions about a video. It was shaped by 10 needs-assessment interviews and 18 feedback sessions with 15 blind and low-vision people. Voice input was a pain point and a suspected cause of some wrong answers.",
+  "sources": [
+    {
+      "title": "Making Videos Accessible for Blind and Low Vision Users Using a Multimodal Agent Video Player (arXiv 2602.04104)",
+      "url": "https://arxiv.org/pdf/2602.04104",
+      "kind": "primary"
+    }
+  ]
+}

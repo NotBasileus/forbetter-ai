@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-01-tabiya-compass-kenya-pilot-dropoff",
+  "date": "2026-12-01",
+  "added": "2026-12-24",
+  "title": "Redesign cut early drop-off on an AI career guide in a Kenya pilot: Tabiya Compass",
+  "project": "tabiya-compass",
+  "category": "education",
+  "regions": [
+    "Kenya"
+  ],
+  "org_types": [
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Drop-off rates only; no outcome for jobseekers measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Tabiya, with figures published by the Center for Global Development in its AI Evaluation Playbook case studies.",
+  "in_short": "In a first pilot in Kenya, most jobseekers who tried an AI career guidance tool quit early. After a simpler sign-up and shorter prompts, under half did. No effect on jobs has been reported.",
+  "impact": "Per a Center for Global Development post of 1 December 2026, over 90% of users quit early in Tabiya's first Compass pilot in Kenya. After a simpler login, clearer onboarding and shorter prompts, early drop-off fell to 44%.",
+  "caveats": "Use, not benefit: no job, earnings or skills outcome is reported, and no results are given from Tabiya's later impact evaluation. The post gives no pilot dates, sample size or method. The case study it draws on could not be opened, so the result may be earlier. The fall came from changes to sign-up, onboarding and prompt length; the AI's guidance itself was not evaluated.",
+  "in_detail": "Compass is a conversational AI tool that helps jobseekers set out their skills and get career guidance, including people with informal work histories. CGD reports the drop-off rates from before and after a redesign as a product lesson, with no comparison group. The post adds that people whose experience was informal work or volunteering often left mid-conversation. A model bias against them was then fixed with new prompts.",
+  "sources": [
+    {
+      "title": "How Five Organizations Evaluate Their AI Tools: Lessons from the New AI Evaluation Playbook Case Studies (Center for Global Development)",
+      "url": "https://www.cgdev.org/node/3136587",
+      "kind": "primary"
+    }
+  ]
+}

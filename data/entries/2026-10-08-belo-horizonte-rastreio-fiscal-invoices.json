@@ -1,0 +1,38 @@
+{
+  "id": "2026-10-08-belo-horizonte-rastreio-fiscal-invoices",
+  "date": "2026-10-08",
+  "added": "2026-12-24",
+  "title": "AI invoice checks flagged R$5.6 million in possibly underpaid tax: Belo Horizonte",
+  "project": "belo-horizonte-rastreio-fiscal",
+  "category": "public-services",
+  "regions": [
+    "Brazil"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Counts of invoices checked and tax flagged; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Belo Horizonte's Municipal Finance Secretariat, with Google Cloud Brasil and IPNet.",
+  "in_short": "Belo Horizonte, in Brazil, uses AI to check millions of service invoices for signs that companies paid too little city tax. Auditors could once check only a sample. The flagged sums are indications, not money collected.",
+  "impact": "Per the city's page of 8 October 2026, the tool analysed more than 3 million service invoices in the first batches of 2026. It generated R$5.6 million in indications of underpaid service tax (ISSQN), over R$10 million with interest and fines. The city's page of 12 November 2026 adds that 11 companies were notified.",
+  "caveats": "Figures come only from the city. The amounts are indications under review; the pages do not say how much has been collected or how many flags proved correct. There is no comparison with earlier audit yields and no time-saved figure. The October page was updated on 28 October, so the figures may date from then.",
+  "in_detail": "The Finance Secretariat's digital audit unit built the tool with Google Cloud Brasil and IPNet. It reviews the service type companies declare on their invoices. That choice sets the tax rate and which city collects it, so errors or evasion lead to underpayment. The city says audits moved from sampling to mass coverage. About 2 million invoices a month are issued there with a reduced rate or with tax assigned to another city. The project won first place in ENAP's national public-sector innovation contest, in its AI for the public good category.",
+  "sources": [
+    {
+      "title": "Uso de IA na análise de Notas Fiscais de Serviços eletrônicas coloca PBH como finalista do Concurso Inovação no Setor Público (Prefeitura de Belo Horizonte, in Portuguese)",
+      "url": "https://prefeitura.pbh.gov.br/noticias/utilizacao-de-ia-para-analisar-notas-fiscais-de-servicos-eletronicos-coloca-pbh-como",
+      "kind": "primary"
+    },
+    {
+      "title": "Prefeitura de Belo Horizonte vence concurso nacional de inovação no setor público (Prefeitura de Belo Horizonte, in Portuguese)",
+      "url": "https://prefeitura.pbh.gov.br/noticias/prefeitura-de-belo-horizonte-vence-concurso-nacional-de-inovacao-no-setor-publico",
+      "kind": "primary"
+    }
+  ]
+}

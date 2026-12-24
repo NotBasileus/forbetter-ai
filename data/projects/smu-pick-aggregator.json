@@ -1,0 +1,6 @@
+{
+  "id": "smu-pick-aggregator",
+  "name": "Pick Aggregator (SMU)",
+  "description": "A method from Southern Methodist University that runs several machine learning earthquake detectors together on land and seafloor seismometer data, first used to catalog quakes off Puerto Rico.",
+  "status": "active"
+}

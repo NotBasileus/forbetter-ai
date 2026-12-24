@@ -1,0 +1,6 @@
+{
+  "id": "mit-electrolyzer-degradation-control",
+  "name": "MIT degradation-aware electrolyzer control",
+  "description": "A neural network and reinforcement learning controller from MIT that runs water electrolyzers to balance electricity prices against wear.",
+  "status": "active"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2026-10-14-insilico-chemcensor-retrosynthesis",
+  "date": "2026-10-14",
+  "added": "2026-12-24",
+  "title": "AI synthesis planner beat two rival tools on a 100-molecule test: Insilico Chemistry42",
+  "project": "insilico-chemistry42",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Benchmark score 55% versus 32%; efficiency reading, under threefold",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Insilico Medicine, in its Pharma.AI fall 2026 update.",
+  "in_short": "Insilico says its AI tool for planning how to make drug molecules beat two other planning tools in benchmark tests. The figures are the company's own.",
+  "impact": "On Insilico's October 14, 2026 release, Chemistry42 Retrosynthesis with ChemCensor scored 55% on a measure called Solv-2 across the 100 targets of the URSA-expert-2026 benchmark. RetroChimera MCTS scored 32% and AiZynthFinder MCTS 29%.",
+  "caveats": "A company press release with no paper; it does not say what Solv-2 measures or who built the benchmark. Whether the planned routes work in the lab is not reported. The same figures reappear in the company's December 9 update. The release recaps a fall update, so the result may have been public slightly earlier. Rated as an efficiency gain in route planning, the lower of two readings.",
+  "in_detail": "Retrosynthesis planning works backwards from a target molecule to find a route from available starting materials. The score is for Chemistry42's retrosynthesis planner combined with ChemCensor. The two comparison tools were run with Monte Carlo tree search (MCTS). The release does not describe the benchmark's targets.",
+  "sources": [
+    {
+      "title": "Insilico Medicine Pharma.AI fall 2026 recap (Insilico Medicine, via EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1147702",
+      "kind": "primary"
+    },
+    {
+      "title": "Towards pharmaceutical superintelligence: Insilico Medicine Pharma.ai 2026 year-end update preview (Insilico Medicine, via EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1155222",
+      "kind": "primary"
+    }
+  ]
+}

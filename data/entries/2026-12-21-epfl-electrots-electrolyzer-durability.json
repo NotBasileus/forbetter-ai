@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-21-epfl-electrots-electrolyzer-durability",
+  "date": "2026-12-21",
+  "added": "2026-12-24",
+  "title": "AI forecast electrolyzer wear from early operating data on past runs: EPFL ElectroTS",
+  "project": "epfl-electrots",
+  "category": "energy",
+  "regions": [
+    "Switzerland"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Errors halved only against the same model trained from scratch",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "EPFL's Laboratory of inorganic synthesis and catalysis and Laboratory of artificial chemical intelligence, with the company NovaMea.",
+  "in_short": "On records of past electrolyzer runs, an AI model used the first 100 hours of operation to forecast wear about 1,000 hours ahead. Its accuracy against existing methods is not given as a figure.",
+  "impact": "On EPFL's December 21, 2026 release on the Journal of the American Chemical Society paper, the model was trained on more than 25,000 hours of electrolyzer operation. It uses the first 100 hours of data to forecast about 1,000 hours ahead. It was then adapted with a small dataset to solid-oxide cells that turn CO2 into CO. There it cut prediction errors by about half compared with training a new model from scratch.",
+  "caveats": "Tested only on held-out records of past runs, not on forecasts made ahead of time. The release says it beat several established statistical and machine learning methods but gives no figures, and the error measure is not named. The only figure compares two versions of the same AI. NovaMea, a company, contributed to and funded the work. The release mentions no earlier preprint.",
+  "in_detail": "ElectroTS is a time-series model trained on long operating histories of water electrolyzers with different materials and conditions. It forecasts durability from early-stage data, with confidence intervals, to estimate when a device will cross set degradation thresholds. Transfer learning adapts it to other devices, such as high-temperature solid-oxide cells. Testing used electrolyzer histories held out from training, and the code is on GitHub.",
+  "sources": [
+    {
+      "title": "AI predicts how long electrolyzers will last (EPFL, via EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1156905",
+      "kind": "primary"
+    }
+  ]
+}

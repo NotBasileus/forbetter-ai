@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-04-museum-bats-virus-screen-peer-review",
+  "date": "2026-12-04",
+  "added": "2026-12-24",
+  "title": "AI-guided museum bat virus screening passes peer review: museum bat virus screen",
+  "project": "museum-bat-virus-screen",
+  "category": "health",
+  "regions": [
+    "Africa",
+    "Asia",
+    "South America"
+  ],
+  "org_types": [
+    "university",
+    "research institute",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already recorded",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2025-09-16-museum-bats-model-guided-virus-screen",
+  "who": "Researchers led by the University of Cambridge, with Trinity College Dublin, the Field Museum of Natural History, Yale, the Cary Institute, the University of Oklahoma, CIBIO and the Université Officielle de Bukavu.",
+  "in_short": "The study in which AI models picked museum bat samples to test for coronaviruses and related viruses is now published in Nature Communications. It reports new virus hosts among African bats, including a SARS-like virus.",
+  "impact": "On the Cambridge release and Trinity College Dublin's page, the published study screened 1,330 samples from 102 bat species in 10 countries for coronaviruses. Sixteen were positive. Of 491 samples screened for paramyxoviruses, three were positive. Gizmodo reports that 69 of 412 species the models recommended were tested. The preprint had counted 99 species and 68 predicted species screened.",
+  "caveats": "The journal page would not open, so figures come from the university pages and Gizmodo. None gives a hit rate against unguided sampling; in the preprint most predicted species tested negative. The finds are viral sequence fragments, not live virus. The lead author told NPR it is unclear whether any could spill over to people.",
+  "in_detail": "Machine learning models trained on species traits such as range, diet and migration flagged unsampled bats resembling known hosts. Researchers screened tissue from natural history collections, including the Field Museum in Chicago, collected between 1986 and 2023. All positives came from sub-Saharan African bats. One coronavirus, from an Angolan bat collected in June 2019, is closely related to SARS-CoV-2.",
+  "sources": [
+    {
+      "title": "AI points researchers to novel coronaviruses in museum's frozen bats (University of Cambridge, via EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1153943",
+      "kind": "primary"
+    },
+    {
+      "title": "AI points researchers to new coronaviruses in museum's frozen bats (Trinity College Dublin)",
+      "url": "https://www.tcd.ie/news_events/articles/2026/museum-bats-coronaviruses/",
+      "kind": "primary"
+    },
+    {
+      "title": "Scientists found unknown coronaviruses in a surprising place: bats kept at museums (Gizmodo)",
+      "url": "https://gizmodo.com/scientists-found-unknown-coronaviruses-in-a-surprising-place-bats-kept-at-museums-2000851706",
+      "kind": "independent"
+    },
+    {
+      "title": "Frozen bits of bats could harbor hints about the next spillover virus (NPR, via OPB)",
+      "url": "https://www.opb.org/article/2026/12/04/frozen-bits-of-bats-could-harbor-hints-about-the-next-spillover-virus/",
+      "kind": "independent"
+    }
+  ]
+}

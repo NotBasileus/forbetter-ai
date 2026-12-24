@@ -1,0 +1,43 @@
+{
+  "id": "2026-11-25-chandrasekaran-astra-quantum-gravity",
+  "date": "2026-11-25",
+  "added": "2026-12-24",
+  "title": "Physicist and AI model post a quantum gravity proposal avoiding infinities: GPT-6 Astra",
+  "project": "chandrasekaran-astra-quantum-gravity",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Proposed approach, not a claimed solution; gain not sized",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Venkatesa Chandrasekaran, a Stanford University physicist who also works at OpenAI, with OpenAI's GPT-6 Astra model.",
+  "in_short": "A physicist working with an OpenAI model posted a proposed theory of gravity at the smallest scales. On paper it gives finite answers where the usual methods break down. Other physicists say it reproduces known results and is far from a full theory.",
+  "impact": "The 83-page preprint appeared on arXiv on November 25, 2026 (ForkLog). It gives a finite result for a graviton-pair calculation that otherwise diverges under an approximation (The Quantum Insider). It reproduces the black hole entropy formula with its known correction and recovers Einstein's equations at low energy. The author says he developed several calculations and proofs with GPT-6 Astra over months, using about 400 million tokens.",
+  "caveats": "Theory only: no experimental test, no peer review. The paper does not say which steps the model did. The author works at OpenAI, which provided the computing. Matching known results is a consistency check, not proof. Jonathan Oppenheim's preliminary view is that it resolves one relatively minor issue among 21 known problems. Peter Woit called it a publicity stunt. Rated minor: a proposed approach, not a claimed solution, with no sized gain.",
+  "in_detail": "The proposal quantizes gravity in empty four-dimensional space using light cones. Results include a finite expression for graviton pair creation and annihilation amplitudes. It also finds that a region of fixed maximum size holds only a finite number of distinguishable quantum states. The black hole result, the Bekenstein-Hawking entropy with its logarithmic correction, matches an earlier calculation by Ashoke Sen. Hontas Farmer noted no testable predictions and overlap with earlier work. Nirmalya Kajuri welcomed some results but said the work does not solve quantum gravity.",
+  "sources": [
+    {
+      "title": "Stanford physicist uses AI to tackle quantum gravity problem (The Quantum Insider)",
+      "url": "https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/",
+      "kind": "independent"
+    },
+    {
+      "title": "AI-assisted quantum gravity approach sparks debate (ForkLog)",
+      "url": "https://forklog.com/en/ai-assisted-quantum-gravity-approach-sparks-debate/",
+      "kind": "independent"
+    },
+    {
+      "title": "Three major breakthroughs that AI helped make possible (IO+)",
+      "url": "https://ioplus.nl/en/posts/three-major-breakthroughs-that-ai-helped-make-possible",
+      "kind": "independent"
+    }
+  ]
+}

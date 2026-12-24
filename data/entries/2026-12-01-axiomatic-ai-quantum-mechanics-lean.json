@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-01-axiomatic-ai-quantum-mechanics-lean",
+  "date": "2026-12-01",
+  "added": "2026-12-24",
+  "title": "AI agents turned a quantum computing textbook into checked Lean proofs: Axiomatic AI",
+  "project": "axiomatic-ai-autoformalisation",
+  "category": "science",
+  "regions": [
+    "United States",
+    "Spain"
+  ],
+  "org_types": [
+    "company",
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Textbook formalised; no comparison with human or other efforts",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Axiomatic AI, with researchers at MIT and ICFO in Barcelona.",
+  "in_short": "AI agents, with no human steering during the run, turned a standard quantum computing textbook into a computer-checked library of proofs. Along the way they flagged 24 errors in the book's printed statements.",
+  "impact": "On the arXiv preprint, the agents formalised 505 of 509 in-scope items from Nielsen and Chuang's textbook in Lean 4, adding 7,708 theorems and 1,898 definitions. An AI audit judged 433 items complete, 56 partial and 16 borderline. The agents corrected 28 printed statements, 24 judged errors and four ambiguities, and refuted 16 formally. The run took about 1,525 agent-hours and roughly $46,000 of model use, a median of $45 per item.",
+  "caveats": "Reported by the company that built it, in a preprint not yet peer reviewed. AI agents did the completeness audit; a co-author and three acknowledged researchers checked code and statements. No outside audit or comparison is given. Humans set the postulates and review rules. A September 2026 benchmark preprint by the team already described the library and its 505 items. Dated to December 1, as the arXiv number gives only the month.",
+  "in_detail": "Given the textbook, a fork of Mathlib and six quantum postulates, the agents planned, wrote, reviewed and repaired the library. They shared informal and formal knowledge graphs. Each change had to compile in Lean with no unproved steps and pass linters tying physics statements to the postulates. Up to three AI judges then had to approve it. The agents ran on Claude Opus 4.8. The authors also extended the library to three research papers and 28 landmark theorems.",
+  "sources": [
+    {
+      "title": "Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations (arXiv preprint)",
+      "url": "https://arxiv.org/abs/2612.02353",
+      "kind": "primary"
+    }
+  ]
+}

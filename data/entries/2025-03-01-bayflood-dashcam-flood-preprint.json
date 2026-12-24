@@ -1,0 +1,32 @@
+{
+  "id": "2025-03-01-bayflood-dashcam-flood-preprint",
+  "date": "2025-03-01",
+  "added": "2026-12-24",
+  "title": "AI spotted flooding in dashcam photos where city data had none: BayFlood",
+  "project": "cornell-bayflood",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Beat other AI methods; gap with city flood data not sized",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Cornell Tech and the University of California, Berkeley.",
+  "in_short": "On dashcam photos taken during a past New York storm, an AI method spotted flooded streets. It flagged risky neighborhoods that flood sensors, residents' complaints and city flood maps had all missed.",
+  "impact": "On the arXiv preprint, the method scanned 926,212 dashcam images taken in New York City during the storm of September 29, 2023. Of flagged images checked by hand, 65.8% showed flooding, against 15.2% to 46.4% for other AI approaches. It found high-risk areas missed by 311 calls, flood sensors and stormwater maps, home to 113,738 people.",
+  "caveats": "Tested by its builders on images from past storms, mostly one day in one city; not used for live warnings. It was compared with other AI methods; the gap with the city's own flood data is not sized. Accuracy rests on hand-checking 1,000 images. The preprint is dated only to March 2025 by its arXiv number; the exact day was not confirmed.",
+  "in_detail": "A pretrained vision-language model labels each street image as flooded or not, without flood-specific training. A spatial Bayesian model then pools the labels into a flood estimate for each neighborhood. It was also checked on two later New York storms and one in the San Francisco area, about 1.4 million images in all. Its estimates reached an AUC of 0.88 against hand-labelled flooding, against 0.64 to 0.82 for baseline models.",
+  "sources": [
+    {
+      "title": "Bayesian Modeling of Zero-Shot Classifications for Urban Flood Detection (arXiv, via ar5iv)",
+      "url": "https://ar5iv.labs.arxiv.org/html/2503.14754",
+      "kind": "primary"
+    }
+  ]
+}

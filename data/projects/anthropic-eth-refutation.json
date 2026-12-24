@@ -1,0 +1,6 @@
+{
+  "id": "anthropic-eth-refutation",
+  "name": "Claude Exponential Time Hypothesis refutation",
+  "description": "A claimed algorithm and proof, written by an internal Anthropic Claude model, that 3-SAT can be solved in subexponential time, refuting the Exponential Time Hypothesis.",
+  "status": "active"
+}

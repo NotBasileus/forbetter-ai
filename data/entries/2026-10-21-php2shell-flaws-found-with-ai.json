@@ -1,0 +1,37 @@
+{
+  "id": "2026-10-21-php2shell-flaws-found-with-ai",
+  "date": "2026-10-21",
+  "added": "2026-12-24",
+  "title": "AI-aided hunt found two critical PHP flaws, fixed two months after the report: Wiz Atlas",
+  "project": "wiz-atlas",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Two critical flaws fixed; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Wiz Research and Calif.io, using frontier AI models; PHP's maintainers issued the fixes.",
+  "in_short": "Security researchers using AI models found two critical flaws in PHP, the programming language behind much of the web. PHP released fixes two months after the report.",
+  "impact": "The flaws, CVE-2026-109618 and CVE-2026-109619, together called PHP2Shell, scored 9.2 on CVSS v4.0 (The New Stack). At least one affects every PHP release from the past decade. Wiz found both with its Wiz Atlas tool running Gemini 4 Argon and GPT-5.6 Sol, and Calif.io found one with GPT-5.6 Sol. They were reported to PHP's security team on August 24 and fixed in PHP 8.5.12, 8.4.27, 8.3.36 and 8.2.35 on October 21, 2026.",
+  "caveats": "The finders' accounts as reported by The New Stack; their own write-ups and PHP's advisory were not opened. Wiz says one researcher did in about a week what might once have taken experts months, an estimate rather than a measured comparison. Details leaked before the planned disclosure, and Cloudflare saw attack traffic aimed at its customers. Whether any attacks succeeded is not reported. Hosts that backport fixes may not change version numbers.",
+  "in_detail": "The flaws are memory-safety bugs in PHP's core engine. Wiz showed in its own tests that they could let an attacker take over Drupal and WordPress sites without signing in. Cloudflare turned on default protections the day of disclosure, and OpenAI released a tool to check for vulnerable PHP versions. Cloudflare also credits Quarkslab among those who reported the bugs.",
+  "sources": [
+    {
+      "title": "Vulnerability response with AI (OpenAI)",
+      "url": "https://openai.com/blog/vulnerability-response-with-ai",
+      "kind": "primary"
+    },
+    {
+      "title": "AI found flaws in the code behind 70% of the web. The fix took two months. (The New Stack)",
+      "url": "https://thenewstack.io/?p=22841241",
+      "kind": "independent"
+    }
+  ]
+}

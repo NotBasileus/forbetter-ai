@@ -1,0 +1,38 @@
+{
+  "id": "2026-07-31-bayflood-nature-communications",
+  "date": "2026-07-31",
+  "added": "2026-12-24",
+  "title": "Dashcam AI that finds missed street flooding passed peer review: BayFlood",
+  "project": "cornell-bayflood",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2025-03-01-bayflood-dashcam-flood-preprint",
+  "who": "Cornell Tech and the University of California, Berkeley, in Nature Communications.",
+  "in_short": "An AI method that spots flooded streets in dashcam photos, first posted as a preprint in March 2025, was published in a peer-reviewed journal. On past storm photos it again flagged risky New York neighborhoods that other flood data had missed.",
+  "impact": "Cornell's December 18, 2026 report of the Nature Communications paper says more than 100,000 New Yorkers live in missed high-risk flood areas. During the September 29, 2023 storm, the method flagged high-risk neighborhoods with no flood sensors, no flood-related 311 complaints and no predicted stormwater build-up.",
+  "caveats": "Figures come from the university's news story; the journal page would not open, so changes from the preprint's figures could not be checked. The disaster library PreventionWeb listed the paper on 31 July 2026, so it may have been published earlier. Past storm photos only; the authors name real-time monitoring and other cities as future work.",
+  "in_detail": "The journal version, titled Improving flood detection with large-scale dashboard camera data, keeps the two-stage design. An AI model labels each street image as flooded or not, and a Bayesian model combines the labels into neighborhood flood estimates. The authors also use it to measure biases in existing flood reporting and to suggest sites for new flood sensors.",
+  "sources": [
+    {
+      "title": "Cornell researchers use AI to uncover hidden flood risks in New York city (Cornell Chronicle)",
+      "url": "https://news.cornell.edu/node/334094",
+      "kind": "primary"
+    },
+    {
+      "title": "Improving flood detection with large-scale dashboard camera data (PreventionWeb listing of the Nature Communications paper)",
+      "url": "https://www.preventionweb.net/publication/documents-and-publications/improving-flood-detection-large-scale-dashboard-camera-data",
+      "kind": "independent"
+    }
+  ]
+}

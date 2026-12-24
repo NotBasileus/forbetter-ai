@@ -1,0 +1,39 @@
+{
+  "id": "2026-08-25-iac-self-mirror-alignment-preprint",
+  "date": "2026-08-25",
+  "added": "2026-12-24",
+  "title": "Neural network found misaligned telescope mirrors in simulation: IAC SELF alignment",
+  "project": "iac-self-mirror-alignment",
+  "category": "science",
+  "regions": [
+    "Spain"
+  ],
+  "org_types": [
+    "research institute",
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Simulated accuracy only; no comparison with existing alignment methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Instituto de Astrofísica de Canarias's optomechanics innovation laboratory, led by Natalia Arteaga-Marrero, with the University of La Laguna, the University of Hawai'i and MorphOptic.",
+  "in_short": "In computer simulations of a telescope being built from 15 small mirrors, a neural network estimated how far mirrors were out of line. It handles only the first, rough alignment and has not been tried on the real telescope.",
+  "impact": "On the arXiv preprint, the network was tested on ray-traced simulations of four of SELF's mirror pairs. Root-mean-square errors were below 2.6 microradians for tilt and below 16 micrometres for lengthwise (piston) position. Each estimate took under a millisecond. The dataset held 10,000 simulated samples, and tests added image noise.",
+  "caveats": "Reported by the team in its own preprint, not then peer reviewed. Results come from computer models of four mirror pairs, not the real telescope; testing on SELF is future work. It covers only coarse alignment, not final nanometre-level phasing. The authors compare network designs with each other, not with existing alignment methods. The arXiv page shows no date; the day comes from an Astrobiology.com repost of the listing.",
+  "in_detail": "A convolutional neural network reads focal-plane images of the segmented telescope. It outputs the tilt and piston of each of four primary mirrors. SELF, the Small ExoLife Finder, has 15 primary mirrors of 0.5 metres on a 3.5-metre array. Training and robustness tests used Gaussian noise, and other network designs were tried alongside it.",
+  "sources": [
+    {
+      "title": "Deep learning-based coarse alignment and cophasing of a distributed-aperture telescope: application to the Small ExoLife Finder (SELF) (arXiv preprint)",
+      "url": "https://arxiv.org/pdf/2608.25173",
+      "kind": "primary"
+    },
+    {
+      "title": "Deep learning based coarse alignment and cophasing of a distributed aperture telescope (Astrobiology.com listing)",
+      "url": "https://astrobiology.com/2026/08/31/deep-learning-based-coarse-alignment-and-cophasing-of-a-distributed-aperture-telescope-application-to-the-small-exolife-finder-self/",
+      "kind": "independent"
+    }
+  ]
+}

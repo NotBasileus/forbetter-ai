@@ -1,0 +1,44 @@
+{
+  "id": "2026-04-14-buspatrol-stop-arm-cameras-investigation",
+  "date": "2026-04-14",
+  "added": "2026-12-24",
+  "title": "Investigation finds little sign AI bus cameras cut violations or crashes: BusPatrol",
+  "project": "buspatrol-stop-arm-cameras",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "nonprofit",
+    "public agency"
+  ],
+  "maturity": "at-scale",
+  "significance": "moderate",
+  "significance_reason": "Violations flat and no fewer crashes despite heavy ticketing",
+  "evidence": "independent",
+  "method": "before-after",
+  "outcome": "setback",
+  "who": "Bloomberg Businessweek and Type Investigations, examining BusPatrol's camera programs run with local police and school districts.",
+  "in_short": "A news investigation found AI cameras on school buses in one Maryland county issued a flood of tickets. Yet violations barely fell, and there was no sign of fewer crashes near buses.",
+  "impact": "In Montgomery County, Maryland, the cameras led to more than 375,000 tickets and $92 million in fines. Citations per camera were 36 (50,698 in total) in 2020 and 34 (51,779) in 2025 (Type Investigations). A county audit found no evidence of fewer collisions, better safety or fewer total violations. At least three children have been struck getting on or off stopped buses in the county since 2017. Of 17 agencies with citation totals, per-bus citations rose in 7 and fell in 3.",
+  "caveats": "Built from public records, audits and news reports, not a controlled study. Citations measure detected violations, a step from crashes, and crash counts near buses are small, so chance could explain changes. BusPatrol disputes the findings and cites national surveys showing illegal passings fell about 13% in 2025, which do not isolate the cameras. County police later reported 40,854 citations in 2025-26, down 19.1% (WJLA).",
+  "in_detail": "BusPatrol's cameras use AI to flag vehicles that pass a bus with its stop arm out; police review the footage before tickets are mailed. The reporters combined county records and audits with citation totals from 17 agencies and rejected-citation data from 15 communities. In 6 of those 15, reviewers rejected a growing share of camera-flagged violations, and Miami-Dade suspended its program in April 2025 over errors. Citations fell in some places alongside other measures, such as an education campaign in Suffolk County, New York. WJLA reports the cameras run on about 35,000 buses in 24 states.",
+  "sources": [
+    {
+      "title": "The AI school bus camera company blanketing America in tickets (Type Investigations, with Bloomberg Businessweek)",
+      "url": "https://typeinvestigations.org/investigation/2026/04/28/the-ai-school-bus-camera-company-blanketing-america-in-tickets/",
+      "kind": "primary"
+    },
+    {
+      "title": "BusPatrol school bus traffic tickets have limited safety benefits, critics say (Bloomberg Businessweek)",
+      "url": "https://brp-prod-bcc.bloomberg.com/news/features/2026-04-14/buspatrol-school-bus-traffic-tickets-have-limited-safety-benefits-critics-say",
+      "kind": "primary"
+    },
+    {
+      "title": "Do Montgomery County AI-powered school bus cameras make children safer? (WJLA)",
+      "url": "https://wjla.com/news/local/montgomery-county-school-bus-cameras-ai-buspatrol-safety-children-stop-arm-traffic-violations-tickets-92-million-fines-pedestrian-maryland-dangerous-drivers-automated-enforcement",
+      "kind": "independent"
+    }
+  ]
+}

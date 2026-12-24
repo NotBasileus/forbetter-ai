@@ -1,0 +1,41 @@
+{
+  "id": "2025-09-16-museum-bats-model-guided-virus-screen",
+  "date": "2025-09-16",
+  "added": "2026-12-24",
+  "title": "AI-guided testing of museum bats found new virus hosts: museum bat virus screen",
+  "project": "museum-bat-virus-screen",
+  "category": "health",
+  "regions": [
+    "Africa",
+    "Asia",
+    "South America"
+  ],
+  "org_types": [
+    "university",
+    "research institute",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "New hosts found, but no comparison with unguided sampling",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers led by the University of Cambridge, with the Field Museum of Natural History, Yale, the Cary Institute, the University of Oklahoma and partners.",
+  "in_short": "Machine learning models ranked which bat species were likely to carry coronaviruses and related viruses, and researchers tested frozen museum samples from those species. A few predicted species held viruses not known in them before, though most tested negative.",
+  "impact": "On the bioRxiv preprint, 1,330 samples from 99 bat species were screened for coronaviruses and 16 were positive. Of 68 model-predicted species screened (806 samples), two tested positive, both new coronavirus hosts. Of 491 samples screened for paramyxoviruses, three were positive; one of three predicted species screened was a new host. One find was a SARS-like coronavirus from an Angolan bat. All 35 samples from species rated unlikely hosts were negative.",
+  "caveats": "The team that built the models reported the results, in a preprint not then peer reviewed. Most predicted species tested negative; the authors suggest small samples, preservation or low prevalence. No test showed that model-guided picks beat random or standard sampling. The finds are genetic sequences, not live virus. Sciety lists the preprint on September 16, 2025; it may have been posted a few days earlier.",
+  "in_detail": "The models ranked unsampled bat species by how closely their traits resembled those of known host species. Researchers then ran PCR screens on tissue held in natural history collections. Two model-predicted species carried new coronaviruses and one carried a paramyxovirus. A third new coronavirus host had not been modelled; it was tested because a tissue sample was available. Of the 16 coronavirus sequences, 8 were less than 90% similar to known ones.",
+  "sources": [
+    {
+      "title": "Museum collections and machine learning guide discovery of novel coronaviruses and paramyxoviruses (bioRxiv preprint)",
+      "url": "https://www.biorxiv.org/content/10.1101/2025.09.11.675601.full.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Museum collections and machine learning guide discovery of novel coronaviruses and paramyxoviruses (Sciety listing)",
+      "url": "https://sciety.org/articles/activity/10.1101/2025.09.11.675601",
+      "kind": "independent"
+    }
+  ]
+}

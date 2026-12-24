@@ -1,0 +1,43 @@
+{
+  "id": "2026-11-06-lmu-matrix-exponent-check",
+  "date": "2026-11-06",
+  "added": "2026-12-24",
+  "title": "Outside mathematicians re-derive AI's 9/4 matrix multiplication bound: LMU Munich",
+  "project": "openai-math-release",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Outside confirmation of a bound already on the site",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-10-02-openai-matrix-exponent-upper-bound",
+  "who": "M. Levent Doğan, Vladimir Lysikov, Keiya Sakabe and Michael Walter of LMU Munich.",
+  "in_short": "Four mathematicians outside OpenAI worked through its AI-written proof of a new record for multiplying large grids of numbers. They reached the same bound by their own route, checked it with proof software, and showed it holds more generally.",
+  "impact": "In a paper posted on arXiv on November 6, 2026, the LMU team proved the exponent is at most 9/4 over every field. OpenAI's version covered only the complex numbers. They replaced OpenAI's spectral points with a variant of the Coppersmith-Winograd tensor value. They released their own Lean formalization of the upper-bound proof (arXiv 2611.09716; The New Stack).",
+  "caveats": "The re-derivation reuses degeneration relations from OpenAI's proof, so it is not fully separate. Its Lean formalization states the bound in terms of asymptotic tensor rank and does not formalize the arithmetic model (The New Stack). The authors used ChatGPT to understand OpenAI's arguments and to proofread. Not peer-reviewed. Rated minor as a confirmation: the bound improves a record rather than settling the problem.",
+  "in_detail": "The exposition's new step is a superadditivity inequality for partially direct sums of tensors that share one factor, combined with OpenAI's degenerations. Finite fields are handled through a field-extension argument. The authors thank OpenAI's ChatGPT for Academic Researchers program. Earlier, on October 30, Rafael Pass posted a separate constructive proof of the bound for integer matrices. He used Codex heavily, and his Lean formalization had not been independently checked.",
+  "sources": [
+    {
+      "title": "Tensor value and the 9/4 bound for matrix multiplication (LMU Munich, arXiv 2611.09716)",
+      "url": "https://arxiv.org/pdf/2611.09716",
+      "kind": "primary"
+    },
+    {
+      "title": "OpenAI claims to have solved a 57-year-old math problem at the heart of AI computation (The New Stack)",
+      "url": "https://thenewstack.io/openai-matrix-multiplication-exponent/",
+      "kind": "independent"
+    },
+    {
+      "title": "Matrix multiplication from polynomial packings: a constructive proof of omega at most 9/4 (Rafael Pass, arXiv 2610.28627)",
+      "url": "https://arxiv.org/pdf/2610.28627",
+      "kind": "independent"
+    }
+  ]
+}

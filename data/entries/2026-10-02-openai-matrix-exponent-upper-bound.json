@@ -1,0 +1,52 @@
+{
+  "id": "2026-10-02-openai-matrix-exponent-upper-bound",
+  "date": "2026-10-02",
+  "added": "2026-12-24",
+  "title": "AI model posts claimed 9/4 record for multiplying large matrices: OpenAI",
+  "project": "openai-math-release",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Claimed best bound cut from about 2.371 to 2.25; unchecked",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "OpenAI, which posted the preprint in its public math repository.",
+  "in_short": "OpenAI posted an AI-written proof claiming a new theoretical record for multiplying very large grids of numbers, a basic step in computing. It is a result on paper, not a faster program, and no one outside OpenAI had checked it yet.",
+  "impact": "OpenAI's preprint, posted on October 2, 2026, claims the matrix multiplication exponent is at most 2.25 over the complex numbers. The previous record was about 2.371 (The New Stack). A later paper by Rafael Pass cites the earlier record as below 2.371177. It also cites a September 24 OpenAI companion preprint claiming below 2.258.",
+  "caveats": "At posting, no one outside OpenAI had checked the proof. Its arguments are non-constructive, so it gives no explicit method to run. Not peer-reviewed. OpenAI withdrew three other manuscripts on October 7 after an error; none concerned matrix multiplication (The New Stack). Outside re-derivations followed within weeks; LMU Munich's has its own entry. Rated moderate as an unchecked claim.",
+  "in_detail": "The exponent measures how the number of arithmetic steps to multiply two n-by-n matrices grows with n. Strassen's 1969 result cut it from 3 to about 2.807, and the previous record came from the laser method line of work. OpenAI's proof combines degenerations of polynomial multiplication tensors with spectral points from the theory of tensors, as later expositions describe.",
+  "sources": [
+    {
+      "title": "An Upper Bound of 9/4 for the Matrix Multiplication Exponent (OpenAI, GitHub)",
+      "url": "https://github.com/openai/math/tree/main/preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026",
+      "kind": "primary"
+    },
+    {
+      "title": "OpenAI claims to have solved a 57-year-old math problem at the heart of AI computation (The New Stack)",
+      "url": "https://thenewstack.io/openai-matrix-multiplication-exponent/",
+      "kind": "independent"
+    },
+    {
+      "title": "Matrix multiplication from polynomial packings: a constructive proof of omega at most 9/4 (Rafael Pass, arXiv 2610.28627)",
+      "url": "https://arxiv.org/pdf/2610.28627",
+      "kind": "independent"
+    },
+    {
+      "title": "Tensor value and the 9/4 bound for matrix multiplication (LMU Munich, arXiv 2611.09716)",
+      "url": "https://arxiv.org/pdf/2611.09716",
+      "kind": "independent"
+    },
+    {
+      "title": "OpenAI claims exact 2.25 matrix multiplication exponent (Interesting Engineering)",
+      "url": "https://interestingengineering.com/culture/openai-exact-2-25-matrix-multiplication-exponent",
+      "kind": "independent"
+    }
+  ]
+}

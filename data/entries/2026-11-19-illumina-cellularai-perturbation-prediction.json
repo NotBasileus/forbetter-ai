@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-19-illumina-cellularai-perturbation-prediction",
+  "date": "2026-11-19",
+  "added": "2026-12-24",
+  "title": "Open model predicted gene knockdown effects twice as well as a simple average: CellularAI",
+  "project": "illumina-cellularai",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Twice a simple average baseline; metric not named",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Illumina's BioInsight AI Lab.",
+  "in_short": "Illumina released open-source software that predicts how cells of an untested type react when single genes are switched down. In the company's own tests on held-out cell lines, it did twice as well as simply averaging responses from other cell types.",
+  "impact": "On Illumina's November 19, 2026 post, CellularAI performed twice as well as the standard baseline, the mean expression across measured cells. It was tested on H1 embryonic stem cells, K562 and HEK293 cells, with each line's own data removed from the reference first. The team drew on about 200 million cells screened with CRISPR interference.",
+  "caveats": "Illumina's own figures. The post names no metric and gives no absolute scores. There is no preprint or peer review yet; a manuscript is planned for early 2027. The baseline is a simple average, not the other prediction models researchers use. The post claims first place in the Arc Institute's Virtual Cell Challenge, yet says final results were not out. That placing is not confirmed. No use by outside researchers is reported.",
+  "in_detail": "CellularAI starts from real unperturbed cells of the new type and shifts each gene's expression by a predicted amount. It pools evidence from reference cell lines through a random-effects meta-analysis rather than a large neural network trained on the target type. The released code is a first, streamlined version and does not include Illumina's cell atlas. The challenge task covered knockdowns of 300 genes, with 400 virtual cells per knockdown.",
+  "sources": [
+    {
+      "title": "Introducing the CellularAI algorithm: predicting single-cell responses (Illumina)",
+      "url": "https://www.illumina.com/science/genomics-research/articles/introducing-the-cellularai-algorithm--predicting-single-cell-res.html",
+      "kind": "primary"
+    }
+  ]
+}

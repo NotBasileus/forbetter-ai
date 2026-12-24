@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-22-mit-degradation-aware-electrolyzer-control",
+  "date": "2026-12-22",
+  "added": "2026-12-24",
+  "title": "AI control cut electrolyzer wear about 60% in a 200-hour lab test: MIT",
+  "project": "mit-electrolyzer-degradation-control",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Wear increase cut about 60% versus a cost-only strategy",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "MIT researchers led by Ju Li, with a co-author from Georgia Tech.",
+  "in_short": "In lab tests, AI software that sets how hard a hydrogen electrolyzer runs cut its wear by more than half. The comparison was running it for the lowest power cost alone. Estimated hydrogen output was about the same.",
+  "impact": "On MIT News's report of the Nature Chemical Engineering paper, the test ran an anion-exchange membrane water electrolyzer for 200 hours. The AI strategy reduced the average rise in cell voltage, which tracks material wear, by about 60%. The comparison was a conventional strategy that optimized only for electricity cost. Estimated hydrogen production was comparable; no figure is given.",
+  "caveats": "A short lab test on one type of electrolyzer, cell or stack not stated; long-term or industrial-scale durability is not shown. Hydrogen output and power costs are not given as figures. Ju Li says the software gain alone may not be enough to scale green hydrogen. The paper page would not open, so figures come from MIT News; the paper may predate December 22. Rated as efficiency (less wear, same output), the lower reading.",
+  "in_detail": "A physics-informed neural network, trained on electrolyzer experiments, predicts cell voltage and degradation from the operating history. It then served as a simulated environment for training a reinforcement learning controller. Every 15 minutes, the controller chooses current density and how quickly to change it, weighing electricity prices against wear. The baseline was a cost-only control strategy, not constant operation.",
+  "sources": [
+    {
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production (MIT News)",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "kind": "primary"
+    }
+  ]
+}

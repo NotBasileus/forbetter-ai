@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-08-nemesiis-flaw-found-with-openai-models",
+  "date": "2026-12-08",
+  "added": "2026-12-24",
+  "title": "Critical Microsoft flaw found with AI, fixed in six days; unpatched servers hit: OpenAI",
+  "project": "openai-gpt-cyber",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "One critical flaw fixed; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Adam Kues of the security firm Searchlight Cyber, using OpenAI's Codex and Daybreak models; Microsoft issued the fix.",
+  "in_short": "A security researcher using OpenAI's AI models found a critical flaw in Microsoft web server software. Microsoft fixed it six days after the report. Attackers then broke into many servers that had not yet installed the fix.",
+  "impact": "On OpenAI's December 8, 2026 post, a Searchlight Cyber researcher used Codex and Daybreak models to find the flaw. CVE-2026-142748, in IIS and ASP.NET, was rated critical at 9.8 (BleepingComputer). It was reported on December 2, and Microsoft shipped fixes on December 8, six days later. By December 9, Huntress counted more than 1,579 servers in about 1,437 organizations hit by exploitation. By December 15 it counted 3,722 servers in about 3,354 organizations.",
+  "caveats": "Only OpenAI and the finder describe the AI's part, with no count of other flaws found and no false-alarm rate. Attacks began after another firm, VulnCheck, posted a basic proof of concept on the day of the fix; no source reports attacks before disclosure. Rated advance, not mixed: the compromises hit servers not yet patched, which reflects patching, not the AI's work. No source counts servers the fix protected.",
+  "in_detail": "The flaw sits in software shared by Exchange Server and SharePoint Server. Searchlight Cyber and OpenAI reported it to Microsoft together and notified CISA. OpenAI says it used Codex to analyze both products' compiled programs, confirmed the findings in lab setups, and designed and tested temporary protections. Microsoft fixed it in its December Patch Tuesday updates; OpenAI says the update shows the flaw reaches beyond Exchange and SharePoint. Huntress reports Microsoft saying attackers used an agentic attack framework, among others. Security firms including Huntress, GreyNoise and watchTowr tracked the attacks.",
+  "sources": [
+    {
+      "title": "Vulnerability response with AI (OpenAI)",
+      "url": "https://openai.com/blog/vulnerability-response-with-ai",
+      "kind": "primary"
+    },
+    {
+      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks (BleepingComputer)",
+      "url": "https://bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks",
+      "kind": "independent"
+    },
+    {
+      "title": "Critical Microsoft NemesIIS flaw exploited broadly hours after patch (CSO Online)",
+      "url": "https://www.csoonline.com/article/4258791/critical-microsoft-nemesiis-flaw-exploited-broadly-hours-after-patch.html",
+      "kind": "independent"
+    },
+    {
+      "title": "Exploitation of NemesIIS (CVE-2026-142748) targets IIS servers running ASP.NET (Huntress)",
+      "url": "https://huntress.com/blog/nemesiis-exploitation-iis-aspnet",
+      "kind": "independent"
+    }
+  ]
+}

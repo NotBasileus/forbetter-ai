@@ -1,6 +1,6 @@
 {
-  "id": "2026-11-25-bogota-linea-195-missed-calls",
-  "date": "2026-11-25",
+  "id": "2026-09-09-bogota-linea-195-missed-calls",
+  "date": "2026-09-09",
   "added": "2026-12-18",
   "title": "AI voice agent cut missed calls on Bogotá's citizen line from 2,400 to 400 a month",
   "project": "bogota-linea-195-ai",
@@ -20,10 +20,15 @@
   "outcome": "advance",
   "who": "Bogotá's citizen service system with Outsourcing S.A.S., using technology from SoundHound AI's DipDig.",
   "in_short": "Since an AI voice agent started answering Bogotá's city information line, far fewer callers hang up without getting through, the city says.",
-  "impact": "Missed calls fell from about 2,400 to about 400 a month, an 81% drop, per the city's citizen service director. The agent handles about a quarter of the line's roughly 52,000 monthly calls and 49% of procedure queries. A lookup that took a human agent 2-3 minutes now takes 10-15 seconds.",
+  "impact": "The City of Bogotá reported on 9 September 2026 that the share of calls abandoned on the line fell from 7.9% to 2.26% with the AI agent. Missed calls fell from about 2,400 to about 400 a month, an 81% drop, per the city's citizen service director. The agent handles about a quarter of the line's roughly 52,000 monthly calls and 49% of procedure queries. A lookup that took a human agent 2-3 minutes now takes 10-15 seconds.",
   "caveats": "Figures from the city and its vendor, in an article written with the operator's support under a commercial agreement (in Spanish). The months compared are not stated, and call volumes may have changed. Whether answers were correct is not reported beyond the vendor's effectiveness figure.",
   "in_detail": "The agent has run around the clock since April, searching four databases of procedures. Its effectiveness rose from 75-78% to over 95% after about three months of adjustment, per the operator. The missed-call comparison is before and after launch, with no comparison line.",
   "sources": [
+    {
+      "title": "Bogotá demostró que la IA salva vidas, agiliza servicios y moderniza la ciudad (Alcaldía de Bogotá, in Spanish)",
+      "url": "https://bogota.gov.co/mi-ciudad/gestion-publica/en-bogota-la-ia-salva-vidas-agiliza-servicios-y-moderniza-la-ciudad",
+      "kind": "primary"
+    },
     {
       "title": "Así funciona la IA en atención ciudadana en Colombia (Impacto TIC, in Spanish)",
       "url": "https://impactotic.co/eventos-tic/ia-en-atencion-ciudadana-casos-colombia/",
@@ -34,6 +39,10 @@
     {
       "date": "2026-12-18",
       "note": "Significance changed from major to moderate under the revised significance rules, which rate efficiency gains (time, cost, staff) separately from wellbeing gains and give a scale for effects in standard deviations."
+    },
+    {
+      "date": "2026-12-24",
+      "note": "Date corrected from 2026-11-25 to 2026-09-09, and id changed from 2026-11-25-bogota-linea-195-missed-calls: the City of Bogotá first reported the agent's effect on dropped calls on 9 September 2026 (abandonment down from 7.9% to 2.26%). That figure and source were added; the published figures are unchanged."
     }
   ]
 }

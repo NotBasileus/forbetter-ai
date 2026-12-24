@@ -17,6 +17,7 @@
   "evidence": "self-reported",
   "method": "none",
   "outcome": "advance",
+  "updates": "2026-10-02-openai-matrix-exponent-upper-bound",
   "who": "OpenAI, with outside mathematicians and computer scientists invited to check the results.",
   "in_short": "OpenAI released hundreds of math manuscripts written by an internal AI model, including claimed proofs of long-open problems. Some are checked by proof software; outside experts are still checking the headline results.",
   "impact": "The release holds 721 manuscripts in 373 families, drawn from about 4,000 problems posed to the model, with about three hours of model reasoning per result; about 42% of top-line results have a formal proof in the Lean proof checker (OpenAI repository). Headline claims include the local smoothing conjecture in every dimension, previously proved only in lower dimensions, with a Lean proof, and a disproof of the Exponential Time Hypothesis in computer science (Quanta).",

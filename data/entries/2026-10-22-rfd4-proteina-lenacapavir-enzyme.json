@@ -1,0 +1,34 @@
+{
+  "id": "2026-10-22-rfd4-proteina-lenacapavir-enzyme",
+  "date": "2026-10-22",
+  "added": "2026-12-24",
+  "title": "AI-designed enzymes for an HIV drug step, 4 of 67 active in lab: RFD4-Proteina",
+  "project": "rfd4-proteina",
+  "category": "health",
+  "regions": [
+    "United Kingdom",
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Lab hit count; no comparison with natural enzymes or chemistry",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The University of Manchester's Manchester Institute of Biotechnology, with the Institute for Protein Design at the University of Washington and NVIDIA.",
+  "in_short": "Researchers used AI to design new enzymes for a key step in making lenacapavir, an HIV prevention drug. In lab tests a few of the designs worked, and the best converted most of its starting material.",
+  "impact": "On the University of Manchester's October 22, 2026 news page, 67 AI-designed enzymes were tested and four showed clear activity. The best converted 79% of a bulky chiral amine into the desired amide product and was highly selective for one mirror-image form, the S-enantiomer.",
+  "caveats": "Figures come from the university's news page; the linked preprint would not open, and the team worked with the tool's developers. No natural enzyme or existing chemical method is compared, so it is unclear whether this beats current manufacturing. Lab tests only; no use in drug production is reported. The preprint may have been posted before October 22.",
+  "in_detail": "RFD4-Proteina combines RosettaFold Diffusion with NVIDIA's Proteina-Complexa to design enzyme sequences and structures together with the molecules they bind. The target is an amide-bond-forming step in lenacapavir synthesis, where the enzyme must suppress a competing reaction with water. The page also reports design success rates 5 to 10 times higher than earlier models. That figure comes from computer benchmarks, not lab tests.",
+  "sources": [
+    {
+      "title": "AI-designed enzyme for drug synthesis (University of Manchester)",
+      "url": "https://www.manchester.ac.uk/about/news/ai-designed-enzyme-for-drug-synthesis/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2026-11-10-vals-a2j-benchmark-legal-aid",
+  "date": "2026-11-10",
+  "added": "2026-12-24",
+  "title": "Chatbots explained the law but often missed local legal help: Access to Justice Benchmark",
+  "project": "vals-a2j-benchmark",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Rubric scores with no human or earlier-test comparison",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Vals AI, a benchmarking company, and NextLadder Ventures, with scenarios written by legal aid experts in six US states.",
+  "in_short": "In benchmark tests on common legal problems faced by low-income Americans, leading AI chatbots explained the law fairly well. They did much worse at pointing people to local legal aid or court help.",
+  "impact": "Per Vals AI and NextLadder Ventures (10 November 2026), 23 models were tested on 252 scenarios written by legal aid experts in six states. Models met 78-87% of criteria on general explanations of the law. On specific resources such as local legal aid or court self-help centres, they met 30-50%. Public benefits scored lowest, at 57.3% across models. The top model, Qwen 3.8 Max, scored 76.4%.",
+  "caveats": "Simulated conversations, not real clients: a GPT-5 model played the client and an AI judge scored answers against expert rubrics. No human lawyer or legal aid baseline was tested. The public benefits figure rests on only five scenarios. The results page says no model reached its 80% bar for a reliable first point of contact.",
+  "in_detail": "Legal aid experts in California, Louisiana, Virginia, New York, Maryland and Texas wrote scenarios and scoring rubrics across eight topic areas. Vals AI, a third-party benchmarking company, runs the test, released with NextLadder Ventures; half of its 504 scenarios are kept private for validation. Models often named national directories rather than local services. The leaderboard has since grown to 27 models.",
+  "sources": [
+    {
+      "title": "New test of leading AI models' legal aid advice finds key gaps still to be closed (Vals AI and NextLadder Ventures, PR Newswire)",
+      "url": "https://www.prnewswire.com/news-releases/new-test-of-leading-ai-models-legal-aid-advice-finds-key-gaps-still-to-be-closed-across-issues-commonly-faced-by-low-income-americans-302935069.html",
+      "kind": "primary"
+    },
+    {
+      "title": "Access to Justice Benchmark (Vals AI)",
+      "url": "https://www.vals.ai/benchmarks/a2j",
+      "kind": "primary"
+    }
+  ]
+}

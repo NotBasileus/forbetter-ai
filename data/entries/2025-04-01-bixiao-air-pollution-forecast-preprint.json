@@ -1,0 +1,34 @@
+{
+  "id": "2025-04-01-bixiao-air-pollution-forecast-preprint",
+  "date": "2025-04-01",
+  "added": "2026-12-24",
+  "title": "AI about halved short-range smog forecast errors on past data: BiXiao",
+  "project": "bixiao-air-quality-forecast",
+  "category": "climate",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university",
+    "company",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Six-hour errors about half CAMS's; PM2.5 level at 72 hours",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Nanjing University, FuYao Intelligence, the China National Environmental Monitoring Center and partners in China.",
+  "in_short": "On past data for the Beijing area, an AI model forecast particle pollution six hours ahead with about half the European service's error. By three days ahead it was about level for the finest particles.",
+  "impact": "On the arXiv preprint, six-hour forecasts had a root mean square error of 21.41 µg/m³ for PM2.5 and 41.55 for PM10. The European CAMS service scored 40.86 and 72.03. Correlation with observations was 0.87 and 0.82, against 0.60 and 0.45. At 72 hours, correlation was 0.44 against CAMS's 0.45 for PM2.5, and 0.40 against 0.31 for PM10. The model produced 72-hour forecasts of six pollutants within 30 seconds.",
+  "caveats": "The builders' own tests on past data at 79 stations in one region; not used in real forecasting. The gain is largest at short range, when the model starts from fresh station readings. Rated minor: no figure across all lead times is given, and PM2.5 is about level by 72 hours. Episode tests used one WRF-Chem setup. The preprint is dated only to April 2025 by its arXiv number; the exact day was not confirmed.",
+  "in_detail": "BiXiao pairs a 3D Swin Transformer for gridded weather with a module for the uneven station grid. It maps 79 air quality stations to 29 grid cells. It was trained on station data from January 2021 to March 2024. Tests used five consecutive days picked at random each month, plus an ozone episode in June 2022 and a PM2.5 episode in October 2023. The main benchmark was the Copernicus Atmosphere Monitoring Service forecast.",
+  "sources": [
+    {
+      "title": "BiXiao: An AI-Based Atmospheric Environment Forecasting Model Using Discontinuous Grids (arXiv)",
+      "url": "https://arxiv.org/abs/2504.19764",
+      "kind": "primary"
+    }
+  ]
+}

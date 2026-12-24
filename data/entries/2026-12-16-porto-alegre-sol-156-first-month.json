@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-16-porto-alegre-sol-156-first-month",
+  "date": "2026-12-16",
+  "added": "2026-12-24",
+  "title": "AI assistant resolved about 75% of city-line contacts without staff: Porto Alegre's Sol",
+  "project": "porto-alegre-sol-156",
+  "category": "public-services",
+  "regions": [
+    "Brazil"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use count and self-resolution share, with no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The City of Porto Alegre's Central do Cidadão 156, under its Municipal Secretariat of Transparency and Comptrollership.",
+  "in_short": "Porto Alegre, in Brazil, added an AI assistant called Sol to its 156 citizen service line. The city says Sol settled about three in four contacts in its first month without passing them to staff.",
+  "impact": "Sol has run on the 156 line since 10 November 2026. On the city's page of 17 December, it handled more than 84,000 service contacts in its first month. About 75% were resolved without being passed to a human attendant. Across all its channels, the 156 centre logged more than 2.5 million interactions from January to November.",
+  "caveats": "Figures come only from the city. No benefit was measured: the page gives no waiting times, abandoned contacts or satisfaction scores from before or after Sol. It does not say whether resolved contacts got correct answers. The figures cover only the first month, and the page does not say who built Sol or which channels it serves.",
+  "in_detail": "Sol is an AI assistant added to the Central do Cidadão 156, the city's citizen service centre. A contact counts as resolved when it closes without transfer to a human attendant. The figures were presented at the secretariat's 2026 review seminar on 16 December and published on the city's site the next day. No comparison period or method is given.",
+  "sources": [
+    {
+      "title": "Central do Cidadão 156 registra mais de 2,5 milhões de interações entre janeiro e novembro (Prefeitura de Porto Alegre, in Portuguese)",
+      "url": "https://prefeitura.poa.br/node/52456",
+      "kind": "primary"
+    }
+  ]
+}

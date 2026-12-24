@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-21-iac-self-telescope-mirror-alignment",
+  "date": "2026-12-21",
+  "added": "2026-12-24",
+  "title": "Telescope mirror alignment AI passes peer review: IAC SELF alignment",
+  "project": "iac-self-mirror-alignment",
+  "category": "science",
+  "regions": [
+    "Spain"
+  ],
+  "org_types": [
+    "research institute",
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already recorded",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-08-25-iac-self-mirror-alignment-preprint",
+  "who": "The Instituto de Astrofísica de Canarias's optomechanics innovation laboratory (LIOM), led by Natalia Arteaga-Marrero, with partners in La Laguna and Hawai'i.",
+  "in_short": "The simulation study in which a neural network found misaligned mirrors on a telescope under construction is now published in a peer-reviewed journal. It has still not been tried on the real telescope.",
+  "impact": "On Universe Space Tech's report of the Astronomy & Astrophysics paper, the network estimated mirror tilt to better than 2.6 microradians and lengthwise displacement to 16 micrometres. These match the August preprint's figures. It was trained on 10,000 simulated images and tested with noise typical of real observations.",
+  "caveats": "Results still come from computer models, not the real telescope; testing on it is next. It covers only coarse alignment, not the final fine correction. The report says image quality improved significantly over software-based control but gives no figure; the preprint has no such comparison. The institute's page and the paper would not open, so figures come from coverage. The paper may have been published before December 21.",
+  "in_detail": "A convolutional neural network reads distortions in images from the segmented telescope and estimates each segment's tilt and lengthwise displacement. SELF, the Small ExoLife Finder, is about 3.5 metres across, with 15 primary mirrors of 0.5 metres each. The method targets the coarse alignment stage; nanometre-level correction still needs other steps.",
+  "sources": [
+    {
+      "title": "Artificial intelligence will help European scientists align telescope mirrors (Universe Space Tech)",
+      "url": "https://universemagazine.com/en/artificial-intelligence-will-help-european-scientists-align-telescope-mirrors/",
+      "kind": "independent"
+    }
+  ]
+}

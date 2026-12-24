@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-09-insilico-inclinico-clinicobench",
+  "date": "2026-12-09",
+  "added": "2026-12-24",
+  "title": "AI called 41 of 58 drug trial results before readout: Insilico inClinico",
+  "project": "insilico-inclinico",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Small edge over unnamed AI models; no human forecaster comparison",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Insilico Medicine, which built inClinico Agent and the ClinicoBench forecasting benchmark.",
+  "in_short": "Insilico's AI posted forecasts for ongoing drug trials before their results were known. Of the first 58 trials to report, it called 41 correctly, slightly better than leading general AI models.",
+  "impact": "On Insilico's December 9, 2026 release, forecasts for ongoing trials were posted on medRxiv on October 15, before outcomes were known. Of 58 trials with readouts by December 2, inClinico Agent called 41 correctly (70.7%). Five frontier language models, not named in the release, scored 60.3% to 69.0%. It was right in 14 of 18 phase 3 trials and 18 of 23 cancer trials. Looking back at 939 trials completed in 2025, the company reports an AUROC of 0.805 and accuracy of 0.734.",
+  "caveats": "Figures come only from the company's press release; the medRxiv preprint would not open. Fifty-eight readouts are a small sample, and the best general model scored 69.0%. The release does not name the comparison models, define a correct call, or give the share of trials that succeeded. So the gain over a simple guess is unknown. No use by drug developers or effect on trial decisions is reported.",
+  "in_detail": "ClinicoBench tracks 3,235 ongoing phase 1 to 3 trials, with inClinico Agent's forecasts fixed in a public preprint before results appear. The agent scores each trial on a Predictive Trial Index from 0 to 100, and calls are scored against readouts as they arrive. The first tally covered readouts up to December 2, 2026. The comparison is with general-purpose language models, not with analysts or historical success rates.",
+  "sources": [
+    {
+      "title": "Towards pharmaceutical superintelligence: Insilico Medicine Pharma.ai 2026 year-end update preview (Insilico Medicine, via EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1155222",
+      "kind": "primary"
+    }
+  ]
+}

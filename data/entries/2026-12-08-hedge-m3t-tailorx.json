@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-08-hedge-m3t-tailorx",
+  "date": "2026-12-08",
+  "added": "2026-12-24",
+  "title": "Slide-reading AI predicted breast cancer spread better than a gene test: HEDGE-M3T",
+  "project": "hedge-m3t",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "C-index 0.686 versus 0.629 for gene test plus clinical factors",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers led by Joseph Sparano of the Icahn School of Medicine at Mount Sinai, with Caris Life Sciences, presenting at the San Antonio Breast Cancer Symposium.",
+  "in_short": "On records from a past trial, a slide-reading AI predicted the spread of early breast cancer better than the standard gene test. Its edge came mainly in recurrences more than five years after diagnosis.",
+  "impact": "On OncoDaily's report, in 2,440 held-out TAILORx patients its concordance index for distant recurrence was 0.686. The Oncotype DX recurrence score reached 0.577, and a model like RSClin, adding clinical factors, 0.629. For recurrence between five and 15 years it was 0.655 against 0.526. About 9% of patients with recurrence scores of 0 to 25 were rated high risk. Their estimated 15-year distant recurrence was 20.3%, against 8.2% for those rated low risk.",
+  "caveats": "Retrospective, on records from one past trial. In years 0 to 5 it was not significantly better than the gene test (P=0.12); a chemotherapy-benefit finding was exploratory. Rated against the model with clinical factors, the lower reading. Figures come from OncoDaily; the abstract was not opened and is not peer reviewed. Caris Life Sciences helped develop the model; no outside check is reported. The abstract may have been public before December 8.",
+  "in_detail": "HEDGE-M3T passes digitized H&E slides through a pathology foundation model, infers the expression of 58 genes, and adds age, menopausal status, tumor size and grade. It outputs a high or low distant-recurrence risk class and a predicted 21-gene recurrence score. It was developed on 4,558 patients and tested on 2,440 held-out TAILORx patients. In 844 patients from Emory, its predicted score flagged recurrence scores of 26 or more with an AUC of 0.884. It was presented as abstract RF2-3 at the San Antonio Breast Cancer Symposium.",
+  "sources": [
+    {
+      "title": "Beyond Oncotype DX: HEDGE-M3T AI model reveals hidden distant recurrence risk and chemotherapy benefit in TAILORx (OncoDaily)",
+      "url": "https://oncodaily.com/breast-oncology/hedge-m3t",
+      "kind": "independent"
+    },
+    {
+      "title": "AI models show promise in predicting recurrence, treatment benefit in breast cancer (Healio)",
+      "url": "https://healio.com/news/hematology-oncology/20261214/ai-models-show-promise-in-predicting-recurrence-treatment-benefit-in-breast-cancer",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-17-ai-now-nurses-timpani-staffing",
+  "date": "2026-11-17",
+  "added": "2026-12-24",
+  "title": "Nurses say AI staffing tool ignored days off and left a shift short: AI Now on HCA Timpani",
+  "project": "hca-timpani-scheduling",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "nonprofit",
+    "hospital"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Nurses' accounts of harm; nothing measured against a baseline",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "setback",
+  "who": "The AI Now Institute, a policy research center, interviewing nurses including staff at HCA Healthcare hospitals.",
+  "in_short": "Nurses interviewed for an AI Now Institute report said an AI staffing tool used across HCA hospitals put them on too many shifts in a row. They said it once left an intensive care shift badly short-staffed. Nurses also described errors from AI charting tools.",
+  "impact": "The report by Katie Wells and Tina Park draws on interviews with 16 nurses in six states (La Voce di New York). Nurses said HCA's Timpani put them on six shifts in a row and ignored requests for days off (Bloomberg). In one case it severely understaffed an intensive care shift. A North Carolina nurse said nurses were placed in posts they lacked credentials for. A California radiology nurse said AI charting turned a note about special education into an unrelated medical term.",
+  "caveats": "These are accounts from 16 nurses, not measured rates of errors or staffing levels. The report itself could not be opened, so findings come from news coverage. Timpani's reach of more than 130 hospitals is the company's figure, and no hospital response is reported. The same radiology nurse praised AI for lower radiation doses in imaging. Rated a setback because the people the tools affect report harm in use; how often it happens is unknown.",
+  "in_detail": "A qualitative interview study that sorts AI use in nursing into eight categories and looks closely at three: staff scheduling, patient monitoring and charting. HCA says Timpani can rebalance patient loads during a shift. Coverage says some hospitals that let scribes go later rehired them to check AI notes for errors. Nurses also worried that the tools erode skills built through time with patients.",
+  "sources": [
+    {
+      "title": "Nurses warn AI is cutting staff, skills and safety in hospitals, new study finds (La Voce di New York)",
+      "url": "https://lavocedinewyork.com/en/news/2026/11/17/nurses-warn-ai-is-cutting-staff-skills-and-safety-in-hospitals-new-study-finds/",
+      "kind": "independent"
+    },
+    {
+      "title": "Union nurses tell researchers that AI can make their jobs harder (Bloomberg Government)",
+      "url": "https://news.bgov.com/artificial-intelligence/union-nurses-tell-researchers-that-ai-can-make-their-jobs-harder",
+      "kind": "independent"
+    }
+  ]
+}

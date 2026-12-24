@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-08-bixiao-gmd-peer-review",
+  "date": "2026-12-08",
+  "added": "2026-12-24",
+  "title": "AI smog forecasts kept their edge over Europe's CAMS in peer review: BiXiao",
+  "project": "bixiao-air-quality-forecast",
+  "category": "climate",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university",
+    "company",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2025-04-01-bixiao-air-pollution-forecast-preprint",
+  "who": "Nanjing University, FuYao Intelligence, Jinling Institute of Technology, Nanjing University of Information Science and Technology and partners, in Geoscientific Model Development.",
+  "in_short": "An AI air pollution model for the Beijing area, first posted as a preprint in April 2025, passed peer review. Its forecasts on past data still beat the European service at short range, though not always beyond two days.",
+  "impact": "On the Geoscientific Model Development paper, the comparison with the European CAMS service is unchanged from the preprint. Six-hour PM2.5 error was 21.41 µg/m³ against 40.86, and PM10 error 41.55 against 72.03. In a June 2022 ozone episode, mean absolute error at 30 hours was 85.33 µg/m³ against 181.38 for the WRF-Chem model. Against a simpler AI model using pollution data alone, average PM2.5 error over 6 to 72 hours fell 39.2%.",
+  "caveats": "Tested on past data in one region, mostly by the model's builders; not in real forecasting. The paper says the model slightly lagged CAMS after 48 hours in some small areas. It notes the gain may partly come from starting from station readings, and that the WRF-Chem comparison covers two episodes and one configuration.",
+  "in_detail": "The paper was received in November 2025, opened for public discussion on 10 February 2026 and published on 8 December 2026. Peer review added a pollutant-only LSTM baseline and ablation tests, and narrowed claims to the region and episodes tested. The model couples a 3D Swin Transformer weather module with an environmental module built on station-based grids.",
+  "sources": [
+    {
+      "title": "BiXiao: an AI-driven atmospheric environmental forecasting model with non-continuous grids (Geoscientific Model Development)",
+      "url": "https://gmd.copernicus.org/articles/19/11629/2026/gmd-19-11629-2026.html",
+      "kind": "primary"
+    },
+    {
+      "title": "Peer review and discussion of the BiXiao paper (Geoscientific Model Development)",
+      "url": "https://gmd.copernicus.org/articles/19/11629/2026/gmd-19-11629-2026-discussion.html",
+      "kind": "primary"
+    }
+  ]
+}

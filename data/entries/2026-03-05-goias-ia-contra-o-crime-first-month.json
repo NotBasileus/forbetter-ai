@@ -1,0 +1,32 @@
+{
+  "id": "2026-03-05-goias-ia-contra-o-crime-first-month",
+  "date": "2026-03-05",
+  "added": "2026-12-24",
+  "title": "AI crime platform helped solve 107 cases in its first month: Goiás IA Contra o Crime",
+  "project": "goias-ia-contra-o-crime",
+  "category": "safety",
+  "regions": [
+    "Brazil"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Counts of cases solved; the 50% rise has no baseline",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Goiás state government and its Public Security Secretariat.",
+  "in_short": "Goiás state in Brazil says its AI policing platform helped solve over a hundred cases in its first month. It reads licence plates and runs biometric checks. No comparison with earlier months was given.",
+  "impact": "The Goiás government's page of 5 March 2026 says the platform helped solve 107 cases in its first month, after a 26 January launch. These included 45 non-violent and 16 violent crimes. Police returned 30 stolen vehicles and detained 18 people wanted on open warrants. For March 2025 to February 2026, the state also reports a 50% rise in resolution of priority crimes, with no baseline.",
+  "caveats": "Figures come only from the state government. They are counts with no comparison, and the 50% rise has no stated baseline. Rated minor: the page does not say whether the 50% is a rate or a count of cases, and gives no starting figure. The page does not say how a case was credited to the platform, or whether any matches were false.",
+  "in_detail": "The Public Security Secretariat's platform combines pattern detection, biometric monitoring and real-time licence plate reading to help police respond faster. At launch it covered Goiânia, Aparecida de Goiânia, Luziânia and Novo Gama. The state says that from March 2025 to February 2026 the system helped solve over 1,000 cases and recover about 500 vehicles.",
+  "sources": [
+    {
+      "title": "IA Contra o Crime impulsiona segurança pública e soluciona mais de 100 casos em 30 dias (Governo de Goiás, in Portuguese)",
+      "url": "https://goias.gov.br/institucional/ia-contra-o-crime-impulsiona-seguranca-publica-e-soluciona-mais-de-100-casos-em-30-dias/",
+      "kind": "primary"
+    }
+  ]
+}

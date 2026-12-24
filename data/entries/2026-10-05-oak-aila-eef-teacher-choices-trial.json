@@ -1,0 +1,44 @@
+{
+  "id": "2026-10-05-oak-aila-eef-teacher-choices-trial",
+  "date": "2026-10-05",
+  "added": "2026-12-24",
+  "title": "AI lesson assistant cut primary teachers' planning time a quarter in trial: Oak's Aila",
+  "project": "oak-aila",
+  "category": "education",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency",
+    "nonprofit",
+    "research institute"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Preparation time cut about a quarter; a modest time saving",
+  "evidence": "independent",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Oak National Academy, which built Aila, with a trial funded by the Education Endowment Foundation and evaluated by NFER.",
+  "in_short": "In a randomized trial in England, primary teachers using an AI lesson assistant spent about a quarter less time preparing lessons. Their resources were no worse.",
+  "impact": "Teachers using Aila spent about 2.5 hours a week preparing lessons and resources, against 3.3 hours for those who did not. That is 76% of the time, roughly 49 minutes a week saved. Resources from the Aila group were no worse in quality. The EEF rates the time finding as high security (EEF project page, NFER evaluation).",
+  "caveats": "The saving is teachers' time; pupil outcomes were not measured. Aila was used for about 7% of lessons in an average week. Fewer than one in five users said it meaningfully changed their planning or teaching. Ten weeks in English primary schools only. The EEF page header gives 86 schools, the recruitment target, while its text reports data from 108.",
+  "in_detail": "A Teacher Choices randomized trial funded by the Education Endowment Foundation and evaluated by NFER. Year 3 to 6 teachers were allocated to plan with Aila or as usual for ten weeks in autumn 2025. Analysis covers 416 teachers in 108 primary schools. The main outcome was weekly preparation time, with resource quality also compared. Savings were largest for newer teachers, those less confident in their subject, and those more at ease with technology.",
+  "sources": [
+    {
+      "title": "Does using Aila, an AI lesson-planning assistant, reduce the time teachers spend planning lessons? (Education Endowment Foundation)",
+      "url": "https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/aila-teacher-choices-trial",
+      "kind": "primary"
+    },
+    {
+      "title": "Oak's Aila saves primary teachers 49 minutes a week on lesson planning, EEF trial finds (EdTech Innovation Hub)",
+      "url": "https://www.edtechinnovationhub.com/news/oaks-aila-saves-primary-teachers-49-minutes-a-week-on-lesson-planning-eef-trial-finds",
+      "kind": "independent"
+    },
+    {
+      "title": "Schools wanted for AI lesson planning trial (Schools Week)",
+      "url": "https://schoolsweek.co.uk/schools-wanted-for-ai-lesson-planning-trial/",
+      "kind": "independent"
+    }
+  ]
+}

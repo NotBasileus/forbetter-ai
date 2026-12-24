@@ -1,0 +1,6 @@
+{
+  "id": "iac-self-mirror-alignment",
+  "name": "IAC neural network for SELF telescope mirror alignment",
+  "description": "A neural network from the Instituto de Astrofísica de Canarias that reads image distortions to find which mirror segments of the planned SELF telescope are misaligned.",
+  "status": "active"
+}

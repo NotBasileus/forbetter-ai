@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-24-openai-matrix-exponent-nine-fourths",
+  "date": "2026-11-24",
+  "added": "2026-12-24",
+  "title": "AI model posts claimed proof the matrix multiplication exponent is exactly 9/4: OpenAI",
+  "project": "openai-math-release",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Claimed answer to a question open since 1969; unchecked",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-10-02-openai-matrix-exponent-upper-bound",
+  "who": "OpenAI, which posted the manuscript in its public math repository.",
+  "in_short": "OpenAI posted an AI-written proof that its earlier record for multiplying large grids of numbers cannot be beaten. If correct, it settles a theory question open since 1969, but no outside mathematician had checked the new part.",
+  "impact": "The 111-page manuscript was posted on GitHub on November 24, 2026. Its lower bound: multiplying n-by-n matrices in a formal arithmetic circuit takes at least half of n to the power 9/4, rounded up. That counts nonscalar multiplications or divisions, for any n of at least 2. That matches OpenAI's October upper bound, making the exponent exactly 2.25 (The New Stack; Interesting Engineering). It was one of nine manuscripts released that day.",
+  "caveats": "The Lean formalization covers only division-free arithmetic programs, so the lower bound for circuits that allow division is not machine-checked. The main theorem also relies on two imported theorems (The New Stack). No outside mathematician had verified the lower bound at posting. The result concerns a formal model of computation and gives no faster program. Not peer-reviewed. Rated moderate pending an outside check.",
+  "in_detail": "The lower bound rests on a companion manuscript on Euclidean geometry in the asymptotic spectrum of tensors, also dated November 24. Seven of the nine manuscripts released that day apply this geometric theory of tensors. The upper bound it matches was re-derived by outside mathematicians at LMU Munich in early November.",
+  "sources": [
+    {
+      "title": "OpenAI claims to have solved a 57-year-old math problem at the heart of AI computation (The New Stack)",
+      "url": "https://thenewstack.io/openai-matrix-multiplication-exponent/",
+      "kind": "independent"
+    },
+    {
+      "title": "OpenAI claims exact 2.25 matrix multiplication exponent (Interesting Engineering)",
+      "url": "https://interestingengineering.com/culture/openai-exact-2-25-matrix-multiplication-exponent",
+      "kind": "independent"
+    }
+  ]
+}

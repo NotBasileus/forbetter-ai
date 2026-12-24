@@ -1,0 +1,37 @@
+{
+  "id": "2026-10-26-claude-eth-refutation",
+  "date": "2026-10-26",
+  "added": "2026-12-24",
+  "title": "AI-written proof claims to refute the Exponential Time Hypothesis: Anthropic Claude",
+  "project": "anthropic-eth-refutation",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Second claimed refutation of a result already on the site",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Anthropic, whose internal Claude research model is listed as the paper's author.",
+  "in_short": "Hours after OpenAI, Anthropic posted its own AI-written proof that a classic hard computing problem can be solved faster than a long-held hypothesis allows. Proof-checking software accepted it, but no person had checked it at release.",
+  "impact": "Anthropic's 49-page paper, credited to Claude, claims a deterministic algorithm that solves 3-SAT and #3-SAT in subexponential time, contradicting the Exponential Time Hypothesis (OfficeChai; HackerNoon). Anthropic says an internal Claude model found the core algorithm on October 16 with no human input, using 14 million output tokens. The proof is formalized in Lean 4 across 1,050 modules and passed Lean's kernel and a separately written checker.",
+  "caveats": "The paper's appendix says AI models wrote and reviewed the Lean code and no person was known to have checked it. No machine confirms the formal file says what the paper says. The method beats brute force only on formulas with more than 10^10,000 variables, so it has no practical use. No outside check of Anthropic's version was reported by October 29. The paper is dated October 26 and was posted late that day in US time, October 27 in UTC.",
+  "in_detail": "The hypothesis, posed by Russell Impagliazzo, Ramamohan Paturi and Francis Zane, holds that 3-SAT needs exponential time. Claude's literature search found more than 800 papers whose results depend on it or a related hypothesis. Anthropic's Levent Alpöge shared the result. A verification group of complexity theorists formed around OpenAI's version, and its reviewers said their involvement was not certification.",
+  "sources": [
+    {
+      "title": "Anthropic says Claude too independently disproved Exponential Time Hypothesis, on the same day as OpenAI (OfficeChai)",
+      "url": "https://officechai.com/ai/anthropic-says-claude-too-independently-disproved-exponential-time-hypothesis-on-the-same-day-as-openai/",
+      "kind": "independent"
+    },
+    {
+      "title": "OpenAI and Anthropic claim AI has disproved a 27-year-old computer science hypothesis (HackerNoon)",
+      "url": "https://hackernoon.com/openai-and-anthropic-claim-ai-has-disproved-a-27-year-old-computer-science-hypothesis",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2026-10-26-victoria-plantation-ai-fire-cameras",
+  "date": "2026-10-26",
+  "added": "2026-12-24",
+  "title": "AI cameras detected 46 fires in a season: Victoria plantation cameras",
+  "project": "victoria-plantation-bushfire-cameras",
+  "category": "weather",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Detection counts only; no comparison with other ways fires are reported",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The Victorian Government, with Hancock Victorian Plantations and the Green Triangle Fire Alliance.",
+  "in_short": "AI cameras watching timber plantations and nearby land in Victoria, Australia, flagged dozens of fires each season for checking. The state is paying to add more cameras.",
+  "impact": "On the Victorian Government's October 26, 2026 release, the network's existing cameras, now seven, detected 40 fires in 2023–24 and 46 in 2024–25. A further 11 cameras are planned by November 2027, with $3.8 million in funding over three years. The expanded network is expected to cover more than 1.4 million hectares.",
+  "caveats": "Counts from the government's own release, with no detection times, false alarm rate or comparison with fires first reported by people. The release does not say how many detections were first sightings. The camera supplier is not named. The extra cameras are planned, not yet installed.",
+  "in_detail": "The cameras sit on private plantations in western and eastern Victoria. Their software scans the landscape for smoke and fire and flags possible fires for further checking. The figures are season totals for the existing network. The release frames the expansion as giving firefighters more time to respond, without measuring that.",
+  "sources": [
+    {
+      "title": "AI bushfire camera boost ahead of summer fire season (Premier of Victoria)",
+      "url": "https://www.premier.vic.gov.au/ai-bushfire-camera-boost-ahead-summer-fire-season",
+      "kind": "primary"
+    }
+  ]
+}

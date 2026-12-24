@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-16-luziania-ai-cameras-crime-fall",
+  "date": "2026-11-16",
+  "added": "2026-12-24",
+  "title": "Crime fell 27% after AI cameras came to Luziânia, city says: IA Contra o Crime",
+  "project": "goias-ia-contra-o-crime",
+  "category": "safety",
+  "regions": [
+    "Brazil"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Crime down 27% after launch; periods and crime types unstated",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The city of Luziânia and the Goiás state government's IA Contra o Crime program, with the state Military Police.",
+  "in_short": "Luziânia, in Brazil's Goiás state, says crime fell by about a quarter after police began using cameras that read plates and recognise faces. Which crimes and periods were compared is not given.",
+  "impact": "Per Tribuna do Planalto, citing the city's official note, crime in Luziânia fell 27% after the AI cameras arrived. The clearance rate rose from 18% to 34%. Gazeta do Povo, citing Goiás state data, dates the 27% fall in urban crime to six months after launch. It gives 18% as the usual clearance rate for serious crimes such as homicide.",
+  "caveats": "Figures come from the city and state that run the system. The city's own note could not be opened, so the result may be earlier. The crime types and periods compared are not given. Six months of data is short enough that chance or wider trends could explain the fall. The cameras' own share is not separated. No figures on false matches or wrongful stops are reported.",
+  "in_detail": "The cameras, in place since May 2025 per Gazeta do Povo, are part of the state's IA Contra o Crime program. They read vehicle plates and match faces against national databases of fugitives and missing people. They alert field teams when a stolen car passes and can rebuild a suspect vehicle's route on a map. Monitoring runs from a centre at the 10th Military Police Battalion. The figures are a simple before-and-after for the city, with no comparison area.",
+  "sources": [
+    {
+      "title": "Queda de crimes em Luziânia chega a 27% após uso de câmeras com IA (Tribuna do Planalto, in Portuguese)",
+      "url": "https://tribunadoplanalto.com.br/queda-de-crimes-em-luziania-chega-a-27-apos-uso-de-cameras-com-ia/",
+      "kind": "independent"
+    },
+    {
+      "title": "Luziânia reduz criminalidade com uso de inteligência artificial em câmeras (Gazeta do Povo, in Portuguese)",
+      "url": "https://www.gazetadopovo.com.br/brasil/luziania-reduz-criminalidade-com-uso-de-inteligencia-artificial-em-cameras/",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2026-03-05-goias-ia-contra-o-crime-first-month"
+}

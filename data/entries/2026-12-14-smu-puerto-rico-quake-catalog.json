@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-14-smu-puerto-rico-quake-catalog",
+  "date": "2026-12-14",
+  "added": "2026-12-24",
+  "title": "Machine learning more than doubled the quakes catalogued off Puerto Rico: SMU",
+  "project": "smu-pick-aggregator",
+  "category": "weather",
+  "regions": [
+    "Puerto Rico"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "8,025 quakes found against 3,719 in the USGS catalog",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Southern Methodist University and the New Mexico Bureau of Geology and Mineral Resources, using seafloor data gathered by the US Geological Survey, in Seismological Research Letters.",
+  "in_short": "On a year of past recordings, several machine learning detectors found more than twice as many earthquakes off Puerto Rico as the government catalog. The researchers say this helps estimate quake and tsunami hazards.",
+  "impact": "On SMU's December 14, 2026 report of the Seismological Research Letters paper, the method first detected nearly 11,000 events in one year of recordings. After removing events that could not be located reliably, the catalog held 8,025 earthquakes. A 2024 USGS catalog for roughly the same year lists 3,719, so the new one has 4,306 more, an increase of 115.8%.",
+  "caveats": "Past recordings from six seafloor seismometers and land stations, analysed by the method's builders. The USGS catalog covers roughly the same year and, per SMU, the same stations. No accuracy check of the added events is given. The journal page would not open; Tom's Hardware Italia says the paper appeared in October, so the result may be earlier. A related catalog of 4,969 events was posted in January 2026.",
+  "in_detail": "No labelled training data existed for this offshore setting, so the team ran several machine learning detection models side by side. It kept only wave arrivals that at least two models picked independently, to cope with mixed land and ocean-bottom stations. The recordings ran from mid-2015 to mid-2016, per Tom's Hardware Italia. The catalog shows a deep swarm off the northeast coast that the authors read as a possible tear in the sinking plate.",
+  "sources": [
+    {
+      "title": "Machine learning finds thousands of previously undetected earthquakes off Puerto Rico (SMU)",
+      "url": "https://www.smu.edu/news/research/machine-learning-and-small-undetected-earthquakes",
+      "kind": "primary"
+    },
+    {
+      "title": "Terremoti al largo di Porto Rico: l'IA più che raddoppia i rilevamenti (MeteoWeb, in Italian)",
+      "url": "https://www.meteoweb.eu/2026/12/terremoti-al-largo-di-porto-rico-lia-piu-che-raddoppia-i-rilevamenti-e-svela-una-possibile-frattura-nella-placca/1002018457/",
+      "kind": "independent"
+    },
+    {
+      "title": "L'IA rileva migliaia di terremoti finora ignoti al largo di Porto Rico (Tom's Hardware Italia, in Italian)",
+      "url": "https://www.tomshw.it/scienze/lia-rileva-migliaia-di-terremoti-finora-ignoti-al-largo-di-porto-rico",
+      "kind": "independent"
+    },
+    {
+      "title": "Machine Learning Based Seismic Catalog for Puerto Rico Subduction Zone (Zenodo dataset)",
+      "url": "https://zenodo.org/records/18010804",
+      "kind": "primary"
+    }
+  ]
+}

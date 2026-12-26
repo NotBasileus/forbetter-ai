@@ -1,0 +1,37 @@
+{
+  "id": "2026-05-08-llm-hallucinated-citations-preprint",
+  "date": "2026-05-08",
+  "added": "2026-12-26",
+  "title": "AI writing tools left an estimated 146,932 fake citations in 2025 papers: Cornell study",
+  "project": "llm-hallucinated-citations-study",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Rise above a low pre-2023 baseline; baseline rate not given",
+  "evidence": "independent",
+  "method": "before-after",
+  "outcome": "setback",
+  "who": "Researchers led by Yian Yin at Cornell University, with Zhenyue Zhao, Yihe Wang, Toby Stuart, Mathijs De Vaan and Paul Ginsparg.",
+  "in_short": "A preprint study of millions of research papers found many references to works that do not exist. They were most common where AI writing tools were used, and journals caught only some of them.",
+  "impact": "On the arXiv preprint, the team audited 111 million references across 2.5 million papers on arXiv, bioRxiv, SSRN and PubMed Central. It gave a conservative estimate of 146,932 hallucinated citations in 2025 alone. They were more common in fields with fast AI uptake, in manuscripts showing signs of AI-assisted writing, and among small and early-career teams. Moderation and journal checks caught only a fraction. The fake references disproportionately credited already prominent and male scholars.",
+  "caveats": "Observational: AI use was inferred from timing and signs of AI-assisted writing, not traced for each reference. Some unmatched references may be human error. No pre-chatbot baseline rate appears on the pages opened. Covers four preprint and open-access repositories, not all journals. Not peer reviewed at this date; the later Nature version lowered the estimate. Maturity is in-use, the lower reading, for tools in wide public use.",
+  "in_detail": "The authors checked whether each reference string matched a real work in citation databases. They compared rates of unmatched references before and after AI chatbots became widely available, a before-and-after analysis of the record with no comparison group. Breakdowns by field, team size, career stage and signs of AI writing support the link to AI use.",
+  "sources": [
+    {
+      "title": "LLM hallucinations in the wild: Large-scale evidence from non-existent citations (arXiv 2605.07723)",
+      "url": "https://arxiv.org/abs/2605.07723",
+      "kind": "primary"
+    },
+    {
+      "title": "AI put 128,000 fake citations into 2025 research papers, study estimates (TNW)",
+      "url": "https://thenextweb.com/news/fake-ai-citations-research-papers-cornell-nature-study",
+      "kind": "independent"
+    }
+  ]
+}

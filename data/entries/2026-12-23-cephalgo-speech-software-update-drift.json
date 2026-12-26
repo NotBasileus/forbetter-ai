@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-23-cephalgo-speech-software-update-drift",
+  "date": "2026-12-23",
+  "added": "2026-12-26",
+  "title": "Speech AI less thrown by simulated software updates, but not in English: Cephalgo",
+  "project": "cephalgo-speech-biomarkers",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Group changes after an update 21-27% versus 32% for standard features",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Cephalgo, a speech-analysis company in Strasbourg, France, in a preprint by its own team.",
+  "in_short": "In simulation on recorded speech, a software update alone made speech tests show memory decline that was not there. Cephalgo's AI model was thrown less than standard measures in Spanish and Slovak but not English; recalibration removed most of the false decline.",
+  "impact": "From Cephalgo's release on its medRxiv preprint. In Spanish recordings from 161 people with Alzheimer's or mild cognitive impairment, one update moved 32% to another predicted group using handcrafted features. With Cephalgo's model, 21% to 27% moved. Agreement across versions was higher with the model in Spanish (0.66 vs 0.44) and Slovak (0.86 vs 0.67). In English it was level (0.79 vs 0.78). In simulated 52-week trials, recalibration removed 95% to 97% of the false trend.",
+  "caveats": "Simulation on three published speech datasets, with updates mimicked by noise-reduction methods; not tested in a real trial. The company's own preprint, not peer reviewed; the preprint would not open, so figures come from the release. First shown as a CTAD 2026 poster, 16 to 19 November, on no confirmed day. Dated by the release, so the result is earlier. Mixed: English agreement was level. Rated on the group-change figure, the lower reading.",
+  "in_detail": "The authors ran the same audio, with added noise, through three noise-reduction pipelines standing for a launch version and two updates. They compared handcrafted speech features with Cephalgo's trained multi-stream model on English and Slovak picture-description and Spanish read-speech data. Simulated 52-week trials tested whether a mid-trial update created false decline, and whether recalibration removed it. For single timing features, one update's false decline was 12% to 164% of the true decline.",
+  "sources": [
+    {
+      "title": "Simulated software updates can mimic cognitive change in Alzheimer's speech measures; Cephalgo's recalibration removed 95 to 97% of the false trend (Cephalgo press release, BioSpace)",
+      "url": "https://biospace.com/press-releases/simulated-software-updates-can-mimic-cognitive-change-in-alzheimers-speech-measures-cephalgos-recalibration-removed-95-to-97-of-the-false-trend-in-simulated-trials",
+      "kind": "primary"
+    }
+  ]
+}

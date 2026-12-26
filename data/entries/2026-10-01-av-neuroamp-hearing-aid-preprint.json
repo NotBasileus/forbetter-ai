@@ -1,0 +1,34 @@
+{
+  "id": "2026-10-01-av-neuroamp-hearing-aid-preprint",
+  "date": "2026-10-01",
+  "added": "2026-12-26",
+  "title": "AI hearing aid model using talker video helped speech in noise in lab tests: AV-NeuroAMP",
+  "project": "av-neuroamp",
+  "category": "accessibility",
+  "regions": [
+    "Taiwan"
+  ],
+  "org_types": [
+    "university",
+    "research institute",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Speech understood in noise about 1.6 to 2.3 times standard amplification",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "National Taiwan University, Academia Sinica, Taipei Veterans General Hospital, National Yang Ming Chiao Tung University and the University of California, Irvine.",
+  "in_short": "In lab listening tests, people with hearing loss understood more than twice as much speech in street noise as with standard hearing aid processing. The AI model cleans the sound using video of the speaker as well as audio. It does not yet run in real time.",
+  "impact": "On the authors' preprint, 12 hearing-aid users (20 ears) were tested on Mandarin speech. In street noise they correctly identified 0.606 of characters with AV-NeuroAMP, against 0.260 with conventional amplification. With a competing talker, the shares were 0.264 against 0.167. Quality ratings in street noise were 3.13 against 1.95 on a 0 to 5 scale. Clean speech showed no significant difference.",
+  "caveats": "The builders' own small listening tests: listeners heard processed recordings and did not see video. The model handles whole utterances and cannot yet run in a hearing aid. The baseline used a simpler linear fitting target than prescriptions used in practice. Dated only to October 2026 by its arXiv number; the exact day was not confirmed.",
+  "in_detail": "The end-to-end network takes noisy audio, video of the target talker and the listener's audiogram, and jointly does speech enhancement, personalized amplification and compression. On noisy English test speech its HASPI intelligibility score was 0.780 against 0.449 for conventional NAL-R/WDRC processing, and gains held on Mandarin data. Twenty-nine normal-hearing listeners with simulated loss showed gains with a competing talker.",
+  "sources": [
+    {
+      "title": "Audiovisual joint learning for end-to-end hearing aids (arXiv 2610.08579)",
+      "url": "https://arxiv.org/abs/2610.08579",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "id": "fudan-llm-patch-diffing",
+  "name": "Fudan University LLM-assisted patch diffing",
+  "description": "A research framework from Fudan University that uses a large language model to compare compiled software before and after a security fix and judge whether the fix is complete.",
+  "status": "active"
+}

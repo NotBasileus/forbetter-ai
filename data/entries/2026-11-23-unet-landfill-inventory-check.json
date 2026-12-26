@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-23-unet-landfill-inventory-check",
+  "date": "2026-11-23",
+  "added": "2026-12-26",
+  "title": "Satellite AI checks landfill sites in Europe's methane inventory: TNO and VU Amsterdam",
+  "project": "tno-landfill-unet-validation",
+  "category": "climate",
+  "regions": [
+    "Europe"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Confirmed 462 inventory landfills missing from the CORINE land cover map",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Vrije Universiteit Amsterdam, the Dutch research organization TNO and the SRON space research institute.",
+  "in_short": "On past satellite images, an AI model confirmed far more listed landfills in a European methane inventory than an existing land cover map did. It also flagged listed sites whose coordinates appear to be wrong.",
+  "impact": "On 873 landfill sites in TNO's GHGco inventory, the model scored 79% accuracy, 83% precision and 92% recall against site-by-site manual image checks. It confirmed 638 landfills, 462 of them missing from the CORINE 2018 land cover map. It found reported coordinates that did not match any landfill for at least 51 sites, about 6% of the data (EGUsphere preprint).",
+  "caveats": "The model's builders wrote the preprint, and TNO also builds the inventory checked; not yet peer reviewed. The authors call agreement (0.25) moderate. Of 130 false alarms, 80 were in France, linked to rounded coordinates and cropland. Twenty test sites lie near training sites. Corrections are proposed, not reported as made. Close call: rated a better check of inventory data, not a measured emissions cut, so moderate, not major.",
+  "in_detail": "The team trained a U-Net semantic segmentation model on Sentinel-2 multispectral imagery. It applied the model to landfill point sources in TNO-GHGco v5, which largely follow the EU industrial emissions register. Detections were judged against site-by-site visual checks, and compared with CORINE Land Cover 2018 dumpsites within 500 metres. The authors propose the method for correcting register coordinates and for targeting methane satellites and ground campaigns.",
+  "sources": [
+    {
+      "title": "U-Net semantic segmentation of Sentinel-2 imagery for landfill detection and European inventory validation (EGUsphere preprint)",
+      "url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-6367/egusphere-2026-6367.pdf",
+      "kind": "primary"
+    }
+  ]
+}

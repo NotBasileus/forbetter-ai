@@ -1,0 +1,37 @@
+{
+  "id": "2026-11-10-novaatom-lite-foldbench",
+  "date": "2026-11-10",
+  "added": "2026-12-26",
+  "title": "Model beat AlphaFold 3 on antibody binding in benchmark, firm says: NovaAtom-Lite",
+  "project": "geodesic-novaatom",
+  "category": "health",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "3.5 points over best rival, 31 over AlphaFold 3",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Geodesic Intelligence, a Chinese start-up founded by former ByteDance scientist Quanquan Gu, reported by 36Kr and the South China Morning Post.",
+  "in_short": "In benchmark tests, a Chinese start-up's AI model correctly predicted how antibodies latch onto targets more often than AlphaFold 3, the company says. It was only slightly ahead of Isomorphic Labs' model, and no outside group has checked the figures.",
+  "impact": "On 36Kr's report of the company's model card: NovaAtom-Lite correctly predicted 79.07% of 172 antibody-antigen interfaces on FoldBench. That is 31 percentage points more than AlphaFold 3 and 3.5 points more than Isomorphic Labs' IsoDDE. At a stricter accuracy threshold its success rate was 2.2 times AlphaFold 3's. On the least-similar protein-ligand cases of the Runs N' Poses test it scored 47.6% against 24% for AlphaFold 3.",
+  "caveats": "The company's own figures, relayed by news outlets; its model card would not open. Benchmark tests on known structures, not drug projects. Rated minor, not moderate: the lead over IsoDDE, the strongest rival named, is small, and no figures were given against other public tools. Whether outside users can run the model is not stated.",
+  "in_detail": "NovaAtom-Lite is a full-atom model predicting the 3D structures of complexes of proteins, antibodies and small molecules. 36Kr describes FoldBench as 1,522 complex structures released after model training cutoffs. A prediction succeeds when its DockQ interface score passes a set threshold. The company, about five months old, says a larger NovaAtom-Pro is coming.",
+  "sources": [
+    {
+      "title": "Gu Quanquan's team releases NovaAtom-Lite (36Kr, from Xinzhiyuan)",
+      "url": "https://eu.36kr.com/en/p/4071910518756224",
+      "kind": "independent"
+    },
+    {
+      "title": "Former ByteDance AI scientist touts drug-discovery model that tops world leaders (South China Morning Post)",
+      "url": "https://scmp.com/business/companies/article/3374201/former-bytedance-ai-scientist-touts-drug-discovery-model-tops-world-leaders",
+      "kind": "independent"
+    }
+  ]
+}

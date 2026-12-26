@@ -1,0 +1,42 @@
+{
+  "id": "2026-10-26-nisco-yuanye-steel-model",
+  "date": "2026-10-26",
+  "added": "2026-12-26",
+  "title": "AI models at a Chinese steelworks raised yields and cut gas use, firms say: NISCO YuanYe",
+  "project": "nisco-yuanye-steel-model",
+  "category": "energy",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Gas use about halved; efficiency gains under threefold, no periods",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Nanjing Iron & Steel (NISCO) with Huawei, which supplies the chips, servers and base models.",
+  "in_short": "A Chinese steelmaker uses a set of AI models to predict blast-furnace problems, set rolling forces and warn of sulfur emission risks. It and Huawei say this raised yields and cut natural gas use, but they do not say how or over what period they measured.",
+  "impact": "On the NISCO and Huawei press release: the rolling-force hit rate rose from 88% to 98%, and prime-grade molten iron yield rose over 10%. Natural gas co-firing fell nearly 50%, and downtime from emission exceedances fell over 25%. Inspection time per steel sample fell from 10 minutes to 3 to 5. A later Telecoms.com feature labelled a paid advertisement gives energy per ton of steel down 12%.",
+  "caveats": "All figures come from NISCO and its supplier Huawei, in a press release and sponsored or paid features. Only the hit rate and inspection time give starting values, and no periods or measurement methods are given, so method is not-stated. Company-wide savings and research-time figures are not tied to the AI alone. One company's plants. An earlier Huawei announcement may exist, so the result may be a few days earlier.",
+  "in_detail": "The YuanYe model combines over 300 AI models and 25 business agents with metallurgical process models and plant sensor data. It feeds a digital twin of operations and runs on Huawei Ascend chips and Pangu models. Uses include blast-furnace temperature prediction two hours ahead, rolling-force calculation at a heavy plate mill, metallographic inspection and sulfur-risk warnings an hour ahead.",
+  "sources": [
+    {
+      "title": "NISCO and Huawei scale industrial AI for predictive maintenance, quality control and energy efficiency (press release, Automation World)",
+      "url": "https://www.automationworld.com/analytics/press-release/55414505/nisco-and-huawei-scale-industrial-ai-for-predictive-maintenance-quality-control-and-energy-efficiency",
+      "kind": "primary"
+    },
+    {
+      "title": "From expertise to intelligence: NISCO deploys swarm-intelligence steel model at scale (Developing Telecoms, Huawei-sponsored)",
+      "url": "https://developingtelecoms.com/telecom-technology/enterprise-ecosystems/21037-from-expertise-to-intelligence-nisco-deploys-worlds-first-swarm-intelligence-steel-model-at-scale.html.md",
+      "kind": "primary"
+    },
+    {
+      "title": "AI takes on precision steelmaking at Chinese factory (Telecoms.com, labelled a paid advertisement)",
+      "url": "https://www.telecoms.com/automation/ai-takes-on-precision-steelmaking-at-chinese-factory",
+      "kind": "primary"
+    }
+  ]
+}

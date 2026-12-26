@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-23-llm-hallucinated-citations-nature",
+  "date": "2026-12-23",
+  "added": "2026-12-26",
+  "title": "Peer review confirms AI writing tools spread fake citations, at a lower count: Cornell",
+  "project": "llm-hallucinated-citations-study",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation; 2025 estimate lowered from 146,932 to 128,193",
+  "evidence": "peer-reviewed",
+  "method": "before-after",
+  "outcome": "setback",
+  "updates": "2026-05-08-llm-hallucinated-citations-preprint",
+  "who": "Cornell University researchers led by Yian Yin, with Zhenyue Zhao and Yihe Wang, funded by the National Science Foundation and NASA.",
+  "in_short": "Now published in Nature after peer review, the study confirms that references to nonexistent works spread through research papers after AI chatbots arrived. Its 2025 estimate is lower than the preprint's.",
+  "impact": "On Cornell's release for the Nature paper, the team audited 111 million citations in about 2.5 million papers from 2020 to 2025. It estimates 128,193 hallucinated citations in 2025, down from the preprint's 146,932 (TNW). Unmatched citations were rare and stable until late 2022, then rose, most steeply in mid-2024. In a small arXiv check, 57% of papers with an untraceable citation had a substantive mistake, against 36% of others (TNW).",
+  "caveats": "Observational: the estimate counts only the rise in unmatched citations above earlier levels, and some may be human error. No baseline rate appears on the pages opened. Many affected papers had one or two bad references. Covers arXiv, bioRxiv, SSRN and PubMed Central, not all journals. The small 57% against 36% check does not show AI caused the mistakes. The Nature paper did not open; figures are from Cornell's release and TNW.",
+  "in_detail": "Reference strings were cleaned and matched against citation databases, and those with no match were counted as unmatched. Hallucinations were estimated as the excess over the stable rate before late 2022, a before-and-after analysis with no comparison group. Hallucinated citations were more common in papers by early-career researchers. They tended to point to nonexistent researchers or to established, mostly male scholars.",
+  "sources": [
+    {
+      "title": "Large language model use distorts the scientific record with hallucinated citations (Cornell University, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1156524",
+      "kind": "primary"
+    },
+    {
+      "title": "AI put 128,000 fake citations into 2025 research papers, study estimates (TNW)",
+      "url": "https://thenextweb.com/news/fake-ai-citations-research-papers-cornell-nature-study",
+      "kind": "independent"
+    }
+  ]
+}

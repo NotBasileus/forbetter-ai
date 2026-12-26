@@ -1,0 +1,43 @@
+{
+  "id": "2026-11-14-ucdavis-voice-bci-singing-sfn",
+  "date": "2026-11-14",
+  "added": "2026-12-26",
+  "title": "Brain implant let a woman with ALS sing a scale in early, unpublished results: UC Davis",
+  "project": "ucdavis-braingate-als-speech-bci",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Size of intelligibility gain unclear between reports; one singing demonstration",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2024-08-14-ucdavis-als-speech-bci-nejm",
+  "who": "UC Davis neuroprosthetics researchers, presenting at the Society for Neuroscience meeting, as reported by The New York Times and Tech Times.",
+  "in_short": "A brain implant that turns attempted speech straight into a synthetic voice let a woman with ALS, a trained singer, sing a musical scale. Reworked software also made a man's synthetic speech easier to understand when replayed from past recordings, not yet in live conversation.",
+  "impact": "The New York Times (via The Star) and Tech Times reported results for the Society for Neuroscience meeting. A 58-year-old woman with ALS, a trained singer with 384 implanted electrodes, varied the synthetic voice's pitch and sang a scale. Refined decoding algorithms were rerun offline on data already recorded from a man with ALS. His synthesized words became easier to understand than in 2025, when listeners could transcribe only a bit more than half.",
+  "caveats": "Early results from the research team, in two people. The singing is preliminary and unpublished; the intelligibility gain is in an undated preprint, so it may be earlier. One report gives intelligibility of up to 94%, another a gain of up to 94%. The figure is left out and the result rated minor. The gain comes from reanalysing past recordings; live use is not yet tested. Rated early, the lower of early and tested.",
+  "in_detail": "The system decodes signals from implanted electrode arrays straight into a synthetic voice, not into text first. That lets it carry rhythm, timing and pitch. The team refined its decoding algorithms and reanalysed the dataset behind its 2025 Nature paper on Casey Harrell, who has 256 electrodes. A second participant, T21, attempted to sing so the decoder could follow her pitch.",
+  "sources": [
+    {
+      "title": "Neuroscience 2026 press release: brain-computer interfaces for expressive speech (Society for Neuroscience, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1149828",
+      "kind": "primary"
+    },
+    {
+      "title": "Brain implants give ALS patients the voice to speak and sing (The New York Times, via The Star)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/11/17/brain-implants-give-als-patients-the-voice-to-speak-and-sing",
+      "kind": "independent"
+    },
+    {
+      "title": "Brain-computer interfaces give people with ALS speech and pitch (Tech Times)",
+      "url": "https://www.techtimes.co.uk/brain-computer-interfaces-als-speech-pitch-1810137",
+      "kind": "independent"
+    }
+  ]
+}

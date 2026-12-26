@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-23-claude-crypto-notes-outside-review",
+  "date": "2026-12-23",
+  "added": "2026-12-26",
+  "title": "Review finds some of Claude's cryptography notes claim more than they prove: Anthropic",
+  "project": "anthropic-crypto-notes",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Outside review of unchecked notes; no count of flawed notes",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Anthropic, which posted the Claude-written notes on GitHub, and Symbolic Software, a Paris security firm that reviewed them; Bruce Schneier reposted the review on his blog.",
+  "in_short": "Anthropic posted 222 cryptography research notes written by its Claude AI, most with computer-checked proofs. An outside security firm found that some pure mathematics held up, but several notes claim more than their proofs show.",
+  "impact": "On TNW's report of Symbolic Software's review, the firm read all 222 notes. It listed 10 worst cases, where proofs cover less than titles claim. A constant-time proof for ML-KEM code omits chip features; the note's own tests show decrypted data leaking on Apple's M2. AI judges meant to rate anonymized designs recognized all 125 competition entries. The review text on Schneier's blog adds quantum password proofs that collapse after 80,700 logins. Some pure mathematics notes checked out.",
+  "caveats": "Neither the GitHub notes nor Symbolic Software's own post would open, so figures come from TNW and Schneier's blog. The review names worst cases and gives no count of sound or flawed notes. Anthropic called the notes rough working ideas with no warranty and gave no count of verified results. Rated mixed, not setback, because some notes held up. No response from Anthropic is reported.",
+  "in_detail": "The notes span pure mathematics and complexity theory, plus applied work on NIST standards and shipping Rust code; many carry \"proved in Lean\" badges. The review's main complaint is that proofs rest on definitions or assumptions narrower than the titles suggest. Examples include idealized hardware and impossibly large keys. It notes that a formal proof shows only that a conclusion follows from its own assumptions.",
+  "sources": [
+    {
+      "title": "Some of Claude's 222 cryptography notes overstate their claims, review says (TNW)",
+      "url": "https://thenextweb.com/news/claude-cryptography-notes-review-symbolic-software",
+      "kind": "independent"
+    },
+    {
+      "title": "Anthropic's 222 Cryptography Research Results (Schneier on Security)",
+      "url": "https://schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2025-12-05-kisan-e-mitra-93-lakh-queries",
+  "date": "2025-12-05",
+  "added": "2026-12-26",
+  "title": "AI chatbot answered over 93 lakh farmer queries in 11 languages: Kisan e-Mitra",
+  "project": "kisan-e-mitra",
+  "category": "public-services",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Query counts only; no benefit measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "India's Ministry of Agriculture and Farmers Welfare, in a Rajya Sabha reply and a backgrounder released by the Press Information Bureau.",
+  "in_short": "India's agriculture ministry runs an AI chatbot that answers farmers' questions about government support schemes by voice, in regional languages. The government says it has answered millions of questions; whether the answers helped farmers has not been measured.",
+  "impact": "Per the ministry's December 5, 2025 Rajya Sabha reply, Kisan e-Mitra supports 11 regional languages and handles over 8,000 farmer queries a day. It has answered more than 93 lakh queries (a lakh is 100,000). The February 14, 2026 backgrounder gives the same figures as of December 2025.",
+  "caveats": "Government figures on use only: no measure of answer accuracy, farmers' satisfaction, or whether answers helped them claim support. Query counts are not counts of farmers. Dated by the earliest release found with these figures; they may have been public earlier.",
+  "in_detail": "Launched in 2023, the voice-enabled chatbot answers questions on central schemes. They include PM Kisan Samman Nidhi income support, the Kisan Credit Card and the Pradhan Mantri Fasal Bima Yojana crop insurance. The figures are cumulative usage counts reported to Parliament; no comparison or outcome is given.",
+  "sources": [
+    {
+      "title": "AI-Based Weather Forecasting Initiatives for Farmers, Rajya Sabha reply (Press Information Bureau)",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2199569",
+      "kind": "primary"
+    },
+    {
+      "title": "Artificial Intelligence transforming Indian agriculture (Press Information Bureau backgrounder)",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/feb/doc2026214789901.pdf",
+      "kind": "primary"
+    }
+  ]
+}

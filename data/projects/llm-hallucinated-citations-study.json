@@ -1,0 +1,6 @@
+{
+  "id": "llm-hallucinated-citations-study",
+  "name": "Hallucinated citations audit (Cornell study)",
+  "description": "A study that checked over 100 million references in research papers for citations to works that do not exist, a sign of unchecked use of AI writing tools.",
+  "status": "active"
+}

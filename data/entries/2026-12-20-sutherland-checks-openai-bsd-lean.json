@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-20-sutherland-checks-openai-bsd-lean",
+  "date": "2026-12-20",
+  "added": "2026-12-26",
+  "title": "Outside checks pass OpenAI's Birch and Swinnerton-Dyer Lean proofs: MIT's Sutherland",
+  "project": "openai-math-release",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Outside formal check; statement match open, so not a full check",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-12-19-openai-bsd-rank-conjecture-claim",
+  "who": "MIT mathematician Andrew Sutherland, checking the Lean code OpenAI posted.",
+  "in_short": "An outside mathematician reran the computer-checkable code behind OpenAI's claimed proof of part of the Birch and Swinnerton-Dyer conjecture, and every check passed. No one outside OpenAI has yet confirmed the checked statements say exactly what the famous problem asks.",
+  "impact": "On Latin Times' account of Sutherland's MIT check page, six challenge statements each went through eight checks on December 20, 2026. All 48 passed. The checks were the challenge export, Lean's statement comparator, two independent comparison tools and four further Lean kernels. ForkLog reported on December 20 that all 40 checks of five results had passed; the sixth statement was added separately.",
+  "caveats": "The checks show the code proves the challenge statements; no outside source says those statements match the Clay Institute's description. Only the weak form was checked; the leading-coefficient formula remains unproved over the rationals. No full human review of the roughly 900-page manuscript was reported. Rated a status change, not a full outside check (lower reading). Dated from ForkLog's December 20 report; Sutherland's page did not open.",
+  "in_detail": "Each challenge ran on a fresh cloud machine, with the network cut after downloading files and Mathlib built from source without a cache. The six statements cover the weak conjecture over the rationals, finiteness results for Tate-Shafarevich groups and the full formula over global function fields. They also cover the Tate conjecture for divisors in dimension at most two over finite fields and a Riemann hypothesis for elliptic-curve L-functions. About 62,430 imported declarations are used by no checked theorem, so only source-level tests cover them.",
+  "sources": [
+    {
+      "title": "OpenAI's BSD proof passes 48 software checks (Latin Times)",
+      "url": "https://www.latintimes.com/openai-bsd-proof-48-software-checks-603201",
+      "kind": "independent"
+    },
+    {
+      "title": "OpenAI claims proof of rank part of Millennium Problem (ForkLog)",
+      "url": "https://forklog.com/en/openai-claims-proof-of-rank-part-of-millennium-problem/",
+      "kind": "independent"
+    },
+    {
+      "title": "Mathematicians press OpenAI to present its claimed Millennium Prize proof (Crypto Briefing)",
+      "url": "https://cryptobriefing.com/mathematicians-press-openai-millennium-prize-proof/",
+      "kind": "independent"
+    }
+  ]
+}

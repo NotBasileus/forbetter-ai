@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-19-human-first-ai-scaffolding-trial",
+  "date": "2026-11-19",
+  "added": "2026-12-26",
+  "title": "AI that prompted reasoning first lifted medical students' unaided diagnoses: Fan et al.",
+  "project": "human-first-ai-scaffolding",
+  "category": "education",
+  "regions": [
+    "Not stated"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Unaided accuracy 24.5% against 9.0% with no help, under three times",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Researchers led by Yizhou Fan, with Dragan Gasevic as corresponding author.",
+  "in_short": "In a medical student trial on virtual patients, those whose AI first asked them to reason diagnosed better once the AI was removed. They beat both students with no help and those given an answer-giving AI from the start.",
+  "impact": "On the preprint's abstract: 496 medical students were randomized to six conditions and 389 were analysed. After all AI support was withdrawn, groups that began with AI reasoning prompts diagnosed 24.5% to 24.7% correctly, against 9.0% for unsupported students. Students given the assistant from the outset scored 14.4%.",
+  "caveats": "A preprint, not peer reviewed, by the team that designed the AI support; the page does not say where the trial ran. Only 389 of 496 randomized students were analysed, and the cases were virtual patients. The abstract does not say which arms make up each figure, or whether students given the assistant from the start beat unsupported students. Every reported comparison favoured starting with reasoning prompts, so it is rated an advance.",
+  "in_detail": "A longitudinal randomized trial with an AI-free baseline, two intervention phases and a final test without AI, using virtual standardized patients. The six arms used no AI, an answer-giving assistant, AI scaffolding that prompted students to evaluate their own reasoning, or both, one after the other or together. During the intervention phase, scaffold-first students scored 75.2% against 66.0% for assistant-first; frontier language models scored 8.6% on the final cases.",
+  "sources": [
+    {
+      "title": "Human-first learning: scaffolding reasoning before AI assistance improves diagnostic accuracy (Research Square preprint)",
+      "url": "https://www.researchsquare.com/article/rs-11417031/v1",
+      "kind": "primary"
+    }
+  ]
+}

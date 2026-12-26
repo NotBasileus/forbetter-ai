@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-22-philadelphia-green-light-21-intersections",
+  "date": "2026-12-22",
+  "added": "2026-12-26",
+  "title": "Philadelphia retimes 21 traffic signals with AI suggestions: Google Project Green Light",
+  "project": "google-green-light",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "23% fewer stops, Google says; baseline and method not stated",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "updates": "2026-12-17-seattle-green-light-44-intersections",
+  "who": "Philadelphia's traffic engineers and Google Research, as reported by Axios Philadelphia.",
+  "in_short": "Philadelphia has joined the cities using Google's AI suggestions to retime traffic lights at busy intersections. Google says drivers there now stop nearly a quarter less often.",
+  "impact": "Google says drivers stop 23% less often at 21 Philadelphia intersections where city engineers adopted its suggestions. It estimates the changes have cut 175,000 hours a year from time spent in traffic. It also gives 93,000 gallons of fuel saved, without saying whether that was measured or estimated (company figures, reported by Axios).",
+  "caveats": "All figures come from Google; Axios reports no city data and no outside check. The article does not say whether the 23% was measured or modelled, over what period, or against what baseline. The hours figure is an estimate and the fuel figure has no stated basis; neither is rated. City engineers choose which suggestions to adopt, so the result reflects their work as well.",
+  "in_detail": "Green Light analyses about six weeks of aggregated Google Maps traffic trends at an intersection and suggests timing changes. Philadelphia's engineers made small adjustments, such as a few more seconds of green in one direction or better coordination between nearby signals. Named sites include MLK Jr. and Montgomery Drives in Fairmount Park, East Girard Avenue in Fishtown, and Algon Avenue at Levick Street. The city joined within the past year; more than 100 cities worldwide use the free service, Axios says.",
+  "sources": [
+    {
+      "title": "Exclusive: AI helps reduce traffic in Philly (Axios Philadelphia)",
+      "url": "https://www.axios.com/local/philadelphia/2026/12/22/google-artificial-intelligence-intersections-mlk-drive-fishtown-project-green-light",
+      "kind": "independent"
+    }
+  ]
+}

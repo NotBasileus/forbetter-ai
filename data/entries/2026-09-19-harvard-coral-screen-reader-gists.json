@@ -1,0 +1,32 @@
+{
+  "id": "2026-09-19-harvard-coral-screen-reader-gists",
+  "date": "2026-09-19",
+  "added": "2026-12-26",
+  "title": "AI page-change summaries helped blind users follow shopping sites in small study: Coral",
+  "project": "harvard-coral-screen-reader-gists",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Self-ratings rose; main gain is less re-checking effort",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at Harvard University's School of Engineering and Applied Sciences.",
+  "in_short": "Screen reader users often miss what changes on a web page after they click. A tool sums up each change in one spoken sentence. In a small study on test shopping sites, blind users said it helped them follow pages without re-checking.",
+  "impact": "In a within-subject study, 8 blind or low vision screen reader users did four shopping tasks with their usual screen reader and with Coral. On five-point ratings, understanding changes without re-exploring rose by a mean of 1.375 points (p = 0.0156). Ratings of the page's structure rose from 4.25 to 4.75 and of its visual layout from 3.25 to 3.88. Coral's usability score averaged 91.25 out of 100 (arXiv preprint).",
+  "caveats": "The builders' own preprint, with eight participants on two near-identical mock sites. The baseline always came first, so learning may explain part of the gain; the authors call the statistics exploratory. No task times or errors were measured. The main claimed gain is less effort re-checking pages, an efficiency gain under three times, so it is rated minor. Gists sometimes left out needed details, repeated known ones or came slowly.",
+  "in_detail": "Coral is a browser extension that watches page changes and recent keystrokes. It combines structural, semantic and visual context with the user's recent actions and earlier pages, then decides whether a change is worth reporting. If so, Gemini 3 Flash writes a one-sentence gist read out by the screen reader. Design goals came from interviews with 11 blind or low vision users. Site assignment was counterbalanced across the baseline and Coral conditions.",
+  "sources": [
+    {
+      "title": "Coral: contextual gists for blind and low vision screen reader users' understanding of dynamic interfaces (arXiv 2609.22799)",
+      "url": "https://arxiv.org/abs/2609.22799",
+      "kind": "primary"
+    }
+  ]
+}

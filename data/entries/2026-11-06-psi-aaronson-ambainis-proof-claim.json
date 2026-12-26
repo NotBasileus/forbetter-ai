@@ -1,0 +1,37 @@
+{
+  "id": "2026-11-06-psi-aaronson-ambainis-proof-claim",
+  "date": "2026-11-06",
+  "added": "2026-12-26",
+  "title": "AI research system finds claimed proof of a 2008 quantum computing conjecture: PSI",
+  "project": "psi-aaronson-ambainis-proof",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Claimed proof of a problem open since 2008; not yet reviewed",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "David Turturean of Physical Superintelligence (PSI), using a research system built on a non-public Anthropic model.",
+  "in_short": "An AI system using an unreleased Anthropic model produced a claimed proof of a 2008 conjecture about when quantum computers can beat ordinary ones. The main theorem passed a computer proof check, but no outside expert or journal had confirmed it.",
+  "impact": "The preprint was first posted on GitHub and reported by The Quantum Insider on November 6, 2026. By its account, the system found the complete proof on the third day of a run. The claimed proof shows that every bounded low-degree polynomial on the discrete cube has an input variable with a guaranteed minimum influence, as conjectured. The main theorem and its corollary were formalized in Lean and passed its kernel.",
+  "caveats": "The author scoped the problem and ran the system; another AI model drafted the paper, which the author reviewed, edited and takes responsibility for. No journal has reviewed it. The result limits how many input reads quantum algorithms save on most inputs, not total computing time.",
+  "in_detail": "Several model instances searched prior research, proposed and tested ideas, and drafted the paper. The theorem gives a lower bound on the largest variable influence in terms of the function's variance and degree. Without special structure such as a promise on the inputs, it implies that classical algorithms can match quantum query algorithms on most inputs. They need only polynomially more queries.",
+  "sources": [
+    {
+      "title": "A proof of the Aaronson-Ambainis conjecture (David Turturean, arXiv 2611.09773)",
+      "url": "https://arxiv.org/abs/2611.09773",
+      "kind": "primary"
+    },
+    {
+      "title": "AI-assisted proof settles longstanding question about quantum speedups (The Quantum Insider)",
+      "url": "https://thequantuminsider.com/2026/11/06/ai-assisted-proof-settles-longstanding-question-about-quantum-speedups/",
+      "kind": "independent"
+    }
+  ]
+}

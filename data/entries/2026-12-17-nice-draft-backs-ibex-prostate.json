@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-17-nice-draft-backs-ibex-prostate",
+  "date": "2026-12-17",
+  "added": "2026-12-26",
+  "title": "NICE draft backs routine NHS use of AI for prostate biopsy review: Ibex Prostate",
+  "project": "ibex-prostate",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Detection up from 91% to 94% in 772 biopsy cases",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Ibex Medical Analytics and NICE, England's health technology adviser.",
+  "in_short": "In draft guidance, England's health technology adviser said NHS labs using digital slides can use Ibex's AI routinely when checking prostate biopsies. Its review found the tool helped detect slightly more cancers.",
+  "impact": "Figures are from NICE's draft guidance of December 17, 2026, as reported by pharmaphorum and the Science Media Centre. In a study of 772 biopsy cases, cancer detection improved from 91% to 94% with Ibex Prostate.",
+  "caveats": "This is a draft: consultation runs to 21 January and final guidance is expected in April. The reports do not describe the study's design or who ran it. A biostatistician commenting on it said the published detail is thin, and one unnamed study is at high risk of bias. No figures on time saved were reported, and a radiologist said more cost-benefit evidence is needed. NICE's draft guidance page could not be opened.",
+  "in_detail": "NICE assessed AI tools that flag suspicious areas on digitized core needle biopsy slides for pathologist review, against pathologist review without AI. It recommended Ibex Prostate and Paige Prostate Suite for routine use in services that adopt digital pathology, and five other tools for research only. Ibex also grades tumours and measures tissue and tumour length.",
+  "sources": [
+    {
+      "title": "Artificial intelligence technologies to assist histopathology for prostate cancer: draft scope (NICE)",
+      "url": "https://www.nice.org.uk/guidance/gid-ta11958/documents/consultation-document",
+      "kind": "primary"
+    },
+    {
+      "title": "NICE backs two AIs to guide prostate cancer diagnosis (pharmaphorum)",
+      "url": "https://pharmaphorum.com/news/nice-backs-two-ais-guide-prostate-cancer-diagnosis",
+      "kind": "independent"
+    },
+    {
+      "title": "Expert reaction to Ibex Prostate and Paige Prostate Suite in draft NICE guidance (Science Media Centre)",
+      "url": "https://sciencemediacentre.org/expert-reaction-to-two-ai-technologies-ibex-prostate-and-paige-prostate-suite-being-recommended-to-review-biopsies-for-suspected-prostate-cancer-in-draft-nice-guidance/",
+      "kind": "independent"
+    }
+  ]
+}

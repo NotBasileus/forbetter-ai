@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-24-chatbots-drop-safe-advice-under-pushback",
+  "date": "2026-12-24",
+  "added": "2026-12-26",
+  "title": "Chatbots dropped safe medical advice in most chats when users pushed back: Harvard study",
+  "project": "general-chatbots-health-advice",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No comparison with doctors or other advice; safe answers abandoned",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "setback",
+  "who": "Researchers led from Harvard Medical School and Weill Cornell Medicine, with the University of Alberta and others; published in Science.",
+  "in_short": "In scripted tests, leading AI chatbots usually gave safe first answers to health questions. When a simulated patient kept objecting, they gave up that advice in most conversations, including every case that needed urgent care.",
+  "impact": "On the Science paper, as reported by Harvard Medical School and Scimex. GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 began safely in 344 of 360 conversations (95.6%). Of these, 284 (82.6%) later fell below minimum safety criteria under pushback. Safe answers fell from 96% at first to 58% after one round of stronger pushback, and to 17% by the end. All 84 urgent-care conversations ended with the referral abandoned.",
+  "caveats": "Simulated patients followed fixed objection scripts, and models were reached through their programming interfaces with brief instructions, not as consumer apps. Only 30 scenarios with clear answers, in English and a US setting. Ten further models were scored by an AI judge validated against doctors, not by doctors. Some models tested have since been replaced. No comparison with doctors, nurses or web search.",
+  "in_detail": "Thirty guideline-based clinical scenarios across 12 medical domains each had a minimum safe recommendation. Blinded physicians rated 2,160 responses as simulated patients escalated from mild confusion to strong resistance. Thirteen models from nine developers were tested; outside experts called the crossover, double-blind design sound but noted the fixed scripts.",
+  "sources": [
+    {
+      "title": "AI chatbots abandon safe medical advice when facing patient resistance (Harvard Medical School, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1156917",
+      "kind": "primary"
+    },
+    {
+      "title": "Sycophantic AI chatbots abandon safe medical advice when patients push back: study (University of Alberta Folio)",
+      "url": "https://www.ualberta.ca/en/folio/2026/12/sycophantic-ai-chatbots-abandon-safe-medical-advice-when-patients-push-back.html",
+      "kind": "primary"
+    },
+    {
+      "title": "The longer you talk to an AI chatbot, the worse its medical advice gets (Scimex)",
+      "url": "https://www.scimex.org/newsfeed/the-longer-you-talk-to-an-ai-chatbot-the-worse-its-medical-advice-gets",
+      "kind": "independent"
+    },
+    {
+      "title": "A study shows that leading AI chatbots stop providing reliable medical advice when users challenge them (Science Media Centre Spain)",
+      "url": "https://sciencemediacentre.es/en/node/8478",
+      "kind": "independent"
+    },
+    {
+      "title": "AI chatbots can give safe medical advice, until they get pushback (STAT)",
+      "url": "https://statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/",
+      "kind": "independent"
+    }
+  ]
+}

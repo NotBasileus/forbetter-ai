@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-10-aaronson-ambainis-outside-writeups",
+  "date": "2026-11-10",
+  "added": "2026-12-26",
+  "title": "Outside teams rework AI-found Aaronson-Ambainis proof within days: Stanford, Stony Brook",
+  "project": "psi-aaronson-ambainis-proof",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Outside rework of a claimed proof; neither states a full check",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-11-06-psi-aaronson-ambainis-proof-claim",
+  "who": "MIT's Guy Blanc with Stanford's Jordan Docter, Carmen Strassle and Li-Yang Tan; and Stony Brook's Thomas Huffstutler, David Miloschewsky and Supartha Podder.",
+  "in_short": "Within days, two outside groups posted papers building on the AI-found claimed proof of the Aaronson-Ambainis conjecture: a step-by-step account and a shorter proof. Neither says it checked the original proof in full, and neither has been peer reviewed.",
+  "impact": "Both arXiv papers are dated November 10, 2026. The MIT and Stanford exposition rebuilds the proof around four main steps, with weaker exponents than the original. The Stony Brook paper proves the conjecture with its authors' own earlier framework. It uses only a special case of one inequality from the original, which it re-proves.",
+  "caveats": "Neither paper says outright that the original proof was checked in full. It is rated as a follow-up, not the outside check that would rate major (lower reading). Neither is peer reviewed, and the exposition is not meant for journal publication. The Stony Brook authors had explored the approach with ChatGPT for four months before. The write-ups may have appeared a day or two earlier.",
+  "in_detail": "The exposition's authors say they worked to understand the proof found by PSI's system and then wrote it up. The Stony Brook paper bounds how many queries a deterministic algorithm needs, relative to a quantum one, to be right on most inputs. An appendix derives the stronger influence form of the conjecture.",
+  "sources": [
+    {
+      "title": "Proof of the Aaronson-Ambainis conjecture: an exposition (Blanc, Docter, Strassle, Tan; arXiv 2611.11626)",
+      "url": "https://arxiv.org/abs/2611.11626",
+      "kind": "independent"
+    },
+    {
+      "title": "A short proof of the Aaronson-Ambainis conjecture via the completion framework (Huffstutler, Miloschewsky, Podder; arXiv 2611.12795)",
+      "url": "https://arxiv.org/abs/2611.12795",
+      "kind": "independent"
+    }
+  ]
+}

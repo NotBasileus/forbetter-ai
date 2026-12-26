@@ -1,0 +1,32 @@
+{
+  "id": "2026-09-28-dane-county-ava-non-emergency-calls",
+  "date": "2026-09-28",
+  "added": "2026-12-26",
+  "title": "AI assistant handled over 24,000 non-emergency calls in its first month: Dane County",
+  "project": "dane-county-ava",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Call count only; no comparison with the old phone menu",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Dane County Public Safety Communications in Wisconsin, as reported by Spectrum News 1.",
+  "in_short": "An AI voice assistant now answers Dane County's non-emergency line in Wisconsin, replacing a phone menu and passing likely emergencies to human dispatchers. This is a count of calls; how many were settled without staff, or how waits changed, was not reported.",
+  "impact": "Per Spectrum News 1, county officials said the assistant, AVA, had handled more than 24,000 non-emergency calls in roughly its first month. No share of calls resolved without staff, transfers or waiting times are given.",
+  "caveats": "A count of use from county officials. There is no comparison with the phone menu it replaced, and no figures on calls resolved, transfers or errors. It launched about a month before the report, and officials said the trial runs for 11 more months. The vendor is not named.",
+  "in_detail": "The county put the assistant on its non-emergency line in place of a numbered phone tree. It is trained to spot emergency keywords and warning signs and route those calls to human dispatchers, and callers can ask for a person. Staff take turns monitoring its calls.",
+  "sources": [
+    {
+      "title": "Dane County's AI assistant handles more than 24,000 non-emergency calls (Spectrum News 1)",
+      "url": "https://spectrumnews1.com/wi/green-bay/news/2026/09/28/dane-county-public-safety-ai-non-emergency-calls",
+      "kind": "independent"
+    }
+  ]
+}

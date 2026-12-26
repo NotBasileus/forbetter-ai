@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-16-meta-ai-patches-exposure-time",
+  "date": "2026-11-16",
+  "added": "2026-12-26",
+  "title": "AI wrote fixes for 40% of critical flaws, but exposure time did not fall: Meta",
+  "project": "meta-ai-vulnerability-patching",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Counts of AI-written fixes; exposure time unchanged, no figures given",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "mixed",
+  "who": "Meta, as described by David Molnar in a talk at the [un]prompted AI security conference in San Francisco; reported by CSO Online.",
+  "in_short": "Meta now has AI write fixes for a large share of its most serious security flaws, and many go out unchanged. But the time its systems stay exposed has not fallen, as people still review the fixes while new code keeps growing fast.",
+  "impact": "By July, Meta was using AI to write fixes for 40% of its critical vulnerabilities. Almost half of those patches went into production without changes. Exposure time did not go down. Meanwhile, new code grew more than 100% a year, with over 80% of it attributed to AI coding agents (Molnar's talk, via CSO Online).",
+  "caveats": "Meta's own account in a conference talk, repeated by one news report; no talk video, slides or Meta post was found, and no exposure-time figures were given. The talk date is not given, so the result may be earlier than the article. Molnar puts the flat exposure time down to human review of AI patches; how much faster code growth offset any gain is not measured.",
+  "in_detail": "Molnar described AI-proposed patches as still needing human review, which became the bottleneck as the volume of code rose. His team is automating more of that review, moving from people approving each change to people overseeing the process. Rated mixed: the AI did write and land many fixes, but the security outcome the fixes aim at did not improve.",
+  "sources": [
+    {
+      "title": "AI-written patches are becoming attack maps for hackers (CSO Online)",
+      "url": "https://www.csoonline.com/article/4248687/ai-written-patches-are-becoming-attack-maps-for-hackers.html",
+      "kind": "independent"
+    }
+  ]
+}

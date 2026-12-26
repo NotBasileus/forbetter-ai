@@ -1,0 +1,34 @@
+{
+  "id": "2025-04-18-mofgen-agentic-ai-mofs-preprint",
+  "date": "2025-04-18",
+  "added": "2026-12-26",
+  "title": "AI agent system designed new porous crystals, five made in the lab: MOFGen",
+  "project": "mofgen",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "research institute",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Five materials made; no comparison with human-designed candidates",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "UC Berkeley, Lawrence Berkeley National Laboratory and Google DeepMind, including Omar Yaghi's group.",
+  "in_short": "AI programs designed new porous crystals, a kind studied for capturing carbon dioxide and water from air, and chemists made five in the lab. How well they do those jobs was not tested.",
+  "impact": "On the arXiv preprint of April 18, 2025: the system generated 259,559 candidate structures. It narrowed about 180,000 new organic building blocks to 349 high-confidence ones. Five frameworks were made. X-ray diffraction indicated each formed, but one could not be matched to a simulated structure and another's symmetry was distorted from the design.",
+  "caveats": "A preprint by the team that built the system. No property such as carbon dioxide or water uptake was measured for the materials made. There is no comparison with how often human-designed candidates can be made. The authors say all matched their predictions, which their own result for one material does not fully support.",
+  "in_detail": "MOFGen chains a language model that proposes compositions with a diffusion model that generates crystal structures. Quantum-chemistry agents filter the structures, and other agents judge whether the organic linkers can be synthesized. A final database held 3,000 structures refined with density functional theory.",
+  "sources": [
+    {
+      "title": "System of Agentic AI for the Discovery of Metal-Organic Frameworks (arXiv 2504.14110)",
+      "url": "https://arxiv.org/abs/2504.14110",
+      "kind": "primary"
+    }
+  ]
+}

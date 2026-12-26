@@ -1,0 +1,32 @@
+{
+  "id": "2026-09-01-teacher-configured-chatbots-fidelity",
+  "date": "2026-09-01",
+  "added": "2026-12-26",
+  "title": "Chatbots set up by teachers often missed their intended teaching purpose: NC State study",
+  "project": "teacher-configured-chatbots-ncsu",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Pass rates only, with no comparison or student outcomes",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "North Carolina State University with the University of Virginia, Georgia Tech and Kennesaw State University.",
+  "in_short": "When middle school teachers set up AI chatbots in training workshops, the bots mostly answered in the tone and manner teachers asked for. They followed the teachers' rules and teaching purpose much less reliably.",
+  "impact": "On the arXiv abstract, 27 middle school teachers configured chatbots in professional development workshops. Of the bots, 88.9% passed checks against the teacher's setting for responsiveness and 81.5% for persona. For rules, 70.4% passed, and for purpose 59.3%.",
+  "caveats": "A small study by the researchers who built the chatbot authoring tool, with no comparison group and no student outcomes. Pass rates are per bot, from teachers' own test chats, scored by an AI judge with researchers checking a 20% sample. Dated only to September 2026 by its arXiv number; the exact day was not confirmed.",
+  "in_detail": "The team combined focus-group interviews with configuration and interaction logs from teachers testing their own bots. Fidelity was scored on four settings teachers could control, with average scores from 3.00 to 3.67 out of 4. The authors conclude that configuration controls alone do not ensure a chatbot teaches as intended.",
+  "sources": [
+    {
+      "title": "Will it teach as intended? How teachers configure educational AI chatbots (arXiv 2609.29993)",
+      "url": "https://arxiv.org/abs/2609.29993",
+      "kind": "primary"
+    }
+  ]
+}

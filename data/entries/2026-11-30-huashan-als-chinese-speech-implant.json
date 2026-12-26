@@ -1,0 +1,39 @@
+{
+  "id": "2026-11-30-huashan-als-chinese-speech-implant",
+  "date": "2026-11-30",
+  "added": "2026-12-26",
+  "title": "Brain implant let a woman with ALS speak Chinese at twice usual aids' speed: Huashan",
+  "project": "huashan-chinese-speech-bci",
+  "category": "accessibility",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "hospital",
+    "research institute",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "About 80 characters a minute against under 40 with typical aids",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Huashan Hospital of Fudan University, the Chinese Academy of Sciences' Center for Excellence in Brain Science and Intelligence Technology, and ShanghaiTech University.",
+  "in_short": "In a first trial, a woman with ALS who could barely be understood had a wireless implant placed in her brain. Software turned her attempts to speak into Chinese text and her own rebuilt voice, about twice as fast as eye-tracking or cap-based aids.",
+  "impact": "The team reports over 95% accuracy at about 80 characters a minute when she attempted speech. In silent mode it reports over 90% at about 110 characters a minute. It says eye-tracking or scalp EEG devices generally manage under 40 characters a minute. Before the implant, her husband understood about 20% of her speech (DigitalToday, citing SCMP).",
+  "caveats": "One participant, reported by the team at a Shanghai press conference whose date is not given, so the result may be earlier. No paper or team release was found; figures come from DigitalToday, which cites SCMP. The comparison is with typical aids, not her own device, so rated moderate. Reports differ on whether the faster mode was mouthed or imagined. Long-term safety and repeatability are not yet shown.",
+  "in_detail": "The team implanted 512-channel ultra-flexible electrodes in September, 256 channels in each of two brain regions, one for articulation and one for tone. A decoding algorithm built for Chinese and an AI language model combine the two signals into sentences. These are shown on screen and spoken in a voice rebuilt from her pre-illness recordings. Coverage calls it China's first clinical trial of a wireless invasive Chinese-language brain-computer interface.",
+  "sources": [
+    {
+      "title": "China researchers develop BCI that reads Chinese tones; real-time communication test succeeds (DigitalToday)",
+      "url": "https://www.digitaltoday.co.kr/en/view/133137/china-researchers-develop-bci-that-reads-chinese-tones-real-time-communication-test-succeeds",
+      "kind": "independent"
+    },
+    {
+      "title": "Chinese-language brain-computer interface helps ALS patient speak in real time (South China Morning Post)",
+      "url": "https://scmp.com/business/article/3376249/chinese-language-brain-computer-interface-helps-als-patient-speak-real-time",
+      "kind": "independent"
+    }
+  ]
+}

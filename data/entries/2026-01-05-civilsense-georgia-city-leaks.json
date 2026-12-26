@@ -1,6 +1,6 @@
 {
-  "id": "2026-01-27-civilsense-georgia-city-leaks",
-  "date": "2026-01-27",
+  "id": "2026-01-05-civilsense-georgia-city-leaks",
+  "date": "2026-01-05",
   "added": "2026-12-21",
   "title": "AI acoustic sensors find 19 hidden leaks in a Georgia city's water pipes: CivilSense",
   "project": "civilsense-georgia-utility",
@@ -21,7 +21,7 @@
   "who": "Oldcastle Infrastructure's CivilSense, with AI from FIDO Tech, for the water utility of an unnamed Georgia city.",
   "in_short": "A water utility in Georgia used AI-analysed sound sensors to search a downtown section of its pipes. The survey found 19 leaks that no one knew about.",
   "impact": "On a 20-mile downtown section of a network of over 1,300 miles, 202 acoustic sensors and 650 investigation sessions gave 52 AI-flagged possible leak sites, of which 19 were previously unknown leaks. The largest lost about 10 gallons a minute. Together they were estimated, not measured, at 93.7 gallons a minute, about 49.2 million gallons a year. A 2023 audit put water loss at up to 27% (vendor case study).",
-  "caveats": "A vendor case study; the city is not named and no survey dates are given. Water loss is an estimate, and no figure after repairs was given, so the saving is unmeasured. The page gives two different figures for the yearly revenue loss. The parent company carries the same story without a date.",
+  "caveats": "A vendor case study; the city is not named and no survey dates are given. Water loss is an estimate, and no figure after repairs was given, so the saving is unmeasured. The page gives two different figures for the yearly revenue loss. The parent company carries the same story without a date. An Oldcastle version dated January 5, 2026 reports the same leaks and volumes but gives the network as over 1,000 miles and water loss as up to 25%.",
   "in_detail": "Sensors placed along a high-priority downtown section recorded pipe sounds, which the AI compared with a library of more than 2.3 million acoustic signatures to flag likely leak sites. Of the 52 flagged sites, 19 were confirmed as leaks and marked for repair. Only the real-time detection part of the service was used, not its pipe risk scoring.",
   "sources": [
     {
@@ -33,6 +33,17 @@
       "title": "Georgia City uses AI tech to target water line repairs (CRH)",
       "url": "https://www.crh.com/?p=57686",
       "kind": "primary"
+    },
+    {
+      "title": "Georgia city uses new AI tech to target water line repairs, January 5, 2026 version (Oldcastle Infrastructure)",
+      "url": "https://oldcastleinfrastructure.com/?p=385471",
+      "kind": "primary"
+    }
+  ],
+  "corrections": [
+    {
+      "date": "2026-12-26",
+      "note": "Date moved from 2026-01-27 to 2026-01-05, and the id from 2026-01-27-civilsense-georgia-city-leaks: Oldcastle published the same case study, with the same leak figures, on January 5, 2026, now cited. Ratings unchanged."
     }
   ]
 }

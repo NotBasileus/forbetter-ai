@@ -1,0 +1,34 @@
+{
+  "id": "2026-10-30-pass-codex-constructive-matrix-proof",
+  "date": "2026-10-30",
+  "added": "2026-12-26",
+  "title": "Codex-aided proof gives an explicit 9/4 matrix multiplication method: Rafael Pass",
+  "project": "pass-codex-matrix-multiplication",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "New route to a bound already on the site; unchecked",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Rafael Pass (Pearl Research, Cornell Tech, Technion and Tel Aviv University), using OpenAI's Codex, with feedback from Claude.",
+  "in_short": "A researcher used an AI coding assistant to write a new proof of OpenAI's recent record for multiplying very large grids of numbers. Unlike OpenAI's, it spells out an actual method, though only on paper, and no one else has checked it yet.",
+  "impact": "The preprint gives an explicit identity with rational coefficients and a recursive method for integer matrices. It uses O(n^(9/4+γ)) operations for every γ > 0, so the exponent is at most 9/4. A tool called Aristotle generated about 3,600 lines of Lean proof code for it, against about 20,700 lines in OpenAI's own formalization (arXiv preprint).",
+  "caveats": "The author's own preprint. It says the generated Lean code, and its match with the paper, have not been independently verified, and no outside check was found. The paper calls the method galactic: its hidden constants make it useless in practice. The author claims the main ideas. Codex explored constructions, helped formalize sketches and wrote most of the text under the author's prompts; the AI's share is not measured.",
+  "in_detail": "OpenAI's October proof of the same bound was non-constructive and worked over the complex numbers, relying on Strassen's asymptotic spectrum. Pass replaces this with polynomial packings, which reduce many polynomial products to fewer by linear operations. These include a (c+2)-for-c generalization of OpenAI's three-for-one degeneration, with an interpolation step in place of a Fourier projection. The paper credits Codex with proposing one of the encodings used.",
+  "sources": [
+    {
+      "title": "Matrix multiplication from polynomial packings: a constructive proof of ω ≤ 9/4 (Rafael Pass, arXiv 2610.28627)",
+      "url": "https://arxiv.org/pdf/2610.28627",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2026-10-02-openai-matrix-exponent-upper-bound"
+}

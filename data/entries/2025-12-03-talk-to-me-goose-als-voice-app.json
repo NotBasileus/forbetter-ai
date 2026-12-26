@@ -1,0 +1,49 @@
+{
+  "id": "2025-12-03-talk-to-me-goose-als-voice-app",
+  "date": "2025-12-03",
+  "added": "2026-12-26",
+  "title": "Free app lets people with ALS speak in a copy of their own voice: Talk To Me, Goose!",
+  "project": "talk-to-me-goose",
+  "category": "accessibility",
+  "regions": [
+    "United States",
+    "Canada"
+  ],
+  "org_types": [
+    "company",
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use counts only; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Mundell Designs, the Pittsburgh firm of David Betts, who has ALS, and Anne Mundell, with the Live Like Lou Foundation.",
+  "in_short": "People with ALS who are losing their speech can type and have an app speak for them in a copy of their own voice. It is free for people with ALS in the US and Canada through a charity, and hundreds took it up in its first months.",
+  "impact": "The app's Zero Project profile, first published 3 December 2025, gives 554 users in 64 countries by mid-2025. That was a few months after its March 2025 launch. The developer, David Betts, later told Technical.ly of more than 650 users (January 2026) and WPXI of 1,000 downloads (May 2026).",
+  "caveats": "All counts come from the developer; the Zero Project page does not say who produced its figures. Nothing is measured on speaking speed, how natural the voice sounds, or how much it eases conversation compared with other speech aids. The benefit rests on use counts and family accounts in news stories.",
+  "in_detail": "The app clones a user's voice with ElevenLabs technology from short recordings, as little as 45 seconds per Technical.ly. It speaks typed, touch, voice or switch input in that voice. An assistant expands short inputs into full sentences, and the Zero Project profile says Anthropic's AI provides context-aware responses. It works with eye-gaze devices.",
+  "sources": [
+    {
+      "title": "Talk to Me, Goose! (Zero Project)",
+      "url": "https://zeroproject.org/view/project/a031c4f4-d054-f011-877b-6045bddd5972",
+      "kind": "primary"
+    },
+    {
+      "title": "Voice-cloning app for people with ALS: Talk To Me, Goose! (Technical.ly)",
+      "url": "https://technical.ly/entrepreneurship/voice-cloning-app-als-talk-to-me-goose/",
+      "kind": "independent"
+    },
+    {
+      "title": "Before silence: voice app preserves what ALS takes away (WPXI)",
+      "url": "https://www.wpxi.com/news/local/before-silence-voice-app-preserves-what-als-takes-away/BLGQXMRJKZGDFOJHMI5TIXZVIQ/",
+      "kind": "independent"
+    },
+    {
+      "title": "Pittsburgh man with ALS builds AI voice app, David Betts (Pittsburgh Post-Gazette)",
+      "url": "https://www.post-gazette.com/life/goodness/2026/02/01/als-ai-voice-app-david-betts-pittsburgh/stories/202602010037",
+      "kind": "independent"
+    }
+  ]
+}

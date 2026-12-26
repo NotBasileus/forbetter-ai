@@ -1,0 +1,33 @@
+{
+  "id": "2026-10-29-searchable-chatbots-local-civic-answers",
+  "date": "2026-10-29",
+  "added": "2026-12-26",
+  "title": "Chatbots got 8.2% of local civic answers wrong, Perplexity over a fifth: Searchable",
+  "project": "general-chatbots-government-information",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No usable comparison; about one answer in twelve false",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "updates": "2026-09-03-isd-chatbots-us-election-answers",
+  "who": "Searchable, an AI search analytics company, as reported by Tom's Guide.",
+  "in_short": "Four popular AI chatbots and search tools mostly matched official data when asked about local crime, housing, jobs, schools and health care. But some answers were false, and one tool, Perplexity, was wrong far more often than the others.",
+  "impact": "Per Tom's Guide: of 7,449 answers to 106 questions about five US metro areas and their states, 610 (8.2%) contradicted official government data. False-answer rates were 22.6% for Perplexity, 6.2% for Gemini, 4.4% for ChatGPT and 2.9% for Google AI Mode. Questions built on a false assumption were more than four times as likely to get a false answer.",
+  "caveats": "Searchable's own report was not found, so figures come from Tom's Guide. Answers counted as false only when they contradicted official data and two graders agreed. Some questions were built around debunked claims. No comparison with search engines or official sites. Dated by the article; the report may be earlier. Mixed, not a setback, because most answers were correct.",
+  "in_detail": "Testers asked ChatGPT, Gemini, Google AI Mode and Perplexity 106 underlying questions on crime, housing costs, employment, education and health care. They repeated them in fresh sessions from anonymized logged-in accounts in September and October 2026. Answers were checked against official government data. About 62% of the 43,079 webpages the tools drew on were government sites.",
+  "sources": [
+    {
+      "title": "ChatGPT, Gemini and Perplexity are getting election facts wrong, and a new study shows why (Tom's Guide)",
+      "url": "https://www.tomsguide.com/ai/chatgpt-gemini-and-perplexity-are-getting-election-facts-wrong-and-a-new-study-shows-why",
+      "kind": "independent"
+    }
+  ]
+}

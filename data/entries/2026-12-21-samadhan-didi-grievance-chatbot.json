@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-21-samadhan-didi-grievance-chatbot",
+  "date": "2026-12-21",
+  "added": "2026-12-26",
+  "title": "AI voice chatbot took in 28,233 public grievances since its May launch: Samadhan Didi",
+  "project": "samadhan-didi",
+  "category": "public-services",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Counts of grievances filed and closed; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "India's Department of Administrative Reforms and Public Grievances, with the government's Digital India BHASHINI language mission.",
+  "in_short": "People in India can file complaints about government services by talking or typing to an AI chatbot in many Indian languages. This is a count of use; whether complaints were settled faster or better was not reported.",
+  "impact": "Figures are from the department's Year-End Review 2026, as reported by Elets eGov. From its launch on 30 May 2026 to 30 November 2026, 28,233 grievances were filed through Samadhan Didi. Officials had disposed of 24,238 of them. Kashmir Despatch's report of the 21 December briefing gives the same figures rounded to more than 28,000 and 24,000.",
+  "caveats": "Counts from the department that runs the portal; no comparison with other channels, and no figures on waiting times, routing accuracy or satisfaction. Officials dispose of grievances, and disposal does not mean the citizen's complaint was settled. The portal gets nearly 25 lakh grievances a year, so this is a small share. The government's release could not be opened. Rated in-use, not at-scale: a national channel, but tens of thousands of cases.",
+  "in_detail": "Samadhan Didi is an AI voice chatbot on CPGRAMS, the central government's online grievance system, built with the BHASHINI language-technology mission. Citizens describe a complaint by voice or text in any of 22 scheduled Indian languages. The system routes it to the responsible ministry or department. The figures are cumulative counts since launch, presented at the department's year-end briefing, with no baseline or comparison group.",
+  "sources": [
+    {
+      "title": "CPGRAMS, Samadhan Didi and e-Office: DARPG year-end review 2026 (Elets eGov)",
+      "url": "https://egov.eletsonline.com/2026/12/cpgrams-samadhan-didi-e-office-2026/",
+      "kind": "independent"
+    },
+    {
+      "title": "2026 witnessed the Modi government's reform express, says Dr Jitendra Singh (Kashmir Despatch)",
+      "url": "https://kashmirdespatch.com/2026-witnessed-the-modi-governments-reform-express-covering-new-milestones-transforming-governance-through-technology-citizen-centric-reforms-and-social-empowerment-says-dr-jitendra-singh-in/",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-16-fudan-llm-incomplete-patches",
+  "date": "2026-11-16",
+  "added": "2026-12-26",
+  "title": "AI-assisted patch checks found 26 vendor fixes that could be bypassed: Fudan study",
+  "project": "fudan-llm-patch-diffing",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Counts of flawed patches found; no comparison with other methods",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at Fudan University in Shanghai, as reported by CSO Online.",
+  "in_short": "In a research study, an AI-assisted tool compared commercial software before and after security fixes and found many fixes were incomplete. Some could be bypassed to open new flaws, and the findings earned official vulnerability records and bug bounties.",
+  "impact": "On CSO Online's report of the Fudan paper: the framework checked 76 recent patches in 62 closed-source applications from 25 vendors. It flagged 63 as incomplete; the team confirmed 56 by hand, and 26 of those could be bypassed to create new vulnerabilities. The work led to 19 CVE assignments and $28,100 in bug bounties.",
+  "caveats": "The researchers' own figures, relayed by one news report; the paper would not open. No comparison with other diffing tools or manual review is reported, and whether vendors have since fixed the bypassable patches is not stated. The same method could help attackers, the article's main concern. Dated from the article; the paper came out the same month and may be earlier.",
+  "in_detail": "The framework compares vulnerable and patched compiled code, with help from a large language model, to flag fixes that look incomplete. The article does not say which steps the model performs. Flagged cases were then confirmed by hand. It targets closed-source software, where outsiders cannot read the source code.",
+  "sources": [
+    {
+      "title": "AI-written patches are becoming attack maps for hackers (CSO Online)",
+      "url": "https://www.csoonline.com/article/4248687/ai-written-patches-are-becoming-attack-maps-for-hackers.html",
+      "kind": "independent"
+    }
+  ]
+}

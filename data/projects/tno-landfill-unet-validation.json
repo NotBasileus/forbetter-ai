@@ -1,0 +1,6 @@
+{
+  "id": "tno-landfill-unet-validation",
+  "name": "TNO and VU Amsterdam landfill detection model (Sentinel-2 U-Net)",
+  "description": "A deep learning model from Vrije Universiteit Amsterdam, TNO and SRON that finds landfills in Sentinel-2 satellite images to check landfill locations in European methane emission inventories.",
+  "status": "active"
+}

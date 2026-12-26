@@ -1,0 +1,32 @@
+{
+  "id": "2026-09-23-utsa-self-powered-flood-station",
+  "date": "2026-09-23",
+  "added": "2026-12-26",
+  "title": "Low-cost solar flood sensor runs its own AI risk model in early tests: UT San Antonio",
+  "project": "utsa-smart-flood-station",
+  "category": "weather",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Validation accuracy only, with no comparison or field test",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The University of Texas at San Antonio, with Texas A&M University-Corpus Christi, funded through the Texas Coastal Management Program and NOAA.",
+  "in_short": "Researchers built a solar-powered street flood sensor whose small onboard AI model predicts local flood risk without a central server. So far it has only been checked in the builders' own tests after training, not in a real flood.",
+  "impact": "Per the university's release on EurekAlert, the onboard model reached 98.82% validation accuracy in initial assessments after training. Parts for each prototype station cost roughly $150 to $220, and its radio link reaches more than half a mile through city streets.",
+  "caveats": "Figures are the builders' own, from initial tests. The release does not say what data the model was validated on, or compare it with existing gauges. No field deployment, warning lead time or flood outcome is reported. Dated by EurekAlert's September 23 release; a local news report cites UTSA's own story of September 8, which would not open, so the result may be earlier.",
+  "in_detail": "Each station has four optical water-level sensors at different heights, plus temperature, humidity, light and rain sensing. It runs a TinyML model on a low-power microcontroller. Stations report over LoRa radio to a hub, where a larger model maps likely flood paths on a web dashboard.",
+  "sources": [
+    {
+      "title": "UT San Antonio researcher builds self-powered smart warning system to catch local floods (UTSA, via EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1145004",
+      "kind": "primary"
+    }
+  ]
+}

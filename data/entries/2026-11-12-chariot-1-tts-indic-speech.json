@@ -1,0 +1,42 @@
+{
+  "id": "2026-11-12-chariot-1-tts-indic-speech",
+  "date": "2026-11-12",
+  "added": "2026-12-26",
+  "title": "Speech model for Indian languages and English offered to developers: Chariot-1 TTS",
+  "project": "chariot-1-tts",
+  "category": "accessibility",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Error rates given with no competitor scores to compare",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Chariot, a Delhi-based AI lab selected under India's IndiaAI Mission; reported by Analytics India Magazine and Inc42.",
+  "in_short": "An Indian AI lab released a text-to-speech model that reads text aloud in 10 Indian languages and English, including sentences that mix two languages. The company's own tests report low error rates, but it gave no figures for rival systems.",
+  "impact": "Per Analytics India Magazine, Chariot's own tests gave a character error rate of 7.60% in Hindi and 6.47% across nine other Indian languages. It read numbers, dates, symbols and similar text correctly 93.78% of the time on an English benchmark of over 1,000 sentences. Inc42 reported the same error rates at the model suite's launch on November 26.",
+  "caveats": "All figures are the company's. It says the model ranked first against selected systems from ElevenLabs, OpenAI, Microsoft, Sarvam and others, but the reports give no competitor scores. Reports do not say how developers get access. No test with the people it is meant to serve is reported. The first report's headline says 11 Indian languages, but it lists 10, as later coverage does.",
+  "in_detail": "Chariot-1-TTS-Multilingual offers more than 50 voices and voice cloning from a few seconds of audio. It can mix any two supported languages and takes up to 1,000 characters per request. It uses context to decide how to speak non-standard text such as currencies and URLs. At the suite launch Chariot reported over 97% accuracy on a pronunciation benchmark of 1,029 sentences.",
+  "sources": [
+    {
+      "title": "Chariot launches multilingual TTS model with support for 11 Indian languages (Analytics India Magazine)",
+      "url": "https://analyticsindiamag.com/ai-news/chariot-launches-multilingual-tts-model-with-support-for-11-indian-languages",
+      "kind": "independent"
+    },
+    {
+      "title": "IndiaAI Mission-backed Chariot AI unveils 11 Bn parameter LLM, speech models (Inc42)",
+      "url": "https://inc42.com/buzz/indiaai-mission-backed-chariot-ai-unveils-11-bn-parameter-llm-speech-models/",
+      "kind": "independent"
+    },
+    {
+      "title": "IndiaAI Mission marks new milestone with launch of Chariot-1 language and speech models (Swarajya)",
+      "url": "https://swarajyamag.com/tech/indiaai-mission-marks-new-milestone-with-launch-of-indigenous-chariot-1-language-and-speech-models",
+      "kind": "independent"
+    }
+  ]
+}

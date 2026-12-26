@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-15-grail-galleri-fda-approval",
+  "date": "2026-12-15",
+  "added": "2026-12-26",
+  "title": "FDA approved blood test that flags a third of cancers; UK trial missed main goal: Galleri",
+  "project": "grail-galleri",
+  "category": "health",
+  "regions": [
+    "United States",
+    "Canada",
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Regulatory approval of earlier trial results not yet on the site",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "GRAIL, with the US Food and Drug Administration, which granted premarket approval; data from the PATHFINDER 2 and NHS-Galleri studies.",
+  "in_short": "US regulators approved a single blood test that screens older adults for many cancers at once. In studies it found about a third of cancers with few false alarms, but the large UK trial missed its main goal.",
+  "impact": "Per the FDA, in PATHFINDER 2 (about 35,000 adults in the US and Canada) the test found 35% of cancers diagnosed within 12 months. It was negative in 99.85% of people without cancer; about 77% of positives were confirmed. In NHS-Galleri (more than 140,000 UK adults) it found 31.6% of cancers, with 0.26% false positives. GRAIL reports 94.3% accuracy on where a cancer started, and nearly seven times as many cancers found when added to standard screening.",
+  "caveats": "NHS-Galleri missed its primary endpoint in February (Fierce Healthcare); rated mixed for that. Effect on cancer deaths is unknown; the FDA requires a post-approval study. GRAIL describes the AI only generally: machine learning to detect and identify cancers. FDA and GRAIL give different study sizes; the seven-fold figure is GRAIL's. Minor as approval of earlier results; in-use, as it has been sold as a lab test since 2021 (MedCity News).",
+  "in_detail": "The FDA granted premarket approval to a prescription, sequencing-based test that reads cancer-specific methylation patterns in cell-free DNA and predicts the cancer's origin. GRAIL cites more than 25,400 PATHFINDER 2 participants with one year of follow-up and more than 70,000 from the first NHS-Galleri screening round. Of Galleri-detected cancers in PATHFINDER 2, 49% were stage I or II and 69% stage I to III, per GRAIL. GRAIL's release notes limited detection of thyroid, brain, myeloid and skin cancers, and says the benefits of repeat testing are not established.",
+  "sources": [
+    {
+      "title": "FDA approves first multi-cancer detection blood test (FDA bulletin)",
+      "url": "https://content.govdelivery.com/accounts/USFDA/bulletins/436739f",
+      "kind": "primary"
+    },
+    {
+      "title": "GRAIL press release on FDA approval of Galleri (SEC filing, exhibit 99.1)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001699031/000162828026079335/ex991december152026pressre.htm",
+      "kind": "primary"
+    },
+    {
+      "title": "Grail's Galleri gains FDA approval as first multi-cancer detection test (Fierce Healthcare)",
+      "url": "https://www.fiercehealthcare.com/medtech/grails-galleri-gains-fda-approval-first-multi-cancer-detection-test",
+      "kind": "independent"
+    },
+    {
+      "title": "Grail Galleri multi-cancer detection test wins FDA approval (MedCity News)",
+      "url": "https://medcitynews.com/2026/12/grail-galleri-multi-cancer-detection-screening-fda-approval-liquid-biopsy-gral/",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-06-aisle-ai-scientists-fail-real-labs",
+  "date": "2026-12-06",
+  "added": "2026-12-26",
+  "title": "AI agents that mostly succeeded in simulation mostly failed on real lab hardware: AISLE",
+  "project": "ai-scientists-last-exam",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "company",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Real-lab success far below simulation; no human comparison",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "setback",
+  "who": "Researchers at GreenDynamics, UC Berkeley, the University of New South Wales, the University of Toronto and other universities and labs.",
+  "in_short": "When nine AI models ran real experiments on automated lab instruments, tasks they mostly solved in simulation mostly failed on real hardware. None of them could tell when an instrument had developed a fault.",
+  "impact": "On the arXiv abstract: nine language models ran 4,303 real experiments using 49,033 minutes of instrument time. On comparable optimization tasks, success fell from 87% in simulation to 7% on physical hardware. In simulated safety tests, 73% of runs that reached the target broke a safety limit at least once.",
+  "caveats": "A preprint, not yet peer reviewed, by the team that built the lab network. It tests AI models working alone and compares them with simulation and standard optimization software, not human researchers. Bayesian optimization also failed the physical color task; the best model came closer to the target. Crypto Briefing's safety figure differs from the abstract's, which is used here.",
+  "in_detail": "AISLE links automated labs so agents can propose experiments, run them on real instruments and get live measurements. Agents are scored on optimization, safety, robustness and spectral reasoning. After unannounced hardware changes, 62% of runs recovered the target but none diagnosed the instrument fault. No model led on every task, and single successes often failed to replicate.",
+  "sources": [
+    {
+      "title": "AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery (arXiv 2612.09490)",
+      "url": "https://arxiv.org/abs/2612.09490",
+      "kind": "independent"
+    },
+    {
+      "title": "AISLE study finds AI models that ace simulated experiments often fail in real labs (Crypto Briefing)",
+      "url": "https://cryptobriefing.com/aisle-ai-models-fail-real-lab-experiments/",
+      "kind": "independent"
+    }
+  ]
+}

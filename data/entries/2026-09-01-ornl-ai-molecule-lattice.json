@@ -1,0 +1,33 @@
+{
+  "id": "2026-09-01-ornl-ai-molecule-lattice",
+  "date": "2026-09-01",
+  "added": "2026-12-26",
+  "title": "AI moved single molecules to build an artificial graphene lattice in lab: ORNL",
+  "project": "ornl-autonomous-molecule-assembly",
+  "category": "science",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "A structure built with no measured comparison to manual work",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at Oak Ridge National Laboratory's Center for Nanophase Materials Sciences.",
+  "in_short": "In lab tests, AI steered a microscope tip to push single molecules into place on copper, building a tiny honeycomb that behaved like graphene. It ran for more than a day without a person at the controls.",
+  "impact": "The system arranged 37 molecules into an artificial graphene lattice, which showed a Dirac point, the electronic signature of graphene. It also spelled out ORNL in molecules. It ran for more than 25 hours without a human operator, over about 900 iterations at roughly one minute per move. Figures are from ORNL's release on the ACS Nano paper.",
+  "caveats": "No success rate or comparison with the time a person takes to build such structures is given. The process is semi-automated: people still sometimes had to condition or repair the microscope tip. The paper itself would not open and its online date was not confirmed, so the result may be earlier than the release.",
+  "in_detail": "A YOLO object detection model located molecules on the surface. A reinforcement learning agent learned the mix of current, bias and manipulation speed that moved a molecule to its target without damaging the tip. The agent earned higher rewards for reaching the target site. The team verified the finished lattice with spectroscopy and aims next at specifying a property and letting the AI design the structure.",
+  "sources": [
+    {
+      "title": "AI automates creation of custom materials (Oak Ridge National Laboratory)",
+      "url": "https://www.ornl.gov/news/ai-automates-creation-custom-materials",
+      "kind": "primary"
+    }
+  ]
+}

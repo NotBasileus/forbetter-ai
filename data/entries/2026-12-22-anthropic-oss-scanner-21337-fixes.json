@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-22-anthropic-oss-scanner-21337-fixes",
+  "date": "2026-12-22",
+  "added": "2026-12-26",
+  "title": "Open-source maintainers fixed 21,337 AI-flagged issues: Anthropic OSS Scanner",
+  "project": "anthropic-oss-vulnerability-scanning",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Counts of fixes with no baseline; patch comparison method undisclosed",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-10-11-anthropic-oss-scanner-results",
+  "who": "Anthropic, with unnamed outside security experts reviewing a sample; reported by The Hacker News and SecurityWeek.",
+  "in_short": "Anthropic says open-source maintainers have fixed about a quarter of the many thousands of issues its AI scanner has reported since October. Its suggested patches reach maintainers without a person checking them first.",
+  "impact": "By December 15, nearly 600 projects were enrolled; the scanner had sent an estimated 85,077 reports, and 21,337 were patched. Of 12,253 critical or high reports, 4,378 (36%) were addressed. The median time to a fix was 6.6 days. Outside experts found 99 of 100 recent critical or high findings met the disclosure bar. Of Claude patches accepted unchanged, 85% were complete with no new problems, against 62% of maintainer fixes. All are Anthropic's figures.",
+  "caveats": "Anthropic's own page would not open. Outside review covered only 100 findings, and reports and patches go out without manual checks. The patch comparison method is not given; Anthropic said maintainers may write their own fixes for harder issues. In November, curl's maintainers found only 5 of 45 reports were security issues. SecurityWeek says two Drupal flaws it found were targeted in attacks, timing unstated.",
+  "in_detail": "The opt-in OSS Scanner runs Claude over enrolled open-source projects and sends maintainers reports with suggested fixes. Where Claude offered a fix, maintainers changed it slightly in 49% of cases and overhauled or replaced it in 34%. On a fixed set of test codebases, findings rose from 369 with the October version to 734 now, with about 11% variation between runs. The fix counts include unreviewed reports, so they differ in kind from the reviewed-patch counts recorded on the site in October.",
+  "sources": [
+    {
+      "title": "Anthropic says open-source maintainers patched 21,337 flaws found by its AI scanner (The Hacker News)",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "kind": "independent"
+    },
+    {
+      "title": "Open source projects fix 21,000 issues reported by Anthropic's AI scanner (SecurityWeek)",
+      "url": "https://securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner",
+      "kind": "independent"
+    }
+  ]
+}

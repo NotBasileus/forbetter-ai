@@ -1,0 +1,37 @@
+{
+  "id": "2026-10-28-oxwell-teens-chatbot-mental-health",
+  "date": "2026-10-28",
+  "added": "2026-12-27",
+  "title": "Few English teens used chatbots for mental health; most users found them helpful: Oxford",
+  "project": "general-chatbots-emotional-support",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Users' own ratings, with no comparison group",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Hannah Okechukwu of the University of Oxford's psychiatry department and colleagues, using the 2025 OxWell Student Survey of schools in England.",
+  "in_short": "In a large survey of secondary school students in England, few had used general AI chatbots for mental health support. Of those who did, more than half found it helpful, and nearly all also sought help elsewhere.",
+  "impact": "Of 24,132 students surveyed from February to May 2025, 662 (2.7%) had used general-purpose AI chatbots for mental health support in the past year. Of those who rated it, 55.9% found it helpful, 31.4% neither and 12.8% unhelpful. Of the users, 92.1% also used other support and 63.2% still wanted more help (News-Medical and PsyPost on the npj Mental Health Research paper).",
+  "caveats": "Students' own ratings, not measured mental health outcomes. Schools joined voluntarily, mostly in Oxfordshire and Liverpool, so figures are not nationally representative. The survey did not see the conversations or show whether support was safe. The paper page would not open; dated by the earliest report found, so it may be earlier. Rated an advance: most raters found it helpful and no harm was measured.",
+  "in_detail": "A repeated cross-sectional school survey: 24,132 of 32,102 consenting students, mostly aged 11 to 18, formed the final sample. After adjusting for ten factors, use was about three times as likely among Asian and Asian British students. It was about twice as likely among trans and gender-diverse students. Use was also linked to depression or anxiety symptoms, self-harm, loneliness and bullying. The design shows associations only. Use has probably risen since early 2025.",
+  "sources": [
+    {
+      "title": "Most teens who used AI for mental health support wanted more help (News-Medical)",
+      "url": "https://news-medical.net/news/20261028/Most-teens-who-used-AI-for-mental-health-support-wanted-more-help.aspx",
+      "kind": "independent"
+    },
+    {
+      "title": "Few teens use AI chatbots for mental health support, and nearly all who do also seek help elsewhere (PsyPost)",
+      "url": "https://www.psypost.org/few-teens-use-ai-chatbots-for-mental-health-support-and-nearly-all-who-do-also-seek-help-elsewhere/",
+      "kind": "independent"
+    }
+  ]
+}

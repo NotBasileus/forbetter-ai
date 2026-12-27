@@ -1,0 +1,49 @@
+{
+  "id": "2026-12-02-nnu-survey-timpani-understaffing",
+  "date": "2026-12-02",
+  "added": "2026-12-27",
+  "title": "Union survey says AI scheduling made short-staffed shifts more likely: HCA Timpani",
+  "project": "hca-timpani-scheduling",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "nonprofit",
+    "hospital"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Nurses' survey reports; no measured staffing figures confirmed",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "setback",
+  "updates": "2026-11-17-ai-now-nurses-timpani-staffing",
+  "who": "National Nurses United, the union representing more than 10,000 HCA nurses, surveying nurses who work under HCA Healthcare's Timpani staffing tool.",
+  "in_short": "A nurses' union surveyed nurses at HCA hospitals who are scheduled by an AI staffing tool. It found the tool made it more likely that nurses work short-staffed shifts, or without the right mix of skills. This adds a larger survey to earlier interview accounts.",
+  "impact": "National Nurses United surveyed 256 nurses who use Timpani (WUSF, December 3, 2026). The union says the tool increased the likelihood of understaffed shifts or shifts without an appropriate skills mix. A Sarasota emergency nurse said starting staff fell after the rollout; waits grew and labs, medicines and assessments were delayed.",
+  "caveats": "A union survey, known from the union's summary and news coverage; its report and press release would not open. The union is campaigning against the tool, and how nurses were chosen is not known. Percentages given by one outlet could not be checked against the report, so they are left out. HCA says nurses get 98% of their scheduling preferences, a measure of requested shifts, not staffing levels.",
+  "in_detail": "The survey is the union's own; its questions, response rate and timing were not on any page that opened. Timpani, built on Palantir's software, forecasts patient volumes and staffing needs to draft schedules that nurse leaders review. It has run at about 130 HCA locations since 2023, per Wired as cited by Becker's. Nurses say it also assigns attendance points used in discipline. Palantir says its software does not make decisions for hospitals.",
+  "sources": [
+    {
+      "title": "A.I.'s impact on nursing and health care (National Nurses United)",
+      "url": "https://www.nationalnursesunited.org/artificial-intelligence",
+      "kind": "primary"
+    },
+    {
+      "title": "HCA nurses protest at Tampa tech firm, claiming its staffing software leads to 'havoc' (WUSF)",
+      "url": "https://wusf.org/health-news-florida/2026-12-03/hca-nurses-protest-at-tampa-tech-firm-claiming-its-staffing-software-leads-to-havoc",
+      "kind": "independent"
+    },
+    {
+      "title": "Nurses say Palantir's AI scheduling software is putting hospital patients at risk (TechSpot)",
+      "url": "https://techspot.com/news/115083-nurses-palantir-ai-scheduling-software-putting-hospital-patients.html",
+      "kind": "independent"
+    },
+    {
+      "title": "HCA nurses call for end to Palantir partnership (Becker's Hospital Review)",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/hca-nurses-call-for-end-to-palantir-partnership/",
+      "kind": "independent"
+    }
+  ]
+}

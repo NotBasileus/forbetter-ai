@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-07-penn-state-hidden-flood-trends",
+  "date": "2026-12-07",
+  "added": "2026-12-27",
+  "title": "Hybrid AI model finds flood trends river gauges miss about half the time: Penn State",
+  "project": "penn-state-hybrid-flood-model",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Matched well-gauged areas, but no accuracy figures given",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Civil and environmental engineer Chaopeng Shen and colleagues at Penn State, publishing in PNAS.",
+  "in_short": "On past records, a Penn State model blending physics and AI mapped changes in river flooding worldwide, including places with no gauges. It found that single river gauges miss basin-wide changes in flooding about half the time.",
+  "impact": "Per Penn State's release on the PNAS paper, the model, trained on 1980 to 2020 gauge records, estimated yearly flood days for 41,683 basins. About 850 million people live where flood frequency is rising; for about 500 million of them, a typical gauge would miss the change. Cities with hidden rising trends include Lagos, Guangzhou, Houston, Tampa and Baltimore, home to over 27 million people.",
+  "caveats": "Past records only: the study maps trends and does not forecast floods. The release says the model matched data in well-gauged areas but gives no accuracy figures. Gauges cluster in North America, Europe and South America, so estimates elsewhere rest on sparse data. Figures come from the university's release; the paper itself was not opened. The release mentions no earlier preprint, and none was searched for.",
+  "in_detail": "A hybrid model coupling physical hydrology with machine learning, trained on stream gauge data from basins worldwide. The team computed flood density, the average days per year a river reach exceeds its flood threshold, and its trend in each basin. Flooding rose in places such as eastern North America, Siberia, South and Southeast Asia and West Africa. It fell in places such as the Congo Basin and the southwestern US.",
+  "sources": [
+    {
+      "title": "Flood patterns are changing: water monitoring gauges may miss warning signs (Penn State, via EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1154470",
+      "kind": "primary"
+    }
+  ]
+}

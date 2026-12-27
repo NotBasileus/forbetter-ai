@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-14-cms-wiser-six-month-report",
+  "date": "2026-12-14",
+  "added": "2026-12-27",
+  "title": "Medicare AI prior authorization cut service use; half of audited approvals failed: WISeR",
+  "project": "cms-wiser-ai-prior-auth",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Targeted services fell 19% against comparison states, unadjusted",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "updates": "2026-09-08-cms-wiser-records-delays",
+  "who": "The US Centers for Medicare and Medicaid Services, reporting on its WISeR model, in which technology companies use AI to help clinicians review requests.",
+  "in_short": "Medicare's six-month report on its AI-assisted prior authorization pilot says fewer people got the targeted treatments, with no rise in hospital stays. But an audit found half of the approvals it checked broke coverage rules, and effects on patients' access are unknown.",
+  "impact": "On CMS's report, per Becker's and Nextgov: 184,889 requests were reviewed from January 5 to June 30, 84% affirmed. People receiving a targeted service in the six states fell 19%; comparison states saw normal seasonal change. Hospital and emergency visits held to prior trends. Reviewers upheld 99% of 146 sampled denials, but only 50% of 344 sampled approvals met coverage criteria. On-time decisions rose from 82% to 92%.",
+  "caveats": "CMS reporting on its own program; the report would not open, so figures come from news coverage. The state comparison is not adjusted, and CMS says it cannot show cause. CMS calls a combined 22% denial rate a 22% cut in fraud, waste and abuse; it is not a measured cut. The audits cover the first three months. Appeals and results by vendor were not reported. Rated mixed because the approval audit fell short.",
+  "in_detail": "The Wasteful and Inappropriate Service Reduction model began in January 2026 in Arizona, New Jersey, Ohio, Oklahoma, Texas and Washington and runs through 2031. It requires prior authorization for 13 categories of non-emergency services, under 1% of Medicare claims. The utilization result compares the six states before and after launch with other states, without regression adjustment. Clinicians must confirm every non-affirmation. Median turnaround was one day. CMS says approvals that failed criteria would likely have been paid outside the pilot, where no medical review applies. A full-year evaluation is planned for spring 2027.",
+  "sources": [
+    {
+      "title": "Clinicians backed 99% of Medicare prior authorization pilot denials, half of approvals: CMS (Becker's Hospital Review)",
+      "url": "https://www.beckershospitalreview.com/finance/clinicians-backed-99-of-medicare-prior-authorization-pilot-denials-half-of-approvals-cms/",
+      "kind": "independent"
+    },
+    {
+      "title": "Medicare's AI-assisted fraud prevention pilot 'working as intended,' report says (Nextgov)",
+      "url": "https://www.nextgov.com/digital-government/2026/12/medicares-ai-assisted-fraud-prevention-pilot-working-intended-report-says/417785/",
+      "kind": "independent"
+    },
+    {
+      "title": "CMS touts early success of AI prior auth model but patient impact remains unclear (Fierce Healthcare)",
+      "url": "https://www.fiercehealthcare.com/health-tech/cms-touts-early-success-ai-prior-auth-model-patient-impact-remains-unclear",
+      "kind": "independent"
+    }
+  ]
+}

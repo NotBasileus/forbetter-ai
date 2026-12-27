@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-05-herd-i-darnley-lameness",
+  "date": "2026-11-05",
+  "added": "2026-12-27",
+  "title": "AI cameras linked to 38% fewer lame cows treated on a New Zealand dairy: Herd-i",
+  "project": "herd-i-lameness-cameras",
+  "category": "food-water",
+  "regions": [
+    "New Zealand"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "38% fewer cows treated for lameness than in seasons before",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "Herd-i, a New Zealand company now also selling in the United States, at Darnley Dairy in New Zealand, with analysis by an unnamed New Zealand agricultural consultancy.",
+  "in_short": "On one New Zealand dairy farm, AI cameras score how each cow walks. After they were installed, fewer cows needed treatment for lameness than in earlier seasons, and fewer needed antibiotics.",
+  "impact": "Per Farm Progress, relaying Herd-i's US chief executive: an unnamed consultancy compared seasons at Darnley Dairy after installation with the three before. It found 38% fewer cows needing lameness treatment and 41% fewer antibiotic treatments for lameness. That is an average of 82 fewer cows treated and 40 fewer antibiotic treatments a season.",
+  "caveats": "One farm, before and after, with no comparison farms, so other changes over those years could explain part of it. The consultancy is unnamed and its analysis is not published; the figures come through the company, so they are rated self-reported. Herd size and installation date are not given. The result may have been public before this article.",
+  "in_detail": "Cameras at the milking parlour exit record each cow's gait and body condition. Machine learning models, trained with veterinary and body-condition experts, score the video in the cloud, and farmers set their own alert thresholds. Herd-i says it scores over 119,000 New Zealand cows at every milking. The Darnley result is a before-and-after farm record comparison.",
+  "sources": [
+    {
+      "title": "AI cameras catch cow lameness early, cut antibiotic use 41% (Farm Progress)",
+      "url": "https://www.farmprogress.com/dairy-cattle/ai-cameras-catch-cow-lameness-early-cut-antibiotic-use-41-",
+      "kind": "independent"
+    }
+  ]
+}

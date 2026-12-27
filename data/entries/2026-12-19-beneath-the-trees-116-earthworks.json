@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-19-beneath-the-trees-116-earthworks",
+  "date": "2026-12-19",
+  "added": "2026-12-27",
+  "title": "AI agents flagged 116 unconfirmed earthworks in French forests: Beneath the Trees",
+  "project": "beneath-the-trees-lidar-agents",
+  "category": "science",
+  "regions": [
+    "France"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "A count of unconfirmed candidates with nothing to compare it to",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Hassam Gani, a machine learning researcher at Columbia University's DAPLab, using OpenAI's Codex, Google's Gemini and Anthropic's Claude on French mapping agency IGN's lidar data.",
+  "in_short": "A researcher set three AI agents to scan laser maps of French forests, and they flagged 116 possible earthworks hidden under the trees. No archaeologist has checked any of them yet, and their age and purpose are unknown.",
+  "impact": "On Pasquale Pillitteri's report of the write-up: over 47 hours the agents reviewed 5,813 of 22,070 square kilometres of forest (Codex 2,493, Gemini 1,907, Claude 1,413). They flagged 116 possible earthworks in 19 departments across eight regions. A further check covered 12 of the 116.",
+  "caveats": "Candidates only: no archaeologist has confirmed any, no site has been visited, and no false-positive rate is published. Absent from public archives does not mean unknown; a non-public national database may list some. The further check was by another AI agent. The builder, not an archaeologist, is the only source; the write-up would not open here.",
+  "in_detail": "A script pre-filtered IGN LiDAR HD tiles by terrain, leaving 5,813 square kilometres for the three agents to review; 15,477 were excluded by terrain criteria and 780 had no survey. Candidates were checked against the Cassini and État-Major maps, aerial photos and heritage databases such as Mérimée, graded on four confidence levels and reviewed by a person. Coordinates went to the regional archaeology services and are not public. No comparison with other survey methods is given.",
+  "sources": [
+    {
+      "title": "LiDAR and AI flag 116 possible earthworks under French forests (Pasquale Pillitteri)",
+      "url": "https://pasqualepillitteri.it/en/news/46967/lidar-ai-116-possible-earthworks-french-forests",
+      "kind": "independent"
+    },
+    {
+      "title": "Trovate con LiDAR e AI 116 possibili strutture nei boschi francesi (Pasquale Pillitteri, in Italian)",
+      "url": "https://pasqualepillitteri.it/news/46966/lidar-116-strutture-boschi-francesi",
+      "kind": "independent"
+    }
+  ]
+}

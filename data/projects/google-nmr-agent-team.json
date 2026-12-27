@@ -1,0 +1,6 @@
+{
+  "id": "google-nmr-agent-team",
+  "name": "Google Research NMR structure elucidation agents",
+  "description": "A team of Gemini-based AI agents with chemistry checks and spectrum simulators that works out a molecule's structure from its measured NMR spectra.",
+  "status": "active"
+}

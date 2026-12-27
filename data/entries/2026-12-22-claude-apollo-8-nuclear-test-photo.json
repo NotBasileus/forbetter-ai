@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-22-claude-apollo-8-nuclear-test-photo",
+  "date": "2026-12-22",
+  "added": "2026-12-27",
+  "title": "Claude spots a likely 1968 nuclear test flash in Apollo 8 photos: Rajkumar and Claude",
+  "project": "rajkumar-claude-space-photo-search",
+  "category": "science",
+  "regions": [
+    "China",
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "university",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "One historical identification; no comparison with searches by people",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Nitarshan Rajkumar of Anthropic, using Claude Opus 5.6. Checked by Jeffrey Lewis of Stanford, Ankit Panda of the Carnegie Endowment and photo restorer Andy Saunders.",
+  "in_short": "An Anthropic researcher asked Claude to find space photos of nuclear tests. It pointed to a fading dot in archived Apollo 8 pictures of Earth. Outside experts found its timing and direction match China's 1968 hydrogen bomb test.",
+  "impact": "Claude Opus 5.6 pointed to frame 2650 of NASA film roll 16, taken December 27, 1968, with a small bright dot over western China. The dot fades in the next frame and is nearly gone in the third (The Next Web, citing the New York Times). China set off a three-megaton hydrogen bomb above Lop Nur that day. Ankit Panda estimated the first photo came about nine seconds after the blast, give or take 90 seconds.",
+  "caveats": "Found by an Anthropic researcher with an Anthropic model and first posted on X. The checks are experts' analyses reported in the news, not a study. Lewis formerly worked at Anthropic. Saunders called his look quick and partial. Panda's timing rests on an assumption about film distortion. The test was already known; what is new is that the photos caught it. Rated independent because people outside Anthropic checked it.",
+  "in_detail": "Rajkumar asked the model for photos of nuclear tests taken from space, and it picked out frames from Apollo 8's return from the Moon. Lewis checked the test's time and place against the photos; seismic data from Kazakhstan put the blast at 15:30:08 local time. Saunders believes the records list the wrong lens; with the other lens, Earth's size in the frame fits the craft's distance. Panda, working with OpenAI's Codex, found NASA's 1969 report gives two trajectory sets, one placing the photo about 17 minutes after the blast.",
+  "sources": [
+    {
+      "title": "Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo (The Next Web)",
+      "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
+      "kind": "independent"
+    },
+    {
+      "title": "IA identifica teste nuclear da China em foto de 1968 da missão Apollo 8 (Olhar Digital, in Portuguese)",
+      "url": "https://olhardigital.com.br/2026/12/24/ciencia-e-espaco/ia-identifica-teste-nuclear-da-china-em-foto-de-1968-da-missao-apollo-8/",
+      "kind": "independent"
+    }
+  ]
+}

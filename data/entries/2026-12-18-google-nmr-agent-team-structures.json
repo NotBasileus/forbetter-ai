@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-18-google-nmr-agent-team-structures",
+  "date": "2026-12-18",
+  "added": "2026-12-27",
+  "title": "AI agent team named 19 of 20 molecules from lab NMR spectra in tests: Google Research",
+  "project": "google-nmr-agent-team",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Compared only with the maker's own AI models, not chemists",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Google Research.",
+  "in_short": "Google researchers built a team of AI agents that works out the structure of a molecule from its measured NMR spectra. In benchmark tests on 20 published compounds it got all but one right on its first answer.",
+  "impact": "On Google's preprint and blog: on 20 experimental compounds from published papers, the agent team ranked the correct structure first for 95.0% (19 of 20). It had the right one within its top three for all 20, with a mean Tanimoto similarity of 0.98. Standalone models scored 50.0% to 80.0%, the best being Gemini 4 Neon at 80.0%; a single Gemini 4 Argon agent scored 50.0%, or 65.0% with the verifier.",
+  "caveats": "Google's own preprint and blog. Only 20 compounds, half picked because a single agent found them hard, so the set is not a random sample. No comparison with chemists or the software labs already use for this, and no use in labs reported. Dated to the preprint's listed submission date; an earlier version may exist.",
+  "in_detail": "Agents propose candidate 2D and 3D structures, chemistry rules check that each is valid, and a simulator built on physics tools and the NMRNet model predicts each candidate's spectrum for comparison with the measured one. Critic agents look for mismatches and judge agents rank the final answers with an evidence trail. The test set comes from NMRBank, with each answer checked against its source paper.",
+  "sources": [
+    {
+      "title": "Chemically Grounded Agentic Molecular Structure Elucidation from Experimental NMR Data (arXiv preprint, via alphaXiv)",
+      "url": "https://www.alphaxiv.org/abs/2612.28288",
+      "kind": "primary"
+    },
+    {
+      "title": "Transforming raw NMR spectra into precise molecular structures (Google Research blog)",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "kind": "primary"
+    }
+  ]
+}

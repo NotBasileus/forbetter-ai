@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-01-echoace-probe-guidance-preprint",
+  "date": "2026-11-01",
+  "added": "2026-12-27",
+  "title": "Heart ultrasound AI cut probe-guidance error about a quarter on past scans: EchoACE",
+  "project": "tsinghua-echoace",
+  "category": "health",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Compared only with an earlier research model, not sonographers",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Tsinghua University, with Johns Hopkins University, Beijing University of Posts and Telecommunications and Beijing Institute of Technology.",
+  "in_short": "Researchers trained an AI model on recordings of expert heart scans to tell an ultrasound probe which way to move. On past scans, its directions were closer to the experts' than those of an earlier research model.",
+  "impact": "On the authors' arXiv preprint, it was tested offline on 72 held-out scans from 36 people. Single-frame navigation error was 9.95 mm and 9.84 degrees, against 13.43 mm and 14.21 degrees for UltraSeP, the strongest earlier model tested. Its second pretraining stage took 0.6 GPU-hours against 171.0 for UltraSeP.",
+  "caveats": "The authors' own preprint, not peer reviewed. Tested only on recorded scans, not on a robot guiding a probe in real time or with patients; the authors list closed-loop robot tests as future work. Both models did worse on 20 people scanned with another maker's machine. Posted in November 2026; the exact day could not be confirmed, so it is dated to the 1st.",
+  "in_detail": "The training set holds about 1.31 million paired ultrasound images and probe positions from 178 people, recorded by two senior sonographers using a probe held by a robotic arm. The model learns to predict the next probe movement, the image that movement would produce and progress toward the target view. Evaluation is split by patient, with an extra cross-device test on a Siemens system.",
+  "sources": [
+    {
+      "title": "EchoACE: Action-Centric Embodied Echocardiography Foundation Model (arXiv preprint)",
+      "url": "https://arxiv.org/pdf/2611.38584",
+      "kind": "primary"
+    }
+  ]
+}

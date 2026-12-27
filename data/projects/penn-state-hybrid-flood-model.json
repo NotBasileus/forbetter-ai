@@ -1,0 +1,6 @@
+{
+  "id": "penn-state-hybrid-flood-model",
+  "name": "Penn State hybrid physics-AI river flood model",
+  "description": "A model from Chaopeng Shen's group at Penn State that blends physical hydrology with AI, trained on stream gauge records to estimate river flooding in basins worldwide.",
+  "status": "active"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2026-10-25-ism6331-phase-1-mesothelioma",
+  "date": "2026-10-25",
+  "added": "2026-12-27",
+  "title": "AI-designed drug shrank tumours in 4 of 22 mesothelioma patients in early trial: ISM6331",
+  "project": "ism6331",
+  "category": "health",
+  "regions": [
+    "United States",
+    "China"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Single-arm early trial with no comparison group",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Insilico Medicine, with trial results presented at ESMO 2026 by an investigator from Penn's Abramson Cancer Center.",
+  "in_short": "A cancer drug designed with generative AI was given to patients for the first time in an early safety trial. Tumours shrank in about one in five people with previously treated mesothelioma, with no dose-limiting side effects.",
+  "impact": "On Insilico's release and Drug Discovery Trends: in a phase 1 trial of 36 patients at 15 to 130 mg, there were no dose-limiting toxicities. Of 22 evaluable mesothelioma patients at 30 to 130 mg, 4 had partial responses (18.2%), and disease control was 68.2%. At 130 mg, 2 of 5 responded. Grade 3 treatment-related events affected 8.3% of patients.",
+  "caveats": "Company-sponsored dose-escalation trial with no comparison group, reported in a release and a conference talk, not yet peer reviewed. Small numbers, and escalation was still under way at the August 14, 2026 data cutoff. The AI's share in the design is described only as generative design and optimisation. The ESMO abstract may have been public a few days earlier.",
+  "in_detail": "ISM6331 is an oral, non-covalent inhibitor of all four TEAD proteins, designed and optimised with the Chemistry42 platform. The first-in-human trial (NCT06566079) runs in the US and China and tests safety, drug levels and early anti-tumour activity. Responders had already had five or six prior lines of treatment; three of the four responses were ongoing at cutoff.",
+  "sources": [
+    {
+      "title": "Insilico ISM6331 phase 1 data at ESMO 2026 (Insilico Medicine release, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1149296",
+      "kind": "primary"
+    },
+    {
+      "title": "Insilico's AI-designed TEAD inhibitor shrank tumors in 4 of 22 mesothelioma patients (Drug Discovery Trends)",
+      "url": "https://www.drugdiscoverytrends.com/insilicos-ai-designed-tead-inhibitor-shrank-tumors-in-4-of-22-mesothelioma-patients-randomized-phase-2a-planned-for-2027/",
+      "kind": "independent"
+    }
+  ]
+}

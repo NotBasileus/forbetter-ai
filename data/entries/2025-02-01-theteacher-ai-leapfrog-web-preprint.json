@@ -1,0 +1,33 @@
+{
+  "id": "2025-02-01-theteacher-ai-leapfrog-web-preprint",
+  "date": "2025-02-01",
+  "added": "2026-12-27",
+  "title": "Teachers rated chatbot answers above web search, but use fell over time: TheTeacher.AI",
+  "project": "theteacher-ai",
+  "category": "education",
+  "regions": [
+    "Sierra Leone"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Answers used about 3,000 times less data than web pages",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Daniel Björkegren and colleagues at Columbia University, with Fab Inc., the company that built the chatbot.",
+  "in_short": "In a preprint, teachers judging answers blind rated a WhatsApp chatbot above web search for Sierra Leone teachers' questions. Teachers used it more than the web, but active use fell steeply over the months that followed.",
+  "impact": "On the preprint's second version: 469 teachers sent 40,350 queries over 17 months. In blind ratings by 25 teachers, AI answers beat web results by 1.23 points for relevance and 1.12 for helpfulness on a five-point scale. Raters flagged errors in 10% of AI answers and 31% of search results. 77.4% of surveyed teachers used the chatbot for teaching information, 37.0% the internet. Active use fell from about 70% in month 1 to roughly 25% by month 17.",
+  "caveats": "Reported by the authors, who include the company that built the chatbot; several hold its shares. Figures are from the second arXiv version. The first, posted in February 2025, could not be opened and may differ; its exact day is not confirmed. No effect on teaching or learning was measured. The chatbot used the older GPT-3.5 Turbo. Rated mixed because use fell sharply.",
+  "in_detail": "The study combines chatbot logs, three surveys of a 122-teacher cohort and blind ratings. These compared AI answers with top web search results for the same queries. Only 2.2% of those search results came from Sierra Leonean domains, and 86% from US ones. An average search result took 2,499 KB against 0.80 KB for an AI answer. In surveys, 68.5% of teachers consulted books. Most queries, 69%, were about facts and concepts.",
+  "sources": [
+    {
+      "title": "Could AI Leapfrog the Web? Evidence from Teachers in Sierra Leone (arXiv, version 2)",
+      "url": "https://arxiv.org/pdf/2502.12397v2",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-27-kaist-altermagnet-candidates",
+  "date": "2026-11-27",
+  "added": "2026-12-27",
+  "title": "Two AI models proposed eight altermagnet candidates, backed by calculations: KAIST",
+  "project": "kaist-generative-altermagnet-search",
+  "category": "science",
+  "regions": [
+    "South Korea"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Eight calculated candidates; no comparison with other search methods",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Professor Myung Joon Han's group in KAIST's Department of Physics, published in Advanced Materials.",
+  "in_short": "In computer searches, one AI model invented new crystal structures and a second picked out likely altermagnets. These magnetic materials are studied for dense, low-power memory and computing. Physics calculations backed eight; none has been made in a lab yet.",
+  "impact": "Per KAIST's release on the Advanced Materials paper: the generative model produced 51,200 candidate structures, the screening model rated 426 at a probability of 0.9 or higher, and the funnel narrowed to 8. Those 8 had an altermagnetic state as their most stable configuration in first-principles calculations; 4 had spin splitting in the top 10% of the reference materials.",
+  "caveats": "Backed by calculations only; no candidate has been made or measured in a lab. There is no comparison of hit rate or speed with other search methods, and the release calls the screening model imperfect. The paper itself was not opened; the release dates it November 27. No earlier preprint was found.",
+  "in_detail": "A diffusion model, not trained on altermagnetism, generated crystal structures likely to carry magnetic moments. A graph neural network then predicted from structure and composition whether each was altermagnetic. Survivors went through crystal symmetry analysis and DFT+U calculations; one, CaMnO3, was dropped because its ferromagnetic state became more stable as the U parameter rose.",
+  "sources": [
+    {
+      "title": "KAIST pairs two imperfect AI models to find new altermagnetic materials (KAIST, EurekAlert)",
+      "url": "https://eurekalert.org/news-releases/1156721",
+      "kind": "primary"
+    }
+  ]
+}

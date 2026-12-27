@@ -1,0 +1,37 @@
+{
+  "id": "2026-11-23-lilly-tunelab-150-members",
+  "date": "2026-11-23",
+  "added": "2026-12-27",
+  "title": "AI drug discovery models shared with over 150 biotech firms, Lilly says: TuneLab",
+  "project": "lilly-tunelab",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Membership and data counts only; no benefit measured",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Eli Lilly, with biotech companies that join TuneLab and contribute data.",
+  "in_short": "Lilly lets smaller drug developers use AI models built on its own lab data to predict how candidate drugs will behave. Over 150 companies have joined, and their data has enlarged the models' training set.",
+  "impact": "On Drug Discovery Trends, from an interview with TuneLab's head: over 150 member companies about 14 months after launch, and partner contributions of about 700,000 data points that enlarged the training set by 30%. The models went from predicting 16 endpoints at launch to over 100 after a year.",
+  "caveats": "Lilly's own figures, given in an interview. These are counts of members and data, not results: no gain in model accuracy, drug candidates advanced, or time or cost saved by members is reported. Fewer molecules needing to be made is an expectation. Earlier member counts may have been reported.",
+  "in_detail": "TuneLab, launched in September 2025, offers models trained on Lilly's drug disposition, safety and preclinical data on hundreds of thousands of molecules. Federated learning lets members use and improve the models without either side seeing the other's raw data. Small-molecule members commit to supply at least 1,000 experimental measurements a year.",
+  "sources": [
+    {
+      "title": "Lilly launches TuneLab platform to give biotechnology companies access to AI-enabled drug discovery models (Eli Lilly)",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-launches-tunelab-platform-give-biotechnology-companies",
+      "kind": "primary"
+    },
+    {
+      "title": "Lilly's TuneLab passes 150 members as partners expand its training set by 30% (Drug Discovery Trends)",
+      "url": "https://www.drugdiscoverytrends.com/lillys-tunelab-passes-150-members-as-partners-expand-its-training-set-by-30/",
+      "kind": "independent"
+    }
+  ]
+}

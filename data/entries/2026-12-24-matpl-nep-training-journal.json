@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-24-matpl-nep-training-journal",
+  "date": "2026-12-24",
+  "added": "2026-12-27",
+  "title": "Atom-simulation AI trains over nine times faster, energy errors rise: MatPL",
+  "project": "matpl",
+  "category": "science",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "company",
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Training over nine times faster than GPUMD's trainer; accuracy mixed",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Researchers at Beijing Lonxun Quantum, Beihang University, Fuzhou University and the Chinese Academy of Sciences' Institute of Semiconductors.",
+  "in_short": "In benchmark tests, free software trained the AI models scientists use to simulate atoms more than nine times faster than a standard tool. Its force estimates were a little better, but its energy estimates were worse for most test materials. The study, first posted as a preprint, has now passed peer review.",
+  "impact": "Figures from the Journal of Materials Informatics paper. On four benchmark datasets, GPUMD's SNES trainer took 9.5 to 22.3 times as long as MatPL (carbon: 380.7 h against 17.06 h). MatPL's force errors were lower on all four. Its energy errors were higher for silicon, carbon (59.7 against 45.4 meV/atom) and water, and lower for PdCuNiP (7.6 against 9.5). On a fixed water system of 2,654,208 atoms, 100 GPUs ran 64.39 times faster than one.",
+  "caveats": "Benchmark tests by the developers; two authors work at Beijing Lonxun Quantum, which hosts the code. The paper calls accuracy a trade-off with no single winner; taking the lower reading, the entry is mixed. Only one rival trainer was tested on all four materials. No material or device found with it is reported. An earlier ChemRxiv version would not open, so changes made in review are unknown.",
+  "in_detail": "MatPL is an open-source package, under GPL-3.0, for preparing data, training, testing and deploying machine-learning force fields. It centres on the neuroevolution potential, a machine-learned interatomic potential trained on first-principles data. The paper compares its trainer with GPUMD's SNES trainer on silicon, carbon, water and PdCuNiP, reporting root-mean-square errors and wall time. A gradient-based GNEP build was compared on silicon only: it took 7.58 h against 3.02 h, with slightly lower force error. Weak and strong scaling of molecular dynamics used 1 to 100 RTX 3080 Ti GPUs, for water and hafnium oxide. The largest run held 285,993,600 atoms.",
+  "sources": [
+    {
+      "title": "Materials potential library for training neuroevolution potentials and scaling molecular dynamics (Journal of Materials Informatics, 2026)",
+      "url": "https://www.oaepublish.com/articles/jmi.2026.76",
+      "kind": "primary"
+    }
+  ]
+}

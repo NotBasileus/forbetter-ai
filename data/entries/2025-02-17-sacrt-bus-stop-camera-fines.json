@@ -1,0 +1,34 @@
+{
+  "id": "2025-02-17-sacrt-bus-stop-camera-fines",
+  "date": "2025-02-17",
+  "added": "2026-12-27",
+  "title": "AI bus cameras moved from pilot to fines after 2,740 warnings: SacRT, Sacramento",
+  "project": "sacrt-bus-enforcement-cameras",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Move from pilot to routine use; count of warnings only",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Sacramento Regional Transit (SacRT) and the City of Sacramento, with Hayden AI cameras and Duncan Solutions processing software.",
+  "in_short": "After a two-route pilot, Sacramento's transit agency put AI cameras on 100 buses to catch cars parked in bus stops. Following a warning period, drivers began getting fines by mail.",
+  "impact": "On SacRT's release: 2,740 warnings went to vehicles obstructing bus stops between December 19, 2024 and February 11, 2025. Citations of $100, mailed to the registered owner, began on February 18, 2025, with cameras on 100 buses.",
+  "caveats": "SacRT's own figures. The warnings show use, not benefit: no figures are given for wrong detections, changes in blocked stops, bus reliability or rider access. City staff review every evidence package before a notice is sent.",
+  "in_detail": "Forward-facing AI cameras on 100 SacRT buses record vehicles parked in bus stops within the city. The City of Sacramento reviews video, photos and location data and issues the citation. Bike-lane enforcement from the same cameras was planned to follow later in 2025.",
+  "sources": [
+    {
+      "title": "Citations begin tomorrow for vehicles parked in SacRT bus stops (SacRT)",
+      "url": "https://www.sacrt.com/?p=18973",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2024-12-16-sacrt-bus-stop-camera-pilot"
+}

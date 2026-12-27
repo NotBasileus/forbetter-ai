@@ -1,0 +1,39 @@
+{
+  "id": "2026-05-13-sacramento-bus-camera-bike-lane-tickets",
+  "date": "2026-05-13",
+  "added": "2026-12-27",
+  "title": "AI bus cameras led to over 25,000 bike-lane tickets in a year: Sacramento, SacRT",
+  "project": "sacrt-bus-enforcement-cameras",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Ticket counts only; no before figures or safety measures",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The City of Sacramento and Sacramento Regional Transit (SacRT), using bus-mounted Hayden AI cameras.",
+  "in_short": "Sacramento extended its AI bus cameras from bus stops to bike lanes. The city says its automated enforcement led to tens of thousands of tickets for cars blocking bike lanes and bus stops.",
+  "impact": "On the city's release: its automated enforcement programs with SacRT issued 25,312 bike-lane citations from June 14, 2025 to May 12, 2026, and 32,478 bus-stop citations from February 18, 2025 to May 12, 2026.",
+  "caveats": "City figures; tickets show enforcement, not safety. No figures are given on blocked lanes before and after, cyclist injuries, bus speed or wrong tickets. The release does not name the system behind the counts; before May 2026 the city's only automated programs were the SacRT bus cameras.",
+  "in_detail": "The bus-mounted cameras that already covered bus stops began flagging cars parked in bike lanes, with warnings from April 2025 and fines from June 13, 2025. Each case is reviewed and approved by city parking officers before a citation is issued. In May 2026 the city added AI-assisted detection to three of its own parking enforcement vehicles.",
+  "sources": [
+    {
+      "title": "Sacramento expands automated parking enforcement to protect bike lanes and improve safety (City of Sacramento)",
+      "url": "https://sacramentocityexpress.com/2026/05/13/sacramento-expands-automated-parking-enforcement-to-protect-bike-lanes-and-improve-safety/",
+      "kind": "primary"
+    },
+    {
+      "title": "Sacramento leads the nation with first-ever bus-mounted technology for automated bike lane enforcement (City of Sacramento)",
+      "url": "https://sacramentocityexpress.com/2025/04/17/sacramento-leads-the-nation-with-first-ever-bus-mounted-technology-for-automated-bike-lane-enforcement/",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2025-02-17-sacrt-bus-stop-camera-fines"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-20-geotechnical-ai-assistant-class-study",
+  "date": "2026-11-20",
+  "added": "2026-12-27",
+  "title": "Classes with an AI teaching assistant scored higher in engineering tests: Peng et al.",
+  "project": "geotechnical-rag-teaching-assistant",
+  "category": "education",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Four-week test scores 9.6% above regular classes, just under a tenth",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Erxing Peng, Kaichun Zhou and Xiaoying Hu, in a study approved by Kashi University's ethics board; a preprint under review at Scientific Reports.",
+  "in_short": "In a three-week engineering course, students first answered on their own, then checked their work with an AI teaching assistant. These classes scored higher on tests than classes taught the usual way, both straight after and four weeks later.",
+  "impact": "On the preprint: overall test scores out of 100 rose from 59.04 to 75.44 in AI-assisted classes and from 57.74 to 68.52 in conventional ones; four weeks later they were 69.53 and 63.45. Observed classroom participation was 82.2% against 63.2%. The AI group kept fewer corrections when working alone: 71.0% against 83.8%.",
+  "caveats": "A preprint by the study's own authors, not yet peer reviewed, with no significance tests or effect sizes. Eight classes in one module; how classes were assigned is not described, and the AI model is not named. The immediate gap is just over a tenth and the four-week gap just under, so the lower rating is used.",
+  "in_detail": "A controlled comparison of four AI-assisted and four conventional classes, 192 student records, in a six-session module built on an earthen heritage conservation case. Students first answered alone and recorded their reasoning; a retrieval-augmented assistant drawing on teacher-chosen materials then offered hints and source passages to check or reject. Both groups had the same case, teaching time and assessment.",
+  "sources": [
+    {
+      "title": "Comparison of AI-assisted and conventional learning in sustainable geotechnical engineering education: earthen heritage conservation case (Research Square preprint)",
+      "url": "https://www.researchsquare.com/article/rs-11531621",
+      "kind": "primary"
+    }
+  ]
+}

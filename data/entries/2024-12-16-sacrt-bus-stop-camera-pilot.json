@@ -1,0 +1,33 @@
+{
+  "id": "2024-12-16-sacrt-bus-stop-camera-pilot",
+  "date": "2024-12-16",
+  "added": "2026-12-27",
+  "title": "AI bus cameras spotted 286 cars blocking stops in a two-route pilot: SacRT",
+  "project": "sacrt-bus-enforcement-cameras",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Count of violations detected; nothing to compare it with",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Sacramento Regional Transit (SacRT) and the City of Sacramento, with Hayden AI cameras and Duncan Solutions processing software.",
+  "in_short": "In a summer pilot on two downtown Sacramento bus routes, AI cameras on buses recorded hundreds of cars parked in bus stops. The transit agency then put the cameras on up to 100 buses.",
+  "impact": "On SacRT's release: a 70-day summer pilot on routes 51 and 30 detected 286 parking violations obstructing bus stops. No tickets were issued in the pilot.",
+  "caveats": "SacRT's own count, with no figures for wrong detections, how often stops were blocked before, or effects on bus speed, reliability or rider access. Each recorded violation is reviewed by city staff, so the count does not show how many would have stood.",
+  "in_detail": "Front-facing cameras on buses detect vehicles parked in bus stops and capture a short video, a licence-plate image, time and location. The city reviews each evidence package before any notice is sent. After the pilot, SacRT announced a warning period from December 2024 and fines from February 2025.",
+  "sources": [
+    {
+      "title": "SacRT partners with City of Sacramento to launch Bus Stop Enforcement Program (SacRT)",
+      "url": "https://www.sacrt.com/?p=19219",
+      "kind": "primary"
+    }
+  ]
+}

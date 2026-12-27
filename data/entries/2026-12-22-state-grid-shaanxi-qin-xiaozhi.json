@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-22-state-grid-shaanxi-qin-xiaozhi",
+  "date": "2026-12-22",
+  "added": "2026-12-27",
+  "title": "AI aide cut needless fault call-outs at a Chinese grid firm, Huawei says: Qin Xiaozhi",
+  "project": "state-grid-shaanxi-qin-xiaozhi",
+  "category": "energy",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Needless call-outs down about a quarter; no baseline counts given",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "State Grid Shaanxi Electric Power with Huawei, which supplied the computing hardware and helped build the assistant.",
+  "in_short": "A provincial power company in China uses an AI assistant to help analyse fault reports and plan inspections of local transformer areas. Huawei says it cut repair trips sent out on false reports by about a quarter.",
+  "impact": "On Huawei's case study: in distribution repair, help with fault analysis cut unnecessary field dispatches caused by false fault reports by 26.2%. Planning a transformer-district inspection fell from six hours, spread across three systems, to ten minutes. In office work it handled 83,000 tasks, and Huawei puts the overall office efficiency gain at 73% and the average productivity gain at 20%. Use: over 2,200 registered users, over 400 daily active users and over 100,000 requests a day.",
+  "caveats": "Huawei's own figures, in a press release and case study, with no baselines, periods or methods, so method is not-stated. The six-hour planning time is one example task. The CNY400 million labour value is an estimate. Effects on repair times for customers are not reported. Close call: filed under energy because the dispatch and inspection figures are grid work. The case study's address hints at an earlier version, so the result may be earlier.",
+  "in_detail": "The assistant runs on Huawei Atlas computing hardware inside State Grid Shaanxi's intranet and was released as version 1.0.0 in June 2026. It connects to several service systems to gather data, drafts documents and inspection plans, analyses outage data, audits cloud accounts and supports security testing. Users span the provincial headquarters, a research institute and 11 city subsidiaries.",
+  "sources": [
+    {
+      "title": "Huawei and State Grid Shaanxi Develop the Qin Xiaozhi AI Employee, Reshaping Grid Operations (PR Newswire Asia)",
+      "url": "https://en.prnasia.com/story/561466-0.shtml",
+      "kind": "primary"
+    },
+    {
+      "title": "Huawei and State Grid Shaanxi Develop the Qin Xiaozhi AI Employee, Reshaping Grid Operations (Huawei case study)",
+      "url": "https://e.huawei.com/eu/case-studies/industries/grid/202609-shanxi-qinxiaozhi",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-18-conditional-yang-mills-gap-lean",
+  "date": "2026-12-18",
+  "added": "2026-12-27",
+  "title": "AI-aided conditional Yang-Mills mass gap proof checked in Lean: Shabir, Gunara, Faizal",
+  "project": "shabir-gunara-faizal-yang-mills",
+  "category": "science",
+  "regions": [
+    "Canada",
+    "Indonesia",
+    "Belgium"
+  ],
+  "org_types": [
+    "research institute",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Conditional result; its open hypotheses hold the unsolved problem",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Arshid Shabir and Mir Faizal of the Canadian Quantum Research Center, with Bobby Eka Gunara of Institut Teknologi Bandung. Faizal is also at UBC Okanagan and Hasselt University.",
+  "in_short": "In a preprint, three physicists used AI tools to help prove that Yang-Mills theory has a mass gap if several unproven conditions hold. A proof checker confirmed the steps, but the conditions include the unsolved core of the problem.",
+  "impact": "On the arXiv preprint: all 474 numbered results (172 theorems, 119 lemmas, 86 propositions and 97 corollaries) are matched to Lean 4 declarations. The checker found no project axioms and no unfinished steps. Given its hypotheses, the main theorem shows a gap between the vacuum and every other energy level, set by a common decay rate.",
+  "caveats": "Reported only by the authors in a preprint; no peer review or outside check was found. The hypotheses enter the Lean proofs as inputs, so the checker does not test them. The authors say building the required data for four-dimensional lattices remains open. AI tools were used in discussions and heavily in drafting, but none is named, and the AI's share of the work is unknown. A phys.org piece on the AI's role would not open.",
+  "in_detail": "The authors work on tuned Wilson lattices, where an energy bound at one fixed physical scale carries over to the full fine-lattice Hamiltonian. That holds if the discarded sectors meet a separate energy estimate, and the bound does not depend on spatial volume. They offer two matching criteria, one based on conductance and one on localization. Open steps include the uniform ultraviolet estimate for the blocked Wilson action and identifying the physical local fields. This is not the OpenAI or Sussman-Alpöge Yang-Mills result.",
+  "sources": [
+    {
+      "title": "Spectral Convergence and Continuum Gap Persistence in Yang-Mills Theory (arXiv)",
+      "url": "https://arxiv.org/abs/2612.30552",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2026-07-13-sacramento-ai-enforcement-vehicles-warnings",
+  "date": "2026-07-13",
+  "added": "2026-12-27",
+  "title": "AI-equipped parking cars sent about 100 bike-lane warnings in two months: Sacramento",
+  "project": "sacramento-ai-enforcement-vehicles",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Count of warnings only; nothing to compare it with",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The City of Sacramento's parking services.",
+  "in_short": "Sacramento fitted three of its own parking enforcement vehicles with AI-assisted cameras to spot cars blocking bike lanes, focusing on school zones. After a warning period, it began issuing tickets.",
+  "impact": "On the city's release: nearly 100 warning notices were issued during the 60-day warning period, and citations of $150 began on July 13, 2026, from three enforcement vehicles.",
+  "caveats": "City's own figure, a count of warnings that shows use, not benefit. No figures on blocked bike lanes, cyclist safety or wrong detections, and the technology supplier is not named. City staff review every potential violation before a citation is issued.",
+  "in_detail": "Cameras on three parking enforcement vehicles use AI-assisted detection to flag vehicles stopped or parked in bike lanes as officers drive their usual routes. The programme started with a warning period on May 13, 2026, and adds to the bus-mounted cameras the city runs with Sacramento Regional Transit.",
+  "sources": [
+    {
+      "title": "City expands bike lane parking citations with three AI-assisted enforcement vehicles (City of Sacramento)",
+      "url": "https://sacramentocityexpress.com/2026/07/13/city-begins-issuing-bike-lane-parking-citations-with-ai-assisted-enforcement/",
+      "kind": "primary"
+    },
+    {
+      "title": "Sacramento expands automated parking enforcement to protect bike lanes and improve safety (City of Sacramento)",
+      "url": "https://sacramentocityexpress.com/2026/05/13/sacramento-expands-automated-parking-enforcement-to-protect-bike-lanes-and-improve-safety/",
+      "kind": "primary"
+    }
+  ]
+}

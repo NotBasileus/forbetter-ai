@@ -1,0 +1,34 @@
+{
+  "id": "2026-11-24-theteacher-ai-pnas-nexus",
+  "date": "2026-11-24",
+  "added": "2026-12-27",
+  "title": "Teacher chatbot study passes peer review; use fell to about a fifth: TheTeacher.AI",
+  "project": "theteacher-ai",
+  "category": "education",
+  "regions": [
+    "Sierra Leone"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed version of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "updates": "2025-02-01-theteacher-ai-leapfrog-web-preprint",
+  "who": "Daniel Björkegren of Columbia University and colleagues, publishing in PNAS Nexus; the preprint's authors include staff of Fab Inc., which built the chatbot.",
+  "in_short": "A study of Sierra Leone teachers using a WhatsApp chatbot passed peer review. Teachers turned to it more than to books or the internet, but most stopped using it within a year and a half. Some figures changed from the preprint.",
+  "impact": "On the PNAS Nexus release: over 500 teachers were trained and over 100 surveyed. 77% used the chatbot for teaching information, against 69% for books and 37% for the internet. Use among trained teachers fell from 62% in month 1 to 19% in month 17. The authors calculate a web page needs 718 times the data of an AI answer, down from 3,107 times in the preprint.",
+  "caveats": "Figures come from the journal's news release; the paper page would not open. The data figure and a 98% cost saving are the authors' calculations; the preprint's second version gave 87%. The release says the tool's first version may not have given most teachers lasting value. No effect on teaching or pupils' learning is reported.",
+  "in_detail": "The design matches the preprint: usage logs, teacher surveys and comparisons of AI answers with web search results for the same queries. Almost 70% of queries were about facts or concepts. The preprint's second version gave active use falling from about 70% to roughly 25%; the journal gives 62% to 19%.",
+  "sources": [
+    {
+      "title": "Could AI leapfrog the web? Evidence from teachers in Sierra Leone (PNAS Nexus news release, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1152493",
+      "kind": "primary"
+    }
+  ]
+}

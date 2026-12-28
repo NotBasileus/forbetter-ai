@@ -1,0 +1,33 @@
+{
+  "id": "2026-10-02-wired-hca-nurses-timpani-schedules",
+  "date": "2026-10-02",
+  "added": "2026-12-28",
+  "title": "Nurses say AI scheduler often gave them shifts they had not asked for: HCA Timpani",
+  "project": "hca-timpani-scheduling",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "company"
+  ],
+  "maturity": "at-scale",
+  "significance": "minor",
+  "significance_reason": "Nurses' accounts; nothing measured against a baseline",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "setback",
+  "who": "Wired reporters interviewing six HCA Healthcare nurses, two of them National Nurses United leaders, as summarised by Becker's Hospital Review.",
+  "in_short": "Nurses at HCA hospitals told Wired that an AI scheduling tool often put them on shifts they had not asked for. One nurses' union filed a grievance. HCA disputes the accounts.",
+  "impact": "Per Becker's Hospital Review's summary of Wired's report of 2 October 2026, Wired spoke with six HCA nurses. A Florida critical care nurse asked for 50 specific 12-hour shifts over four months and was given different shifts more than half the time. The union of about 500 nurses at an HCA psychiatric center in Missouri filed a grievance over the software. HCA says Timpani schedules nurses on an average of 1% of their requested days off.",
+  "caveats": "Accounts from six nurses, two of them union leaders, not measured rates. The Wired story would not open, so figures come from Becker's summary. HCA says the claims misrepresent the tool and that nurses get their scheduling preferences 98% of the time. It says nursing leaders review and adjust schedules. Rated a setback because the people the tool affects report it failing them in use.",
+  "in_detail": "Timpani runs on Palantir's Foundry platform and has been rolled out by HCA since 2023. It forecasts patient volumes and staffing needs and builds nursing schedules automatically. Wired reports it is used at roughly 130 HCA locations. HCA says schedule building now takes nurse leaders as little as two hours a month. The report is interview journalism, with no system-wide data on how often requests were missed.",
+  "sources": [
+    {
+      "title": "HCA nurses raise questions over AI-enabled scheduling tool (Becker's Hospital Review)",
+      "url": "https://www.beckershospitalreview.com/quality/nursing/hca-nurses-raise-questions-over-ai-enabled-scheduling-tool/",
+      "kind": "independent"
+    }
+  ]
+}

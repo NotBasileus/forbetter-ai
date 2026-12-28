@@ -1,0 +1,37 @@
+{
+  "id": "2026-09-04-claude-fermat-last-theorem-lean",
+  "date": "2026-09-04",
+  "added": "2026-12-28",
+  "title": "AI agents finished a computer-checked proof of Fermat's Last Theorem in 11 days: Claude",
+  "project": "anthropic-flt-formalization",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Known proof formalized in 11 days; no like-for-like human comparison",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Anthropic, using the Prove2Me coordination platform designed by Columbia University researchers; reviewed by Kevin Buzzard of Imperial College London.",
+  "in_short": "Teams of AI agents wrote out the whole proof of Fermat's Last Theorem in a form a computer can check, in under two weeks. The mathematician leading a years-long human effort to do the same compiled the code and ran the standard check himself.",
+  "impact": "On Anthropic's post: dozens of Claude agents worked largely on their own for 11 days. They proved about 30,300 computer-verifiable theorems, 29,500 of them used in the final proof, in about 13 million lines of Lean code. The proof relies only on Lean's three standard axioms, and a comparator confirmed it proves Mathlib's statement of the theorem. TNW reports that Buzzard compiled the code himself and ran the standard checking tool.",
+  "caveats": "It formalizes a proof mathematicians already accept and, Buzzard says, adds nothing new to the mathematics. It follows a 1995 account of Wiles's proof, not the modern route Buzzard's project is building. Mathlib cannot take the code as it stands. The human-led project is unfinished and follows another route, so there is no like-for-like time comparison. Run with an unreleased internal model.",
+  "in_detail": "A multi-agent harness built on Claude Code and coordinated through the Prove2Me platform used about six billion output tokens. The model was an internal one that Anthropic likens to Claude Fable 5.1. Early runs failed when agents lost track of the project, though they still supplied about 7% of the final non-boilerplate lines. Buzzard inspected about 100 lines that were neither definitions nor proofs and found a convenience tactic. The code is public on GitHub.",
+  "sources": [
+    {
+      "title": "Formalizing Fermat's Last Theorem (Anthropic)",
+      "url": "https://anthropic.com/research/formalizing-fermats-last-theorem",
+      "kind": "primary"
+    },
+    {
+      "title": "The man paid to prove Fermat by hand says Claude did it in 11 days (TNW)",
+      "url": "https://thenextweb.com/news/anthropic-claude-fermat-last-theorem-lean-buzzard",
+      "kind": "independent"
+    }
+  ]
+}

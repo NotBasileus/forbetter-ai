@@ -1,0 +1,33 @@
+{
+  "id": "2026-09-01-nigeria-askfme-retrieval-accuracy",
+  "date": "2026-09-01",
+  "added": "2026-12-28",
+  "title": "Ministry help desk on WhatsApp found the right material 80% of the time in tests: AskFME",
+  "project": "nigeria-askfme",
+  "category": "public-services",
+  "regions": [
+    "Nigeria"
+  ],
+  "org_types": [
+    "public agency",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy figures only; no comparison with the usual way",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Nigeria's Federal Ministry of Education ICT department, with AI expert Anthony Udeh and support from EdTech Hub's Ministry of Education AI Challenge.",
+  "in_short": "Nigeria's education ministry built a WhatsApp help desk that answers questions from official policies and school census data. Outside testers found it pulled the right material most of the time, and unsure answers go to staff.",
+  "impact": "On EdTech Hub's September 2026 report, 22 external evaluators from 10 organisations tested AskFME. Retrieval accuracy was 74.5% at first and 80% after fine-tuning.",
+  "caveats": "There is no comparison with how people got answers before, and no figures on use or answer times. The rise from 74.5% to 80% compares two versions of the same tool. The report is by EdTech Hub, which supported the work. The WhatsApp channel is live and open to the public, but no use figures are reported. The report prints only the month, so the entry is dated to its 1st.",
+  "in_detail": "AskFME answers policy questions from official documents and data questions from the national school census. Answers it is unsure of go to a person. The evaluation was a structured test by outside reviewers that measured how often the system retrieved the right material. The report says the ministry's team of eight can run it without expert support.",
+  "sources": [
+    {
+      "title": "Ministry of Education AI Challenge: Insights from Six Countries (EdTech Hub)",
+      "url": "https://docs.edtechhub.org/lib/2NUWFK64/download/9IPG4VPM",
+      "kind": "primary"
+    }
+  ]
+}

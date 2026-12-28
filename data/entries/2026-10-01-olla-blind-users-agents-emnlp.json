@@ -1,0 +1,33 @@
+{
+  "id": "2026-10-01-olla-blind-users-agents-emnlp",
+  "date": "2026-10-01",
+  "added": "2026-12-28",
+  "title": "Peer review confirms AI desktop agent fully completed half of blind users' requests: OLLA",
+  "project": "stony-brook-olla-computer-use-agent",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "mixed",
+  "updates": "2026-09-01-olla-blind-users-computer-use-agents",
+  "who": "Researchers at Stony Brook University and Old Dominion University, at the EMNLP 2026 conference.",
+  "in_short": "The study of blind users giving an AI agent commands to run their desktop programs passed peer review. The best model still fully completed only about half of their requests.",
+  "impact": "The published paper's abstract gives the same headline figures as the preprint. It reports 1,258 commands from 8 blind users across 12 applications, with GPT-5 reaching the highest success rate, 52.5%. Four other models were re-run on the same commands.",
+  "caveats": "Same 8-person, three-week study as the preprint, by the prototype's builders. The ACL Anthology gives only the month, October 2026, so the entry is dated to the 1st; the exact publication date may differ.",
+  "in_detail": "Published in the Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP) in Budapest, pages 40189 to 40209. Only the abstract was checked for changes from the preprint.",
+  "sources": [
+    {
+      "title": "Are We There Yet? Assessing Computer-Use Agents for Blind Users' Accessible Interaction with Desktop Applications (EMNLP 2026, ACL Anthology)",
+      "url": "https://aclanthology.org/2026.emnlp-main.1763/",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2026-10-21-world-bank-ai-coach-ethiopia-pilot",
+  "date": "2026-10-21",
+  "added": "2026-12-28",
+  "title": "AI lesson feedback app piloted with about 350 teachers in Ethiopia: AI-Coach",
+  "project": "world-bank-ai-coach-ethiopia",
+  "category": "education",
+  "regions": [
+    "Ethiopia"
+  ],
+  "org_types": [
+    "intergovernmental",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Pilot reach and teachers' impressions only; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The World Bank Group and the government of Ethiopia.",
+  "in_short": "Teachers in Ethiopia recorded their lessons and got AI feedback on how they teach, through a phone app. In a pilot, teachers found the feedback timely and practical, the World Bank says; effects on teaching or learning were not measured.",
+  "impact": "On the World Bank's feature: AI-Coach was piloted with close to 350 English and mathematics teachers. Early experiences suggested teachers found its feedback timely, tailored and practical. One English teacher quoted reported positive changes in teaching and learning since starting to use it.",
+  "caveats": "The World Bank's own account of a pilot it ran with the government, with no figures beyond the number of teachers. No measure of teaching quality or students' learning is reported, and how teachers' views were gathered is not stated. The page shows 21 October 2026, but its address carries 2 October, so the result may be slightly earlier.",
+  "in_detail": "Teachers record lessons on phones they already own, and the app returns feedback on student engagement, questioning and instructional quality. The feedback is grounded in the science of learning and draws on classroom observations, teacher reflections and teaching evaluations. It is built to work with intermittent internet. The report gives a pilot head count and qualitative impressions, with no comparison group or pilot dates.",
+  "sources": [
+    {
+      "title": "Small AI, Big Learning Possibilities (World Bank)",
+      "url": "https://www.worldbank.org/en/news/feature/2026/10/02/small-ai-big-learning-possibilities",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "2026-10-23-mila-nrcan-wildfire-hazard-surrogate",
+  "date": "2026-10-23",
+  "added": "2026-12-28",
+  "title": "AI maps wildfire hazard 800 times faster, but only approximates simulator: Mila, NRCan",
+  "project": "mila-nrcan-burnp3-surrogate",
+  "category": "weather",
+  "regions": [
+    "Canada"
+  ],
+  "org_types": [
+    "research institute",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Over 800 times faster, but maps only approximate the simulator's",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Mila, the Quebec AI institute, with the Canadian Forest Service at Natural Resources Canada, which runs the BurnP3+ simulator.",
+  "in_short": "In tests on past simulator runs, an AI model drew Canadian wildfire hazard maps in minutes instead of more than a day. Its maps only approximate the standard simulator's, and they often put an area in a different hazard class.",
+  "impact": "On the arXiv preprint: for a central Quebec region, BurnP3+ took 38.9 hours on 32 processor cores. The AI model ran about 806 times faster on a 4-core processor, taking 173.6 seconds end to end. On a graphics card it was about 3,432 times faster. Against BurnP3+ in national test regions, its burn-probability maps had a rank correlation of 0.91. On a 13-class hazard scale it matched BurnP3+'s class about 47.6% of the time, and was within one class about 87.3%.",
+  "caveats": "Tested on simulator outputs by the team that built it, in a preprint not yet peer reviewed. It was not checked against real fires and inherits BurnP3+'s limits. An NRCan researcher calls its outputs imperfect approximations; it complements BurnP3+ and no routine use is reported. Rated mixed, the lower reading, as speed comes with a measured loss of fidelity. The preprint's posting date could not be confirmed; the entry is dated by BetaKit.",
+  "in_detail": "A multi-task U-Net surrogate takes spatial, weather and fire-size inputs. It predicts the burn probability, fire intensity and rate of spread that the BurnP3+ stochastic simulator would produce. The authors score it with normalized error, bias, Spearman and concordance correlation, plus hazard-class agreement and counterfactual tests. Spread rate tracked the simulator least well (Spearman 0.78). Light fine-tuning on one scenario of a separate regional study cut burn-probability error by over 90% on other scenarios.",
+  "sources": [
+    {
+      "title": "Accelerating Wildfire Hazard Mapping Across Canada with an AI Surrogate Modelling Framework (arXiv 2610.30170)",
+      "url": "https://arxiv.org/pdf/2610.30170",
+      "kind": "primary"
+    },
+    {
+      "title": "Mila, federal researchers develop AI tool to better predict wildfire behaviour (BetaKit)",
+      "url": "https://betakit.com/mila-federal-researchers-develop-ai-tool-to-better-predict-wildfire-behaviour/",
+      "kind": "independent"
+    }
+  ]
+}

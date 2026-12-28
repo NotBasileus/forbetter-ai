@@ -1,0 +1,6 @@
+{
+  "id": "pppl-micer-ml-analysis",
+  "name": "PPPL machine-learning MICER analysis",
+  "description": "A Princeton Plasma Physics Laboratory machine-learning system that quickly analyses light from DIII-D's main-ion charge exchange diagnostic, used to estimate the fuel's temperature, rotation and density.",
+  "status": "active"
+}

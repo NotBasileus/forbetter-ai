@@ -1,0 +1,6 @@
+{
+  "id": "mila-nrcan-burnp3-surrogate",
+  "name": "Mila and NRCan BurnP3+ AI surrogate",
+  "description": "A deep learning model from Mila and Natural Resources Canada that quickly approximates the BurnP3+ wildfire simulator's maps of burn probability, fire intensity and spread rate.",
+  "status": "active"
+}

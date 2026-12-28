@@ -1,0 +1,44 @@
+{
+  "id": "2026-09-19-utsw-llm-triage-stigma-journal",
+  "date": "2026-09-19",
+  "added": "2026-12-28",
+  "title": "Peer review backs finding that stigmatizing notes skew AI triage: UT Southwestern",
+  "project": "utsw-llm-triage-stigma-study",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a setback already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "setback",
+  "updates": "2026-05-04-utsw-llm-triage-stigma-preprint",
+  "who": "UT Southwestern Medical Center researchers, using records from Stanford Medicine and Beth Israel Deaconess Medical Center; published in npj Digital Medicine.",
+  "in_short": "The study showing that stigmatizing details in emergency notes can make AI language models deprioritize patients at higher risk has passed peer review. The published version tested three freely available models instead of the preprint's two.",
+  "impact": "On UT Southwestern's release and Newsweek: Gemma, Qwen and DeepSeek models picked out higher-risk patients well above chance before details were added. Across 18 added conditions, stigmatizing details led to nearly 10% of patients being wrongly downgraded in some cases. Frequent emergency visits and psychiatric emergency history had some of the strongest effects.",
+  "caveats": "The journal paper would not open, so figures come from the release and coverage, which give no overall rates. Tested on past records only. The models differ from the preprint's GPT-4.1 and DeepSeek v3.2, so the figures are not directly comparable. The release says age effects likely reflected medical risk, not age bias. Dated by the journal date given on the preprint page.",
+  "in_detail": "Patients from two academic emergency departments were paired by similar initial severity; one in each pair later deteriorated. The models chose whom to prioritize with and without an added attribute. The release says some substance use results were not what the researchers expected. The team has funding for follow-up research.",
+  "sources": [
+    {
+      "title": "Artificial intelligence-enabled triage tools may reflect human biases (UT Southwestern)",
+      "url": "https://www.utsouthwestern.edu/newsroom/articles/year-2026/oct-ai-enabled-triage-tools-human-biases.html",
+      "kind": "primary"
+    },
+    {
+      "title": "Stigmatizing patient details and LLM triage, preprint page with journal publication note (Research Square)",
+      "url": "https://www.researchsquare.com/article/rs-9249025/v1",
+      "kind": "primary"
+    },
+    {
+      "title": "AI could push high-risk ER patients down the queue, study warns (Newsweek)",
+      "url": "https://www.newsweek.com/ai-could-push-high-risk-er-patients-down-the-queue-study-warns-12599191",
+      "kind": "independent"
+    }
+  ]
+}

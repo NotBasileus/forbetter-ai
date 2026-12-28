@@ -1,0 +1,33 @@
+{
+  "id": "2026-09-01-sierra-leone-edith-document-search",
+  "date": "2026-09-01",
+  "added": "2026-12-28",
+  "title": "WhatsApp assistant sped document search for officials but was taken offline: EDITH",
+  "project": "sierra-leone-edith",
+  "category": "public-services",
+  "regions": [
+    "Sierra Leone"
+  ],
+  "org_types": [
+    "public agency",
+    "nonprofit"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Recalled times only; the faster figure is a best case",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "setback",
+  "who": "The delivery team of Sierra Leone's education ministry (MBSSE), with AI expert Mohamed Alpha and support from EdTech Hub's Ministry of Education AI Challenge.",
+  "in_short": "Sierra Leone's education ministry gave officials a WhatsApp assistant for policy documents and data. District directors said searches that took 5 minutes or more could take as little as a few seconds. But it was taken offline after concerns it could share sensitive teacher data, and users reported outdated data and poor connections.",
+  "impact": "On EdTech Hub's September 2026 report, 102 people had accessed EDITH, 61 of them authorised. At a workshop, all 17 district directors said finding a document had taken at least 5 minutes before. Fourteen said it took 15 minutes to over half an hour. With EDITH, retrieval took as little as a few seconds, by their feedback and a survey, not timed trials. All survey respondents rated retrieval faster or much faster.",
+  "caveats": "Times are directors' recollections, not timed tests, and the faster figure is a best case. The team took the tool offline after concerns it could share sensitive teacher data. Users also cited outdated data and poor connectivity, and no restart date is given. The report is by EdTech Hub, which supported the work. Rated a setback because the tool was withdrawn. Dated to the 1st of the report's month.",
+  "in_detail": "EDITH runs on the existing Chatbase chatbot platform over WhatsApp and builds on an earlier, discontinued FabAI tool. It answers officials' policy and data questions, with role-based access codes guarding internal data. The evidence is a before-and-after comparison from users' feedback at a workshop and a survey, with no comparison group.",
+  "sources": [
+    {
+      "title": "Ministry of Education AI Challenge: Insights from Six Countries (EdTech Hub)",
+      "url": "https://docs.edtechhub.org/lib/2NUWFK64/download/9IPG4VPM",
+      "kind": "primary"
+    }
+  ]
+}

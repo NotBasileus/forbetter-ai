@@ -1,0 +1,46 @@
+{
+  "id": "2026-10-14-probabilistic-bias-correction-nature",
+  "date": "2026-10-14",
+  "added": "2026-12-28",
+  "title": "Peer review confirms AI correction for 2 to 6 week forecasts: Microsoft, MIT",
+  "project": "microsoft-subseasonal-ml",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university",
+    "intergovernmental",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2026-04-17-probabilistic-bias-correction-subseasonal-preprint",
+  "who": "Researchers from Harvard College, the University of Toronto, IMPA, MIT, DTN, ECMWF and Microsoft, published in Nature.",
+  "in_short": "A machine learning method that corrects forecasts two to six weeks ahead has passed peer review in Nature. It was first posted as a preprint in April. In tests on past forecasts and a contest, its makers say it beat long-term averages in that range and predicted extreme weather better.",
+  "impact": "On MIT News and its release on EurekAlert: the winning contest entry applied the correction to ECMWF's model combined with another model. It doubled the original model's forecasting accuracy over two to six weeks. Its forecasts beat long-term climate averages in that range, and it ranked first in ECMWF's forecasting competition. It also showed a statistically significant gain in predicting extreme weather.",
+  "caveats": "The Nature paper would not open, so its figures could not be compared with the preprint's. The release gives only the doubling, without a skill measure. Tested on past forecasts and a forecasting contest, not in routine use; Kenya's weather service has asked about using it. The release does not mention the preprint.",
+  "in_detail": "The journal version is titled Advancing Subseasonal Forecasting with Machine Learning. It presents probabilistic bias correction as a low-cost, open-source add-on that can sit on top of any forecast model. The correction keeps learning as new forecasts and data arrive. ECMWF's own standard non-AI correction worsened extreme-weather prediction, the release says, while this one improved it.",
+  "sources": [
+    {
+      "title": "Researchers improve weather forecasts looking two to six weeks out (MIT News)",
+      "url": "https://news.mit.edu/2026/researchers-improve-weather-forecasts-looking-two-six-weeks-out-1014",
+      "kind": "primary"
+    },
+    {
+      "title": "Researchers improve weather forecasts looking two to six weeks out (EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1147173",
+      "kind": "primary"
+    },
+    {
+      "title": "Predicting the weather weeks in advance has always been a challenge, until now (Boston Globe)",
+      "url": "https://www.bostonglobe.com/2026/11/13/metro/mit-weather-forecasting-study-ai/",
+      "kind": "independent"
+    }
+  ]
+}

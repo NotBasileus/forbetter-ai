@@ -1,0 +1,32 @@
+{
+  "id": "2026-09-29-texas-am-feedlot-vision-bunk-sensors",
+  "date": "2026-09-29",
+  "added": "2026-12-28",
+  "title": "Off-the-shelf vision AI mostly agreed with feed-bunk sensors on cattle feeding: Texas A&M",
+  "project": "texas-am-feedlot-computer-vision",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Agreement with sensors and labels; no other method compared",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at Texas A&M University's Institute of Data Science and departments of animal science, engineering and computer science.",
+  "in_short": "In research tests at a university feedlot, ready-made image AI watching feed bunks mostly agreed with electronic sensors on when cattle were eating. Related tools graded bunk feed and told animals apart with little or no hand labeling.",
+  "impact": "On the Journal of Animal Science paper: a pretrained Mask R-CNN model, used without retraining, detected feeding at individual bunks. Against GrowSafe bunk sensors it reached 87.2% precision, 89.1% recall and an 88.2% F1 score over 98,720 frame-bunk classifications. A ResNet18 trained on 183 labeled images sorted bunks into six feed grades with 91% accuracy on 7,905 images. The best label-free clustering identified animals with an adjusted Rand index of 0.96.",
+  "caveats": "One research feedlot, measured by the authors; no commercial farm or farmer use. Agreement with sensors and expert labels is not compared with any other camera or labeling method. No effect on feed costs, animal health or weight gain is reported. The authors say long-term re-identification of animals is still unsolved. The work was presented at a July 2025 symposium, so some results may have been shown earlier.",
+  "in_detail": "A symposium review of computer vision for precision livestock farming, with three data-efficient case studies. A COCO-pretrained detector was used without retraining, and a transfer-learned classifier sorted six bunk grades. DBSCAN and k-means clustering of image features separated individual animals. The authors name scarce open datasets and spatiotemporal modeling as open problems.",
+  "sources": [
+    {
+      "title": "ASAS-NANP symposium: mathematical modeling in animal nutrition: data-efficient computer vision for precision livestock farming (Journal of Animal Science)",
+      "url": "https://academic.oup.com/jas/article/8847226",
+      "kind": "primary"
+    }
+  ]
+}

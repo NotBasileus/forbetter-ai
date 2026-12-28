@@ -1,0 +1,34 @@
+{
+  "id": "2026-10-19-nmed-leaktracer-year-one",
+  "date": "2026-10-19",
+  "added": "2026-12-28",
+  "title": "Satellite AI flagged 216 leaks in 28 New Mexico water systems in a year: NMED LeakTracer",
+  "project": "nmed-leaktracer",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Leak count with no baseline; water saving only estimated",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The New Mexico Environment Department with ASTERRA, which analyses the satellite data, field inspectors and the participating utilities.",
+  "in_short": "In its first statewide year, the program's satellite radar and AI found hundreds of hidden leaks in small New Mexico water systems. It followed a five-community pilot. The state does not yet track repairs or water saved.",
+  "impact": "From GovTech's report of the state's year-one figures. The program inspected 181 miles of pipe for 28 utilities and identified 216 leaks. Of these, 45 were on mains, 54 on service lines and 117 on customer-owned lines. The state estimates that fixing all of them would recover about 898,000 gallons a day; this assumes every leak is repaired. By July 2026, 43 utilities had signed up.",
+  "caveats": "Figures from the state program, repeated by GovTech, with no outside check. Leak counts only: the state does not track repairs, so no water saving has been measured. There is no comparison with leaks found other ways. More than half the leaks were on customers' own pipes. The state's year-one summary did not open, so the result may be earlier.",
+  "in_detail": "ASTERRA analyses L-band radar returns, which reach up to 10 feet underground. AI separates the signal of chlorinated drinking water from rain or groundwater. Flagged points are matched with utility pipe maps and checked by field inspectors; utilities decide on and pay for repairs. The service is open to public systems serving fewer than 20,000 people. The first year took the work from a five-community pilot to a statewide program.",
+  "sources": [
+    {
+      "title": "New Mexico looks to space for help combatting water waste (GovTech, 19 October 2026)",
+      "url": "https://www.govtech.com/products/new-mexico-looks-to-space-for-help-combatting-water-waste",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2026-01-23-nmed-satellite-leak-pilot"
+}

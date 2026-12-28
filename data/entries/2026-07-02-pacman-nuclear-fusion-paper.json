@@ -1,0 +1,34 @@
+{
+  "id": "2026-07-02-pacman-nuclear-fusion-paper",
+  "date": "2026-07-02",
+  "added": "2026-12-28",
+  "title": "Peer review confirms AI control framework for a fusion reactor: PACMAN",
+  "project": "pacman-diii-d-ai-control",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer-reviewed confirmation of a result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at Princeton University and the Princeton Plasma Physics Laboratory, with Japan's National Institutes for Quantum Science and Technology.",
+  "in_short": "A system that lets AI models help control a research fusion reactor, first posted as a preprint, passed peer review. The team's release adds that one model warned of a plasma instability a fifth of a second ahead.",
+  "impact": "From Princeton's release of 2 September 2026 on the Nuclear Fusion paper of 2 July 2026, which did not open. The framework typically runs in about 20 ms per cycle and was used in five DIII-D experiments. One model predicted a tearing instability about 200 ms ahead, and the framework steered all six gyrotron heaters at once. Building it and installing the first model took months; the second model took a couple of days.",
+  "caveats": "Figures from the university's release; the paper did not open, so changes from the preprint are unknown. No accuracy or success rates, and no comparison with standard control, are reported. One research reactor; use on other reactors is the researchers' expectation, not shown. Physicists still review and tune each experiment.",
+  "in_detail": "PACMAN reads plasma measurements, runs machine-learning predictors and controllers, and sends commands to heating, magnet and gas systems. Its output stage enforces hardware limits, and people still set the control goals. The release compares the 20 ms loop with an operator's response time of seconds, but that is not a measured comparison. The authors give the full design and five experimental applications.",
+  "sources": [
+    {
+      "title": "PACMAN AI framework for controlling fusion systems safely makes key decisions in milliseconds (Princeton University, EurekAlert, 2 September 2026)",
+      "url": "https://www.eurekalert.org/news-releases/1142147",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2025-11-11-pacman-diii-d-ai-control-preprint"
+}

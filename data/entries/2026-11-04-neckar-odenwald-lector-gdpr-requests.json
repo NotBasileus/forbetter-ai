@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-04-neckar-odenwald-lector-gdpr-requests",
+  "date": "2026-11-04",
+  "added": "2026-12-28",
+  "title": "AI cut data access request handling from weeks to hours in a pilot: Neckar-Odenwald-Kreis",
+  "project": "neckar-odenwald-lector-ai-mail",
+  "category": "public-services",
+  "regions": [
+    "Germany"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "moderate",
+  "significance_reason": "Request turnaround fell over 90% against the earlier process",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The Neckar-Odenwald-Kreis district office with the start-up Lector.ai, in the Agentic AI Hub of Germany's digital ministry (BMDS).",
+  "in_short": "A German district office tested an AI agent on requests from people asking what personal data it holds about them. In the pilot, the time to deal with a request fell from weeks to hours.",
+  "impact": "On the federal Agentic AI Hub results report, turnaround for data protection access requests in the district's pilot fell by over 90%. It went from 2 to 4 weeks to a few hours, or at most a day. Coordination with other offices fell from 4 to 8 hours to 30 to 60 minutes. Internal waiting fell from 5 to 15 days to a few minutes. A Kommunal guest article of 4 November 2026 reported the same fall, from several weeks to a few hours.",
+  "caveats": "The program's own report, based on the pilot partners' KPI reports, with no outside check. It gives no method or number of requests for this pilot. It does not say whether live requests were used or whether replies were complete and correct. It is undated; the entry is dated by the Kommunal article, and the result is likely from mid-2026.",
+  "in_detail": "The federal Agentic AI Hub paired start-ups with 19 municipalities in 20 pilots from March to May 2026. Neckar-Odenwald-Kreis used Lector.ai's agent to process incoming post, including access requests under the EU's data protection rules. The report gives times for whole requests, for coordination with other offices and for internal waiting. Its evaluation combined questionnaires, KPI reports and interviews, with no comparison group described.",
+  "sources": [
+    {
+      "title": "Ergebnisbericht Agentic AI Hub (Federal Ministry for Digital Transformation, in German)",
+      "url": "https://bmds.bund.de/fileadmin/BMDS/Dokumente/48-Anlage-Ergebnisbericht_Agentic_AI-Hub_.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "KI-Agenten: Verstärkung für das Rathaus (Kommunal, in German)",
+      "url": "https://kommunal.de/ki-agenten-verstaerkung-fuer-das-rathaus",
+      "kind": "independent"
+    }
+  ]
+}

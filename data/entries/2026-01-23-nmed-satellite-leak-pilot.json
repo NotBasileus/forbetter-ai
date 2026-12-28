@@ -1,0 +1,48 @@
+{
+  "id": "2026-01-23-nmed-satellite-leak-pilot",
+  "date": "2026-01-23",
+  "added": "2026-12-28",
+  "title": "Satellite AI found over 78 verified leaks in five rural water systems: NMED LeakTracer",
+  "project": "nmed-leaktracer",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Leak count with no baseline; water saving only estimated",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The New Mexico Environment Department with ASTERRA, a satellite leak-detection company, and the engineering firm McKim & Creed.",
+  "in_short": "In a 2025 pilot, satellite radar and AI flagged hidden underground leaks for five small New Mexico water systems. Crews verified dozens of them. The water saved was estimated, not measured.",
+  "impact": "From the New Mexico Environment Department's release of 23 January 2026. The pilot in five communities identified more than 78 verified leaks in the first half of 2025. The department estimated the savings at 345,000 gallons a day; this is an estimate, not a measurement. ASTERRA's own release counted 82 leaks found across the five utilities.",
+  "caveats": "Figures from the state and the company, with no outside check. No count of repairs or measured water saving is given, and the two releases give different leak counts. There is no comparison with leaks the systems found before. ASTERRA's November 2025 release gave the water estimate but no leak count, so the entry is dated by the state's release.",
+  "in_detail": "LeakTracer pairs L-band synthetic aperture radar images with machine learning to flag soil-moisture anomalies that may be leaking treated water. Ground crews check these points of interest, and an engineering firm uses hydro-acoustic microphones to pinpoint leaks and estimate flow. The pilot covered Truth or Consequences, Bernalillo, Cloudcroft, Timberon and Tranquillo Pines. The state then opened the service, free, to rural systems serving fewer than 20,000 people.",
+  "sources": [
+    {
+      "title": "NMED launches satellite-based leak detection program (New Mexico Environment Department, 23 January 2026)",
+      "url": "https://www.env.nm.gov/wp-content/uploads/2026/01/2026-01-23-COMMS-NMED-launches-satellite-based-leak-detection-program-Final.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "New Mexico expands state funded satellite leak detection program following breakthrough success in Truth or Consequences (ASTERRA, Business Wire)",
+      "url": "https://www.businesswire.com/news/home/20260128042023/en/New-Mexico-Expands-State-Funded-Satellite-Leak-Detection-Program-Following-Breakthrough-Success-in-Truth-or-Consequences",
+      "kind": "primary"
+    },
+    {
+      "title": "New Mexico sets national standard in smart water management with ASTERRA partnership (ASTERRA, Business Wire, November 2025)",
+      "url": "https://www.businesswire.com/news/home/20251119369130/en/New-Mexico-Sets-National-Standard-in-Smart-Water-Management-With-ASTERRA-Partnership",
+      "kind": "primary"
+    },
+    {
+      "title": "Report on New Mexico's satellite and AI leak detection for rural water systems (StateScoop, 25 February 2026)",
+      "url": "https://statescoop.com/new-mexico-satellites-ai-rural-water-systems-leaks/",
+      "kind": "independent"
+    }
+  ]
+}

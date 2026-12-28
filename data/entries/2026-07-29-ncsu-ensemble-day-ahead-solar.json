@@ -1,0 +1,32 @@
+{
+  "id": "2026-07-29-ncsu-ensemble-day-ahead-solar",
+  "date": "2026-07-29",
+  "added": "2026-12-28",
+  "title": "Combined AI models improved next-day solar forecasts a few percent: NC State",
+  "project": "ncsu-ensemble-solar-forecasting",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Several percent better than another research model, not operational forecasts",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Researchers at North Carolina State University, using data from the Los Angeles Department of Water and Power and the Imperial Irrigation District.",
+  "in_short": "On past data from two California utilities, combining several machine learning models forecast next-day solar power a few percent better than the best one alone. The utilities' own forecasts were not compared.",
+  "impact": "From NC State's release on the Journal of Cleaner Production paper. The data ran from January 2019 to December 2022. It came from the Los Angeles Department of Water and Power and the Imperial Irrigation District. Ensembles improved the error-based skill score by several percent across seasons over the best single model, a BiLSTM network. The best gains were up to 13% for Los Angeles and up to 11% for Imperial in favourable seasons.",
+  "caveats": "Tested on past records only; the utilities supplied data but are not said to use the method. The baseline is another research model, not the utilities' operational forecast, so there is no usable comparison with what they had. Rated on the typical gain, not the up-to figures. The authors say results depend on the region. An earlier preprint was not checked.",
+  "in_detail": "The team trained seven machine learning models on more than 20,000 hours of weather and solar output data. It picked the BiLSTM as the most consistent single model. They then tested a multi-input ensemble and a weighted average of model outputs for day-ahead forecasts. The multi-input ensemble did more consistently better for Los Angeles; weighted averaging gave stronger, more consistent gains for Imperial.",
+  "sources": [
+    {
+      "title": "NC State release on ensembles of machine learning models for day-ahead solar forecasting (NC State News, 3 August 2026)",
+      "url": "https://news.ncsu.edu/?p=1536846",
+      "kind": "primary"
+    }
+  ]
+}

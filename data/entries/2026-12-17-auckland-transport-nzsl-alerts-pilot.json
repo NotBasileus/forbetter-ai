@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-17-auckland-transport-nzsl-alerts-pilot",
+  "date": "2026-12-17",
+  "added": "2026-12-28",
+  "title": "Deaf community backed AI sign language train alerts; service paused: Auckland Transport",
+  "project": "auckland-transport-nzsl-alerts",
+  "category": "accessibility",
+  "regions": [
+    "New Zealand"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Feedback summary only; no figures or comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Auckland Transport, with Kara Technologies, whose AI turns text into New Zealand Sign Language.",
+  "in_short": "In a three-month pilot, some Auckland train disruption alerts came with a video of a digital avatar signing them in New Zealand Sign Language. Deaf community members supported it and wanted it expanded, but the transport agency has paused it for more research.",
+  "impact": "On Auckland Transport's own page: the pilot ran for three months from mid-June on the East West Line. Some disruption alerts in the AT Mobile app linked to signed avatar videos. AT says the product proved reliable and kept improving, that community feedback supported the pilot, and that Deaf community members wanted the service expanded. No user numbers, alert counts or accuracy figures are given.",
+  "caveats": "The operator's own summary of feedback; its full engagement report would not open, so any figures in it are not used. Feedback also named areas to improve, not described on the page. AT will not start a second phase for now, saying it needs more research on Deaf travellers' needs across the whole journey. Dated by the page's last update; the completion notice may have been posted earlier.",
+  "in_detail": "Kara Auto Translate generates New Zealand Sign Language from written English. It uses signs built from motion-capture recordings of Deaf signers, played by an avatar called Tūī. Auckland Transport attached these videos to selected train disruption alerts in its app and gathered feedback from the Deaf community during the pilot. The agency reports reliability and support qualitatively, without measured accuracy or use figures.",
+  "sources": [
+    {
+      "title": "NZSL AT Mobile app alerts pilot (Auckland Transport)",
+      "url": "https://at.govt.nz/nzsl-app-alerts",
+      "kind": "primary"
+    }
+  ]
+}

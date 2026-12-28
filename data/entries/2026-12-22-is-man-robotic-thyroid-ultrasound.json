@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-22-is-man-robotic-thyroid-ultrasound",
+  "date": "2026-12-22",
+  "added": "2026-12-28",
+  "title": "Robot scanned thyroids on its own in over nine of ten trial exams: IS-MAN",
+  "project": "is-man-robotic-thyroid-ultrasound",
+  "category": "health",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Compared with junior radiologists, but no comparison figures available",
+  "evidence": "peer-reviewed",
+  "method": "randomized",
+  "outcome": "advance",
+  "who": "Academic medical researchers in Guangzhou, China; the coverage read does not name their institutions.",
+  "in_short": "In a trial at two centres, an AI-run robot scanned people's thyroids without a sonographer in over nine of ten exams. Almost all participants said the exam felt safe.",
+  "impact": "From Healthcare IT News coverage of the Nature Biomedical Engineering paper, which did not open. In a study of 301 participants, the robot completed 91.7% of scans. Thyroid nodule risk grading from its images reached an area under the curve of 0.849. Of the participants, 98.7% said the exam felt safe.",
+  "caveats": "Only news coverage was read, so comparison figures, institutions and any earlier preprint could not be checked. The paper reports better scan completeness and image quality than junior radiologists, with no figures given, so significance is minor. Safety is participants' own view. Dated from the coverage's report that the paper appeared that Tuesday; the result may be earlier.",
+  "in_detail": "IS-MAN splits the work between two agents. A cognition agent interprets the task, assesses its own work and plans; an execution agent controls probe force, pose and viewing angle. The coverage describes a prospective randomized crossover diagnostic study at two centres, with 301 participants and junior radiologists as the comparison. The authors describe the 0.849 area under the curve for nodule risk stratification as depending on how the images were acquired.",
+  "sources": [
+    {
+      "title": "Could dual-LLM system make autonomous sonography trustworthy? (Healthcare IT News, 23 December 2026)",
+      "url": "https://www.healthcareitnews.com/news/could-dual-llm-system-make-autonomous-sonography-trustworthy",
+      "kind": "independent"
+    }
+  ]
+}

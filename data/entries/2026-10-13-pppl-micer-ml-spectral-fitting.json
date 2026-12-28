@@ -1,0 +1,39 @@
+{
+  "id": "2026-10-13-pppl-micer-ml-spectral-fitting",
+  "date": "2026-10-13",
+  "added": "2026-12-28",
+  "title": "Machine learning cut fusion plasma light analysis from hours to seconds: PPPL MICER",
+  "project": "pppl-micer-ml-analysis",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "research institute",
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Analysis time cut from several hours to seconds",
+  "evidence": "peer-reviewed",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Researchers at the Princeton Plasma Physics Laboratory, General Atomics and Princeton University, led by Shaun Haskey.",
+  "in_short": "Machine learning cut the time to analyse light from a fusion experiment's fuel from hours to seconds, its lead researcher says. The light shows the fuel's temperature and motion. The team says this lets it reanalyse more than a decade of past experiments.",
+  "impact": "From Princeton's release on the Review of Scientific Instruments paper of 13 October 2026, which did not open. Lead author Shaun Haskey says analysis of the diagnostic's data dropped from several hours to seconds. The release says it can be run on more than 750 experiments. It will be used on every DIII-D experiment since the diagnostic began more than 12 years ago.",
+  "caveats": "Figures come from the lab's release, because the paper did not open. Accuracy against conventional analysis, how the times were measured and any earlier preprint could not be checked. A research analysis tool for past experiments; the reanalysis is not reported as done, and no physics finding from it is reported yet. Speed is an efficiency gain only.",
+  "in_detail": "MICER, the main-ion charge exchange recombination diagnostic on the DIII-D tokamak, records light from the deuterium fuel. From it, researchers estimate the fuel's temperature, rotation and density. This light is hard to analyse, so only a handful of experiments had it analysed, and carbon impurity light served as a stand-in. The machine-learning system analyses it quickly, so the archive can be reanalysed. The work was funded by the US Department of Energy.",
+  "sources": [
+    {
+      "title": "Unlocking a decade of data from fusion energy experiments with machine learning (Princeton University, EurekAlert, 9 December 2026)",
+      "url": "https://www.eurekalert.org/news-releases/1154646",
+      "kind": "primary"
+    },
+    {
+      "title": "Unlocking a decade of data from fusion energy experiments with machine learning (PPPL release on Newswise, 9 December 2026)",
+      "url": "https://www.newswise.com/doescience/unlocking-a-decade-of-data-from-fusion-energy-experiments-with-machine-learning",
+      "kind": "primary"
+    }
+  ]
+}

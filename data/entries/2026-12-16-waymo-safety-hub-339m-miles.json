@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-16-waymo-safety-hub-339m-miles",
+  "date": "2026-12-16",
+  "added": "2026-12-28",
+  "title": "Robotaxis had 84% fewer injury crashes than people over 339 million miles: Waymo",
+  "project": "waymo-driverless",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "major",
+  "significance_reason": "Injury crash rate about a sixth of human drivers'",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Waymo, the self-driving ride-hailing company, analysing its own driverless fleet's crash reports.",
+  "in_short": "Waymo's own data show its driverless robotaxis had about a sixth as many injury crashes per mile as human drivers on similar roads. The update covers 11 regions and far more miles than the independent study already on the site.",
+  "impact": "From Waymo's Safety Impact hub, through September 2026, over 339.1 million rider-only miles. Per million miles, injury crashes were 0.63 against a human benchmark of 4.00 (84% fewer). Airbag crashes were 0.29 against 1.77 (83% fewer), and serious-injury-or-worse crashes 0.01 against 0.23 (95% fewer). Pedestrian injury crashes were 93% fewer and cyclist injury crashes 89% fewer. Los Angeles had 0.85 injury crashes against 2.38 (64.29% fewer).",
+  "caveats": "Waymo's own analysis; news coverage repeats its figures. The benchmark uses police-reported human crashes on the same non-freeway roads, raised 32% for unreported injury crashes, so it rests on that adjustment. Crashes count regardless of fault. Too few miles to compare fatal crashes alone. In the five cities shown separately, injury crash cuts ranged from 64% in Los Angeles to 91% in San Francisco.",
+  "in_detail": "The hub compares crashes reported under NHTSA's Standing General Order with benchmarks from state police records and vehicle miles travelled. The benchmarks cover passenger vehicles on the road types Waymo serves, weighted to match where it drives. Waymo says it uses the methods of its peer-reviewed papers. This update adds Dallas, Houston, Miami, Nashville, Orlando and San Antonio, for 11 regions. Injury crash cuts were statistically significant in all six new cities; San Antonio's airbag result was not.",
+  "sources": [
+    {
+      "title": "Safety Impact data hub, through September 2026 (Waymo)",
+      "url": "https://waymo.com/safety/impact/?googsrc=ai-uk",
+      "kind": "primary"
+    },
+    {
+      "title": "Waymo safety hub update, December 2026 (Waymo blog)",
+      "url": "https://waymo.com/blog/shorts/dec2026safetyhub/",
+      "kind": "primary"
+    },
+    {
+      "title": "Waymo robotaxis log 84% fewer injury crashes than human drivers over 339M miles (EVwire, 16 December 2026)",
+      "url": "https://evwire.com/p/waymo-84-percent-fewer-injury-crashes-human-drivers-nhtsa-data",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2026-07-23-iihs-waymo-crash-rates"
+}

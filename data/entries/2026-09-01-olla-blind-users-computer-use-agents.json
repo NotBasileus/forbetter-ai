@@ -1,0 +1,32 @@
+{
+  "id": "2026-09-01-olla-blind-users-computer-use-agents",
+  "date": "2026-09-01",
+  "added": "2026-12-28",
+  "title": "AI desktop agent fully completed about half of blind users' requests in a study: OLLA",
+  "project": "stony-brook-olla-computer-use-agent",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Success rates only; no comparison with screen readers alone",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Researchers at Stony Brook University and Old Dominion University.",
+  "in_short": "Eight blind screen-reader users spent three weeks asking an AI agent to work their desktop programs for them. The best model fully completed only about half of their requests; the rest were partly done or failed.",
+  "impact": "On the arXiv preprint: participants issued 1,258 commands across 12 applications. GPT-5, the agent used in the study, fully completed 52.5%, partly completed 34.3% and failed 13.2%. Re-run on the same commands, Claude Sonnet completed 48.5%, Gemini 2.5 Computer Use 43.9%, UI-TARS 39.8% and Qwen3-VL 37.9%. In partial completions GPT-5 got through 68.3% of the required steps on average.",
+  "caveats": "Only 8 participants, studied by the prototype's builders. Users chose their own tasks, sometimes avoided sensitive ones and gave up on task types that kept failing. Success rates cover only what they tried. No comparison with doing the same tasks by screen reader alone. Interviews found users also wanted help understanding interfaces, not only automation.",
+  "in_detail": "A three-week diary study of OLLA, a screen-reader-accessible computer-use agent, logged screenshots, UI Automation trees, model responses and actions. Each command was then replayed with four other models. Trace analysis attributed failures to grounding, planning, constraint tracking and stopping. UI grounding errors made up 24.6% of GPT-5's failed or partial commands. GPT-5's lead over Claude Sonnet was not statistically significant.",
+  "sources": [
+    {
+      "title": "Are We There Yet? Assessing Computer-Use Agents for Blind Users' Accessible Interaction with Desktop Applications (arXiv 2609.00524)",
+      "url": "https://arxiv.org/pdf/2609.00524",
+      "kind": "primary"
+    }
+  ]
+}

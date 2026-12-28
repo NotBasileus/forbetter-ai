@@ -1,0 +1,32 @@
+{
+  "id": "2026-10-23-alpha-school-2x-growth-goal",
+  "date": "2026-10-23",
+  "added": "2026-12-28",
+  "title": "Under half of pupils hit AI school's twice-as-fast goal in math and reading: Alpha School",
+  "project": "alpha-school-timeback",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Share meeting the school's own target; no baseline growth given",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Alpha School, a US network of private schools; figures from its internal data as reviewed by The New York Times.",
+  "in_short": "Alpha's private schools teach through an AI tutor app and aim for pupils to learn twice as fast. Its own data show fewer than half did so in both math and reading. Reading went better than math.",
+  "impact": "From Fortune's account of a New York Times review of Alpha's internal data; the Times article did not open. Of Alpha students, 42% met the goal of learning twice as fast in both math and reading. At the private campuses, about half of K-8 students missed the math goal and roughly one in five missed reading targets. Of the fifth of private-school students at or below the national 50th percentile in math last fall, 37% met the 2x goal by winter.",
+  "caveats": "Alpha's own data, reviewed by the Times and seen here only through Fortune; no outside evaluation. Fortune does not name the test, what twice as fast is measured against, or how many made normal growth, so no comparison is usable. The model also relies on guides and prize incentives, so the AI's share is unknown. Close call: most met the reading goal and half missed math, so mixed.",
+  "in_detail": "Alpha runs about 50 private campuses with about 1,500 students, per the Times, charging up to $75,000 a year. Pupils spend two hours a day on academics in TimeBack, an app Alpha markets as an AI tutor. Staff called guides do not plan lessons or grade work. The figures are shares of students reaching the school's own 2x growth target, with no comparison group. More than 2,600 public-school students in Texas and South Carolina use the platform; no results for them were reported.",
+  "sources": [
+    {
+      "title": "Report on Alpha School students' learning goals and tuition, citing The New York Times (Fortune, 14 November 2026)",
+      "url": "https://fortune.com/2026/11/14/alpha-school-ai-students-tuition-learning-goals",
+      "kind": "independent"
+    }
+  ]
+}

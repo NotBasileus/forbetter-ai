@@ -1,0 +1,32 @@
+{
+  "id": "2025-09-01-cmu-llm-tutor-proof-course-trial",
+  "date": "2025-09-01",
+  "added": "2026-12-28",
+  "title": "AI proof tutor lifted homework, not exam scores, in a course trial: Carnegie Mellon",
+  "project": "cmu-gptutor-proof-course",
+  "category": "education",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Small homework gain; no exam difference from later-access students",
+  "evidence": "self-reported",
+  "method": "randomized",
+  "outcome": "mixed",
+  "who": "Researchers at Carnegie Mellon University who built the tutor, in an arXiv preprint.",
+  "in_short": "In a university math course, students randomly given earlier access to an AI tutor scored a little higher on homework done with it. Their exam scores were no better than those of students who got it later.",
+  "impact": "On the authors' first preprint, 148 students in an introductory discrete mathematics course were analysed. Only the early group had the tutor during homework 5 and 6. It averaged 99.64 there, against 96.55 for the control group (p = .030). There were no significant differences on the three midterms or the final exam, or in time spent on tasks.",
+  "caveats": "One course at one university, with the tool's builders running and reporting the trial in a preprint. Students could check homework with the tool before handing it in, so higher homework scores may not show learning. Students with lower self-efficacy used the chatbot more, which the authors link to lower midterm scores; that finding is correlational. The September 2025 posting day was not confirmed.",
+  "in_detail": "Of 308 students in a Carnegie Mellon discrete mathematics course, 155 were recruited. They were randomly assigned to get LLM-Tutor after the first midterm or after the second. It offered an open chatbot and a proof-review tool that comments on submitted proofs. The delayed-access design compared homework and exam scores between groups, with usage logs and interviews with 19 students.",
+  "sources": [
+    {
+      "title": "Generative AI alone may not be enough: Evaluating AI Support for Learning Mathematical Proof (arXiv 2509.16778)",
+      "url": "https://arxiv.org/html/2509.16778v1",
+      "kind": "primary"
+    }
+  ]
+}

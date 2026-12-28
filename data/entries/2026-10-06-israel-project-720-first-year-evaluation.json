@@ -1,0 +1,32 @@
+{
+  "id": "2026-10-06-israel-project-720-first-year-evaluation",
+  "date": "2026-10-06",
+  "added": "2026-12-28",
+  "title": "AI learning program left pupils' overall agency about flat in first year: Project 720",
+  "project": "israel-project-720",
+  "category": "education",
+  "regions": [
+    "Israel"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Comparison group used, but no effect sizes reported",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Israel's Education Ministry, with an external evaluator not named in the coverage.",
+  "in_short": "An outside evaluation of Israel's AI personalised learning program found pupils' overall sense of agency barely changed in its first year. Agency rose for the lowest-achieving pupils against a comparison group, and gains in self-regulation were reported. Test results were not measured.",
+  "impact": "From JNS's report of the ministry's external first-year evaluation, covering 716 students in 21 schools and 65 teachers, with a comparison group. Among the lowest-achieving students, agency scores rose in the program and fell in the comparison group, a statistically significant gap. Across all students, the combined agency score barely changed. Gains in self-regulation and emotional support were reported without figures.",
+  "caveats": "Seen only through JNS, which obtained the evaluation; the evaluator is not named and no effect sizes are given. Academic achievement was not measured. Teacher mentoring came with the AI tools, and struggling pupils fared worse where it was missing, so the AI's share is unknown. Close call: reported self-regulation gains beside flat overall agency make it mixed. The evaluation may predate the article.",
+  "in_detail": "Project 720 gives pupils AI tools, including Google's Gemini and NotebookLM and a ministry-built bot, to work at their own pace. Teachers move to mentoring and watch activity in real time. The 2025-2026 pilot ran in 28 schools in 17 local authorities. The evaluation drew on 716 students, 65 teachers and 81 qualitative sources and compared program and comparison groups. The program has since grown to more than 180 schools.",
+  "sources": [
+    {
+      "title": "Israel's AI classroom experiment is going national (JNS, 6 October 2026)",
+      "url": "https://jns.org/feature/israels-ai-classroom-experiment-is-going-national",
+      "kind": "independent"
+    }
+  ]
+}

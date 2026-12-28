@@ -1,0 +1,32 @@
+{
+  "id": "2026-09-07-san-jose-water-echoshore-leaks",
+  "date": "2026-09-07",
+  "added": "2026-12-28",
+  "title": "Hydrant sensors with machine learning found over 2,000 water leaks: San Jose Water",
+  "project": "san-jose-water-echoshore-dx",
+  "category": "food-water",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "A count of leaks found, with no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "San Jose Water, a California utility, and the sensor maker Mueller Water Products; staff from both co-wrote the article.",
+  "in_short": "A California water utility listens for leaks with sensors on its fire hydrants. Signal processing and machine learning sort leak sounds from other noise before analysts check them. It says the system has found more than 2,000 leaks since 2018.",
+  "impact": "From a Trenchless Technology article of 7 September 2026, co-written by Mueller and San Jose Water staff. Since 2018, 13,600 EchoShore-DX nodes have been installed on hydrants across the utility's 2,400-mile network. They have found over 2,000 leaks, including 483 identified and reported in the last 365 days. Of the leaks, 55% were on the utility side and 45% on the customer side.",
+  "caveats": "The figures come from the vendor and the utility, with no outside check. No leak rate or water loss from before the sensors is given, and the machine learning's share is not separated from analysts' work. A water-saved figure is given without a method, so it is left out. An earlier dated source was not checked, so the result may be earlier.",
+  "in_detail": "The nodes, mounted on fire hydrants, collect acoustic data from the pipes, focusing on pipes of 12 inches or smaller. Each node uses signal processing to tell leak sounds from normal water use and background noise. Machine learning is said to improve accuracy where noise is high. An analyst reviews each detection before a crew is sent. A separate model uses leak history, pipe material, size, age, soil and pressure to flag segments likely to fail.",
+  "sources": [
+    {
+      "title": "San Jose Water touts leak detection program (Trenchless Technology)",
+      "url": "https://trenchlesstechnology.com/san-jose-water-tauts-leak-detection-program/",
+      "kind": "primary"
+    }
+  ]
+}

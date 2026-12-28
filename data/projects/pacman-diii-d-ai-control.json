@@ -1,0 +1,6 @@
+{
+  "id": "pacman-diii-d-ai-control",
+  "name": "PACMAN",
+  "description": "A Princeton and PPPL software framework that connects machine-learning predictors and controllers to the DIII-D fusion reactor's control system, from reading measurements to sending heating, magnet and gas commands.",
+  "status": "active"
+}

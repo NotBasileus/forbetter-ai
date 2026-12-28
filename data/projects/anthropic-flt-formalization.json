@@ -1,0 +1,6 @@
+{
+  "id": "anthropic-flt-formalization",
+  "name": "Claude formalization of Fermat's Last Theorem",
+  "description": "An Anthropic project in which teams of Claude agents wrote a complete Lean proof of Fermat's Last Theorem that a computer can check.",
+  "status": "active"
+}

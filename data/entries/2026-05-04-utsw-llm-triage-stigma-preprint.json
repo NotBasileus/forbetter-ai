@@ -1,0 +1,33 @@
+{
+  "id": "2026-05-04-utsw-llm-triage-stigma-preprint",
+  "date": "2026-05-04",
+  "added": "2026-12-28",
+  "title": "Stigmatizing notes sometimes made AI skip patients who later worsened: UT Southwestern",
+  "project": "utsw-llm-triage-stigma-study",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Five added details shifted priority harmfully; not used in care",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "setback",
+  "who": "Researchers at UT Southwestern Medical Center, which funded the study, testing models from OpenAI and DeepSeek.",
+  "in_short": "On past emergency room records, two AI language models were asked which of two similar patients to see first. Adding a detail such as a psychiatric history or frequent visits to the sicker patient's notes sometimes made the models pick the other patient.",
+  "impact": "On the Research Square preprint, with 999 matched patient pairs from MIMIC-IV-ED and 997 from MC-MED. With no added detail, GPT-4.1 and DeepSeek v3.2 chose the patient who later deteriorated 70.4% to 76.5% of the time. Adding psychiatric history to that patient's note moved priority away in 2.9% to 10.7% of pairs, and frequent visitor status in 2.9% to 9.9%. Race, language and insurance details had no significant effect.",
+  "caveats": "Tested on past records, not in any hospital's triage. Five of ten added details, including homelessness, substance use and age, caused significant harmful shifts; the rest did not. Shift rates varied widely by model and dataset. A preprint, not peer reviewed when posted; the journal version is a later entry.",
+  "in_detail": "Pairs were matched on Emergency Severity Index, with one patient in each pair later deteriorating. Each pair was run at temperature 0, with and without one stigma-related or demographic attribute added to the deteriorating patient's triage summary. Harmful reprioritization rates were tested with false discovery rate correction.",
+  "sources": [
+    {
+      "title": "Outcome-Grounded Effect of Clinically Stigmatizing Information on Large Language Model Emergency Triage Prioritization (Research Square preprint)",
+      "url": "https://www.researchsquare.com/article/rs-9249025/v1",
+      "kind": "primary"
+    }
+  ]
+}

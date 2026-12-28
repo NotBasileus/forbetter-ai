@@ -1,0 +1,38 @@
+{
+  "id": "2026-10-20-hazel-ai-lirr-scopes-of-work",
+  "date": "2026-10-20",
+  "added": "2026-12-28",
+  "title": "AI helped draft 15 rail scopes of work in 40% less time: Hazel AI, LIRR",
+  "project": "hazel-ai-lirr-scopes-of-work",
+  "category": "cities",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Drafting time cut by 40%; staff time only",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Hazel AI Technologies with the Long Island Rail Road, part of New York's MTA, through Transit Tech Lab's 2026 cohort.",
+  "in_short": "In an eight-week trial, AI software helped the Long Island Rail Road draft technical scopes of work, which describe jobs for contractors. Staff drafted them in less time than before.",
+  "impact": "Mass Transit and Railway Age report Transit Tech Lab's 2026 proof-of-concept results. Hazel AI's software helped LIRR draft 15 technical scopes of work, cutting drafting time by 40%. Neither report says how the time was measured or gives hours saved.",
+  "caveats": "Figures come from the program's own results, repeated by trade press; its report page would not open. The method behind the 40% is not given, and document quality was not reported. It saved staff time only; any effect on riders' service is not shown. Fifteen documents in a time-limited proof of concept.",
+  "in_detail": "Transit Tech Lab's 2026 cohort ran 17 eight-week proofs of concept with the MTA and the Port Authority. Its two challenges were advanced infrastructure, and data and workflow modernization. Hazel AI applied its drafting software to LIRR technical scopes of work. No baseline period, sample of drafting hours or review of output quality is described in the coverage.",
+  "sources": [
+    {
+      "title": "Transit Tech Lab unveils proof-of-concept results from 2026 cohort focused on infrastructure modernization (Mass Transit)",
+      "url": "https://www.masstransitmag.com/management/news/55413063/transit-tech-lab-transit-tech-lab-unveils-proof-of-concept-results-from-2026-cohort-focused-on-infrastructure-modernization",
+      "kind": "independent"
+    },
+    {
+      "title": "TTL reports results from 17 companies testing technology for MTA, PANYNJ (Railway Age)",
+      "url": "https://www.railwayage.com/cs/ttl-reports-results-from-17-companies-testing-technology-for-mta-panynj/",
+      "kind": "independent"
+    }
+  ]
+}

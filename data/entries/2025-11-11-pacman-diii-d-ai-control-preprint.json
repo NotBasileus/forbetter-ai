@@ -1,0 +1,33 @@
+{
+  "id": "2025-11-11-pacman-diii-d-ai-control-preprint",
+  "date": "2025-11-11",
+  "added": "2026-12-28",
+  "title": "Framework ran five AI control tools in fusion reactor experiments: PACMAN",
+  "project": "pacman-diii-d-ai-control",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Use and timing only; no comparison with standard control",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at Princeton University and the Princeton Plasma Physics Laboratory, with Japan's National Institutes for Quantum Science and Technology.",
+  "in_short": "In experiments on a research fusion reactor, a new software framework let several AI models read the plasma and send commands during a run. The preprint gives few results for what the models achieved.",
+  "impact": "From the authors' arXiv preprint. Five machine-learning tools ran through the framework in DIII-D experiments. They were a reinforcement learning controller, an edge-instability predictor, an Alfvén eigenmode controller, a profile controller and a tearing mode predictor-controller. Cycle times were 2 ms for the edge predictor, 20 ms for the profile controller and 50 ms for the reinforcement learning controller. The design goal was 5 to 50 ms.",
+  "caveats": "The authors' own preprint, mostly a system design. Results for each controller are left to companion papers, and no success rates or comparisons with standard control are given. One research reactor. Counts and timings only, so significance is minor.",
+  "in_detail": "PACMAN (Prediction And Control using MAchiNe learning) runs the full chain from diagnostic processing to actuator commands inside DIII-D's plasma control system. Most model inference took 0.2 to 0.8 ms, and about 15 ms for the model predictive controller. The authors say the profile controller tracked 33-point rotation and density profiles accurately, but give no error figures. Only the reinforcement learning controller has a shot shown; the others are described in text.",
+  "sources": [
+    {
+      "title": "Enabling Integrated AI Control on DIII-D: A Control System Design with State-of-the-art Experiments (arXiv 2511.08818)",
+      "url": "https://arxiv.org/abs/2511.08818v1",
+      "kind": "primary"
+    }
+  ]
+}

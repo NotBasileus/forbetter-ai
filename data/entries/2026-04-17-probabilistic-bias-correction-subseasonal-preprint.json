@@ -1,0 +1,36 @@
+{
+  "id": "2026-04-17-probabilistic-bias-correction-subseasonal-preprint",
+  "date": "2026-04-17",
+  "added": "2026-12-28",
+  "title": "AI correction raised week 3 and 4 temperature forecast skill 26 to 38%: Microsoft, MIT",
+  "project": "microsoft-subseasonal-ml",
+  "category": "weather",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university",
+    "intergovernmental",
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Temperature skill up 26 to 38% over debiased ECMWF forecasts",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2023-06-15-adaptive-bias-correction-nature-communications",
+  "who": "Microsoft Research with Harvard College, the University of Toronto, IMPA in Brazil, MIT, Atmospheric and Environmental Research, Rhiza Research and ECMWF.",
+  "in_short": "A machine learning method learns from a forecast model's past errors. In tests on past years and a live contest, it made worldwide forecasts three and four weeks ahead more skilful than Europe's leading model with its usual correction.",
+  "impact": "On the arXiv preprint, the comparison is ECMWF's debiased forecasts over 2016 to 2024. The method improved skill in 98% of locations for rain and 91 to 92% for temperature. It raised temperature skill 26 to 38% and pressure skill 16 to 33%. Near-zero rain skill turned consistently positive. An entry using it ranked first for all variables and lead times in ECMWF's real-time AI Weather Quest, September to November 2025.",
+  "caveats": "The builders' own preprint; ECMWF staff are co-authors. Most results are on past forecasts, retrained daily to mimic operations; the contest is the only real-time test. Starting skill at these lead times is low, and the rain gain is not sized as a ratio. Not in routine use. An EGU 2026 abstract on the work would not open, so the result may have been public earlier.",
+  "in_detail": "Probabilistic bias correction learns from a model's historical ensemble forecasts. It adjusts their probabilities for temperature, rain and sea-level pressure at subseasonal lead times. Applied to ECMWF's AI model AIFS-SUBS in its 2025 test year, it tripled positive skill for week 4 temperature and week 3 rain. In 543 flood events from 2022 to 2024, it had positive skill where raw and debiased ECMWF did not.",
+  "sources": [
+    {
+      "title": "Enhancing AI and Dynamical Subseasonal Forecasts with Probabilistic Bias Correction (arXiv 2604.16238v1)",
+      "url": "https://arxiv.org/html/2604.16238v1",
+      "kind": "primary"
+    }
+  ]
+}

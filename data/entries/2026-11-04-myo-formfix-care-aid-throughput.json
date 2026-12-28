@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-04-myo-formfix-care-aid-throughput",
+  "date": "2026-11-04",
+  "added": "2026-12-28",
+  "title": "AI form tool cut care aid application times from 85 to 47 days in pilot: myo formfix",
+  "project": "myo-formfix-care-aid",
+  "category": "public-services",
+  "regions": [
+    "Germany"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Throughput time cut 45%, from 85 to 47 days",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "The start-up myo with Kreis Heinsberg, Köln and the Berlin districts Marzahn-Hellersdorf and Steglitz-Zehlendorf, in the federal Agentic AI Hub.",
+  "in_short": "In a spring 2026 pilot in four German local offices, an AI-supported online form guided people applying for help with care costs. The time from application to completion fell by almost half, and applicants rated the tool highly.",
+  "impact": "On the federal Agentic AI Hub results report, total throughput time for a care aid application fell 45%, from 85 to 47 days. Staff time on documents fell 31%, from 260 to 180 minutes. Citizens rated the tool 4.77 out of 5, offices 4.66 and care homes 4.00. A Kommunal article of 4 November 2026 gave the 45% figure.",
+  "caveats": "The program's own report, with no outside check. It does not say how many applications were handled, whether they were live cases, or how the 85-day baseline was measured. Respondent numbers for the ratings are not given. Benefit decisions stayed with staff. The report is undated; the entry is dated by the Kommunal article, and the result may be earlier.",
+  "in_detail": "The tool walks applicants step by step through a Hilfe zur Pflege application. It passes caseworkers documents arranged to fit their process, cutting follow-up queries. The report classes it among guided AI agents. Figures come from key-indicator reporting in a pilot phase from March to May 2026, with data cut off on 28 May 2026. The report says the cuts were the same at every site, and that temporary manual workarounds may understate net gains.",
+  "sources": [
+    {
+      "title": "Ergebnisbericht Agentic AI Hub (Federal Ministry for Digital Transformation and Government Modernisation, in German)",
+      "url": "https://bmds.bund.de/fileadmin/BMDS/Dokumente/48-Anlage-Ergebnisbericht_Agentic_AI-Hub_.pdf",
+      "kind": "primary"
+    },
+    {
+      "title": "Guest article on AI agents for town halls (Kommunal, 4 November 2026, in German)",
+      "url": "https://kommunal.de/ki-agenten-verstaerkung-fuer-das-rathaus",
+      "kind": "independent"
+    }
+  ]
+}

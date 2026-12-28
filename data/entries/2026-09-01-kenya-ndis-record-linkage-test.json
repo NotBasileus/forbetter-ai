@@ -1,0 +1,33 @@
+{
+  "id": "2026-09-01-kenya-ndis-record-linkage-test",
+  "date": "2026-09-01",
+  "added": "2026-12-28",
+  "title": "Duplicate learner record checks fell from minutes to under a second in a test: Kenya NDIS",
+  "project": "kenya-ndis-record-linkage",
+  "category": "public-services",
+  "regions": [
+    "Kenya"
+  ],
+  "org_types": [
+    "public agency",
+    "nonprofit"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Review time fell from about 7 minutes to under a second",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Kenya's Ministry of Education, with AI expert Samuel Waweru and its education data team, in EdTech Hub's Ministry of Education AI Challenge.",
+  "in_short": "Kenya's education ministry built a tool to spot duplicate pupil records in its national data. In a test on made-up records, staff checked possible duplicates far faster with it than by hand, and more accurately.",
+  "impact": "On EdTech Hub's report, published in September 2026. In April 2026, six ministry data officers each reviewed ten record pairs by hand and with the tool. Review time per duplicate fell from about 7 minutes to under one second, and accuracy was 18% higher than manual review. More than 95% of duplicates in the synthetic data were identified.",
+  "caveats": "Tested only on synthetic records with six officers; the tool is not yet in the live data system or validated on real records. It fell slightly short of people on the most complex pairs. The report is by EdTech Hub, which ran the program that supported the tool, with no outside check. The report prints only the month, so the entry is dated to the 1st of September 2026.",
+  "in_detail": "The engine compares learner records, flags likely duplicates and sends unclear pairs to a person. It also drafts plain-language reports using retrieval-augmented generation. The test was a small within-subject comparison in which each officer reviewed record pairs both manually and with the tool. The ministry has not yet put it into routine use.",
+  "sources": [
+    {
+      "title": "Ministry of Education AI Challenge: Insights from Six Countries (EdTech Hub)",
+      "url": "https://docs.edtechhub.org/lib/2NUWFK64/download/9IPG4VPM",
+      "kind": "primary"
+    }
+  ]
+}

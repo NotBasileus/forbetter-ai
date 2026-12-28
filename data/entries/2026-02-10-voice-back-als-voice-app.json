@@ -1,0 +1,37 @@
+{
+  "id": "2026-02-10-voice-back-als-voice-app",
+  "date": "2026-02-10",
+  "added": "2026-12-28",
+  "title": "App lets people losing speech talk in an AI copy of their own voice: Voice Back",
+  "project": "voice-back-app",
+  "category": "accessibility",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Use counts only; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Voice Back, a company founded by Duke University student Riya Jain, as reported by GrepBeat and ALS News Today.",
+  "in_short": "People losing their speech, such as those with motor neuron disease, can type and have an app speak for them. It uses a copy of their own voice, made from a short recording. Tens of thousands have signed up.",
+  "impact": "GrepBeat profiled the founder on 10 February 2026. It reported that the app had over 30,000 sign-ups and partnerships with more than 30 clinics. On 29 September 2026, ALS News Today reported, from the company, more than 50,000 downloads in more than 23 countries since launch.",
+  "caveats": "ALS News Today credits its counts to the company and GrepBeat names no source; no one checked them. Sign-ups or downloads are not active users. Nothing is measured on how closely the voice matches or how much it eases conversation. The three people with ALS quoted by ALS News Today are or were on the company's advisory team. The two sources give July and August 2025 for the launch.",
+  "in_detail": "The app builds a cloned voice in under a minute. It needs about 10 to 60 seconds of recorded speech, such as an old voicemail or home video. Users type or tap saved phrases and the app speaks them, with adjustable speed and pronunciation. It works with iPad eye-gaze systems. After a free trial it costs $4.99 a month or $29.99 once, and clinics can license it.",
+  "sources": [
+    {
+      "title": "Duke founder Riya Jain gives people with speech loss their Voice Back (GrepBeat)",
+      "url": "https://grepbeat.com/2026/02/10/duke-founder-riya-jain-gives-people-with-speech-loss-their-voice-back",
+      "kind": "independent"
+    },
+    {
+      "title": "New AI app helps people with ALS keep their own voices (ALS News Today)",
+      "url": "https://alsnewstoday.com/news/new-ai-app-helps-people-als-keep-voices/",
+      "kind": "independent"
+    }
+  ]
+}

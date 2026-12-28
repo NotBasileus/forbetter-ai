@@ -1,0 +1,33 @@
+{
+  "id": "2025-03-28-memorial-ipn-ai-lung-cancers",
+  "date": "2025-03-28",
+  "added": "2026-12-28",
+  "title": "AI tracking of lung nodules found by chance led to cancer diagnoses: Memorial Healthcare",
+  "project": "memorial-ipn-ai-lung-nodules",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "hospital",
+    "university"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Count of cancers found; screening comparison covers different patients",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Memorial Cancer Institute at Memorial Healthcare System in south Florida, with co-authors at Florida Atlantic University, in the journal Cancers.",
+  "in_short": "A Florida health system uses AI to flag lung nodules spotted by chance on scans done for other reasons. Each one is then followed up. In about 18 months, this follow-up led to dozens of lung cancer diagnoses.",
+  "impact": "The health system's paper in Cancers was published on 28 March 2025. Its AI-supported program monitored 4,186 incidental lung nodule cases from February 2023 to July 2024. Of these patients, 96 were diagnosed with lung cancer. The paper sets this beside 10 lung cancers found among 1,925 patients in its traditional screening program from July 2021 to July 2024. It reports the AI tool's sensitivity as 92% and specificity as 87% for early-stage detection.",
+  "caveats": "The health system's own staff report its program data, in a review article. The text says 96 cancers; a figure shows 107 over a longer window. A later correction could not be opened. The screening program covers other patients and years, so it is no baseline. No stage, survival or validation details are given, and the tool's maker is not named. The AI's share is not separated from the program. The result may be earlier.",
+  "in_detail": "Memorial's incidental pulmonary nodule program runs an AI tool, built into the electronic medical record, over reports of CT scans ordered for other reasons. The paper says it uses deep learning to assess nodule size, shape, margins and density, then tracks flagged patients through follow-up. The result is a program count with no comparison group; low-dose CT screening is a separate pathway for patients who meet its criteria.",
+  "sources": [
+    {
+      "title": "Incidental Pulmonary Nodule (IPN) Programs Working Together with Lung Cancer Screening and Artificial Intelligence to Increase Lung Cancer Detection (Cancers)",
+      "url": "https://mdpi.com/2072-6694/17/7/1143",
+      "kind": "primary"
+    }
+  ]
+}

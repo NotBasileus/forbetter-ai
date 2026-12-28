@@ -1,0 +1,33 @@
+{
+  "id": "2026-08-19-ucsd-ai-cameras-commercial-drivers",
+  "date": "2026-08-19",
+  "added": "2026-12-28",
+  "title": "AI roadside cameras flagged risky driving by 11% of commercial drivers: UC San Diego",
+  "project": "ucsd-treds-cmv-ai-cameras",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "A count with nothing to compare it against",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "UC San Diego's Transportation Research and Education for Driving Safety (TREDS) Center, using AI camera trailers from Acusensus.",
+  "in_short": "In a field study on San Diego County roads, AI cameras found about one in nine commercial drivers speeding, on a handheld phone or unbelted. The study measured how common this is, not whether the cameras change it.",
+  "impact": "From UC San Diego Today. Cameras watched 16 sites for seven days each, over 2,600 hours of driving. The AI found 11% of commercial vehicle drivers speeding, using a handheld phone or unbelted. Speeding was most common, then no seatbelt, then phone use; violations were more common in early mornings and at weekends.",
+  "caveats": "The university's own account, with no report linked. The number of vehicles, the dates and whether people checked the AI's flags are not given. A count with nothing to compare it against. No change in driving was measured; a test of roadside feedback messages reported only that it was feasible. The story ran in a 2026 magazine issue, so the result may be earlier.",
+  "in_detail": "Researchers placed Acusensus trailers with radar and infrared cameras on rural and urban interstates and roads across San Diego County. AI processed the round-the-clock footage, with plates and faces blurred, to detect speeding, handheld phone use and missing seatbelts among commercial motor vehicle drivers. The team plans to extend the program to more Southern California counties.",
+  "sources": [
+    {
+      "title": "Eyes on the road (UC San Diego Today, 19 August 2026)",
+      "url": "https://today.ucsd.edu/story/eyes-on-the-road",
+      "kind": "primary"
+    }
+  ]
+}

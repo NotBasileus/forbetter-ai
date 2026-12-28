@@ -13,10 +13,10 @@ Most coverage of AI focuses on harms. This site exists to record the measurable 
 | `data/taxonomy.json` | Categories, rating scales, outcomes, project statuses and organization types. The single source of truth for allowed values. |
 | `data/backfill.json` | The year-by-category checklist for adding past results (June 12, 2017 onward). |
 | `data/leads.json` | Results found but not yet decided, either waiting their turn or blocked (see Leads). The nightly run works them after the recent results. Not published. |
-| `data/search.json` | The nightly search plan: queries by category, the sites to search, deep-dive and language rotations. Each search has a stable id. Not published. |
-| `data/search_log/` | One file per night: which searches ran, and every result considered with what became of it. The only record of what was left out. Not published. |
+| `data/search.json` | The nightly search plan: queries by category, the sites to search, the weekly schedule (trackers run every night, everything else once a week) and the nightly lead limits. Each search has a stable id. Not published. |
+| `data/search_log/` | One file per night: which searches ran, and every new result considered with what became of it. The only record of what was left out. Not published. |
 | `data/search_report.md` | Which searches are finding results and which are flagged for review, from `tools/search_stats.py`. Not published. |
-| `tools/` | `search_plan.py` prints tonight's searches; `search_stats.py` summarizes the search logs. Standard library only. |
+| `tools/` | `search_plan.py` prints tonight's searches; `known.py` says whether a result is already on the site, a lead or left out before; `search_stats.py` summarizes the search logs. Standard library only. |
 | `data/site.json` | Site name, tagline, base URL, custom domain, repo URL. |
 | `NOTES.md` | Rolling scratchpad for interactive sessions: how the site runs and issues being worked through. The scheduled runs do not need it. |
 | `build.py` | Validates entries and builds the site into `_site/`. Standard library only. |
@@ -31,6 +31,7 @@ Most coverage of AI focuses on harms. This site exists to record the measurable 
 - `python3 build.py --check` validates every entry and exits non-zero on any problem. Run it before every commit.
 - `python3 build.py` validates and builds the site into `_site/`.
 - `python3 -m http.server -d _site 8000` previews the built site at http://localhost:8000.
+- `python3 tools/known.py URL ...` checks addresses against everything already recorded, and `--find WORDS` searches titles; use it instead of reading the data files.
 - `python3 tools/search_plan.py` lists tonight's searches; `python3 tools/search_stats.py` writes the search report (`--check` only validates the logs).
 
 ## Entry format
@@ -228,7 +229,7 @@ The RSS feed only carries entries whose `date` is within 60 days of their `added
 
 A lead in `data/leads.json` is a result that has been found but not yet decided. Every lead ends as an entry or as a logged `skipped` with its reason. There are two kinds:
 
-- `waiting`: nothing is known to be wrong with it; the work is not finished. Either the nightly run met an older result while covering the recent window and saved it for later, or the run's search budget, time or working memory ran out first.
+- `waiting`: nothing is known to be wrong with it; the work is not finished. Either the nightly run met an older result while covering the recent window and saved it for later, or the run's search budget, time or working memory ran out first, or the night's lead limit was reached.
 - `blocked`: the page that holds a figure or date the entry needs will not open (refused, paywalled, timing out) and no other page you can open carries it, or a tool or safety filter refuses to read the source or write the entry. If the run ends before you have looked for another page, the lead is still `waiting`; say in `why` which page would not open.
 
 These are never reasons for a lead: the number of results, wanting to publish sooner, a missing exact date (an undated result is skipped; see Verification and sourcing), or a close call on a rating, outcome or whether it qualifies. Those have rules: date by the earliest confirmed date or, failing that, the reporting article's date; take the lower reading; leave out a figure you cannot confirm. An older result that plainly fails a rule is logged as `skipped` when it is met, never saved as a lead.
@@ -239,9 +240,9 @@ Each lead is `{title, date, url, category, kind, why, stop, tries, last_tried}`.
 - `why` says what is left to do, and what has already been checked.
 - `stop` names in a few words what blocked it, `tries` counts the runs in which it was blocked, and `last_tried` is the date of the latest. A `waiting` lead has `stop` and `last_tried` set to `null` and `tries` at 0.
 
-**Order.** Work `waiting` leads first, then `blocked` leads that are due. The nightly run keeps some searches back for each kind (`prompts/collector.md`). Within each kind, go by `date`, most recent first. A month or a year counts as its first day. Leads with no date at all come last.
+**Order.** Work `waiting` leads first, then `blocked` leads that are due. The nightly run keeps some searches back for each kind and decides a limited number of saved leads a night (`prompts/collector.md`). The limit covers the backlog only, never recent results. Within each kind, go by `date`, most recent first. A month or a year counts as its first day. Leads with no date at all come last.
 
-**Tries.** Running out of budget, time or memory is not a try: leave the lead as it was, adding anything learned to `why`. A `waiting` lead that turns out to be blocked becomes `blocked`, with `tries` at 1. A `blocked` lead is due once 7 days have passed since `last_tried`; if it is blocked again, add 1 to `tries` and update `last_tried`. At 3 tries it is closed: log it as `skipped` with the reason "could not be checked after 3 tries", naming the stop, and remove it.
+**Tries.** Running out of budget, time or memory, or reaching the lead limit, is not a try: leave the lead as it was, adding anything learned to `why`. A `waiting` lead that turns out to be blocked becomes `blocked`, with `tries` at 1. A `blocked` lead is due once 7 days have passed since `last_tried`; if it is blocked again, add 1 to `tries` and update `last_tried`. At 3 tries it is closed: log it as `skipped` with the reason "could not be checked after 3 tries", naming the stop, and remove it.
 
 **Opening a lead.** Search for the lead's exact title before opening its saved address, so that the address comes from a search result. A lead whose address already came up in this run's own searches needs no second search. If the search does not return the address, use another page it returns that carries the same result; if there is none, try the saved address once.
 
@@ -250,4 +251,4 @@ Each lead is `{title, date, url, category, kind, why, stop, tries, last_tried}`.
 - Never invent or round a number away from its source. Never fill a gap from memory.
 - Never change an entry's `id` (except with a corrected `date`, as above), or delete a published entry; add a correction instead.
 - Never pad: a night with no qualifying results adds nothing.
-- Never cap a run. Add every result that qualifies, however many or few. Leave a lead in `data/leads.json` only as Leads describes, never to finish sooner.
+- Never cap the results a run adds. Add every result that qualifies, however many or few. The one limit is on how many saved leads a night works through (see Leads); it never holds back a recent result. Leave a lead in `data/leads.json` only as Leads describes, never to finish sooner.

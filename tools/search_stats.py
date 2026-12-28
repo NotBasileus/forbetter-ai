@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Summarize which searches are finding results, from data/search_log/*.json.
 
-Usage: python3 tools/search_stats.py [--days 90] [--min-runs 10] [--check]
+Usage: python3 tools/search_stats.py [--days 90] [--min-runs 6] [--check]
 
 Writes data/search_report.md and prints a short summary. --check only validates the
 logs (used before committing). Standard library only.
@@ -10,9 +10,12 @@ Each nightly log looks like:
 {
   "date": "YYYY-MM-DD",
   "model": "the model the run ran on",
-  "searches": [{"id": "cities-words", "query": "...", "results": 10}],
+  "helper_effort": "medium",
+  "searches": [{"id": "cities-words", "query": "...", "results": 10, "known": 6}],
   "items": [{"title": "...", "url": "...", "found_by": ["cities-words"], "outcome": "entry", "entry_id": "..."}]
 }
+known is how many of the results tools/known.py recognized; those get no item of their own.
+helper_effort is the effort level the run's helpers used. A leads night adds "night": "leads".
 Backfill runs write data/search_log/backfill/<year>-<category>.json in the same format
 (date = the latest run on that cell); --check validates them, but they stay out of the
 search stats, since their searches are not in the nightly plan.
@@ -37,15 +40,15 @@ def plan_groups():
     """Map each planned search id to a group label (category, language or kind)."""
     plan = json.loads(PLAN.read_text(encoding="utf-8"))
     g = {}
-    for s in plan["every_night"]:
-        g[s["id"]] = "every night"
+    for s in plan["general"]:
+        g[s["id"]] = "general"
     for t in plan["trackers"]:
         g[t["id"]] = "trackers"
     for cat, c in plan["categories"].items():
-        for s in c["nightly"] + c["deep"]:
+        for s in c["weekly"] + c["deep"]:
             g[s["id"]] = cat
         g[f"{cat}-deep-src"] = cat
-    for lang in plan["languages"]["rotation"]:
+    for lang in plan["languages"]:
         for s in lang["queries"]:
             g[s["id"]] = f"language: {lang['name']}"
     g["lead"] = "leads"
@@ -93,11 +96,13 @@ def stats(logs):
     st = {}
 
     def row(i):
-        return st.setdefault(i, {"runs": 0, "found": 0, "entry": 0, "lead": 0, "skipped": 0, "on-site": 0, "alone": 0})
+        return st.setdefault(i, {"runs": 0, "known": 0, "found": 0, "entry": 0, "lead": 0, "skipped": 0, "on-site": 0, "alone": 0})
 
     for log in logs:
         for s in log.get("searches", []):
-            row(s["id"])["runs"] += 1
+            r = row(s["id"])
+            r["runs"] += 1
+            r["known"] += s.get("known") or 0
         for it in log.get("items", []):
             ids = list(dict.fromkeys(it.get("found_by", [])))
             for i in ids:
@@ -113,6 +118,8 @@ def flag(r, min_runs):
     if r["runs"] < min_runs:
         return ""
     keep = r["entry"] + r["lead"]
+    if r["found"] == 0 and r["known"]:
+        return "only finds what is already known"
     if r["found"] == 0:
         return "finds nothing"
     if keep == 0 and r["on-site"] and not r["skipped"]:
@@ -127,7 +134,7 @@ def flag(r, min_runs):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=90, help="look at logs from the last N days (default 90)")
-    ap.add_argument("--min-runs", type=int, default=10, help="runs needed before a search can be flagged (default 10)")
+    ap.add_argument("--min-runs", type=int, default=6, help="runs needed before a search can be flagged (default 6, about six weeks)")
     ap.add_argument("--check", action="store_true", help="validate the logs only")
     args = ap.parse_args()
 
@@ -160,7 +167,7 @@ def main():
         f"Generated {dt.date.today().isoformat()} from {len(logs)} nightly logs in the last {args.days} days. "
         "Not published. Regenerate with `python3 tools/search_stats.py`.",
         "",
-        "Columns: runs (nights it ran), found (candidates it surfaced), entries and leads (kept), "
+        "Columns: runs (nights it ran), known (results recognized from earlier nights), found (new candidates it surfaced), entries and leads (kept), "
         "alone (kept items no other search found that night), skipped (left out), on site (already an entry).",
         "",
         f"## Flagged for review ({len(flagged)})",
@@ -178,10 +185,10 @@ def main():
     lines += ["", "## By group", "", "| Group | Searches | Entries | Leads | Alone | Skipped |", "|---|---|---|---|---|---|"]
     for g, b in sorted(by_group.items(), key=lambda kv: -(kv[1]["entry"] + kv[1]["lead"])):
         lines.append(f"| {g} | {b['searches']} | {b['entry']} | {b['lead']} | {b['alone']} | {b['skipped']} |")
-    lines += ["", "## Every search", "", "| Search | Group | Runs | Found | Entries | Leads | Alone | Skipped | On site |",
-              "|---|---|---|---|---|---|---|---|---|"]
+    lines += ["", "## Every search", "", "| Search | Group | Runs | Known | Found | Entries | Leads | Alone | Skipped | On site |",
+              "|---|---|---|---|---|---|---|---|---|---|"]
     for i, r in rows:
-        lines.append(f"| `{i}` | {groups.get(i, 'retired')} | {r['runs']} | {r['found']} | {r['entry']} | {r['lead']} | "
+        lines.append(f"| `{i}` | {groups.get(i, 'retired')} | {r['runs']} | {r['known']} | {r['found']} | {r['entry']} | {r['lead']} | "
                      f"{r['alone']} | {r['skipped']} | {r['on-site']} |")
     REPORT.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"{len(logs)} logs, {len(st)} searches tracked, {len(flagged)} flagged for review. Wrote {REPORT.relative_to(ROOT)}.")

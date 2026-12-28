@@ -1,5 +1,5 @@
 {
-  "about": "The nightly search plan. Each search has a stable id so data/search_log/ can track what it finds. Edit queries freely, but give a changed query a new id so its history starts fresh. Placeholders: {month} {year} {prev_month}. Run tools/search_plan.py to see tonight's searches. Each category's sources should include places where the people it serves, or groups that represent them, publish. Each category's 'open-' searches use plain words about what people experience, with no organization names or study terms, to catch news the fixed terms miss.",
+  "about": "The nightly search plan. Each search has a stable id so data/search_log/ can track what it finds. Edit queries freely, but give a changed query a new id so its history starts fresh. Placeholders: {month} {year} {prev_month}. Trackers run every night. Every other search runs once a week, on the night the 'schedule' gives its category, language or general search; tools/search_plan.py prints tonight's searches and adds any whose night was missed. Sunday and Monday are leads nights. 'lead_limit' is how many saved leads a night may decide. Each category's sources should include places where the people it serves, or groups that represent them, publish. Each category's 'open-' searches use plain words about what people experience, with no organization names or study terms, to catch news the fixed terms miss.",
   "ai_terms": [
     "AI",
     "artificial intelligence",
@@ -8,7 +8,84 @@
     "computer vision",
     "predictive model"
   ],
-  "every_night": [
+  "schedule_start": "2026-12-29",
+  "schedule": {
+    "tuesday": {
+      "categories": [
+        "health",
+        "food-water",
+        "climate"
+      ],
+      "general": [
+        "release-health",
+        "release-farm"
+      ],
+      "languages": [
+        "Spanish"
+      ]
+    },
+    "wednesday": {
+      "categories": [
+        "science",
+        "education",
+        "energy"
+      ],
+      "general": [
+        "early-lab",
+        "early-open",
+        "release-edu"
+      ],
+      "languages": [
+        "Portuguese",
+        "Hindi"
+      ]
+    },
+    "thursday": {
+      "categories": [
+        "accessibility",
+        "cities"
+      ],
+      "general": [
+        "release-access",
+        "setback"
+      ],
+      "languages": [
+        "French",
+        "Japanese"
+      ]
+    },
+    "friday": {
+      "categories": [
+        "public-services",
+        "nature"
+      ],
+      "general": [
+        "eval-users"
+      ],
+      "languages": [
+        "German",
+        "Indonesian"
+      ]
+    },
+    "saturday": {
+      "categories": [
+        "safety",
+        "weather"
+      ],
+      "general": [
+        "open-any"
+      ],
+      "languages": [
+        "Chinese",
+        "Arabic"
+      ]
+    }
+  },
+  "lead_limit": {
+    "leads_night": 60,
+    "search_night": 30
+  },
+  "general": [
     {
       "id": "early-lab",
       "q": "AI model lab tests OR benchmark results {month} {year}"
@@ -72,7 +149,7 @@
         "healthcareitnews.com",
         "eurekalert.org"
       ],
-      "nightly": [
+      "weekly": [
         {
           "id": "health-words",
           "q": "AI trial patients results {month} {year}"
@@ -101,7 +178,7 @@
         "nature.com",
         "science.org"
       ],
-      "nightly": [
+      "weekly": [
         {
           "id": "science-words",
           "q": "AI model discovery lab results {month} {year}"
@@ -126,7 +203,7 @@
         "unep.org",
         "iea.org"
       ],
-      "nightly": [
+      "weekly": [
         {
           "id": "climate-words",
           "q": "AI emissions cut OR methane leaks detected results {month} {year}"
@@ -160,7 +237,7 @@
         "tdworld.com",
         "renewableenergyworld.com"
       ],
-      "nightly": [
+      "weekly": [
         {
           "id": "energy-words",
           "q": "utility AI outages reduced OR forecast error OR curtailment {month} {year}"
@@ -194,7 +271,7 @@
         "ecmwf.int",
         "noaa.gov"
       ],
-      "nightly": [
+      "weekly": [
         {
           "id": "weather-words",
           "q": "AI forecast early warning lead time results {month} {year}"
@@ -228,7 +305,7 @@
         "wcs.org",
         "worldwildlife.org"
       ],
-      "nightly": [
+      "weekly": [
         {
           "id": "nature-words",
           "q": "AI camera traps OR acoustic monitoring OR poaching detections results {month} {year}"
@@ -267,7 +344,7 @@
         "waterworld.com",
         "smartwatermagazine.com"
       ],
-      "nightly": [
+      "weekly": [
         {
           "id": "food-words",
           "q": "AI farmers yields OR advisory results {month} {year}"
@@ -309,7 +386,7 @@
         "citiestoday.com",
         "itskrs.its.dot.gov"
       ],
-      "nightly": [
+      "weekly": [
         {
           "id": "cities-words",
           "q": "city AI traffic signals OR bus speeds OR permit review time reduced {month} {year}"
@@ -344,7 +421,7 @@
         "educationendowmentfoundation.org.uk",
         "povertyactionlab.org"
       ],
-      "nightly": [
+      "weekly": [
         {
           "id": "edu-words",
           "q": "AI tutoring OR AI teacher tool study learning gains {month} {year}"
@@ -385,7 +462,7 @@
         "nfb.org",
         "dl.acm.org"
       ],
-      "nightly": [
+      "weekly": [
         {
           "id": "access-lang",
           "q": "AI translation OR speech recognition low-resource language speakers launch {month} {year}"
@@ -428,7 +505,7 @@
         "devex.com",
         "thenewhumanitarian.org"
       ],
-      "nightly": [
+      "weekly": [
         {
           "id": "gov-words",
           "q": "government AI processing time OR backlog reduced results {month} {year}"
@@ -470,7 +547,7 @@
         "itskrs.its.dot.gov",
         "therecord.media"
       ],
-      "nightly": [
+      "weekly": [
         {
           "id": "safety-fraud",
           "q": "AI scam OR fraud losses reduced bank results {month} {year}"
@@ -502,9 +579,8 @@
     }
   },
   "deep_dive": {
-    "per_night": 2,
     "lookback_days": 30,
-    "rotation": [
+    "categories": [
       "climate",
       "energy",
       "weather",
@@ -517,135 +593,132 @@
       "safety"
     ]
   },
-  "languages": {
-    "per_night": 3,
-    "rotation": [
-      {
-        "code": "es",
-        "name": "Spanish",
-        "queries": [
-          {
-            "id": "es-gov",
-            "q": "inteligencia artificial redujo tiempo de espera alcaldía OR gobierno resultados {year}"
-          },
-          {
-            "id": "es-sector",
-            "q": "inteligencia artificial piloto resultados hospital OR agricultores OR agua {year}"
-          }
-        ]
-      },
-      {
-        "code": "pt",
-        "name": "Portuguese",
-        "queries": [
-          {
-            "id": "pt-gov",
-            "q": "prefeitura inteligência artificial reduziu tempo resultados {year}"
-          },
-          {
-            "id": "pt-sector",
-            "q": "inteligência artificial piloto resultados agricultores OR hospital OR água {year}"
-          }
-        ]
-      },
-      {
-        "code": "fr",
-        "name": "French",
-        "queries": [
-          {
-            "id": "fr-gov",
-            "q": "intelligence artificielle évaluation expérimentation résultats administration {year}"
-          },
-          {
-            "id": "fr-sector",
-            "q": "intelligence artificielle a permis de réduire hôpital OR agriculteurs OR eau {year}"
-          }
-        ]
-      },
-      {
-        "code": "de",
-        "name": "German",
-        "queries": [
-          {
-            "id": "de-gov",
-            "q": "künstliche Intelligenz Pilotprojekt Ergebnisse Stadt OR Behörde reduziert {year}"
-          },
-          {
-            "id": "de-sector",
-            "q": "KI Studie Ergebnisse Klinik OR Landwirtschaft OR Wasserversorgung {year}"
-          }
-        ]
-      },
-      {
-        "code": "zh",
-        "name": "Chinese",
-        "queries": [
-          {
-            "id": "zh-pilot",
-            "q": "人工智能 试点 准确率 提升 结果 {year}年"
-          },
-          {
-            "id": "zh-sector",
-            "q": "人工智能 应用 成效 减少 医院 OR 农业 OR 水务 {year}年"
-          }
-        ]
-      },
-      {
-        "code": "ja",
-        "name": "Japanese",
-        "queries": [
-          {
-            "id": "ja-gov",
-            "q": "AI 実証実験 結果 削減 自治体 {year}年"
-          },
-          {
-            "id": "ja-sector",
-            "q": "人工知能 導入 効果 病院 OR 農業 OR 防災 {year}年"
-          }
-        ]
-      },
-      {
-        "code": "hi",
-        "name": "Hindi",
-        "queries": [
-          {
-            "id": "hi-farm",
-            "q": "एआई किसानों को फायदा परिणाम {year}"
-          },
-          {
-            "id": "hi-gov",
-            "q": "कृत्रिम बुद्धिमत्ता सरकारी सेवा समय कम परिणाम {year}"
-          }
-        ]
-      },
-      {
-        "code": "id",
-        "name": "Indonesian",
-        "queries": [
-          {
-            "id": "id-gov",
-            "q": "kecerdasan buatan uji coba hasil menurunkan pemerintah daerah {year}"
-          },
-          {
-            "id": "id-sector",
-            "q": "kecerdasan buatan petani OR rumah sakit hasil {year}"
-          }
-        ]
-      },
-      {
-        "code": "ar",
-        "name": "Arabic",
-        "queries": [
-          {
-            "id": "ar-gov",
-            "q": "الذكاء الاصطناعي نتائج تجربة خفض الوقت الخدمات الحكومية {year}"
-          },
-          {
-            "id": "ar-sector",
-            "q": "الذكاء الاصطناعي نتائج المستشفى OR المزارعين {year}"
-          }
-        ]
-      }
-    ]
-  }
+  "languages": [
+    {
+      "code": "es",
+      "name": "Spanish",
+      "queries": [
+        {
+          "id": "es-gov",
+          "q": "inteligencia artificial redujo tiempo de espera alcaldía OR gobierno resultados {year}"
+        },
+        {
+          "id": "es-sector",
+          "q": "inteligencia artificial piloto resultados hospital OR agricultores OR agua {year}"
+        }
+      ]
+    },
+    {
+      "code": "pt",
+      "name": "Portuguese",
+      "queries": [
+        {
+          "id": "pt-gov",
+          "q": "prefeitura inteligência artificial reduziu tempo resultados {year}"
+        },
+        {
+          "id": "pt-sector",
+          "q": "inteligência artificial piloto resultados agricultores OR hospital OR água {year}"
+        }
+      ]
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "queries": [
+        {
+          "id": "fr-gov",
+          "q": "intelligence artificielle évaluation expérimentation résultats administration {year}"
+        },
+        {
+          "id": "fr-sector",
+          "q": "intelligence artificielle a permis de réduire hôpital OR agriculteurs OR eau {year}"
+        }
+      ]
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "queries": [
+        {
+          "id": "de-gov",
+          "q": "künstliche Intelligenz Pilotprojekt Ergebnisse Stadt OR Behörde reduziert {year}"
+        },
+        {
+          "id": "de-sector",
+          "q": "KI Studie Ergebnisse Klinik OR Landwirtschaft OR Wasserversorgung {year}"
+        }
+      ]
+    },
+    {
+      "code": "zh",
+      "name": "Chinese",
+      "queries": [
+        {
+          "id": "zh-pilot",
+          "q": "人工智能 试点 准确率 提升 结果 {year}年"
+        },
+        {
+          "id": "zh-sector",
+          "q": "人工智能 应用 成效 减少 医院 OR 农业 OR 水务 {year}年"
+        }
+      ]
+    },
+    {
+      "code": "ja",
+      "name": "Japanese",
+      "queries": [
+        {
+          "id": "ja-gov",
+          "q": "AI 実証実験 結果 削減 自治体 {year}年"
+        },
+        {
+          "id": "ja-sector",
+          "q": "人工知能 導入 効果 病院 OR 農業 OR 防災 {year}年"
+        }
+      ]
+    },
+    {
+      "code": "hi",
+      "name": "Hindi",
+      "queries": [
+        {
+          "id": "hi-farm",
+          "q": "एआई किसानों को फायदा परिणाम {year}"
+        },
+        {
+          "id": "hi-gov",
+          "q": "कृत्रिम बुद्धिमत्ता सरकारी सेवा समय कम परिणाम {year}"
+        }
+      ]
+    },
+    {
+      "code": "id",
+      "name": "Indonesian",
+      "queries": [
+        {
+          "id": "id-gov",
+          "q": "kecerdasan buatan uji coba hasil menurunkan pemerintah daerah {year}"
+        },
+        {
+          "id": "id-sector",
+          "q": "kecerdasan buatan petani OR rumah sakit hasil {year}"
+        }
+      ]
+    },
+    {
+      "code": "ar",
+      "name": "Arabic",
+      "queries": [
+        {
+          "id": "ar-gov",
+          "q": "الذكاء الاصطناعي نتائج تجربة خفض الوقت الخدمات الحكومية {year}"
+        },
+        {
+          "id": "ar-sector",
+          "q": "الذكاء الاصطناعي نتائج المستشفى OR المزارعين {year}"
+        }
+      ]
+    }
+  ]
 }

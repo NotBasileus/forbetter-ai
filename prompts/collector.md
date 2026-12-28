@@ -12,13 +12,15 @@ The night has three steps, in this order:
 
 Do not start a step, yourself or through a helper, until the one before it is finished or has used its share.
 
+**Leads nights.** Sunday and Monday are leads nights: little is published at weekends, and Tuesday's window covers Saturday to Monday. On a leads night, skip sections 2 and 3: run no plan searches, trackers or `free-` searches. Spend the whole budget on leads, `waiting` first (section 5), then the `blocked` leads that are due (section 6), then back to `waiting`. A recent result you meet along the way is still taken to a decision, as section 3 says. `python3 tools/search_plan.py` says which kind of night it is. Log the night as section 7 says, with `"night": "leads"` in the log.
+
 ## 1. Know what is already there
 
 - Run `python3 build.py --check` to confirm the repository is valid before you change anything.
 - List every entry in `data/entries/` (its `id`, `date`, `project`, `title` and source URLs) and every project in `data/projects/`. You will use these to avoid duplicates and to reuse existing projects.
 - Open `data/leads.json`. These are results found earlier but not yet decided. Read the list so you recognize them, but do not work them yet; that is sections 5 and 6.
 - Read the last few files in `data/search_log/`. Their items are what earlier runs already considered. Do not re-judge an item that was left out there (same URL or same result) unless something new has appeared, such as a paper, a lab result or a deployment that was missing before; then judge it again from scratch.
-- Tonight's recent window is today and the three days before it. If nights were missed, it starts 2 days before the date of the most recent search log instead. If there is no log yet, use the last 7 days. A result is recent if it first became public, or changed status, inside the window. The window decides what comes first, not what to keep: older results are worked in section 5, under the same rules.
+- Tonight's recent window is today and the three days before it. If search nights were missed, it starts 2 days before the date of the most recent search-night log instead (leads-night logs, marked `"night": "leads"`, do not count). If there is no log yet, use the last 7 days. A result is recent if it first became public, or changed status, inside the window. The window decides what comes first, not what to keep: older results are worked in section 5, under the same rules.
 
 ## 2. Recent results: search
 

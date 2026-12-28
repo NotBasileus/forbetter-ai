@@ -23,10 +23,29 @@ def fill(q, d):
              .replace("{year}", str(d.year)))
 
 
+# Sunday and Monday nights (date.weekday() 6 and 0) work leads only: little is
+# published on weekends, and Tuesday's four-day window covers Saturday to Monday.
+LEADS_NIGHTS = {6, 0}
+
+
+def is_leads_night(d):
+    return d.weekday() in LEADS_NIGHTS
+
+
+def search_night_number(d):
+    """Count of search nights up to d, so the rotations advance only on search nights.
+    Ordinal 1 is a Monday, so Sundays have ordinal % 7 == 0 and Mondays % 7 == 1."""
+    o = d.toordinal()
+    return o - o // 7 - (o + 6) // 7
+
+
 def tonight(plan, d):
-    """Return the list of searches for date d: dicts with id, q, mode, sources, group."""
+    """Return the list of searches for date d: dicts with id, q, mode, sources, group.
+    A leads night has none."""
     out = []
-    n = d.toordinal()
+    if is_leads_night(d):
+        return out, []
+    n = search_night_number(d)
     for s in plan["every_night"]:
         out.append({"id": s["id"], "q": fill(s["q"], d), "mode": "standard", "sources": [], "group": "every night"})
     for cat, c in plan["categories"].items():
@@ -75,9 +94,15 @@ def main():
         sys.exit(1)
     d = dt.date.fromisoformat(args.date) if args.date else dt.date.today()
     searches, picks = tonight(plan, d)
+    leads = is_leads_night(d)
     if args.json:
-        print(json.dumps({"date": d.isoformat(), "deep_dive": picks, "searches": searches,
-                          "trackers": plan["trackers"]}, ensure_ascii=False, indent=2))
+        print(json.dumps({"date": d.isoformat(), "night": "leads" if leads else "search",
+                          "deep_dive": picks, "searches": searches,
+                          "trackers": [] if leads else plan["trackers"]}, ensure_ascii=False, indent=2))
+        return
+    if leads:
+        print(f"{d.isoformat()} is a {d.strftime('%A')}: a leads night. No recent-results searches "
+              "or trackers tonight; spend the whole budget on leads (prompts/collector.md).")
         return
     print(f"Search plan for {d.isoformat()}: {len(searches)} searches, plus {len(plan['trackers'])} trackers to open.")
     print(f"Deep dive tonight: {', '.join(picks)}.")

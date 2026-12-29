@@ -1,0 +1,32 @@
+{
+  "id": "2026-10-01-korea-pps-e-rfp-assistant",
+  "date": "2026-10-01",
+  "added": "2026-12-29",
+  "title": "AI cut time to prepare tender documents by 70%: Korea Public Procurement Service",
+  "project": "korea-pps-e-rfp-assistant",
+  "category": "public-services",
+  "regions": [
+    "South Korea"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Preparation time cut 70% against the traditional approach",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Korea's Public Procurement Service, as reported by the OECD.",
+  "in_short": "In South Korea, AI helps officials write the documents that invite companies to bid for public contracts. The work reportedly takes about a third of the time it did before, and nearly all documents follow the rules.",
+  "impact": "On the OECD's Digital Government Outlook 2026, the system cut document preparation time by 70% compared with traditional approaches and reached 99.9% compliance with procurement rules. The OECD credits Korea's Public Procurement Service for the figures.",
+  "caveats": "The agency's own figures, passed on by the OECD, which cites a 2022 source, so the result may be older than this date. How the time was measured, over how many tenders and against which period is not given. Whether bidders or the public got faster or better service is not reported.",
+  "in_detail": "The system combines several kinds of AI, including generative AI, to draft requests for proposals and check them against procurement rules. It also gives officials a store of past public procurement data to work from. The OECD presents it as an example of AI adoption in government rather than as an evaluation.",
+  "sources": [
+    {
+      "title": "Digital Government Outlook 2026: Adopting and governing AI in government (OECD, in Spanish)",
+      "url": "https://www.oecd.org/es/publications/2026/06/digital-government-outlook_4585678e/full-report/adopting-and-governing-ai-in-government_7ef312a9.html",
+      "kind": "independent"
+    }
+  ]
+}

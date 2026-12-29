@@ -1,0 +1,32 @@
+{
+  "id": "2026-10-01-brazil-alice-procurement-ai",
+  "date": "2026-10-01",
+  "added": "2026-12-29",
+  "title": "AI screening cut time to process procurement audits from 400 days to 8: Brazil's Alice",
+  "project": "brazil-alice-procurement-ai",
+  "category": "public-services",
+  "regions": [
+    "Brazil"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "moderate",
+  "significance_reason": "Audit processing time cut from 400 days to 8",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Public auditors in Brazil, as reported by the OECD.",
+  "in_short": "In Brazil, AI checks public purchases as they happen and flags possible fraud or mistakes, so auditors can step in. Handling an audit reportedly takes days rather than more than a year.",
+  "impact": "On the OECD's Digital Government Outlook 2026, the tool analysed nearly 191,000 procurements in 2023, which led to 203 contract audits covering the equivalent of €4.15 billion. Audit processing time fell from 400 days to 8.",
+  "caveats": "The OECD does not say how or over what period the times were measured. It does not report how much fraud was stopped or money recovered, or how many flags were wrong. The €4.15 billion is the value of contracts audited, not savings. The figures are for 2023 and probably appeared earlier.",
+  "in_detail": "The tool analyses procurement activity continuously to flag risks of fraud, error and inefficiency, and supports auditors in acting on them. The OECD presents it as an example of AI used for oversight and does not evaluate it independently. The page does not name the operating body in the passage read.",
+  "sources": [
+    {
+      "title": "Digital Government Outlook 2026: Adopting and governing AI in government (OECD, in Spanish)",
+      "url": "https://www.oecd.org/es/publications/2026/06/digital-government-outlook_4585678e/full-report/adopting-and-governing-ai-in-government_7ef312a9.html",
+      "kind": "independent"
+    }
+  ]
+}

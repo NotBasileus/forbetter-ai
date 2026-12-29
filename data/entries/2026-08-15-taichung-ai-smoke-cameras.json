@@ -1,0 +1,32 @@
+{
+  "id": "2026-08-15-taichung-ai-smoke-cameras",
+  "date": "2026-08-15",
+  "added": "2026-12-29",
+  "title": "AI smoke cameras helped uncover hundreds of illegal burning cases: Taichung",
+  "project": "taichung-ai-smoke-cameras",
+  "category": "climate",
+  "regions": [
+    "Taiwan"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Case and fine totals with no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Taichung City Environmental Protection Bureau, reported by Taiwan News.",
+  "in_short": "In a large Taiwanese city, AI cameras watch for smoke and alert inspectors, who use drones to find illegal open burning. The city says this has led to hundreds of cases and to fines.",
+  "impact": "On Taiwan News, citing the city: nearly 170 AI smoke-detection systems have been installed, hundreds of unauthorized burning cases have been found, and fines total NT$1.28 million (about US$39,000). Cameras and drones were first used in 2022.",
+  "caveats": "The city's own totals, with no exact case count. There is no figure for false alarms, response time, or how many cases were found before the cameras. Air quality was not measured, so whether burning or pollution fell is unknown.",
+  "in_detail": "The cameras flag unusual smoke and alert the environmental bureau, which sends drones and inspectors to the site. Under Taiwan's air pollution law, open burning can bring fines of up to NT$100,000, or NT$5 million for industrial and commercial sites. The source does not separate cases found by cameras from those found by drones or residents' reports.",
+  "sources": [
+    {
+      "title": "Taichung uses AI cameras, drones to crack down on illegal open burning (Taiwan News)",
+      "url": "https://www.taiwannews.com.tw/news/6422182",
+      "kind": "independent"
+    }
+  ]
+}

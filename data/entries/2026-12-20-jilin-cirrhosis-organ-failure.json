@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-20-jilin-cirrhosis-organ-failure",
+  "date": "2026-12-20",
+  "added": "2026-12-29",
+  "title": "AI estimated organ failure risk hours ahead in cirrhosis, on past records: Jilin",
+  "project": "jilin-cirrhosis-organ-failure-model",
+  "category": "health",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "hospital",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy given with no figures for existing risk scores",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "First Hospital of Jilin University with researchers from the USA, China and the UK, in eGastroenterology.",
+  "in_short": "On past intensive care records, AI estimated which patients with severe liver disease were likely to develop organ failure in the next hours. It has not been tried in real care, so any benefit to patients is unproven.",
+  "impact": "On the EurekAlert release, the model scored 0.830 on a scale where 1 is perfect and 0.5 is chance (AUROC) for organ failure within 12 hours. It scored 0.821 at 6 hours and 0.834 at 24 hours. On records from a separate database of 1,666 patients the 12-hour score was 0.774.",
+  "caveats": "Past records only. The release gives no figures for the liver scores doctors already use, so the gain over them is unknown. Accuracy fell on the outside data. The authors say prospective trials are still needed and that they show prediction, not better outcomes. The date is the release's; the paper may have appeared online earlier.",
+  "in_detail": "The model combines a gradient-boosting method with a deep learning network. It reads vital signs from the previous 6 hours, laboratory results from the previous 24 hours and current organ status in a moving window. It was developed on 1,486 patients from the MIMIC-IV database and validated externally on the eICU database.",
+  "sources": [
+    {
+      "title": "AI enables dynamic prediction of organ failure in decompensated cirrhosis (EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1156845",
+      "kind": "primary"
+    }
+  ]
+}

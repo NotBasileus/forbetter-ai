@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-28-thessaly-river-level-forecasts",
+  "date": "2026-12-28",
+  "added": "2026-12-29",
+  "title": "AI forecast river levels up to 12 hours ahead on past data: Thessaly dashboard, Greece",
+  "project": "thessaly-river-level-dashboard",
+  "category": "weather",
+  "regions": [
+    "Greece"
+  ],
+  "org_types": [
+    "research institute",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Lower 12-hour error at one station; overall gap not sized",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "National Observatory of Athens, University of Ioannina and the Hellenic Centre for Marine Research, in the journal Water.",
+  "in_short": "In Thessaly, Greece, AI trained on rain, temperature and river readings predicted water levels hours ahead. On past data it was more accurate than simple forecasts, and its predictions now appear on a live dashboard.",
+  "impact": "On the Water paper, using test data from January 2025 onward, the neural network's average error was 0.029 to 0.060 m across three station pairs. At one of them its 12-hour error was 0.098 m, against 0.124 m for assuming no change and 0.119 m for a simple statistical model. It had the lowest root-mean-square error of the four benchmark methods at every station.",
+  "caveats": "Tested on past data only; nothing shows yet that the forecasts changed anyone's response. Forecasts could be issued for only 67% to 85% of test hours. Other machine learning models did about as well, and a version using river level alone was slightly better at 12 hours at one station. The paper was read only in part, so the overall gain over simple forecasts is not sized.",
+  "in_detail": "Six models were compared, including boosted trees, nearest neighbours and a recurrent network; a two-layer neural network was chosen. Inputs were hourly rainfall, air temperature and river stage from paired stations on the Pinios, Lithaios and Enipeas rivers. Records ran from 2019 or 2021 to mid-2026. Training used data before 2025. At the Enipeas station, adding weather data cut the error during rising water from 0.115 m to 0.088 m. The authors caution that differences between the leading models are small.",
+  "sources": [
+    {
+      "title": "An Artificial-Intelligence-Based Application for Short-Term River Water-Level Prediction and Flood Situational Awareness in Thessaly, Greece (Water, MDPI)",
+      "url": "https://mdpi.com/2073-4441/19/1/68",
+      "kind": "primary"
+    }
+  ]
+}

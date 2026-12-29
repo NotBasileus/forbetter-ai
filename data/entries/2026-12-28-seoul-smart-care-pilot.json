@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-28-seoul-smart-care-pilot",
+  "date": "2026-12-28",
+  "added": "2026-12-29",
+  "title": "Adding phone signals made AI checks on older people more accurate in a pilot: Seoul",
+  "project": "seoul-smart-care-seniors",
+  "category": "public-services",
+  "regions": [
+    "South Korea"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Gain is over the system's own earlier version",
+  "evidence": "self-reported",
+  "method": "before-after",
+  "outcome": "advance",
+  "who": "The Seoul Metropolitan Government with nine of its districts, 513 older residents and 86 care workers; reported by Seoul Economic Daily.",
+  "in_short": "In a Seoul pilot, AI watched for worrying changes in older people's daily routines at home and alerted care workers. It became better at telling whether someone was home or out. In one case a worker found a senior who had collapsed.",
+  "impact": "On Seoul Economic Daily's report of the city's announcement: after Bluetooth data from seniors' phones was added, the system's home-or-out reading matched care workers' on-site checks 81% of the time, up from 57%. Seniors held a conversation in 368 of 498 AI check-in calls (73.9%). Among care workers surveyed, 59.6% said it improved their work.",
+  "caveats": "The city's own figures from a four-month pilot, seen only in a news report. No total of emergencies found or missed, or of false alarms, is given. Call: rated minor because the accuracy gain is over an earlier version of the same system, not over the usual visits and calls.",
+  "in_detail": "The pilot ran from August to November 2026 in nine districts. Sensors and AI calls build a picture of movement, outings and usual patterns, and flag signs such as more activity before dawn or a falling indoor temperature. Care workers review the alerts in an app and decide on a visit or referral. Workers reported problems to fix, including duplicate data entry, voice quality and Bluetooth stability. The city plans to extend it to all 25 districts in the second half of 2027.",
+  "sources": [
+    {
+      "title": "AI Flags Seniors Who Stop Moving as Seoul Upgrades Smart Care (Seoul Economic Daily)",
+      "url": "https://en.sedaily.com/society/2026/12/28/ai-flags-seniors-who-stop-moving-as-seoul-upgrades-smart",
+      "kind": "independent"
+    }
+  ]
+}

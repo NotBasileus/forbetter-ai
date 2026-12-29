@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-24-saint-jerome-ai-signals-gridlock",
+  "date": "2026-12-24",
+  "added": "2026-12-29",
+  "title": "AI traffic lights in pilot overwhelmed by holiday shoppers: Saint-Jérôme, Quebec",
+  "project": "saint-jerome-ai-traffic-signals",
+  "category": "cities",
+  "regions": [
+    "Canada"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Local pilot failed on a peak day; not widely relied on",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "setback",
+  "who": "The City of Saint-Jérôme, near Montréal, with a system Tom's Hardware identifies as NoTraffic; reported by CTV News and Tom's Hardware.",
+  "in_short": "AI-controlled traffic lights being tested near big stores in a Quebec city could not cope with holiday shoppers. Drivers were stuck in major gridlock, and officials apologized and adjusted the system.",
+  "impact": "Tom's Hardware describes a standstill of more than an hour, or \"multiple hours\" citing CTV, at Grand-Héron Boulevard and Valmont Street, which also blocked parking lots. The pilot covers 11 intersections and began in September 2026. The city said traffic far exceeded the expected conditions, changed the settings, and has reported no repeat.",
+  "caveats": "Accounts of the length differ, and the coverage gives no travel times for the day or for the pilot as a whole. The old signals might also have jammed on such a day. Whether the fault lay in the AI, its settings or the traffic assumptions is not known. CTV's page confirms only the gridlock.",
+  "in_detail": "The system adjusts signals from camera and radar data. The trial is planned to run three years and was about three months old when the gridlock happened. Tom's Hardware also cites lower average waits after similar installations in Kirkland and Charlemagne, the second from the vendor's own page; neither was checked here.",
+  "sources": [
+    {
+      "title": "AI traffic light system in Saint-Jerome causes gridlock and holiday shopper chaos (CTV News)",
+      "url": "https://www.ctvnews.ca/montreal/article/ai-traffic-light-system-in-saint-jerome-causes-gridlock-and-holiday-shopper-chaos/",
+      "kind": "independent"
+    },
+    {
+      "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush (Tom's Hardware)",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
+      "kind": "independent"
+    }
+  ]
+}

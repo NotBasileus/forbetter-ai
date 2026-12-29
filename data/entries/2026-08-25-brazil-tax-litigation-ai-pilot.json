@@ -1,0 +1,32 @@
+{
+  "id": "2026-08-25-brazil-tax-litigation-ai-pilot",
+  "date": "2026-08-25",
+  "added": "2026-12-29",
+  "title": "AI sorted tax dispute files with over 80% accuracy in first tests: Brazil tax pilot",
+  "project": "brazil-tax-litigation-ai-pilot",
+  "category": "public-services",
+  "regions": [
+    "Brazil"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy given with no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "A Brazilian tax administration project, described on the Inter-American Development Bank's blog, which cites the OECD.",
+  "in_short": "In first tests on hand-labelled files, AI helped sort tax dispute cases in Brazil and got most of them right. It has not been shown to save time or lead to better or fairer decisions.",
+  "impact": "On the Inter-American Development Bank blog, which cites an OECD report, the first tests used 2,000 manually labelled cases. Sensitivity and specificity were both above 80%, meaning it recognized over 80% of the cases it was looking for and correctly passed over 80% of the rest.",
+  "caveats": "Second-hand: the blog cites the OECD, and the original report was not opened, so the result is probably older than this date. The page does not name the agency or say what the cases were sorted into. The author stresses that the result shows no savings, fairness or better final decisions.",
+  "in_detail": "The blog, on how tax administrations should design AI pilots, uses this one as an example of a good technical result that leaves the policy question open. Cases labelled by hand served as the reference. No starting cost or time is given.",
+  "sources": [
+    {
+      "title": "Del problema a la evidencia: cómo diseñar pilotos de IA en las administraciones tributarias (Inter-American Development Bank, in Spanish)",
+      "url": "https://www.iadb.org/es/blog/modernizacion-del-estado/gestion-fiscal/del-problema-la-evidencia-como-disenar-pilotos-de-ia-en-las-administraciones-tributarias",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2026-09-15-changhai-eswl-pancreatitis-model",
+  "date": "2026-09-15",
+  "added": "2026-12-29",
+  "title": "AI flagged pancreatitis risk after stone treatment on past records: Changhai Hospital",
+  "project": "changhai-eswl-pancreatitis-model",
+  "category": "health",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "hospital",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Compared only with other algorithms, without figures for them",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Changhai Hospital (Naval Medical University) and partner research centres in Shanghai, in the Chinese Medical Journal.",
+  "in_short": "On past records from one hospital, AI picked out patients likely to develop painful pancreas inflammation soon after shock-wave treatment for stones. It was right about four times in five when it raised a flag. It is not reported to be in use.",
+  "impact": "On the EurekAlert release, 80.95% of the test patients the model flagged did develop pancreatitis. It correctly cleared 98.38% of those who did not. Its overall F1 score was 0.71. The study used 1,370 patients, of whom 144 (10.51%) had the complication.",
+  "caveats": "One hospital, past records and few cases, with no check on patients elsewhere. The release gives no share of all complications caught and no comparison with doctors' judgement or a clinical score. A key input is a blood test taken after treatment, so it cannot help decide beforehand who should be treated.",
+  "in_detail": "Ten algorithms were compared on records from May 2016 to June 2019, drawn from an earlier trial. The final model, a TabNet network, used 21 variables. Enzyme level in the blood after treatment was the strongest signal, followed by factors such as repeated pancreatitis, blood glucose and white cell count. Data were split 8 to 2 for training and testing, with cross-validation in training.",
+  "sources": [
+    {
+      "title": "Machine learning enables early post-ESWL pancreatitis risk stratification in chronic pancreatitis (EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1156794",
+      "kind": "primary"
+    }
+  ]
+}

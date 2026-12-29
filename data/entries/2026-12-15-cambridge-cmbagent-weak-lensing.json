@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-15-cambridge-cmbagent-weak-lensing",
+  "date": "2026-12-15",
+  "added": "2026-12-29",
+  "title": "AI agents guided by researchers topped a cosmology contest leaderboard: Cambridge",
+  "project": "cambridge-cmbagent-weak-lensing",
+  "category": "science",
+  "regions": [
+    "United Kingdom",
+    "France"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "First on one of three leaderboards; winning margin not given",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University of Cambridge, including the Infosys-Cambridge AI Centre, with ENS Paris, in Communications AI & Computing.",
+  "in_short": "AI agents helped cosmologists build a better way to read the faint distortion of light from distant galaxies. In a contest the team came first on one of three rankings, but only with researchers steering the agents closely.",
+  "impact": "On the Cambridge release, the team topped one of three leaderboards in the FAIR Universe Weak Lensing Uncertainty Challenge, part of the NeurIPS conference in December 2025. No scores or margins are given. The winning solutions came from the runs in which researchers stepped in most often.",
+  "caveats": "A contest task, not a new finding about the universe. The size of the lead over human teams is not reported, so the agents' share of it is unknown. The researchers say the AI did not solve the problem on its own. The contest ranking itself may have been public earlier than this paper.",
+  "in_detail": "The team gave the CMBagent system its own earlier solutions and scores and asked it to improve them, then to look for different approaches. The agents split the work into steps, checked their outputs and ran in loops. Researchers scored the results, dropped implausible ideas and built on the best ones. The team believes it was the only one using agents in this way.",
+  "sources": [
+    {
+      "title": "AI agents help Cambridge researchers top cosmology competition (EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1155650",
+      "kind": "primary"
+    },
+    {
+      "title": "Cambridge Multi-Agent AI System Tops Cosmology Leaderboard Only With Human Steering (Karmactive)",
+      "url": "https://www.karmactive.com/cambridge-multi-agent-ai-system-cosmology-leaderboard-human-steering",
+      "kind": "independent"
+    }
+  ]
+}

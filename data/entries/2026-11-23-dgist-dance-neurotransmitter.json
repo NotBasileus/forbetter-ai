@@ -1,0 +1,33 @@
+{
+  "id": "2026-11-23-dgist-dance-neurotransmitter",
+  "date": "2026-11-23",
+  "added": "2026-12-29",
+  "title": "AI read brain dopamine signals with less error than standard methods in lab: DANCE",
+  "project": "dgist-dance-neurotransmitter",
+  "category": "science",
+  "regions": [
+    "South Korea"
+  ],
+  "org_types": [
+    "research institute",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Error 13.6% against 17.6% to 25.6% for conventional methods",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Daegu Gyeongbuk Institute of Science and Technology (DGIST) and Kumoh National Institute of Technology, in Analytical Chemistry.",
+  "in_short": "In lab tests, AI separated real changes in brain chemicals from false signals caused by the electrode itself. That could make studies of the brain more reliable; it has not been used with patients.",
+  "impact": "On DGIST's release, when tested on electrodes other than those used for calibration, the method's prediction error was 13.6%. Conventional techniques had errors of 17.6% to 25.6% on the same task.",
+  "caveats": "The developers' own tests, in simulation and lab dishes. Results in live animals are described only as generally consistent with known patterns, with no figures. The method still needs calibration data with known concentrations. Uses in brain stimulation treatment are hopes, not results.",
+  "in_detail": "The tool works on fast-scan cyclic voltammetry, which measures dopamine and serotonin through carbon-fibre microelectrodes. It uses domain adaptation: it learns from calibration data with known concentrations and from new recordings without them. Tests covered differences between electrodes, acidity, wear and background current. It needs no change to the electrodes or the measurement procedure.",
+  "sources": [
+    {
+      "title": "DGIST develops DANCE, an AI tool for filtering out \"false signals\" in the brain (EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1157001",
+      "kind": "primary"
+    }
+  ]
+}

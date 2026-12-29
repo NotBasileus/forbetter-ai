@@ -1,0 +1,32 @@
+{
+  "id": "2026-10-01-iceland-askur-chatbot",
+  "date": "2026-10-01",
+  "added": "2026-12-29",
+  "title": "Government chatbot handles 90% of citizens' messages, OECD says: Iceland's Askur",
+  "project": "iceland-askur-chatbot",
+  "category": "public-services",
+  "regions": [
+    "Iceland"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Share of messages handled, with no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Iceland's government, on its central online portal, as reported by the OECD.",
+  "in_short": "Iceland's government website has a chatbot that answers most messages people send, so fewer need to phone or email an office. Whether people got the help they needed has not been reported.",
+  "impact": "On the OECD's Digital Government Outlook 2026, the chatbot handles 90% of citizen correspondence on the central portal. The report says this considerably reduced calls and emails to contact centres but gives no figures for that.",
+  "caveats": "A coverage figure with no starting point, period or number of messages. Nothing is said about wrong answers, satisfaction or people who gave up. The OECD cites an undated page, so the figure may be older than this date. No benefit to users was measured.",
+  "in_detail": "The assistant helps people find information and complete procedures on the national portal. The OECD lists it among examples of AI in public service delivery and does not evaluate it. It gives no detail on how a handled message is defined.",
+  "sources": [
+    {
+      "title": "Digital Government Outlook 2026: Adopting and governing AI in government (OECD, in Spanish)",
+      "url": "https://www.oecd.org/es/publications/2026/06/digital-government-outlook_4585678e/full-report/adopting-and-governing-ai-in-government_7ef312a9.html",
+      "kind": "independent"
+    }
+  ]
+}

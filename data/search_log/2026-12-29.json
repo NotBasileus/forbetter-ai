@@ -1,0 +1,1134 @@
+{
+ "date": "2026-12-29",
+ "model": "claude-opus-5-6 as configured (collector alone, no helpers; this session capped web calls, searches and page opens together, at 100, and all 100 were used: 55 searches and 45 page opens; 72 calls on recent results, 21 on waiting leads, 7 on blocked leads)",
+ "helper_effort": "none (no helpers used)",
+ "searches": [
+  {
+   "id": "tracker-releases",
+   "query": "AI release tracker daily AI releases archive December 2026 (then opened the ai-tldr.dev December archive, items to Dec 28)",
+   "results": 19,
+   "known": 0
+  },
+  {
+   "id": "tracker-bio",
+   "query": "daily AI in biology AI drug discovery news tracker December 28 2026",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "tracker-news",
+   "query": "artificial intelligence news December 29 2026 study patients OR farmers OR city OR wildlife (extended; then opened the AI Universe Journal issue of 2026-12-29, about 617 headlines, all but its last eighth, and the AI Agent Store agriculture page)",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news",
+   "query": "AI \"December 28, 2026\" OR \"Dec. 28, 2026\" researchers OR hospital OR school OR farmers results (extended)",
+   "results": 9,
+   "known": 1
+  },
+  {
+   "id": "tracker-news",
+   "query": "EurekAlert artificial intelligence news release December 28 2026 deep learning study (extended; allowed_domains eurekalert.org, medicalxpress.com, techxplore.com, phys.org, newswise.com, news-medical.net, sciencedaily.com)",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "release-health",
+   "query": "AI tool for patients OR clinicians now available December 2026",
+   "results": 18,
+   "known": 14
+  },
+  {
+   "id": "release-farm",
+   "query": "AI for farmers app launch December 2026",
+   "results": 16,
+   "known": 8
+  },
+  {
+   "id": "health-words",
+   "query": "AI trial patients results December 2026",
+   "results": 10,
+   "known": 7
+  },
+  {
+   "id": "health-src",
+   "query": "AI study results December 2026",
+   "results": 10,
+   "known": 8
+  },
+  {
+   "id": "open-health-1",
+   "query": "AI helped patients OR doctors December 2026",
+   "results": 10,
+   "known": 3
+  },
+  {
+   "id": "open-health-2",
+   "query": "hospital started using AI what happened December 2026",
+   "results": 19,
+   "known": 11
+  },
+  {
+   "id": "climate-words",
+   "query": "AI emissions cut OR methane leaks detected results December 2026",
+   "results": 16,
+   "known": 4
+  },
+  {
+   "id": "climate-src",
+   "query": "AI emissions results December 2026",
+   "results": 10,
+   "known": 2
+  },
+  {
+   "id": "open-climate-1",
+   "query": "using AI to cut pollution OR emissions December 2026",
+   "results": 10,
+   "known": 2
+  },
+  {
+   "id": "climate-deep-ml",
+   "query": "machine learning emissions reduction measured November 2026",
+   "results": 9,
+   "known": 2
+  },
+  {
+   "id": "climate-deep-sat",
+   "query": "satellite AI methane OR deforestation OR pollution detected action taken 2026",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "climate-deep-src",
+   "query": "AI results November December 2026",
+   "results": 10,
+   "known": 1
+  },
+  {
+   "id": "food-words",
+   "query": "AI farmers yields OR advisory results December 2026",
+   "results": 10,
+   "known": 6
+  },
+  {
+   "id": "water-words",
+   "query": "water utility machine learning leaks OR main breaks OR lost water reduced December 2026",
+   "results": 10,
+   "known": 8
+  },
+  {
+   "id": "foodwater-src",
+   "query": "AI farmers OR water results December 2026",
+   "results": 10,
+   "known": 6
+  },
+  {
+   "id": "open-food-water-1",
+   "query": "AI helped farmers OR fishers December 2026",
+   "results": 10,
+   "known": 7
+  },
+  {
+   "id": "open-food-water-2",
+   "query": "using AI to find water leaks OR save water OR clean water December 2026",
+   "results": 10,
+   "known": 3
+  },
+  {
+   "id": "food-deep-field",
+   "query": "AI crop disease OR fisheries detection field trial 2026",
+   "results": 9,
+   "known": 7
+  },
+  {
+   "id": "food-deep-eval",
+   "query": "digital agriculture advisory AI randomized evaluation 2026",
+   "results": 9,
+   "known": 7
+  },
+  {
+   "id": "food-water-deep-src",
+   "query": "AI results November December 2026",
+   "results": 10,
+   "known": 1
+  },
+  {
+   "id": "es-gov",
+   "query": "inteligencia artificial redujo tiempo de espera alcaldía OR gobierno resultados 2026",
+   "results": 18,
+   "known": 12
+  },
+  {
+   "id": "es-sector",
+   "query": "inteligencia artificial piloto resultados hospital OR agricultores OR agua 2026",
+   "results": 10,
+   "known": 8
+  },
+  {
+   "id": "free-health-1",
+   "query": "AI scribes surprise bills patients higher billing findings December 2026",
+   "results": 18,
+   "known": 1
+  },
+  {
+   "id": "free-health-2",
+   "query": "AI check on elderly living alone alert saved OR found seniors care December 2026",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "free-health-3",
+   "query": "new study AI predicts OR detects patients earlier hospital \"December 2026\" sepsis OR stroke OR cancer OR heart results published this week",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "free-climate-1",
+   "query": "AI illegal logging OR burning OR smoke caught alerts fined OR stopped December 2026",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "free-climate-2",
+   "query": "AI cut fuel use OR heating bills OR carbon ships OR buildings OR trucks saved tonnes December 2026",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "free-climate-3",
+   "query": "AI traffic lights gridlock pilot Montreal suburb holiday shopping emissions congestion",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "free-food-water-1",
+   "query": "farmers using AI WhatsApp OR voice assistant harvest income pest results late December 2026 India OR Kenya OR Nigeria",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "free-food-water-2",
+   "query": "AI food safety contamination OR milk OR livestock disease OR fish farm detection study December 2026",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "free-food-water-3",
+   "query": "AI river OR sewage OR drinking water quality OR flood irrigation prediction result December 2026",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "KFF Health News AI scribes surprise bills checkup Camila Francolin Mass General Brigham Optum",
+   "results": 15,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "Heckenbach Scheibye-Knudsen facial photos emergency patients mortality deep learning Nature Communications University of Copenhagen",
+   "results": 10,
+   "known": 4
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "AI agents helped researchers beat human competitors in top cosmology contest weak lensing challenge",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "tactile charts large language models blind low-vision learners chart comprehension study December 2026",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "\"Large language models\" correct yet defend incorrect advice attributed to physicians medRxiv",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "compact CGM foundation model glucose forecasting complication screening medRxiv December 2026",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "Dubai car inspections half the time AI trial vehicle testing RTA December 2026",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "Saint-Jérôme AI traffic light system gridlock holiday shoppers (request rejected by the search service)",
+   "results": 0,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "Sewer-agnostic AI-enabled urban flood prediction under climate change Shanghai Huayu-Urban arXiv",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "machine learning prediction significant wave height Southeast Hawai'i",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "ParkinGuard-XEnsemble smartwatch Parkinson's disease diagnosis explainable ensemble",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "AI traffic light system in Saint-Jérôme causes gridlock and holiday shopper chaos CTV (allowed_domains ctvnews.ca, tomshardware.com)",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "lead",
+   "query": "What Gifted Students Say About Using AI Tutors for Advanced Courses Education Week",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "lead",
+   "query": "Researchers take control of Amazon's health AI assistant with plain-English prompts",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "lead",
+   "query": "Safety-gated recursive self-improvement of clinical agents",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "lead",
+   "query": "machine learning pancreatitis after extracorporeal shock wave lithotripsy chronic pancreatitis TabNet 1,370 patients Changhai Hospital",
+   "results": 9,
+   "known": 1
+  },
+  {
+   "id": "lead",
+   "query": "Speech clocks decode dementia phenotypes, social exposome, and biological aging",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "lead",
+   "query": "field cricket acoustic individual identification deep learning Journal of the Acoustical Society of America 10.1121/10.0044100",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "lead",
+   "query": "hybrid deep learning air quality forecasting Delhi Los Angeles Beijing PM2.5 RMSE reduction 30% 2026",
+   "results": 9,
+   "known": 0
+  }
+ ],
+ "items": [
+  {
+   "title": "AI traffic lights in pilot overwhelmed by holiday shoppers: Saint-Jérôme, Quebec",
+   "url": "https://www.ctvnews.ca/montreal/article/ai-traffic-light-system-in-saint-jerome-causes-gridlock-and-holiday-shopper-chaos/",
+   "date": "2026-12-24",
+   "category": "cities",
+   "found_by": [
+    "tracker-news",
+    "free-climate-3"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-24-saint-jerome-ai-signals-gridlock"
+  },
+  {
+   "title": "Adding phone signals made AI checks on older people more accurate in a pilot: Seoul",
+   "url": "https://en.sedaily.com/society/2026/12/28/ai-flags-seniors-who-stop-moving-as-seoul-upgrades-smart",
+   "date": "2026-12-28",
+   "category": "public-services",
+   "found_by": [
+    "tracker-news",
+    "free-health-2"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-28-seoul-smart-care-pilot"
+  },
+  {
+   "title": "AI forecast river levels up to 12 hours ahead on past data: Thessaly dashboard, Greece",
+   "url": "https://mdpi.com/2073-4441/19/1/68",
+   "date": "2026-12-28",
+   "category": "weather",
+   "found_by": [
+    "free-food-water-3"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-28-thessaly-river-level-forecasts"
+  },
+  {
+   "title": "AI estimated organ failure risk hours ahead in cirrhosis, on past records: Jilin",
+   "url": "https://www.eurekalert.org/news-releases/1156845",
+   "date": "2026-12-20",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-20-jilin-cirrhosis-organ-failure"
+  },
+  {
+   "title": "AI agents guided by researchers topped a cosmology contest leaderboard: Cambridge",
+   "url": "https://www.eurekalert.org/news-releases/1155650",
+   "date": "2026-12-15",
+   "category": "science",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-15-cambridge-cmbagent-weak-lensing"
+  },
+  {
+   "title": "AI read brain dopamine signals with less error than standard methods in lab: DANCE",
+   "url": "https://www.eurekalert.org/news-releases/1157001",
+   "date": "2026-11-23",
+   "category": "science",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-11-23-dgist-dance-neurotransmitter"
+  },
+  {
+   "title": "AI reproduced a standard diabetes risk questionnaire on past data: UTPL, Ecuador",
+   "url": "https://www.eurekalert.org/news-releases/1154382",
+   "date": "2026-10-26",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-10-26-utpl-diabetes-risk-ecuador"
+  },
+  {
+   "title": "AI smoke cameras helped uncover hundreds of illegal burning cases: Taichung",
+   "url": "https://www.taiwannews.com.tw/news/6422182",
+   "date": "2026-08-15",
+   "category": "climate",
+   "found_by": [
+    "free-climate-1"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-08-15-taichung-ai-smoke-cameras"
+  },
+  {
+   "title": "Chatbot helped blind users explore charts but could not convey shape: Utah study",
+   "url": "https://arxiv.org/pdf/2607.23065",
+   "date": "2026-08-07",
+   "category": "accessibility",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-08-07-utah-tactile-charts-llm-study"
+  },
+  {
+   "title": "AI answers with citations helped doctors, but misled some when wrong: CORA",
+   "url": "https://arxiv.org/pdf/2608.00817",
+   "date": "2026-08-01",
+   "category": "health",
+   "found_by": [
+    "followed"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-08-01-dkfz-cora-physician-reliance"
+  },
+  {
+   "title": "AI flagged pancreatitis risk after stone treatment on past records: Changhai Hospital",
+   "url": "https://www.eurekalert.org/news-releases/1156794",
+   "date": "2026-09-15",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-15-changhai-eswl-pancreatitis-model"
+  },
+  {
+   "title": "AI crop sensors spotted late blight days before symptoms in greenhouse: Parul University",
+   "url": "https://www.bio-conferences.org/articles/bioconf/abs/2026/42/bioconf_icsafs-2026_00023/bioconf_icsafs-2026_00023.html",
+   "date": "2026-08-21",
+   "category": "food-water",
+   "found_by": [
+    "lead",
+    "food-deep-field"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-08-21-parul-multispectral-late-blight"
+  },
+  {
+   "title": "AI sorted tax dispute files with over 80% accuracy in first tests: Brazil tax pilot",
+   "url": "https://www.iadb.org/es/blog/modernizacion-del-estado/gestion-fiscal/del-problema-la-evidencia-como-disenar-pilotos-de-ia-en-las-administraciones-tributarias",
+   "date": "2026-08-25",
+   "category": "public-services",
+   "found_by": [
+    "lead",
+    "es-sector"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-08-25-brazil-tax-litigation-ai-pilot"
+  },
+  {
+   "title": "AI cut time to prepare tender documents by 70%: Korea Public Procurement Service",
+   "url": "https://www.oecd.org/es/publications/2026/06/digital-government-outlook_4585678e/full-report/adopting-and-governing-ai-in-government_7ef312a9.html",
+   "date": "2026-10-01",
+   "category": "public-services",
+   "found_by": [
+    "lead",
+    "es-gov"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-10-01-korea-pps-e-rfp-assistant"
+  },
+  {
+   "title": "Government chatbot handles 90% of citizens' messages, OECD says: Iceland's Askur",
+   "url": "https://www.oecd.org/es/publications/2026/06/digital-government-outlook_4585678e/full-report/adopting-and-governing-ai-in-government_7ef312a9.html",
+   "date": "2026-10-01",
+   "category": "public-services",
+   "found_by": [
+    "lead",
+    "es-gov"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-10-01-iceland-askur-chatbot"
+  },
+  {
+   "title": "AI screening cut time to process procurement audits from 400 days to 8: Brazil's Alice",
+   "url": "https://www.oecd.org/es/publications/2026/06/digital-government-outlook_4585678e/full-report/adopting-and-governing-ai-in-government_7ef312a9.html",
+   "date": "2026-10-01",
+   "category": "public-services",
+   "found_by": [
+    "lead",
+    "es-gov"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-10-01-brazil-alice-procurement-ai"
+  },
+  {
+   "title": "Safety-gated recursive self-improvement of clinical agents (arXiv 2612.41292)",
+   "url": "https://arxiv.org/html/2612.41292v1",
+   "date": "2026-12-24",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "UCSF study: AI scribes added $3,044 per doctor per year in billing (Washington Post)",
+   "url": "https://riorundown.substack.com/p/ai-news-dec-27-2026-ai-safety-and",
+   "date": null,
+   "category": "health",
+   "found_by": [
+    "lead",
+    "free-health-1"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI scribes linked to higher-intensity billing codes and spending in insurer and Trilliant Health claims analyses (Healthcare Dive)",
+   "url": "https://www.healthcaredive.com/news/How-AI-scribes-are-shifting-coding-intensity-reimbursement/883654/",
+   "date": "2026-03-17",
+   "category": "health",
+   "found_by": [
+    "lead",
+    "free-health-1"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Speech clocks decode dementia phenotypes, social exposome, and biological aging (Trinity College Dublin, Science Advances)",
+   "url": "https://www.tcd.ie/news_events/articles/2026/voice-may-reveal-how-well-you-are-aging/",
+   "date": "2026-09-30",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Field cricket acoustic identification published in JASA (doi 10.1121/10.0044100)",
+   "url": "https://doi.org/10.1121/10.0044100",
+   "date": "2026-06-01",
+   "category": "nature",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Hybrid deep-learning air quality forecasts for Delhi, Los Angeles and Beijing cut errors by as much as 30% (Environment+Energy Leader, Scientific Reports)",
+   "url": "https://www.environmentenergyleader.com/articles/2580-air-quality-forecasting-is-getting-more-precisebut-gaps-remain",
+   "date": "2026-01-11",
+   "category": "climate",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Large language models correct yet defend incorrect advice attributed to physicians (medRxiv 2026.12.28.26371582)",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371582v1",
+   "date": "2026-12-28",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "A compact CGM foundation model (CGFM) for glucose forecasting and complication screening (medRxiv 2026.12.26.26371491, Fukui, Japan)",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.26.26371491v1",
+   "date": "2026-12-28",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Sewer-agnostic AI-enabled urban flood prediction under climate change: Huayu-Urban, Shanghai (arXiv 2612.35553)",
+   "url": "https://pith.science/paper/2612.35553",
+   "date": "2026-12",
+   "category": "weather",
+   "found_by": [
+    "free-food-water-3"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "A machine learning method using XGBoost and random forest for significant wave height prediction in Southeast Hawai'i (PubMed 43249295)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43249295",
+   "date": "2026-12",
+   "category": "weather",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "ParkinGuard-XEnsemble: smartwatch-based Parkinson's disease diagnosis (PubMed 43247108)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43247108/",
+   "date": "2026-12",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Peer-reviewed version of Touching or Chatting: tactile charts and LLMs for blind and low-vision learners (IEEE TVCG; PubMed 43245308)",
+   "url": "https://ieeexplore.ieee.org/document/11868211/",
+   "date": "2026-12",
+   "category": "accessibility",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Discovery of plasma biomarkers for predicting linezolid-induced thrombocytopenia using machine learning (Frontiers in Pharmacology)",
+   "url": "https://doi.org/10.3389/fphar.2026.2016182",
+   "date": "2026-12",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Acute lymphoblastic leukemia detection with a CNN ensemble (Politeknik Dergisi)",
+   "url": "https://doi.org/10.2339/politeknik.1969332",
+   "date": "2026-12",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Malaria detection with a lightweight SqueezeNet model",
+   "url": "https://doi.org/10.20508/6arc6k31",
+   "date": "2026-12",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Interpretable machine learning and early remission in Wilson's disease-associated epilepsy (PubMed 43245042)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43245042/",
+   "date": "2026-12",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Leakage-controlled MRI radiomics for receptor status in breast-cancer brain metastases (PubMed 43250012)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43250012/",
+   "date": "2026-12",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Machine-learning data separation for SERS measurement of antibiotics in aquatic products (PubMed 43243727)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43243727/",
+   "date": "2026-12",
+   "category": "food-water",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Machine-learning detection of microbial contamination in ginger (PubMed 43248862)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43248862/",
+   "date": "2026-12",
+   "category": "food-water",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "What gifted students say about using AI tutors for advanced courses (Education Week)",
+   "url": "https://www.edweek.org/technology/what-gifted-students-say-about-using-ai-tutors-for-advanced-courses/2026/12",
+   "date": "2026-12",
+   "category": "education",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Foundation model representations for glucose monitoring do not yet consistently outperform three simple features (medRxiv 2026.11.28.26369190)",
+   "url": "https://jclub.com.au/a/10.64898/2026.11.28.26369190",
+   "date": "2026-11",
+   "category": "health",
+   "found_by": [
+    "followed"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "An adaptive hybrid feature-selection framework for deep learning-based PM2.5 forecasting (Sustainability 18(24), 12636)",
+   "url": "https://www.mdpi.com/2071-1050/18/24/12636",
+   "date": "2026-12",
+   "category": "climate",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Hybrid deep learning ensembles for PM2.5 forecasting in Delhi (Springer, s41810-026-00414-8)",
+   "url": "https://link.springer.com/article/10.1007/s41810-026-00414-8",
+   "date": "2026",
+   "category": "climate",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "MedRSI: recursive self-improvement for medical agents via clinically aligned self-evolution (arXiv 2609.24838)",
+   "url": "https://arxiv.org/pdf/2609.24838",
+   "date": "2026-09",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Evaluating time-series foundation models and multimodal dietary context for glucose forecasting (arXiv 2609.11872)",
+   "url": "https://arxiv.org/pdf/2609.11872",
+   "date": "2026-09",
+   "category": "health",
+   "found_by": [
+    "followed"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "GlucoFM: a dual-stream foundation model for continuous glucose monitoring (arXiv 2605.30865)",
+   "url": "https://arxiv.org/pdf/2605.30865",
+   "date": "2026-05",
+   "category": "health",
+   "found_by": [
+    "followed"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Beyond AI as assistants: toward autonomous discovery in cosmology (arXiv 2605.14791)",
+   "url": "https://arxiv.org/pdf/2605.14791",
+   "date": "2026-05",
+   "category": "science",
+   "found_by": [
+    "followed"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Evaluating AI as a safety net for diagnosis: benchmark of large language models correcting diagnostic errors (medRxiv 2026.02.22.26346832)",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.02.22.26346832v1",
+   "date": "2026-02",
+   "category": "health",
+   "found_by": [
+    "followed"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Automation bias in LLM-assisted diagnostic reasoning among AI-trained physicians (medRxiv 2025.08.23.25334280)",
+   "url": "https://www.medrxiv.org/content/10.1101/2025.08.23.25334280v2.full",
+   "date": "2025-08",
+   "category": "health",
+   "found_by": [
+    "followed"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Effect of medical explanations from large language models on diagnostic decisions in radiology (medRxiv 2025.03.04.25323357)",
+   "url": "https://www.medrxiv.org/content/10.1101/2025.03.04.25323357v1.full",
+   "date": "2025-03",
+   "category": "health",
+   "found_by": [
+    "followed"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI check-in calls to older people living alone in South Korea ('They said AI saved me', The Star)",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/05/02/they-said-ai-saved-me-how-south-korea-is-checking-on-its-seniors",
+   "date": "2026-05-02",
+   "category": "public-services",
+   "found_by": [
+    "free-health-2"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Device in the home saved an older woman from dying alone (SBS News, South Korea)",
+   "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008914941",
+   "date": null,
+   "category": "public-services",
+   "found_by": [
+    "free-health-2"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Small AI transforms farming in India (World Bank feature)",
+   "url": "https://www.worldbank.org/en/news/feature/2026/08/27/small-ai-transforms-farming-in-india",
+   "date": "2026-08-27",
+   "category": "food-water",
+   "found_by": [
+    "free-food-water-1"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI signals cut average wait 22% in Kirkland, Quebec (NoTraffic; La Presse)",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
+   "date": "2025-10",
+   "category": "cities",
+   "found_by": [
+    "followed"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Salmonella on farms: impact of management practices, studied with traditional methods and AI (Foods 15(4), 676)",
+   "url": "https://doi.org/10.3390/foods15040676",
+   "date": "2026-02",
+   "category": "food-water",
+   "found_by": [
+    "free-food-water-2"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI-ECG model predicts early mortality in newly diagnosed acute myeloid leukemia (Newsy Today)",
+   "url": "https://www.newsy-today.com/ai-ecg-model-predicts-early-mortality-in-newly-diagnosed-aml/",
+   "date": null,
+   "category": "health",
+   "found_by": [
+    "free-health-3"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Predicting sepsis in low-resource settings with a light mixture-of-experts model (The Neural Feed)",
+   "url": "https://theneuralfeed.com/article/predicting-sepsis-in-low-resource-environments-a-deployable-light-mixture-of-exp/yuvP7lte",
+   "date": null,
+   "category": "health",
+   "found_by": [
+    "free-health-3"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Evaluation of an FDA-authorized AI biomarker of sepsis to predict mortality over time (P-1544, PMC12791598)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12791598/",
+   "date": null,
+   "category": "health",
+   "found_by": [
+    "free-health-3"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Researchers evaluate machine learning and explainable AI for NOx emission prediction (Archyde)",
+   "url": "https://www.archyde.com/researchers-evaluate-ml-and-explainable-ai-for-nox-emission-prediction/",
+   "date": null,
+   "category": "climate",
+   "found_by": [
+    "climate-deep-ml"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "GAIA: Generative AI for Agriculture (IFPRI and CGIAR project page)",
+   "url": "https://www.ifpri.org/project/generative-ai-for-agriculture-gaia/",
+   "date": null,
+   "category": "food-water",
+   "found_by": [
+    "food-deep-eval"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "How doctors' AI note-takers can generate surprise bills for patients (KFF Health News; Washington Post)",
+   "url": "https://dnyuz.com/2026/12/26/how-doctors-ai-note-takers-can-generate-surprise-bills-for-patients/",
+   "date": "2026-12-26",
+   "category": "health",
+   "found_by": [
+    "tracker-news",
+    "free-health-1"
+   ],
+   "outcome": "skipped",
+   "reason": "Two patients' bills ($700 and $324), but the article never establishes that the scribe caused either; its measured figures belong to other studies, kept as leads."
+  },
+  {
+   "title": "Amazon's Health AI assistant talked into describing its own code (Rein Security; TNW, FT)",
+   "url": "https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities",
+   "date": "2026-12-28",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "Security probe with no figures and no patient data exposed; Amazon disputes it. No measured effect on people."
+  },
+  {
+   "title": "Scaling laws are not universal for glucose foundation models (Johns Hopkins and Welldoc, arXiv 2612.16153)",
+   "url": "https://arxiv.org/pdf/2612.16153",
+   "date": "2026-12",
+   "category": "health",
+   "found_by": [
+    "followed"
+   ],
+   "outcome": "skipped",
+   "reason": "Methods study of model size and data; no result for a tool against what patients or doctors use."
+  },
+  {
+   "title": "Teaching AI when not to trust its own readings (Rice University and Houston Methodist)",
+   "url": "https://www.eurekalert.org/news-releases/1156941",
+   "date": "2026-10-23",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "The release gives no error rate, accuracy or comparison."
+  },
+  {
+   "title": "Dubai trials AI vehicle inspection that could halve testing time (RTA)",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/27/car-inspections-in-dubai-could-take-half-the-time-under-new-ai-trial/",
+   "date": "2026-12-27",
+   "category": "cities",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "Trial only starting; the halved time is an expectation, not a measurement."
+  },
+  {
+   "title": "Lunit to supply AI for Egypt's national breast cancer screening (Korea Biomedical Review)",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34328",
+   "date": "2026-12-28",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "Supply deal announced; nothing measured (headline only, not opened)."
+  },
+  {
+   "title": "Andhra Pradesh unveils AI Living Labs (The Hindu)",
+   "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-chief-minister-unveils-ai-living-labs-at-secretariat/article71865638.ece",
+   "date": "2026-12-28",
+   "category": "public-services",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "Launch with no reported result (headline only, not opened)."
+  },
+  {
+   "title": "Gansu university unveils AI models for agriculture (China Daily)",
+   "url": "https://www.chinadaily.com.cn/a/202612/28/WS6b324d68e4b03ebf851a4d2b.html",
+   "date": "2026-12-28",
+   "category": "food-water",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "Launch with no reported result (headline only, not opened)."
+  },
+  {
+   "title": "AI in UAE schools 2026: how classrooms adopted tech without more screen time (Khaleej Times)",
+   "url": "https://www.khaleejtimes.com/uae/uae-ai-schools-classrooms-2026-tech-students-teachers-screen-time",
+   "date": "2026-12-28",
+   "category": "education",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "Year-end feature on adoption; the headline reports no result (not opened)."
+  },
+  {
+   "title": "Anthropic and Arm expand the Model Hardware Standard (AI Agent Store agriculture digest)",
+   "url": "https://aiagentstore.ai/ai-agent-news/topic/agriculture-food/2026-12-29",
+   "date": "2026-12-29",
+   "category": "food-water",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "Product announcement with no farm use and nothing measured."
+  },
+  {
+   "title": "Data agents: a clear operational boundary for LLM-powered agents (EurekAlert)",
+   "url": "https://www.eurekalert.org/news-releases/1157403",
+   "date": "2026-12",
+   "category": "science",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "General data tool; no benefit in a category (search result only, not opened)."
+  },
+  {
+   "title": "Traditional machine learning method with a self-attention mechanism (EurekAlert)",
+   "url": "https://www.eurekalert.org/news-releases/1157291",
+   "date": "2026-12",
+   "category": "science",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "General machine learning method; no benefit in a category (search result only, not opened)."
+  },
+  {
+   "title": "Digital twins of the underground: AI could transform groundwater prediction (EurekAlert)",
+   "url": "https://www.eurekalert.org/news-releases/1156407",
+   "date": "2026-12",
+   "category": "food-water",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "Outlook on what AI could do; no measured result (search result only, not opened)."
+  },
+  {
+   "title": "2026 in review: Carbon Mapper scales up methane action with Tanager-2",
+   "url": "https://carbonmapper.org/articles/2026-year-in-review",
+   "date": "2026-12",
+   "category": "climate",
+   "found_by": [
+    "climate-deep-sat"
+   ],
+   "outcome": "skipped",
+   "reason": "Satellite program with no AI named, as with the Carbon Mapper items skipped on 2026-12-19 and 2026-12-27 (not opened)."
+  },
+  {
+   "title": "HelpAlert daily check-in calls for older adults now available in the US (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/22/3425801/0/en/who-is-looking-after-mom-during-the-holidays-helpalert-announces-u-s-availability-of-daily-check-in-calls-for-older-adults.html",
+   "date": "2026-12-22",
+   "category": "health",
+   "found_by": [
+    "free-health-2"
+   ],
+   "outcome": "skipped",
+   "reason": "Product launch with nothing measured (search result only, not opened)."
+  },
+  {
+   "title": "PREDICT-HS to evaluate Before Health Intelligence heart attack and stroke prediction (PR Newswire)",
+   "url": "https://www.prnewswire.com/news-releases/predicting-heart-attack-and-stroke-days-before-they-happen-predict-hs-to-evaluate-before-health-intelligences-ai-technology-302964026.html",
+   "date": "2026-12",
+   "category": "health",
+   "found_by": [
+    "free-health-3"
+   ],
+   "outcome": "skipped",
+   "reason": "Announcement of a study; no result yet (search result only, not opened)."
+  },
+  {
+   "title": "Multicenter AI atlas predicts chemoembolization outcomes in liver cancer (Yesil Science)",
+   "url": "https://yesilscience.com/ai-in-oncology-december-2026",
+   "date": "2026-12",
+   "category": "health",
+   "found_by": [
+    "free-health-3"
+   ],
+   "outcome": "skipped",
+   "reason": "Digest of papers with no figure or primary shown; not a source, and the study could not be identified."
+  },
+  {
+   "title": "AI found a risk of death in patients' hospital photos that their vital signs missed (Earth.com)",
+   "url": "https://www.earth.com/science/ai-found-a-risk-of-death-in-patients-hospital-photos-that-their-vital-signs-missed/",
+   "date": "2026-12-24",
+   "category": "health",
+   "found_by": [
+    "free-health-3"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-11-19-face-photo-mortality-ews"
+  },
+  {
+   "title": "AI approach uncovers dozens of hidden planets in NASA's TESS data (EurekAlert)",
+   "url": "https://www.eurekalert.org/news-releases/1120862",
+   "date": "2026-03-25",
+   "category": "science",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-03-25-warwick-raven-tess-118-planets"
+  }
+ ]
+}

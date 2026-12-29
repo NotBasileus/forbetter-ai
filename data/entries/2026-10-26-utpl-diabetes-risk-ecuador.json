@@ -1,0 +1,32 @@
+{
+  "id": "2026-10-26-utpl-diabetes-risk-ecuador",
+  "date": "2026-10-26",
+  "added": "2026-12-29",
+  "title": "AI reproduced a standard diabetes risk questionnaire on past data: UTPL, Ecuador",
+  "project": "utpl-diabetes-risk-models",
+  "category": "health",
+  "regions": [
+    "Ecuador"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Agreement with an existing questionnaire; no gain over it shown",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Universidad Técnica Particular de Loja (UTPL), with support from the University of Lima, in Scientific Reports.",
+  "in_short": "On past survey data from southern Ecuador, AI sorted adults into the same diabetes risk groups as a standard questionnaire. It showed which factors mattered most locally. It does not diagnose diabetes or show who will get it.",
+  "impact": "On the EurekAlert release, three of four models put adults in the right risk group 92% of the time, judged against the FINDRISC questionnaire. The data covered 1,370 adults aged 18 to 75 with no earlier diabetes diagnosis.",
+  "caveats": "Some of the inputs also feed into the questionnaire, so the accuracy partly reflects copying it. No one was followed to see who developed diabetes. The authors say it needs testing in other regions and health centres before medical use.",
+  "in_detail": "Four tree-based methods were trained on 70% of the data and tested on the rest, using 19 variables such as age, diet, blood pressure and body measurements. Explanation tools ranked a history of high blood glucose, family history and waist size as the strongest factors. The data came from an earlier university study of members of the social security institute and other organizations.",
+  "sources": [
+    {
+      "title": "Researchers explore the use of artificial intelligence to assess diabetes risk in Ecuador (EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1154382",
+      "kind": "primary"
+    }
+  ]
+}

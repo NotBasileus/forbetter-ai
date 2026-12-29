@@ -1,0 +1,32 @@
+{
+  "id": "2026-08-07-utah-tactile-charts-llm-study",
+  "date": "2026-08-07",
+  "added": "2026-12-29",
+  "title": "Chatbot helped blind users explore charts but could not convey shape: Utah study",
+  "project": "utah-tactile-charts-llm",
+  "category": "accessibility",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "User ratings only; no test without the chatbot",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "University of Utah with the Global Disability Innovation Hub and Graz University of Technology, in an arXiv preprint.",
+  "in_short": "Blind and low-vision people found an AI chatbot useful for asking about data in a chart. It could not convey what a chart looks like, though, and nobody preferred it alone over having a touchable chart as well.",
+  "impact": "On the arXiv preprint, 12 blind or low-vision participants rated the chatbot's help 4.75 out of 5 for exploring data and 4.00 for learning a chart type. Eleven of 12 preferred having a 3D-printed tactile chart with it. Scores for understanding new chart types were similar with the tactile chart (30.0% fully correct) and without it (31.7%).",
+  "caveats": "A small, short study by the team that set up the chatbot and the charts. Every participant had the chatbot, so its effect on learning was not isolated. Chatbot errors were described, not counted. The preprint first appeared in July 2026 by its number; the date is that of the version read.",
+  "in_detail": "In a counterbalanced mixed-design interview study, each participant learned violin plots and clustered heatmaps, one with text and chatbot only and one with a tactile chart added. The chatbot was GPT-5.2 with custom instructions. Participants said it gave long strings of numbers and too much technical detail, and some did not know what to ask. One could not tell from it how many curves a violin plot had.",
+  "sources": [
+    {
+      "title": "Touching or Chatting: The Utility of LLMs and Tactile Charts for Learning about Complex Chart Types by BLV Individuals (arXiv)",
+      "url": "https://arxiv.org/pdf/2607.23065",
+      "kind": "primary"
+    }
+  ]
+}

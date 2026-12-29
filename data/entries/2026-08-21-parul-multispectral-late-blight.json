@@ -1,0 +1,32 @@
+{
+  "id": "2026-08-21-parul-multispectral-late-blight",
+  "date": "2026-08-21",
+  "added": "2026-12-29",
+  "title": "AI crop sensors spotted late blight days before symptoms in greenhouse: Parul University",
+  "project": "parul-multispectral-crop-disease",
+  "category": "food-water",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "28.3% fewer sprays, but the comparison is not named",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Parul Institute of Engineering and Technology, Parul University, Gujarat, India.",
+  "in_short": "In a greenhouse test, sensors with built-in AI detected a serious crop disease about a week before it could be seen. A small field pilot used fewer fungicide sprays without a clear loss of harvest.",
+  "impact": "On the paper's abstract, late blight infection was detected 7.5 days before visible damage in a controlled greenhouse trial. A small field pilot in Gujarat was associated with 28.3% fewer fungicide applications and no significant loss of yield. The model classified images with 94.6% accuracy in tests.",
+  "caveats": "The team's own figures in a conference paper; only the abstract was read. It does not give the pilot's size, length or crops, or say what the spraying was compared with, so the link to the AI is not proven. Early detection was shown for one disease in a greenhouse, not in open fields.",
+  "in_detail": "The system runs a convolutional network on small field devices that read several bands of light. It was trained on a combined image set of eight classes across four crops. The authors position it between cheap colour cameras, which see less, and hyperspectral equipment, which costs more. The abstract reports no measured comparison with either.",
+  "sources": [
+    {
+      "title": "AI-driven multispectral crop disease prediction system using edge-based IoT sensors (BIO Web of Conferences 249, 00023)",
+      "url": "https://www.bio-conferences.org/articles/bioconf/abs/2026/42/bioconf_icsafs-2026_00023/bioconf_icsafs-2026_00023.html",
+      "kind": "primary"
+    }
+  ]
+}

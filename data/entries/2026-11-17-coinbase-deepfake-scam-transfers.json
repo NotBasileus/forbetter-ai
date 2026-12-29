@@ -1,0 +1,42 @@
+{
+  "id": "2026-11-17-coinbase-deepfake-scam-transfers",
+  "date": "2026-11-17",
+  "added": "2026-12-29",
+  "title": "AI stopped about 91% of attempted transfers to a deepfake scam: Coinbase",
+  "project": "coinbase-scam-prevention-agent",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Share of one scam stopped, with nothing to compare it to",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Coinbase, a cryptocurrency exchange.",
+  "in_short": "A fake live video of Elon Musk promised to double viewers' crypto. Coinbase says its AI stopped most customers' attempts to send money, by flagging transfers and questioning the sender.",
+  "impact": "Per Coinbase, as reported by The Block, its system stopped about 91% of attempted transfers tied to the fake Tesla livestream, worth about $4.7 million. Hundreds of customers tried to send money within roughly two hours. No staff took part in the checks.",
+  "caveats": "Coinbase's own account of a single scam; its post would not open, so figures come from coverage. No comparison with earlier defenses is given. BleepingComputer asked how much got through and had no reply when it published. One customer who dropped a $100,000 transfer later got $5,000 past the AI with a false explanation, per CryptoSlate. Wrongly blocked transfers are not reported.",
+  "in_detail": "Machine learning models screen outgoing transfers in real time for giveaway patterns, brand impersonation and new wallet addresses. A separate AI agent then explains the warning signs and questions the customer. Coverage differs on whether the 91% is a share of transfers or of money.",
+  "sources": [
+    {
+      "title": "Coinbase AI defense blocks $4.7 million from being sent to deepfake Elon Musk scam (The Block)",
+      "url": "https://www.theblock.co/news/defi/2026-11-17-coinbase-ai-defense-deepfake-elon-musk-442918",
+      "kind": "independent"
+    },
+    {
+      "title": "Coinbase blocks $4.7 million in transfers to Elon Musk deepfake scam (BleepingComputer)",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-blocks-47-million-in-transfers-to-elon-musk-deepfake-scam/",
+      "kind": "independent"
+    },
+    {
+      "title": "Coinbase AI blocks $4.7 million scam, but a simple lie exposes its weakness (CryptoSlate)",
+      "url": "https://cryptoslate.com/coinbase-ai-blocks-4-7-million-scam-but-a-simple-lie-exposes-its-weakness/",
+      "kind": "independent"
+    }
+  ]
+}

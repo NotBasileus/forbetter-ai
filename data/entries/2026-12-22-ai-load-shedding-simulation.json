@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-22-ai-load-shedding-simulation",
+  "date": "2026-12-22",
+  "added": "2026-12-29",
+  "title": "AI controller cut emergency power cuts by 86% in simulation: Tavarov and colleagues",
+  "project": "tavarov-adaptive-load-shedding",
+  "category": "energy",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "significance_reason": "Demand cut fell to about a seventh of the standard scheme",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Saidjon Tavarov, Aleksei Kudriashov and Olga Khanzhina, at universities in St. Petersburg and Chelyabinsk, Russia.",
+  "in_short": "When a grid suddenly loses a large power source, operators cut off some customers to stop a wider blackout. In simulation, an AI controller needed far smaller cuts than the standard automatic scheme.",
+  "impact": "On the journal paper: after a simulated loss of 1,000 MW of generation, the controller cut demand by 250 MW, against 1,850 MW for the conventional scheme, a fall of 86.49%. Of the 250 MW, 130 MW was flexible demand response and 120 MW was disconnected load. The grid settled about four times faster.",
+  "caveats": "Simulation only, on a standard test network, not a real grid. The main result had about 40% renewable supply; at 50% the reduction was 67.03%. The controller also directed fast batteries, so the AI's own share of the gain is unclear. The authors say it depends on accurate grid data and still needs testing across more kinds of fault. Rated as an efficiency gain, the lower reading.",
+  "in_detail": "The system combines a neural network forecast of renewable output, a graph neural network that splits the grid into islands, and a reinforcement learning agent that sets the response. It was tested on a modified IEEE 39-bus network against conventional under-frequency load shedding. Run on an edge computer, it took 0.85 milliseconds per decision.",
+  "sources": [
+    {
+      "title": "AI-Driven Adaptive Load Shedding and Cascade Mitigation for Modern Cyber–Physical Power Systems with High Renewable Energy Penetration (Applied System Innovation)",
+      "url": "https://www.mdpi.com/2571-5577/10/1/2",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-18-opm-grant-first-day-calls",
+  "date": "2026-12-18",
+  "added": "2026-12-29",
+  "title": "AI phone agent fully resolved a third of requests on day one: OPM retirement line",
+  "project": "opm-grant-ai-phone-agent",
+  "category": "public-services",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "One day of figures; no matching measure from before the launch",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "The US Office of Personnel Management (OPM), which runs retirement services for federal employees.",
+  "in_short": "Retired US federal workers often could not get through by phone. An AI agent now answers the line; on its first day it settled about a third of requests itself, while another third were left waiting for follow-up.",
+  "impact": "OPM told Federal News Network that the agent, called Grant, took 16,000 calls in its first 24 hours. About a third of requests were fully resolved by the agent. About a third were transferred to a person and resolved. The rest received tickets for later handling.",
+  "caveats": "One day of the agency's own figures. How long tickets take to close is not reported, nor what counts as resolved. An OPM official said about three in four callers used to hear a busy message and be cut off, but no matching figure since launch is given, so this is rated as having no comparison. A retirees' group said it is too soon to judge service quality.",
+  "in_detail": "Grant handles basic requests such as tax form copies, annuity verification and reports of a death, and passes complex ones to staff. The coverage does not define the denominator for the thirds or say whether repeat callers are counted twice. OPM's inspector general had reported long holds and unanswered calls in October 2026.",
+  "sources": [
+    {
+      "title": "OPM retirement office launches AI agent to ease customer service challenges (Federal News Network)",
+      "url": "https://federalnewsnetwork.com/artificial-intelligence/2026/12/opm-retirement-office-launches-ai-agent-to-ease-customer-service-challenges/",
+      "kind": "independent"
+    },
+    {
+      "title": "AI Customer Service Agent: OPM Leaves a Third on a Ticket (CXM)",
+      "url": "https://cxm.world/customer-experience/ai-customer-service-agent-opm-retirement-calls/",
+      "kind": "independent"
+    }
+  ]
+}

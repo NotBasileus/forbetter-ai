@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-11-rubin-dwarf-planet-candidate-2022-tw58",
+  "date": "2026-12-11",
+  "added": "2026-12-29",
+  "title": "Second dwarf planet candidate found with AI help: Wolk, Farritor and DePue",
+  "project": "wolk-claude-rubin-search",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "A second similar object; no comparison with standard searches",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Joshua Wolk, Will DePue and Luke Farritor, using Anthropic's Claude and data from the Rubin Observatory in Chile.",
+  "in_short": "The team that used Claude to find a possible dwarf planet in November reported a second, slightly larger one. Both now have provisional official designations, but neither is officially a dwarf planet.",
+  "impact": "Per an update to Wolk's post, the second object is 2022 TW58, and astronomer Mike Brown's list rates both as highly likely dwarf planets. CNN reports that the two rank No. 28 and No. 26 on that list of largest candidates, and that both have provisional designations from the Minor Planet Center.",
+  "caveats": "Reported by the finders, with few details: the update gives no size, and does not say what Claude did for this object. CNN says only that the team used Claude to analyze Rubin data. A provisional designation records an object; it does not settle whether it is a dwarf planet.",
+  "in_detail": "The second object was found in sky fields that lacked reference images, where the observatory's standard alerts could not yet run. The first came from a Milky Way region its initial search skipped. Size, shape and any moons still need follow-up observations.",
+  "sources": [
+    {
+      "title": "Claude and I Found a Dwarf Planet Candidate (Joshua Wolk)",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "kind": "primary"
+    },
+    {
+      "title": "AI helped discover a hidden world in our solar system. It may be just the beginning (CNN, via WLWT)",
+      "url": "https://www.wlwt.com/article/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-just-the-beginning-space/74794234",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2026-11-11-rubin-dwarf-planet-candidate-2017-ht119"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "tavarov-adaptive-load-shedding",
+  "name": "Adaptive load shedding controller (Tavarov and colleagues)",
+  "description": "A layered AI controller from researchers in Russia that decides which power demand to cut, and where, when a grid suddenly loses supply.",
+  "status": "active"
+}

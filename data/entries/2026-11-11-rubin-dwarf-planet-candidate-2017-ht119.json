@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-11-rubin-dwarf-planet-candidate-2017-ht119",
+  "date": "2026-11-11",
+  "added": "2026-12-29",
+  "title": "Citizen scientists using AI find a dwarf planet candidate: Wolk, Farritor and DePue",
+  "project": "wolk-claude-rubin-search",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "One object found; no comparison with standard searches",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Joshua Wolk, Will DePue and Luke Farritor, using Anthropic's Claude and data from the Rubin Observatory in Chile.",
+  "in_short": "Three people outside professional astronomy used Anthropic's Claude to help find a possible dwarf planet far beyond Neptune in public telescope data. It is not yet officially a dwarf planet.",
+  "impact": "Per Wolk's post, the object is about 590 km across, with a likely range of 462 to 707 km. After Claude found a bug in the orbit code, the team tested about 49.5 billion possible orbits against older images, and one matched. The object then showed up in 13 archive images from 2013 to 2019.",
+  "caveats": "Reported by the finders. The post names Claude as co-finder but details only the bug fix, so the AI's share is unclear. The size depends on an assumed brightness, and dwarf planet status is borderline. The post says a Rubin astronomer, Mario Jurić, verified the find; no separate report of that check was found. No comparison with standard searches is given.",
+  "in_detail": "The first sightings came from 2025 Rubin data in a crowded part of the Milky Way that the observatory's own initial search skipped. Matches in Dark Energy Camera and Canada-France-Hawaii Telescope archives gave a 12-year track. The orbit takes about 410 years. The object was later designated 2017 HT119.",
+  "sources": [
+    {
+      "title": "Claude and I Found a Dwarf Planet Candidate (Joshua Wolk)",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "kind": "primary"
+    },
+    {
+      "title": "AI helped discover a hidden world in our solar system. It may be just the beginning (CNN, via WLWT)",
+      "url": "https://www.wlwt.com/article/ai-helped-discover-a-hidden-world-in-our-solar-system-it-may-be-just-the-beginning-space/74794234",
+      "kind": "independent"
+    }
+  ]
+}

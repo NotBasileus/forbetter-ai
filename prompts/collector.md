@@ -8,7 +8,9 @@ The night has three steps, in this order:
 2. **Waiting leads** (section 5).
 3. **Blocked leads** (section 6).
 
-**Search budget.** A run has about 200 web searches, shared with any helpers. Keep 20 for waiting leads and 10 for blocked leads, so recent results may use up to 170. If the run's limit is not 200, keep the same 30 back from it. Keep a running count, and give each helper a share that fits. Opening pages does not count.
+**Search budget.** A run has about 200 web searches, shared with any helpers. Keep 20 for waiting leads and 10 for blocked leads, so recent results may use up to 170. Keep a running count, and give each helper a share that fits. Opening pages does not count, unless the run's own limit says it does.
+
+**A smaller limit.** If the run's limit is below 200, or also counts page opens, keep nothing back for leads. Recent results and the second reader (section 4) may use all of it, and leads get only what is left once every recent result is finished. If the calls still will not cover the night, run the trackers and tonight's plan first, then open pages for the recent results found, and cut the `free-` searches before leaving a recent result undecided. Say in the report what the limit was and where it was stated.
 
 **Lead limit.** `python3 tools/search_plan.py` prints how many saved leads tonight may decide: 30 on a search night, 60 on a leads night. It counts older results only, waiting and blocked leads together, including older ones saved tonight. Recent results never count toward it, even one saved as a lead on an earlier night, and it never holds them back: every one is finished tonight, however many there are. Leftover searches are not a reason to go past the limit.
 
@@ -24,7 +26,7 @@ Do not start a step, yourself or through a helper, until the one before it is fi
 - `shared`: the page carries several results. Look for yours among those listed.
 - `new`: the address is new, but the result may not be. Before writing an entry or saving a lead, run `python3 tools/known.py --find WORDS` with the name of the tool or organization.
 
-**Opening links.** Nobody is awake to approve a page, and a request for approval holds the helper up for five minutes. Open addresses that a web search returned. For a link seen inside a page, or an address built from a DOI or an arXiv number, search for its title first and open the address the search returns. If none comes back, use another page that carries the same result, or do without. After one refusal, do not try that address again.
+**Opening links.** Nobody is awake to approve a page, and a request for approval holds the helper up for five minutes. Open addresses that a web search returned. For a link seen inside a page, or an address built from a DOI or an arXiv number, search for its title first and open the address the search returns. If none comes back, use another page that carries the same result, or do without. If a page redirects to an address on another site, treat that address the same way. After one refusal, do not try that address again.
 
 ## 1. Know what is already there
 
@@ -57,7 +59,7 @@ Sort each candidate by when its result first became public or, for a status chan
 
 One exception: when a recent result builds on an older one that is not on the site (a journal paper for an earlier preprint, a follow-up trial, a withdrawal), add both now, linked with `updates`, so the new entry has its context.
 
-This step is finished when every search and tracker in tonight's plan has run, every category named tonight has had its own `free-` searches, and every recent result found is an entry, logged as `skipped` or saved as a lead. If its 170 searches run out first, save what is left as `waiting` leads and say so in the report.
+This step is finished when every search and tracker in tonight's plan has run, every category named tonight has had its own `free-` searches, and every recent result found is an entry, logged as `skipped` or saved as a lead. If the searches or calls it may use run out first, save what is left as `waiting` leads and say so in the report.
 
 Keep what qualifies under `CLAUDE.md` ("What qualifies", "What counts as a result" and "Outcomes"). Look for setbacks too: failed or null trials, withdrawn or reversed rollouts, and harm found in use, for any AI tool or kind of tool people use or are urged to use. A journal paper for a preprint, or any other change of status, is covered by "Dates and status changes", which may mean two entries.
 
@@ -66,6 +68,8 @@ There is no quota and no cap. Zero entries is a normal outcome on a quiet night,
 ## 4. Verify and write
 
 This section serves all three steps. For each item: check whether the result first appeared earlier (a preprint or announcement) and date it by that first appearance. Open the primary source and, when one exists, an independent report, starting from summaries as `CLAUDE.md` "Verification and sourcing" says. Every number must appear on a page you opened. Then write the entry as `data/entries/<id>.json` with `added` set to today, following `CLAUDE.md` for the fields, the outcome, the three ratings and the method. Reuse the existing project when there is one; otherwise create `data/projects/<id>.json` first. If a setback ends or pauses a project, update that project's status, date and note.
+
+Then start one helper as a second reader for all the night's new entries, those from leads included. It opens each entry's primary source once and checks every number, name and date, the outcome and the ratings against `CLAUDE.md`, without seeing your notes. Fix what it finds, and say in the report how many entries it changed. If no helper can be started, say so in the report.
 
 Before committing, reread each new entry against its sources once: numbers, names, dates, and whether the outcome and ratings follow the rubric. Then follow `CLAUDE.md` "Consistency": compare each new entry with one or two similar entries already on the site, and if you rated it differently, make sure the evidence differs.
 

@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-30-bignell-farm-ai-power-bills",
+  "date": "2026-12-30",
+  "added": "2026-12-30",
+  "title": "Farmer says coding with AI saved A$16,000 on power bills: Bothwell, Tasmania",
+  "project": "bignell-farm-ai-assistant",
+  "category": "food-water",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "One farmer's account; no bill size or period to compare",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "advance",
+  "who": "Will Bignell, who farms 3,000 hectares of sheep and crops at Bothwell, using Anthropic's Claude chatbot; reported by ABC News (Australia).",
+  "in_short": "A Tasmanian sheep and crop farmer says he saved about A$16,000 on power bills by coding his own tools with an AI chatbot. It had also told him he was probably on the wrong electricity tariff.",
+  "impact": "On ABC News's report of December 30, 2026, in the farmer's own words: \"16 grand\" went back into the farm through power bill savings. He also says he worked out A$24,000 worth of chemical stock within 30 minutes. He began trying chatbots in September 2026.",
+  "caveats": "One farmer's account, not a study, and no one else checked the figures. The report does not say how the savings were made, whether he changed tariff, what the bills were before or what period is covered. He says early answers told him what it thought he wanted to hear, until he set rules for it.",
+  "in_detail": "He uses the Claude chatbot and estimates that AI models run 18 hours a day for him. His custom farm dashboard is on its 171st version. The chemical count came from notes he dictated drum by drum. A berry grower in the same report uses camera counts of flowers and fruit to plan picking, with no figures given.",
+  "sources": [
+    {
+      "title": "Tasmanian farmers are using AI to make smarter decisions and save money (ABC News, Australia)",
+      "url": "https://abc.net.au/news/2026-12-30/tasmanian-farmers-using-ai-to-save-money-time/107543648",
+      "kind": "independent"
+    }
+  ]
+}

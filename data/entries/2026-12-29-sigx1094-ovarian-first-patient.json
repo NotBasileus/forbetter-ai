@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-29-sigx1094-ovarian-first-patient",
+  "date": "2026-12-29",
+  "added": "2026-12-30",
+  "title": "One patient's ovarian tumours shrank about 20% on AI-assisted cancer drug: SIGX1094",
+  "project": "sigx1094",
+  "category": "health",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "One patient in an early trial, with no comparison group",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Signet Therapeutics, which leads clinical development, and XtalPi, whose AI guided work on the compound.",
+  "in_short": "In an early safety trial, the tumours of one patient with advanced ovarian cancer shrank by about a fifth on a drug developed with help from AI. One patient cannot show whether the drug works.",
+  "impact": "On Artiverse's report of XtalPi's December 29, 2026 announcement: in one patient with advanced high-grade serous ovarian cancer given SIGX1094 alone, target tumours shrank about 20% at the first check. The share of tumour DNA found in the blood fell to zero.",
+  "caveats": "A single patient in an ongoing phase 1 dose-escalation trial, reported by the company. It gives no response rate and no survival result, and does not name the trial site. The company release would not open, so figures come from coverage that cites it. The AI's share is described only as guided work on the compound; Signet chose the targets.",
+  "in_detail": "SIGX1094 selectively inhibits FAK and SRC. Signet picked targets and tested compounds in organoids grown from patients' tumours, while XtalPi did AI-guided work on the compound. On October 27, 2026 China's drug regulator cleared a phase 2/3 trial combining it with fulzerasib in KRAS G12C lung cancer; no results from that trial are reported here.",
+  "sources": [
+    {
+      "title": "AI oncology moves from drug design to three-day tumor testing (Artiverse)",
+      "url": "https://www.artiverse.ca/ai-oncology-moves-from-drug-design-to-three-day-tumor-testing/",
+      "kind": "independent"
+    }
+  ]
+}

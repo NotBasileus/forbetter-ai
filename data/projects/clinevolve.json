@@ -1,0 +1,6 @@
+{
+  "id": "clinevolve",
+  "name": "ClinEvolve",
+  "description": "A research method in which one AI agent rewrites the program of a clinical decision agent, and safety checks decide which changes are kept.",
+  "status": "active"
+}

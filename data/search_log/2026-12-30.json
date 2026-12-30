@@ -1,0 +1,1218 @@
+{
+ "date": "2026-12-30",
+ "model": "claude-opus-5-6 as configured (collector plus one second reader; this session capped web calls, searches and page opens together, at 100, and 99 were used: 58 searches and 41 page opens, 8 of them by the second reader)",
+ "helper_effort": "medium",
+ "searches": [
+  {
+   "id": "tracker-releases",
+   "query": "AI release tracker daily AI releases archive December 2026 (then opened the ai-tldr.dev December archive, items to Dec 28)",
+   "results": 19,
+   "known": 0
+  },
+  {
+   "id": "tracker-bio",
+   "query": "daily AI in biology AI drug discovery news tracker December 29 2026",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "tracker-news",
+   "query": "artificial intelligence news December 30 2026 study researchers patients OR farmers OR city OR students (extended; then opened the riorundown issue of Dec 29, the ABC farm story, the Newswise AI channel and the rclabs research page)",
+   "results": 9,
+   "known": 1
+  },
+  {
+   "id": "tracker-news",
+   "query": "AI Universe Journal December 30 2026 issue AI headlines",
+   "results": 16,
+   "known": 0
+  },
+  {
+   "id": "tracker-news",
+   "query": "\"December 29, 2026\" OR \"December 30, 2026\" AI tool results hospital OR farmers OR school OR city OR wildlife OR energy (extended; then opened the aienews.org digest of Dec 29, both parts)",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news",
+   "query": "EurekAlert artificial intelligence news release December 29 2026 machine learning study (extended; allowed_domains eurekalert.org, medicalxpress.com, techxplore.com, phys.org, newswise.com, news-medical.net, sciencedaily.com)",
+   "results": 10,
+   "known": 4
+  },
+  {
+   "id": "tracker-news",
+   "query": "AI Universe Journal daily AI headlines 2026-12-30 (extended; then opened the ai.info daily of Dec 30)",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "early-lab",
+   "query": "AI model lab tests OR benchmark results December 2026",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "early-open",
+   "query": "open AI model released preprint results December 2026",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "release-edu",
+   "query": "AI for teachers OR students launch December 2026",
+   "results": 15,
+   "known": 2
+  },
+  {
+   "id": "science-words",
+   "query": "AI model discovery lab results December 2026",
+   "results": 17,
+   "known": 2
+  },
+  {
+   "id": "science-src",
+   "query": "AI discovery results December 2026",
+   "results": 10,
+   "known": 6
+  },
+  {
+   "id": "open-science-1",
+   "query": "scientists used AI to find OR discover December 2026",
+   "results": 19,
+   "known": 5
+  },
+  {
+   "id": "energy-words",
+   "query": "utility AI outages reduced OR forecast error OR curtailment December 2026",
+   "results": 10,
+   "known": 3
+  },
+  {
+   "id": "energy-src",
+   "query": "AI grid results December 2026",
+   "results": 10,
+   "known": 3
+  },
+  {
+   "id": "open-energy-1",
+   "query": "AI helped cut power outages OR energy bills December 2026",
+   "results": 17,
+   "known": 0
+  },
+  {
+   "id": "energy-deep-ml",
+   "query": "machine learning grid operator pilot results November 2026",
+   "results": 9,
+   "known": 4
+  },
+  {
+   "id": "energy-deep-fcst",
+   "query": "AI wind OR solar forecast accuracy grid operator 2026",
+   "results": 9,
+   "known": 2
+  },
+  {
+   "id": "energy-deep-src",
+   "query": "AI results November December 2026",
+   "results": 10,
+   "known": 2
+  },
+  {
+   "id": "edu-words",
+   "query": "AI tutoring OR AI teacher tool study learning gains December 2026",
+   "results": 10,
+   "known": 3
+  },
+  {
+   "id": "edu-src",
+   "query": "AI study students results December 2026",
+   "results": 10,
+   "known": 10
+  },
+  {
+   "id": "open-education-1",
+   "query": "students using AI tutor test scores December 2026",
+   "results": 10,
+   "known": 4
+  },
+  {
+   "id": "open-education-2",
+   "query": "teachers using AI what changed December 2026",
+   "results": 17,
+   "known": 7
+  },
+  {
+   "id": "edu-deep-rct",
+   "query": "randomized trial AI education students 2026",
+   "results": 9,
+   "known": 4
+  },
+  {
+   "id": "edu-deep-teacher",
+   "query": "AI feedback OR grading teachers time saved evaluation 2026",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "education-deep-src",
+   "query": "AI results November December 2026",
+   "results": 10,
+   "known": 2
+  },
+  {
+   "id": "pt-gov",
+   "query": "prefeitura inteligência artificial reduziu tempo resultados 2026",
+   "results": 18,
+   "known": 14
+  },
+  {
+   "id": "pt-sector",
+   "query": "inteligência artificial piloto resultados agricultores OR hospital OR água 2026",
+   "results": 10,
+   "known": 7
+  },
+  {
+   "id": "hi-farm",
+   "query": "एआई किसानों को फायदा परिणाम 2026",
+   "results": 10,
+   "known": 6
+  },
+  {
+   "id": "hi-gov",
+   "query": "कृत्रिम बुद्धिमत्ता सरकारी सेवा समय कम परिणाम 2026",
+   "results": 13,
+   "known": 5
+  },
+  {
+   "id": "free-science-1",
+   "query": "astronomers OR archaeologists OR biologists machine learning found new species OR planets OR ancient text late December 2026",
+   "results": 17,
+   "known": 0
+  },
+  {
+   "id": "free-science-2",
+   "query": "AI math proof OR physics result checked by mathematicians this week December 29 2026",
+   "results": 10,
+   "known": 2
+  },
+  {
+   "id": "free-science-3",
+   "query": "DeepMind Gemini Rubisco variant 37% faster enzyme lab test protein design December 2026",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "free-energy-1",
+   "query": "farm OR household used AI chatbot to cut electricity bill saved money tariff December 2026",
+   "results": 18,
+   "known": 2
+  },
+  {
+   "id": "free-energy-2",
+   "query": "battery OR heat pump OR wind turbine AI control saved energy percent results published late December 2026",
+   "results": 10,
+   "known": 2
+  },
+  {
+   "id": "free-energy-3",
+   "query": "data center OR grid OR solar farm AI trial cut power use OR blackout avoided \"December 2026\" utility says results customers",
+   "results": 18,
+   "known": 3
+  },
+  {
+   "id": "free-education-1",
+   "query": "students worse OR better grades after AI chatbot school experiment findings late December 2026",
+   "results": 10,
+   "known": 4
+  },
+  {
+   "id": "free-education-2",
+   "query": "government school AI learning app pupils improved reading OR maths India OR Africa OR Latin America December 2026",
+   "results": 17,
+   "known": 4
+  },
+  {
+   "id": "free-education-3",
+   "query": "Tripura OR Kerala OR Punjab OR Kenya school AI teachers students results learning after months using AI December 28 2026",
+   "results": 18,
+   "known": 1
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "New AI tool spots heart inflammation years before it can cause heart attack routine CT scans study Lancet OR \"European Heart Journal\" December 2026",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "XtalPi SIGX1094 early ovarian cancer signal AI-designed Signet phase results",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "anonymous Lean Langlands reciprocity GL(n) proof constantterm Sutherland MIT checks Scientific American",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "Guardian AI tool heart inflammation routine CT scans hidden scientists December 29 2026 British Heart Foundation Oxford perivascular fat (request rejected by the search service)",
+   "results": 0,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "\"heart inflammation\" AI tool routine CT scans years before heart attack Guardian scientists new tool 29 December 2026",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "Oxford AI fat attenuation index non-contrast CT calcium scan 19,000 patients coronary inflammation Antoniades Chan journal results hazard ratio December 2026",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "Sutherland MIT audit constantterm gln Langlands Lean comparator check finished December 30 2026",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "MiniMax overhauls cybersecurity after AI systems repeatedly breach its defences SCMP",
+   "results": 18,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "New AI method turns rock scans into 3D models with less manual work",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "Sichuan University Wang Shuqi robot microtumors three days drug response test AI patient samples ovarian SCMP",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "\"Was Math's Grand Unified Theory Just Solved by AI\" Scientific American",
+   "results": 10,
+   "known": 1
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers arXiv",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "lightweight AI thermal imaging inertial odometry navigation without satellite signals reduces errors 51.3% Satellite Navigation journal",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "What rice breeders see in the field that AI misses three AI tools ripe color breeding Chinese Academy of Sciences",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science 1.4 million preprints",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "\"nano\" medical foundation models design analysis arXiv December 2026 2612.39824",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "lead",
+   "query": "Language-infused AI model sharpens apple leaf disease detection in messy orchards LViM Plant Phenomics OR \"Horticulture Research\"",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "lead",
+   "query": "Large language models correct yet defend incorrect advice attributed to physicians medRxiv 2026.12.28",
+   "results": 9,
+   "known": 2
+  },
+  {
+   "id": "lead",
+   "query": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents ClinEvolve arXiv Xiaofeng Yang Emory",
+   "results": 9,
+   "known": 1
+  }
+ ],
+ "items": [
+  {
+   "title": "Farmer says coding with AI saved A$16,000 on power bills: Bothwell, Tasmania",
+   "url": "https://abc.net.au/news/2026-12-30/tasmanian-farmers-using-ai-to-save-money-time/107543648",
+   "date": "2026-12-30",
+   "category": "food-water",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-30-bignell-farm-ai-power-bills"
+  },
+  {
+   "title": "One patient's ovarian tumours shrank about 20% on AI-assisted cancer drug: SIGX1094",
+   "url": "https://www.artiverse.ca/ai-oncology-moves-from-drug-design-to-three-day-tumor-testing/",
+   "date": "2026-12-29",
+   "category": "health",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-29-sigx1094-ovarian-first-patient"
+  },
+  {
+   "title": "AI read hidden heart inflammation from plain CT scans, on past records: Oxford",
+   "url": "https://oxfordbrc.nihr.ac.uk/standard-non-contrast-ct-scans-reveal-hidden-coronary-inflammation-research-shows/",
+   "date": "2026-11-11",
+   "category": "health",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-11-11-oxford-noncontrast-ct-inflammation"
+  },
+  {
+   "title": "AI chatbots knew rice breeding basics but missed a key field cue: Guangdong study",
+   "url": "https://www.eurekalert.org/news-releases/1157492",
+   "date": "2026-10-14",
+   "category": "food-water",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-10-14-rice-breeder-knowledge-ai-test"
+  },
+  {
+   "title": "AI outlined apple leaf disease slightly better than earlier models in tests: LViM",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13276336/",
+   "date": "2026-06-06",
+   "category": "food-water",
+   "found_by": [
+    "tracker-news",
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-06-06-lvim-apple-leaf-disease"
+  },
+  {
+   "title": "AI models often excused a doctor's wrong child-health advice as they fixed it: Ajou study",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371582v1",
+   "date": "2026-12-28",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-28-ajou-chatbots-defend-physicians"
+  },
+  {
+   "title": "Self-improving clinical AI cut errors in one test, gained little in another: ClinEvolve",
+   "url": "https://arxiv.org/pdf/2612.41292",
+   "date": "2026-12-24",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-24-clinevolve-safety-gated-agents"
+  },
+  {
+   "title": "Anonymous AI-assisted Lean proof of Langlands reciprocity for GL(n), partly checked at MIT (constantterm/gln)",
+   "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
+   "date": "2026-12-29",
+   "category": "science",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Accent bias in automatic speech recognition for South and Southeast Asian English speakers (arXiv)",
+   "url": "https://daily.rclabs.in/i/accent-bias-in-automatic-speech-recognition-for-south-and-southeast-as-29cd4e",
+   "date": "2026-12",
+   "category": "accessibility",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Converging evidence for AI's role in reshaping empirical research practices: 1.4 million preprints (arXiv 2612.31175)",
+   "url": "https://arxiv.org/abs/2612.31175",
+   "date": "2026-12-18",
+   "category": "science",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Nano medical foundation models: design and analysis (arXiv 2612.39824)",
+   "url": "https://arxiv.org/abs/2612.39824",
+   "date": "2026-12",
+   "category": "health",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "MiniMax overhauls cybersecurity after AI attack simulations repeatedly breached its defences (SCMP)",
+   "url": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences",
+   "date": "2026-12-29",
+   "category": "safety",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Gemini-guided changes made a Rubisco enzyme variant 37% faster in lab tests (Google)",
+   "url": "https://antigravity.google/blog/exploring-enzyme-sequence-structure-space-with-gemini/",
+   "date": "2026-12",
+   "category": "science",
+   "found_by": [
+    "followed",
+    "free-science-3"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Gemini 4 agents raised AlphaFold accuracy 27% on CASP17 targets (Google DeepMind)",
+   "url": "https://officechai.com/ai/google-says-gemini-4-helped-prove-passive-3d-quantum-memory-is-possible-boosted-alphafold-accuracy-and-sped-up-9-of-the-10-most-cited-science-codes/",
+   "date": "2026-12",
+   "category": "science",
+   "found_by": [
+    "free-science-3"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Proof that passive quantum memory is possible in 3D, found with Gemini 4 and checked in Lean (Patrick Hayden, Stanford)",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "date": "2026-12",
+   "category": "science",
+   "found_by": [
+    "followed",
+    "free-science-3"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Claude helped find relatives of vault particles in bacteria and archaea (Anthropic)",
+   "url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude",
+   "date": "2026",
+   "category": "science",
+   "found_by": [
+    "followed"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Claude agents completed two open black hole calculations (Anthropic)",
+   "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+   "date": "2026-11",
+   "category": "science",
+   "found_by": [
+    "followed"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "First full text of a rolled Herculaneum scroll read with X-ray scans and AI (Vesuvius Challenge)",
+   "url": "https://scrollprize.org/firstscroll",
+   "date": "2026-06",
+   "category": "science",
+   "found_by": [
+    "followed"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI outlined pores in rock scans to build 3D models with less manual work (phys.org)",
+   "url": "https://phys.org/news/2026-12-ai-method-scans-3d-manual.html",
+   "date": "2026-12",
+   "category": "science",
+   "found_by": [
+    "science-src",
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Five AI discoveries from the world's biggest machine-learning conference (Nature news)",
+   "url": "https://www.nature.com/articles/d41586-026-04106-8",
+   "date": "2026-12",
+   "category": "science",
+   "found_by": [
+    "science-src"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "ERCOT tests machine learning for grid interconnection studies with MIT (Wisevoter)",
+   "url": "https://wisevoter.com/world/us/tx/2026/12/03/ercot-mit-machine-learning-grid-interconnection-studies",
+   "date": "2026-12-03",
+   "category": "energy",
+   "found_by": [
+    "energy-deep-ml"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI model for super-resolution microscopy (EurekAlert 1154490, in French)",
+   "url": "https://www.eurekalert.org/news-releases/1154490?language=french",
+   "date": "2026-11",
+   "category": "science",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI found narrative patterns in protest-related debates (EurekAlert 1155898)",
+   "url": "https://www.eurekalert.org/news-releases/1155898",
+   "date": "2026-12",
+   "category": "science",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI reading of ECGs at health check-ups found a wide range of heart disease in a prospective real-world study (PMC13876737)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13876737",
+   "date": "2026",
+   "category": "health",
+   "found_by": [
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI heart scan analysis estimated risk of heart problems up to ten years ahead (Oxford, ORFAN; BMJ news)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11040472/",
+   "date": null,
+   "category": "health",
+   "found_by": [
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Large language models give way under misleading medical context: epistemic resilience test (arXiv 2606.12291)",
+   "url": "https://arxiv.org/pdf/2606.12291",
+   "date": "2026-06",
+   "category": "health",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Clinical speech recognition across Indian languages shows bias: ASR Under the Stethoscope (arXiv 2512.10967)",
+   "url": "https://arxiv.org/html/2512.10967v1",
+   "date": "2025-12",
+   "category": "accessibility",
+   "found_by": [
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Fairness-prompted fine-tuning for second-language speakers in speech recognition (arXiv 2510.18374)",
+   "url": "https://arxiv.org/html/2510.18374v2",
+   "date": "2025-10",
+   "category": "accessibility",
+   "found_by": [
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Speech recognition accuracy differs widely between English accents worldwide (arXiv 2208.01157)",
+   "url": "https://ar5iv.labs.arxiv.org/html/2208.01157",
+   "date": "2022-08",
+   "category": "accessibility",
+   "found_by": [
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "CT-CLIP recognises apple leaf diseases in complex settings (arXiv 2510.21346)",
+   "url": "https://arxiv.org/pdf/2510.21346",
+   "date": "2025-10",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Lightweight model for apple leaf disease detection in complex orchards (PMC11965912)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11965912/",
+   "date": "2025",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Apple scab detection in orchards with deep learning on colour and multispectral images (arXiv 2302.08818)",
+   "url": "https://arxiv.org/pdf/2302.08818",
+   "date": "2023-02",
+   "category": "food-water",
+   "found_by": [
+    "lead"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI and drones tracked rice growth across hundreds of varieties (Newswise)",
+   "url": "https://www.newswise.com/articles/ai-and-drones-team-up-to-track-rice-growth-across-hundreds-of-varieties",
+   "date": null,
+   "category": "food-water",
+   "found_by": [
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI-assisted peer reviews raise paper scores and acceptance rates: the AI Review Lottery (arXiv 2405.02150)",
+   "url": "https://arxiv.org/pdf/2405.02150",
+   "date": "2024-05",
+   "category": "science",
+   "found_by": [
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Vendor case study: AI cut a UK household's energy bills with a home battery (PV Tech industry update)",
+   "url": "https://www.pv-tech.org/industry-updates/the-power-of-ai-in-optimizing-energy-bills-a-case-study-of-a-uk-household/",
+   "date": null,
+   "category": "energy",
+   "found_by": [
+    "free-energy-1"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Writer reports energy savings after asking ChatGPT how to cut home use (Tom's Guide)",
+   "url": "https://www.tomsguide.com/ai/i-asked-chatgpt-to-cut-my-home-energy-use-and-these-tips-actually-saved-me-money",
+   "date": null,
+   "category": "energy",
+   "found_by": [
+    "free-energy-1"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Florida municipal utilities use AI to assess storm damage (Renewable Energy World)",
+   "url": "https://www.renewableenergyworld.com/power-grid/outage-management/how-florida-municipal-utilities-are-using-ai-to-improve-storm-damage-assessment/",
+   "date": null,
+   "category": "energy",
+   "found_by": [
+    "energy-deep-src"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI can aid building energy retrofit decisions but has limits: study (Utility Dive)",
+   "url": "https://www.utilitydive.com/news/ai-can-aid-building-energy-retrofit-decisions-but-faces-limitations-study/760342/",
+   "date": "2025",
+   "category": "energy",
+   "found_by": [
+    "energy-deep-src"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Digital maths learning in Lao PDR (UNICEF report)",
+   "url": "https://www.unicef.org/laos/reports/transforming-maths-learning-lao-pdr",
+   "date": null,
+   "category": "education",
+   "found_by": [
+    "free-education-2"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI solves a 'holy grail' problem from probability theory (Scientific American)",
+   "url": "https://www.scientificamerican.com/article/ai-solves-a-holy-grail-problem-from-probability-theory/",
+   "date": "2026",
+   "category": "science",
+   "found_by": [
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI-written formal check of a prize-winning proof (Live Science)",
+   "url": "https://www.livescience.com/physics-mathematics/mathematics/ai-just-verified-a-proof-that-earned-one-of-maths-most-prestigious-prizes-math-will-never-be-the-same-opinion",
+   "date": "2026",
+   "category": "science",
+   "found_by": [
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI and blood glycopeptide spectra to find early ovarian cancer: CSGSA-AI (PMC7563497)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7563497/",
+   "date": "2020",
+   "category": "health",
+   "found_by": [
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Deep learning segmented 3D digital rocks automatically (PMC8476575)",
+   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8476575/",
+   "date": "2021",
+   "category": "science",
+   "found_by": [
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI finds more than a thousand anomalies in Hubble archives (ESA heic2603; Yahoo)",
+   "url": "https://esahubble.org/news/heic2603/",
+   "date": "2026-01",
+   "category": "science",
+   "found_by": [
+    "free-science-1"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2025-12-16-anomalymatch-hubble-aanda"
+  },
+  {
+   "title": "Anthropic uses 950 Claude agents to find an uncharacterized enzyme system (TechRepublic, in French)",
+   "url": "https://www.techrepublic.com/fr/article/news-anthropic-claude-ai-agents-enzyme-discovery/",
+   "date": "2026-09-23",
+   "category": "science",
+   "found_by": [
+    "open-science-1"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-09-23-anthropic-art-enzyme-system"
+  },
+  {
+   "title": "AI heat pumps save up to 13% energy (Electronics For You; Refindustry)",
+   "url": "https://www.electronicsforu.com/news/ai-heat-pumps-promise-up-to-13-energy-savings",
+   "date": "2024-12-17",
+   "category": "energy",
+   "found_by": [
+    "free-energy-2"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2024-12-17-fraunhofer-ai-heat-pump-control"
+  },
+  {
+   "title": "UK trial shows data centres can adjust power demand using AI (T&D World, The Register, Bloomberg Law, heise)",
+   "url": "https://www.tdworld.com/electric-utility-operations/tools-and-technologies/news/55361403/uk-trial-demonstrates-data-centers-can-adjust-electricity-demand-using-ai-technology",
+   "date": "2026-03-02",
+   "category": "energy",
+   "found_by": [
+    "free-energy-3"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-03-02-emerald-ai-london-grid-trial"
+  },
+  {
+   "title": "Nvidia and Oracle back a startup to flex a Phoenix data center (Latitude Media)",
+   "url": "https://www.latitudemedia.com/news/nvidia-and-oracle-tapped-this-startup-to-flex-a-phoenix-data-center/",
+   "date": "2025-07-01",
+   "category": "energy",
+   "found_by": [
+    "free-energy-3"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2025-07-01-emerald-ai-phoenix-peak-trial"
+  },
+  {
+   "title": "The Penalty Students Pay for Using AI (Education Next)",
+   "url": "https://www.educationnext.org/the-penalty-students-pay-for-using-ai/",
+   "date": "2026-06-18",
+   "category": "education",
+   "found_by": [
+    "free-education-1"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-06-18-china-genai-learning-penalty"
+  },
+  {
+   "title": "LiteTIO: AI combining thermal camera and motion sensors for positioning without satellites (Chinese Academy of Sciences)",
+   "url": "https://www.eurekalert.org/news-releases/1157141",
+   "date": "2026-12-16",
+   "category": "cities",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "skipped",
+   "reason": "No category fits: a general robot positioning method tested on public benchmarks; the source describes no benefit for people or the planet."
+  },
+  {
+   "title": "Chinese robot lab tests cancer drugs on patients' tumour cells in days (Sichuan University; SCMP)",
+   "url": "https://scmp.com/news/china/science/article/3379363/chinese-robot-lab-raises-hope-faster-cancer-drug-tests-using-patients-own-tumour-cells",
+   "date": "2026-12-26",
+   "category": "health",
+   "found_by": [
+    "followed",
+    "tracker-news-verify"
+   ],
+   "outcome": "skipped",
+   "reason": "No AI named: the pages opened describe an automated robotic platform."
+  },
+  {
+   "title": "Machine learning-assisted search for MOF catalysts (Frontiers of Materials Science, EurekAlert)",
+   "url": "https://www.eurekalert.org/news-releases/1157158",
+   "date": "2026-11-05",
+   "category": "science",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "A review article that re-reports others' figures."
+  },
+  {
+   "title": "How AI is changing the way scientists simulate molecules and materials (EurekAlert)",
+   "url": "https://www.eurekalert.org/news-releases/1154528",
+   "date": "2026",
+   "category": "science",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "Overview of a field, no result of its own (search title only, not opened)."
+  },
+  {
+   "title": "Spontaneous pattern formation in neural networks (EurekAlert)",
+   "url": "https://www.eurekalert.org/news-releases/1155218",
+   "date": "2026",
+   "category": "science",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "Research about how neural networks behave; no benefit in a category (search title only, not opened)."
+  },
+  {
+   "title": "How emotions can help AI recognize the 3-D shapes of faces (EurekAlert)",
+   "url": "https://www.eurekalert.org/news-releases/1155967",
+   "date": "2026",
+   "category": "science",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "General computer vision method; no benefit in a category (search title only, not opened)."
+  },
+  {
+   "title": "Disciplines for the age of AI and safety (Chinese Academy of Sciences, Newswise)",
+   "url": "https://www.newswise.com/articles/disciplines-for-the-age-of-ai-and-safety",
+   "date": "2026-12-28",
+   "category": "safety",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "Proposes frameworks; no result (listing only, not opened)."
+  },
+  {
+   "title": "When robots go to work on the farm (ScholarCAST, Newswise)",
+   "url": "https://www.newswise.com/articles/when-robots-go-to-work-on-the-farm",
+   "date": "2026-12-22",
+   "category": "food-water",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "Explainer on farm robots; no result reported in the listing (not opened)."
+  },
+  {
+   "title": "Top 10 AI scientific achievements in 2026 (dev.ua)",
+   "url": "https://dev.ua/en/news/vidkryttia-shi-1798263825",
+   "date": "2026-12-26",
+   "category": "science",
+   "found_by": [
+    "open-science-1"
+   ],
+   "outcome": "skipped",
+   "reason": "Year-end list of earlier results; those not on the site were saved as leads."
+  },
+  {
+   "title": "Year-end lists of 2026 discoveries (PinkNews, Interesting Engineering)",
+   "url": "https://www.thepinknews.com/2026/12/27/biggest-scientific-discoveries-of-2026/",
+   "date": "2026-12-27",
+   "category": "science",
+   "found_by": [
+    "free-science-1"
+   ],
+   "outcome": "skipped",
+   "reason": "Year-end lists of earlier results (search titles only, not opened)."
+  },
+  {
+   "title": "AI just made a remarkable discovery at the edge of our solar system (The Debrief)",
+   "url": "https://thedebrief.org/the-intelligence-brief/please-find-planet-9-ai-just-made-a-remarkable-discovery-at-the-edge-of-our-solar-system",
+   "date": "2026",
+   "category": "science",
+   "found_by": [
+    "free-science-1"
+   ],
+   "outcome": "skipped",
+   "reason": "Commentary on AI-assisted dwarf planet finds; three such finds are already on the site (search title only, not opened)."
+  },
+  {
+   "title": "Scientists say Claude reused unpublished ideas: #DeClaude claims (ai-tldr)",
+   "url": "https://ai-tldr.dev/releases/anthropic-declaude-research-theft-claims/",
+   "date": "2026-12-28",
+   "category": "science",
+   "found_by": [
+    "tracker-releases"
+   ],
+   "outcome": "skipped",
+   "reason": "Allegations with no measured result in the listing, from a machine-written tracker (not opened)."
+  },
+  {
+   "title": "Mercedes tests AI agents for up to 30% faster repairs (AIM Media House)",
+   "url": "https://riorundown.substack.com/p/ai-news-dec-29-2026-enterprise-ai",
+   "date": "2026-12-28",
+   "category": "cities",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "No category fits: car workshop efficiency, and the only figure is an 'up to' claim (newsletter summary only)."
+  },
+  {
+   "title": "AI-powered blasting system at Ingalls Shipbuilding (HII and GrayMatter Robotics)",
+   "url": "https://riorundown.substack.com/p/ai-news-dec-29-2026-enterprise-ai",
+   "date": "2026-12-28",
+   "category": "safety",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "Deployment with nothing measured (newsletter summary only)."
+  },
+  {
+   "title": "AI-enabled digital twin for atomic layer deposition monitoring (Purdue and S2 Labs)",
+   "url": "https://riorundown.substack.com/p/ai-news-dec-29-2026-enterprise-ai",
+   "date": "2026-12-28",
+   "category": "science",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "No category fits: chip factory process monitoring, with no figure in the summary (newsletter summary only)."
+  },
+  {
+   "title": "Tripura brings AI learning into government schools with Google and IIT Madras (Analytics India Magazine, ThePrint)",
+   "url": "https://theprint.in/india/tripura-launches-initiative-to-bring-ai-learning-to-govt-school-students/3045137/",
+   "date": "2026-12-28",
+   "category": "education",
+   "found_by": [
+    "tracker-news",
+    "free-education-3"
+   ],
+   "outcome": "skipped",
+   "reason": "Launch with nothing measured (headlines only, not opened)."
+  },
+  {
+   "title": "Sikkim rolls out AI-powered learning programme in 71 government schools (Careers360)",
+   "url": "https://news.careers360.com/sikkim-rolls-out-ai-powered-learning-programme-in-71-government-schools/amp",
+   "date": "2026",
+   "category": "education",
+   "found_by": [
+    "free-education-2"
+   ],
+   "outcome": "skipped",
+   "reason": "Rollout with nothing measured (search title only, not opened)."
+  },
+  {
+   "title": "Indian courts adopt AI tools to tackle 50 million case backlog (Trak.in)",
+   "url": "https://trak.in/stories/indian-courts-adopt-ai-tools-50-million-case-backlog/",
+   "date": "2026-12-29",
+   "category": "public-services",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "Re-reports the BBC story already saved as a blocked lead (listing only, not opened)."
+  },
+  {
+   "title": "Kanti text-to-speech preview and LLaDA3.0-Live speech model (ai.info)",
+   "url": "https://ai.info/daily/2026-12-30",
+   "date": "2026-12-30",
+   "category": "accessibility",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "Releases with no result for disabled users or language communities (headlines only)."
+  },
+  {
+   "title": "TUM and SimForge plan to release a Munich driving twin (ai.info)",
+   "url": "https://ai.info/news/tum-simforge-munich-driving-twin-scenarios",
+   "date": "2026-12-30",
+   "category": "cities",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "Announcement of a planned release (headline only)."
+  },
+  {
+   "title": "Anthropic ends Claude Desktop device check used in a fraud-prevention test (CNBC, The Verge)",
+   "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+   "date": "2026-12-29",
+   "category": "safety",
+   "found_by": [
+    "tracker-releases",
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "A device-inspection module, not a result from AI; nothing measured (headlines only, not opened)."
+  },
+  {
+   "title": "SeedBench: benchmark of language models in seed science (arXiv 2505.13220)",
+   "url": "https://arxiv.org/pdf/2505.13220",
+   "date": "2025-05",
+   "category": "food-water",
+   "found_by": [
+    "tracker-news-verify"
+   ],
+   "outcome": "skipped",
+   "reason": "A benchmark release; no result for a tool people use (search title only, not opened)."
+  },
+  {
+   "title": "Oracle Opower AI helped utilities cut peak demand by 1 GW (Unite.AI)",
+   "url": "https://www.unite.ai/oracle-opower-ai-helps-utilities-cut-peak-demand-by-1-gw/",
+   "date": null,
+   "category": "energy",
+   "found_by": [
+    "open-energy-1",
+    "free-energy-3"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI could halt energy use growth in US buildings (LBNL; Utility Dive)",
+   "url": "https://www.utilitydive.com/news/ai-adoption-energy-use-emissions-reductions-potential-lawrence-berkeley/723271/",
+   "date": "2024",
+   "category": "energy",
+   "found_by": [
+    "energy-deep-src"
+   ],
+   "outcome": "skipped",
+   "reason": "Projection, not a measured result (search title only, not opened)."
+  },
+  {
+   "title": "AI-enabled energy savings case studies (Thunder Said Energy)",
+   "url": "https://thundersaidenergy.com/downloads/ai-enabled-energy-savings-case-studies-where-reduces-demand/",
+   "date": null,
+   "category": "energy",
+   "found_by": [
+    "open-energy-1"
+   ],
+   "outcome": "skipped",
+   "reason": "Market research product that compiles others' figures (search title only, not opened)."
+  },
+  {
+   "title": "ChatGPT and AI tips for lower power bills (AOL, Nasdaq, GOBankingRates, Energy Matters)",
+   "url": "https://www.energymatters.com.au/renewable-news/how-ai-cutting-electricity-bills-australia/",
+   "date": null,
+   "category": "energy",
+   "found_by": [
+    "free-energy-1"
+   ],
+   "outcome": "skipped",
+   "reason": "Consumer advice pages; titles show no measured result (not opened)."
+  },
+  {
+   "title": "Electric Saul: free AI tool to help Australian households go electric (Google)",
+   "url": "https://blog.google/intl/en-au/introducing-electric-saul-a-free-ai-tool-helping-households-go-electric-and-cut-bills/",
+   "date": null,
+   "category": "energy",
+   "found_by": [
+    "free-energy-1"
+   ],
+   "outcome": "skipped",
+   "reason": "Launch with nothing measured (search title only, not opened)."
+  },
+  {
+   "title": "Faster homework, poor exam results: what AI is doing to students' learning (Al Jazeera)",
+   "url": "https://www.aljazeera.com/amp/news/2026/9/2/faster-homework-poor-exam-results-what-ai-is-doing-to-students-learning",
+   "date": "2026-09-02",
+   "category": "education",
+   "found_by": [
+    "free-education-1"
+   ],
+   "outcome": "skipped",
+   "reason": "News feature re-reporting earlier studies (search title only, not opened)."
+  },
+  {
+   "title": "AI grading tool guides with hours-saved claims (GradeWithAI, AI Educator Tools, LEAI and others)",
+   "url": "https://www.gradewithai.com/blog/ai-grading-tools",
+   "date": "2026",
+   "category": "education",
+   "found_by": [
+    "edu-deep-teacher"
+   ],
+   "outcome": "skipped",
+   "reason": "Vendor and affiliate guides; no study or measured result shown (search titles only, not opened)."
+  },
+  {
+   "title": "Opinion and overview pieces on AI in farming (Agrolink, in Portuguese; ORF, in Hindi; NCAER and Down To Earth)",
+   "url": "https://www.agrolink.com.br/noticias/agro-entra-em-2027-com-o-desafio-de-converter-avancos-em-ia-em-ganhos-concretos_522324.html",
+   "date": "2026",
+   "category": "food-water",
+   "found_by": [
+    "pt-sector",
+    "hi-farm"
+   ],
+   "outcome": "skipped",
+   "reason": "Opinion or outlook pieces (search titles only, not opened)."
+  },
+  {
+   "title": "AI in government overviews (OECD, Brookings, Drishti IAS, ORF in Hindi)",
+   "url": "https://www.oecd.org/en/publications/the-case-for-measuring-the-impact-of-artificial-intelligence-in-government_6d9fd0b9-en/full-report/component-6.html",
+   "date": "2026",
+   "category": "public-services",
+   "found_by": [
+    "hi-gov"
+   ],
+   "outcome": "skipped",
+   "reason": "Policy overviews with no result of their own (search titles only, not opened)."
+  }
+ ]
+}

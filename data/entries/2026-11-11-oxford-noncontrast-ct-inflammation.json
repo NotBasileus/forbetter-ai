@@ -1,0 +1,40 @@
+{
+  "id": "2026-11-11-oxford-noncontrast-ct-inflammation",
+  "date": "2026-11-11",
+  "added": "2026-12-30",
+  "title": "AI read hidden heart inflammation from plain CT scans, on past records: Oxford",
+  "project": "oxford-noncontrast-ct-inflammation",
+  "category": "health",
+  "regions": [
+    "United Kingdom",
+    "Europe",
+    "United States",
+    "Australia"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Performed comparably to the contrast-dye scan measure; no effect sizes given",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "University of Oxford researchers with 27 institutions in the UK, Europe, the US and Australia, published in JAMA.",
+  "in_short": "On past patient records, an AI tool estimated inflammation around the heart's arteries from a simpler CT scan that needs no dye. It flagged raised risk in some people whose standard calcium score looked clear. The researchers say more work is needed before wide use.",
+  "impact": "On the Oxford Biomedical Research Centre's summary of the JAMA paper: in 19,110 patients followed for a median 6.7 years, the AI measure predicted heart risk independently of calcium score. It performed comparably to the established measure from contrast scans. Among people with a calcium score of zero who later died of heart disease, it had rated almost 45% as high or very high risk.",
+  "caveats": "Tested on past scans, not used to guide treatment. The pages opened give no hazard ratios or accuracy figures. They do not say how many people the 45% is a share of, or how many healthy people were wrongly flagged. It is not shown that acting on the score prevents heart attacks. An Oxford spin-out sells the related CaRi-Heart tool.",
+  "in_detail": "The model was trained on 6,818 patients and tested on 19,110 others in the ORFAN study. It estimates the fat attenuation index from non-contrast calcium-scoring CT. There were 536 cardiovascular deaths and 1,727 major cardiovascular events; 42% of the deaths and 51% of the events were in people with mild or no calcification.",
+  "sources": [
+    {
+      "title": "Standard non-contrast CT scans reveal hidden coronary inflammation, research shows (NIHR Oxford Biomedical Research Centre)",
+      "url": "https://oxfordbrc.nihr.ac.uk/standard-non-contrast-ct-scans-reveal-hidden-coronary-inflammation-research-shows/",
+      "kind": "primary"
+    },
+    {
+      "title": "New AI tool spots heart inflammation years before it can cause heart attack (The Guardian, via AOL)",
+      "url": "https://www.aol.co.uk/articles/ai-tool-spots-heart-inflammation-170003000.html",
+      "kind": "independent"
+    }
+  ]
+}

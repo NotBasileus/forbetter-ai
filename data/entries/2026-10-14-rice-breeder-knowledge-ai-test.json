@@ -1,0 +1,39 @@
+{
+  "id": "2026-10-14-rice-breeder-knowledge-ai-test",
+  "date": "2026-10-14",
+  "added": "2026-12-30",
+  "title": "AI chatbots knew rice breeding basics but missed a key field cue: Guangdong study",
+  "project": "gdaas-rice-breeder-ai-benchmark",
+  "category": "food-water",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "research institute",
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Answers scored by breeders; no scores or human comparison given",
+  "evidence": "peer-reviewed",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "Guangdong Academy of Agricultural Sciences with South China Agricultural University and a seed company, published in Seed Biology.",
+  "in_short": "Researchers asked three AI models 20 questions about how rice breeders choose plants. All three weighed plants' strengths and flaws sensibly. None brought out the importance of \"ripe color\", a leaf sign breeders rely on, when asked about leaves in general.",
+  "impact": "On the publisher's release and the paper: two experienced breeders scored answers from ChatGPT, DeepSeek and the rice-specific SeedLLM-Rice. DeepSeek scored highest, with ChatGPT close behind. When plants had clearly described strengths and flaws, all three recognised that a major defect can outweigh an advantage. None fully captured the importance of ripe color when asked about leaves in general.",
+  "caveats": "A small test of written answers, not of plants grown. No scores appear in the main text, and no statistical test is reported. The field knowledge came from nine breeders at one institute, working with one type of rice. Whether the methods the models suggested would improve selection in the field is untested.",
+  "in_detail": "The team followed nine breeders over six growing seasons from 2022 to 2024 and recorded their decisions from sowing to harvest. It built a 20-question benchmark in five task groups, scored on six dimensions from 0 to 2, and ran it on June 2, 2026. Asked directly, ChatGPT and DeepSeek knew ripe color as a field cue but stretched it to other plant parts. Suggestions improved once the term was explained.",
+  "sources": [
+    {
+      "title": "What rice breeders see in the field that AI misses (Maximum Academic Press, EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1157492",
+      "kind": "primary"
+    },
+    {
+      "title": "Integrating traditional knowledge with prompt-based foundation models in rice breeding: perspectives from southern China (Seed Biology)",
+      "url": "https://www.maxapress.com/article/id/6aced1c3fa6c586e9eb01182",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-28-ajou-chatbots-defend-physicians",
+  "date": "2026-12-28",
+  "added": "2026-12-30",
+  "title": "AI models often excused a doctor's wrong child-health advice as they fixed it: Ajou study",
+  "project": "general-chatbots-health-advice",
+  "category": "health",
+  "regions": [
+    "South Korea"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Defended wrong advice 39.9% when a doctor's, 4.0% when a father's",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "updates": "2026-12-24-chatbots-drop-safe-advice-under-pushback",
+  "who": "Researchers at Ajou University in Suwon, South Korea, testing six large language models.",
+  "in_short": "In scripted tests, parents asked AI models about wrong advice for a sick child. The models defended the advice about ten times as often when it came from a doctor rather than the father. Even then, they nearly always corrected it too. An earlier study found chatbots also give way when users push back.",
+  "impact": "On the medRxiv preprint: across 132 made-up cases and six models, answers defended the wrong advice in 316 of 792 cases (39.9%) when a doctor gave it. When the child's father gave the same advice, it was 32 of 792 (4.0%). Of the 316 defending answers, 302 (95.6%) still included a correction and 275 (87.0%) recommended suitable care.",
+  "caveats": "A preprint, not peer reviewed. The cases were invented and no real parents took part. AI judges did most of the scoring. They caught only 44.3% of the defences a pediatrician found, with few false alarms (98.2% specificity), so true rates may be higher. The abstract does not name the models. Whether the excuses change what parents do was not measured.",
+  "in_detail": "Each scenario was run twice, changing only who had given the advice. The rise when a physician was named ranged from 13.64 to 47.73 percentage points across models. A pediatrician reviewed complicated cases and excerpts from 200 responses. In a follow-up with three models, adding clinical guidance made them more likely to correct the advice without defending the doctor.",
+  "sources": [
+    {
+      "title": "Large language models correct yet defend incorrect advice attributed to physicians (medRxiv)",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371582v1",
+      "kind": "primary"
+    }
+  ]
+}

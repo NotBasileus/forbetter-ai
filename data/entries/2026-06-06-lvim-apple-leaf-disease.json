@@ -1,0 +1,32 @@
+{
+  "id": "2026-06-06-lvim-apple-leaf-disease",
+  "date": "2026-06-06",
+  "added": "2026-12-30",
+  "title": "AI outlined apple leaf disease slightly better than earlier models in tests: LViM",
+  "project": "lvim-apple-leaf-disease",
+  "category": "food-water",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Overlap score 94.22% against 92.31% for the best rival model",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Central South University of Forestry and Technology in Changsha, China, published in Plant Phenomics.",
+  "in_short": "In benchmark tests, an AI model trained on photos and written descriptions marked diseased patches on apple leaves a little more accurately than earlier models. The paper reports no trial with growers.",
+  "impact": "On the paper: across four leaf diseases, LViM's average overlap with expert markings (mean intersection over union) was 94.22%. The best of seven other models, TransUNet, scored 92.31%, and the model LViM builds on scored 89.73%.",
+  "caveats": "Only 360 test images, taken from a public dataset and web sources rather than a working orchard. The paper reports single runs with no test of chance. Results on citrus and potato leaves are shown only as pictures. Very bright or dark photos and early, small spots remain hard. The paper may have appeared online before the date used here.",
+  "in_detail": "The dataset has 1,800 expert-marked images of Alternaria leaf spot, brown spot, gray spot and rust, split 80/20 for training and testing. LViM adds text guidance and feature fusion to the VM-UNet segmentation model and has 32.72 million parameters. GPT-5 wrote the text descriptions but is not part of the running model. The authors expect field use to rely on preset or retrieved text prompts.",
+  "sources": [
+    {
+      "title": "LViM: Language-Infused Visual Mamba for apple leaf pests and diseases precise segmentation in complex environments (Plant Phenomics, via PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13276336/",
+      "kind": "primary"
+    }
+  ]
+}

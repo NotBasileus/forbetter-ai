@@ -1,0 +1,6 @@
+{
+  "id": "oxford-noncontrast-ct-inflammation",
+  "name": "Oxford non-contrast CT heart inflammation model",
+  "description": "An AI model from the University of Oxford that estimates inflammation around the heart's arteries from plain calcium-scoring CT scans, without contrast dye.",
+  "status": "active"
+}

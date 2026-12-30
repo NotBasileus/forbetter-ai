@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-24-clinevolve-safety-gated-agents",
+  "date": "2026-12-24",
+  "added": "2026-12-30",
+  "title": "Self-improving clinical AI cut errors in one test, gained little in another: ClinEvolve",
+  "project": "clinevolve",
+  "category": "health",
+  "regions": [
+    "United States",
+    "Australia"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Guideline errors 23.3% against 32.6% for its own earlier version",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Researchers at Emory University, the University of Chicago, the University of Pennsylvania, Vanderbilt University and Monash University.",
+  "in_short": "On past hospital records, an AI agent whose program was rewritten by another AI followed treatment guidelines for conditions such as appendicitis more often. Safety checks kept new mistakes close to the normal level. In a second test, on health record tasks, letting the improver improve itself added no clear gain.",
+  "impact": "On the arXiv preprint, using records of 2,400 patients: treatment-guideline errors fell from 32.6% to 23.3%. Decisions that newly became wrong were 10.1%, against 9.7% when the unchanged agent was simply run again. In the second test of 300 tasks, success rose from 31.0% to 37.7% with the original improver and 38.7% with the self-improved one, a difference within chance.",
+  "caveats": "A preprint tested on past records. The main figures compare it with its own earlier version; it was also compared with other automatic improvement methods, but not with doctors. It checked agreement with guidelines, not patient outcomes. Gains varied by disease. The authors say the checks cannot guarantee safety in untested settings.",
+  "in_detail": "A Qwen3.5-27B agent proposed changes to the program of a Qwen3.5-9B task agent, with model weights fixed. Changes passed only within limits on repaired errors, other decisions, tool safety and cost. Without those checks and the archive of past versions, newly wrong decisions rose to 18.7%. The guideline gain was 9.3 points (95% CI 7.9 to 10.7), on MIMIC-CDM records.",
+  "sources": [
+    {
+      "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents (arXiv 2612.41292)",
+      "url": "https://arxiv.org/pdf/2612.41292",
+      "kind": "primary"
+    }
+  ]
+}

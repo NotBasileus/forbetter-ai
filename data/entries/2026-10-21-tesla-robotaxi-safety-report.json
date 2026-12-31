@@ -1,0 +1,37 @@
+{
+  "id": "2026-10-21-tesla-robotaxi-safety-report",
+  "date": "2026-10-21",
+  "added": "2026-12-31",
+  "title": "Driverless cars caused no injuries in 3.1 million miles, by its own count: Tesla Robotaxi",
+  "project": "tesla-robotaxi",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "No usable comparison: Tesla and human crashes counted by different rules",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Tesla, reporting on its own driverless ride-hailing fleet.",
+  "in_short": "Tesla's first safety report on its driverless taxis says they caused no injuries over about nine months. It counts only crashes where its car made first contact, while its figure for human drivers counts every injury crash.",
+  "impact": "Figures are from Tesla's Robotaxi Safety Report, as covered by Drive Tesla. It reports no injuries, no airbag deployments and no pedestrians or cyclists hit. That covers 3,112,541 driverless miles from 22 January to 18 October 2026. Tesla estimates human drivers would have had about 9.1 injury collisions over the 2.95 million of those miles driven in Austin, Dallas and Houston.",
+  "caveats": "Tesla's own count, by its own rules. The human figure is an estimate from Texas police reports and counts crashes whichever vehicle made first contact. The two numbers therefore do not measure the same thing. Miles with a safety monitor on board are left out. An outside check in December counted two injury crashes. Tesla's report itself was not opened.",
+  "in_detail": "The report covers miles driven without a safety monitor in the car, mostly in Austin (over 2.1 million) and Dallas (about 608,000). Tesla also gives expected human figures of 4.1 airbag collisions and 0.52 pedestrian or cyclist collisions. It offers a download of the crashes it reports to the US road safety regulator, NHTSA.",
+  "sources": [
+    {
+      "title": "Tesla Launches Robotaxi Safety Report, Claims Zero Injuries Over 3.1 Million Autonomous Miles (Drive Tesla)",
+      "url": "https://driveteslacanada.ca/robotaxi/tesla-robotaxi-safety-report-zero-injuries/",
+      "kind": "independent"
+    },
+    {
+      "title": "Tesla claims zero Robotaxi injuries, but Waymo's rules would count two (Electrek)",
+      "url": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-30-cas-odour-removal-prediction",
+  "date": "2026-12-30",
+  "added": "2026-12-31",
+  "title": "AI predicted odour removal from river water with few samples: Chinese Academy of Sciences",
+  "project": "cas-odorant-transfer-learning",
+  "category": "food-water",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "research institute"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Ordinary network failed at this; no figures against the standard method",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "The Research Center for Eco-Environmental Sciences of the Chinese Academy of Sciences, with Dutch co-authors, published in Water & Ecology.",
+  "in_short": "In tests on past lab data, an AI model estimated how well activated carbon removes smelly compounds from river water. It needed only a few samples of that water. It is not yet a tool for running a treatment plant.",
+  "impact": "Figures are from the journal publisher's news release. With as few as two samples of the target water, the model explained about half of the variation in odour removal (average R² of 0.53). A standard neural network trained only on the target data did worse than a simple average. The model stayed ahead until about 90 samples were available.",
+  "caveats": "Based on the news release; the paper itself was not opened and may have appeared earlier. The release gives no figures against the mechanistic method now used for such predictions, or for the check on Australian waters. The model covers only equilibrium adsorption on standard commercial carbons, not the short contact times of a working plant.",
+  "in_detail": "The deep neural network was trained in three stages. It used 1,613 records on other micropollutants, 773 on seven odorants in pure water, then 447 on odorants in Huangpu River water. Its root mean square error stayed below 0.40, about 16% relative deviation, with 2 to 10 target samples. The authors plan to add contact time and organic matter in the water, as steps towards real-time control.",
+  "sources": [
+    {
+      "title": "Distilling a thousand experiments: hierarchical transfer learning masters odorant removal prediction in complex waters (KeAi release, via Brightsurf)",
+      "url": "https://www.brightsurf.com/news/LRDY4DO8/distilling-a-thousand-experiments-hierarchical-transfer-learning-masters-odorant-removal-prediction-in-complex-waters.html",
+      "kind": "primary"
+    }
+  ]
+}

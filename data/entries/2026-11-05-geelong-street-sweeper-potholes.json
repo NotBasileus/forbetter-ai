@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-05-geelong-street-sweeper-potholes",
+  "date": "2026-11-05",
+  "added": "2026-12-31",
+  "title": "AI cameras on street sweepers found 1,600 potholes in a trial: Geelong",
+  "project": "geelong-street-sweeper-potholes",
+  "category": "cities",
+  "regions": [
+    "Australia"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "significance_reason": "Count of potholes found, with nothing to compare it with",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "City of Greater Geelong council in Victoria, Australia, reported by ABC News.",
+  "in_short": "Geelong council put AI cameras on two street sweepers so they can spot potholes while cleaning. The trial has found well over a thousand, but the report does not say whether roads are being fixed any faster.",
+  "impact": "ABC News reports that the two sweepers detected 1,600 potholes between August 2025 and early November 2026. It describes the program as costing A$7,000, without saying what that covers.",
+  "caveats": "Council figures, with no accuracy rate and no comparison with inspections or residents' reports. The report does not say how many of the 1,600 were repaired, or whether repairs became faster or cheaper. The mayor expects savings, but none were measured. The supplier is not named.",
+  "in_detail": "Smart cameras on two council street sweepers look for potholes on the trucks' normal rounds and pass the information to field crews. For scale, the council repaired more than 5,300 potholes in the last financial year. The report does not say how many of those the cameras found. The council hopes to fit the cameras to its rubbish trucks too, but has not yet done so.",
+  "sources": [
+    {
+      "title": "City of Geelong uses artificial intelligence to find and measure potholes (ABC News)",
+      "url": "https://www.abc.net.au/news/2026-11-05/geelong-council-artificial-intelligence-potholes/107346370",
+      "kind": "independent"
+    }
+  ]
+}

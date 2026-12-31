@@ -1,0 +1,38 @@
+{
+  "id": "2026-09-22-plantdefender-maize-disease-pests",
+  "date": "2026-09-22",
+  "added": "2026-12-31",
+  "title": "AI spotted maize diseases well but pests less reliably in benchmark tests: PlantDefender",
+  "project": "plantdefender",
+  "category": "food-water",
+  "regions": [
+    "Saudi Arabia",
+    "Pakistan"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Disease accuracy 98.44% against 97.89% for the best earlier method",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Qassim University in Saudi Arabia, with the University of Engineering and Technology Taxila and Riphah International University in Pakistan.",
+  "in_short": "In benchmark tests on existing photos, an AI model named maize leaf diseases slightly more accurately than earlier methods. It also beat an earlier method on insect pests, but still got about one in five wrong. It has not been tried on working farms.",
+  "impact": "On the Frontiers in Plant Science paper: accuracy was 98.44% on three leaf diseases, against 97.89% for the best earlier method listed. On 13 kinds of pest it was 78.67%, against 70.70% for an earlier method.",
+  "caveats": "The figures for earlier methods come from other papers, not from fresh side-by-side runs. The disease set has only 2,112 photos and three diseases. There was no test on photos from other farms and no repeat runs. The authors say speed may not hold on phones or drones.",
+  "in_detail": "PlantDefender is a Faster R-CNN detector whose InceptionResNet-V2 backbone uses the Swish activation function in place of ReLU. It was trained and tested separately on the CD&S disease set and the IP102 pest set. Against the same model with ReLU, accuracy rose from 94.36% to 98.44% on diseases and from 65.84% to 78.67% on pests. Many remaining errors were between similar-looking cutworms.",
+  "sources": [
+    {
+      "title": "PlantDefender: a unified deep learning approach for maize disease and pest detection (Frontiers in Plant Science)",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1960161/full",
+      "kind": "primary"
+    },
+    {
+      "title": "A model spots maize leaf disease and pests in two sets of field photos (AI Matter)",
+      "url": "https://aimatter.in/2026/12/29/a-model-spots-maize-leaf-disease-and-pests-in/",
+      "kind": "independent"
+    }
+  ]
+}

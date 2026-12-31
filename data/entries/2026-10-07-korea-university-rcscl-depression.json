@@ -1,0 +1,33 @@
+{
+  "id": "2026-10-07-korea-university-rcscl-depression",
+  "date": "2026-10-07",
+  "added": "2026-12-31",
+  "title": "Linking two kinds of brain scan slightly improved AI depression sorting: Korea University",
+  "project": "korea-university-rcscl",
+  "category": "health",
+  "regions": [
+    "South Korea",
+    "Japan"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Accuracy score 0.855 against 0.805 without the new training step",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Korea University College of Medicine, led by Professor Hwamin Lee, published in Medical Image Analysis.",
+  "in_short": "On past brain scans, an AI model got slightly better at telling people with depression, or with more symptoms of it, from others. The gain came from teaching it to link brain structure with brain activity. It is not a clinical test.",
+  "impact": "Figures are from Korea University's news release on the paper. In a Korean dataset of 500 people, the model's score for separating groups rose from 0.805 to 0.855 (AUC, where 1 is perfect). In a Japanese dataset of 176 patients and 268 healthy people, it rose from 0.736 to 0.766.",
+  "caveats": "The comparison is with the team's own model without the new step, not with how doctors diagnose depression. The Korean groups came from a score on a depression symptom scale, not a diagnosis, and only 50 of the 500 scored high. Not every measure improved. The two datasets test different tasks, so neither confirms the other, and the authors call for tests in larger groups and other hospitals.",
+  "in_detail": "The method, RCSCL, uses supervised contrastive learning across structural MRI and resting-state functional MRI, with features from 200 cortical regions. Results come from five-fold cross-validation. Average precision (AUPRC) rose from 0.326 to 0.410 in the Korean data and from 0.704 to 0.744 in the Japanese data. Average scores also rose across seven ways of combining the two scan types, though by varying amounts.",
+  "sources": [
+    {
+      "title": "Researchers from Korea University teach AI to link brain structure and activity (Korea University College of Medicine, via EurekAlert)",
+      "url": "https://www.eurekalert.org/news-releases/1157294",
+      "kind": "primary"
+    }
+  ]
+}

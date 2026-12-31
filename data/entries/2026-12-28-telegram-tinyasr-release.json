@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-28-telegram-tinyasr-release",
+  "date": "2026-12-28",
+  "added": "2026-12-31",
+  "title": "Small speech-to-text models for 75 languages run on a phone: Telegram TinyASR",
+  "project": "telegram-tinyasr",
+  "category": "accessibility",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Ahead of Google's tool, about level with Apple's",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Telegram's developers; one outside test by the site ComputingForGeeks.",
+  "in_short": "Telegram released free speech-to-text models for dozens of languages, small enough to run on a phone without sending audio away. In benchmark tests they made fewer errors than Google's on-device tool and about as many as Apple's.",
+  "impact": "MarkTechPost counted these results from Telegram's own benchmark table. TinyASR beat Google ML Kit on 74 of 80 shared test sets and Whisper Small on 193 of 197. It beat Apple Speech on 35 of 70. English word error rate was 7.8%, against 7.4% for Apple Speech and 11.6% for Google ML Kit. Hindi was 10.4%, against 26.1% and 26.5%.",
+  "caveats": "Mostly Telegram's own figures. An outside test covered only English and German, and measured 9.01% errors in English where Telegram reported 7.77%. Apple's tool did better in several large languages, including English and French. Some languages remain weak: 34.8% errors in Kurmanji Kurdish and 25.0% in Tamil. The sources report no test with speakers of these languages. The code was public by 23 December, so the release may be slightly earlier.",
+  "in_detail": "The models come as 38 language packs of 30 to 38 MiB each, with about 60 million parameters stored in 4-bit form. Telegram's benchmark covers 209 test sets in 73 languages, with up to 400 clips each. The outside test used 200 clips per language from the public FLEURS dataset. TinyASR's error rate was 9.01% in English and 9.11% in German. Whisper Base scored 10.93% and 18.95%. By 29 December Telegram had moved the models to the Apache 2.0 licence, which lets closed-source apps use them.",
+  "sources": [
+    {
+      "title": "Telegram Just Open-Sourced a Family of Tiny Speech Models (Analytics India Magazine)",
+      "url": "https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models",
+      "kind": "independent"
+    },
+    {
+      "title": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model (MarkTechPost)",
+      "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+      "kind": "independent"
+    },
+    {
+      "title": "TinyASR tested on Linux against faster-whisper (ComputingForGeeks)",
+      "url": "https://computingforgeeks.com/telegram-tinyasr-linux/",
+      "kind": "independent"
+    }
+  ]
+}

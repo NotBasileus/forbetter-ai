@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-17-jordan-chatbot-bruxism-answers",
+  "date": "2026-12-17",
+  "added": "2026-12-31",
+  "title": "DeepSeek beat ChatGPT on teeth-grinding answers, but both lacked evidence: Jordan",
+  "project": "chatbot-bruxism-answers-study",
+  "category": "health",
+  "regions": [
+    "Jordan"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Quality score 19.05 against 17.19; no difference in evidence support",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Researchers from the University of Jordan, Jordan University Hospital and Jordan University of Science and Technology.",
+  "in_short": "Dental researchers scored two chatbots on common questions about teeth grinding. DeepSeek's answers were fuller and a little easier to read than ChatGPT's, but both did poorly at backing their claims with evidence.",
+  "impact": "On the Frontiers in Dental Medicine paper: across 63 public questions, DeepSeek's average quality score was 19.05 against ChatGPT's 17.19. Raters judged 46 of 63 DeepSeek answers \"very good\", against 1 of 63 for ChatGPT. Evidence support was poor for both, with no significant difference (P = .408). DeepSeek's text read at grade level 6.96, against 7.78.",
+  "caveats": "Experts scored the answers; no patients used them. The answers were collected in September 2025, in English only, and later versions may differ. Raters consulted clinical guidelines only when needed and did not check every answer against them. DeepSeek's answers were also more than three times as long, and there was no comparison with a dentist or a health leaflet.",
+  "in_detail": "Two evaluators scored each answer without knowing which chatbot wrote it. They used the CLEAR tool, which rates completeness, false information, evidence, appropriateness and relevance. A third reviewer settled disagreements. The models were GPT-5 in ChatGPT's default mode and DeepSeek-V3.1. DeepSeek scored higher on four of the five domains.",
+  "sources": [
+    {
+      "title": "Assessing the suitability of ChatGPT and DeepSeek in responding to the public's inquiries on bruxism (Frontiers in Dental Medicine)",
+      "url": "https://www.frontiersin.org/journals/dental-medicine/articles/10.3389/fdmed.2026.2023482/full",
+      "kind": "primary"
+    }
+  ]
+}

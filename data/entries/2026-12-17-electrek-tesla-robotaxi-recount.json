@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-17-electrek-tesla-robotaxi-recount",
+  "date": "2026-12-17",
+  "added": "2026-12-31",
+  "title": "Outside check found two injury crashes where the company counted none: Tesla Robotaxi",
+  "project": "tesla-robotaxi",
+  "category": "safety",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "Outside check of a result already on the site",
+  "evidence": "independent",
+  "method": "controlled",
+  "outcome": "mixed",
+  "who": "Fred Lambert of the news site Electrek, using Tesla's crash file and US federal crash reports.",
+  "in_short": "A journalist recounted Tesla's driverless taxi crashes using the rules its rival Waymo follows. The recount found two injury crashes where Tesla counted none. That is still a lower rate than for human drivers, but the sample is very small.",
+  "impact": "Electrek counts two injury crashes through 18 October, or 0.64 per million miles. Waymo's rate is 0.63, and the human benchmarks are 3.08 and 4.00. An airbag deployment on 28 October came after Tesla's report ends. Federal data show 32 driverless Tesla crashes of all kinds through 18 October, or 10.3 per million miles.",
+  "caveats": "With only two injury crashes, the true rate could lie anywhere from 0.08 to 2.3 per million miles. The human benchmarks cover different cities and are not exact matches. Companies may report minor crashes differently, and Waymo's method counts crashes whoever caused them. One of the two injured people was in another vehicle that was pushed into a stopped Tesla. The article is critical of Tesla.",
+  "in_detail": "Tesla counts an injury only when its car made first contact, while its human benchmark counts every injury crash. Tesla's page says a 26 September pothole crash in Dallas caused no injury, but its federal filing lists a minor injury with hospitalization. Fifteen of the 32 crashes involved hitting objects. Federal data list 15 more driverless crashes in October and November, after Tesla's report ends.",
+  "sources": [
+    {
+      "title": "Tesla claims zero Robotaxi injuries, but Waymo's rules would count two (Electrek)",
+      "url": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
+      "kind": "independent"
+    }
+  ],
+  "updates": "2026-10-21-tesla-robotaxi-safety-report"
+}

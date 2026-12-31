@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-30-iiit-kota-smart-glasses-not-built",
+  "date": "2026-12-30",
+  "added": "2026-12-31",
+  "title": "AI reading glasses for blind people were never built: IIIT Kota, India",
+  "project": "iiit-kota-ai-smart-glasses",
+  "category": "accessibility",
+  "regions": [
+    "India"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No glasses delivered; nothing measured to compare",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "setback",
+  "who": "India's Parliamentary Standing Committee on Social Justice and Empowerment, reporting on a government-backed project at IIIT Kota.",
+  "in_short": "A government project in India to build AI glasses that read Hindi aloud for blind people did not produce any glasses. Blind users got a Telegram bot that turns photos of newspaper pages into speech instead.",
+  "impact": "The parliamentary committee's report says the glasses project failed to materialise and yielded only a Telegram-based newspaper bot. India's disability department told the committee that the hardware could not be developed (Trak.in and Vartha Bharati, on ThePrint's report).",
+  "caveats": "Taken from news coverage; the committee's report was not opened. The coverage does not give the project's cost or start date, a reply from IIIT Kota, or how many people use the bot. It reports no test of the bot with blind users. The report was tabled on a Monday shortly before the coverage, so the finding is slightly older than the date here.",
+  "in_detail": "The committee called this a structural failure to scale promising research. It recommended tying research projects to milestones and delivering tools that work through government schemes. A separate project at Punjabi University was stopped for lack of progress. It was meant to turn railway announcements into Indian Sign Language animations.",
+  "sources": [
+    {
+      "title": "IIIT Kota Delivered a Telegram Bot Instead of AI Smart Glasses for the Blind (Trak.in)",
+      "url": "https://trak.in/stories/iiit-kota-telegram-bot-ai-smart-glasses-blind-parliament-report/",
+      "kind": "independent"
+    },
+    {
+      "title": "Coverage of the committee's report on the IIIT Kota smart glasses (Vartha Bharati, in Kannada)",
+      "url": "https://www.varthabharati.in/technology/govt-asked-iiit-kota-to-develop-ai-smart-glasses-for-the-blind-it-delivered-telegram-bot-instead-2302685",
+      "kind": "independent"
+    }
+  ]
+}

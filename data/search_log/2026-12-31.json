@@ -1,0 +1,992 @@
+{
+  "date": "2026-12-31",
+  "model": "claude-opus-5-6 as configured (collector plus one second reader; this session capped web calls, searches and page opens together, at 100, and all 100 were used: 53 searches and 47 page opens, 9 of them by the second reader)",
+  "helper_effort": "medium",
+  "searches": [
+    {
+      "id": "tracker-news",
+      "query": "EurekAlert artificial intelligence news release December 30 2026 machine learning study (extended) (allowed_domains eurekalert.org, medicalxpress.com, techxplore.com, phys.org, newswise.com, news-medical.net, sciencedaily.com)",
+      "results": 10,
+      "known": 7
+    },
+    {
+      "id": "tracker-releases",
+      "query": "AI release tracker daily AI releases archive December 2026 ai-tldr.dev (then opened the ai-tldr.dev December archive, items to Dec 30)",
+      "results": 18,
+      "known": 0
+    },
+    {
+      "id": "tracker-bio",
+      "query": "daily AI in biology AI drug discovery news tracker December 30 2026 (extended) (then tried the pamelarussell daily briefing of Dec 30, which would not open)",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "tracker-news",
+      "query": "artificial intelligence news December 31 2026 study researchers patients OR farmers OR city OR disabled OR wildlife (extended) (then opened the Newswise AI channel, items to Dec 30)",
+      "results": 9,
+      "known": 2
+    },
+    {
+      "id": "cities-words",
+      "query": "city AI traffic signals OR bus speeds OR permit review time reduced December 2026",
+      "results": 16,
+      "known": 10
+    },
+    {
+      "id": "release-access",
+      "query": "AI accessibility feature rolls out blind OR deaf OR disability December 2026",
+      "results": 12,
+      "known": 5
+    },
+    {
+      "id": "setback",
+      "query": "AI tool withdrawn OR failed trial OR harm found December 2026",
+      "results": 17,
+      "known": 10
+    },
+    {
+      "id": "cities-src",
+      "query": "AI city results December 2026 (allowed_domains govtech.com, smartcitiesdive.com, route-fifty.com, citiestoday.com, itskrs.its.dot.gov)",
+      "results": 10,
+      "known": 7
+    },
+    {
+      "id": "cities-deep-src",
+      "query": "AI results November December 2026 (extended) (allowed_domains govtech.com, smartcitiesdive.com, route-fifty.com, citiestoday.com, itskrs.its.dot.gov)",
+      "results": 10,
+      "known": 2
+    },
+    {
+      "id": "open-cities-1",
+      "query": "city using AI to fix traffic OR potholes OR buses OR housing December 2026",
+      "results": 19,
+      "known": 14
+    },
+    {
+      "id": "cities-deep-infra",
+      "query": "AI potholes OR road inspection OR transit city results 2026 (extended)",
+      "results": 9,
+      "known": 5
+    },
+    {
+      "id": "tracker-news",
+      "query": "\"December 30, 2026\" OR \"December 31, 2026\" AI system results hospital OR city OR farmers OR wildlife OR deaf OR blind OR police OR school (extended) (then opened the aienews.org digest of Dec 30, both parts; aitoolly.com for Dec 31 would not open)",
+      "results": 9,
+      "known": 0
+    },
+    {
+      "id": "cities-deep-dot",
+      "query": "transportation department machine learning pilot results November 2026 (extended)",
+      "results": 9,
+      "known": 1
+    },
+    {
+      "id": "open-accessibility-2",
+      "query": "AI translation for people who speak December 2026",
+      "results": 18,
+      "known": 7
+    },
+    {
+      "id": "open-accessibility-1",
+      "query": "AI helps blind OR deaf OR disabled people December 2026",
+      "results": 16,
+      "known": 12
+    },
+    {
+      "id": "access-src",
+      "query": "AI accessibility December 2026 (allowed_domains afb.org, rnib.org.uk, rnid.org.uk, bemyeyes.com, restofworld.org, applevis.com, nfb.org, dl.acm.org)",
+      "results": 10,
+      "known": 7
+    },
+    {
+      "id": "access-lang",
+      "query": "AI translation OR speech recognition low-resource language speakers launch December 2026",
+      "results": 10,
+      "known": 6
+    },
+    {
+      "id": "fr-gov",
+      "query": "intelligence artificielle évaluation expérimentation résultats administration 2026",
+      "results": 10,
+      "known": 7
+    },
+    {
+      "id": "access-eval",
+      "query": "study with blind OR deaf OR disabled participants AI tool results December 2026",
+      "results": 10,
+      "known": 4
+    },
+    {
+      "id": "accessibility-deep-src",
+      "query": "AI results November December 2026 (extended) (allowed_domains afb.org, rnib.org.uk, rnid.org.uk, bemyeyes.com, restofworld.org, applevis.com, nfb.org, dl.acm.org)",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "ja-gov",
+      "query": "AI 実証実験 結果 削減 自治体 2026年",
+      "results": 9,
+      "known": 2
+    },
+    {
+      "id": "fr-sector",
+      "query": "intelligence artificielle a permis de réduire hôpital OR agriculteurs OR eau 2026",
+      "results": 10,
+      "known": 7
+    },
+    {
+      "id": "ja-sector",
+      "query": "人工知能 導入 効果 病院 OR 農業 OR 防災 2026年",
+      "results": 9,
+      "known": 4
+    },
+    {
+      "id": "access-deep-study",
+      "query": "AI for people with disabilities study results 2026 (extended)",
+      "results": 10,
+      "known": 7
+    },
+    {
+      "id": "access-deep-eval",
+      "query": "AI captions OR sign language OR screen reader evaluation users 2026 (extended)",
+      "results": 10,
+      "known": 9
+    },
+    {
+      "id": "free-accessibility-1",
+      "query": "hearing aids OR smart glasses OR wheelchair OR speech app artificial intelligence users tested results news December 29 2026 (extended)",
+      "results": 9,
+      "known": 0
+    },
+    {
+      "id": "free-cities-1",
+      "query": "AI news this week city council OR transport agency says artificial intelligence cut delays OR crashes OR complaints percent, late December 2026 (extended)",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "free-cities-2",
+      "query": "robotaxi OR self-driving bus year-end 2026 crash data injuries compared with human drivers December 2026 (extended)",
+      "results": 9,
+      "known": 2
+    },
+    {
+      "id": "free-accessibility-2",
+      "query": "Indigenous OR African OR Indian language AI speech model released speakers tested accuracy December 2026 (extended)",
+      "results": 10,
+      "known": 1
+    },
+    {
+      "id": "tracker-news",
+      "query": "AI Universe Journal December 31 2026 issue AI headlines papers news links (extended)",
+      "results": 9,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "Birch and Swinnerton-Dyer proof claim AI December 2026 Lean verified; AI exposes lab fraud images December 30 2026 (extended)",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "robotaxis 1,375 NHTSA crash reports 2026 up 32% 677 stationary Waymo Zoox Tesla analysis (extended)",
+      "results": 9,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "IIIT Kota AI smart glasses visually impaired government project Telegram bot delivered instead ministry crore (extended)",
+      "results": 9,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "Telegram TinyASR speech recognition 34 MB 75 languages word error rate Whisper FLEURS comparison Apache 2.0 GitHub (extended)",
+      "results": 9,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "Telegram TinyASR benchmark faster-whisper test ComputingForGeeks LibriSpeech FLEURS German WER on-device release date December 2026",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "DeepSeek ChatGPT answers about bruxism accuracy study dentists rated December 2026 (extended)",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "free-accessibility-3",
+      "query": "deaf OR blind OR autistic OR stroke patients AI app OR device helped speak OR read OR navigate story study late December 2026 (extended)",
+      "results": 9,
+      "known": 1
+    },
+    {
+      "id": "free-cities-3",
+      "query": "AI camera OR drone OR sensor city trial results potholes OR waste OR parking OR buildings energy council says December 30 2026 (extended)",
+      "results": 10,
+      "known": 1
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "Standing Committee on Social Justice and Empowerment report assistive technology smart glasses \"IIIT Kota\" Telegram bot newspaper tabled Parliament December 2026 DEPwD ADIP (extended)",
+      "results": 9,
+      "known": 0
+    },
+    {
+      "id": "tracker-news",
+      "query": "phys.org OR medicalxpress December 30 2026 deep learning model researchers report accuracy patients OR crops OR climate OR species (extended) (allowed_domains phys.org, medicalxpress.com, techxplore.com, news-medical.net, newswise.com, eurekalert.org, bioengineer.org)",
+      "results": 10,
+      "known": 1
+    },
+    {
+      "id": "tracker-news",
+      "query": "AI flood OR cyclone OR wildfire OR landslide warning worked results news December 29 OR 30 2026 (extended)",
+      "results": 9,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "AI detects lab fraud OR fabricated images research papers December 30 2026 study journals (extended)",
+      "results": 9,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "AI predicts how molecules break apart to identify unknown compounds mass spectra prediction model December 2026 university (extended)",
+      "results": 9,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "Researchers teach AI to link brain structure and activity, improving depression classification December 2026 structural functional MRI (extended)",
+      "results": 9,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "AI model spots maize leaf diseases and pests from field photos December 2026 journal accuracy lightweight model (extended)",
+      "results": 9,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "Metascience Observatory random number generator data 8 million papers 379 flagged Dan Elton AI agent review",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "lead",
+      "query": "anonymous Langlands GL(n) Lean proof constantterm checks update statement comparator Sutherland December 30 31 2026 mathematicians (extended)",
+      "results": 9,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "PlantDefender maize leaf disease pest detection YOLO activation function Qassim University Pakistan 2026 paper (extended)",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "lead",
+      "query": "Scientific American \"Grand Unified Theory\" math solved by AI anonymous Langlands proof mathematicians say AI wrote Lean code",
+      "results": 15,
+      "known": 2
+    },
+    {
+      "id": "tracker-news",
+      "query": "new study AI published December 30 2026 patients OR students OR species OR emissions researchers found \"December 30\" (extended) (then opened the Brightsurf archive of Dec 30)",
+      "results": 9,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "Machine learning-accelerated electrocatalytic microkinetic simulation of CO2 reduction reaction",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "Hierarchical transfer learning odorant removal prediction complex waters thousand experiments",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "lead",
+      "query": "Tesla Robotaxi Safety Report driverless miles injury collisions Texas neural network AI unsupervised FSD tesla.com safety",
+      "results": 16,
+      "known": 1
+    }
+  ],
+  "items": [
+    {
+      "title": "Telegram TinyASR: speech recognition models for 75 languages in 30 to 38 MiB packs",
+      "url": "https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models",
+      "date": "2026-12-28",
+      "category": "accessibility",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-12-28-telegram-tinyasr-release"
+    },
+    {
+      "title": "Govt asked IIIT Kota for AI smart glasses for the blind; it delivered a Telegram bot (ThePrint, Trak.in, Vartha Bharati)",
+      "url": "https://theprint.in/tech/govt-asked-iiit-kota-to-develop-ai-smart-glasses-for-the-blind-it-delivered-telegram-bot-instead/3139462",
+      "date": "2026-12-30",
+      "category": "accessibility",
+      "found_by": [
+        "free-accessibility-1"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-12-30-iiit-kota-smart-glasses-not-built"
+    },
+    {
+      "title": "ChatGPT and DeepSeek answers to the public's questions on bruxism (Frontiers in Dental Medicine)",
+      "url": "https://www.frontiersin.org/journals/dental-medicine/articles/10.3389/fdmed.2026.2023482/full",
+      "date": "2026-12-17",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-12-17-jordan-chatbot-bruxism-answers"
+    },
+    {
+      "title": "Korea University RCSCL: linking brain structure and activity for depression classification (Medical Image Analysis)",
+      "url": "https://www.eurekalert.org/news-releases/1157294",
+      "date": "2026-10-07",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-10-07-korea-university-rcscl-depression"
+    },
+    {
+      "title": "PlantDefender: maize disease and pest detection (Frontiers in Plant Science; phys.org)",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1960161/full",
+      "date": "2026-09-22",
+      "category": "food-water",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-09-22-plantdefender-maize-disease-pests"
+    },
+    {
+      "title": "Geelong uses AI on street sweepers to find potholes (ABC News)",
+      "url": "https://www.abc.net.au/news/2026-11-05/geelong-council-artificial-intelligence-potholes/107346370",
+      "date": "2026-11-05",
+      "category": "cities",
+      "found_by": [
+        "free-cities-3"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-11-05-geelong-street-sweeper-potholes"
+    },
+    {
+      "title": "Tesla Robotaxi Safety Report: zero injuries over 3.1 million driverless miles (Drive Tesla)",
+      "url": "https://driveteslacanada.ca/robotaxi/tesla-robotaxi-safety-report-zero-injuries/",
+      "date": "2026-10-21",
+      "category": "safety",
+      "found_by": [
+        "lead"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-10-21-tesla-robotaxi-safety-report"
+    },
+    {
+      "title": "Tesla claims zero Robotaxi injuries, but Waymo's rules would count two (Electrek)",
+      "url": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data/",
+      "date": "2026-12-17",
+      "category": "safety",
+      "found_by": [
+        "lead",
+        "free-cities-2"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-12-17-electrek-tesla-robotaxi-recount"
+    },
+    {
+      "title": "Transfer learning predicts odorant removal by activated carbon in river water (Water & Ecology)",
+      "url": "https://www.brightsurf.com/news/LRDY4DO8/distilling-a-thousand-experiments-hierarchical-transfer-learning-masters-odorant-removal-prediction-in-complex-waters.html",
+      "date": "2026-12-30",
+      "category": "food-water",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-12-30-cas-odour-removal-prediction"
+    },
+    {
+      "title": "Metascience Observatory screen of about 8 million papers for random-number data (DataCamp, Greek City Times)",
+      "url": "https://www.datacamp.com/blog/ai-discovers-possible-scientific-fraud",
+      "date": "2026-12-17",
+      "category": "science",
+      "found_by": [
+        "tracker-news-verify"
+      ],
+      "outcome": "on-site",
+      "entry_id": "2026-12-14-blacklight-random-number-papers"
+    },
+    {
+      "title": "MIT ICEBERG 2.0 names unknown molecules from spectra (MIT; phys.org)",
+      "url": "https://computing.mit.edu/news/a-better-way-to-identify-unknown-molecules/",
+      "date": "2026-12-09",
+      "category": "science",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "on-site",
+      "entry_id": "2026-12-09-iceberg-nature-methods"
+    },
+    {
+      "title": "Anonymous Lean proof of Langlands reciprocity for GL(n), checked at MIT (Sutherland's page, SiliconANGLE, ForkLog)",
+      "url": "https://math.mit.edu/~drew/gln/",
+      "date": "2026-12-29",
+      "category": "science",
+      "found_by": [
+        "lead",
+        "tracker-releases",
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "No source establishes AI's part: the uploader's page does not say who or what wrote the proof, Sutherland names no author, and SiliconANGLE says only that AI was 'reportedly' used. As of Dec 30 15:40 UTC, 6 of 8 checks passed and 2 gave no verdict. Reopen if the author or a named mathematician says what the AI did."
+    },
+    {
+      "title": "US robotaxi crash reports rose 32% to 1,375 in 2026 (The Auto Wire via Yahoo; TeslAnt)",
+      "url": "https://autos.yahoo.com/policy-and-environment/articles/robotaxis-racked-1-375-nhtsa-000000732.html",
+      "date": "2026-12-24",
+      "category": "safety",
+      "found_by": [
+        "free-cities-2"
+      ],
+      "outcome": "skipped",
+      "reason": "Raw report counts from growing fleets under changed reporting rules, half with the car stopped and none showing fault: nothing isolates the self-driving system. Yahoo page would not open; TeslAnt opened. The Tesla rates are covered by the Electrek entry."
+    },
+    {
+      "title": "AI could give river water-quality management foresight (Brightsurf)",
+      "url": "https://www.brightsurf.com/news/LPE4OEO8/from-perception-to-cognition-how-ai-could-give-river-water-quality-management-foresight.html",
+      "date": "2026-12-30",
+      "category": "food-water",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Perspective on what AI could do; no result in the listing (not opened)."
+    },
+    {
+      "title": "Large language models face new reliability challenges (Higher Education Press, Newswise)",
+      "url": "https://www.newswise.com/articles/large-language-models-face-new-reliability-challenges",
+      "date": "2026-12-30",
+      "category": "science",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Review of language model development; no result of its own (listing only, not opened)."
+    },
+    {
+      "title": "Why useful chatbots still need to earn customers' trust (Chinese Academy of Sciences, Newswise)",
+      "url": "https://www.newswise.com/articles/why-useful-chatbots-still-need-to-earn-customers-trust",
+      "date": "2026-12-28",
+      "category": "science",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "No category fits: a marketing survey of customers' trust in brand chatbots (listing only, not opened)."
+    },
+    {
+      "title": "NEJM AI makes AI checks a standard part of peer review (The Decoder)",
+      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+      "date": "2026-12-30",
+      "category": "science",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Policy starting in 2027 with nothing measured (digest entry only, not opened)."
+    },
+    {
+      "title": "South Korea issues guidelines on AI agent calls to public call centres (The Decoder, Unite.AI)",
+      "url": "https://www.unite.ai/south-korea-issues-ai-agent-call-guidelines-for-public-agencies/",
+      "date": "2026-12-30",
+      "category": "public-services",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Rules for officials; the only figures are user counts of a calling app (digest entry only, not opened)."
+    },
+    {
+      "title": "Critical flaw in ByteDance's UI-TARS AI agent exploited (Bleeping Computer, SecurityWeek)",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "date": "2026-12-30",
+      "category": "safety",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "An ordinary software flaw in an agent program, not a result of what the AI did (digest entry only, not opened)."
+    },
+    {
+      "title": "Hong Kong plans 'AI vs AI' cyber defence trials (SCMP)",
+      "url": "https://www.scmp.com/business/banking-finance/article/3379776/ai-vs-ai-hong-kong-plans-cyber-defence-trials-financial-security-threats-grow",
+      "date": "2026-12-30",
+      "category": "safety",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Plan for next year; nothing measured (digest entry only, not opened)."
+    },
+    {
+      "title": "Millions turn to AI chatbots for mental health support, but are they safe? (Hindu BusinessLine)",
+      "url": "https://www.thehindubusinessline.com/news/variety/millions-turn-to-ai-chatbots-for-mental-health-support-but-are-they-safe/article71871320.ece",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Feature on safety and privacy concerns; no result of its own in the digest (not opened)."
+    },
+    {
+      "title": "New York City DOT 2026 record: potholes, paving and faster buses (N Global)",
+      "url": "https://nglobenews.com/en/article/new-york-dot-2026-record-237902-potholes-bus-priority-2026-12-30",
+      "date": "2026-12-30",
+      "category": "cities",
+      "found_by": [
+        "cities-deep-infra"
+      ],
+      "outcome": "skipped",
+      "reason": "No AI named in the listing: ordinary street work totals (not opened)."
+    },
+    {
+      "title": "AI science gains and leads in 2026, year-end lists (The Rundown, Archynewsy, Invezz)",
+      "url": "https://www.therundown.ai/news/ai-science-2026-discoveries-lab-testing",
+      "date": "2026-12-30",
+      "category": "science",
+      "found_by": [
+        "tracker-bio",
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Year-end lists of earlier results (search titles only, not opened)."
+    },
+    {
+      "title": "Menlo Ventures 2026 State of AI in Healthcare (HIT Consultant)",
+      "url": "https://hitconsultant.net/2026/12/30/menlo-ventures-2026-state-of-ai-in-healthcare-report",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-bio"
+      ],
+      "outcome": "skipped",
+      "reason": "Market report on spending (search title only, not opened)."
+    },
+    {
+      "title": "AI for crop breeding is promising but not validated in breeding programs (phys.org)",
+      "url": "https://phys.org/news/2026-12-ai-crop-validated.html",
+      "date": "2026-12",
+      "category": "food-water",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Review of others' studies; no result of its own (search title only, not opened)."
+    },
+    {
+      "title": "AI in colorectal cancer screening, diagnosis and treatment; AI in laboratory medicine (EurekAlert 1156423, 1157010)",
+      "url": "https://www.eurekalert.org/news-releases/1156423",
+      "date": "2026-12",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Review articles that re-report others' figures (search titles only, not opened)."
+    },
+    {
+      "title": "AI monitoring may aid environmental policy, but outcome evidence is thin (Bioengineer.org)",
+      "url": "https://bioengineer.org/ai-monitoring-may-aid-environmental-policy-but-outcome-evidence-is-thin/",
+      "date": "2026-12",
+      "category": "climate",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Summary of a review of others' studies (search title only, not opened)."
+    },
+    {
+      "title": "After first 'true AI election', a critical 2027 lies ahead; the AI agent stop test every city contract should require (Route Fifty)",
+      "url": "https://www.route-fifty.com/artificial-intelligence/2026/12/after-first-true-ai-election-critical-2027-lies-ahead-tech/417569/",
+      "date": "2026-12",
+      "category": "public-services",
+      "found_by": [
+        "cities-src",
+        "cities-deep-src"
+      ],
+      "outcome": "skipped",
+      "reason": "Outlook and opinion pieces; no result (search titles only, not opened)."
+    },
+    {
+      "title": "Brisbane fits rubbish trucks with cameras to spot street defects (InDaily, council)",
+      "url": "https://www.indailyqld.com.au/news/just-in/2026/11/25/pothole-lookout-new-brisbane-rubbish-trucks-surveillance-tech",
+      "date": "2026-11-25",
+      "category": "cities",
+      "found_by": [
+        "free-cities-3"
+      ],
+      "outcome": "skipped",
+      "reason": "Launch with nothing measured (search title only, not opened)."
+    },
+    {
+      "title": "AI to take control of Brisbane traffic lights in $15m trial (WhichCar)",
+      "url": "https://www.whichcar.com.au/news/ai-take-control-traffic-lights-15m-trial-brisbane",
+      "date": null,
+      "category": "cities",
+      "found_by": [
+        "free-cities-1"
+      ],
+      "outcome": "skipped",
+      "reason": "Trial launch with nothing measured (search title only, not opened)."
+    },
+    {
+      "title": "Dubai to cut bus journey times using new AI system (Gulf News)",
+      "url": "https://gulfnews.com/uae/dubai-to-boost-public-bus-ridership-cut-journey-times-using-new-artificial-intelligence-system-1.88534772",
+      "date": null,
+      "category": "cities",
+      "found_by": [
+        "free-cities-1"
+      ],
+      "outcome": "skipped",
+      "reason": "Expected results only (search title only, not opened)."
+    },
+    {
+      "title": "AI transforms transit: MTA track detection and parking fines (CT Mirror column, reposted)",
+      "url": "https://news-usa.today/ct-mirror-ai-transforms-transit-with-mta-track-detection-automated-parking-fines/",
+      "date": null,
+      "category": "cities",
+      "found_by": [
+        "free-cities-1"
+      ],
+      "outcome": "skipped",
+      "reason": "Opinion column re-reporting MTA figures already judged (search title only, not opened)."
+    },
+    {
+      "title": "Artificial intelligence and its role and use within state DOTs (Louisiana LTRC); AASHTO AI white paper; emerging transport technologies report",
+      "url": "https://www.ltrc.la.gov/pdf/2026/FR_722.pdf",
+      "date": "2026",
+      "category": "cities",
+      "found_by": [
+        "cities-deep-dot"
+      ],
+      "outcome": "skipped",
+      "reason": "Surveys and overviews of AI use at transport departments (search titles only, not opened)."
+    },
+    {
+      "title": "From chatbots to traffic controllers: evolution of language models in traffic management (Transportation Research Record)",
+      "url": "https://journals.sagepub.com/doi/10.1177/03611981261502441",
+      "date": "2026",
+      "category": "cities",
+      "found_by": [
+        "cities-deep-dot"
+      ],
+      "outcome": "skipped",
+      "reason": "Review article (search title only, not opened)."
+    },
+    {
+      "title": "AI tools, especially chatbots, and disabled people: views of disability studies students (Societies); Cripping AI (arXiv 2605.02080)",
+      "url": "https://doi.org/10.3390/soc16100342",
+      "date": "2026",
+      "category": "accessibility",
+      "found_by": [
+        "access-deep-study",
+        "free-accessibility-3"
+      ],
+      "outcome": "skipped",
+      "reason": "Opinions and conceptual work about AI, not a tool's result (search titles only, not opened)."
+    },
+    {
+      "title": "AI in healthcare for people with disabilities in Saudi Arabia; AI and unemployment of disabled people (PMC12250346, PMC12000049)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12250346/",
+      "date": "2025",
+      "category": "accessibility",
+      "found_by": [
+        "access-deep-study"
+      ],
+      "outcome": "skipped",
+      "reason": "Opinion survey and country-level statistics; no AI tool's result (search titles only, not opened)."
+    },
+    {
+      "title": "Le déploiement de l'intelligence artificielle dans les administrations (Vie publique, in French)",
+      "url": "https://www.vie-publique.fr/rapport/303927-le-deploiement-de-lintelligence-artificielle-dans-les-administrations",
+      "date": "2026-07",
+      "category": "public-services",
+      "found_by": [
+        "fr-gov"
+      ],
+      "outcome": "skipped",
+      "reason": "Notice of the IGF-IGAS-IGA report, whose results are already on the site (search title only, not opened)."
+    },
+    {
+      "title": "Japanese ministry papers on AI in local government (Soumu, Digital Agency, in Japanese)",
+      "url": "https://www.soumu.go.jp/main_content/001103927.pdf",
+      "date": "2026",
+      "category": "public-services",
+      "found_by": [
+        "ja-gov"
+      ],
+      "outcome": "skipped",
+      "reason": "Policy slides, adoption surveys and a call for trial sites (search titles only, not opened)."
+    },
+    {
+      "title": "Vendor guides to AI in Japanese hospitals and business (AI Market, SHIFT AI, in Japanese)",
+      "url": "https://ai-market.jp/industry/ai-medical-personalized/",
+      "date": "2026",
+      "category": "health",
+      "found_by": [
+        "ja-sector"
+      ],
+      "outcome": "skipped",
+      "reason": "Vendor guides that re-report others' cases (search titles only, not opened)."
+    },
+    {
+      "title": "Machine learning-accelerated electrocatalytic microkinetic simulation of CO2 reduction (Brightsurf)",
+      "url": "https://www.brightsurf.com/news/LPE4O2O8/machine-learning-accelerated-electrocatalytic-microkinetic-simulation-of-co2-reduction-reaction.html",
+      "date": "2026-12-30",
+      "category": "science",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "For whom the skill tolls: disability and the unaided baseline in AI deskilling research (arXiv 2612.45664)",
+      "url": "https://arxiv.org/html/2612.45664",
+      "date": "2026-12",
+      "category": "accessibility",
+      "found_by": [
+        "access-deep-study"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Reused images in highly cited Alzheimer's research found with AI (Casey Handmer)",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "date": "2026-12",
+      "category": "science",
+      "found_by": [
+        "followed"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "AI reveals hidden brain injuries linked to behavioural symptoms in young athletes (EurekAlert 1153821)",
+      "url": "https://www.eurekalert.org/news-releases/1153821",
+      "date": null,
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "AI model tested on mushrooms may detect crop stress with far fewer computations (phys.org)",
+      "url": "https://phys.org/news/2026-11-mushrooms-ai-potential-crop-stress.html",
+      "date": "2026-11",
+      "category": "food-water",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Deep learning model predicts which heart-failure patients will worsen within a year (Medical Xpress)",
+      "url": "https://medicalxpress.com/news/2026-03-deep-heart-failure-patients-worsen.html",
+      "date": "2026-03",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Machine learning tool predicts crop water use (phys.org)",
+      "url": "https://phys.org/news/2025-12-machine-growers-tool-crop.html",
+      "date": "2025-12",
+      "category": "food-water",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Bilingual evaluation of two chatbots on bruxism information (BMC Oral Health)",
+      "url": "https://link.springer.com/article/10.1186/s12903-026-08581-3",
+      "date": "2026",
+      "category": "health",
+      "found_by": [
+        "tracker-news-verify"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Quality and empathy of answers from AI and dentists (PMC12691705)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12691705/",
+      "date": "2025",
+      "category": "health",
+      "found_by": [
+        "tracker-news-verify"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Accuracy and completeness of ChatGPT answers in dentistry: pilot study (PMC11352766)",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11352766/",
+      "date": "2024",
+      "category": "health",
+      "found_by": [
+        "tracker-news-verify"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Lightweight maize pest and disease recognition in the field with an improved ShuffleNetV2 (Research Square)",
+      "url": "https://www.researchsquare.com/article/rs-10684919/v1",
+      "date": "2026",
+      "category": "food-water",
+      "found_by": [
+        "tracker-news-verify"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Lightweight deep learning for maize disease classification in complex fields (Springer, 10.1007/s10343-026-01485-w)",
+      "url": "https://link.springer.com/article/10.1007/s10343-026-01485-w",
+      "date": "2026",
+      "category": "food-water",
+      "found_by": [
+        "tracker-news-verify"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "MassFormer: tandem mass spectrum prediction with graph transformers (arXiv 2111.04824)",
+      "url": "https://arxiv.org/pdf/2111.04824",
+      "date": "2021-11",
+      "category": "science",
+      "found_by": [
+        "tracker-news-verify"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "AfriVox-v2: benchmark of speech recognition on real-world African speech (Interspeech 2026)",
+      "url": "https://www.isca-archive.org/interspeech_2026/awobade26_interspeech.pdf",
+      "date": "2026-09",
+      "category": "accessibility",
+      "found_by": [
+        "free-accessibility-2"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Anuvani-LID: spoken language identification for Indian languages (arXiv 2610.20263)",
+      "url": "https://arxiv.org/pdf/2610.20263",
+      "date": "2026-10",
+      "category": "accessibility",
+      "found_by": [
+        "free-accessibility-2"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Probing the gaps in ChatGPT live video chat for people who are blind or have low vision (arXiv 2508.03651)",
+      "url": "https://arxiv.org/pdf/2508.03651",
+      "date": "2025-08",
+      "category": "accessibility",
+      "found_by": [
+        "free-accessibility-3"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Patient-doctor NLP system for less privileged patients (arXiv 2512.06734)",
+      "url": "https://arxiv.org/pdf/2512.06734",
+      "date": "2025-12",
+      "category": "accessibility",
+      "found_by": [
+        "free-accessibility-3"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "ChatGPT helped a man say 'apple' again (Conversational AI Watch)",
+      "url": "https://conversationalaiwatch.substack.com/p/2026-11-01-chatgpt-helped-him-say-apple-again",
+      "date": "2026-11-01",
+      "category": "accessibility",
+      "found_by": [
+        "free-accessibility-3"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "AI glasses use lip movements to improve hearing in noise (Clarity News)",
+      "url": "https://clarity-news.com/ai-glasses-use-visual-cues-to-supercharge-hearing/",
+      "date": null,
+      "category": "accessibility",
+      "found_by": [
+        "free-accessibility-1"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "17-year-old's AI glasses read and describe for visually impaired people, Mumbai (YourStory)",
+      "url": "https://yourstory.com/2026/10/this-17-year-old-from-mumbai-has-developed-ai-glasses-that-read-describe-and-identify-for-the-visually-impaired",
+      "date": "2026-10",
+      "category": "accessibility",
+      "found_by": [
+        "free-accessibility-1"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "AI glasses handed to disabled people in Gandhinagar (Prokerala, Social News XYZ)",
+      "url": "https://www.prokerala.com/news/articles/a1674803.html",
+      "date": "2025-09",
+      "category": "accessibility",
+      "found_by": [
+        "tracker-news-verify"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Super Intelligence speeds up transportation research (National Laboratory of the Rockies)",
+      "url": "https://www.nlr.gov/news/detail/features/2026/super-intelligence-speeds-up-transportation-research-at-national-laboratory-of-the-rockies",
+      "date": "2026",
+      "category": "cities",
+      "found_by": [
+        "cities-deep-dot"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Low-cost pothole mapping from dashcam video in Zambia",
+      "url": "https://aiwiki.equalexperts.ai/entries/towards-low-cost-artificial-intelligence-driven-road-conditi",
+      "date": "2026",
+      "category": "cities",
+      "found_by": [
+        "cities-deep-infra"
+      ],
+      "outcome": "lead"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-23-policeai-transcription-tool-no-time-saved",
+  "date": "2026-12-23",
+  "added": "2027-01-01",
+  "title": "Checking errors wiped out time saved by a police AI transcription tool: PoliceAI",
+  "project": "policeai-transcription-tools",
+  "category": "public-services",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency"
+  ],
+  "maturity": "tested",
+  "significance": "minor",
+  "evidence": "self-reported",
+  "method": "not-stated",
+  "outcome": "setback",
+  "significance_reason": "Reported no net time saved; no figures given",
+  "who": "PoliceAI, the programme that tests AI for the 43 police forces of England and Wales.",
+  "in_short": "An AI tool that turns interviews into written statements did not save police time in testing. Officers had to check its output so carefully that the gain disappeared. The national programme that tests such tools says it has stopped adopting some of them.",
+  "impact": "On press reports of December 23, 2026, which trace back to a Financial Times interview. PoliceAI director Alex Murray said the accuracy checking the software needed wiped out any time saved. One force liked the tool at first, but it did not deliver the expected benefit once checking was counted. No hours were published.",
+  "caveats": "No figures, tool name, force or test method were published, and the reports do not say how widely the tool was used. They do not name the tools that were dropped. The Home Office says a different transcription pilot saved 450,000 hours; the reports opened do not say how that was measured. The Financial Times story was not opened and may be slightly earlier.",
+  "in_detail": "The software drafts statements from victims, witnesses and suspects, and was launched in summer 2025, according to the Daily Mail. The assessment counted the time officers spent verifying output, not only the time saved producing it. Murray said other tools perform very well. PoliceAI has £75 million over three years.",
+  "sources": [
+    {
+      "title": "Home Office AI policing programme faces accuracy problems with transcription software (Daily Mail, via Head Topics)",
+      "url": "https://uk.headtopics.com/news/home-office-ai-policing-programme-faces-accuracy-problems-90995503",
+      "kind": "independent"
+    },
+    {
+      "title": "UK police tried AI to speed up chores, and ended up spending more time proofreading (Digital Trends)",
+      "url": "https://www.digitaltrends.com/computing/policeai-added-more-work-for-uk-police-instead-of-redusing-it/",
+      "kind": "independent"
+    }
+  ]
+}

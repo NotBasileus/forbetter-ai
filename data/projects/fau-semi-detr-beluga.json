@@ -1,0 +1,6 @@
+{
+  "id": "fau-semi-detr-beluga",
+  "name": "Beluga drone image detection (Florida Atlantic University)",
+  "description": "An AI model that finds adult and young beluga whales in drone images, built to learn from only a few labelled photos.",
+  "status": "active"
+}

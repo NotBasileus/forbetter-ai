@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-23-freehand-retrosynthesis-agent",
+  "date": "2026-12-23",
+  "added": "2027-01-01",
+  "title": "Simple AI agent beat one complex molecule planner, but not with a small model: Freehand",
+  "project": "freehand-retrosynthesis",
+  "category": "health",
+  "regions": [
+    "Switzerland"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "significance_reason": "Little clear gain over conventional search; routes not lab-tested",
+  "who": "Alejandro Flores Sepúlveda and Jean-Louis Reymond of the University of Bern, in a preprint.",
+  "in_short": "In computer tests, a general AI model with a few basic chemistry tools planned how to make new drug-like molecules. With two strong models it beat a more complex system at lower cost. With a small model it failed almost every time, and no recipe was tried in a lab.",
+  "impact": "On the arXiv preprint, for 100 new drug-like molecules. With GPT-6.1 Sol and GPT-6.3 Astra, the agent beat the AOT* system by 16 to 29 percentage points on plausible first routes. Its cost was about a quarter of AOT*'s estimated cost. With the smaller GPT-6 Luna, its basic version solved 1% on the first route, against 3% for AOT*. With Astra, that version only tied another system, RetroGraft, at 23%.",
+  "caveats": "A preprint by the agent's own developers. Software judged the routes against known reactions, not chemists or lab work. The best results were 33% of targets on the first route and 54% within ten, from different versions. Conventional search solved 26.0% on the first route, close to the agent's results. RetroGraft cost less to run than the agent.",
+  "in_detail": "Retrosynthesis works backwards from a target molecule to ingredients that can be bought. Freehand gives a language model only Python, the RDKit chemistry library and a stock lookup; a second version adds a reaction predictor. On 100 known compounds, the second version beat RetroGraft by 16 points with Sol and 18 with Astra.",
+  "sources": [
+    {
+      "title": "The bitter lesson in retrosynthesis: minimal agent shells vs. specialized LLM harnesses (arXiv)",
+      "url": "https://arxiv.org/abs/2612.38860",
+      "kind": "primary"
+    }
+  ]
+}

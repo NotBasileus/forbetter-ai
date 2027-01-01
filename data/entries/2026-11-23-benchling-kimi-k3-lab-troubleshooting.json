@@ -1,0 +1,32 @@
+{
+  "id": "2026-11-23-benchling-kimi-k3-lab-troubleshooting",
+  "date": "2026-11-23",
+  "added": "2027-01-01",
+  "title": "Training on real experiments lifted an AI model's lab troubleshooting score: Benchling",
+  "project": "benchling-kimi-k3-lab-training",
+  "category": "science",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "significance_reason": "71.8% against 60.5% for the best general model, on a benchmark",
+  "who": "Benchling with Applied Compute and NVIDIA, using Moonshot's Kimi K3 model.",
+  "in_short": "An open AI model got better at working out what went wrong in lab experiments after extra training on real cases. In a benchmark test it scored above the best general AI model tried. It has not been shown to help scientists at the bench.",
+  "impact": "On Benchling's own report: Kimi K3 rose from 46.9% to 71.8% on BenchBench-Protocol, a test of lab troubleshooting. The best general model tested, Claude Opus 5.5, scored 60.5%. A smaller NVIDIA model rose from 38% to 41.4%, against 39.9% for the best small rival.",
+  "caveats": "Benchling supplied the training data, reports the results and sells this kind of training as a service. The page does not say whether test questions were kept separate from training tasks, or who scored the answers. It describes no test with scientists doing lab work.",
+  "in_detail": "The model was trained further on about 2,000 tasks built from real experiments contributed by scientists, which took two weeks. Answers were graded against rubrics that experts helped write. Benchling says building the training tasks is the main bottleneck.",
+  "sources": [
+    {
+      "title": "A blueprint for specialized intelligence (Benchling)",
+      "url": "https://www.benchling.com/blog/a-blueprint-for-specialized-intelligence",
+      "kind": "primary"
+    }
+  ]
+}

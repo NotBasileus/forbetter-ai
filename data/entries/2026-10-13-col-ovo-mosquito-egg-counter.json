@@ -1,0 +1,33 @@
+{
+  "id": "2026-10-13-col-ovo-mosquito-egg-counter",
+  "date": "2026-10-13",
+  "added": "2027-01-01",
+  "title": "Phone AI counts dengue mosquito eggs in seconds instead of 15 minutes: Col-Ovo",
+  "project": "col-ovo",
+  "category": "health",
+  "regions": [
+    "Colombia"
+  ],
+  "org_types": [
+    "nonprofit",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "moderate",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "significance_reason": "About 15 minutes cut to under 3 seconds, close to human counts",
+  "who": "Fundación Chilloa in Santa Marta, Colombia, with a researcher also at UC Santa Cruz.",
+  "in_short": "In tests on photos from mosquito surveys in Colombia, an AI tool counted the eggs of the mosquito that spreads dengue from a phone picture. Its counts were close to people's, and far quicker. Such counts are part of routine mosquito monitoring.",
+  "impact": "On the Parasites & Vectors paper: time per trap strip fell from about 15 minutes to under 3 seconds. Across 275 strips, its counts tracked human counts closely (Spearman correlation 0.91). The average error was 22.1 eggs per strip.",
+  "caveats": "The authors helped develop the tool. The page reports no trial of field teams using it, and no effect on mosquito control or dengue cases. It does not say how the times were measured. Nor does it say how many eggs a typical strip held, so the size of the error is hard to judge. The paper is an early version that may still change.",
+  "in_detail": "Col-Ovo uses a YOLOv11m object detection model on phone photos of 20.5 cm egg-laying strips, including images compressed by WhatsApp. Agreement with human counts was 0.89 on Lin's concordance. Counts did not differ significantly from those of OviLab, the authors' other counting platform (P = 0.252).",
+  "sources": [
+    {
+      "title": "Col-Ovo: smartphone-based artificial intelligence for rapid counting of Aedes mosquito eggs under field conditions (Parasites & Vectors)",
+      "url": "https://link.springer.com/article/10.1186/s13071-026-07734-1",
+      "kind": "primary"
+    }
+  ]
+}

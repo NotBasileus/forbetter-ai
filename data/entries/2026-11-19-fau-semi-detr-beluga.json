@@ -1,0 +1,38 @@
+{
+  "id": "2026-11-19-fau-semi-detr-beluga",
+  "date": "2026-11-19",
+  "added": "2027-01-01",
+  "title": "AI found beluga calves with far fewer labelled photos but missed many: FAU",
+  "project": "fau-semi-detr-beluga",
+  "category": "nature",
+  "regions": [
+    "Canada"
+  ],
+  "org_types": [
+    "university",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "significance_reason": "20% better than another AI model; no comparison with human counters",
+  "who": "Florida Atlantic University, Fisheries and Oceans Canada and the University of Manitoba.",
+  "in_short": "On past drone photos of Arctic belugas, an AI model learned to spot adults and calves from far fewer hand-labelled pictures than other models. Even at its best it missed about a quarter of calves.",
+  "impact": "On the university's release: with 34 labelled images, the model's detection score was 20% better than the best conventionally trained model. Reaching similar performance took roughly 5 to 10 times less labelling. On The Cool Down's report: with 1,709 labelled images, it still missed 25.3% of calves.",
+  "caveats": "A benchmark study on drone images, with no use in real surveys reported. The comparison is with other AI models, not with people counting. Detection with only 34 labelled images was poor: it found 27.8% of calves, according to The Cool Down. The journal paper may be slightly earlier than the release.",
+  "in_detail": "SEMI-DETR is a semi-supervised detection model that also learns from unlabelled images. The dataset was 7,655 drone images. Mean average precision with 34 labelled images was 19.2, and the lead was 6.6 percentage points at 5% labelling. The Cool Down reports that with 342 labelled images it found 62.7% of calves, against 30.2% for YOLO11.",
+  "sources": [
+    {
+      "title": "AI helps FAU researchers track beluga whales using aerial drone images (Florida Atlantic University)",
+      "url": "https://www.fau.edu/news/2026/aimonitoringbelugawhales/index.php",
+      "kind": "primary"
+    },
+    {
+      "title": "Canada's tiny beluga calves pose a big counting challenge (The Cool Down)",
+      "url": "https://www.thecooldown.com/green-tech/ai-detects-beluga-calves-canadian-arctic/",
+      "kind": "independent"
+    }
+  ]
+}

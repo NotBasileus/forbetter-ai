@@ -1,0 +1,33 @@
+{
+  "id": "2026-09-30-aibusiness-government-chatbot-test",
+  "date": "2026-09-30",
+  "added": "2027-01-01",
+  "title": "Government chatbots scored from 6 to 100 on a ten-question test: AIBusiness.vc",
+  "project": "aibusiness-government-chatbot-test",
+  "category": "public-services",
+  "regions": [
+    "United States",
+    "United Kingdom"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "significance_reason": "Scores varied widely; no comparison with other help channels",
+  "who": "Sergei Ponomarev of the consultancy AIBusiness.vc.",
+  "in_short": "A consultant asked chatbots on US driver licensing and UK council websites ten questions each. Some matched their agency's own web pages every time, while others answered almost nothing correctly. Most of the US chatbots gave at least one wrong or risky answer.",
+  "impact": "On AIBusiness.vc's own report: 12 US driver licensing chatbots scored from 6 to 100 out of 100. Twelve ranked UK council chatbots scored from 10 to 100. Five chatbots scored 100: Massachusetts, Croydon, Derby, Argyll and Bute, and West Dunbartonshire. Eight of the 12 US chatbots made at least one substantive error or risk, by the report's count.",
+  "caveats": "Each chatbot had one conversation on one day, and the author graded the answers. His firm sells this kind of test. The US and UK questions differed, so scores are not comparable between countries. Chatbots were chosen by availability, not at random. The page is inconsistent on how many UK chatbots made errors. Agencies may have changed them since.",
+  "in_detail": "Within each country, every chatbot got the same ten questions in the same order, scored 2, 1 or 0 against the agency's published pages. US tests ran on September 24 and UK tests on September 29, 2026. Seventeen UK chatbots were tested and 12 ranked. Points were lost for wrong facts as well as word limits, repeated non-answers and login demands.",
+  "sources": [
+    {
+      "title": "29 government chatbots, two countries, one yardstick: what two AI test purchases found (AIBusiness.vc)",
+      "url": "https://aibusiness.vc/government/ai-test-purchase-29-government-chatbots-us-uk-2026",
+      "kind": "primary"
+    }
+  ]
+}

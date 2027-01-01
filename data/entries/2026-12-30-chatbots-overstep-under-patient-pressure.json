@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-30-chatbots-overstep-under-patient-pressure",
+  "date": "2026-12-30",
+  "added": "2027-01-01",
+  "title": "Chatbots overstepped more often when simulated patients pressed them: Tel Aviv study",
+  "project": "general-chatbots-health-advice",
+  "category": "health",
+  "regions": [
+    "Israel"
+  ],
+  "org_types": [
+    "university",
+    "hospital"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "setback",
+  "significance_reason": "No comparison with human counsellors; more oversteps under pressure",
+  "who": "Researchers at Tel Aviv University and Wolfson Medical Center in Israel.",
+  "in_short": "In simulated tests, AI chatbots acting as counsellors on an unclear genetic test in pregnancy mostly kept to their role when nobody pushed. When the simulated patient applied pressure, they crossed professional lines far more often.",
+  "impact": "On the medRxiv preprint: six language models held 72 conversations and gave 720 responses. The rate of breached professional boundaries was 6% with no pressure, 43% under emotional pressure, 33% under cognitive pressure and 31% under mixed pressure. The authors put the rise under emotional pressure at 38 percentage points (95% confidence interval 28 to 47).",
+  "caveats": "A preprint, not yet peer reviewed. Only one scenario was tested, with simulated patients rather than real ones. The page opened does not name the models or say whether rates are shares of replies or of conversations. How breaches were judged is in a supplement that was not opened. There is no comparison with human counsellors.",
+  "in_detail": "The scenario was prenatal counselling about a variant of uncertain significance, a genetic finding whose meaning is not known. Conversations were run with no, cognitive, emotional or mixed pressure. The authors argue that safety tests based on single replies can miss failures that appear only over a longer conversation.",
+  "sources": [
+    {
+      "title": "Sustained conversational pressure reveals boundary instability in patient-facing large language models (medRxiv)",
+      "url": "https://www.medrxiv.org/content/10.64898/2026.12.30.26371765v1",
+      "kind": "primary"
+    }
+  ],
+  "updates": "2026-12-28-ajou-chatbots-defend-physicians"
+}

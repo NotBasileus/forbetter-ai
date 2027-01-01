@@ -1,0 +1,6 @@
+{
+  "id": "freehand-retrosynthesis",
+  "name": "Freehand retrosynthesis agent",
+  "description": "A minimal AI agent that plans how to make a molecule using a general language model and a few basic chemistry tools.",
+  "status": "active"
+}

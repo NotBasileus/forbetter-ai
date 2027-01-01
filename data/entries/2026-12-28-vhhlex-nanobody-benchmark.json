@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-28-vhhlex-nanobody-benchmark",
+  "date": "2026-12-28",
+  "added": "2027-01-01",
+  "title": "AI models for small antibodies beat 14 public models in benchmark tests: VHHlex",
+  "project": "vhhlex",
+  "category": "health",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "significance_reason": "Ranked above 14 public models; size of the gaps not given",
+  "who": "The University of Hong Kong, AbIntelli Bio and Tsinghua University.",
+  "in_short": "Researchers trained AI models on nanobodies, small antibodies used in some drugs. In benchmark tests the models ranked above every public model compared. No new drug molecule was made or tested.",
+  "impact": "On the arXiv preprint: three VHHlex models outperformed 14 public models across a 20-task benchmark the team built. A version that looks up similar sequences ranked first of 18 models. On 2,445 designs from an earlier lab study, the largest model beat its general-purpose starting point on 14 of 17 targets.",
+  "caveats": "The developers built both the models and the benchmark, and the preprint is not peer reviewed. The part read does not give the size of the lead. Some of the training data is private. No new design was tested in the lab.",
+  "in_detail": "VHHlex is a family of protein language models at 300 million, 600 million and 6 billion parameters, trained on about 138 million antibody sequences. Training on this specialised data improved 50 of 60 matched comparisons between model and task. Only six tasks improved steadily with model size.",
+  "sources": [
+    {
+      "title": "Sequence-native foundation models for single-domain antibody representation and design (arXiv)",
+      "url": "https://arxiv.org/html/2612.44950",
+      "kind": "primary"
+    }
+  ]
+}

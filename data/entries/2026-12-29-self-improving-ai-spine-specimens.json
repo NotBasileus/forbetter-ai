@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-29-self-improving-ai-spine-specimens",
+  "date": "2026-12-29",
+  "added": "2027-01-01",
+  "title": "AI did needle spine procedures on its own on human specimens in a lab test: Inigo team",
+  "project": "self-improving-ai-spine-interventions",
+  "category": "health",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "significance_reason": "91% success in 23 attempts, with no surgeon comparison",
+  "who": "Blanca Inigo, Mathias Unberath and five co-authors; four of the seven list Johns Hopkins University on an earlier paper.",
+  "in_short": "In lab tests on human tissue specimens, not patients, an AI system carried out three kinds of needle procedure on the spine without human control. It had practised only in simulation, without being shown how by experts.",
+  "impact": "On the authors' abstract, read on the ArcXiv copy because the arXiv page would not open. The system succeeded in 91% of 23 attempts across three needle-based spine procedures. All were done on human specimens outside the body.",
+  "caveats": "A preprint by the system's own developers, with only 23 attempts. Nothing was tested on living patients. The abstract does not define success, describe the failures or compare the system with surgeons. Only the abstract was read. It names no institution, so the link to Johns Hopkins comes from an earlier paper.",
+  "in_detail": "Agentic AI built a strategy from public sources and tried it in physics-based simulation. It then revised its strategy and tools from records of its own attempts. It moved to real specimens with no further adaptation. The authors say it used no expert demonstrations and no real-world training data.",
+  "sources": [
+    {
+      "title": "Self-improving AI successfully performs spine interventions (arXiv 2612.46970, abstract on ArcXiv)",
+      "url": "https://arcxiv.org/abs/2612.46970",
+      "kind": "primary"
+    }
+  ]
+}

@@ -1,0 +1,1318 @@
+{
+ "date": "2027-01-01",
+ "model": "claude-opus-5-6 as configured (collector plus one second reader; this session capped web calls, searches and page opens together, at 100, and 99 were used: 46 searches and 53 page opens, 10 of them by the second reader)",
+ "helper_effort": "medium",
+ "searches": [
+  {
+   "id": "tracker-releases",
+   "query": "AI release tracker daily AI releases archive December 2026 January 2027 ai-tldr.dev (the nocode.mba December archive would not open; no other dated archive page came back)",
+   "results": 16,
+   "known": 0
+  },
+  {
+   "id": "tracker-bio",
+   "query": "daily AI in biology AI drug discovery news tracker December 31 2026 (extended) (then opened the Daily Briefing of Dec 31 and Biofrontier Daily's AI in biology page, items to Dec 31)",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news",
+   "query": "artificial intelligence news December 31 2026 OR January 1 2027 study patients OR farmers OR wildlife OR residents OR students results (extended) (then opened the AI Universe Journal issue of Dec 31, three of its four parts)",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news",
+   "query": "machine learning study news release December 31 2026 researchers report accuracy (extended) (allowed_domains eurekalert.org, medicalxpress.com, phys.org, techxplore.com, news-medical.net, newswise.com, bioengineer.org, brightsurf.com)",
+   "results": 10,
+   "known": 1
+  },
+  {
+   "id": "tracker-news",
+   "query": "\"December 31, 2026\" AI system results hospital OR city OR farmers OR rangers OR court OR school OR police percent (extended) (then opened the Institute for AI in Government brief, week of Dec 28)",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "eval-users",
+   "query": "study with users OR participants evaluates AI tool already in use results January 2027",
+   "results": 10,
+   "known": 2
+  },
+  {
+   "id": "nature-words",
+   "query": "AI camera traps OR acoustic monitoring OR poaching detections results January 2027",
+   "results": 10,
+   "known": 4
+  },
+  {
+   "id": "nature-src",
+   "query": "AI wildlife OR forest results January 2027 (allowed_domains mongabay.com, conservationevidence.com, globalfishingwatch.org, wcs.org, worldwildlife.org)",
+   "results": 10,
+   "known": 3
+  },
+  {
+   "id": "open-nature-1",
+   "query": "AI helps protect animals OR forests OR oceans January 2027",
+   "results": 10,
+   "known": 5
+  },
+  {
+   "id": "open-nature-2",
+   "query": "rangers OR conservationists using AI January 2027",
+   "results": 14,
+   "known": 4
+  },
+  {
+   "id": "nature-deep-alerts",
+   "query": "machine learning deforestation OR illegal fishing alerts enforcement results 2027 (extended)",
+   "results": 10,
+   "known": 5
+  },
+  {
+   "id": "nature-deep-study",
+   "query": "AI wildlife monitoring study accuracy ecology journal December 2027 (extended)",
+   "results": 9,
+   "known": 1
+  },
+  {
+   "id": "nature-deep-src",
+   "query": "AI results December January 2027 (extended) (allowed_domains mongabay.com, conservationevidence.com, globalfishingwatch.org, wcs.org, worldwildlife.org)",
+   "results": 10,
+   "known": 1
+  },
+  {
+   "id": "gov-words",
+   "query": "government AI processing time OR backlog reduced results January 2027",
+   "results": 18,
+   "known": 6
+  },
+  {
+   "id": "aid-words",
+   "query": "humanitarian AI pilot results evaluation January 2027",
+   "results": 10,
+   "known": 6
+  },
+  {
+   "id": "gov-src",
+   "query": "AI pilot results January 2027 (allowed_domains govtech.com, route-fifty.com, apolitical.co, reliefweb.int, devex.com, thenewhumanitarian.org)",
+   "results": 10,
+   "known": 3
+  },
+  {
+   "id": "open-public-services-1",
+   "query": "AI helped residents get benefits OR services faster January 2027",
+   "results": 17,
+   "known": 5
+  },
+  {
+   "id": "open-public-services-2",
+   "query": "court OR agency OR caseworkers using AI backlog OR wait January 2027",
+   "results": 18,
+   "known": 3
+  },
+  {
+   "id": "gov-deep-audit",
+   "query": "audit office report artificial intelligence government results 2027 (extended)",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "gov-deep-services",
+   "query": "AI legal aid OR benefits OR caseworkers evaluation 2027 (extended)",
+   "results": 9,
+   "known": 1
+  },
+  {
+   "id": "public-services-deep-src",
+   "query": "AI results December January 2027 (extended) (allowed_domains govtech.com, route-fifty.com, apolitical.co, reliefweb.int, devex.com, thenewhumanitarian.org)",
+   "results": 10,
+   "known": 2
+  },
+  {
+   "id": "de-gov",
+   "query": "künstliche Intelligenz Pilotprojekt Ergebnisse Stadt OR Behörde reduziert 2027",
+   "results": 17,
+   "known": 8
+  },
+  {
+   "id": "de-sector",
+   "query": "KI Studie Ergebnisse Klinik OR Landwirtschaft OR Wasserversorgung 2027",
+   "results": 10,
+   "known": 1
+  },
+  {
+   "id": "id-gov",
+   "query": "kecerdasan buatan uji coba hasil menurunkan pemerintah daerah 2027",
+   "results": 10,
+   "known": 5
+  },
+  {
+   "id": "id-sector",
+   "query": "kecerdasan buatan petani OR rumah sakit hasil 2027",
+   "results": 10,
+   "known": 2
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "large language model assisted preoperative communication prostate cancer phase II randomized trial npj Digital Medicine December 2026; AI-assisted chest X-ray triage pilot primary care JMIR AI 2026 (extended) (allowed_domains nature.com, ai.jmir.org, pubmed.ncbi.nlm.nih.gov, medinform.jmir.org)",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "Promera-2 nanobody design bioRxiv; ProtGPT2 RuBisCO generated sequences bioRxiv; VHHlex single-domain antibody; general-purpose LLMs circular permutation protein arXiv December 2026 (extended) (allowed_domains biorxiv.org, arxiv.org, biofrontierdaily.com)",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "PoliceAI transcription tool blocked forces checking took longer than it saved Home Office 450,000 hours December 2026 (extended)",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "AI-assisted rare disease diagnosis improves accuracy 21.4 percentage points Health Chosun December 30 2026 (extended)",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "Oxford researchers AI tool heart attack risk December 30 2026 (extended)",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "Col-Ovo smartphone AI counting Aedes mosquito eggs field; optical neural network Braille tactile; multimodal machine learning heat stress monitoring; LLM multi-agent operating room scheduling; Tamil palm-leaf manuscripts restoration, December 2026 (extended) (allowed_domains nature.com, parasitesandvectors.biomedcentral.com, link.springer.com)",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "bitter lesson retrosynthesis minimal agent; LLM agents read DNA protein model weights; self-improving AI spine interventions; GPT-6 protein biology foundation model; autonomous catalyst discovery experimental knowledge transfer, December 2026 (extended) (allowed_domains biorxiv.org, arxiv.org, chemrxiv.org, medrxiv.org)",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "December 2026 machine learning water main break prediction Risk Analysis; low temperature warning greenhouse tomatoes cucumbers; point-of-care biomarkers AI mild traumatic brain injury; pediatric intensive care acute brain dysfunction; large language models caregiver information intellectual disability (extended) (allowed_domains pubmed.ncbi.nlm.nih.gov, journals.plos.org, medinform.jmir.org, emj.bmj.com, onlinelibrary.wiley.com, formative.jmir.org)",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "boundary instability patient-facing large language models sustained conversational pressure medRxiv December 2026 (extended)",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "\"Large language model–assisted preoperative communication reduces patient anxiety and physician workload in prostate cancer\" randomized phase II trial (extended)",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "AI language models learning to drive real cars test; Kimi life science plugin BenchBench-Protocol Benchling open weights; glaciers collapse AI disaster warnings Himalayas, December 30 2026 (extended) (allowed_domains axios.com, restofworld.org, kimi.com, moonshot.ai, benchling.com, biofrontierdaily.com, huggingface.co)",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "\"AI-Assisted Chest X-Ray Triage Workflow in Primary Care\" real-world pilot implementation evaluation preprint abstract turnaround time (extended)",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "Promera-2 open-source antibody design model nanobody binders 15 of 17 targets few-shot generative model release (extended)",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "Hitachi Kyoto University AI platform lead-free perovskites; Dalian Port AI-powered near-zero-carbon container terminal; AI audits scientific papers honest errors or fraud; AI good for mental health or worse study, December 30 2026 (extended) (allowed_domains pv-magazine.com, pv-magazine-india.com, chinadaily.com.cn, science.org, medicalxpress.com, hitachi.com, kyoto-u.ac.jp, psypost.org)",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "self-improving AI autonomously performs spine interventions arXiv December 2026; door detection for visually impaired people YOLO versus RT-DETR IJLTEMAS 2026 (extended)",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "free-nature-1",
+   "query": "AI news story this week tigers OR whales OR elephants OR birds OR turtles AI system detected OR counted OR saved rangers fishermen late December 2026 (extended)",
+   "results": 9,
+   "known": 2
+  },
+  {
+   "id": "free-nature-1",
+   "query": "SEMI-DETR beluga calves drone imagery Florida Atlantic University Fisheries and Oceans Canada Frontiers in Marine Science semi-supervised detection (extended)",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "free-nature-2",
+   "query": "drone OR camera OR underwater microphone AI found species OR poachers OR illegal logging, scientists say, news December 29 OR 30 OR 31 2026 (extended)",
+   "results": 9,
+   "known": 1
+  },
+  {
+   "id": "free-public-services-1",
+   "query": "council OR welfare office OR immigration OR tax office AI chatbot people wrong answers OR faster decisions figures December 28 OR 29 OR 30 OR 31 2026 (extended)",
+   "results": 9,
+   "known": 0
+  },
+  {
+   "id": "free-public-services-2",
+   "query": "refugees OR asylum OR pensioners OR disaster victims OR tenants helped by AI assistant results year-end 2026 government OR aid agency says applications processed (extended)",
+   "results": 10,
+   "known": 0
+  },
+  {
+   "id": "tracker-news-verify",
+   "query": "Blanca Inigo Mathias Unberath Axel Krieger autonomous spine interventions agentic AI university laboratory",
+   "results": 10,
+   "known": 0
+  }
+ ],
+ "items": [
+  {
+   "title": "PoliceAI: checking wiped out time saved by AI transcription tool (Daily Mail via Head Topics; Digital Trends)",
+   "url": "https://uk.headtopics.com/news/home-office-ai-policing-programme-faces-accuracy-problems-90995503",
+   "date": "2026-12-23",
+   "category": "public-services",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-23-policeai-transcription-tool-no-time-saved"
+  },
+  {
+   "title": "Sustained conversational pressure and patient-facing LLMs (medRxiv)",
+   "url": "https://www.medrxiv.org/content/10.64898/2026.12.30.26371765v1",
+   "date": "2026-12-30",
+   "category": "health",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-30-chatbots-overstep-under-patient-pressure"
+  },
+  {
+   "title": "Three-day-ahead cold warning for open-field tomato and cucumber (PLOS ONE)",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0364933",
+   "date": "2026-12-29",
+   "category": "food-water",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-29-mudanjiang-crop-cold-warning"
+  },
+  {
+   "title": "Self-improving AI successfully performs spine interventions (arXiv)",
+   "url": "https://arcxiv.org/abs/2612.46970",
+   "date": "2026-12-29",
+   "category": "health",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-29-self-improving-ai-spine-specimens"
+  },
+  {
+   "title": "VHHlex: sequence-native foundation models for single-domain antibodies (arXiv)",
+   "url": "https://arxiv.org/html/2612.44950",
+   "date": "2026-12-28",
+   "category": "health",
+   "found_by": [
+    "tracker-bio",
+    "tracker-news-verify"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-28-vhhlex-nanobody-benchmark"
+  },
+  {
+   "title": "The bitter lesson in retrosynthesis: Freehand (arXiv)",
+   "url": "https://arxiv.org/abs/2612.38860",
+   "date": "2026-12-23",
+   "category": "health",
+   "found_by": [
+    "tracker-bio",
+    "tracker-news-verify"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-12-23-freehand-retrosynthesis-agent"
+  },
+  {
+   "title": "A blueprint for specialized intelligence: Kimi K3 trained on lab tasks (Benchling)",
+   "url": "https://www.benchling.com/blog/a-blueprint-for-specialized-intelligence",
+   "date": "2026-11-23",
+   "category": "science",
+   "found_by": [
+    "tracker-bio",
+    "tracker-news-verify"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-11-23-benchling-kimi-k3-lab-troubleshooting"
+  },
+  {
+   "title": "SEMI-DETR detects beluga calves in drone images (FAU; The Cool Down)",
+   "url": "https://www.fau.edu/news/2026/aimonitoringbelugawhales/index.php",
+   "date": "2026-11-19",
+   "category": "nature",
+   "found_by": [
+    "free-nature-1"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-11-19-fau-semi-detr-beluga"
+  },
+  {
+   "title": "Col-Ovo counts Aedes mosquito eggs (Parasites & Vectors)",
+   "url": "https://link.springer.com/article/10.1186/s13071-026-07734-1",
+   "date": "2026-10-13",
+   "category": "health",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-10-13-col-ovo-mosquito-egg-counter"
+  },
+  {
+   "title": "29 government chatbots, two countries, one yardstick (AIBusiness.vc)",
+   "url": "https://aibusiness.vc/government/ai-test-purchase-29-government-chatbots-us-uk-2026",
+   "date": "2026-09-30",
+   "category": "public-services",
+   "found_by": [
+    "free-public-services-1"
+   ],
+   "outcome": "entry",
+   "entry_id": "2026-09-30-aibusiness-government-chatbot-test"
+  },
+  {
+   "title": "RaDaR lifts rare-disease diagnosis 21.4 points (Health Chosun)",
+   "url": "https://health.chosun.com/english/site/data/html_dir/2026/12/30/2026123001506.html",
+   "date": "2026-06-23",
+   "category": "health",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-06-23-radar-rare-disease-trial"
+  },
+  {
+   "title": "Oxford AI tool measures heart inflammation from plain CT (Euronews)",
+   "url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk",
+   "date": "2026-11-11",
+   "category": "health",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-11-11-oxford-noncontrast-ct-inflammation"
+  },
+  {
+   "title": "Multimodal AI uses 200 brain regions to predict depression (News-Medical)",
+   "url": "https://www.news-medical.net/news/20261230/Multimodal-AI-uses-200-brain-regions-to-predict-depression.aspx",
+   "date": "2026-10-07",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-10-07-korea-university-rcscl-depression"
+  },
+  {
+   "title": "Chatbots abandon safe medical advice after pushback (Science; Biofrontier Daily)",
+   "url": "https://biofrontierdaily.com/story/science-llm-chatbots-abandon-safe-medical-advice-patient-pushback-ai.html",
+   "date": "2026-12-24",
+   "category": "health",
+   "found_by": [
+    "tracker-bio"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-12-24-chatbots-drop-safe-advice-under-pushback"
+  },
+  {
+   "title": "AI predicts how molecules break apart to identify unknown compounds (phys.org)",
+   "url": "https://phys.org/news/2026-12-ai-molecules-unknown-compounds.html",
+   "date": "2026-12-09",
+   "category": "science",
+   "found_by": [
+    "tracker-news",
+    "tracker-bio"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-12-09-iceberg-nature-methods"
+  },
+  {
+   "title": "AI reading trial protocols called 93% of phase 3 outcomes (Brightsurf)",
+   "url": "https://www.brightsurf.com/news/80E0KD38/an-ai-that-reads-a-trials-protocol-and-prior-evidence-called-93-of-phase-3-outcomes-correctly.html",
+   "date": "2026-12-07",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "on-site",
+   "entry_id": "2026-12-07-phase3-trial-outcome-forecast"
+  },
+  {
+   "title": "AI listening network for Pantanal wildlife (Mongabay)",
+   "url": "https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife/",
+   "date": "2026-12-29",
+   "category": "nature",
+   "found_by": [
+    "nature-src",
+    "nature-deep-src"
+   ],
+   "outcome": "skipped",
+   "reason": "Opened: network still being installed; no recordings, detections or accuracy reported"
+  },
+  {
+   "title": "When glaciers collapse, can AI improve disaster warnings? (Rest of World)",
+   "url": "https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/",
+   "date": "2026-12-30",
+   "category": "weather",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "skipped",
+   "reason": "Opened: opinion essay; no measured result for any AI glacier or flood warning"
+  },
+  {
+   "title": "Frontier AI models drive real cars on a closed course (Axios, DrivingBench)",
+   "url": "https://www.axios.com/2026/12/30/ai-language-models-drive-car-test",
+   "date": "2026-12-30",
+   "category": "cities",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "skipped",
+   "reason": "Opened: general-purpose models, and the source describes no benefit in any category; 26 to 49 minutes against about 3 for a person"
+  },
+  {
+   "title": "Kimi life-science plugin and open weights (Moonshot AI, via Biofrontier Daily)",
+   "url": "https://biofrontierdaily.com/story/moonshot-kimi-life-science-plugin-open-weights-ai-put-toolkit-inside.html",
+   "date": "2026-12-31",
+   "category": "science",
+   "found_by": [
+    "tracker-bio"
+   ],
+   "outcome": "skipped",
+   "reason": "Release whose only figures are Benchling's November 23 result, added tonight as its own entry"
+  },
+  {
+   "title": "AI agents infer hidden details from the weights of DNA and protein models (arXiv)",
+   "url": "https://arxiv.org/abs/2612.39780",
+   "date": "2026-12-28",
+   "category": "science",
+   "found_by": [
+    "tracker-bio",
+    "tracker-news-verify"
+   ],
+   "outcome": "skipped",
+   "reason": "Study of AI models' own weights; no benefit in any category"
+  },
+  {
+   "title": "EU data watchdog's exit report on the Commission's job matching tool (PPC Land, via policy brief)",
+   "url": "https://ppc.land/recruiters-can-ignore-this-eu-hiring-ai-it-still-decides-watchdog-says/",
+   "date": "2026-12-22",
+   "category": "public-services",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "Legal finding on a tool; no measured result"
+  },
+  {
+   "title": "Lincolnshire County Council road-damage AI trial (via policy brief)",
+   "url": "https://instituteaigov.substack.com/p/ai-in-government-policy-brief-wc-633",
+   "date": null,
+   "category": "cities",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "No accuracy or cost figure published, per the brief; no dated source shown"
+  },
+  {
+   "title": "Fewer than half of studies report diagnostic AI's clinical-use details (Bioengineer.org)",
+   "url": "https://bioengineer.org/fewer-than-half-of-studies-report-diagnostic-ais-clinical-use-details/",
+   "date": null,
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "Review of how studies are reported, not a result of an AI tool"
+  },
+  {
+   "title": "NSW audit: all 10 agencies use AI, half have a policy (AI Geek)",
+   "url": "https://aigeek.au/news/nsw-ai-governance-audit-2026/",
+   "date": "2026",
+   "category": "public-services",
+   "found_by": [
+    "gov-deep-audit"
+   ],
+   "outcome": "skipped",
+   "reason": "Audit of AI policies and governance; no result of an AI tool"
+  },
+  {
+   "title": "Cyprus Audit Office to use AI to speed up investigations (Cyprus Mail)",
+   "url": "https://cyprus-mail.com/2026/10/30/audit-office-to-use-ai-to-speed-up-investigations-and-identify-red-flags",
+   "date": "2026-10-30",
+   "category": "public-services",
+   "found_by": [
+    "gov-deep-audit"
+   ],
+   "outcome": "skipped",
+   "reason": "Plan announced, nothing measured"
+  },
+  {
+   "title": "Vineyard datasets for robotic pruning (Scientific Data)",
+   "url": "https://doi.org/10.1038/s41597-026-08347-0",
+   "date": "2026-12-30",
+   "category": "food-water",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "Dataset release; no result"
+  },
+  {
+   "title": "AI-powered cameras to manage New Year's Eve crowds in Bengaluru (The Hindu)",
+   "url": "https://www.thehindu.com/news/national/karnataka/ai-powered-cameras-to-help-police-manage-crowds-during-new-years-eve-celebrations-in-bengaluru/article71871891.ece",
+   "date": "2026-12-30",
+   "category": "safety",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "skipped",
+   "reason": "Plan announced, nothing measured"
+  },
+  {
+   "title": "LLM-assisted preoperative communication in prostate cancer: randomized phase II trial (npj Digital Medicine)",
+   "url": "https://www.nature.com/articles/s41746-026-03309-7",
+   "date": "2026-12-30",
+   "category": "health",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI-assisted chest X-ray triage in primary care: real-world pilot (JMIR AI)",
+   "url": "https://ai.jmir.org/2026/1/e106556",
+   "date": "2026-12-30",
+   "category": "health",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Promera-2: open-source nanobody design with binders for 15 of 17 targets (bioRxiv)",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776524v1",
+   "date": "2026-12-28",
+   "category": "health",
+   "found_by": [
+    "tracker-bio",
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Parsimonious models of acute brain dysfunction in the pediatric ICU (JMIR Medical Informatics)",
+   "url": "https://medinform.jmir.org/2026/1/e94523",
+   "date": "2026-12-30",
+   "category": "health",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Machine learning for water-main break prediction at a municipal utility (Risk Analysis)",
+   "url": "https://onlinelibrary.wiley.com/doi/10.1111/risa.70459",
+   "date": "2026-12-29",
+   "category": "food-water",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Fine-tuned ProtGPT2 made RuBisCO enzymes with near-natural activity: 3 of 5 designs worked (bioRxiv)",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776181v1",
+   "date": "2026-12-28",
+   "category": "science",
+   "found_by": [
+    "tracker-bio",
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "General-purpose LLMs outperform protein models in designing circular permutation (arXiv)",
+   "url": "https://arxiv.org/abs/2612.48402",
+   "date": "2026-12-30",
+   "category": "science",
+   "found_by": [
+    "tracker-bio",
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Hitachi and Kyoto University AI platform for lead-free perovskites (pv magazine)",
+   "url": "http://www.pv-magazine.com/2026/12/29/hitachi-kyoto-university-build-ai-platform-for-lead-free-perovskites/",
+   "date": "2026-12-29",
+   "category": "energy",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI audits of scientific papers raise questions: honest errors or fraud? (Science news)",
+   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "date": "2026-12-30",
+   "category": "science",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "GPT-6 as a universal foundation model for protein biology (bioRxiv)",
+   "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775594v1",
+   "date": "2026-12-30",
+   "category": "science",
+   "found_by": [
+    "tracker-news",
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Multimodal machine learning for heat-stress health monitoring (Communications Medicine)",
+   "url": "https://doi.org/10.1038/s43856-026-02020-8",
+   "date": "2026-12-30",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "LLM multi-agent system for operating room scheduling (npj Digital Medicine)",
+   "url": "https://doi.org/10.1038/s41746-026-03319-5",
+   "date": "2026-12-30",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Optical neural network for Braille interaction (Nature Communications)",
+   "url": "https://doi.org/10.1038/s41467-026-80330-0",
+   "date": "2026-12-30",
+   "category": "accessibility",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Text restoration in Tamil palm-leaf manuscripts (npj Heritage Science)",
+   "url": "https://doi.org/10.1038/s40494-026-03088-0",
+   "date": "2026-12-30",
+   "category": "science",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Point-of-care biomarkers and AI for mild brain injury in UK emergency departments (Emergency Medicine Journal)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43254580/",
+   "date": "2026-12-29",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Quality of LLM answers on fecal incontinence (Techniques in Coloproctology)",
+   "url": "https://doi.org/10.1007/s10151-026-03451-0",
+   "date": "2026-12-30",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Comparing LLMs as information sources for caregivers on intellectual disability (JIDR)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43255080/",
+   "date": "2026-12-29",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Smartphone AI to identify medically important flies in Awka, Nigeria (bioRxiv)",
+   "url": "https://doi.org/10.64898/2026.12.08.772305",
+   "date": "2026-12-30",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Machine learning music intervention for older adults at risk of Alzheimer's (JMIR Formative Research)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43258059/",
+   "date": "2026-12-30",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Kidney disease risk model for older adults with high blood pressure (Food Science & Nutrition)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43256029/",
+   "date": "2026-12-29",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Speech emotion recognition for depression assessment (ACM TOMM)",
+   "url": "https://doi.org/10.1145/3875015",
+   "date": "2026-12-30",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Pesticide management with reinforcement learning (Engineering Applications of AI)",
+   "url": "https://doi.org/10.1016/j.engappai.2026.117042",
+   "date": "2026-12-30",
+   "category": "food-water",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "OneGenome-Rice foundation model (Molecular Plant)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43254957/",
+   "date": "2026-12-29",
+   "category": "food-water",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Land subsidence prediction with graph neural networks and InSAR (Water Research)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43253784/",
+   "date": "2026-12-23",
+   "category": "food-water",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Dalian Port AI-powered container terminal (China Daily)",
+   "url": "https://www.chinadaily.com.cn/a/202612/30/WS6b34a623e4b03ebf851a5388.html",
+   "date": "2026-12-30",
+   "category": "cities",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI and mental health: good or worse? (Medical Xpress)",
+   "url": "https://medicalxpress.com/news/2026-12-ai-good-mental-health-worse.html",
+   "date": "2026-12-30",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Human-AI autonomous synthesis with pulsed laser deposition (ACS Applied Materials & Interfaces)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43257921/",
+   "date": "2026-12-30",
+   "category": "science",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Autonomous catalyst discovery by experimental knowledge transfer (ChemRxiv)",
+   "url": "https://doi.org/10.26434/chemrxiv.15015225/v1",
+   "date": "2026-12-30",
+   "category": "science",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "LLM-driven inverse design of acoustic insulators (npj Computational Materials)",
+   "url": "https://doi.org/10.1038/s41524-026-02349-7",
+   "date": "2026-12-30",
+   "category": "science",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Autonomous high-energy physics analysis by AI agents (ICHEP proceedings)",
+   "url": "https://doi.org/10.22323/1.544.0063",
+   "date": "2026-12-28",
+   "category": "science",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI-assisted improvement of Aspergillus beta-galactosidase (ACS Synthetic Biology)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43257571/",
+   "date": "2026-12-30",
+   "category": "science",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Door detection for visually impaired people: YOLO against RT-DETR (IJLTEMAS)",
+   "url": "https://doi.org/10.51583/ijltemas.2026.151100331",
+   "date": "2026-12-29",
+   "category": "accessibility",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "LLMs for public participation in urban redevelopment planning (Humanities and Social Sciences Communications)",
+   "url": "https://doi.org/10.1057/s41599-026-09073-z",
+   "date": "2026-12-30",
+   "category": "public-services",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI chatbot for assessing second-language writers' article use (Research Methods in Applied Linguistics)",
+   "url": "https://doi.org/10.1016/j.rmal.2026.100421",
+   "date": "2026-12-29",
+   "category": "education",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI predictive control for traffic boundary regulation (Engineering Applications of AI)",
+   "url": "https://doi.org/10.1016/j.engappai.2026.117053",
+   "date": "2026-12-30",
+   "category": "cities",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Tunnel-Safe-v1.0: multimodal LLM for risk assessment in utility tunnels (Tunnelling and Underground Space Technology)",
+   "url": "https://doi.org/10.1016/j.tust.2026.108420",
+   "date": "2026-12-29",
+   "category": "cities",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Indoor air quality forecasting for smart buildings (PLOS ONE)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43257867/",
+   "date": "2026-12-30",
+   "category": "cities",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Urban change profiling from historical maps (Nature Communications)",
+   "url": "https://doi.org/10.1038/s41467-026-79610-6",
+   "date": "2026-12-30",
+   "category": "cities",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Met Police live facial recognition: 1,680 arrests and 16 false alerts from about 5.8 million faces (Biometric Update)",
+   "url": "https://www.biometricupdate.com/202612/uk-proposes-lfr-on-public-transit-as-part-of-crackdown-on-antisocial-behavior",
+   "date": "2026-12-21",
+   "category": "safety",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Goa chest X-ray AI: 154,363 X-rays, 2,391 high-risk cases referred, 20 confirmed cancers (Elets eHealth)",
+   "url": "https://ehealth.eletsonline.com/2026/12/goa-ai-lung-cancer-screening/",
+   "date": "2026-12-16",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "West London NHS Trust ambient voice tools: about 58% less administrative time (HTN)",
+   "url": "https://htn.co.uk/2026/12/22/west-london-nhs-trust-on-avt-research-digital-financial-plan-and-patient-flow-tool/",
+   "date": "2026-12-22",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "PropertyLM-UK address matching: 99.6% of confident matches correct (UKAuthority)",
+   "url": "https://www.ukauthority.com/articles/uprn-ai-tool-developed-by-ordnance-survey-and-lloyds",
+   "date": "2026-12-16",
+   "category": "public-services",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "France's L'Assistant: 80,000 users by November 25 (Silicon, in French)",
+   "url": "https://www.silicon.fr/data-ia-1372/ia-dans-l-etat-l-assistant-decolle-d-autres-chantiers-231143",
+   "date": "2026-12-14",
+   "category": "public-services",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "US veterans' claims: duty-to-assist errors up from 66,423 to 329,653 as automation spreads (Air Force Times)",
+   "url": "https://www.airforcetimes.com/news/pentagon-congress/2026/12/21/congress-moves-to-make-va-track-errors-in-automated-veterans-claims/",
+   "date": "2026-12-21",
+   "category": "public-services",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "GenAI.mil: 376 million prompts from about 2 million users, little evidence of better work (Navy Times)",
+   "url": "https://www.yahoo.com/news/politics/articles/pentagon-embraces-generative-ai-results-130000268.html",
+   "date": "2026-12-21",
+   "category": "public-services",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Police misuse cases of Flock license plate AI rose from 46 to more than 100 (Washington Post)",
+   "url": "https://www.yahoo.com/news/us/articles/private-company-reshaped-american-policing-171117396.html",
+   "date": "2026-12-22",
+   "category": "safety",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Fort Myers ChatGPT Enterprise: website review in 30 minutes against several days (via policy brief)",
+   "url": "https://instituteaigov.substack.com/p/ai-in-government-policy-brief-wc-633",
+   "date": null,
+   "category": "public-services",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Canadian departments use AI to find contraband and review disability applications (BNN Bloomberg)",
+   "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/14/federal-departments-now-using-ai-to-find-contraband-review-disability-applications/",
+   "date": "2026-12-14",
+   "category": "public-services",
+   "found_by": [
+    "free-public-services-2"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Agentic flooding: what 52 UK public services say about AI-written contact (Public Digital)",
+   "url": "https://loosemore.com/wp-content/uploads/2026/12/pd-x-agentic-flooding-15-dec-2026.pdf",
+   "date": "2026-12-15",
+   "category": "public-services",
+   "found_by": [
+    "free-public-services-1"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Large-scale lab test of open-source antibody design methods (bioRxiv)",
+   "url": "https://www.alphaxiv.org/abs/10.64898/2026.12.17.774732",
+   "date": "2026-12",
+   "category": "health",
+   "found_by": [
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Variant effect predictors tested for ancestry bias across 14 groups (Nature Genetics)",
+   "url": "https://doi.org/10.1038/s41588-026-02873-8",
+   "date": "2026-12",
+   "category": "health",
+   "found_by": [
+    "tracker-bio"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "FairVision: fairer eye disease screening AI, 30,000 patients (IEEE TPAMI)",
+   "url": "https://doi.org/10.1109/tpami.2026.3762017",
+   "date": "2026-12",
+   "category": "health",
+   "found_by": [
+    "tracker-bio"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Ambient AI documentation in mixed-language clinical visits (AMIA)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43256441/",
+   "date": "2026-12-01",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Voice chatbot for older adults: participatory evaluation (AMIA)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43256500/",
+   "date": "2026-12-01",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Co-pilot that spots distress for community health workers (AMIA)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43256360/",
+   "date": "2026-12-01",
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Nitrogen dioxide estimates across Israel with machine learning (ITC Journal)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43256228/",
+   "date": "2026-12-03",
+   "category": "climate",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Auditor-General Report No. 5 2026-27, found in a search for audits of AI (Australia)",
+   "url": "https://apo.org.au/sites/default/files/resource-files/2026-09/apo-nid335984.pdf",
+   "date": "2026-09",
+   "category": "public-services",
+   "found_by": [
+    "gov-deep-audit"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Giant panda behaviour detection with deep learning (Animals 2026)",
+   "url": "https://doi.org/10.3390/ani16060943",
+   "date": "2026",
+   "category": "nature",
+   "found_by": [
+    "nature-deep-study"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI shrinks wildlife tracking from months to days (Open Access Government, Innovation News Network)",
+   "url": "https://www.openaccessgovernment.org/real-time-conservation-ai-shrinks-wildlife-tracking-from-months-to-days/209121/",
+   "date": null,
+   "category": "nature",
+   "found_by": [
+    "nature-deep-study"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "NewtCam underwater camera identifies species with AI (The Wildlife Society)",
+   "url": "https://wildlife.org/wild-cam-underwater-newtcam-identifies-species-using-ai/",
+   "date": null,
+   "category": "nature",
+   "found_by": [
+    "free-nature-2"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "TrailGuard AI camera alert system publication (3BL Media)",
+   "url": "https://www.3blmedia.com/news/announcing-new-publication-featuring-trailguard-ai-novel-ai-based-camera-alert-system-designed",
+   "date": null,
+   "category": "nature",
+   "found_by": [
+    "free-nature-1"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "PeerCoPilot: LLM assistant for behavioral health peer providers (arXiv 2511.21721)",
+   "url": "https://arxiv.org/pdf/2511.21721",
+   "date": "2025-11",
+   "category": "health",
+   "found_by": [
+    "eval-users"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Legal retrieval for public defenders (arXiv 2601.14348)",
+   "url": "https://arxiv.org/pdf/2601.14348",
+   "date": "2026-01",
+   "category": "public-services",
+   "found_by": [
+    "gov-deep-services"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Locally run AI for preoperative patient communication (JMIR Medical Informatics)",
+   "url": "https://medinform.jmir.org/2026/1/e89173",
+   "date": "2026",
+   "category": "health",
+   "found_by": [
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "GPT-4o preanesthetic interview AI (JMIR Medical Informatics)",
+   "url": "https://medinform.jmir.org/2026/1/e83893/PDF",
+   "date": "2026",
+   "category": "health",
+   "found_by": [
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "AI-triaged worklists and AI-assisted report generation in radiology (JMIR)",
+   "url": "https://www.jmir.org/2026/1/e92181/PDF",
+   "date": "2026",
+   "category": "health",
+   "found_by": [
+    "tracker-news-verify"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Machine learning predicts chronic ankle reinjury (Bioengineer.org)",
+   "url": "https://bioengineer.org/machine-learning-accurately-predicts-chronic-ankle-reinjury-using-sex-adjusted-thresholds/",
+   "date": null,
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Machine learning stroke risk from self-reported data, adjusted for bias (Bioengineer.org)",
+   "url": "https://bioengineer.org/accounting-for-self-report-bias-raises-machine-learning-stroke-discrimination-to-0-874/",
+   "date": null,
+   "category": "health",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Machine learning predicts oxygen transfer in water aerators (Bioengineer.org)",
+   "url": "https://bioengineer.org/machine-learning-models-predict-oxygen-transfer-in-solid-jet-aerators/",
+   "date": null,
+   "category": "food-water",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  },
+  {
+   "title": "Deep learning identifies cyberattack groups with 96.9% accuracy in benchmarks (Bioengineer.org)",
+   "url": "https://bioengineer.org/hybrid-deep-learning-model-achieves-96-913-accuracy-in-closed-set-apt-benchmarks/",
+   "date": null,
+   "category": "safety",
+   "found_by": [
+    "tracker-news"
+   ],
+   "outcome": "lead"
+  }
+ ]
+}

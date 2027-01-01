@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-29-mudanjiang-crop-cold-warning",
+  "date": "2026-12-29",
+  "added": "2027-01-01",
+  "title": "AI crop cold warning caught every severe case but most alarms were false: Mudanjiang",
+  "project": "mudanjiang-crop-cold-warning",
+  "category": "food-water",
+  "regions": [
+    "China"
+  ],
+  "org_types": [
+    "university",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "mixed",
+  "significance_reason": "Caught far more cold cases than a rule, but most alarms false",
+  "who": "Mudanjiang Normal University, Mudanjiang Medical University and Beijing Yuyu Technology.",
+  "in_short": "On past records from one field in northeast China, an AI model gave three days' warning of every severe cold case for tomatoes and cucumbers. But about two in three of its alarms were false. A simpler machine learning method did better overall.",
+  "impact": "On the PLOS ONE paper. Tested on records from the 2025 season, the main AI model caught 100% of severe cold cases. Only 35.2% of its alarms were right, with 35 false alarms, and its overall accuracy was 80.7%. A simple rule caught 21.9% of cases with 90.6% accuracy. A simpler machine learning method, LightGBM, reached 96.7% accuracy and also caught every case.",
+  "caveats": "Data come from one under-watered demonstration field, one region and two seasons. The field had no well-watered comparison, so cold and drought effects are hard to separate. The rule's figures may cover both seasons rather than 2025 alone, so that comparison may not be like for like. One author works for a technology company. The paper does not report farmers using the warnings or any crop saved.",
+  "in_detail": "A two-layer LSTM network read seven days of sensor data, with 19 features a day, to predict severe low temperature three days ahead. It trained on 129 windows from 2024 and was tested on 181 from 2025. Over 30 runs at the default threshold, accuracy averaged 0.792 and ranged from 0.680 to 0.920. The authors kept the LSTM as their main model despite LightGBM's higher accuracy.",
+  "sources": [
+    {
+      "title": "Three-day-ahead warning of severe low-temperature events in deficit-irrigated open-field tomato and cucumber in Heilongjiang, China (PLOS ONE)",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0364933",
+      "kind": "primary"
+    }
+  ]
+}

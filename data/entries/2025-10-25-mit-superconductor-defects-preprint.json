@@ -1,0 +1,32 @@
+{
+  "id": "2025-10-25-mit-superconductor-defects-preprint",
+  "date": "2025-10-25",
+  "added": "2027-01-02",
+  "title": "AI-placed defects raise superconductor current in simulation: MIT-led preprint",
+  "project": "mit-superconductor-defect-rl",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Best case against random layouts only; no typical gain given",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "advance",
+  "who": "Mouyang Cheng, Qiwei Wan, Mingda Li and colleagues; Li is at the Massachusetts Institute of Technology.",
+  "in_short": "In simulation, an AI agent learned where to place tiny defects in a thin superconducting film so that it could carry more current. Stronger superconductors matter for the magnets used in fusion energy. No film had been made or tested.",
+  "impact": "On the arXiv preprint, the agent's layouts brought the current a simulated film can carry close to 60% of the theoretical limit. That was up to 15 times the figure for randomly placed defects.",
+  "caveats": "Simulation only, in two-dimensional films. The preprint's summary gives a best case against random starting layouts, not against films made today. It gives no figure for the gain over a defect-free film. Not peer reviewed at this date, and measured by the team that built the method.",
+  "in_detail": "The team joined reinforcement learning to time-dependent Ginzburg-Landau simulations. Each simulated current-voltage curve gave a critical current density, which served as the agent's reward. The agent found defect densities and patterns that hold magnetic vortices in place, since moving vortices limit the current.",
+  "sources": [
+    {
+      "title": "Reinforcement learning-guided optimization of critical current in high-temperature superconductors (arXiv)",
+      "url": "https://arxiv.org/abs/2510.22424",
+      "kind": "primary"
+    }
+  ]
+}

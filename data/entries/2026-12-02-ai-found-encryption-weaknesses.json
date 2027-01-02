@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-02-ai-found-encryption-weaknesses",
+  "date": "2026-12-02",
+  "added": "2027-01-02",
+  "title": "Weaknesses in widely used encryption found while testing new AI models: OpenAI, Anthropic",
+  "project": "openai-anthropic-cryptography-findings",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company",
+    "public agency"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "No usable comparison: the weaknesses and attack costs are undisclosed",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Researchers at OpenAI and Anthropic, who reported the findings to the US government; the White House cyber office, NSA and CISA announced them.",
+  "in_short": "Researchers at two AI companies, testing models not yet released, separately found weaknesses in some of the encryption that protects the internet. They told the US government. It urged faster upgrades and said there was no immediate, widespread threat.",
+  "impact": "On December 2, 2026, three US government bodies said AI companies had disclosed discoveries affecting some encryption now in use. OpenAI and Anthropic said on December 5 that the flaws lie in the underlying mathematics and do not affect the newer post-quantum standards. Both plan to finish moving their own systems to those standards in the first half of 2027.",
+  "caveats": "No outside technical check is public. The companies did not name the affected systems, the models, the methods or the cost of an attack. They do not say how much of the work the AI did. The UK cyber agency's technology chief called the discovery valid (TNW); a former NSA official called the alarm strategic rather than an emergency. The same skills could help attackers, and the companies say access to the findings is restricted.",
+  "in_detail": "Each company tests its models' cryptographic ability before release, and the findings came from that testing. The December 2 statement said the models had also solved some previously unsolved mathematics problems. The companies say the weaknesses are unrelated to Anthropic's recent papers on lattice cryptography. Rated self-reported because the government statement drew on the companies' own disclosures.",
+  "sources": [
+    {
+      "title": "Joint Statement from ONCD, NSA, and CISA on Recent Advances in Cryptographic and Cybersecurity Capabilities (NSA)",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+      "kind": "primary"
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography (Anthropic)",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "kind": "primary"
+    },
+    {
+      "title": "OpenAI and Anthropic confirm their AI found the flaws behind NSA warning (The Next Web)",
+      "url": "https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement",
+      "kind": "independent"
+    }
+  ]
+}

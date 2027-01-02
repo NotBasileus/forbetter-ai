@@ -1,0 +1,38 @@
+{
+  "id": "2025-12-24-nhs-llm-medication-safety-review",
+  "date": "2025-12-24",
+  "added": "2027-01-02",
+  "title": "AI flagged all patients with a medicine problem, but was fully right for 47%: NHS study",
+  "project": "iai-nhs-medication-safety-review",
+  "category": "health",
+  "regions": [
+    "United Kingdom"
+  ],
+  "org_types": [
+    "public agency",
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Checked against one clinician; not compared with usual medicine reviews",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "The UK government's i.AI team, with the universities of Liverpool, Nottingham and Oxford, Imperial College London and others, using NHS Cheshire and Merseyside records.",
+  "in_short": "On past NHS records, an AI model picked out every patient with a medicine problem. But its full answer, including the suggested fix, was right for fewer than half of all patients. Most of its mistakes were poor judgement in context, not wrong facts.",
+  "impact": "On the arXiv preprint, the AI reviewed 277 patients drawn from a test set of 200,000 NHS patients. It flagged every patient the clinician judged to have a problem (sensitivity 100%) and correctly cleared 83.1% of those without one. Its answer was fully correct for 130 of 277 patients, or 46.9%. Among patients with a problem, both the problem and the fix were fully right for 71.",
+  "caveats": "Past records only; no patient's care changed. Patients were chosen to include many likely problems, so the rates may not hold for ordinary patients. One clinician judged the answers after seeing them, which the authors say probably raised agreement. Records covered one region and left out doctors' free-text notes. The team set up the system it tested, and did not compare it with pharmacists or existing software. Not peer reviewed at this date.",
+  "in_detail": "The system used OpenAI's open model gpt-oss-120b with a written prompt and no outside drug references. The 300 patients first sampled fell to 277 after data-quality checks. The team logged 178 errors in 148 patients. The most common were overconfidence when information was uncertain (51) and applying general guidance that did not fit the patient (49). Only 25 were factual errors.",
+  "sources": [
+    {
+      "title": "A Real-World Evaluation of LLM Medication Safety Reviews in NHS Primary Care (arXiv)",
+      "url": "https://arxiv.org/abs/2512.21127",
+      "kind": "primary"
+    },
+    {
+      "title": "A Real-World Evaluation of LLM Medication Safety Reviews in NHS Primary Care, full text (arXiv)",
+      "url": "https://arxiv.org/html/2512.21127v1",
+      "kind": "primary"
+    }
+  ]
+}

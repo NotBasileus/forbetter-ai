@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-31-microsoft-mai-cyber-2-flash",
+  "date": "2026-12-31",
+  "added": "2027-01-02",
+  "title": "Low-cost AI flaw hunter finds fewer bugs than GPT-6 Cyber, at 11% of the cost: Microsoft",
+  "project": "microsoft-mdash",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Far cheaper than GPT-6 Cyber, but finds fewer known flaws",
+  "evidence": "self-reported",
+  "method": "controlled",
+  "outcome": "mixed",
+  "updates": "2026-11-17-microsoft-mdash-oss-fixes",
+  "who": "Microsoft, which built the MAI Cyber 2 Flash model and ran the tests.",
+  "in_short": "Microsoft's new AI model for finding security flaws costs about a ninth as much to run as a leading rival. In Microsoft's own benchmark tests it missed more known flaws than that rival, though it beat the model it replaces.",
+  "impact": "On Microsoft's blog, the model succeeded on 85.14% of tasks in an internal flaw-finding test, at about 11% of GPT-6 Cyber's running cost. OpenAI's GPT-6 Cyber scored 90.70%. The model scored about 10% higher than MAI Cyber 1.1 Flash, the earlier version. In 28 web application tasks it confirmed a working attack in 39.3%, against 42.9% for GPT 5.5. Used together, the two reached 53.6%. With guidance it reached 60.2%, against 64.9%.",
+  "caveats": "All figures are Microsoft's own, and it calls the web application results preliminary. No real flaws found or fixed with the model are reported. Costs cover running the model only, not a full scan. It is offered inside MDASH, a preview product, in three cloud regions; no customer results are given.",
+  "in_detail": "Existing preview customers in Japan East, France Central and West US move to the model automatically, with more regions planned for January 2027. The 28 web application tasks were white-box tests, where the tester can see inside the application. On list prices, Microsoft puts model costs for that work at about 25 to 70 times below GPT 5.5. It says such ratios vary by task, and does not say whether \"about 10%\" means percent or points.",
+  "sources": [
+    {
+      "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash (Microsoft)",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+      "kind": "primary"
+    },
+    {
+      "title": "Microsoft's cheap AI bug hunter trails GPT-6 Cyber at 11% of the cost (The Next Web)",
+      "url": "https://thenextweb.com/news/microsoft-mai-cyber-2-flash-mdash-gpt-6-cyber-cost",
+      "kind": "independent"
+    }
+  ]
+}

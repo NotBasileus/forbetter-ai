@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-31-chatgpt-scam-compound-escape",
+  "date": "2026-12-31",
+  "added": "2027-01-02",
+  "title": "Chatbot helped a trapped man reach help, but vouched wrongly for aid groups: ChatGPT",
+  "project": "chatgpt-scam-compound-escape",
+  "category": "safety",
+  "regions": [
+    "Cambodia"
+  ],
+  "org_types": [
+    "company",
+    "nonprofit"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "One person's account, with nothing to compare it to",
+  "evidence": "independent",
+  "method": "none",
+  "outcome": "mixed",
+  "who": "A Chinese man held in a scam compound, using OpenAI's ChatGPT; reported by The Associated Press and PBS FRONTLINE.",
+  "in_short": "A man held in a Cambodian scam compound asked ChatGPT how to get out. It gave him safety steps and drafted his first message to reporters, and he later got home. It also wrongly assured him about aid groups, which could have put him in danger.",
+  "impact": "Figures and details are from AP and FRONTLINE's review of his chat logs. ChatGPT told him to stay alive, hide his plans, protect his devices and wait for a safe moment. When he thought of contacting a journalist, it suggested news outlets and drafted his first message to AP. In mid-January he told an advocate he would ask at the gate; 26 minutes later he was out. It also wrongly said certain aid groups had rescue teams and would not share information with local police.",
+  "caveats": "One person's case, and the chatbot's share is unclear. He left by asking at the gate while messaging an advocate, as the company was breaking up around a police sweep. Donations paid for his flight. Used for the scam work, ChatGPT also described which people are likely victims, though it refused some requests. Google's Gemini helped profile targets. Back in China he was put under surveillance and is in poverty.",
+  "in_detail": "AP followed the man for a year. It read his ChatGPT and Gemini conversations and his Signal messages, and had his work drive of more than 250,000 files examined. AP found the advice on aid groups was untrue, and a later ChatGPT model called it materially misleading and potentially dangerous. One of the groups works with the Cambodian authorities, another helps only children and a third does not take people out of compounds.",
+  "sources": [
+    {
+      "title": "Trapped in a Scam Compound in Cambodia, He Could Think of Only One Place To Go for Help: ChatGPT (AP and FRONTLINE, PBS)",
+      "url": "https://www.pbs.org/wgbh/frontline/article/scam-compound-cambodia-chatgpt/",
+      "kind": "independent"
+    }
+  ]
+}

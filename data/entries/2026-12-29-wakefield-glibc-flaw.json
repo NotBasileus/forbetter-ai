@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-29-wakefield-glibc-flaw",
+  "date": "2026-12-29",
+  "added": "2027-01-02",
+  "title": "AI agents found a serious Linux flaw dating back about 26 years, now fixed: Wakefield",
+  "project": "wakefield-ai-security-agents",
+  "category": "safety",
+  "regions": [
+    "Global"
+  ],
+  "org_types": [
+    "company"
+  ],
+  "maturity": "in-use",
+  "significance": "minor",
+  "significance_reason": "One serious flaw fixed; no comparison",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "who": "Wakefield, a security start-up, which reported the flaw to the maintainers of glibc, a core Linux software library.",
+  "in_short": "A security company's AI agents found a flaw in a core part of Linux. It let an ordinary user take full control of a computer. The maintainers fixed it about four weeks after the report. Affected machines that have not been updated remain open to attack.",
+  "impact": "On Wakefield's page, the agents went from starting the investigation to full control of a Debian 12 test machine in about two hours. Wakefield reported the flaw (CVE-2026-136270) on November 11, 2026, with suggested patches, and the fix came out on December 8. An attack works on about one try in two on Debian 12. On a Red Hat Enterprise Linux 9 virtual machine it is about one in 1,500.",
+  "caveats": "Wakefield describes its own agents' work, does not name the AI model and does not say which steps people did. When it published, it said most systems were unpatched, without a count. An attacker needs an account on the machine, but can repeat failed tries. No real-world attacks are reported. The Next Web says older Ubuntu versions, such as 20.04, remain vulnerable. The fix was public on December 8; the details followed on December 29.",
+  "in_detail": "The flaw is in how glibc handles translated error messages, where an old character set lets a program read memory an attacker controls. The weak code dates from about 2000 (The Next Web), but the attack also depends on two changes made in 2020. Most containers, Alpine and Ubuntu server images without a language pack are not affected. Wakefield says writing the attack code cost a couple of cents, not counting the search for the flaw.",
+  "sources": [
+    {
+      "title": "glibc local root bug, CVE-2026-136270 (Wakefield)",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "kind": "primary"
+    },
+    {
+      "title": "AI agents find a 26-year-old Linux flaw that gives any user full control (The Next Web)",
+      "url": "https://thenextweb.com/news/glibc-flaw-ai-agents-linux-wakefield",
+      "kind": "independent"
+    }
+  ]
+}

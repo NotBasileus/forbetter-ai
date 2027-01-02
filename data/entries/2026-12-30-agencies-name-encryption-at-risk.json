@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-30-agencies-name-encryption-at-risk",
+  "date": "2026-12-30",
+  "added": "2027-01-02",
+  "title": "US agencies name encryption at risk after AI findings by OpenAI and Anthropic",
+  "project": "openai-anthropic-cryptography-findings",
+  "category": "safety",
+  "regions": [
+    "United States",
+    "Global"
+  ],
+  "org_types": [
+    "public agency",
+    "company"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Confirms a result already on the site; attack costs still undisclosed",
+  "evidence": "self-reported",
+  "method": "none",
+  "outcome": "advance",
+  "updates": "2026-12-02-ai-found-encryption-weaknesses",
+  "who": "Five US bodies (ODNI, ONCD, NSA, CISA and NIST), following findings from OpenAI and Anthropic.",
+  "in_short": "Four weeks after weaknesses found in AI testing were announced, five US agencies named the types of encryption at risk. They urged faster replacement, with the most exposed dealt with at once. One type on the list protects much of the web.",
+  "impact": "On BleepingComputer's report of the December 30, 2026 statement, the agencies call DSA, older Diffie-Hellman groups and pairing-based cryptography the most vulnerable. They also list common elliptic curves, including P-256 and Ed25519. Chrome will stop trusting certificates issued with P-256 authority keys from March 15, 2027. As of December 2, such issuers were behind about 25% of the unexpired certificates Chrome trusts. More than 99% of those expire before the deadline.",
+  "caveats": "The agencies did not explain the weaknesses, say how practical an attack would be, or say they checked the findings themselves. BleepingComputer says their view that there is no immediate, widespread threat has not changed. RSA, another common type, is not mentioned. The agencies' own page would not open, so details come from BleepingComputer and Tom's Hardware. Naming the types at risk does not show that systems have been upgraded.",
+  "in_detail": "The agencies advise moving to NIST's post-quantum standards, with high-value systems first and added protection where a switch cannot happen yet. An earlier NIST roadmap had P-256 and similar methods retired by 2035; the new statement implies a shorter timeline without giving a date. P-384 and P-521 curves are left off the list.",
+  "sources": [
+    {
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography (BleepingComputer)",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "kind": "independent"
+    },
+    {
+      "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography (Tom's Hardware)",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+      "kind": "independent"
+    }
+  ]
+}

@@ -1,0 +1,1952 @@
+{
+  "date": "2027-01-02",
+  "model": "claude-opus-5-6 as configured (collector plus one second reader; this session capped web calls, searches and page opens together, at 100, and 98 were used: 37 searches and 61 page opens, 10 of them by the second reader; no free- searches, cut because recent results were still undecided)",
+  "helper_effort": "medium",
+  "searches": [
+    {
+      "id": "tracker-bio",
+      "query": "daily AI in biology AI drug discovery news tracker January 1 2027 January 2 2027 daily briefing (extended) (then opened the Daily Briefing of Jan 1)",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "tracker-news",
+      "query": "artificial intelligence news January 1 2027 OR January 2 2027 study patients OR farmers OR wildlife OR residents OR students results (extended) (then opened the AI Universe Journal issue of Jan 1, all three parts, and the Jan 1 AI news letter by Russ McGuire)",
+      "results": 9,
+      "known": 0
+    },
+    {
+      "id": "tracker-releases",
+      "query": "AI release tracker daily AI releases archive January 2027 ai-tldr.dev (the copy of ai-tldr.dev that opened stopped at October 2026; no current archive page came back)",
+      "results": 20,
+      "known": 0
+    },
+    {
+      "id": "tracker-news",
+      "query": "AI study news release January 1 2027 OR December 31 2026 researchers machine learning accuracy patients OR crops OR flood OR wildfire (extended) (allowed_domains eurekalert.org, medicalxpress.com, phys.org, techxplore.com, news-medical.net, newswise.com, sciencedaily.com)",
+      "results": 10,
+      "known": 2
+    },
+    {
+      "id": "open-any",
+      "query": "\"using AI\" OR \"with AI\" helped people results January 2027",
+      "results": 10,
+      "known": 2
+    },
+    {
+      "id": "weather-words",
+      "query": "AI forecast early warning lead time results January 2027",
+      "results": 10,
+      "known": 5
+    },
+    {
+      "id": "weather-src",
+      "query": "AI forecast OR early warning January 2027 (allowed_domains wmo.int, preventionweb.net, reliefweb.int, ecmwf.int, noaa.gov)",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "open-weather-1",
+      "query": "AI warned people flood OR fire OR storm OR earthquake January 2027",
+      "results": 16,
+      "known": 9
+    },
+    {
+      "id": "weather-deep-hazard",
+      "query": "AI flood OR wildfire OR cyclone warning deployed evaluation 2027 (extended)",
+      "results": 9,
+      "known": 2
+    },
+    {
+      "id": "weather-deep-ops",
+      "query": "weather service machine learning model operational December 2027 (extended)",
+      "results": 9,
+      "known": 1
+    },
+    {
+      "id": "weather-deep-src",
+      "query": "AI results December January 2027 (extended) (allowed_domains wmo.int, preventionweb.net, reliefweb.int, ecmwf.int, noaa.gov)",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "safety-fraud",
+      "query": "AI scam OR fraud losses reduced bank results January 2027",
+      "results": 15,
+      "known": 10
+    },
+    {
+      "id": "safety-road",
+      "query": "AI cameras crashes OR road deaths reduced January 2027",
+      "results": 19,
+      "known": 13
+    },
+    {
+      "id": "safety-src",
+      "query": "AI results January 2027 (allowed_domains finextra.com, iwf.org.uk, thorn.org, itskrs.its.dot.gov, therecord.media)",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "open-safety-1",
+      "query": "AI stopped scams OR fraud OR attacks January 2027",
+      "results": 10,
+      "known": 2
+    },
+    {
+      "id": "safety-deep-child",
+      "query": "child sexual abuse material detection AI results 2027 (extended)",
+      "results": 10,
+      "known": 2
+    },
+    {
+      "id": "safety-deep-cyber",
+      "query": "AI cyber defense vulnerabilities fixed results December 2027 (extended)",
+      "results": 9,
+      "known": 0
+    },
+    {
+      "id": "safety-deep-src",
+      "query": "AI results December January 2027 (extended) (allowed_domains finextra.com, iwf.org.uk, thorn.org, itskrs.its.dot.gov, therecord.media)",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "zh-pilot",
+      "query": "人工智能 试点 准确率 提升 结果 2027年",
+      "results": 9,
+      "known": 1
+    },
+    {
+      "id": "zh-sector",
+      "query": "人工智能 应用 成效 减少 医院 OR 农业 OR 水务 2027年",
+      "results": 9,
+      "known": 0
+    },
+    {
+      "id": "ar-gov",
+      "query": "الذكاء الاصطناعي نتائج تجربة خفض الوقت الخدمات الحكومية 2027",
+      "results": 11,
+      "known": 8
+    },
+    {
+      "id": "ar-sector",
+      "query": "الذكاء الاصطناعي نتائج المستشفى OR المزارعين 2027",
+      "results": 10,
+      "known": 2
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "AI discovered weaknesses public-key cryptography NSA CISA NIST P-256; glibc flaw AI agents Linux; ChatGPT Cambodia scam compound; AI magnets fusion energy; Epic AI pilot Baptist Health (extended) (allowed_domains tomshardware.com, thenextweb.com, pbs.org, news.mit.edu, beckershospitalreview.com)",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "NSA CISA NIST advisory AI-discovered weakness elliptic curve P-256 cryptography December 2026 (extended)",
+      "results": 9,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "large language model medication safety reviews NHS primary care; missed specialist referrals; brain CT worklist; malaria parasites, npj Digital Medicine December 2026 (extended) (allowed_domains nature.com, arxiv.org, medrxiv.org)",
+      "results": 9,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "NSA follow-up joint statement post-quantum cryptography AI labs novel findings; CISA joint statement; Anthropic OpenAI joint statement (extended) (allowed_domains nsa.gov, cisa.gov, anthropic.com, openai.com, techcrunch.com, nist.gov)",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "Wakefield glibc local privilege escalation AI agents CVE-2026-136270; \"Reinforcement learning-guided optimization of critical current in high-temperature superconductors\" (extended) (allowed_domains wakefield.co, bleepingcomputer.com, ubuntu.com, arxiv.org, cell.com)",
+      "results": 5,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "ChatGPT helped man trapped in Cambodia scam compound Frontline (extended)",
+      "results": 9,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "Baptist Health South Florida Epic AI pilot; breast cancer spread AI scans medical records; Dognosis dogs sensors AI cancer; Linux glibc flaw Wakefield (extended) (allowed_domains beckershospitalreview.com, medicalxpress.com, electronicsforu.com, bleepingcomputer.com, wakefield.co)",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "npj Digital Medicine December 30 2026: missed specialist referrals; brain CT worklist deprioritization; multimodal AI grading OSCE; VR OSCE second marker; frailty chest X-ray (extended) (allowed_domains nature.com, medrxiv.org, arxiv.org, researchsquare.com)",
+      "results": 8,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "AI water leak detection rural Burkina Faso; vehicle tracking Cotonou Benin; conversational AI fisheries; EcoVAE species distribution; Emission-GPT (extended)",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "Microsoft \"MAI Cyber 2 Flash\"; Anthropic blocks attempted cyberattack; MiniMax overhauls cybersecurity (extended) (allowed_domains microsoft.com, euronews.com, anthropic.com, scmp.com, thenextweb.com)",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "generalist-specialist AI worklist deprioritization brain CT; multimodal AI grading OSCEs; missed specialist referrals preprint (extended) (allowed_domains arxiv.org, medrxiv.org, pubmed.ncbi.nlm.nih.gov, researchsquare.com)",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "general-purpose LLMs circular permutation; frontier AI human annotators microscopy video; GPT-6 foundation model protein biology (extended) (allowed_domains arxiv.org, biorxiv.org)",
+      "results": 10,
+      "known": 2
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "indoor air quality forecasting smart buildings; short-term photovoltaic load forecasting; prompt-injection autonomous logistics, PLOS ONE December 2026 (extended) (allowed_domains journals.plos.org, pubmed.ncbi.nlm.nih.gov)",
+      "results": 10,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "AI coding agent ports climate model physics to GPUs; LLM heuristics galaxy morphology; gamma-ray source detection Fermi-LAT (extended) (allowed_domains eartharxiv.org, arxiv.org)",
+      "results": 8,
+      "known": 0
+    },
+    {
+      "id": "tracker-news-verify",
+      "query": "Kaiyi Jiang Yikun Zhang protein circular permutation language models lab university",
+      "results": 10,
+      "known": 0
+    }
+  ],
+  "items": [
+    {
+      "title": "Weaknesses in widely used encryption found while testing new AI models: OpenAI, Anthropic",
+      "url": "https://thenextweb.com/news/openai-anthropic-cryptography-weaknesses-joint-statement",
+      "date": "2026-12-02",
+      "category": "safety",
+      "found_by": [
+        "tracker-news-verify"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-12-02-ai-found-encryption-weaknesses"
+    },
+    {
+      "title": "US agencies name encryption at risk after AI findings by OpenAI and Anthropic",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "date": "2026-12-30",
+      "category": "safety",
+      "found_by": [
+        "tracker-news",
+        "tracker-news-verify"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-12-30-agencies-name-encryption-at-risk"
+    },
+    {
+      "title": "AI agents found a serious Linux flaw dating back about 26 years, now fixed: Wakefield",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "date": "2026-12-29",
+      "category": "safety",
+      "found_by": [
+        "tracker-news",
+        "tracker-news-verify"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-12-29-wakefield-glibc-flaw"
+    },
+    {
+      "title": "AI-placed defects raise superconductor current in simulation: MIT-led preprint",
+      "url": "https://arxiv.org/abs/2510.22424",
+      "date": "2025-10-25",
+      "category": "energy",
+      "found_by": [
+        "tracker-news-verify"
+      ],
+      "outcome": "entry",
+      "entry_id": "2025-10-25-mit-superconductor-defects-preprint"
+    },
+    {
+      "title": "AI design of stronger superconductors passes peer review, still in simulation: MIT",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "date": "2026-12-31",
+      "category": "energy",
+      "found_by": [
+        "tracker-news",
+        "tracker-news-verify"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-12-31-mit-superconductor-defects-newton"
+    },
+    {
+      "title": "Chatbot helped a trapped man reach help, but vouched wrongly for aid groups: ChatGPT",
+      "url": "https://www.pbs.org/wgbh/frontline/article/scam-compound-cambodia-chatgpt/",
+      "date": "2026-12-31",
+      "category": "safety",
+      "found_by": [
+        "tracker-news",
+        "tracker-news-verify"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-12-31-chatgpt-scam-compound-escape"
+    },
+    {
+      "title": "Low-cost AI flaw hunter finds fewer bugs than GPT-6 Cyber, at 11% of the cost: Microsoft",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+      "date": "2026-12-31",
+      "category": "safety",
+      "found_by": [
+        "tracker-news",
+        "tracker-news-verify"
+      ],
+      "outcome": "entry",
+      "entry_id": "2026-12-31-microsoft-mai-cyber-2-flash"
+    },
+    {
+      "title": "AI flagged all patients with a medicine problem, but was fully right for 47%: NHS study",
+      "url": "https://arxiv.org/abs/2512.21127",
+      "date": "2025-12-24",
+      "category": "health",
+      "found_by": [
+        "tracker-news",
+        "tracker-news-verify"
+      ],
+      "outcome": "entry",
+      "entry_id": "2025-12-24-nhs-llm-medication-safety-review"
+    },
+    {
+      "title": "GPT-6 as a universal foundation model for protein biology (bioRxiv)",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.20.775594v1",
+      "date": "2026-12-30",
+      "category": "science",
+      "found_by": [
+        "lead",
+        "tracker-news-verify"
+      ],
+      "outcome": "on-site",
+      "entry_id": "2026-11-24-gpt-6-protein-design"
+    },
+    {
+      "title": "Google's new AI could give hurricane forecasters an extra day of warning (SAN)",
+      "url": "https://san.com/cc/googles-new-ai-could-give-hurricane-forecasters-an-extra-day-of-warning/",
+      "date": "2026-08-06",
+      "category": "weather",
+      "found_by": [
+        "weather-words"
+      ],
+      "outcome": "on-site",
+      "entry_id": "2026-08-06-weathernext-cyclones-nature"
+    },
+    {
+      "title": "WeatherNext AI model and cyclone forecasting (Google DeepMind blog)",
+      "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/?authuser=7",
+      "date": "2026-08-06",
+      "category": "weather",
+      "found_by": [
+        "weather-words"
+      ],
+      "outcome": "on-site",
+      "entry_id": "2026-08-06-weathernext-cyclones-nature"
+    },
+    {
+      "title": "OpenAI unveils tool to better detect child sexual abuse material (The Hill)",
+      "url": "https://thehill.com/policy/technology/6223070-openai-new-tool-child-sexual-abuse-material-classifier/",
+      "date": "2026-11-16",
+      "category": "safety",
+      "found_by": [
+        "safety-deep-child"
+      ],
+      "outcome": "on-site",
+      "entry_id": "2026-11-16-openai-csam-classifier"
+    },
+    {
+      "title": "OpenAI adds tools to detect AI-generated child abuse material (Mezha)",
+      "url": "https://mezha.net/eng/news/mezha-d97ea09cae91b0d66cb5652a_openai_adds_tools",
+      "date": "2026-11-16",
+      "category": "safety",
+      "found_by": [
+        "safety-deep-child"
+      ],
+      "outcome": "on-site",
+      "entry_id": "2026-11-16-openai-csam-classifier"
+    },
+    {
+      "title": "AI outperforms emergency doctors (Al Khaleej, in Arabic)",
+      "url": "https://www.alkhaleej.ae/2026-05-04/منوعات/علوم-وتقنية/ذكاء-اصطناعي-يتفوق-على-أطباء-الطوارئ",
+      "date": "2026-05-04",
+      "category": "health",
+      "found_by": [
+        "ar-sector"
+      ],
+      "outcome": "on-site",
+      "entry_id": "2026-04-30-o1-er-diagnosis-science"
+    },
+    {
+      "title": "AI chatbots abandon safe medical advice under pushback (Harvard Medical School)",
+      "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+      "date": "2026-12-24",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "on-site",
+      "entry_id": "2026-12-24-chatbots-drop-safe-advice-under-pushback"
+    },
+    {
+      "title": "Fatal car accidents decreased in 2026; Israel Police to use AI traffic cameras (Jerusalem Post)",
+      "url": "https://www.jpost.com/israel-news/article-919627",
+      "date": "2026-12-28",
+      "category": "safety",
+      "found_by": [
+        "safety-road"
+      ],
+      "outcome": "skipped",
+      "reason": "Opened: AI footage review is only planned; the 5% fall in deaths is credited to wartime traffic"
+    },
+    {
+      "title": "Baptist Health South Florida's Epic AI pilot saves analysts 136 hours (Becker's)",
+      "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/baptist-health-south-floridas-epic-ai-pilot-saves-analysts-136-hours/",
+      "date": "2026-12-29",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Opened: business tool for IT staff; the source describes no benefit in a category, and the hours are an unexplained estimate"
+    },
+    {
+      "title": "Commure's AI agents write and send 70% of insurance claim appeals (Latent Space podcast)",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure",
+      "date": null,
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Business billing tool; the listing gives a vendor's usage share and no benefit in a category; not opened"
+    },
+    {
+      "title": "Behind the prompts: what agentic attackers' own conversations reveal (Microsoft)",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+      "date": "2026-12-23",
+      "category": "safety",
+      "found_by": [
+        "tracker-news",
+        "tracker-news-verify"
+      ],
+      "outcome": "skipped",
+      "reason": "AI used by attackers, not a tool producing a benefit"
+    },
+    {
+      "title": "Chinese open-weight AI model matches Anthropic's Mythos at hacking, UK tests find (The Record)",
+      "url": "https://therecord.media/china-anthropic-mythos-kimi",
+      "date": null,
+      "category": "safety",
+      "found_by": [
+        "safety-src",
+        "safety-deep-src"
+      ],
+      "outcome": "skipped",
+      "reason": "Test of attack ability; the title describes no benefit in a category; not opened"
+    },
+    {
+      "title": "AI child abuse at record high as public backs action on unsafe tools (IWF)",
+      "url": "https://www.iwf.org.uk/news-media/news/dangerous-ai-child-sexual-abuse-reaches-record-high-as-public-backs-clampdown-on-uncensored-tools",
+      "date": null,
+      "category": "safety",
+      "found_by": [
+        "safety-src"
+      ],
+      "outcome": "skipped",
+      "reason": "As on 2026-12-20 for IWF items: AI as the source of harm, not a tool producing a result"
+    },
+    {
+      "title": "2027 cyber predictions: Y2K 2.0 (Semgrep), more holes to patch (TechCrunch), ten bets (Arrclight)",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "date": "2026-12-28",
+      "category": "safety",
+      "found_by": [
+        "safety-deep-cyber"
+      ],
+      "outcome": "skipped",
+      "reason": "Predictions and opinion"
+    },
+    {
+      "title": "Traffic fatalities are down, but the work of safer streets is far from finished (GovTech Voices)",
+      "url": "https://www.govtech.com/voices/traffic-fatalities-are-down-but-the-work-of-safer-streets-is-far-from-finished",
+      "date": null,
+      "category": "safety",
+      "found_by": [
+        "safety-road"
+      ],
+      "outcome": "skipped",
+      "reason": "Opinion piece"
+    },
+    {
+      "title": "World faces sharp rise in extreme weather. Can AI help? (CFR)",
+      "url": "https://www.cfr.org/articles/world-faces-sharp-rise-extreme-weather-can-ai-help",
+      "date": null,
+      "category": "weather",
+      "found_by": [
+        "open-weather-1"
+      ],
+      "outcome": "skipped",
+      "reason": "Explainer and opinion; no result of its own (title only, not opened)"
+    },
+    {
+      "title": "An era of extreme heat: AI to scale early warnings for all (ESCAP blog)",
+      "url": "https://www.unescap.org/blog/era-extreme-heat-ai-scale-early-warnings-all",
+      "date": null,
+      "category": "weather",
+      "found_by": [
+        "weather-deep-hazard"
+      ],
+      "outcome": "skipped",
+      "reason": "Opinion blog on what AI could do (title only, not opened)"
+    },
+    {
+      "title": "Advancing early warning systems: AI applications, challenges and emerging insights (ERL)",
+      "url": "https://iopscience.iop.org/article/10.1088/1748-9326/ae5f7f",
+      "date": "2026",
+      "category": "weather",
+      "found_by": [
+        "weather-deep-hazard"
+      ],
+      "outcome": "skipped",
+      "reason": "Review of others' studies; no result of its own"
+    },
+    {
+      "title": "How AI is improving disaster response and risk management in 2027 (AIplusInfo)",
+      "url": "https://www.aiplusinfo.com/blog/how-can-ai-improve-disaster-response-and-risk-management/",
+      "date": null,
+      "category": "weather",
+      "found_by": [
+        "weather-deep-hazard"
+      ],
+      "outcome": "skipped",
+      "reason": "General overview; no result of its own"
+    },
+    {
+      "title": "The algorithm that reads the sky (Data by Michel)",
+      "url": "https://databymichel.substack.com/p/the-algorithm-that-reads-the-sky",
+      "date": null,
+      "category": "weather",
+      "found_by": [
+        "weather-deep-ops"
+      ],
+      "outcome": "skipped",
+      "reason": "Explainer; no result of its own"
+    },
+    {
+      "title": "By 2027 AI to run through Beijing's whole medical care and management chain (Beijing Daily, in Chinese)",
+      "url": "https://news.bjd.com.cn/2026/12/10/12062081.shtml",
+      "date": "2026-12-10",
+      "category": "health",
+      "found_by": [
+        "zh-sector"
+      ],
+      "outcome": "skipped",
+      "reason": "Plan and targets; nothing measured"
+    },
+    {
+      "title": "AI advances of 2026 in medicine, mathematics and sport (Al-Quds, in Arabic)",
+      "url": "https://alquds.com/ar/posts/533177-ai-advances-2026-medicine-math-sports",
+      "date": null,
+      "category": "science",
+      "found_by": [
+        "ar-sector"
+      ],
+      "outcome": "skipped",
+      "reason": "Year-end roundup that re-reports older results"
+    },
+    {
+      "title": "Medicine in the age of AI: will people do without doctors? (Asharq Al-Awsat, in Arabic)",
+      "url": "https://aawsat.com/node/5358466",
+      "date": null,
+      "category": "health",
+      "found_by": [
+        "ar-sector"
+      ],
+      "outcome": "skipped",
+      "reason": "Opinion piece"
+    },
+    {
+      "title": "One drug, three names, who keeps score on AI drug discovery? (Eurasia Review op-ed)",
+      "url": "https://www.eurasiareview.com/01012027-one-drug-three-names-who-keeps-score-on-ai-drug-discovery-oped/",
+      "date": "2027-01-01",
+      "category": "health",
+      "found_by": [
+        "tracker-bio"
+      ],
+      "outcome": "skipped",
+      "reason": "Opinion piece"
+    },
+    {
+      "title": "Frontier AI arrives in laptop-sized open models about 11 months later (Epoch AI)",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "date": "2026-12-26",
+      "category": "science",
+      "found_by": [
+        "tracker-bio"
+      ],
+      "outcome": "skipped",
+      "reason": "Analysis of AI models themselves; no benefit in any category"
+    },
+    {
+      "title": "AI translation in India's national exam reforms (Indian Express)",
+      "url": "https://indianexpress.com/article/education/neet-paper-leak-nta-reforms-ai-translations-paperless-question-bank-exam-security-11028332/",
+      "date": "2026-12-31",
+      "category": "education",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Reform plan; nothing measured in the listing"
+    },
+    {
+      "title": "Andhra Pradesh AI living labs: cheap H100 access for students (India Today)",
+      "url": "https://www.indiatoday.in/education-today/news/story/andhra-pradesh-ai-living-labs-nvidia-h100-access-rs-100-hour-ai-education-class-6-3072383-2026-12-31",
+      "date": "2026-12-31",
+      "category": "education",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Programme announcement; nothing measured"
+    },
+    {
+      "title": "Font that resists AI scrapers (Scroll.in)",
+      "url": "https://scroll.in/article/1097815/sans-ai-new-font-resists-scraping-by-confounding-crawlers",
+      "date": "2026-12-31",
+      "category": "safety",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Defence against AI crawlers, not an AI result"
+    },
+    {
+      "title": "Kakao adds safeguards for AI agents (Financial News)",
+      "url": "https://en.fnnews.com/news/202612311428572164",
+      "date": "2026-12-31",
+      "category": "safety",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Safeguards announced; nothing measured in the listing"
+    },
+    {
+      "title": "Transparency features in AI diagnostic support (JAMIA)",
+      "url": "https://doi.org/10.1093/jamia/ocag176",
+      "date": "2027-01-01",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Study of trust calibration, not of a benefit in a category (title only)"
+    },
+    {
+      "title": "Foundation models in weather forecasting (npj Climate and Atmospheric Science)",
+      "url": "https://doi.org/10.1038/s41612-026-01595-2",
+      "date": "2026-12-30",
+      "category": "weather",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Review of others' studies; no result of its own"
+    },
+    {
+      "title": "AI for data-driven ADHD diagnosis: systematic review (npj Digital Medicine)",
+      "url": "https://doi.org/10.1038/s41746-026-03289-8",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Review of others' studies; no named tool"
+    },
+    {
+      "title": "FlowPET low-count PET reconstruction review (Journal of Medical Imaging)",
+      "url": "https://doi.org/10.31916/sjmi2026-02-09",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Review of others' studies; no result of its own"
+    },
+    {
+      "title": "AI-driven materials for sports injury detection (TrAC)",
+      "url": "https://doi.org/10.1016/j.trac.2026.119277",
+      "date": "2027-01-01",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Review of others' studies; no result of its own"
+    },
+    {
+      "title": "Arabic machine translation review (IJAICI)",
+      "url": "https://doi.org/10.21608/ijaici.2026.497655.1039",
+      "date": "2027-01-01",
+      "category": "accessibility",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Review of others' studies; no result of its own"
+    },
+    {
+      "title": "Semantic modelling for peak-hour traffic in Tirana (Journal of Natural Sciences)",
+      "url": "https://doi.org/10.70827/wyqc5783.2026.40.99",
+      "date": "2026-12-30",
+      "category": "cities",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Conceptual paper; nothing measured"
+    },
+    {
+      "title": "Digitalization and AI effects on urban energy use (Ain Shams Engineering Journal)",
+      "url": "https://doi.org/10.1016/j.asej.2026.104512",
+      "date": "2027-01-01",
+      "category": "energy",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Economy-wide study of AI adoption; no named AI tool"
+    },
+    {
+      "title": "Optimal power flow for AI data centres (IEEE Transactions on Power Systems)",
+      "url": "https://doi.org/10.1109/tpwrs.2026.3744210",
+      "date": "2027-01-01",
+      "category": "energy",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Power supply for AI data centres, not a result of an AI tool"
+    },
+    {
+      "title": "Agentic AI at the edge for public safety over 5G/6G (IEEE Consumer Electronics Magazine)",
+      "url": "https://doi.org/10.1109/mce.2026.3731786",
+      "date": "2027-01-01",
+      "category": "safety",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Concept article; nothing measured in the listing"
+    },
+    {
+      "title": "Privacy-enhancing technology for equitable global health AI (npj Digital Medicine)",
+      "url": "https://doi.org/10.1038/s41746-026-03284-z",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Perspective; no result"
+    },
+    {
+      "title": "UK cancer vaccine AI scientist and supercomputing project (Lancet Oncology)",
+      "url": "https://doi.org/10.1016/s1470-2045%2826%2900487-0",
+      "date": "2026-12-31",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "skipped",
+      "reason": "Project announcement; nothing measured"
+    },
+    {
+      "title": "General-purpose LLMs outperform protein models in designing circular permutation (arXiv)",
+      "url": "https://arxiv.org/abs/2612.48402",
+      "date": "2026-12-30",
+      "category": "science",
+      "found_by": [
+        "lead",
+        "tracker-news-verify"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Indoor air quality forecasting for smart buildings (PLOS ONE)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257867/",
+      "date": "2026-12-30",
+      "category": "cities",
+      "found_by": [
+        "lead",
+        "tracker-news-verify"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Real-world evaluation of LLM medication safety reviews in NHS primary care, journal version (npj Digital Medicine)",
+      "url": "https://www.nature.com/articles/s41746-026-03457-w",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news",
+        "tracker-news-verify"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Prospective deployment of multimodal AI grading for medical student OSCEs (npj Digital Medicine)",
+      "url": "https://www.nature.com/articles/s41746-026-03352-4",
+      "date": "2026-12-30",
+      "category": "education",
+      "found_by": [
+        "tracker-news",
+        "tracker-news-verify"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Collaborative generalist-specialist AI for safe worklist deprioritization of head CT (npj Digital Medicine)",
+      "url": "https://www.nature.com/articles/s41746-026-03447-y",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news",
+        "tracker-news-verify"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Frailty screening from chest X-rays with deep learning, multi-cohort validation (npj Digital Medicine)",
+      "url": "https://www.nature.com/articles/s41746-026-03567-5",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news",
+        "tracker-news-verify"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Testing frontier AI models as a replacement for human annotators of microscopy video (arXiv)",
+      "url": "https://arxiv.org/abs/2612.48593",
+      "date": "2026-12-31",
+      "category": "science",
+      "found_by": [
+        "tracker-news",
+        "tracker-news-verify"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Heuristics written by language models rival foundation models for galaxy morphology (arXiv)",
+      "url": "https://arxiv.org/abs/2612.48790",
+      "date": "2026-12-31",
+      "category": "science",
+      "found_by": [
+        "tracker-news",
+        "tracker-news-verify"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Deep learning detection of gamma-ray sources in Fermi-LAT data (arXiv)",
+      "url": "https://arxiv.org/abs/2612.48069",
+      "date": "2026-12-31",
+      "category": "science",
+      "found_by": [
+        "tracker-news",
+        "tracker-news-verify"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "AI coding agent directed to port CAM7 climate model physics to GPUs (EarthArXiv)",
+      "url": "https://eartharxiv.org/repository/view/17114/",
+      "date": "2026-12-31",
+      "category": "climate",
+      "found_by": [
+        "tracker-news",
+        "tracker-news-verify"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Improved Coati optimization algorithm for short-term photovoltaic load forecasting (PLOS ONE)",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0364401",
+      "date": "2026-12-31",
+      "category": "energy",
+      "found_by": [
+        "tracker-news",
+        "tracker-news-verify"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Finding where breast cancer has spread: AI scans medical records to spot metastatic disease (Medical Xpress)",
+      "url": "https://medicalxpress.com/news/2026-06-breast-cancer-ai-scans-medical.html",
+      "date": "2026-06",
+      "category": "health",
+      "found_by": [
+        "tracker-news",
+        "tracker-news-verify"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Dognosis: trained dogs, sensors and AI flag cancer from breath; sensitivity 90.8%, specificity 91.3% (Electronics For You)",
+      "url": "https://electronicsforu.com/electronics-startups/dognosis-pairs-dogs-with-sensors-and-ai-to-sniff-out-cancer",
+      "date": "2026-04",
+      "category": "health",
+      "found_by": [
+        "tracker-news",
+        "tracker-news-verify"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "DeepMet: 45-day temperature and humidity forecasts, errors 20-60% below ECMWF's system (KeAi)",
+      "url": "https://www.keaipublishing.com/en/news/ai-breakthrough-boosts-long-range-weather-forecasting-accuracy/",
+      "date": "2026-01-04",
+      "category": "weather",
+      "found_by": [
+        "weather-words"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "med-e1: medical agents that improve their own tools (arXiv 2612.35112)",
+      "url": "https://arxiv.org/abs/2612.35112",
+      "date": "2026-12",
+      "category": "health",
+      "found_by": [
+        "tracker-bio"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Safety and reliability of AI medication counselling (JMIR)",
+      "url": "https://www.jmir.org/2026/1/e91909",
+      "date": "2026-12-31",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "LLM screening for suspected heart failure in one nursing home (Journal of Personalized Medicine)",
+      "url": "https://doi.org/10.3390/jpm0004664346",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Early-warning model for neonatal sepsis and necrotising enterocolitis, external validation (BMJ Digital Health & AI)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261216/",
+      "date": "2026-12-18",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Infant neurodevelopmental impairment detected from motion screening (npj Digital Medicine)",
+      "url": "https://doi.org/10.1038/s41746-026-03180-6",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Conversational AI for fisheries, prototype testing (npj Ocean Sustainability)",
+      "url": "https://doi.org/10.1038/s44183-026-00256-4",
+      "date": "2026-12-30",
+      "category": "food-water",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Transformer model for detecting soybean pests in fields (Complex & Intelligent Systems)",
+      "url": "https://doi.org/10.1007/s40747-026-02552-5",
+      "date": "2026-12-30",
+      "category": "food-water",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Interpretable deep learning for maize yield in northern China (Journal of the Science of Food and Agriculture)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259253/",
+      "date": "2026-12-30",
+      "category": "food-water",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Forecasting dissolved oxygen in offshore aquaculture net pens (Biosystems Engineering)",
+      "url": "https://doi.org/10.1016/j.biosystemseng.2026.104624",
+      "date": "2027-01-01",
+      "category": "food-water",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Battery state-of-health prediction under fast charging (Journal of Energy Storage)",
+      "url": "https://doi.org/10.1016/j.est.2026.125229",
+      "date": "2027-01-01",
+      "category": "energy",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "LLM estimation of PTSD severity (npj Digital Medicine)",
+      "url": "https://doi.org/10.1038/s41746-026-03395-7",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "LLMs assessing depression from brief daily diaries (npj Digital Medicine)",
+      "url": "https://doi.org/10.1038/s41746-026-03388-6",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Deep learning for schizophrenia risk after psychosis (Schizophrenia)",
+      "url": "https://doi.org/10.1038/s41537-026-00828-w",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Consumer wearable data for substance craving: limited utility (npj Biosensing)",
+      "url": "https://doi.org/10.1038/s44328-026-00117-7",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Multi-turn safety architecture for AI mental-health support (npj Digital Medicine)",
+      "url": "https://doi.org/10.1038/s41746-026-03510-8",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Health-record foundation model for medication-safety auditing (npj Digital Medicine)",
+      "url": "https://doi.org/10.1038/s41746-026-03243-8",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Early epilepsy detection from health records using LLMs (npj Digital Medicine)",
+      "url": "https://doi.org/10.1038/s41746-026-03346-2",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Predicting intracranial vascular events in stroke alerts with LLMs (npj Cardiovascular Health)",
+      "url": "https://doi.org/10.1038/s44325-026-00158-x",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Multimodal AI for bacterial or viral respiratory infection (npj Digital Medicine)",
+      "url": "https://doi.org/10.1038/s41746-026-03492-7",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Cancer recurrence prediction from lung imaging (npj Digital Medicine)",
+      "url": "https://doi.org/10.1038/s41746-026-03264-3",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Colorectal cancer molecular prediction from histology (npj Digital Medicine)",
+      "url": "https://doi.org/10.1038/s41746-026-03445-0",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Pancreatic cancer subtypes from histopathology (Communications Medicine)",
+      "url": "https://doi.org/10.1038/s43856-026-01952-5",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "AI-HistoPS: liver metastasis protein patterns from tissue slides (npj Precision Oncology)",
+      "url": "https://doi.org/10.1038/s41698-026-01752-z",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Cancer drug-resistance tracking with multimodal AI (npj Precision Oncology)",
+      "url": "https://doi.org/10.1038/s41698-026-01722-5",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Cervical spinal cord labelling from brain MRI (npj Digital Medicine)",
+      "url": "https://doi.org/10.1038/s41746-026-03403-w",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Parkinson's fall patterns from clinical narratives (npj Parkinson's Disease)",
+      "url": "https://doi.org/10.1038/s41531-026-01625-z",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Interpretable Parkinson's survival prediction with web deployment (npj Parkinson's Disease)",
+      "url": "https://doi.org/10.1038/s41531-026-01589-0",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Fitness and sweat-rate prediction from wearables (npj Digital Medicine)",
+      "url": "https://doi.org/10.1038/s41746-026-03473-w",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Badminton performance and injury-risk system (Advances in Computer Engineering and Science)",
+      "url": "https://doi.org/10.83881/aces.v1-i4-12",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Oral hygiene and caries machine-learning analysis (International Dental Journal)",
+      "url": "https://doi.org/10.1016/j.identj.2026.111221",
+      "date": "2027-01-01",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Brain MRI analysis with quantum techniques (Journal of Information Science and Engineering)",
+      "url": "https://doi.org/10.6688/jise.202701_43%281%29.0009",
+      "date": "2027-01-01",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Neuronal injury classification for newborn brain-injury drug discovery (BMC Biology)",
+      "url": "https://doi.org/10.1186/s12915-026-02813-2",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Deep learning detection of malaria parasites across species (npj Digital Medicine)",
+      "url": "https://doi.org/10.1038/s41746-026-03307-9",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "AI safety system for missed specialist referrals in primary care (npj Digital Medicine)",
+      "url": "https://doi.org/10.1038/s41746-026-03444-1",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Activity recognition from wrist pulse and motion data (CMES)",
+      "url": "https://doi.org/10.32604/cmes.2027.094626",
+      "date": "2027-01-01",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Wearable sensors classify lifting load for ergonomic risk (Applied Ergonomics)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258499/",
+      "date": "2026-12-30",
+      "category": "health",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "cryoPARES: cryo-EM image alignment (Nature Communications)",
+      "url": "https://doi.org/10.1038/s41467-026-78403-1",
+      "date": "2026-12-30",
+      "category": "science",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Molecular property prediction with diffusion models (Nature Communications)",
+      "url": "https://doi.org/10.1038/s41467-026-79240-y",
+      "date": "2026-12-30",
+      "category": "science",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "EGMOF: generating metal-organic frameworks (Nature Communications)",
+      "url": "https://doi.org/10.1038/s41467-026-79640-0",
+      "date": "2026-12-30",
+      "category": "science",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "3D nanomaterial reconstruction from STEM-EELS data (Nature Communications)",
+      "url": "https://doi.org/10.1038/s41467-026-79539-w",
+      "date": "2026-12-30",
+      "category": "science",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Remote sensing and machine learning for volcanic soils in Italy (Quaternary International)",
+      "url": "https://doi.org/10.1016/j.quaint.2026.110510",
+      "date": "2027-01-01",
+      "category": "science",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "MuScaRi: species richness estimation (Nature Communications)",
+      "url": "https://doi.org/10.1038/s41467-026-79853-3",
+      "date": "2026-12-30",
+      "category": "nature",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "EcoVAE: global species distribution prediction (Nature Communications)",
+      "url": "https://doi.org/10.1038/s41467-026-79791-0",
+      "date": "2026-12-30",
+      "category": "nature",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Alpine vegetation redistribution under climate change (Ecological Indicators)",
+      "url": "https://doi.org/10.1016/j.ecolind.2026.116071",
+      "date": "2027-01-01",
+      "category": "nature",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Random forests for Chihuahuan Desert productivity (RSASE)",
+      "url": "https://doi.org/10.1016/j.rsase.2026.102409",
+      "date": "2027-01-01",
+      "category": "nature",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Tropical cyclone precipitation prediction (Ocean Engineering)",
+      "url": "https://doi.org/10.1016/j.oceaneng.2026.129445",
+      "date": "2027-01-01",
+      "category": "weather",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Coastal digital twin for flood forecasting (Environmental Modelling & Software)",
+      "url": "https://doi.org/10.1016/j.envsoft.2026.107248",
+      "date": "2027-01-01",
+      "category": "weather",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Drought prediction in Nigeria (Physics and Chemistry of the Earth)",
+      "url": "https://doi.org/10.1016/j.pce.2026.104918",
+      "date": "2027-01-01",
+      "category": "weather",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Post-fire concrete beam assessment with deep learning (Construction and Building Materials)",
+      "url": "https://doi.org/10.1016/j.conbuildmat.2026.149406",
+      "date": "2027-01-01",
+      "category": "weather",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Emission-GPT: an agent for emission factors (Environmental Science & Technology)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259385/",
+      "date": "2026-12-31",
+      "category": "climate",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Building-integrated solar facade trade-offs (Energy and Buildings)",
+      "url": "https://doi.org/10.1016/j.enbuild.2026.118601",
+      "date": "2027-01-01",
+      "category": "energy",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Heating and cooling control with LLMs and reinforcement learning (Advanced Engineering Informatics)",
+      "url": "https://doi.org/10.1016/j.aei.2026.105490",
+      "date": "2027-01-01",
+      "category": "energy",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "LLM multi-agent system for building energy modelling (Advanced Engineering Informatics)",
+      "url": "https://doi.org/10.1016/j.aei.2026.105209",
+      "date": "2027-01-01",
+      "category": "energy",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Interpretable machine learning of fuel-cell cathode resistance (Electrochimica Acta)",
+      "url": "https://doi.org/10.1016/j.electacta.2026.150435",
+      "date": "2027-01-01",
+      "category": "energy",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Spiking network for battery state-of-health estimation (Journal of Power Sources)",
+      "url": "https://doi.org/10.1016/j.jpowsour.2026.241806",
+      "date": "2027-01-01",
+      "category": "energy",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Machine learning energy and carbon routing in biomass conversion (Energy Conversion & Management)",
+      "url": "https://doi.org/10.1016/j.enconman.2026.122305",
+      "date": "2027-01-01",
+      "category": "energy",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Culvert inspection with a multimodal LLM (Advanced Engineering Informatics)",
+      "url": "https://doi.org/10.1016/j.aei.2026.105352",
+      "date": "2027-01-01",
+      "category": "cities",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Ship encounter risk assessment with LLMs (Ocean Engineering)",
+      "url": "https://doi.org/10.1016/j.oceaneng.2026.129581",
+      "date": "2027-01-01",
+      "category": "cities",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Urban resilience measured with interpretable machine learning (Ecological Indicators)",
+      "url": "https://doi.org/10.1016/j.ecolind.2026.116085",
+      "date": "2027-01-01",
+      "category": "cities",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Urban environmental pressure across 40 cities (City and Environment Interactions)",
+      "url": "https://doi.org/10.1016/j.cacint.2026.100581",
+      "date": "2027-01-01",
+      "category": "cities",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Vehicle tracking for traffic in Cotonou, Benin (Journal of Computer Sciences and Applications)",
+      "url": "https://doi.org/10.12691/jcsa-14-2-2",
+      "date": "2026-12-29",
+      "category": "cities",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Estimating New York subway trips with graph networks (TRIP)",
+      "url": "https://doi.org/10.1016/j.trip.2026.102322",
+      "date": "2027-01-01",
+      "category": "cities",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "AI water leak detection in rural Burkina Faso (International Journal of Advanced Research)",
+      "url": "https://doi.org/10.21474/ijar01/24776",
+      "date": "2026-12-31",
+      "category": "food-water",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Hybrid quantum-classical intrusion detection for connected devices (CMC)",
+      "url": "https://doi.org/10.32604/cmc.2026.090691",
+      "date": "2027-01-01",
+      "category": "safety",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "TFDNet: fraud detection in text messages and voice calls (Applied Mathematics & Information Sciences)",
+      "url": "https://doi.org/10.18576/amis/210101",
+      "date": "2027-01-01",
+      "category": "safety",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Fake news detection in Hausa (IJIRT)",
+      "url": "https://doi.org/10.64643/ijirt211216",
+      "date": "2026-12-29",
+      "category": "safety",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "VirtuAI-Safe: personalised safety learning with VR and an LLM (Journal of Computing in Civil Engineering)",
+      "url": "https://doi.org/10.1061/jccee5.cpeng-8010",
+      "date": "2027-01-01",
+      "category": "education",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Generated attacks to improve SQL injection detection (Journal of Future AI and Technologies)",
+      "url": "https://doi.org/10.62411/faith.3048-3719-465",
+      "date": "2026-12-30",
+      "category": "safety",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Anomaly detection under prompt injection in autonomous logistics (PLOS ONE)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262548/",
+      "date": "2026-12-31",
+      "category": "safety",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "LLMs turning threat reports into structured intelligence (IEEE Consumer Electronics Magazine)",
+      "url": "https://doi.org/10.1109/mce.2026.3737890",
+      "date": "2027-01-01",
+      "category": "safety",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Calibrating overconfident LLMs for vulnerability detection (IEEE Transactions on Software Engineering)",
+      "url": "https://doi.org/10.1109/tse.2026.3769859",
+      "date": "2026-12-31",
+      "category": "safety",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Neuromorphic transformer for threats in medical device networks (IEEE Internet of Things Journal)",
+      "url": "https://doi.org/10.1109/jiot.2026.3743745",
+      "date": "2027-01-01",
+      "category": "safety",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Lightweight anomaly detection for edge devices (CMC)",
+      "url": "https://doi.org/10.32604/cmc.2026.084968",
+      "date": "2027-01-01",
+      "category": "safety",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "AI cyberbullying detection and prevention (Jordanian Journal of Informatics and Computing)",
+      "url": "https://doi.org/10.63180/jjic.thestap.2027.1.1",
+      "date": "2027-01-01",
+      "category": "safety",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Anthropic blocks attempted cyberattack after Google AI code theft (Euronews)",
+      "url": "https://www.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-google-ai-code-theft",
+      "date": "2026-12-31",
+      "category": "safety",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "AI standardised patients for medical teaching (npj Digital Medicine)",
+      "url": "https://doi.org/10.1038/s41746-026-03372-0",
+      "date": "2026-12-30",
+      "category": "education",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "AI as second marker in virtual-reality clinical exams (npj Digital Medicine)",
+      "url": "https://doi.org/10.1038/s41746-026-03336-4",
+      "date": "2026-12-30",
+      "category": "education",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Generative AI in a biostatistics curriculum (npj Digital Medicine)",
+      "url": "https://doi.org/10.1038/s41746-026-03376-w",
+      "date": "2026-12-30",
+      "category": "education",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Multimodal learning analytics for ultrasound training (npj Digital Medicine)",
+      "url": "https://doi.org/10.1038/s41746-026-03643-w",
+      "date": "2026-12-30",
+      "category": "education",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Generative AI help and programming learning outcomes (Educational Technology & Society)",
+      "url": "https://doi.org/10.30191/ets.202701_30%281%29.rp07",
+      "date": "2027-01-01",
+      "category": "education",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "AI and metacognitive scaffolding in interactive worksheets (Hipotenusa)",
+      "url": "https://doi.org/10.18326/hipotenusa.v8i2.8321",
+      "date": "2026-12-30",
+      "category": "education",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Training programme using AI tools for teaching skills (Educational Research and Innovation Journal)",
+      "url": "https://doi.org/10.21608/erji.2027.545037",
+      "date": "2027-01-01",
+      "category": "education",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "AI career guidance platform (IRE Journals)",
+      "url": "https://doi.org/10.64388/ire1727061",
+      "date": "2026-12-30",
+      "category": "education",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Automatic marking of open-ended mathematics questions (IJTES)",
+      "url": "https://doi.org/10.46328/ijtes.6760",
+      "date": "2027-01-01",
+      "category": "education",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "LARA-MAPE: machine translation for low-resource languages (CMC)",
+      "url": "https://doi.org/10.32604/cmc.2026.090650",
+      "date": "2027-01-01",
+      "category": "accessibility",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Swahili news classification benchmark (ACM TALLIP)",
+      "url": "https://doi.org/10.1145/3878291",
+      "date": "2026-12-31",
+      "category": "accessibility",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Delhi student's AI wearable helps neurodivergent children communicate (India Today)",
+      "url": "https://www.indiatoday.in/education-today/news/story/delhi-student-builds-ai-device-to-help-neurodivergent-kids-communicate-wins-national-scholarship-3072597-2026-12-31",
+      "date": "2026-12-31",
+      "category": "accessibility",
+      "found_by": [
+        "tracker-news"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Outsmarting disaster: AI predicts earthquakes, fires, floods (GovTech)",
+      "url": "https://www.govtech.com/products/outsmarting-disaster-ai-predicts-earthquakes-fires-floods",
+      "date": null,
+      "category": "weather",
+      "found_by": [
+        "open-weather-1"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Adaptive AI-driven multi-hazard prediction and early alert (SciTePress)",
+      "url": "https://www.scitepress.org/Papers/2025/138686/138686.pdf",
+      "date": "2025",
+      "category": "weather",
+      "found_by": [
+        "weather-deep-hazard"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "An update to ECMWF's machine-learned forecast model AIFS (arXiv 2509.18994)",
+      "url": "https://arxiv.org/pdf/2509.18994",
+      "date": "2025-09",
+      "category": "weather",
+      "found_by": [
+        "weather-deep-ops"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "OpFML: pipeline for running machine learning in daily fire-risk forecasts (arXiv 2601.11046)",
+      "url": "https://arxiv.org/pdf/2601.11046",
+      "date": "2026-01",
+      "category": "weather",
+      "found_by": [
+        "weather-deep-ops"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "AI-powered traffic cameras reduce accidents in Brazil (OECD AI incidents)",
+      "url": "https://oecd.ai/en/incidents/2026-01-05-8b89",
+      "date": "2026-01-05",
+      "category": "safety",
+      "found_by": [
+        "safety-road"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Child abuse image detection for low-resource police labs with lightweight networks (Springer)",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-34434-2_23",
+      "date": null,
+      "category": "safety",
+      "found_by": [
+        "safety-deep-child"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Filtering training concepts as a defence against abuse-image generation (arXiv 2512.05707)",
+      "url": "https://arxiv.org/pdf/2512.05707",
+      "date": "2025-12",
+      "category": "safety",
+      "found_by": [
+        "safety-deep-child"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "OpenAI fights back as scammers use its tools (Fox News)",
+      "url": "https://www.foxnews.com/media/scammers-using-ai-meet-match-openai-tech-industry-fight-back",
+      "date": null,
+      "category": "safety",
+      "found_by": [
+        "open-safety-1"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "AI wrote the perfect scam and now fights it (PYMNTS)",
+      "url": "https://www.pymnts.com/?p=3704652",
+      "date": null,
+      "category": "safety",
+      "found_by": [
+        "open-safety-1"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "'AI Plus' moves to large-scale use (Xinhua, in Chinese)",
+      "url": "https://www.news.cn/tech/20260525/fcc59220af1741b89b68cf734ba9917e/c.html",
+      "date": "2026-05-25",
+      "category": "public-services",
+      "found_by": [
+        "zh-pilot"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Abu Dhabi government service costs fall 30% as satisfaction hits 92% (Khaleej Times)",
+      "url": "https://www.khaleejtimes.com/uae/abu-dhabi-govt-service-costs-fall-satisfaction-rises-3-years",
+      "date": null,
+      "category": "public-services",
+      "found_by": [
+        "ar-gov"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "37 million personal visits no longer needed (Emarat Al Youm, in Arabic)",
+      "url": "https://www.emaratalyoum.com/local-section/other/2026-10-08-1.2090500",
+      "date": "2026-10-08",
+      "category": "public-services",
+      "found_by": [
+        "ar-gov"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "AI enters the regulation of health professions in Saudi Arabia (Asharq Al-Awsat, in Arabic)",
+      "url": "https://aawsat.com/%D8%B9%D9%84%D9%88%D9%85/5358731-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%8A%D8%AF%D8%AE%D9%84-%D8%B9%D8%A7%D9%84%D9%85-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D9%85%D9%87%D9%86-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+      "date": null,
+      "category": "health",
+      "found_by": [
+        "ar-sector"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "AI patch flood strains corporate security teams (CybrSecMedia)",
+      "url": "https://www.cybrsecmedia.com/ai-patch-flood-strains-corporate-security-teams-ahead-of-2027-encryption-deadlines/",
+      "date": null,
+      "category": "safety",
+      "found_by": [
+        "safety-deep-cyber"
+      ],
+      "outcome": "lead"
+    },
+    {
+      "title": "Beyond drug discovery: AI unlocks the secrets of designing life (Seoul Economic Daily)",
+      "url": "https://en.sedaily.com/business/2027/01/01/beyond-drug-discovery-ai-unlocks-the-secrets-of-designing",
+      "date": "2027-01-01",
+      "category": "science",
+      "found_by": [
+        "tracker-bio"
+      ],
+      "outcome": "lead"
+    }
+  ]
+}

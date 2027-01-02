@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-31-mit-superconductor-defects-newton",
+  "date": "2026-12-31",
+  "added": "2027-01-02",
+  "title": "AI design of stronger superconductors passes peer review, still in simulation: MIT",
+  "project": "mit-superconductor-defect-rl",
+  "category": "energy",
+  "regions": [
+    "United States"
+  ],
+  "org_types": [
+    "university"
+  ],
+  "maturity": "early",
+  "significance": "minor",
+  "significance_reason": "Peer review of a simulation result already on the site",
+  "evidence": "peer-reviewed",
+  "method": "controlled",
+  "outcome": "advance",
+  "updates": "2025-10-25-mit-superconductor-defects-preprint",
+  "who": "Mingda Li's group at the Massachusetts Institute of Technology, with co-lead authors Mouyang Cheng and Qiwei Wan.",
+  "in_short": "A method in which AI arranges tiny defects in a superconductor so it carries more current is now published in a journal. In simulation the AI's films carried about half as much again as a film without defects. None has been made yet.",
+  "impact": "Figures are from MIT News's account of the paper in Newton. The best layouts carried nearly 50% more current than a defect-free film and about 15 times as much as random defects. They reached about 60% of the theoretical maximum; moving vortices often limit materials to around 10%.",
+  "caveats": "Simulation only; the team says it would like to run experiments. The comparison is with simulated films, not the best ones made today. The journal page was not opened, so figures come from MIT News, which says the paper appeared on December 31, 2026. Use in fusion magnets is a hope, not a result.",
+  "in_detail": "The agent places, moves, adds or removes defects, and a physics simulation scores each layout. The team also trained a second machine learning model to predict the simulation's outcome, which sped up the search. The main figures match the October 2025 preprint; the gain over a defect-free film is now given a number.",
+  "sources": [
+    {
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy (MIT News)",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "kind": "primary"
+    },
+    {
+      "title": "Reinforcement learning-guided optimization of critical current in high-temperature superconductors (arXiv preprint)",
+      "url": "https://arxiv.org/abs/2510.22424",
+      "kind": "primary"
+    }
+  ]
+}
